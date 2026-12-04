@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/ShadowAugmentation.lean",
+  "source": "fm/lean/Math/Reasoning/ShadowAugmentation.lean",
   "source_sha256": "ade046d71ca3ffca081333825af3a845197a6f9eb8134c3d05ddcb6522a781aa",
   "direct_imports": {},
   "import_closure": {},

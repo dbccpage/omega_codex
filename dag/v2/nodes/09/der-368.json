@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+      "file": "fm/lean/WitnessedDifference/WolandAcceptanceSuccessor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandAcceptanceSuccessor",
       "receipt_path": "dag/derivations/06_wdp/woland_acceptance_successor/evidence/lean_receipts/woland_acceptance_successor_verification.json",

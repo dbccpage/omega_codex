@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/B2SemidirectDressing.lean",
+  "artifact": "fm/lean/Math/Tfqm/B2SemidirectDressing.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/B2SemidirectDressing.lean",
+      "path": "fm/lean/Math/Tfqm/B2SemidirectDressing.lean",
       "sha256": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "covariantDiff2"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/B2SemidirectDressing.lean at sha256 df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/B2SemidirectDressing.lean at sha256 df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/B2SemidirectDressing.lean",
+        "path": "fm/lean/Math/Tfqm/B2SemidirectDressing.lean",
         "sha256": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d"
       }
     ]
@@ -318,10 +318,104 @@
       "original_paths": [
         "lean4/Tfqm/B2SemidirectDressing.lean"
       ]
+    },
+    {
+      "bytes": 2386,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/B2SemidirectDressing.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/B2SemidirectDressing.lean\",\n    \"sha256\": \"df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:B2SemidirectDressing\",\n  \"symbols\": [\n    \"UpperTri2\",\n    \"mul_assoc\",\n    \"one_mul\",\n    \"mul_one\",\n    \"mul_sandwich_assoc\",\n    \"IsInvertible\",\n    \"inv\",\n    \"mul_inv_cancel\",\n    \"inv_mul_cancel\",\n    \"inv_isInvertible\",\n    \"IsTorus\",\n    \"IsUnipotent\",\n    \"torusProj\",\n    \"unipotentPart\",\n    \"torusProj_isTorus\",\n    \"torusProj_isInvertible\",\n    \"unipotentPart_isUnipotent\",\n    \"unipotentPart_isInvertible\",\n    \"torus_mul_torus\",\n    \"torus_inv\",\n    \"b2_semidirect_factorization\",\n    \"b2_factorization_unique\",\n    \"unipotent_subgroup_normal\",\n    \"torusProj_unipotent_invariance\",\n    \"V4\",\n    \"E5\",\n    \"edgeSource\",\n    \"edgeTarget\",\n    \"isTreeEdge\",\n    \"treeTransport\",\n    \"treeTransport_invertible\",\n    \"D_tree\",\n    \"N_tree\",\n    \"u_N\",\n    \"u_N_isUnipotent\",\n    \"u_N_isInvertible\",\n    \"u_N_inv_explicit\",\n    \"u_N_zero\",\n    \"u_N_zero_inv\",\n    \"u_N_mul_treeTransport\",\n    \"U_stage1\",\n    \"stage1_preserves_quotient_projection\",\n    \"b2_stage1_edge3_cancel\",\n    \"stage1_tree_edges_diagonal\",\n    \"stage1_residual_first_kind_torus\",\n    \"u_T\",\n    \"u_T_isTorus\",\n    \"u_T_isInvertible\",\n    \"two_stage_factorization\",\n    \"inv_u_N_mul_inv_u_T\",\n    \"U_full\",\n    \"stage2_reproduces_residual\",\n    \"b1\",\n    \"cup11\",\n    \"curvature1\",\n    \"curvature_formula\",\n    \"b2\",\n    \"cup12\",\n    \"cup21\",\n    \"covariantDiff2\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/B2SemidirectDressing.lean at sha256 df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/B2SemidirectDressing.lean\",\n      \"sha256\": \"df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/B2SemidirectDressing.lean",
+          "sha256": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:B2SemidirectDressing",
+        "symbols": [
+          "UpperTri2",
+          "mul_assoc",
+          "one_mul",
+          "mul_one",
+          "mul_sandwich_assoc",
+          "IsInvertible",
+          "inv",
+          "mul_inv_cancel",
+          "inv_mul_cancel",
+          "inv_isInvertible",
+          "IsTorus",
+          "IsUnipotent",
+          "torusProj",
+          "unipotentPart",
+          "torusProj_isTorus",
+          "torusProj_isInvertible",
+          "unipotentPart_isUnipotent",
+          "unipotentPart_isInvertible",
+          "torus_mul_torus",
+          "torus_inv",
+          "b2_semidirect_factorization",
+          "b2_factorization_unique",
+          "unipotent_subgroup_normal",
+          "torusProj_unipotent_invariance",
+          "V4",
+          "E5",
+          "edgeSource",
+          "edgeTarget",
+          "isTreeEdge",
+          "treeTransport",
+          "treeTransport_invertible",
+          "D_tree",
+          "N_tree",
+          "u_N",
+          "u_N_isUnipotent",
+          "u_N_isInvertible",
+          "u_N_inv_explicit",
+          "u_N_zero",
+          "u_N_zero_inv",
+          "u_N_mul_treeTransport",
+          "U_stage1",
+          "stage1_preserves_quotient_projection",
+          "b2_stage1_edge3_cancel",
+          "stage1_tree_edges_diagonal",
+          "stage1_residual_first_kind_torus",
+          "u_T",
+          "u_T_isTorus",
+          "u_T_isInvertible",
+          "two_stage_factorization",
+          "inv_u_N_mul_inv_u_T",
+          "U_full",
+          "stage2_reproduces_residual",
+          "b1",
+          "cup11",
+          "curvature1",
+          "curvature_formula",
+          "b2",
+          "cup12",
+          "cup21",
+          "covariantDiff2"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/B2SemidirectDressing.lean at sha256 df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/B2SemidirectDressing.lean",
+            "sha256": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d"
+          }
+        ]
+      },
+      "sha256": "e4cd91cf19deddd9c220fb3f7eeb58730c7414bed73dcc81b8b64306dd850a80"
     }
   ],
-  "current_contract": "2e03503ff4726a538d70ce11783d02b5ad9b5b511aa7790b3b424faf0dea138a",
-  "current_scoring": "d84b265d9fdc38f65acaaebd804b14f4ef7bde929bc357435e008cf15e1b7022",
+  "current_contract": "e4cd91cf19deddd9c220fb3f7eeb58730c7414bed73dcc81b8b64306dd850a80",
+  "current_scoring": "ad92383b61001bcb9fc411e91fe245d08a71d0a10f4861ee66ecdd07aa6dafdf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -478,6 +572,57 @@
       "original_paths": [
         "lean4/Tfqm/B2SemidirectDressing.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/B2SemidirectDressing.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/B2SemidirectDressing.lean\",\n    \"sha256\": \"df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 612,\n    \"size_bytes\": 22574,\n    \"theorem_count\": 38,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 64\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/B2SemidirectDressing.lean\",\n      \"sha256\": \"df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/B2SemidirectDressing.lean",
+          "sha256": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 612,
+          "size_bytes": 22574,
+          "theorem_count": 38,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 64
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/B2SemidirectDressing.lean",
+            "sha256": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d"
+          }
+        ]
+      },
+      "sha256": "ad92383b61001bcb9fc411e91fe245d08a71d0a10f4861ee66ecdd07aa6dafdf"
     }
   ]
 }

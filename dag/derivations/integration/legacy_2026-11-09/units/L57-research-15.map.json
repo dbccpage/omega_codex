@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:deterministic_chsh; lean4/WitnessedDifference/PacketAdapter.lean:bell_chsh_deterministic_bound"
+    "ref": "fm/lean/ComponentQuantum.lean:deterministic_chsh; fm/lean/WitnessedDifference/PacketAdapter.lean:bell_chsh_deterministic_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves the deterministic CHSH value set (Bool form) and bound (TFQ-0596)."
@@ -133,7 +133,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (qubit MUB(2) only, DER-62)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (qubit MUB(2) only, DER-62)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Complete d+1=4 MUB set in d=3 is new to Omega and is exactly what IMG-05 asks for (prime construction)."
@@ -150,7 +150,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (GaussianInt type exists)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (GaussianInt type exists)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Prime-power (d=4) complete MUB set over Omega's existing GaussianInt; discharges part of IMG-05."
@@ -218,7 +218,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (toric code F2 ranks/logicals)"
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean (toric code F2 ranks/logicals)"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already carries a toric syndrome module; these small-code tables add no new structural claim."
@@ -285,7 +285,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (class counts 3,5,1 as rfl constants)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (class counts 3,5,1 as rfl constants)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Omega records class counts only (WdpBatch7, no DAG node); raw-minimum counts (6,10,2) and 'no UniqueDelta at C3' belong in a claim-ledger note."
@@ -332,7 +332,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same idea as Omega's cycle-pairing non-exactness but stated over action routes (not chain windows); short and needed for the commit witness."
@@ -414,7 +414,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "research/recovered_sources/external_sources/19L57G1/lean4/Derivation/{Breaking,PrimitivePassage,DiffInterface}.lean; lean4/ZeroEquivalence.lean:zeroRel_equivalence"
+    "ref": "research/recovered_sources/external_sources/19L57G1/lean4/Derivation/{Breaking,PrimitivePassage,DiffInterface}.lean; fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence"
    },
    "verdict": "REFERENCE",
    "reason": "Declarations are owned by 19L57G1 lean4/Derivation (L57-lean4-code unit); the caveat list is useful citation material for that integration."
@@ -432,7 +432,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/PathDependentCost.lean",
+    "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
     "docs/path_dependent_cost_verification.json",
     "dag node DER-xx (new)"
    ],
@@ -440,7 +440,7 @@
     "OWE-03"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/SemiringTransport.lean (cite holonomy_telescope as the vertex-potential special case)"
+    "fm/lean/Math/WitnessedDifference/SemiringTransport.lean (cite holonomy_telescope as the vertex-potential special case)"
    ],
    "est_decls": 18,
    "value": "high",
@@ -455,7 +455,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/CabelloParity.lean",
+    "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
     "docs/cabello_parity_verification.json"
    ],
    "dag_attach": [
@@ -475,7 +475,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FiniteCommutatorTrace.lean"
+    "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean"
    ],
    "dag_attach": [
     "IMG-06"
@@ -502,7 +502,7 @@
     "DER-62"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean"
+    "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean"
    ],
    "est_decls": 30,
    "value": "medium",
@@ -523,7 +523,7 @@
    ],
    "dag_attach": [],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/WdpBatch7.lean"
+    "fm/lean/WitnessedDifference/WdpBatch7.lean"
    ],
    "est_decls": 0,
    "value": "low",

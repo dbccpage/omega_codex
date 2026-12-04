@@ -3,7 +3,7 @@
   "inputs": {
     "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
     "source_bindings": {
-      "lean4/MirrorNonIdentification.lean": {
+      "fm/lean/MirrorNonIdentification.lean": {
         "source_id": "SRC-663a2f1211d87604",
         "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
         "lines": [
@@ -12,7 +12,7 @@
         ],
         "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
       },
-      "lean4/PrimitiveDifference.lean": {
+      "fm/lean/PrimitiveDifference.lean": {
         "source_id": "SRC-6785f54d7aeb0914",
         "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
         "lines": [
@@ -21,7 +21,7 @@
         ],
         "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
       },
-      "lean4/TorsorAndOperations.lean": {
+      "fm/lean/TorsorAndOperations.lean": {
         "source_id": "SRC-b273085e674b5758",
         "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
         "lines": [
@@ -30,7 +30,7 @@
         ],
         "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
       },
-      "lean4/ZeroEquivalence.lean": {
+      "fm/lean/Studies/ZeroEquivalence.lean": {
         "source_id": "SRC-980787bca54f811d",
         "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
         "lines": [
@@ -39,7 +39,7 @@
         ],
         "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
       },
-      "lean4/ProfilePreorderAndGenerator.lean": {
+      "fm/lean/Studies/ProfilePreorderAndGenerator.lean": {
         "source_id": "SRC-d68839c4617d9023",
         "sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
         "lines": [
@@ -48,7 +48,7 @@
         ],
         "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
       },
-      "lean4/GenesisComputation.lean": {
+      "fm/lean/Studies/GenesisComputation.lean": {
         "source_id": "SRC-5aa668d5ddb904b3",
         "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
         "lines": [

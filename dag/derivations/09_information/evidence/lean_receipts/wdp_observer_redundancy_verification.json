@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/ObserverRedundancy.lean",
+  "source": "fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean",
   "source_sha256": "4fd2cc767b0091147cb3224d94c5fa83921394b3e21e62dd81f0c0d70d503235",
   "direct_imports": {},
   "import_closure": {},

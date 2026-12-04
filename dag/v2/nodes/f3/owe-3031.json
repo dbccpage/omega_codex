@@ -3,7 +3,7 @@
     {
       "content_sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16317. Recovered claim (high value): Graft of explicit trees satisfies left and right unit laws with the identity tree (graft_left_unit, graft_right_unit). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_left_unit, graft_right_unit. A check exists (woland/ExplicitGraftLaws.lean:graft_left_unit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "456ecb684cc3eeb9ef2323577baa76cc0e14f91fa48b6bf37f021a659f9e0ab7",
+  "statement": "Discharged by DER-16317. Recovered claim (high value): Graft of explicit trees satisfies left and right unit laws with the identity tree (graft_left_unit, graft_right_unit). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_left_unit, graft_right_unit. A check exists (woland/ExplicitGraftLaws.lean:graft_left_unit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "aabdf17f920ac11f62479f9d362c06229e98fabab4bfaafb0f996b9725fa40d3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

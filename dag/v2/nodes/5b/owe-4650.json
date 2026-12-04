@@ -21,7 +21,7 @@
     {
       "content_sha256": "a2ad0ecf1941d58a921882d46371e521dc3790e981b4a5bef89f5c67531de8e5",
       "kind": "local_disk",
-      "path": "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
       "role": "document_reference"
     },
     {

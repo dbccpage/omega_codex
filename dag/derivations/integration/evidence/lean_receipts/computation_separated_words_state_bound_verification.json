@@ -3,13 +3,13 @@
   "source": "lean4/Computation/SeparatedWordsStateBound.lean",
   "source_sha256": "999a2e73ac27fa4034e58d3df0a72a56518c970c7fb0950391e929d498b5a8af",
   "direct_imports": {
-    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
-    "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+    "fm/lean/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "fm/lean/Math/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
-    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-    "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+    "fm/lean/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "fm/lean/Math/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

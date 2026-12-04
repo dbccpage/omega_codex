@@ -97,7 +97,7 @@
     "exit_code": 0,
     "historical_axiom_checks": [
       {
-        "source": "lean4/PhaseKernels/ClassicalBranchResidual.lean",
+        "source": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
         "receipt": "dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json",
         "matched_declarations": 91,
         "axioms_used": [
@@ -106,7 +106,7 @@
         ]
       },
       {
-        "source": "lean4/ClassicalActionWave.lean",
+        "source": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
         "receipt": "dag/derivations/integration/tfqm/classical_action_wave_verification.json",
         "matched_declarations": 4,
         "axioms_used": [
@@ -115,7 +115,7 @@
         ]
       },
       {
-        "source": "lean4/WitnessedDifference/DiscreteFisher.lean",
+        "source": "fm/lean/Math/WitnessedDifference/DiscreteFisher.lean",
         "receipt": "dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json",
         "matched_declarations": 32,
         "axioms_used": [

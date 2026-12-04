@@ -1,4 +1,4 @@
-//! DER-37, TFQ-0628 — `lean4/WitnessedDifference/Source25PairTransport.lean`.
+//! DER-37, TFQ-0628 — `fm/lean/WitnessedDifference/Source25PairTransport.lean`.
 //! Mirrors `sumOn`, `incidence`, `fiberPush`, `matrixPush`, `State`,
 //! `Relation`, `Change`, `wayRound`, `tripleLE`, `normalize`, `enabled`,
 //! `identificationMap`, `carry`, `changeCount`, `stepWith`, `sourceStep`,

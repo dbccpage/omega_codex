@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FiniteGroupPachner.lean`
+### Lean: `fm/lean/Math/Algebra/FiniteGroupPachner.lean`
 
-- file: [lean4/FiniteGroupPachner.lean](../../../../../../lean4/FiniteGroupPachner.lean)
+- file: [fm/lean/Math/Algebra/FiniteGroupPachner.lean](../../../../../../lean4/FiniteGroupPachner.lean)
 - sha256 (`bytes`): `2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e`
 - cited in: node.source
 - replay: `verified`

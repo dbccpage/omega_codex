@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldCycle3Quotient.lean",
+  "artifact": "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldCycle3Quotient.lean",
+      "path": "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean",
       "sha256": "1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795",
       "language": "Lean 4"
     },
@@ -58,7 +58,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldCycle3Quotient.lean at sha256 1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldCycle3Quotient.lean at sha256 1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -67,7 +67,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldCycle3Quotient.lean",
+        "path": "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean",
         "sha256": "1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795"
       }
     ]
@@ -310,10 +310,88 @@
       "original_paths": [
         "lean4/Tfqm/WorldCycle3Quotient.lean"
       ]
+    },
+    {
+      "bytes": 2053,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WorldCycle3Quotient.lean\",\n    \"sha256\": \"1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldCycle3Quotient\",\n  \"symbols\": [\n    \"Cochain\",\n    \"cochain_ext\",\n    \"Potential\",\n    \"add\",\n    \"neg\",\n    \"sub\",\n    \"scale\",\n    \"charge\",\n    \"repair\",\n    \"shiftPotential\",\n    \"ratAbs\",\n    \"price\",\n    \"l1\",\n    \"canonicalPotential\",\n    \"canonicalResidual\",\n    \"authorityEffect\",\n    \"ratAbs_zero\",\n    \"ratAbs_of_nonneg\",\n    \"ratAbs_of_nonpos\",\n    \"ratAbs_triangle\",\n    \"rat_mul_nonpos_of_nonneg_of_nonpos\",\n    \"rat_mul_nonpos_of_nonpos_of_nonneg\",\n    \"rat_mul_nonneg_of_nonpos_of_nonpos\",\n    \"ratAbs_mul\",\n    \"charge_add\",\n    \"charge_neg\",\n    \"charge_sub\",\n    \"charge_scale\",\n    \"repair_charge_zero\",\n    \"repair_shift_invariant\",\n    \"exact_iff_zero_charge\",\n    \"price_add_repair\",\n    \"price_absolute_homogeneous\",\n    \"price_triangle\",\n    \"ratAbs_sum3_le_l1\",\n    \"price_le_l1\",\n    \"price_le_l1_sub_repair\",\n    \"canonical_residual_eq\",\n    \"canonical_residual_l1\",\n    \"canonical_residual_attains\",\n    \"quotient_price_characterization\",\n    \"Laws\",\n    \"laws\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldCycle3Quotient.lean at sha256 1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WorldCycle3Quotient.lean\",\n      \"sha256\": \"1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean",
+          "sha256": "1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldCycle3Quotient",
+        "symbols": [
+          "Cochain",
+          "cochain_ext",
+          "Potential",
+          "add",
+          "neg",
+          "sub",
+          "scale",
+          "charge",
+          "repair",
+          "shiftPotential",
+          "ratAbs",
+          "price",
+          "l1",
+          "canonicalPotential",
+          "canonicalResidual",
+          "authorityEffect",
+          "ratAbs_zero",
+          "ratAbs_of_nonneg",
+          "ratAbs_of_nonpos",
+          "ratAbs_triangle",
+          "rat_mul_nonpos_of_nonneg_of_nonpos",
+          "rat_mul_nonpos_of_nonpos_of_nonneg",
+          "rat_mul_nonneg_of_nonpos_of_nonpos",
+          "ratAbs_mul",
+          "charge_add",
+          "charge_neg",
+          "charge_sub",
+          "charge_scale",
+          "repair_charge_zero",
+          "repair_shift_invariant",
+          "exact_iff_zero_charge",
+          "price_add_repair",
+          "price_absolute_homogeneous",
+          "price_triangle",
+          "ratAbs_sum3_le_l1",
+          "price_le_l1",
+          "price_le_l1_sub_repair",
+          "canonical_residual_eq",
+          "canonical_residual_l1",
+          "canonical_residual_attains",
+          "quotient_price_characterization",
+          "Laws",
+          "laws",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldCycle3Quotient.lean at sha256 1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean",
+            "sha256": "1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795"
+          }
+        ]
+      },
+      "sha256": "a108aac646a93dc03f665e24a1026d3633efbae51ab3669cb9a6d311db7b002d"
     }
   ],
-  "current_contract": "7c95de9daee556cbd1d27b42256564731bbb711f1f9707618262fb77f3116be2",
-  "current_scoring": "b66296b221cc6f44b77aa9317aaf2d4dc713cd749ca956230487203ca5f2392f",
+  "current_contract": "a108aac646a93dc03f665e24a1026d3633efbae51ab3669cb9a6d311db7b002d",
+  "current_scoring": "9eae89a8d3e7c4a1bf9059559013a4f3f23d46c11ed1bb116c5a2c2cfba0fdcd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -529,6 +607,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldCycle3Quotient.lean"
       ]
+    },
+    {
+      "bytes": 1168,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WorldCycle3Quotient.lean\",\n    \"sha256\": \"1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 277,\n    \"size_bytes\": 9168,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 44\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WorldCycle3Quotient.lean\",\n      \"sha256\": \"1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean",
+          "sha256": "1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 277,
+          "size_bytes": 9168,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 44
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WorldCycle3Quotient.lean",
+            "sha256": "1bcc546b17f7007038a7dec0bf9eadce7b1fd670ef9f2c656670e85b47280795"
+          }
+        ]
+      },
+      "sha256": "9eae89a8d3e7c4a1bf9059559013a4f3f23d46c11ed1bb116c5a2c2cfba0fdcd"
     }
   ]
 }

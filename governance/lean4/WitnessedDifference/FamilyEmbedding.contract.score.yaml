@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
       "sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FamilyEmbedding.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+        "path": "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
         "sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/FamilyEmbedding.lean (184 lines, 8754 bytes): 13 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean (184 lines, 8754 bytes): 13 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -98,10 +98,62 @@
         ]
       },
       "sha256": "9b4ca3d27c274712b31643ac12a05d936b50b9e8cb51fb441081f8418c9bcd38"
+    },
+    {
+      "bytes": 1475,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean\",\n    \"sha256\": \"b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FamilyEmbedding.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean\",\n      \"sha256\": \"b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean (184 lines, 8754 bytes): 13 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"recast\",\n    \"recast_rfl\",\n    \"mapPair_recast_val\",\n    \"H\",\n    \"embedIso_self\",\n    \"hnatural_of_natural\",\n    \"natural_of_hnatural\",\n    \"natural_section_iff_embed\",\n    \"oneObj\",\n    \"one_object_section_iff\",\n    \"twoFamily\",\n    \"obstructed\",\n    \"clean\",\n    \"hom_cells\",\n    \"obstructed_no_section\",\n    \"obstructed_H_no_section\",\n    \"clean_natural\",\n    \"clean_has_section\",\n    \"clean_H_has_section\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
+          "sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FamilyEmbedding.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
+            "sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean (184 lines, 8754 bytes): 13 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "recast",
+          "recast_rfl",
+          "mapPair_recast_val",
+          "H",
+          "embedIso_self",
+          "hnatural_of_natural",
+          "natural_of_hnatural",
+          "natural_section_iff_embed",
+          "oneObj",
+          "one_object_section_iff",
+          "twoFamily",
+          "obstructed",
+          "clean",
+          "hom_cells",
+          "obstructed_no_section",
+          "obstructed_H_no_section",
+          "clean_natural",
+          "clean_has_section",
+          "clean_H_has_section"
+        ]
+      },
+      "sha256": "1f71271740889cbc143a60310f3420ca57d9b9939de702ff4305edc9ebfb021d"
     }
   ],
-  "current_contract": "9b4ca3d27c274712b31643ac12a05d936b50b9e8cb51fb441081f8418c9bcd38",
-  "current_scoring": "30f71f24774d80727064c1d5c7ded8f5c954dd0d5ecd513d29ac84aed2dd8d00",
+  "current_contract": "1f71271740889cbc143a60310f3420ca57d9b9939de702ff4305edc9ebfb021d",
+  "current_scoring": "ecd97af6c4e3d2156ac0d35859103422ce573cfa65f298789c71e2ecf8080204",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -155,6 +207,56 @@
         "score_token": null
       },
       "sha256": "30f71f24774d80727064c1d5c7ded8f5c954dd0d5ecd513d29ac84aed2dd8d00"
+    },
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean\",\n    \"sha256\": \"b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean\",\n      \"sha256\": \"b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 184,\n    \"size_bytes\": 8754,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 13\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
+          "sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
+            "sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 184,
+          "size_bytes": 8754,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 13
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ecd97af6c4e3d2156ac0d35859103422ce573cfa65f298789c71e2ecf8080204"
     }
   ]
 }

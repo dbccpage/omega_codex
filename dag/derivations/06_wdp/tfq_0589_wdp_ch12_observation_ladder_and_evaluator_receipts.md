@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `025f6453-efc0-5322-b953-e20d0d6e52b8`  
 > **Parent Derivation(s)**: TFQ-0588  
-> **Lean 4 Correspondence**: `WitnessedDifference.Observer` (`lean4/WitnessedDifference/Observer.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Observer` (`fm/lean/WitnessedDifference/Observer.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch12_observation_ladder.py` (`evaluate_ch12`)  
 
 ---
@@ -60,7 +60,7 @@ Isolate evaluator receipts from executive decision authority.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Observer`
-- **Source File**: `lean4/WitnessedDifference/Observer.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Observer.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.AcceptedObservation.status_ne_refuse`

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+      "file": "fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RationalPhaseBoundary",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_rational_phase_boundary_verification.json",

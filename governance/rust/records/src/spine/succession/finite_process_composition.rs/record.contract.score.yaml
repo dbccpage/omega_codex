@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`, `mdagger_mmul`, `mmul_assoc`, `...",
+    "purpose": "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`, `mdagger_mmul`, `mmul_assoc`, `...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "GaussianRat",
@@ -99,9 +99,62 @@
         ]
       },
       "sha256": "731a3b97b0bfa25d102db421941572522d26403a7701cd5c6f76434ff8add721"
+    },
+    {
+      "bytes": 1604,
+      "original_paths": [
+        "code/rust/src/spine/succession/finite_process_composition.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/finite_process_composition.rs\",\n    \"sha256\": \"ed8df5a15c2bbc292f6c58dbd157c313934bd4b43ed5e05b381e7f37c731826e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-finite_process_composition.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`, `mdagger_mmul`, `mmul_assoc`, `...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GaussianRat\",\n    \"GMatrix2\",\n    \"x_gate\",\n    \"basis_state_factor\",\n    \"basis_one_factor\",\n    \"new\",\n    \"add\",\n    \"mul\",\n    \"conj\",\n    \"norm\",\n    \"ints\",\n    \"zero\",\n    \"identity\",\n    \"dagger\",\n    \"gram\",\n    \"frobenius_square\",\n    \"post_factor\",\n    \"sample\",\n    \"unitaries\",\n    \"dagger_and_product_laws\",\n    \"unitary_factors_preserve_mass_and_reverse\",\n    \"post_mass_partition_for_complete_pairs\",\n    \"x_gate_fixtures\",\n    \"two_times_a_square_is_not_a_nonzero_square_on_a_box\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/finite_process_composition.rs",
+          "sha256": "ed8df5a15c2bbc292f6c58dbd157c313934bd4b43ed5e05b381e7f37c731826e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-finite_process_composition.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`, `mdagger_mmul`, `mmul_assoc`, `...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GaussianRat",
+          "GMatrix2",
+          "x_gate",
+          "basis_state_factor",
+          "basis_one_factor",
+          "new",
+          "add",
+          "mul",
+          "conj",
+          "norm",
+          "ints",
+          "zero",
+          "identity",
+          "dagger",
+          "gram",
+          "frobenius_square",
+          "post_factor",
+          "sample",
+          "unitaries",
+          "dagger_and_product_laws",
+          "unitary_factors_preserve_mass_and_reverse",
+          "post_mass_partition_for_complete_pairs",
+          "x_gate_fixtures",
+          "two_times_a_square_is_not_a_nonzero_square_on_a_box"
+        ]
+      },
+      "sha256": "f3bdb1d706c7fa52f8a0892eb5868f0b570d26edeee57ffa4ff3ca9a03824b37"
     }
   ],
-  "current_contract": "731a3b97b0bfa25d102db421941572522d26403a7701cd5c6f76434ff8add721",
+  "current_contract": "f3bdb1d706c7fa52f8a0892eb5868f0b570d26edeee57ffa4ff3ca9a03824b37",
   "current_scoring": "234ea9475ab31a75bcfe7790c42fcc96745e6b5e5b665817e82c19650fdd3994",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

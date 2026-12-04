@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/RankAndSectorModels.lean",
+  "source": "fm/lean/Math/Reasoning/RankAndSectorModels.lean",
   "source_sha256": "065dd1720af54824a2af96cfc8e092fadb04556bd5bab73521cc7e50680258b0",
   "direct_imports": {},
   "import_closure": {},

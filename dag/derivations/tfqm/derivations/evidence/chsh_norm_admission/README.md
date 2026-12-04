@@ -3,7 +3,7 @@
 This directory accompanies DAG node `FQ-CHSH-NORM-ADMISSION-COMPARISON` and the [TFQ-2621 derivation note](../../dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md).
 
 - `verify.py` replays everything below and writes `verification.json`.
-- `verification.json` records the Lean compilation, the axiom report of each of the 100 theorems in `lean4/CHSHNormAdmission.lean`, the exact-arithmetic tests, the atlas check, a full DAG validation, and the sha256 of every input. Its `scope_passed` field covers this slice only; it does not mean the whole repository is validated.
+- `verification.json` records the Lean compilation, the axiom report of each of the 100 theorems in `fm/lean/CHSHNormAdmission.lean`, the exact-arithmetic tests, the atlas check, a full DAG validation, and the sha256 of every input. Its `scope_passed` field covers this slice only; it does not mean the whole repository is validated.
 - `checks/` holds exact finite checks that sit beside the Lean file:
   - `test_chsh_norm_characterizations.py` checks, mostly in exact rational arithmetic, plane and matrix instances of the identities the Lean theorems state in general (Apollonius, Frechet, Birkhoff-James, Schoenberg, Ficken, the spin factor, the information-causality quadratic bound, and others), plus a few classical inequalities with no Lean counterpart here (Clarkson, Hanner, the Grothendieck constant).
   - `test_chsh_norm_frontier_witnesses.py` holds exact examples around the same question (l1 descent, phase-blind interference, partial transpose, the Albert algebra, and others). Most have no Lean counterpart; they are tests of examples, not theorems.

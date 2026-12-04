@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/InstrumentAdapter.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/InstrumentAdapter.lean",
+      "path": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
       "sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/InstrumentAdapter.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/InstrumentAdapter.lean",
+        "path": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
         "sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/InstrumentAdapter.lean (185 lines, 6896 bytes): 19 theorems/lemmas, 18 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean (185 lines, 6896 bytes): 19 theorems/lemmas, 18 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -136,10 +136,81 @@
         ]
       },
       "sha256": "9fe319d9228e8a096b7645cd061a10befe0a9576a1a298e98c302f77d66584c7"
+    },
+    {
+      "bytes": 1739,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean\",\n    \"sha256\": \"154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/InstrumentAdapter.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean\",\n      \"sha256\": \"154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean (185 lines, 6896 bytes): 19 theorems/lemmas, 18 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GaussRat\",\n    \"add\",\n    \"mul\",\n    \"conj\",\n    \"normSq\",\n    \"ofRat\",\n    \"algebraMap_inj\",\n    \"rat_sq_nonneg\",\n    \"V2\",\n    \"Mat2G\",\n    \"idMat2G\",\n    \"mulVecG\",\n    \"adjMat2G\",\n    \"mulMat2G\",\n    \"addMat2G\",\n    \"innerG\",\n    \"vnorm\",\n    \"vnorm_nonneg\",\n    \"algebraMap_vnorm\",\n    \"effect\",\n    \"gram\",\n    \"IsComplete\",\n    \"sum_vnorm\",\n    \"State\",\n    \"prob\",\n    \"probViaEffect\",\n    \"prob_nonneg\",\n    \"sum_map_sum\",\n    \"list_sum_map_div\",\n    \"sum_prob\",\n    \"prob_eq_effect\",\n    \"ludersK\",\n    \"prepareK\",\n    \"ludersK_complete\",\n    \"prepareK_complete\",\n    \"same_effects\",\n    \"post_vectors_differ\",\n    \"povm_does_not_determine_the_instrument\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
+          "sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/InstrumentAdapter.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
+            "sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean (185 lines, 6896 bytes): 19 theorems/lemmas, 18 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GaussRat",
+          "add",
+          "mul",
+          "conj",
+          "normSq",
+          "ofRat",
+          "algebraMap_inj",
+          "rat_sq_nonneg",
+          "V2",
+          "Mat2G",
+          "idMat2G",
+          "mulVecG",
+          "adjMat2G",
+          "mulMat2G",
+          "addMat2G",
+          "innerG",
+          "vnorm",
+          "vnorm_nonneg",
+          "algebraMap_vnorm",
+          "effect",
+          "gram",
+          "IsComplete",
+          "sum_vnorm",
+          "State",
+          "prob",
+          "probViaEffect",
+          "prob_nonneg",
+          "sum_map_sum",
+          "list_sum_map_div",
+          "sum_prob",
+          "prob_eq_effect",
+          "ludersK",
+          "prepareK",
+          "ludersK_complete",
+          "prepareK_complete",
+          "same_effects",
+          "post_vectors_differ",
+          "povm_does_not_determine_the_instrument"
+        ]
+      },
+      "sha256": "2aada501135f31f01e220322f44cd9dc8e03d8e2af6b398f76a4c368d5c1362e"
     }
   ],
-  "current_contract": "9fe319d9228e8a096b7645cd061a10befe0a9576a1a298e98c302f77d66584c7",
-  "current_scoring": "f451ffbac12185c15225bb237b94f66405fa71a20921ca056a2870e761a0e2ca",
+  "current_contract": "2aada501135f31f01e220322f44cd9dc8e03d8e2af6b398f76a4c368d5c1362e",
+  "current_scoring": "5b92796fb559a2c4bbc944554b4294afb980c091c0bf490d0f46a2e7e16d2482",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -193,6 +264,56 @@
         "score_token": null
       },
       "sha256": "f451ffbac12185c15225bb237b94f66405fa71a20921ca056a2870e761a0e2ca"
+    },
+    {
+      "bytes": 1049,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean\",\n    \"sha256\": \"154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean\",\n      \"sha256\": \"154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 18,\n    \"line_count\": 185,\n    \"size_bytes\": 6896,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
+          "sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
+            "sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 18,
+          "line_count": 185,
+          "size_bytes": 6896,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5b92796fb559a2c4bbc944554b4294afb980c091c0bf490d0f46a2e7e16d2482"
     }
   ]
 }

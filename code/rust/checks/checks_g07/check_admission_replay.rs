@@ -7,7 +7,7 @@
 //!     files in [`EXTRA_SOURCES`]; the vendored files of the custody record
 //!     ([`CUSTODY`]) have the recorded SHA-256 and the recorded git blob id (LF line ends).
 //!  3. `lake build AdmissionReplay`.
-//!  4. `lean4/AdmissionReplay.lean` has no `axiom`/`opaque` declaration and no `sorry` or
+//!  4. `fm/lean/Studies/AdmissionReplay.lean` has no `axiom`/`opaque` declaration and no `sorry` or
 //!     `native_decide`; its theorem names are distinct; `#print axioms` of every theorem
 //!     reports no axiom other than `propext` and `Quot.sound`.
 //!  5. Six Lean controls: each baseline statement is decided by `decide`, and each mutant
@@ -35,7 +35,7 @@ use std::process::{Command, Stdio};
 use std::time::{Duration, Instant};
 
 pub const CUSTODY: &str = "dag/derivations/06_wdp/route/evidence/2026-11-06-admission-replay-source-custody.json";
-pub const ADAPTER: &str = "lean4/AdmissionReplay.lean";
+pub const ADAPTER: &str = "fm/lean/Studies/AdmissionReplay.lean";
 
 /// A recognized boundary frame in the DER-33 presentation vocabulary.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `5216f7ee-72b7-5a8b-a00b-db99a5efb672`  
 > **Parent Derivation(s)**: TFQ-0627  
-> **Lean 4 Correspondence**: `WitnessedDifference.Source25PairTransport` (`lean4/WitnessedDifference/Source25PairTransport.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Source25PairTransport` (`fm/lean/WitnessedDifference/Source25PairTransport.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/source25_transport.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Source25PairTransport`
-- **Source File**: `lean4/WitnessedDifference/Source25PairTransport.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Source25PairTransport.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Source25PairTransport.sum_congr`

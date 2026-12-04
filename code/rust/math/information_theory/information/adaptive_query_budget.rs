@@ -1,7 +1,7 @@
 //! DER-152. Adaptive query budget: exact plan depth, and depth 2 against a fixed panel of 3.
 //!
 //! Lean module mirrored: `WitnessedDifference.AdaptiveQueryBudget`
-//! (`lean4/WitnessedDifference/AdaptiveQueryBudget.lean`): `Plan`, `depth`, `branch`,
+//! (`fm/lean/Math/WitnessedDifference/AdaptiveQueryBudget.lean`): `Plan`, `depth`, `branch`,
 //! `valid`, `possible`, `possible_iff_bounded_plan`, `rejected_budget_excludes_plan`,
 //! `leafBelief`, `leaf_sound`, `leaf_identifies`, `fixtureObserve`,
 //! `fixture_two_queries_suffice`, `fixture_one_query_insufficient`, `adaptive_minimum_two`,

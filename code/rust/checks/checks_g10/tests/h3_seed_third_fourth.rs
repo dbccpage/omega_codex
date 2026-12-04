@@ -1,7 +1,7 @@
 //! Third and fourth seeds: the up-to-writing clause, and the two-term closed form.
 //!
 //! Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
-//! Performed witnessing for `lean4/WitnessedDifference/H3SeedThirdFourth.lean`.
+//! Performed witnessing for `fm/lean/WitnessedDifference/H3SeedThirdFourth.lean`.
 //! `N = 3` breadth-first search is the up-to-writing clause on indicator states.
 //! Rounds `0..=100` are the counted two-term census. No round-100 state enumeration.
 

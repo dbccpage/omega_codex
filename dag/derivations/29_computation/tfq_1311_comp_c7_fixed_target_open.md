@@ -31,8 +31,8 @@ ComputationC7FixedTargetOpen records two erasures, of [1, 0] and of [2, 0], to t
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ComputationC7FixedTargetOpen.lean::eraseOneToFixed`
-- `lean4/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed`
+- `fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseOneToFixed`
+- `fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed`
 
 ### Rust Certifiers
 - *none*

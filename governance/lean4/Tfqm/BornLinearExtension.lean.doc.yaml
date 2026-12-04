@@ -1,5 +1,5 @@
 schema_id: finite-qm.code-companion.v1
-subject: lean4/BornLinearExtension.lean
+subject: fm/lean/BornLinearExtension.lean
 source_sha256: 3ad866318f95fd58021e70a95dd2d0197e565e8375645d236a45eca99424b332
 authority_effect: None
 purpose: Unique positive unital Q-linear extension of an effect valuation on an ordered rational module

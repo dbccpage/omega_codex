@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `6a969a37-34b0-5ebb-afd4-2c1b3e6ae684`  
 > **Parent Derivation(s)**: TFQ-0540  
-> **Lean 4 Correspondence**: `WitnessedDifference.BehavioralQuotient` (`lean4/WitnessedDifference/BehavioralQuotient.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.BehavioralQuotient` (`fm/lean/BehavioralQuotient.lean`)  
 > **Rust mirror**: [behavioral.rs](../../../code/rust/src/presentation/observers/behavioral.rs)
 
 ---
@@ -56,7 +56,7 @@ The record covers the greatest relation. [DER-39](der_39_wdp_behavioral_quotient
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.BehavioralQuotient`
-- **Source File**: `lean4/WitnessedDifference/BehavioralQuotient.lean`
+- **Source File**: `fm/lean/BehavioralQuotient.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.BehavioralQuotient.greatest_invariant_relation`

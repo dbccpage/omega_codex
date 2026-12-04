@@ -1,18 +1,18 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+  "source": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
   "source_sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9",
   "direct_imports": {
-    "lean4/PricedObservation.lean": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
-    "lean4/WitnessedDifference/HiddenChordSquare.lean": "2d7433225da001472b9eea23351e9f9d80f39db3f99555e8e532c69d289b3842"
+    "fm/lean/Math/InformationTheory/PricedObservation.lean": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
+    "fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean": "2d7433225da001472b9eea23351e9f9d80f39db3f99555e8e532c69d289b3842"
   },
   "import_closure": {
-    "lean4/PricedObservation.lean": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
-    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
-    "lean4/WitnessedDifference/EditableChordSquare.lean": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
-    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
-    "lean4/WitnessedDifference/HiddenChordSquare.lean": "2d7433225da001472b9eea23351e9f9d80f39db3f99555e8e532c69d289b3842",
-    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+    "fm/lean/Math/InformationTheory/PricedObservation.lean": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
+    "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+    "fm/lean/Math/WitnessedDifference/EditableChordSquare.lean": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
+    "fm/lean/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean": "2d7433225da001472b9eea23351e9f9d80f39db3f99555e8e532c69d289b3842",
+    "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

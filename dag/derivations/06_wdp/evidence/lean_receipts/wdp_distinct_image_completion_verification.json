@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/DistinctImageCompletion.lean",
+  "source": "fm/lean/ProofChecks/WitnessedDifference/DistinctImageCompletion.lean",
   "source_sha256": "9df1252bb86e5987dff0866d4d943b01a36848fdb4e371616accc7520815a58a",
   "direct_imports": {},
   "import_closure": {},

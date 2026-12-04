@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeOne/IntegerReadouts.lean",
+  "source": "fm/lean/Math/Reasoning/GradeOne/IntegerReadouts.lean",
   "source_sha256": "28d483d1b9a9b7e386dfcc510d7ae195b831b2c57548a5b0f7b58559a6f5a9a2",
   "direct_imports": {
-    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+    "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
   },
   "import_closure": {
-    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+    "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

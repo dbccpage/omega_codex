@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Third and fourth seeds: the up-to-writing clause, and the two-term closed form. Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Performed witnessing for `lean4/WitnessedDifference/H3SeedThirdFourth.lean`. `N = 3`",
+    "purpose": "Third and fourth seeds: the up-to-writing clause, and the two-term closed form. Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Performed witnessing for `fm/lean/WitnessedDifference/H3SeedThirdFourth.lean`. `N = 3`",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -89,9 +89,57 @@
         ]
       },
       "sha256": "dd118a5d3634c18f632a0f8c6fc3fe076f579164ebe2ef4cdc0731aed0db54a1"
+    },
+    {
+      "bytes": 1494,
+      "original_paths": [
+        "code/rust/src/checks/checks_g10/tests/h3_seed_third_fourth.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g10/tests/h3_seed_third_fourth.rs\",\n    \"sha256\": \"7c29d899656a5235a5052d8f5a27e2deb2dbb5db607d51c61ab446b8ee021a97\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g10/tests/h3_seed_third_fourth.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Third and fourth seeds: the up-to-writing clause, and the two-term closed form. Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Performed witnessing for `fm/lean/WitnessedDifference/H3SeedThirdFourth.lean`. `N = 3`\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"edge_bit\",\n    \"pack\",\n    \"size_of\",\n    \"has_edge\",\n    \"legal\",\n    \"closed\",\n    \"contains\",\n    \"perms\",\n    \"rename_given\",\n    \"steps\",\n    \"bfs_check\",\n    \"binom\",\n    \"canon\",\n    \"add_bra\",\n    \"raise_arb\",\n    \"raise_bra\",\n    \"h3_seed_third_up_to_writing\",\n    \"h3_seed_fourth_closed_form_and_bra_once\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g10/tests/h3_seed_third_fourth.rs",
+          "sha256": "7c29d899656a5235a5052d8f5a27e2deb2dbb5db607d51c61ab446b8ee021a97"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g10/tests/h3_seed_third_fourth.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Third and fourth seeds: the up-to-writing clause, and the two-term closed form. Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Performed witnessing for `fm/lean/WitnessedDifference/H3SeedThirdFourth.lean`. `N = 3`",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "edge_bit",
+          "pack",
+          "size_of",
+          "has_edge",
+          "legal",
+          "closed",
+          "contains",
+          "perms",
+          "rename_given",
+          "steps",
+          "bfs_check",
+          "binom",
+          "canon",
+          "add_bra",
+          "raise_arb",
+          "raise_bra",
+          "h3_seed_third_up_to_writing",
+          "h3_seed_fourth_closed_form_and_bra_once"
+        ]
+      },
+      "sha256": "a7020306f0750c44c28619d723df716326876ee474b6aa4eda44b26c225d4cb7"
     }
   ],
-  "current_contract": "dd118a5d3634c18f632a0f8c6fc3fe076f579164ebe2ef4cdc0731aed0db54a1",
+  "current_contract": "a7020306f0750c44c28619d723df716326876ee474b6aa4eda44b26c225d4cb7",
   "current_scoring": "9bdc2cd9dfd7551ab0e12854194fff7b0b4211462f05fd006c669046537d7a07",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

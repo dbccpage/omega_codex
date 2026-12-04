@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `4fafa60a-1c5d-5783-9709-937787751399`  
 > **Parent Derivation(s)**: TFQ-0656  
-> **Lean 4 Correspondence**: `WitnessedDifference.GenerativeHistoryCompression` (`lean4/WitnessedDifference/GenerativeHistoryCompression.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.GenerativeHistoryCompression` (`fm/lean/GenerativeHistoryCompression.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/generative_history.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GenerativeHistoryCompression`
-- **Source File**: `lean4/WitnessedDifference/GenerativeHistoryCompression.lean`
+- **Source File**: `fm/lean/GenerativeHistoryCompression.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.GenerativeHistoryCompression.Path.nil_comp`

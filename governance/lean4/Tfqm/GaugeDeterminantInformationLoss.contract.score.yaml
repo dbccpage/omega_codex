@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeDeterminantInformationLoss.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeDeterminantInformationLoss.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean",
       "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
       "language": "Lean 4"
     },
@@ -21,7 +21,7 @@
       "shared_identity_has_no_nonzero_commutator"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeDeterminantInformationLoss.lean at sha256 48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean at sha256 48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -30,7 +30,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeDeterminantInformationLoss.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean",
         "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526"
       }
     ]
@@ -202,10 +202,51 @@
       "original_paths": [
         "lean4/Tfqm/GaugeDeterminantInformationLoss.lean"
       ]
+    },
+    {
+      "bytes": 1345,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean\",\n    \"sha256\": \"48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeDeterminantInformationLoss\",\n  \"symbols\": [\n    \"MatrixTwo\",\n    \"SpecialUnitaryTwo\",\n    \"minusIdentity\",\n    \"minus_identity_distinct\",\n    \"determinant_constant\",\n    \"determinant_not_injective\",\n    \"shared_identity_has_no_nonzero_commutator\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean at sha256 48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean\",\n      \"sha256\": \"48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean",
+          "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeDeterminantInformationLoss",
+        "symbols": [
+          "MatrixTwo",
+          "SpecialUnitaryTwo",
+          "minusIdentity",
+          "minus_identity_distinct",
+          "determinant_constant",
+          "determinant_not_injective",
+          "shared_identity_has_no_nonzero_commutator"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean at sha256 48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean",
+            "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526"
+          }
+        ]
+      },
+      "sha256": "a1def754aa0f442df8a4e02ed9d5da947e51cfe21ff690e3bb876dca575dc0cb"
     }
   ],
-  "current_contract": "b90de4c5c5bc9ea7f50d5563ed90cb5de4a014cbf341c455cc5ceed9cecadf9b",
-  "current_scoring": "18e2db07bcde6468369d017267e7dbd6cfbc7dbcab8f105c1bd5eb8c6d388848",
+  "current_contract": "a1def754aa0f442df8a4e02ed9d5da947e51cfe21ff690e3bb876dca575dc0cb",
+  "current_scoring": "9c788b8b7629eb979c2d122a45e9cb21123285011b3d2946d02767ade15b4e8b",
   "history_order": "Append order; first review record.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -427,6 +468,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeDeterminantInformationLoss.lean"
       ]
+    },
+    {
+      "bytes": 1203,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean\",\n    \"sha256\": \"48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 55,\n    \"size_bytes\": 2158,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean\",\n      \"sha256\": \"48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean",
+          "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 55,
+          "size_bytes": 2158,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeDeterminantInformationLoss.lean",
+            "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526"
+          }
+        ]
+      },
+      "sha256": "9c788b8b7629eb979c2d122a45e9cb21123285011b3d2946d02767ade15b4e8b"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/DisjointMatrix.lean",
+  "source": "fm/lean/Math/WitnessedDifference/DisjointMatrix.lean",
   "source_sha256": "2e2cea5fe95f2f53af559fc08e32bd58e4014882b751f9758c61bfc8ed593dce",
   "direct_imports": {},
   "import_closure": {},

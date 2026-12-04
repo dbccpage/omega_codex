@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `d59a360a-630d-51f0-984b-8cd671f1f702`  
 > **Parent Derivation(s)**: TFQ-0514  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`lean4/WitnessedDifference/WdpBatch7.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`fm/lean/WitnessedDifference/WdpBatch7.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/cochains.py` (`complete_graph_cycle_rank`)  
 
 ---
@@ -60,8 +60,8 @@ Establish cycle rank identity $\dim(Z_1(K_n)) = \binom{n-1}{2}$ and verify $K_4$
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch7`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch7.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch7Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch7.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`

@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Statement mutations on `lean4/BlackHoles/HappyThreeReadings.lean` (`DER-15040..15042`) that must fail to compile under `OMEGA_TEST_LEAN_MUTATIONS=1`: - `M01`: dropping `Y^T = -Y` phase sign on Bell contraction (`Y_0 X_1 ⊗ Y_2 X_3`) - `M02`:",
+    "purpose": "Statement mutations on `fm/lean/BlackHoles/HappyThreeReadings.lean` (`DER-15040..15042`) that must fail to compile under `OMEGA_TEST_LEAN_MUTATIONS=1`: - `M01`: dropping `Y^T = -Y` phase sign on Bell contraction (`Y_0 X_1 ⊗ Y_2 X_3`) - `M02`:",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -61,9 +61,43 @@
         ]
       },
       "sha256": "4ddb5d555ce6e6266898be268cf6dd06ed3306ff209837bc2dd974f8b825ef0a"
+    },
+    {
+      "bytes": 1320,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_happy_three_readings_mutations.rs\",\n    \"sha256\": \"873a577070c2838b6a1dfed92a9b647562285efb20a6d94c050de925c0966af6\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_happy_three_readings_mutations.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Statement mutations on `fm/lean/BlackHoles/HappyThreeReadings.lean` (`DER-15040..15042`) that must fail to compile under `OMEGA_TEST_LEAN_MUTATIONS=1`: - `M01`: dropping `Y^T = -Y` phase sign on Bell contraction (`Y_0 X_1 ⊗ Y_2 X_3`) - `M02`:\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"harness\",\n    \"mutation_anchors_occur_exactly_once\",\n    \"originals_compile\",\n    \"mutations_fail_to_compile\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
+          "sha256": "873a577070c2838b6a1dfed92a9b647562285efb20a6d94c050de925c0966af6"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Statement mutations on `fm/lean/BlackHoles/HappyThreeReadings.lean` (`DER-15040..15042`) that must fail to compile under `OMEGA_TEST_LEAN_MUTATIONS=1`: - `M01`: dropping `Y^T = -Y` phase sign on Bell contraction (`Y_0 X_1 ⊗ Y_2 X_3`) - `M02`:",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "harness",
+          "mutation_anchors_occur_exactly_once",
+          "originals_compile",
+          "mutations_fail_to_compile"
+        ]
+      },
+      "sha256": "4609604d8b28be93cc91d426bc893dec37c720b9b976b5e0b439dc57096ec332"
     }
   ],
-  "current_contract": "4ddb5d555ce6e6266898be268cf6dd06ed3306ff209837bc2dd974f8b825ef0a",
+  "current_contract": "4609604d8b28be93cc91d426bc893dec37c720b9b976b5e0b439dc57096ec332",
   "current_scoring": "cf49a21b44b12948595e041eb3bb30b31d9e44027ba495cd391bccf1e9c19fc4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

@@ -1,4 +1,4 @@
-//! DER-89 — `lean4/WitnessedDifference/LocalToGlobalConfluence.lean`.
+//! DER-89 — `fm/lean/LocalToGlobalConfluence.lean`.
 //! Mirrors `ReflTransStep`, `Joinable`, `IsLocallyConfluent`, `IsConfluent`,
 //! `IsNormalForm`, `IsTerminating`, `Eqv`, `ExternalCanonicalMinimizer`,
 //! `kleeneEdge`, and the theorems `local_to_global_confluence`,

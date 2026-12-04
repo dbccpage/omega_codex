@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+  "artifact": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
       "language": "Lean 4"
     },
@@ -73,7 +73,7 @@
       "nullary_graft_remaining_occurrence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean at sha256 195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70.",
+      "Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/ExplicitInputAction.lean at sha256 195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -82,13 +82,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+        "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
         "sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70"
       }
     ]
   },
-  "current_contract": "981a3d380fe9a6666de6882cb3125d2d833dbea5acda468acf355a4fa66d058c",
-  "current_scoring": "844ab653d99b0c18718a2b970680916bb5b0022cb33d913eeb70b90df552895d",
+  "current_contract": "2998613491c1ab975f1981c6baabef557fd67b6dd2fbcddd018f92c877c11f8e",
+  "current_scoring": "dbd447175b59b30803d02d04762d373685431fcf4480031904db58441c0bb0f5",
   "contract_history": [
     {
       "sha256": "1809e08f6f66b92fab10791ea9084a12f58e59ad59c9128a48c4da9875091529",
@@ -275,6 +275,99 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean"
       ]
+    },
+    {
+      "bytes": 2428,
+      "original_paths": [
+        "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CategoryTheory/ExplicitInputAction.lean\",\n    \"sha256\": \"195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ExplicitInputAction\",\n  \"symbols\": [\n    \"IndexEquiv\",\n    \"ext\",\n    \"refl\",\n    \"comp\",\n    \"symm\",\n    \"comp_assoc\",\n    \"comp_refl\",\n    \"refl_comp\",\n    \"comp_symm\",\n    \"symm_comp\",\n    \"injective\",\n    \"Permutation\",\n    \"Replacement\",\n    \"replacementSize\",\n    \"flatten\",\n    \"unflatten\",\n    \"unflatten_flatten\",\n    \"flatten_unflatten\",\n    \"replacementOrder\",\n    \"replacementMap\",\n    \"replacementInverse\",\n    \"replacementTransport\",\n    \"replacementMap_comp\",\n    \"splice\",\n    \"splice_flatten\",\n    \"splice_refl\",\n    \"splice_comp\",\n    \"splice_outer_action\",\n    \"splice_inner_action\",\n    \"ExplicitTree\",\n    \"act\",\n    \"act_tree\",\n    \"act_identity\",\n    \"act_composition\",\n    \"act_inverse\",\n    \"externalColour\",\n    \"action_boundary\",\n    \"selected\",\n    \"selected_correct\",\n    \"action_selection\",\n    \"graft_length\",\n    \"graft\",\n    \"graft_outer_action\",\n    \"graft_inner_action\",\n    \"graft_wellTyped\",\n    \"prefix_lookup\",\n    \"inserted_lookup\",\n    \"suffix_lookup\",\n    \"outside_lookup\",\n    \"selected_colour\",\n    \"graft_boundary\",\n    \"graft_output\",\n    \"action_wellTyped\",\n    \"swapTwo\",\n    \"repeated\",\n    \"closed\",\n    \"repeated_colour_slots_remain_distinct\",\n    \"swapped_nullary_graft\",\n    \"nullary_graft_remaining_occurrence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/ExplicitInputAction.lean at sha256 195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CategoryTheory/ExplicitInputAction.lean\",\n      \"sha256\": \"195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
+          "sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ExplicitInputAction",
+        "symbols": [
+          "IndexEquiv",
+          "ext",
+          "refl",
+          "comp",
+          "symm",
+          "comp_assoc",
+          "comp_refl",
+          "refl_comp",
+          "comp_symm",
+          "symm_comp",
+          "injective",
+          "Permutation",
+          "Replacement",
+          "replacementSize",
+          "flatten",
+          "unflatten",
+          "unflatten_flatten",
+          "flatten_unflatten",
+          "replacementOrder",
+          "replacementMap",
+          "replacementInverse",
+          "replacementTransport",
+          "replacementMap_comp",
+          "splice",
+          "splice_flatten",
+          "splice_refl",
+          "splice_comp",
+          "splice_outer_action",
+          "splice_inner_action",
+          "ExplicitTree",
+          "act",
+          "act_tree",
+          "act_identity",
+          "act_composition",
+          "act_inverse",
+          "externalColour",
+          "action_boundary",
+          "selected",
+          "selected_correct",
+          "action_selection",
+          "graft_length",
+          "graft",
+          "graft_outer_action",
+          "graft_inner_action",
+          "graft_wellTyped",
+          "prefix_lookup",
+          "inserted_lookup",
+          "suffix_lookup",
+          "outside_lookup",
+          "selected_colour",
+          "graft_boundary",
+          "graft_output",
+          "action_wellTyped",
+          "swapTwo",
+          "repeated",
+          "closed",
+          "repeated_colour_slots_remain_distinct",
+          "swapped_nullary_graft",
+          "nullary_graft_remaining_occurrence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/ExplicitInputAction.lean at sha256 195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
+            "sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70"
+          }
+        ]
+      },
+      "sha256": "2998613491c1ab975f1981c6baabef557fd67b6dd2fbcddd018f92c877c11f8e"
     }
   ],
   "scoring_history": [
@@ -379,6 +472,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean"
       ]
+    },
+    {
+      "bytes": 1189,
+      "original_paths": [
+        "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CategoryTheory/ExplicitInputAction.lean\",\n    \"sha256\": \"195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 556,\n    \"size_bytes\": 24791,\n    \"theorem_count\": 37,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 59\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CategoryTheory/ExplicitInputAction.lean\",\n      \"sha256\": \"195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
+          "sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 556,
+          "size_bytes": 24791,
+          "theorem_count": 37,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 59
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
+            "sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70"
+          }
+        ]
+      },
+      "sha256": "dbd447175b59b30803d02d04762d373685431fcf4480031904db58441c0bb0f5"
     }
   ]
 }

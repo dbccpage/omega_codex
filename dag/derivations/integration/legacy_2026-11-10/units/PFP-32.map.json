@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteHermitianization.lean:Q (RawRat quotient; add_comm, mul_inv_cancel, inv_zero, mul_pos, le_iff_sub_nonneg)"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean:Q (RawRat quotient; add_comm, mul_inv_cancel, inv_zero, mul_pos, le_iff_sub_nonneg)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's FiniteHermitianization Q is the same cross-multiplication quotient with ring, field and order laws; an archive copy also sits in research/recovered_sources/.../anomalon/lean4/ExactRat."
@@ -70,7 +70,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:leading_minor_trap (Int literals only; no det definition in Omega)"
+    "ref": "fm/lean/ComponentQuantum.lean:leading_minor_trap (Int literals only; no det definition in Omega)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has no determinant over Q. A decidable det plus the 2x2 lemma is cheap, but it should be labelled a decision procedure, not a positive-definiteness theorem."

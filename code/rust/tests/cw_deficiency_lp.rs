@@ -329,7 +329,7 @@ fn composition_slacks_and_support() {
 #[test]
 fn deficiency_lp_axioms_and_node_ids() {
     let root = repo_root();
-    let lean_rel = Path::new("lean4/CognitiveWarfare/DeficiencyLp.lean");
+    let lean_rel = Path::new("fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean");
     let source = fs::read_to_string(root.join(lean_rel)).expect("lean source");
     for bad in ["sorry", "Classical.choice", "omega", "native_decide", "sorryAx"] {
         assert!(!word_has(bad, &source), "forbidden token {bad}");

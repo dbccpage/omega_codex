@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/DiscreteHodgeSplit.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/DiscreteHodgeSplit.lean",
+      "path": "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean",
       "sha256": "6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DiscreteHodgeSplit.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/DiscreteHodgeSplit.lean",
+        "path": "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean",
         "sha256": "6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/DiscreteHodgeSplit.lean (858 lines, 42310 bytes): 70 theorems/lemmas, 36 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean (858 lines, 42310 bytes): 70 theorems/lemmas, 36 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "6080ac92f91ae2f9684a2b015f9cf6d7de6a5f9df8293ff156bc79b0a0cf83a9"
+    },
+    {
+      "bytes": 2445,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean\",\n    \"sha256\": \"6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DiscreteHodgeSplit.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean\",\n      \"sha256\": \"6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean (858 lines, 42310 bytes): 70 theorems/lemmas, 36 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sumTo\",\n    \"inner\",\n    \"applyD0\",\n    \"applyD0T\",\n    \"applyD1\",\n    \"applyD1T\",\n    \"RimsClose\",\n    \"Balanced\",\n    \"Rebuilds\",\n    \"sumTo_congr\",\n    \"sumTo_zero\",\n    \"sumTo_add\",\n    \"sumTo_sub\",\n    \"sumTo_mul_left\",\n    \"sumTo_mul_right\",\n    \"sumTo_swap\",\n    \"sumTo_sq_nonneg\",\n    \"sumTo_sq_eq_zero\",\n    \"inner_comm\",\n    \"inner_congr_right\",\n    \"inner_add_right\",\n    \"inner_zero_right\",\n    \"sumTo_mul_sub\",\n    \"d0_adjoint\",\n    \"d1_adjoint\",\n    \"d1_d0_apply\",\n    \"delta_delta_apply\",\n    \"nilpotent_d\",\n    \"nilpotent_delta\",\n    \"exact_perp_harmonic\",\n    \"harmonic_perp_coexact\",\n    \"exact_perp_coexact\",\n    \"three_way_orthogonal\",\n    \"split_energy\",\n    \"applyD0_sub\",\n    \"applyD1T_sub\",\n    \"balanced_sub\",\n    \"split_unique\",\n    \"laplacian\",\n    \"vec\",\n    \"tbl\",\n    \"triangleD0\",\n    \"triangleD1\",\n    \"triangle_rims_close\",\n    \"triangle_d_squared_zero\",\n    \"triangle_delta_squared_zero\",\n    \"triangle_laplacian\",\n    \"triangle_reconstruction\",\n    \"triangle_orthogonal\",\n    \"triangle_harmonic_vanishes\",\n    \"zero_balanced\",\n    \"triangle_components_unique\",\n    \"triangle_potential_zero_mean\",\n    \"triCycle\",\n    \"hollow_cycle_harmonic\",\n    \"triangle_cycle_not_closed\",\n    \"triangle_gradient_not_coclosed\",\n    \"twoTriD0\",\n    \"twoTriD1\",\n    \"twoTriLoad\",\n    \"twoTriP\",\n    \"twoTriQ\",\n    \"twoTriH\",\n    \"twoTri_rims_close\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean",
+          "sha256": "6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DiscreteHodgeSplit.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean",
+            "sha256": "6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean (858 lines, 42310 bytes): 70 theorems/lemmas, 36 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sumTo",
+          "inner",
+          "applyD0",
+          "applyD0T",
+          "applyD1",
+          "applyD1T",
+          "RimsClose",
+          "Balanced",
+          "Rebuilds",
+          "sumTo_congr",
+          "sumTo_zero",
+          "sumTo_add",
+          "sumTo_sub",
+          "sumTo_mul_left",
+          "sumTo_mul_right",
+          "sumTo_swap",
+          "sumTo_sq_nonneg",
+          "sumTo_sq_eq_zero",
+          "inner_comm",
+          "inner_congr_right",
+          "inner_add_right",
+          "inner_zero_right",
+          "sumTo_mul_sub",
+          "d0_adjoint",
+          "d1_adjoint",
+          "d1_d0_apply",
+          "delta_delta_apply",
+          "nilpotent_d",
+          "nilpotent_delta",
+          "exact_perp_harmonic",
+          "harmonic_perp_coexact",
+          "exact_perp_coexact",
+          "three_way_orthogonal",
+          "split_energy",
+          "applyD0_sub",
+          "applyD1T_sub",
+          "balanced_sub",
+          "split_unique",
+          "laplacian",
+          "vec",
+          "tbl",
+          "triangleD0",
+          "triangleD1",
+          "triangle_rims_close",
+          "triangle_d_squared_zero",
+          "triangle_delta_squared_zero",
+          "triangle_laplacian",
+          "triangle_reconstruction",
+          "triangle_orthogonal",
+          "triangle_harmonic_vanishes",
+          "zero_balanced",
+          "triangle_components_unique",
+          "triangle_potential_zero_mean",
+          "triCycle",
+          "hollow_cycle_harmonic",
+          "triangle_cycle_not_closed",
+          "triangle_gradient_not_coclosed",
+          "twoTriD0",
+          "twoTriD1",
+          "twoTriLoad",
+          "twoTriP",
+          "twoTriQ",
+          "twoTriH",
+          "twoTri_rims_close"
+        ]
+      },
+      "sha256": "759b58b2a8633d94c947addf33de37f1c0c25e2e9b803892e1258a8e99eac2b6"
     }
   ],
-  "current_contract": "6080ac92f91ae2f9684a2b015f9cf6d7de6a5f9df8293ff156bc79b0a0cf83a9",
-  "current_scoring": "fcb7eefff6bd803fb9ac9a88e608899453aef11fa420a9edb71a516475063d61",
+  "current_contract": "759b58b2a8633d94c947addf33de37f1c0c25e2e9b803892e1258a8e99eac2b6",
+  "current_scoring": "f4d72bbcb3ffd390159676f56b1dcfb13d8d4b6eebd8e31528279bdc30b7733f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "fcb7eefff6bd803fb9ac9a88e608899453aef11fa420a9edb71a516475063d61"
+    },
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean\",\n    \"sha256\": \"6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean\",\n      \"sha256\": \"6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 36,\n    \"line_count\": 858,\n    \"size_bytes\": 42310,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 70\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean",
+          "sha256": "6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean",
+            "sha256": "6d1b6ae3828858c1987af6919befd31956a7193135da3343f8002aef4464ac4f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 36,
+          "line_count": 858,
+          "size_bytes": 42310,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 70
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f4d72bbcb3ffd390159676f56b1dcfb13d8d4b6eebd8e31528279bdc30b7733f"
     }
   ]
 }

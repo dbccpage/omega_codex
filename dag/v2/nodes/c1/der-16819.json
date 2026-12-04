@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOneRetained.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOneRetained.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOneRetained",
       "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",

@@ -1,4 +1,4 @@
-//! Statement mutations for `lean4/WitnessedDifference/EngineObstructionGate.lean`
+//! Statement mutations for `fm/lean/WitnessedDifference/EngineObstructionGate.lean`
 //! (`DER-15050`, Wave 2 Test 4) that must fail to compile.
 //!
 //! Every mutation turns a theorem into a genuinely false mathematical statement:
@@ -14,7 +14,7 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const ENGINE_GATE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/EngineObstructionGate.lean",
+    "fm/lean/WitnessedDifference/EngineObstructionGate.lean",
     "EngineObstructionGateMutant.lean",
 );
 

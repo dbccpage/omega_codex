@@ -49,8 +49,8 @@ def regular(path: Path) -> bytes:
 
 def sources():
     names = sorted(f"code/certified_progress/{p.name}" for p in Path(__file__).parent.glob("*.py"))
-    names += ["lean4/WitnessedDifference/CertifiedProgress.lean",
-              "lean4/WitnessedDifference/BeliefGameQuotient.lean"]
+    names += ["fm/lean/Math/WitnessedDifference/CertifiedProgress.lean",
+              "fm/lean/Math/WitnessedDifference/BeliefGameQuotient.lean"]
     return {name: hashlib.sha256(regular(ROOT / name)).hexdigest() for name in names}
 
 

@@ -49,9 +49,9 @@ Effect-additive (Busch-type) route kernel-checked over Q in dag/derivations/evid
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BornEffectValuation.lean`
+### Lean: `fm/lean/BornEffectValuation.lean`
 
-- file: [lean4/BornEffectValuation.lean](../../../../../../lean4/BornEffectValuation.lean)
+- file: [fm/lean/BornEffectValuation.lean](../../../../../../lean4/BornEffectValuation.lean)
 - sha256 (`bytes`): `c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a`
 - cited in: node.lean
 - replay: `verified`
@@ -64,9 +64,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussRat.lean`
+### Lean: `fm/lean/BornGaussRat.lean`
 
-- file: [lean4/BornGaussRat.lean](../../../../../../lean4/BornGaussRat.lean)
+- file: [fm/lean/BornGaussRat.lean](../../../../../../lean4/BornGaussRat.lean)
 - sha256 (`bytes`): `5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b`
 - cited in: node.lean
 - replay: `verified`
@@ -79,9 +79,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianFiniteModel.lean`
+### Lean: `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
 
-- file: [lean4/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
+- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
 - sha256 (`bytes`): `da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055`
 - cited in: node.lean, node.source
 - replay: `none`
@@ -99,9 +99,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianFrameRays.lean`
+### Lean: `fm/lean/BornGaussianFrameRays.lean`
 
-- file: [lean4/BornGaussianFrameRays.lean](../../../../../../lean4/BornGaussianFrameRays.lean)
+- file: [fm/lean/BornGaussianFrameRays.lean](../../../../../../lean4/BornGaussianFrameRays.lean)
 - sha256 (`bytes`): `978b7e33c3accef4513c5d5151ee92bcd2612caf16b5bc084e095b764fadc7e6`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/born_gaussian_frames_lean_replay.json (BornGaussianFrameRays)
 - replay: `verified`
@@ -148,9 +148,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianRationalFrameObstruction.lean`
+### Lean: `fm/lean/BornGaussianRationalFrameObstruction.lean`
 
-- file: [lean4/BornGaussianRationalFrameObstruction.lean](../../../../../../lean4/BornGaussianRationalFrameObstruction.lean)
+- file: [fm/lean/BornGaussianRationalFrameObstruction.lean](../../../../../../lean4/BornGaussianRationalFrameObstruction.lean)
 - sha256 (`bytes`): `5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/born_gaussian_frames_lean_replay.json (BornGaussianRationalFrameObstruction)
 - replay: `verified`
@@ -171,9 +171,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianRationalNoColouring.lean`
+### Lean: `fm/lean/BornGaussianRationalNoColouring.lean`
 
-- file: [lean4/BornGaussianRationalNoColouring.lean](../../../../../../lean4/BornGaussianRationalNoColouring.lean)
+- file: [fm/lean/BornGaussianRationalNoColouring.lean](../../../../../../lean4/BornGaussianRationalNoColouring.lean)
 - sha256 (`bytes`): `fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778`
 - cited in: node.lean
 - replay: `verified`
@@ -186,9 +186,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianTomographyReduction.lean`
+### Lean: `fm/lean/BornGaussianTomographyReduction.lean`
 
-- file: [lean4/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
+- file: [fm/lean/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
 - sha256 (`bytes`): `745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a`
 - cited in: node.lean, node.source
 - replay: `verified`
@@ -315,9 +315,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornHermitianCarrier.lean`
+### Lean: `fm/lean/BornHermitianCarrier.lean`
 
-- file: [lean4/BornHermitianCarrier.lean](../../../../../../lean4/BornHermitianCarrier.lean)
+- file: [fm/lean/BornHermitianCarrier.lean](../../../../../../lean4/BornHermitianCarrier.lean)
 - sha256 (`bytes`): `7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5`
 - cited in: node.lean
 - replay: `verified`
@@ -331,9 +331,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornHermitianPsdDecomposition.lean`
+### Lean: `fm/lean/BornHermitianPsdDecomposition.lean`
 
-- file: [lean4/BornHermitianPsdDecomposition.lean](../../../../../../lean4/BornHermitianPsdDecomposition.lean)
+- file: [fm/lean/BornHermitianPsdDecomposition.lean](../../../../../../lean4/BornHermitianPsdDecomposition.lean)
 - sha256 (`bytes`): `21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f`
 - cited in: node.lean
 - replay: `verified`
@@ -346,9 +346,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornHermitianTraceRepresentation.lean`
+### Lean: `fm/lean/BornHermitianTraceRepresentation.lean`
 
-- file: [lean4/BornHermitianTraceRepresentation.lean](../../../../../../lean4/BornHermitianTraceRepresentation.lean)
+- file: [fm/lean/BornHermitianTraceRepresentation.lean](../../../../../../lean4/BornHermitianTraceRepresentation.lean)
 - sha256 (`bytes`): `06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d`
 - cited in: node.lean
 - replay: `verified`
@@ -364,9 +364,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornLinearExtension.lean`
+### Lean: `fm/lean/BornLinearExtension.lean`
 
-- file: [lean4/BornLinearExtension.lean](../../../../../../lean4/BornLinearExtension.lean)
+- file: [fm/lean/BornLinearExtension.lean](../../../../../../lean4/BornLinearExtension.lean)
 - sha256 (`bytes`): `9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17`
 - cited in: node.lean
 - replay: `verified`
@@ -394,9 +394,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornNormalization.lean`
+### Lean: `fm/lean/Math/QuantumInfo/BornNormalization.lean`
 
-- file: [lean4/BornNormalization.lean](../../../../../../lean4/BornNormalization.lean)
+- file: [fm/lean/Math/QuantumInfo/BornNormalization.lean](../../../../../../lean4/BornNormalization.lean)
 - sha256 (`bytes`): `83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8`
 - cited in: record TFQ-0307 (shared)
 - replay: `verified`
@@ -475,9 +475,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/ContinuumDerivationSpine.lean`
+### Lean: `fm/lean/Studies/ContinuumDerivationSpine.lean`
 
-- file: [lean4/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
+- file: [fm/lean/Studies/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
 - sha256 (`bytes`): `f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068`
 - cited in: node.lean, node.source
 - replay: `none`
@@ -492,9 +492,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -508,9 +508,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteQM.lean`
+### Lean: `fm/lean/FiniteQM.lean`
 
-- file: [lean4/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
+- file: [fm/lean/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
 - sha256 (`bytes`): `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726`
 - cited in: record TFQ-0307 (shared)
 - replay: `verified`
@@ -521,9 +521,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build FiniteQM`
 - counts toward the grade: no
 
-### Lean: `lean4/GleasonContinuumDevelopment.lean`
+### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`
 
-- file: [lean4/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
+- file: [fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
 - sha256 (`bytes`): `955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225`
 - cited in: node.lean, node.source
 - replay: `none`
@@ -541,9 +541,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/GleasonContinuumShadow.lean`
+### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean`
 
-- file: [lean4/GleasonContinuumShadow.lean](../../../../../../lean4/GleasonContinuumShadow.lean)
+- file: [fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean](../../../../../../lean4/GleasonContinuumShadow.lean)
 - sha256 (`bytes`): `2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24`
 - cited in: node.lean, node.source
 - replay: `none`

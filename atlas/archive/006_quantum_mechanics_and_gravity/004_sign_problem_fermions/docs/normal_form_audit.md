@@ -200,7 +200,7 @@ disconnected graphs and empty carriers. Counterexample tests cover the former
 false exactness routes, malformed inputs and budget refusal. These finite tests
 support the implementation and are distinct from the general proofs above.
 
-`lean4/NormalFormLaws.lean` proves actual soundness, idempotence and equivalence
+`fm/lean/Math/AlgebraicTopology/NormalFormLaws.lean` proves actual soundness, idempotence and equivalence
 completeness for the integral quotient by span_Z(1,2), and for the F2 triangle
 switching normalizer; it also proves triangle-cycle invariance and the odd-cycle
 obstruction. The five triangle results use no axioms. The three integral results

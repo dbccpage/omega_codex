@@ -34,8 +34,8 @@ sm_anomaly_polynomials_general_nc states the four values and the two iff clauses
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_general_nc`
-- `lean4/RaveraDfmFiniteToContinuum.lean::sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_general_nc`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1`
 
 ### Rust Certifiers
 - *none*
@@ -44,7 +44,7 @@ sm_anomaly_polynomials_general_nc states the four values and the two iff clauses
 - `code/rust/src/ravera_dfm/lib.rs::pillar6`
 
 ### Cited by the source, not in this checkout
-- `external:lean4/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_vanish_iff_nc_eq_three (name cited by the dossier; no such declaration in the file)`
+- `external:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_vanish_iff_nc_eq_three (name cited by the dossier; no such declaration in the file)`
 
 ---
 
@@ -58,4 +58,4 @@ sm_anomaly_polynomials_general_nc states the four values and the two iff clauses
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:178-185`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:113-139`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:113-139`

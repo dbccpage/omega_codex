@@ -231,7 +231,7 @@ pub fn functional_models(n: usize) -> Vec<FModel> {
 }
 
 // ---------------------------------------------------------------- Lean witness tables
-pub const LEAN_SOURCE_REL: &str = "lean4/WitnessedDifference/SignatureCensus.lean";
+pub const LEAN_SOURCE_REL: &str = "fm/lean/WitnessedDifference/SignatureCensus.lean";
 
 pub fn lean_source_text() -> Result<String, String> {
     let path = repo_path(LEAN_SOURCE_REL);

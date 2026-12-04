@@ -39,15 +39,15 @@ Kernel-checked signed implication born_of_uniformlyRayContinuous, with uniform r
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.born_of_uniformlyRayContinuous`
-- `lean4/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.IsUniformlyRayContinuous`
-- `lean4/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.raySinSq`
-- `lean4/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.isFrameFunctionC_F`
-- `lean4/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.residual_orthoParallelogram`
+- `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.born_of_uniformlyRayContinuous`
+- `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.IsUniformlyRayContinuous`
+- `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.raySinSq`
+- `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.isFrameFunctionC_F`
+- `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.residual_orthoParallelogram`
 - `lean4/GleasonComplexSphere.lean::GleasonComplex.gleason_complex`
 - `lean4/GleasonRealSphere.lean::GleasonReal.gleason_real`
-- `lean4/BornGaussianParallelogramRigidity.lean::BornFinite.GaussianTomography.signed_rigidity_of_orthoParallelogramZero_residual`
-- `lean4/GleasonBornCompletion.lean::BornFinite.BornCompletion.isUniformlyRayContinuous_quadRay`
+- `fm/lean/BornGaussianParallelogramRigidity.lean::BornFinite.GaussianTomography.signed_rigidity_of_orthoParallelogramZero_residual`
+- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.isUniformlyRayContinuous_quadRay`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/gleason.rs::verify_cabello_hypergraph`
@@ -68,12 +68,12 @@ Kernel-checked signed implication born_of_uniformlyRayContinuous, with uniform r
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/GleasonGaussianBridge.lean`
+  - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean`
   - `lean4/GleasonComplexSphere.lean`
   - `lean4/GleasonRealSphere.lean`
-  - `lean4/BornGaussianParallelogramRigidity.lean`
+  - `fm/lean/BornGaussianParallelogramRigidity.lean`
   - `dag/derivations/evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json`
   - `dag/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md`
   - `dag/derivations/evidence/reviews/pr500/review.md`
   - `dag/derivations/evidence/reviews/pr500/manifest.json`
-  - `lean4/GleasonBornCompletion.lean`
+  - `fm/lean/GleasonBornCompletion.lean`

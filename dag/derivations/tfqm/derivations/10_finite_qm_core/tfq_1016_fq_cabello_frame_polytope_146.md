@@ -30,8 +30,8 @@ paper s11.5: exact enumeration and exact characteristic-polynomial certificates 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
 
 ### Rust Certifiers
 - `code/rust/src/finite_probability/frame_polytope.rs::is_vertex`

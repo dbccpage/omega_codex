@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
+      "file": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SelfReferenceBridges",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_self_reference_bridges_verification.json",

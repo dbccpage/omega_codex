@@ -42,9 +42,9 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - `lean4/DynamicsDichotomy.lean::pythagorean_rotation_order_infinite`
 - `lean4/DynamicsDichotomy.lean::periodic_sector_requires_declaration`
-- `lean4/FiniteQM.lean::FiniteQM.cayley_planar_step_norm_preserving`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction`
+- `fm/lean/FiniteQM.lean::FiniteQM.cayley_planar_step_norm_preserving`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `code/rust/src/qm/campaigns/dynamics_dichotomy.rs::verify_pythagorean_infinite_order`

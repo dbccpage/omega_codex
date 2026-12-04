@@ -50,7 +50,7 @@ Operational support supp determines single-step and multi-step replay; the 6-boo
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `InternalMetatheory`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `InternalMetatheory` (`lean4/InternalMetatheory.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+Establish and check the invariant declarations in `InternalMetatheory` (`fm/lean/Studies/InternalMetatheory.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `InternalMetatheory` (`8` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
@@ -64,7 +64,7 @@ Establish and check the invariant declarations in `InternalMetatheory` (`lean4/I
 
 ### 2.1 Lean 4 Module
 - **Module**: `InternalMetatheory`
-- **Source File**: `lean4/InternalMetatheory.lean`
+- **Source File**: `fm/lean/Studies/InternalMetatheory.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

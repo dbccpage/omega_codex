@@ -226,7 +226,7 @@
       "atlas_anchor": "der-370",
       "derivation": "dag/derivations/06_wdp/woland_newest_recheck/README.md",
       "lean": {
-        "source": "lean4/WitnessedDifference/WolandNewestRecheck.lean",
+        "source": "fm/lean/WitnessedDifference/WolandNewestRecheck.lean",
         "sha256": "7aab5a46d74189c20ac8debb3a01f54a650fc19ddeff201bcac7f70f92379150",
         "receipt": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json",
         "toolchain": "leanprover/lean4:v4.33.0",
@@ -264,7 +264,7 @@
       "atlas_anchor": "der-371",
       "derivation": "dag/derivations/06_wdp/woland_selected_recheck_verdict/README.md",
       "lean": {
-        "source": "lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+        "source": "fm/lean/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
         "sha256": "2d3a6ec96528b2035aefa4d5916ba6ab41d5e35e197c37e0e2682e7c2ba80b0e",
         "receipt": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json",
         "toolchain": "leanprover/lean4:v4.33.0",

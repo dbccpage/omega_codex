@@ -10,7 +10,7 @@
   "local_module_closure": [
     {
       "module": "TransitionProbability",
-      "source": "lean4/TransitionProbability.lean",
+      "source": "fm/lean/Math/QuantumInfo/TransitionProbability.lean",
       "sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
       "contract_sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
       "contract_matches_pinned_source": true,
@@ -21,7 +21,7 @@
     },
     {
       "module": "L1OrthogonalAdditivity",
-      "source": "lean4/L1OrthogonalAdditivity.lean",
+      "source": "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean",
       "sha256": "d1efcb6a16253d9069632c564b0c5afdb7490adb5f5d6262a80653394e1f7555",
       "contract_sha256": "d1efcb6a16253d9069632c564b0c5afdb7490adb5f5d6262a80653394e1f7555",
       "contract_matches_pinned_source": true,
@@ -30,7 +30,7 @@
     },
     {
       "module": "L1SectorSymmetry",
-      "source": "lean4/L1SectorSymmetry.lean",
+      "source": "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean",
       "sha256": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
       "contract_sha256": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
       "contract_matches_pinned_source": true,
@@ -50,7 +50,7 @@
     },
     {
       "module": "L1MinkowskiSquareExpansion",
-      "source": "lean4/L1MinkowskiSquareExpansion.lean",
+      "source": "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean",
       "sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
       "contract_sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
       "contract_matches_pinned_source": true,
@@ -59,7 +59,7 @@
     },
     {
       "module": "FiniteWignerSimilarity",
-      "source": "lean4/FiniteWignerSimilarity.lean",
+      "source": "fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean",
       "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
       "contract_sha256": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
       "contract_matches_pinned_source": false,
@@ -75,7 +75,7 @@
     },
     {
       "module": "FiniteWignerTheorem",
-      "source": "lean4/FiniteWignerTheorem.lean",
+      "source": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
       "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
       "contract_sha256": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
       "contract_matches_pinned_source": false,
@@ -86,7 +86,7 @@
     },
     {
       "module": "SectorFormHermitian",
-      "source": "lean4/SectorFormHermitian.lean",
+      "source": "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean",
       "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
       "contract_sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
       "contract_matches_pinned_source": true,
@@ -101,7 +101,7 @@
     },
     {
       "module": "FiniteWignerKernel",
-      "source": "lean4/FiniteWignerKernel.lean",
+      "source": "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean",
       "sha256": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814",
       "contract_sha256": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab",
       "contract_matches_pinned_source": false,
@@ -116,7 +116,7 @@
     },
     {
       "module": "BornHermitianCarrier",
-      "source": "lean4/BornHermitianCarrier.lean",
+      "source": "fm/lean/BornHermitianCarrier.lean",
       "sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
       "contract_sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
       "contract_matches_pinned_source": true,
@@ -143,7 +143,7 @@
     },
     {
       "module": "BornHermitianPsdDecomposition",
-      "source": "lean4/BornHermitianPsdDecomposition.lean",
+      "source": "fm/lean/BornHermitianPsdDecomposition.lean",
       "sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
       "contract_sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
       "contract_matches_pinned_source": true,
@@ -164,7 +164,7 @@
     },
     {
       "module": "BornEffectValuation",
-      "source": "lean4/BornEffectValuation.lean",
+      "source": "fm/lean/BornEffectValuation.lean",
       "sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
       "contract_sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
       "contract_matches_pinned_source": true,
@@ -185,7 +185,7 @@
     },
     {
       "module": "BornGaussRat",
-      "source": "lean4/BornGaussRat.lean",
+      "source": "fm/lean/BornGaussRat.lean",
       "sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
       "contract_sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
       "contract_matches_pinned_source": true,
@@ -291,7 +291,7 @@
           ]
         }
       },
-      "lean_source": "lean4/TransitionProbability.lean",
+      "lean_source": "fm/lean/Math/QuantumInfo/TransitionProbability.lean",
       "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json",
       "declarations": 80,
       "axioms_reported": [
@@ -300,7 +300,7 @@
         "propext"
       ],
       "earlier_import_hashes": {
-        "lean4/TransitionProbability.lean": {
+        "fm/lean/Math/QuantumInfo/TransitionProbability.lean": {
           "recorded_sha256": "c1049f591250df2dfcb3f87f2f7a8c4e2b3ba51949d08f86a3d53d23fcf82b42",
           "historical_matches": [
             {
@@ -311,7 +311,7 @@
           ],
           "pinned_sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36"
         },
-        "lean4/FiniteWignerSimilarity.lean": {
+        "fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean": {
           "recorded_sha256": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
           "historical_matches": [
             {
@@ -326,13 +326,13 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/FiniteWignerSimilarity.lean",
+              "path": "fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean",
               "blob": "5333e9c36cd5ef60ce513bc60e6b165b70d2cac1"
             }
           ],
           "pinned_sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e"
         },
-        "lean4/FiniteWignerTheorem.lean": {
+        "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean": {
           "recorded_sha256": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
           "historical_matches": [
             {
@@ -347,13 +347,13 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/FiniteWignerTheorem.lean",
+              "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
               "blob": "2545a252534d9e87a10de6f7b234dae30084c4f5"
             }
           ],
           "pinned_sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
         },
-        "lean4/FiniteWignerKernel.lean": {
+        "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean": {
           "recorded_sha256": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab",
           "historical_matches": [
             {
@@ -368,13 +368,13 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/FiniteWignerKernel.lean",
+              "path": "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean",
               "blob": "29906a2a48552aebe84c3517f4f534b2f1b516b3"
             }
           ],
           "pinned_sha256": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814"
         },
-        "lean4/BornHermitianCarrier.lean": {
+        "fm/lean/BornHermitianCarrier.lean": {
           "recorded_sha256": "ce59c8f922be95483f8e6c6319d92dfcca15244f23067af62a2564419e388336",
           "historical_matches": [
             {
@@ -389,13 +389,13 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/BornHermitianCarrier.lean",
+              "path": "fm/lean/BornHermitianCarrier.lean",
               "blob": "542ed1cab2b5395be4df79de1fb6af0a3f97897d"
             }
           ],
           "pinned_sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5"
         },
-        "lean4/BornEffectValuation.lean": {
+        "fm/lean/BornEffectValuation.lean": {
           "recorded_sha256": "667f6f7a73ca630a4c395a424a68398c9daebfba404d5284abe56dfdbe2955cc",
           "historical_matches": [
             {
@@ -410,13 +410,13 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/BornEffectValuation.lean",
+              "path": "fm/lean/BornEffectValuation.lean",
               "blob": "81f3ed31def2482df5d9c189a5576d4f2a038e5f"
             }
           ],
           "pinned_sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a"
         },
-        "lean4/BornGaussRat.lean": {
+        "fm/lean/BornGaussRat.lean": {
           "recorded_sha256": "b3cd5a1f31afc2f074455cc29337108b57366739b707668448f2328d16c2c056",
           "historical_matches": [
             {
@@ -431,13 +431,13 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/BornGaussRat.lean",
+              "path": "fm/lean/BornGaussRat.lean",
               "blob": "e32830538dd4e464d5ddf5ddf0792a012ccfaff5"
             }
           ],
           "pinned_sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b"
         },
-        "lean4/BornHermitianPsdDecomposition.lean": {
+        "fm/lean/BornHermitianPsdDecomposition.lean": {
           "recorded_sha256": "35fe7beaeab4e29cc2c0b710a911d403aa1a573db5634e9c92af9618ce16eb32",
           "historical_matches": [
             {
@@ -452,13 +452,13 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/BornHermitianPsdDecomposition.lean",
+              "path": "fm/lean/BornHermitianPsdDecomposition.lean",
               "blob": "80cc1dc53b8f7807f99f44b24804d1569aa937e9"
             }
           ],
           "pinned_sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f"
         },
-        "lean4/SectorFormHermitian.lean": {
+        "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean": {
           "recorded_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
           "historical_matches": [
             {
@@ -473,7 +473,7 @@
             },
             {
               "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
-              "path": "lean4/SectorFormHermitian.lean",
+              "path": "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean",
               "blob": "b048ab84f3ab78b77d0027d9c32ccb20a12ef1a9"
             }
           ],
@@ -506,7 +506,7 @@
           "scope": "One nonsymmetric integer coefficient matrix and a finite input census; universal integer statements are separately Lean checked."
         }
       },
-      "lean_source": "lean4/L1OrthogonalAdditivity.lean",
+      "lean_source": "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean",
       "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-orthogonal-additivity_lean_replay.json",
       "declarations": 6,
       "axioms_reported": [
@@ -525,7 +525,7 @@
         "contract": null,
         "output": "--- 1. Sector Additivity & Orthogonality ---\r\n  [OK] Sector additivity defect on disjoint supports equals 2*G_01 (forces G_01 = 0 for symmetric G)\r\n--- 2. Transitive Permutation Selection (SymPy 3-Sector) ---\r\n  [OK] Invariance under transitive permutation forces d0 = d1 = d2 = c, selecting G = c*I_3\r\n--- 3. Countermodel 1: Distinguished Labels on Fin 2 (diag(1, 2)) ---\r\n  [OK] diag(1, 2) is sector-additive and orbit-constant, but G_00 != G_11 breaks scalar uniqueness\r\n--- 4. Countermodel 2: Distinguished Label on Fin 3 (diag(1, 1, 2) with swap(0, 1)) ---\r\n  [OK] diag(1, 1, 2) is invariant under swap(0, 1) with constant orbit values {0, 1} -> 1 and {2} -> 2, breaking G = c*I_3\r\n--- 5. Countermodel 3: Transitive Symmetry without Sector Additivity (1 + J) ---\r\n  [OK] 1 + J satisfies transitive symmetry but fails sector additivity (cross-sector interference defect = 2)\r\n\r\nALL 5 INDEPENDENT CHECKS PASSED."
       },
-      "lean_source": "lean4/L1SectorSymmetry.lean",
+      "lean_source": "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean",
       "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json",
       "declarations": 81,
       "axioms_reported": [
@@ -549,7 +549,7 @@
         },
         "output": "bound=12 pairs=169 failures=0 witness_square=64 witness_cross=30 witness_masses=34 witness_cubic=512"
       },
-      "lean_source": "lean4/L1MinkowskiSquareExpansion.lean",
+      "lean_source": "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean",
       "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json",
       "declarations": 9,
       "axioms_reported": [

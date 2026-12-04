@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FixedTuplePsiCertificate.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FixedTuplePsiCertificate.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean",
       "sha256": "a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "open_residual_only_nonneg"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FixedTuplePsiCertificate.lean at sha256 a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean at sha256 a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,7 +31,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FixedTuplePsiCertificate.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean",
         "sha256": "a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf"
       }
     ]
@@ -158,10 +158,52 @@
       "original_paths": [
         "lean4/Tfqm/FixedTuplePsiCertificate.lean"
       ]
+    },
+    {
+      "bytes": 1329,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean\",\n    \"sha256\": \"a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FixedTuplePsiCertificate\",\n  \"symbols\": [\n    \"Cert\",\n    \"no_fourth_basis_of_cert\",\n    \"no_fourth_basis_of_cert_d6\",\n    \"psi_basis_pos_of_pointwise_pos\",\n    \"Cert.ofPointwisePos\",\n    \"Cert.ofBasisCover\",\n    \"Cert.ofNoMuVector\",\n    \"open_residual_only_nonneg\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean at sha256 a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean\",\n      \"sha256\": \"a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean",
+          "sha256": "a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FixedTuplePsiCertificate",
+        "symbols": [
+          "Cert",
+          "no_fourth_basis_of_cert",
+          "no_fourth_basis_of_cert_d6",
+          "psi_basis_pos_of_pointwise_pos",
+          "Cert.ofPointwisePos",
+          "Cert.ofBasisCover",
+          "Cert.ofNoMuVector",
+          "open_residual_only_nonneg"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean at sha256 a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean",
+            "sha256": "a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf"
+          }
+        ]
+      },
+      "sha256": "1cc6d6658cc98b0e4a1ca31099b9994e586f61886f57414dc2c15554693ea082"
     }
   ],
-  "current_contract": "0e689ffde8f4fa706329f29c7a8f5261ca9dc84dcdbfee33417e64e0d26e4ca6",
-  "current_scoring": "322041a9e7f243ea45c2f1483feac7a0ea602114a5626fb5376ca7db441951b2",
+  "current_contract": "1cc6d6658cc98b0e4a1ca31099b9994e586f61886f57414dc2c15554693ea082",
+  "current_scoring": "d25b6baec0ca5b2aba7794aa28cc8e01e2d63b3d89b10c001f8c9000069ab719",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -318,6 +360,57 @@
       "original_paths": [
         "lean4/Tfqm/FixedTuplePsiCertificate.lean"
       ]
+    },
+    {
+      "bytes": 1184,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean\",\n    \"sha256\": \"a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 141,\n    \"size_bytes\": 7547,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean\",\n      \"sha256\": \"a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean",
+          "sha256": "a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 141,
+          "size_bytes": 7547,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/FixedTuplePsiCertificate.lean",
+            "sha256": "a856295dcb150a51ed1cd56b4c36c741bea428a59ca2f29b19adb2fe9e6840cf"
+          }
+        ]
+      },
+      "sha256": "d25b6baec0ca5b2aba7794aa28cc8e01e2d63b3d89b10c001f8c9000069ab719"
     }
   ]
 }

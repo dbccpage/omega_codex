@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `feaa8f14-5f20-5365-b9cf-aa00f6efd4eb`  
 > **Parent Derivation(s)**: TFQ-0579  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`lean4/WitnessedDifference/WdpBatch4.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`fm/lean/WitnessedDifference/WdpBatch4.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_foundations.py` (`verify_2adic_hadamard_obstruction`)  
 
 ---
@@ -62,8 +62,8 @@ e b^2$ for nonzero integers and characterize the rational scalar Hadamard obstru
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch4`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch4.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch4Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch4.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch4Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch4.nat_two_mul_sq_ne_sq`

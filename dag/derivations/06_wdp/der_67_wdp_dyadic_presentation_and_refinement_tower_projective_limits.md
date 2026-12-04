@@ -61,7 +61,7 @@ Correction, 2026-11-17 (external review): an earlier version named the fibre 2k,
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.DyadicPresentation`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.DyadicPresentation` (`lean4/WitnessedDifference/DyadicPresentation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/dyadic_presentation.py`.
+Establish and check the invariant declarations in `WitnessedDifference.DyadicPresentation` (`fm/lean/WitnessedDifference/DyadicPresentation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/dyadic_presentation.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.DyadicPresentation` (`15` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/dyadic_presentation.py` within the declared finite discrete model.
@@ -75,7 +75,7 @@ Establish and check the invariant declarations in `WitnessedDifference.DyadicPre
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DyadicPresentation`
-- **Source File**: `lean4/WitnessedDifference/DyadicPresentation.lean`
+- **Source File**: `fm/lean/WitnessedDifference/DyadicPresentation.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_presentation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

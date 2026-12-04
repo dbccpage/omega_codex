@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/RootOrderAllModuli.lean",
+      "file": "fm/lean/Math/PhaseKernels/RootOrderAllModuli.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.RootOrderAllModuli",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/root_order_all_moduli/evidence/lean.json",
@@ -110,8 +110,8 @@
   ],
   "revision": 4,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/RootOrderAllModuli.lean, discharges OWE-9501 across all moduli M >= 1: at N = 2 over any domain with 1 + 1 != 0, [0, c1] keeps mass iff 4 | M and c1 in {M/4, 3M/4} with zero K^2 diagonal (n2_mass_keeping_iff_order_four, n2_self_compose_diag_zero); at odd prime p, Newton forward differences in characteristic p (reciprocal_shift_rigidity), prime-to-p elimination (prime_to_p_eliminated), coset single-spike quotienting (coset_quotient_single_spike), and odd-prime cyclic telescoping (odd_prime_cyclic_product_pins_subgroup) force p | M and restrict z^(c(x)) to the exact-order-p subgroup; at N = 4, [0, 0, 0, q] keeps mass at every even modulus M = 2 q including odd q where 4 does not divide M (n4_even_modulus_rival).",
-  "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+  "statement": "In fm/lean/Math/PhaseKernels/RootOrderAllModuli.lean, discharges OWE-9501 across all moduli M >= 1: at N = 2 over any domain with 1 + 1 != 0, [0, c1] keeps mass iff 4 | M and c1 in {M/4, 3M/4} with zero K^2 diagonal (n2_mass_keeping_iff_order_four, n2_self_compose_diag_zero); at odd prime p, Newton forward differences in characteristic p (reciprocal_shift_rigidity), prime-to-p elimination (prime_to_p_eliminated), coset single-spike quotienting (coset_quotient_single_spike), and odd-prime cyclic telescoping (odd_prime_cyclic_product_pins_subgroup) force p | M and restrict z^(c(x)) to the exact-order-p subgroup; at N = 4, [0, 0, 0, q] keeps mass at every even modulus M = 2 q including odd q where 4 does not divide M (n4_even_modulus_rival).",
+  "statement_sha256": "404f1d8284f88ada2eb5849c1096f071dc72d6cf0f89966a296749c61a2d48b1",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

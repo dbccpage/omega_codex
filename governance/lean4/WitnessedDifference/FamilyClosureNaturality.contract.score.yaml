@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+  "artifact": "fm/lean/FamilyClosureNaturality.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "path": "fm/lean/FamilyClosureNaturality.lean",
       "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FamilyClosureNaturality.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+        "path": "fm/lean/FamilyClosureNaturality.lean",
         "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/FamilyClosureNaturality.lean (473 lines, 22044 bytes): 28 theorems/lemmas, 28 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/FamilyClosureNaturality.lean (473 lines, 22044 bytes): 28 theorems/lemmas, 28 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -184,10 +184,105 @@
         ]
       },
       "sha256": "114cabcdbcbb1c8fc41793a043a704bad2f4bf0d5d0e77d658ed05bc867b9c1a"
+    },
+    {
+      "bytes": 2250,
+      "original_paths": [
+        "fm/lean/FamilyClosureNaturality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/FamilyClosureNaturality.lean\",\n    \"sha256\": \"f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FamilyClosureNaturality.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/FamilyClosureNaturality.lean\",\n      \"sha256\": \"f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/FamilyClosureNaturality.lean (473 lines, 22044 bytes): 28 theorems/lemmas, 28 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DiffObs\",\n    \"ZeroRel\",\n    \"NonZeroPair\",\n    \"Bij\",\n    \"Bij.rfl'\",\n    \"Bij.symm\",\n    \"Bij.trans\",\n    \"PresIso\",\n    \"zeroRel_transport\",\n    \"PresIso.refl\",\n    \"PresIso.symm\",\n    \"PresIso.trans\",\n    \"PresIso.mapPair\",\n    \"mapPair_refl\",\n    \"mapPair_trans\",\n    \"mapPair_symm_left\",\n    \"mapPair_symm_right\",\n    \"Family\",\n    \"Sec\",\n    \"IsNatural\",\n    \"HFamily\",\n    \"HSec\",\n    \"HIsNatural\",\n    \"Path\",\n    \"Path.comp\",\n    \"Path.one\",\n    \"Path.oneInv\",\n    \"Path.inv\",\n    \"pathIso\",\n    \"closure\",\n    \"sec_closure_eq\",\n    \"declared\",\n    \"closureInv\",\n    \"closureComp\",\n    \"mapPair_nil\",\n    \"mapPair_comp\",\n    \"mapPair_one\",\n    \"mapPair_oneInv\",\n    \"mapPair_inv\",\n    \"mapPair_closureInv\",\n    \"mapPair_closureComp\",\n    \"comp_assoc\",\n    \"nil_comp\",\n    \"comp_nil\",\n    \"natural_symm\",\n    \"natural_on_path\",\n    \"natural_iff_natural_closure\",\n    \"has_natural_section_iff\",\n    \"natural_closure_closure\",\n    \"boolEqObs\",\n    \"negIso\",\n    \"negFam\",\n    \"idFam\",\n    \"boolPair\",\n    \"negIso_moves\",\n    \"negFam_no_natural\",\n    \"negFam_closure_no_natural\",\n    \"negFam_const_not_natural_backwards\",\n    \"idFam_has_natural\",\n    \"idFam_closure_has_natural\",\n    \"negWord\",\n    \"negFam_word_returns\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FamilyClosureNaturality.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/FamilyClosureNaturality.lean",
+            "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/FamilyClosureNaturality.lean (473 lines, 22044 bytes): 28 theorems/lemmas, 28 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DiffObs",
+          "ZeroRel",
+          "NonZeroPair",
+          "Bij",
+          "Bij.rfl'",
+          "Bij.symm",
+          "Bij.trans",
+          "PresIso",
+          "zeroRel_transport",
+          "PresIso.refl",
+          "PresIso.symm",
+          "PresIso.trans",
+          "PresIso.mapPair",
+          "mapPair_refl",
+          "mapPair_trans",
+          "mapPair_symm_left",
+          "mapPair_symm_right",
+          "Family",
+          "Sec",
+          "IsNatural",
+          "HFamily",
+          "HSec",
+          "HIsNatural",
+          "Path",
+          "Path.comp",
+          "Path.one",
+          "Path.oneInv",
+          "Path.inv",
+          "pathIso",
+          "closure",
+          "sec_closure_eq",
+          "declared",
+          "closureInv",
+          "closureComp",
+          "mapPair_nil",
+          "mapPair_comp",
+          "mapPair_one",
+          "mapPair_oneInv",
+          "mapPair_inv",
+          "mapPair_closureInv",
+          "mapPair_closureComp",
+          "comp_assoc",
+          "nil_comp",
+          "comp_nil",
+          "natural_symm",
+          "natural_on_path",
+          "natural_iff_natural_closure",
+          "has_natural_section_iff",
+          "natural_closure_closure",
+          "boolEqObs",
+          "negIso",
+          "negFam",
+          "idFam",
+          "boolPair",
+          "negIso_moves",
+          "negFam_no_natural",
+          "negFam_closure_no_natural",
+          "negFam_const_not_natural_backwards",
+          "idFam_has_natural",
+          "idFam_closure_has_natural",
+          "negWord",
+          "negFam_word_returns"
+        ]
+      },
+      "sha256": "13a5c5a140fc862cd5908093c43142560701fcbb4beb76ae99be948bb150898b"
     }
   ],
-  "current_contract": "114cabcdbcbb1c8fc41793a043a704bad2f4bf0d5d0e77d658ed05bc867b9c1a",
-  "current_scoring": "f7875d58d4382ef0fe98a4eacfa98303f1c436b8853f211620c9b271d9dd4f37",
+  "current_contract": "13a5c5a140fc862cd5908093c43142560701fcbb4beb76ae99be948bb150898b",
+  "current_scoring": "368c159b9ef1c327257b8d1572e797e9ef23846b9659ac4afcb444db117ae7d2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -241,6 +336,56 @@
         "score_token": null
       },
       "sha256": "f7875d58d4382ef0fe98a4eacfa98303f1c436b8853f211620c9b271d9dd4f37"
+    },
+    {
+      "bytes": 1012,
+      "original_paths": [
+        "fm/lean/FamilyClosureNaturality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/FamilyClosureNaturality.lean\",\n    \"sha256\": \"f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/FamilyClosureNaturality.lean\",\n      \"sha256\": \"f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 28,\n    \"line_count\": 473,\n    \"size_bytes\": 22044,\n    \"sorry_count\": 0,\n    \"struct_count\": 6,\n    \"theorem_count\": 28\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/FamilyClosureNaturality.lean",
+            "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 28,
+          "line_count": 473,
+          "size_bytes": 22044,
+          "sorry_count": 0,
+          "struct_count": 6,
+          "theorem_count": 28
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "368c159b9ef1c327257b8d1572e797e9ef23846b9659ac4afcb444db117ae7d2"
     }
   ]
 }

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-98. Triangle blindness of integer tables and cone deciding sets. Lean module mirrored: `WitnessedDifference.TriangleBlindness` (`lean4/WitnessedDifference/TriangleBlindness.lean`): `twoWay...",
+    "purpose": "DER-98. Triangle blindness of integer tables and cone deciding sets. Lean module mirrored: `WitnessedDifference.TriangleBlindness` (`fm/lean/Math/WitnessedDifference/TriangleBlindness.lean`): `twoWay...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Table",
@@ -79,9 +79,52 @@
         ]
       },
       "sha256": "2c569c226a2c6e964f6b2d24dfaf1c25d9cb44f0c4160f89d6f78521b958ada0"
+    },
+    {
+      "bytes": 1384,
+      "original_paths": [
+        "code/rust/src/spine/information/triangle_blindness.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/triangle_blindness.rs\",\n    \"sha256\": \"cce56cc3c910bdf9c07a3ed64309b7650aee704acceb9dea89aa8012e1a55f70\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-triangle_blindness.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-98. Triangle blindness of integer tables and cone deciding sets. Lean module mirrored: `WitnessedDifference.TriangleBlindness` (`fm/lean/Math/WitnessedDifference/TriangleBlindness.lean`): `twoWay...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Table\",\n    \"two_way\",\n    \"around\",\n    \"blind\",\n    \"nothing\",\n    \"is_gradient\",\n    \"cone_checks\",\n    \"table\",\n    \"small_tables\",\n    \"nothing_iff_gradient_three\",\n    \"blind_four_exhaustive\",\n    \"blind_not_nothing_at_three_and_four\",\n    \"blind_five_fixture\",\n    \"negative_fixtures\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/triangle_blindness.rs",
+          "sha256": "cce56cc3c910bdf9c07a3ed64309b7650aee704acceb9dea89aa8012e1a55f70"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-triangle_blindness.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-98. Triangle blindness of integer tables and cone deciding sets. Lean module mirrored: `WitnessedDifference.TriangleBlindness` (`fm/lean/Math/WitnessedDifference/TriangleBlindness.lean`): `twoWay...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Table",
+          "two_way",
+          "around",
+          "blind",
+          "nothing",
+          "is_gradient",
+          "cone_checks",
+          "table",
+          "small_tables",
+          "nothing_iff_gradient_three",
+          "blind_four_exhaustive",
+          "blind_not_nothing_at_three_and_four",
+          "blind_five_fixture",
+          "negative_fixtures"
+        ]
+      },
+      "sha256": "8d1c9e21568118e0aefe4bb9e3317c82f008aae74ac0b0f44970b77ef2f2874e"
     }
   ],
-  "current_contract": "2c569c226a2c6e964f6b2d24dfaf1c25d9cb44f0c4160f89d6f78521b958ada0",
+  "current_contract": "8d1c9e21568118e0aefe4bb9e3317c82f008aae74ac0b0f44970b77ef2f2874e",
   "current_scoring": "190c6fbc66173d3b93c677441cd973fef0d29eaaca38667a1fac36fe81a266f2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -28,7 +28,7 @@ IsCH6 H is EntrywiseUnit H and H * H^* = 6 . 1 (ConcreteSemantics.lean:26); the 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/MasterClassification.lean::fourierDitaMatrix_isCH6`
+- `fm/lean/Studies/MasterClassification.lean::fourierDitaMatrix_isCH6`
 
 ### Rust Certifiers
 - *none*

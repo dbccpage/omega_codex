@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves nonzero holonomy excludes a potential and triangle Phi1=|circ|; same as PFP-00/unit-triangle-phi1-equals-abs-circ."
@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero"
    },
    "verdict": "DUPLICATE",
    "reason": "Zero circulation on a single cycle iff exact is PFP-00/nonexact-iff-nonzero-circulation; fixture adds nothing."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:potential_at_root, zero_normal_iff_exact_gradient"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:potential_at_root, zero_normal_iff_exact_gradient"
    },
    "verdict": "DUPLICATE",
    "reason": "Root-normalised potential reconstruction is proved generally in RootGaugeNormalization."
@@ -68,7 +68,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle analogue only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle analogue only)"
    },
    "verdict": "REFERENCE",
    "reason": "Same fixture as PFP-02/weighted-3cycle-phi1 (INTEGRATE_LEAN); integrate through that slice, not separately."
@@ -137,7 +137,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:diagnostic_trichotomy_exclusive_exhaustive (different trichotomy)"
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:diagnostic_trichotomy_exclusive_exhaustive (different trichotomy)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "No Omega lemma for carrier-relative empty refusal of a filter fixpoint; pairs with the filter algebra in one module."
@@ -172,7 +172,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-02/lggr-refusal-gate and asymmetric-verdict-law."
@@ -189,7 +189,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-00/boundary-squared-zero."
@@ -221,7 +221,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:supply_empty"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:supply_empty"
    },
    "verdict": "REFERENCE",
    "reason": "Supply-without-admission is proved in Omega; the stage/dimension distinction is a terminology rule for the ledger."
@@ -255,7 +255,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:supply_empty, accepted_idle_not_refusal"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:supply_empty, accepted_idle_not_refusal"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega DER-33 proves supply-vs-admission and idle acceptance for its own admission replay; Alpha counts are external execution only."
@@ -272,7 +272,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:malformed_refuses"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:malformed_refuses"
    },
    "verdict": "REFERENCE",
    "reason": "Operational Alpha behaviour; Omega has its own malformed-refusal lemma."
@@ -289,7 +289,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:same_endpoint_different_occurrences"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:same_endpoint_different_occurrences"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves the same endpoint with different occurrence histories."
@@ -322,7 +322,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
    },
    "verdict": "REFERENCE",
    "reason": "Operational specification; Omega already separates evaluator verdict from authority."
@@ -464,7 +464,7 @@
     "DER-54"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Difference.lean"
+    "fm/lean/WitnessedDifference/Difference.lean"
    ],
    "est_decls": 9,
    "value": "low",
@@ -488,7 +488,7 @@
     "DER-51"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Obstruction.lean",
+    "fm/lean/Math/WitnessedDifference/Obstruction.lean",
     "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean"
    ],
    "est_decls": 3,

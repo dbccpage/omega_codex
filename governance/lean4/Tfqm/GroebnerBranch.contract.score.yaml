@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GroebnerBranch.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GroebnerBranch.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean",
       "sha256": "45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20",
       "language": "Lean 4"
     },
@@ -25,7 +25,7 @@
       "phase_incompatible_refutation"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GroebnerBranch.lean at sha256 45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean at sha256 45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -34,7 +34,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GroebnerBranch.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean",
         "sha256": "45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20"
       }
     ]
@@ -167,10 +167,55 @@
       "original_paths": [
         "lean4/Tfqm/GroebnerBranch.lean"
       ]
+    },
+    {
+      "bytes": 1374,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean\",\n    \"sha256\": \"45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GroebnerBranch\",\n  \"symbols\": [\n    \"p_circle\",\n    \"q_x\",\n    \"q_y\",\n    \"annihilated_nullstellensatz_identity\",\n    \"annihilated_branch_refutation\",\n    \"row_orth_poly\",\n    \"all_ones_nullstellensatz_identity\",\n    \"all_ones_branch_refutation\",\n    \"cross_orth_poly\",\n    \"phase_incompatible_identity\",\n    \"phase_incompatible_refutation\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean at sha256 45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean\",\n      \"sha256\": \"45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean",
+          "sha256": "45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GroebnerBranch",
+        "symbols": [
+          "p_circle",
+          "q_x",
+          "q_y",
+          "annihilated_nullstellensatz_identity",
+          "annihilated_branch_refutation",
+          "row_orth_poly",
+          "all_ones_nullstellensatz_identity",
+          "all_ones_branch_refutation",
+          "cross_orth_poly",
+          "phase_incompatible_identity",
+          "phase_incompatible_refutation"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean at sha256 45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean",
+            "sha256": "45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20"
+          }
+        ]
+      },
+      "sha256": "3981c1f3360786cc5af67b457d844e1e2e7cdaa31ecd82a9c010af80d003764d"
     }
   ],
-  "current_contract": "0355030792e7601a396fd21e7ed89d3c779ee9d6d0b205ce25c1925cebe5d8c2",
-  "current_scoring": "3db7ac04333ddae0216f253e098cac312591d74eb9a0c20cd7d7ded136bcf587",
+  "current_contract": "3981c1f3360786cc5af67b457d844e1e2e7cdaa31ecd82a9c010af80d003764d",
+  "current_scoring": "a7c13c9240b0a598cfa763d34f236dfa973b920376a62f14b704784b910c16ca",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -327,6 +372,57 @@
       "original_paths": [
         "lean4/Tfqm/GroebnerBranch.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean\",\n    \"sha256\": \"45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 140,\n    \"size_bytes\": 5197,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean\",\n      \"sha256\": \"45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean",
+          "sha256": "45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 140,
+          "size_bytes": 5197,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/GroebnerBranch.lean",
+            "sha256": "45c542888fd50268a34ae7dcb38ec1cb981e99bf5a88e8c5a93ab04a6f900e20"
+          }
+        ]
+      },
+      "sha256": "a7c13c9240b0a598cfa763d34f236dfa973b920376a62f14b704784b910c16ca"
     }
   ]
 }

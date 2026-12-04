@@ -24,7 +24,7 @@ ledger_rows:
   - "N03"
   - "N05"
 lean_module: "WitnessedDifference.TwonessSupply"
-lean_file: "lean4/WitnessedDifference/TwonessSupply.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/TwonessSupply.lean"
 receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_twoness_supply_verification.json"
 lean_theorems:
   - "not_two_of_atMostOne"
@@ -91,7 +91,7 @@ Node `DER-401` (`TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES`), proposed bucket `
 
 Statement as registered in `dag/derivation_dag.json`:
 
-> In lean4/WitnessedDifference/TwonessSupply.lean (formal distinction only; every statement that something is not obtained is relative to a stated comparison class): for a pair a, b of one carrier, a != b is one proposition with: a predicate holds of a and not of b; an irreflexive relation relates a to b; a map into some type separates them; an injective map from Bool sends false to a and true to b (ne_iff_pred_separates, ne_iff_irrefl_related, ne_iff_readout, ne_iff_bool_embeds); a carrier has an irreflexive relation with a related pair exactly when Bool embeds in it (floor_supply_iff_bool_embeds). Class 1, maps: inequality is reflected by every map and a carrier with at most one point maps onto carriers with at most one point only (ne_reflected, atMostOne_image, atMostOne_of_onto, two_of_onto). Class 2, properties kept along the morphisms of DER-102: every pointed witnessed relation has exactly one morphism to the one-point reflexive object, onto (loop_terminal, one_point_quotient), so no such property holding of some object implies that the designated points differ (two_not_from_forward_property). Class 3, type formers: over a sort with at most one point, carriers coded by Unit, Empty, product and function space have at most one point (interp_atMostOne, no_floor_on_code), likewise subtypes, quotients, dependent pairs and dependent functions; the closure stops at sum, Prop and two-constructor inductives (sum_two, prop_two, bool_two, option_two). Reading A holds on Prop pointed at False, True with no inductive two-point type (propSetting_a): a supply swap. Unshared ends over a label sort are irreflexive exactly when the labels differ (label_ends_irrefl_iff). A Boolean map separating every distinct pair of every carrier gives WLEM and follows from BoolComp (boolSeparation_wlem, boolSeparation_of_boolComp). NO-GO in the three classes; two-ness is not derived from less; no statement about constructions outside the classes.
+> In fm/lean/Math/WitnessedDifference/TwonessSupply.lean (formal distinction only; every statement that something is not obtained is relative to a stated comparison class): for a pair a, b of one carrier, a != b is one proposition with: a predicate holds of a and not of b; an irreflexive relation relates a to b; a map into some type separates them; an injective map from Bool sends false to a and true to b (ne_iff_pred_separates, ne_iff_irrefl_related, ne_iff_readout, ne_iff_bool_embeds); a carrier has an irreflexive relation with a related pair exactly when Bool embeds in it (floor_supply_iff_bool_embeds). Class 1, maps: inequality is reflected by every map and a carrier with at most one point maps onto carriers with at most one point only (ne_reflected, atMostOne_image, atMostOne_of_onto, two_of_onto). Class 2, properties kept along the morphisms of DER-102: every pointed witnessed relation has exactly one morphism to the one-point reflexive object, onto (loop_terminal, one_point_quotient), so no such property holding of some object implies that the designated points differ (two_not_from_forward_property). Class 3, type formers: over a sort with at most one point, carriers coded by Unit, Empty, product and function space have at most one point (interp_atMostOne, no_floor_on_code), likewise subtypes, quotients, dependent pairs and dependent functions; the closure stops at sum, Prop and two-constructor inductives (sum_two, prop_two, bool_two, option_two). Reading A holds on Prop pointed at False, True with no inductive two-point type (propSetting_a): a supply swap. Unshared ends over a label sort are irreflexive exactly when the labels differ (label_ends_irrefl_iff). A Boolean map separating every distinct pair of every carrier gives WLEM and follows from BoolComp (boolSeparation_wlem, boolSeparation_of_boolComp). NO-GO in the three classes; two-ness is not derived from less; no statement about constructions outside the classes.
 
 ### 1.3 What is supplied
 
@@ -141,7 +141,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.TwonessSupply`, file `lean4/WitnessedDifference/TwonessSupply.lean`.
+- **Module**: `WitnessedDifference.TwonessSupply`, file `fm/lean/Math/WitnessedDifference/TwonessSupply.lean`.
 - **Imports**: `WitnessedDifference.LocatedCellPrices`. No Mathlib.
 - **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_twoness_supply_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57` (equal to the SHA-256 of the file when this paper was written).

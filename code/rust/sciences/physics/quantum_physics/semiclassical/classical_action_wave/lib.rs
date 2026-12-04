@@ -17,7 +17,7 @@
 //!
 //! Python checks not ported, with reasons:
 //! * identity_1d, identity_3d: arbitrary functions a, phi, V; already proved in
-//!   lean4/ClassicalActionWave.lean (the engine tests the same identity on each case).
+//!   fm/lean/Math/Analysis/ClassicalActionWave.lean (the engine tests the same identity on each case).
 //! * gaussian_density_is_path_integral_2_6, constant_start_density_is_path_integral_2_6:
 //!   definite integrals along paths and an exponential of an integral.
 //! * composed_time_chain_rule: arbitrary functions R and T.

@@ -1,22 +1,22 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/AgentFour/Aliases.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/AgentFour/Aliases.lean",
   "source_sha256": "b5fb8eb5d395395a789018dd7b12516eabe9545c728e096ee22d0032ab654bc3",
   "direct_imports": {
-    "lean4/Reasoning/AgentFour/EmptyContexts.lean": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
-    "lean4/Reasoning/AgentFour/FactorsAndCosts.lean": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
-    "lean4/Reasoning/AgentFour/FiniteReaders.lean": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
-    "lean4/Reasoning/AgentFour/MatrixWitnesses.lean": "4231cb42f9c3c10b1acf442a8f31bddd75a00ebfb2d7e8397f68c6637abe447a",
-    "lean4/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
+    "fm/lean/Reasoning/AgentFour/EmptyContexts.lean": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
+    "fm/lean/Math/Reasoning/AgentFour/FactorsAndCosts.lean": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+    "fm/lean/Reasoning/AgentFour/FiniteReaders.lean": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+    "fm/lean/Math/Reasoning/AgentFour/MatrixWitnesses.lean": "4231cb42f9c3c10b1acf442a8f31bddd75a00ebfb2d7e8397f68c6637abe447a",
+    "fm/lean/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
   },
   "import_closure": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
     "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
-    "lean4/Reasoning/AgentFour/EmptyContexts.lean": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
-    "lean4/Reasoning/AgentFour/FactorsAndCosts.lean": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
-    "lean4/Reasoning/AgentFour/FiniteReaders.lean": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
-    "lean4/Reasoning/AgentFour/MatrixWitnesses.lean": "4231cb42f9c3c10b1acf442a8f31bddd75a00ebfb2d7e8397f68c6637abe447a",
-    "lean4/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
+    "fm/lean/Reasoning/AgentFour/EmptyContexts.lean": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
+    "fm/lean/Math/Reasoning/AgentFour/FactorsAndCosts.lean": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+    "fm/lean/Reasoning/AgentFour/FiniteReaders.lean": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+    "fm/lean/Math/Reasoning/AgentFour/MatrixWitnesses.lean": "4231cb42f9c3c10b1acf442a8f31bddd75a00ebfb2d7e8397f68c6637abe447a",
+    "fm/lean/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

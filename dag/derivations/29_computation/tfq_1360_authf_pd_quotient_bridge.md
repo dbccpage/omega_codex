@@ -31,11 +31,11 @@ The source records propext and Quot.sound for the negative theorems and none for
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy`
-- `lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization`
-- `lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision`
-- `lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant`
-- `lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization`
+- `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy`
+- `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization`
+- `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision`
+- `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant`
+- `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization`
 
 ### Rust Certifiers
 - *none*
@@ -57,8 +57,8 @@ The source records propext and Quot.sound for the negative theorems and none for
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/PDBridge.lean:56-67`
-  - `lean4/AuthIncompleteness/PDBridge.lean:71-81`
-  - `lean4/AuthIncompleteness/PDBridge.lean:86-93`
-  - `lean4/AuthIncompleteness/PDBridge.lean:95-101`
+  - `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:56-67`
+  - `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:71-81`
+  - `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:86-93`
+  - `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:95-101`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:80-80`

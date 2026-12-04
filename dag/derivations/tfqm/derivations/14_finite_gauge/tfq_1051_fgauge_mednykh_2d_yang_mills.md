@@ -47,4 +47,4 @@ Added 2026-10-27 with maintainer approval as a precisely stated target; no Lean,
 
 - **Cited Sources**:
   - `dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md`
-  - `lean4/FiniteGroupPachner.lean`
+  - `fm/lean/Math/Algebra/FiniteGroupPachner.lean`

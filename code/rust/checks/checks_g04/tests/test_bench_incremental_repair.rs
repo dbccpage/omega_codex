@@ -309,9 +309,9 @@ fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
 
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
     let src = std::fs::read_to_string(
-        root.join("lean4/WitnessedDifference/IncrementalF2Repair.lean"),
+        root.join("fm/lean/Math/WitnessedDifference/IncrementalF2Repair.lean"),
     )
-    .expect("read lean4/WitnessedDifference/IncrementalF2Repair.lean");
+    .expect("read fm/lean/Math/WitnessedDifference/IncrementalF2Repair.lean");
     let code = strip_lean_comments(&src);
 
     assert!(

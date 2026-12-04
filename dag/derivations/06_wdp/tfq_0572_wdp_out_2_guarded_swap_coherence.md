@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `404161a6-03a8-50bb-a482-e60548d572dc`  
 > **Parent Derivation(s)**: TFQ-0571  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`lean4/WitnessedDifference/WdpBatch3.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`fm/lean/WitnessedDifference/WdpBatch3.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/swap_coherence.py` (`contract_swap_loop`)  
 
 ---
@@ -62,8 +62,8 @@ Establish loop contraction for star-shaped systems and exhibit non-contractible 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch3`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch3.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch3Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch3.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch3Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch3.star_contraction_reaches_center`

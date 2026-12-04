@@ -3,14 +3,14 @@
 //! exclusion of finite-alphabet local strategies.
 //!
 //! Lean modules mirrored:
-//! * `ProfilePreorderAndGenerator` (DER-26, `lean4/ProfilePreorderAndGenerator.lean`):
+//! * `ProfilePreorderAndGenerator` (DER-26, `fm/lean/Studies/ProfilePreorderAndGenerator.lean`):
 //!   `reflState` (through its closed forms `chain_tagged_iff` etc.), `profile1`,
 //!   `backwardHit`, `forwardHit`, `graphProfileD`, `graphProfileD_obstruction_of_ge`,
 //!   `graphProfileD_inj_of_le`, `graphProfileD_separates_all_iff`, `adaptiveRadius`,
 //!   `adaptiveRadius_reflState_bound`, `adaptive_radius_retains_full_separation_all_rounds`,
 //!   `pigeonhole_inj_le`, `multi_round_memory_capacity_lower_bound`,
 //!   `multi_round_memory_collision_of_lt_pow2`.
-//! * `LocalStrategyCapacity` (DER-100, `lean4/LocalStrategyCapacity.lean`):
+//! * `LocalStrategyCapacity` (DER-100, `fm/lean/LocalStrategyCapacity.lean`):
 //!   `collision_of_lt`, `collision_forced_iff`, `encode`, `encode_inj`, `colourBall`,
 //!   `colour_window_collision`, `capacity_bound`, `deBruijnColour`,
 //!   `radius_one_separates_below_threshold`, `baseObstructed_iff`, `structuralColour`,

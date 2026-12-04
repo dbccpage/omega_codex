@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PolynomialEncoding.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PolynomialEncoding.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean",
       "sha256": "1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f",
       "language": "Lean 4"
     },
@@ -44,7 +44,7 @@
       "exists_real_solution_of_isCH6"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PolynomialEncoding.lean at sha256 1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean at sha256 1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -53,7 +53,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PolynomialEncoding.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean",
         "sha256": "1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f"
       }
     ]
@@ -230,10 +230,74 @@
       "original_paths": [
         "lean4/Tfqm/PolynomialEncoding.lean"
       ]
+    },
+    {
+      "bytes": 1864,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean\",\n    \"sha256\": \"1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PolynomialEncoding\",\n  \"symbols\": [\n    \"Point\",\n    \"fullX\",\n    \"fullY\",\n    \"encode\",\n    \"decode\",\n    \"decode_isDephased\",\n    \"decode_encode\",\n    \"mul_star_decode_entry\",\n    \"circleResidue\",\n    \"realRowOrthResidue\",\n    \"imagRowOrthResidue\",\n    \"Satisfies55\",\n    \"mul_conjTranspose_apply\",\n    \"mul_conjTranspose_re\",\n    \"mul_conjTranspose_im\",\n    \"normSq_decode\",\n    \"normSq_full_one\",\n    \"circle_of_entrywiseUnit\",\n    \"entrywiseUnit_decode_iff\",\n    \"diagonal_gram_of_circle\",\n    \"realRowOrthResidue_self\",\n    \"imagRowOrthResidue_self\",\n    \"realRowOrthResidue_comm\",\n    \"imagRowOrthResidue_skew\",\n    \"mul_conjTranspose_eq_six_smul_one\",\n    \"isCH6_decode_of_satisfies55\",\n    \"satisfies55_of_isCH6_decode\",\n    \"bidirectional_equivalence\",\n    \"completeness\",\n    \"exists_real_solution_of_isCH6\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean at sha256 1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean\",\n      \"sha256\": \"1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean",
+          "sha256": "1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PolynomialEncoding",
+        "symbols": [
+          "Point",
+          "fullX",
+          "fullY",
+          "encode",
+          "decode",
+          "decode_isDephased",
+          "decode_encode",
+          "mul_star_decode_entry",
+          "circleResidue",
+          "realRowOrthResidue",
+          "imagRowOrthResidue",
+          "Satisfies55",
+          "mul_conjTranspose_apply",
+          "mul_conjTranspose_re",
+          "mul_conjTranspose_im",
+          "normSq_decode",
+          "normSq_full_one",
+          "circle_of_entrywiseUnit",
+          "entrywiseUnit_decode_iff",
+          "diagonal_gram_of_circle",
+          "realRowOrthResidue_self",
+          "imagRowOrthResidue_self",
+          "realRowOrthResidue_comm",
+          "imagRowOrthResidue_skew",
+          "mul_conjTranspose_eq_six_smul_one",
+          "isCH6_decode_of_satisfies55",
+          "satisfies55_of_isCH6_decode",
+          "bidirectional_equivalence",
+          "completeness",
+          "exists_real_solution_of_isCH6"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean at sha256 1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean",
+            "sha256": "1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f"
+          }
+        ]
+      },
+      "sha256": "d088cf1345ce5f7c02edd2f44dceca9d3895502781dbfea965f3412bb8219fc3"
     }
   ],
-  "current_contract": "d707c46272633972fefdd940ed740be21b21dbe379d14c17db54d7117854399b",
-  "current_scoring": "d93cb9c4d587ce9bbd9e3ee9812e3c2abc5cc9280bb1be3106fdd4ff593da835",
+  "current_contract": "d088cf1345ce5f7c02edd2f44dceca9d3895502781dbfea965f3412bb8219fc3",
+  "current_scoring": "db8cb0fe387b687d6778720e0f4a4a277ffd084b873f140c2fd8721fc82a3035",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -390,6 +454,57 @@
       "original_paths": [
         "lean4/Tfqm/PolynomialEncoding.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean\",\n    \"sha256\": \"1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 289,\n    \"size_bytes\": 11417,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 30\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean\",\n      \"sha256\": \"1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean",
+          "sha256": "1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 289,
+          "size_bytes": 11417,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 30
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/PolynomialEncoding.lean",
+            "sha256": "1bea38ba48f10a02ea5a31741731a221b75970899d8e860ca38d61f3289e211f"
+          }
+        ]
+      },
+      "sha256": "db8cb0fe387b687d6778720e0f4a4a277ffd084b873f140c2fd8721fc82a3035"
     }
   ]
 }

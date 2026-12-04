@@ -116,7 +116,7 @@ a stochastic realization; that needs pointwise nonnegativity $w(q)\ge0$.
 The theorem above *assumes* W4. The next four rows derive W4 from different
 premises, show which premise does the work, and locate where the package stops
 being classical. All four are mechanized in Lean in
-`lean4/WitnessedDifference/ClassicalCorner.lean`, the only module of the Lean
+`fm/lean/Math/WitnessedDifference/ClassicalCorner.lean`, the only module of the Lean
 package that imports Mathlib directly.
 
 > **`WDP-CH18-P02` — Finite proposition (nonnegative weights force
@@ -210,7 +210,7 @@ nonclassical geometry, D2 contextuality, D3 composition, D4 probability rule, D5
 continuity/reversibility, D6 purification/dilation. The labels P1–P12 and the
 fixture names (`H006`, `H010`, `H021`, …) refer to exploratory fixtures in
 `code/witnessed_difference/quantum.py` and
-`lean4/WitnessedDifference/QuantumImports.lean`. **They are not ledger rows.**
+`fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean`. **They are not ledger rows.**
 The status column below is quoted from §18.3; the locator is condensed.
 
 | Principle | Status in FOC (§18.3) | Locator, condensed |

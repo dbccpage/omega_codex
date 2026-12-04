@@ -16,7 +16,7 @@ the smallest number family: `Z/n` with reduction maps.
 | Terms | `m | n` (the reduction is a map of the family), `d | n` (the readout belongs to `Z/n`), decidable equality of readouts |
 | Resource model | table lookups per claim, cap 1,000,000; exhaustion is `unresolved`, never a pass |
 | Checker | `code/rust/src/presentation/maps_test.rs`; runner `checks_g07 --bin run_maps_test` |
-| Source | `lean4/OmegaCodex/ReadoutDescent.lean` (core only, `propext` only) |
+| Source | `fm/lean/Math/OmegaCodex/ReadoutDescent.lean` (core only, `propext` only) |
 
 A packet is refused without a negative control, without terms, with a claim not bound to a
 Lean declaration, or with an out-of-range table. A descent pass builds `r_bar` on the report
@@ -68,7 +68,7 @@ descent question.
 | Readout | `Flat`: every count equals the first |
 | Maps | `nf c = (c_j - c_{p-1})_j`, the normal form in `Z[x]/(1 + x + ... + x^(p-1))`; `ev_z mod l` for every prime `l < 50` and `z` in `2..l` |
 | Terms | root relation `Φ_p(z) ≡ 0 mod l` where the reduction `x -> z` is used |
-| Source | `lean4/OmegaCodex/HistogramDescent.lean` (core only, 10 theorems) |
+| Source | `fm/lean/OmegaCodex/HistogramDescent.lean` (core only, 10 theorems) |
 
 ## Lean (DER-12201)
 
@@ -106,7 +106,7 @@ compression off those terms only for the identity at `m = n`.
 - `fixture_four_four_three`: `Z/4` onto `Z/4` with readout `mod 3` has the identity, although
   `3` does not divide `4`.
 
-Source: `lean4/OmegaCodex/ReadoutDescent.lean` (core only, `propext` only). The module receipt
+Source: `fm/lean/Math/OmegaCodex/ReadoutDescent.lean` (core only, `propext` only). The module receipt
 now counts 20 theorems.
 
 ## What run 004 found

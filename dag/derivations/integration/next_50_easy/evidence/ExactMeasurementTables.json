@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/ExactMeasurementTables.lean",
+  "source": "fm/lean/Reasoning/ExactMeasurementTables.lean",
   "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
   "direct_imports": {
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean": "62dec60ecec61009c56e660612edafbf81de816a5b553023fa38ccc084bc8129",

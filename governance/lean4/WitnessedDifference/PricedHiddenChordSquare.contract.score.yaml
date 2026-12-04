@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
       "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PricedHiddenChordSquare.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+        "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
         "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/PricedHiddenChordSquare.lean (238 lines, 11461 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean (238 lines, 11461 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -118,10 +118,72 @@
         ]
       },
       "sha256": "b8347b4b5c8035921f6112f9ec6ab491c3d691121b2cdf4f75daed2f884652ba"
+    },
+    {
+      "bytes": 1750,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean\",\n    \"sha256\": \"b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PricedHiddenChordSquare.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean\",\n      \"sha256\": \"b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean (238 lines, 11461 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"hiddenBit\",\n    \"read\",\n    \"instanceFor\",\n    \"cheapest\",\n    \"Policy\",\n    \"bothStates\",\n    \"RepairCorrect\",\n    \"state_cases\",\n    \"instrument_cases\",\n    \"read_separates\",\n    \"read_injective\",\n    \"both_mem\",\n    \"common_edit_forces_equal\",\n    \"minimum_choices\",\n    \"repairCorrect_iff_correct\",\n    \"readOnce\",\n    \"readOnce_has_decoder\",\n    \"readOnce_correct\",\n    \"cheapest_le\",\n    \"cheapest_attained\",\n    \"readOnce_cost\",\n    \"price_le_path\",\n    \"every_repair_policy_pays\",\n    \"cheapest_adaptive_policy\",\n    \"states_eq_both\",\n    \"fiber_eq_both\",\n    \"strategy_cost_eq_wc\",\n    \"adaptiveOpt_eq_cheapest\",\n    \"equal_unit_total_optimum\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
+          "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PricedHiddenChordSquare.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
+            "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean (238 lines, 11461 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "hiddenBit",
+          "read",
+          "instanceFor",
+          "cheapest",
+          "Policy",
+          "bothStates",
+          "RepairCorrect",
+          "state_cases",
+          "instrument_cases",
+          "read_separates",
+          "read_injective",
+          "both_mem",
+          "common_edit_forces_equal",
+          "minimum_choices",
+          "repairCorrect_iff_correct",
+          "readOnce",
+          "readOnce_has_decoder",
+          "readOnce_correct",
+          "cheapest_le",
+          "cheapest_attained",
+          "readOnce_cost",
+          "price_le_path",
+          "every_repair_policy_pays",
+          "cheapest_adaptive_policy",
+          "states_eq_both",
+          "fiber_eq_both",
+          "strategy_cost_eq_wc",
+          "adaptiveOpt_eq_cheapest",
+          "equal_unit_total_optimum"
+        ]
+      },
+      "sha256": "a290c4f2210fbf42e896291d5e83e7d2453ae0433c3b1b10b42f399c72e47fd1"
     }
   ],
-  "current_contract": "b8347b4b5c8035921f6112f9ec6ab491c3d691121b2cdf4f75daed2f884652ba",
-  "current_scoring": "4051d0d6b9f593e8c5234c3c72b8160447be5e0350090a69816b90ffce7acecd",
+  "current_contract": "a290c4f2210fbf42e896291d5e83e7d2453ae0433c3b1b10b42f399c72e47fd1",
+  "current_scoring": "df6974ae3f060d3f216a8305be4ef415a02f94dfcf8b4614271d91296e3c0ad6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -175,6 +237,56 @@
         "score_token": null
       },
       "sha256": "4051d0d6b9f593e8c5234c3c72b8160447be5e0350090a69816b90ffce7acecd"
+    },
+    {
+      "bytes": 1061,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean\",\n    \"sha256\": \"b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean\",\n      \"sha256\": \"b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 238,\n    \"size_bytes\": 11461,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
+          "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
+            "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 238,
+          "size_bytes": 11461,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "df6974ae3f060d3f216a8305be4ef415a02f94dfcf8b4614271d91296e3c0ad6"
     }
   ]
 }

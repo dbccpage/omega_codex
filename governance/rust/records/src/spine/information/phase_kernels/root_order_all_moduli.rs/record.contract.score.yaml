@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-11510 (`OWE-9501`). Root-order forcing across all moduli `M >= 1` in `Z[z]`. Mirrors `lean4/PhaseKernels/RootOrderAllModuli.lean`: - `N = 2` for every modulus `M >= 1`: a shift-invariant c...",
+    "purpose": "DER-11510 (`OWE-9501`). Root-order forcing across all moduli `M >= 1` in `Z[z]`. Mirrors `fm/lean/Math/PhaseKernels/RootOrderAllModuli.lean`: - `N = 2` for every modulus `M >= 1`: a shift-invariant c...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "shift_cost_keeps_mass",
@@ -63,9 +63,44 @@
         ]
       },
       "sha256": "159eea674c2e104e8f222e45283e3203817c4d920e0a376d720f929fb7c187b8"
+    },
+    {
+      "bytes": 1273,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/root_order_all_moduli.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/root_order_all_moduli.rs\",\n    \"sha256\": \"6b3267b039a4619f04ea5fbf0120963e1df2f8d686a7cfc04b292020ca3ecb1c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-root_order_all_moduli.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11510 (`OWE-9501`). Root-order forcing across all moduli `M >= 1` in `Z[z]`. Mirrors `fm/lean/Math/PhaseKernels/RootOrderAllModuli.lean`: - `N = 2` for every modulus `M >= 1`: a shift-invariant c...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"shift_cost_keeps_mass\",\n    \"predicted_n2\",\n    \"n2_self_compose_diag_vanishes\",\n    \"anchored_costs\",\n    \"strip_prime\",\n    \"n4_even_rival_cost\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/root_order_all_moduli.rs",
+          "sha256": "6b3267b039a4619f04ea5fbf0120963e1df2f8d686a7cfc04b292020ca3ecb1c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-root_order_all_moduli.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11510 (`OWE-9501`). Root-order forcing across all moduli `M >= 1` in `Z[z]`. Mirrors `fm/lean/Math/PhaseKernels/RootOrderAllModuli.lean`: - `N = 2` for every modulus `M >= 1`: a shift-invariant c...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "shift_cost_keeps_mass",
+          "predicted_n2",
+          "n2_self_compose_diag_vanishes",
+          "anchored_costs",
+          "strip_prime",
+          "n4_even_rival_cost"
+        ]
+      },
+      "sha256": "3ff820b0d43ebd7a54842531edf56239fa29548d362392e75d300301ae5b0e68"
     }
   ],
-  "current_contract": "159eea674c2e104e8f222e45283e3203817c4d920e0a376d720f929fb7c187b8",
+  "current_contract": "3ff820b0d43ebd7a54842531edf56239fa29548d362392e75d300301ae5b0e68",
   "current_scoring": "500bf73dcc099e9a992075d3be4baaa7c44b13eeec22de805b518f2ba55b222a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

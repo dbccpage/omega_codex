@@ -12,7 +12,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/TriangleBlindness.lean"],
+    sources: &["fm/lean/Math/WitnessedDifference/TriangleBlindness.lean"],
     mutant_file: "TriangleBlindnessMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

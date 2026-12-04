@@ -265,7 +265,7 @@ class BinaryColouringTests(unittest.TestCase):
             self.refused(evaluate(witness._controls), 'check')
 
     def test_lean_pruned_constraints_match_literal_vectors_and_remain_unsat(self) -> None:
-        text = (CHECKS.parents[2]/'lean4/BornGaussianRationalNoColouring.lean').read_text(encoding='utf-8')
+        text = (CHECKS.parents[2]/'fm/lean/BornGaussianRationalNoColouring.lean').read_text(encoding='utf-8')
         lines = text.splitlines(); witness = load().RationalColouringWitness()
         def vectors(line: str) -> list[tuple[int, ...]]:
             return [tuple(map(int, re.findall(r'-?\d+', group))) for group in

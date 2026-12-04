@@ -4,9 +4,9 @@ Order-invariance of three additions on a finite carrier, with `addedCount` kept 
 
 Source pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Sources: `paper/twentieth/paper.md`, `lean4/Twentieth/Order.lean`, `code/twentieth/order.py`.
-`lean4/WitnessedDifference/H3AccountTwentieth.lean` is not a DAG node and not a Lake root. This node does not use it as a witness. The registered readings are `added_cleared` (`addedCount` is `-1`) and `added_oneTerm` (`addedCount` is `-2`) in `WitnessedDifference.H3DischargeTwentieth`, together with the order census `order_invariance` and `added_count_both_orders`.
+`fm/lean/WitnessedDifference/H3AccountTwentieth.lean` is not a DAG node and not a Lake root. This node does not use it as a witness. The registered readings are `added_cleared` (`addedCount` is `-1`) and `added_oneTerm` (`addedCount` is `-2`) in `WitnessedDifference.H3DischargeTwentieth`, together with the order census `order_invariance` and `added_count_both_orders`.
 
-Lean: `lean4/WitnessedDifference/H3DischargeTwentieth.lean`, namespace `WitnessedDifference.H3DischargeTwentieth`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeTwentieth.lean`, namespace `WitnessedDifference.H3DischargeTwentieth`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_twentieth.rs`, called as `checks_g10::h3_discharge_twentieth`.
 
 Assumptions: a state is four term bits and two assertion bits. The given state has terms 0 and 1 and assertion `0 r 1`. `addedCount` is `(term count + assertion count) - (2 + 1)`, the same difference as `h3_accounts::added_count`. The three additions are add-term 2, add-term 3, and add assertion `1 r 0`. That assertion mentions only terms already present, so either order is an addition sequence. Removal clears `0 r 1`. Identification drops term 1 and both assertions between 0 and 1.

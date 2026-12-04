@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `1ed0d2f6-502b-553c-ac3b-1e7ff47ff732`  
 > **Parent Derivation(s)**: TFQ-0646  
-> **Lean 4 Correspondence**: `WitnessedDifference.SelfReferenceBridges` (`lean4/WitnessedDifference/SelfReferenceBridges.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.SelfReferenceBridges` (`fm/lean/WitnessedDifference/SelfReferenceBridges.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/self_reference.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.SelfReferenceBridges`
-- **Source File**: `lean4/WitnessedDifference/SelfReferenceBridges.lean`
+- **Source File**: `fm/lean/WitnessedDifference/SelfReferenceBridges.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.SelfReferenceBridges.linked_report_available`

@@ -33,12 +33,12 @@
   "bound_sha256": {
     "code/rust/src/checks/checks_g09/tests/test_product_of_experts.rs": "4b53e36ce0e185180e22acaf5f09c7986d68625f87b742e454a37cbeccf250bc",
     "dag/derivations/09_information/der_9128/evidence/lean.json": "e431ad6e005d3b62cd0ac882a7d3dfdf58098cd07d7bb0524d1ec248adfe1a9b",
-    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
-    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
-    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
-    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
-    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
-    "lean4/WitnessedDifference/ProductOfExperts.lean": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    "fm/lean/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "fm/lean/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "fm/lean/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

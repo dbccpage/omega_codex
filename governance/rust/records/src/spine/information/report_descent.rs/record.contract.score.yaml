@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `lean4/Reasoning/ReportDescent.lean` and `lean4/Reasoning/WalkHolonomy.lean`. Exact integers only; no...",
+    "purpose": "Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `fm/lean/ReportDescent.lean` and `fm/lean/WalkHolonomy.lean`. Exact integers only; no...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "DescentFailure",
@@ -85,9 +85,55 @@
         ]
       },
       "sha256": "c5aa45aec7bf4efcb78c1ff63e09d80a85c08d9a64b6318b818401d7a0fe54a4"
+    },
+    {
+      "bytes": 1380,
+      "original_paths": [
+        "code/rust/src/spine/information/report_descent.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/report_descent.rs\",\n    \"sha256\": \"26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-report_descent.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `fm/lean/ReportDescent.lean` and `fm/lean/WalkHolonomy.lean`. Exact integers only; no...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DescentFailure\",\n    \"LengthMismatch\",\n    \"DescentRefusal\",\n    \"descent_check\",\n    \"joint_states_needed\",\n    \"memory_states_needed\",\n    \"Link\",\n    \"Step\",\n    \"GraphRefusal\",\n    \"Exactness\",\n    \"walk_tally\",\n    \"transport\",\n    \"exactness\",\n    \"reunion_graph\",\n    \"same_domain\",\n    \"validate\",\n    \"signed\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/report_descent.rs",
+          "sha256": "26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-report_descent.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `fm/lean/ReportDescent.lean` and `fm/lean/WalkHolonomy.lean`. Exact integers only; no...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DescentFailure",
+          "LengthMismatch",
+          "DescentRefusal",
+          "descent_check",
+          "joint_states_needed",
+          "memory_states_needed",
+          "Link",
+          "Step",
+          "GraphRefusal",
+          "Exactness",
+          "walk_tally",
+          "transport",
+          "exactness",
+          "reunion_graph",
+          "same_domain",
+          "validate",
+          "signed"
+        ]
+      },
+      "sha256": "59e770800078c73f05a7b2db923dba7a4f357837b038ee248725f483b9605882"
     }
   ],
-  "current_contract": "c5aa45aec7bf4efcb78c1ff63e09d80a85c08d9a64b6318b818401d7a0fe54a4",
+  "current_contract": "59e770800078c73f05a7b2db923dba7a4f357837b038ee248725f483b9605882",
   "current_scoring": "048e028b3ab564763ea224426ad0f67e2446ac71261f9ee6151fac84332d1820",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

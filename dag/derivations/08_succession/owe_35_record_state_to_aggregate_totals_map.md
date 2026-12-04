@@ -52,15 +52,15 @@ aggregates with record states is a chosen reading.
 
 ## §3. Partial Results Already Carried
 
-Pair level, in `lean4/WitnessedDifference/FeedbackRecordCost.lean` (DER-144):
+Pair level, in `fm/lean/WitnessedDifference/FeedbackRecordCost.lean` (DER-144):
 `fewest_changes16` (the minimum from the empty state is the potential), `reach16_potential_le`,
 `step16_proj` (a `Step16` from a well-formed state projects to a step of the state without a
 record), `step16_mass_le`, `reach16_mass_le`.
 
-Pair level, in `lean4/WitnessedDifference/FeedbackRecordReach.lean` (DER-145): `one_way16`,
+Pair level, in `fm/lean/WitnessedDifference/FeedbackRecordReach.lean` (DER-145): `one_way16`,
 `no_run_ara16_to_oneTerm16`, which use the mass bound.
 
-Aggregate level, in `lean4/WitnessedDifference/AdmissionCount.lean` (DER-70):
+Aggregate level, in `fm/lean/WitnessedDifference/AdmissionCount.lean` (DER-70):
 `potential_is_exact_aggregate_minimum`, `every_run_mass_monotone`.
 
 No declaration relates `RSt` to `Totals`.

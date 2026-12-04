@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
+  "source": "fm/lean/Math/Reasoning/AgentFour/MatrixWitnesses.lean",
   "source_sha256": "4231cb42f9c3c10b1acf442a8f31bddd75a00ebfb2d7e8397f68c6637abe447a",
   "direct_imports": {},
   "import_closure": {},

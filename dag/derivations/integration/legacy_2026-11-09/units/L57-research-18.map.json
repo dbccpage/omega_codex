@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:universal_soundness_iff_entails_irrefl"
+    "ref": "fm/lean/PrimitiveDifference.lean:universal_soundness_iff_entails_irrefl"
    },
    "verdict": "DUPLICATE",
    "reason": "Same content as Omega's semantic law specialized to clause-set predicates."
@@ -181,7 +181,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed"
+    "ref": "fm/lean/TorsorAndOperations.lean:D2_initial_pointed"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's D2_initial_pointed gives only existence of an injective edge map for irreflexive R; no uniqueness or pointedness."
@@ -247,7 +247,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed"
+    "ref": "fm/lean/TorsorAndOperations.lean:D2_initial_pointed"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Strengthens Omega's existence-only D2 lemma to initiality; adds S2 side."
@@ -394,7 +394,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:Iso4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:Iso4"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has Iso4 on 4-tuple Regime4 but no count lemmas; RungRegime (5 components) has no iso at all."
@@ -411,7 +411,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:size_iso"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:size_iso"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's size_iso takes sameComponentCounts (equal counts) as hypothesis, so it is tautological; the real iso result is missing."
@@ -428,7 +428,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has one unclean example without an iso; the six iso countermodels are absent."
@@ -444,7 +444,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega checks cleanness of three named regimes by decide only; no preservation theorem."
@@ -461,7 +461,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:no_return_class_and_recurrence_is_stutter"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:no_return_class_and_recurrence_is_stutter"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega version only concludes equal rungElems under sameComponentCounts; legacy gives equality of regimes under real iso."
@@ -494,7 +494,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega defines growthCountFromState as data difference and proves an arithmetic identity; it never counts growths along a history."
@@ -511,7 +511,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega carries the same gap histories ([admitDatum,admitForm 1,admitDatum] vs ...) as concrete instances; legacy adds only the not-exists-F wrapper."
@@ -633,7 +633,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/RungRoundCounts.lean"
+    "fm/lean/WitnessedDifference/RungRoundCounts.lean"
    ],
    "dag_attach": [
     "DER-73"
@@ -747,7 +747,7 @@
   }
  ],
  "errors_or_overclaims": [
-  "Omega DER-73 statement (finite-window obstruction, local-global overlap, defect subadditivity) does not match lean4/WitnessedDifference/WdpBatch11.lean, which holds PGW-RUNG6..10 rung results.",
+  "Omega DER-73 statement (finite-window obstruction, local-global overlap, defect subadditivity) does not match fm/lean/WitnessedDifference/WdpBatch11.lean, which holds PGW-RUNG6..10 rung results.",
   "Omega WdpBatch11.size_iso and no_return_class_and_recurrence_is_stutter use sameComponentCounts as the 'iso', assuming count invariance; PGW-RUNG8 'across iso' overclaims vs legacy components_iso.",
   "Omega rung7 representative proves growthCountFromState + restSumFromState = elems difference, an identity of definitions; growths along a history are never counted (legacy growths_counted does).",
   "Legacy transfers_iff_entails_irrefl is definitional (F3_UNTESTED), so citing it for F3 is circular; the EQ_BEARING above-point 'characterization' transfers_above_point_iff only unfolds the definition.",

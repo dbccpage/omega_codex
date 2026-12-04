@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `65a23200-0636-5098-9c5b-a3e25db65f7f`  
 > **Parent Derivation(s)**: TFQ-0623  
-> **Lean 4 Correspondence**: `WitnessedDifference.TrotterObservableFiltering` (`lean4/WitnessedDifference/TrotterObservableFiltering.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.TrotterObservableFiltering` (`fm/lean/Math/WitnessedDifference/TrotterObservableFiltering.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/trotter_filter.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.TrotterObservableFiltering`
-- **Source File**: `lean4/WitnessedDifference/TrotterObservableFiltering.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/TrotterObservableFiltering.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.TrotterObservableFiltering.paired_bound`

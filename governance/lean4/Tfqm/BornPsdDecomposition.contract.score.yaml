@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/BornPsdDecomposition.lean",
+  "artifact": "fm/lean/Math/Tfqm/BornPsdDecomposition.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/BornPsdDecomposition.lean",
+      "path": "fm/lean/Math/Tfqm/BornPsdDecomposition.lean",
       "sha256": "6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "trace_mul_nonneg"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/BornPsdDecomposition.lean at sha256 6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornPsdDecomposition.lean at sha256 6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,7 +47,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/BornPsdDecomposition.lean",
+        "path": "fm/lean/Math/Tfqm/BornPsdDecomposition.lean",
         "sha256": "6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9"
       }
     ]
@@ -358,10 +358,68 @@
       "original_paths": [
         "lean4/Tfqm/BornPsdDecomposition.lean"
       ]
+    },
+    {
+      "bytes": 1620,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BornPsdDecomposition.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BornPsdDecomposition.lean\",\n    \"sha256\": \"6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:BornPsdDecomposition\",\n  \"symbols\": [\n    \"HasGram\",\n    \"qf_add\",\n    \"mulVec_apply'\",\n    \"mulVec_single_one'\",\n    \"dotProduct_mulVec_single\",\n    \"single_dotProduct_mulVec\",\n    \"qf_single\",\n    \"qf_add_single\",\n    \"symm_apply\",\n    \"qf_add_single_of_symm\",\n    \"psd_zero\",\n    \"psd_add\",\n    \"psd_smul\",\n    \"psd_vecMulVec\",\n    \"psd_of_gram\",\n    \"diag_nonneg\",\n    \"trace_mul_nonneg_of_gram\",\n    \"hasGram_zero\",\n    \"hasGram_add_smul_vecMulVec\",\n    \"row_eq_zero_of_diag_eq_zero\",\n    \"hasGram_of_support\",\n    \"gram_of_psd\",\n    \"psd_iff_hasGram\",\n    \"trace_mul_nonneg\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornPsdDecomposition.lean at sha256 6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BornPsdDecomposition.lean\",\n      \"sha256\": \"6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BornPsdDecomposition.lean",
+          "sha256": "6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:BornPsdDecomposition",
+        "symbols": [
+          "HasGram",
+          "qf_add",
+          "mulVec_apply'",
+          "mulVec_single_one'",
+          "dotProduct_mulVec_single",
+          "single_dotProduct_mulVec",
+          "qf_single",
+          "qf_add_single",
+          "symm_apply",
+          "qf_add_single_of_symm",
+          "psd_zero",
+          "psd_add",
+          "psd_smul",
+          "psd_vecMulVec",
+          "psd_of_gram",
+          "diag_nonneg",
+          "trace_mul_nonneg_of_gram",
+          "hasGram_zero",
+          "hasGram_add_smul_vecMulVec",
+          "row_eq_zero_of_diag_eq_zero",
+          "hasGram_of_support",
+          "gram_of_psd",
+          "psd_iff_hasGram",
+          "trace_mul_nonneg"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornPsdDecomposition.lean at sha256 6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BornPsdDecomposition.lean",
+            "sha256": "6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9"
+          }
+        ]
+      },
+      "sha256": "7a3c7527e5593ce50f42f982f48c05b75967c77fefe36d09527f316435aa12db"
     }
   ],
-  "current_contract": "acc8d0d5861dfb758cc726789e92291bc656c8dc7e63f6a83b630fbcb69139ce",
-  "current_scoring": "e520752ee6a676c9df4ac17bfe54bbc73e9fdc0f36b49287b34b5818e78f6cca",
+  "current_contract": "7a3c7527e5593ce50f42f982f48c05b75967c77fefe36d09527f316435aa12db",
+  "current_scoring": "d5e5996abf3b2b8ab6e82c621a110fa3c11dfdf3bb946b669c6e271522c8f4d8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/BornPsdDecomposition.lean.contract.yaml": "73a47dfe62360bf2ba5defde41944aa3c649fedf11c5ffe0fb08569b1a55ee2c",
@@ -674,6 +732,57 @@
       "original_paths": [
         "lean4/Tfqm/BornPsdDecomposition.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BornPsdDecomposition.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BornPsdDecomposition.lean\",\n    \"sha256\": \"6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 265,\n    \"size_bytes\": 12758,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BornPsdDecomposition.lean\",\n      \"sha256\": \"6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BornPsdDecomposition.lean",
+          "sha256": "6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 265,
+          "size_bytes": 12758,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BornPsdDecomposition.lean",
+            "sha256": "6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9"
+          }
+        ]
+      },
+      "sha256": "d5e5996abf3b2b8ab6e82c621a110fa3c11dfdf3bb946b669c6e271522c8f4d8"
     }
   ]
 }

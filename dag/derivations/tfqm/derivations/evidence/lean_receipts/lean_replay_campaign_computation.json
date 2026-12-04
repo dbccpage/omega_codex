@@ -30,7 +30,7 @@
         "dag_node_statuses": {
           "AUTHF-SELF-RECEIPT-TOY": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/Core.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/Core.lean",
         "sha256": "28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce",
         "sha256_after_build": "28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce",
         "source_unchanged_during_build": true,
@@ -84,7 +84,7 @@
           "AUTHF-DTM0-RULE-MACHINE": "DEFINITION",
           "AUTHF-HALT-NOT-POLICY": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/DirectTM.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
         "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
         "sha256_after_build": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
         "source_unchanged_during_build": true,
@@ -215,7 +215,7 @@
         "dag_node_statuses": {
           "AUTHF-LOGICAL-EXTERNALITY": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/Externality.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/Externality.lean",
         "sha256": "dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f",
         "sha256_after_build": "dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f",
         "source_unchanged_during_build": true,
@@ -263,7 +263,7 @@
         "dag_node_statuses": {
           "AUTHF-CLASS-RELATIVE-TRANSPORT": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/GlobalLift.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
         "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
         "sha256_after_build": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
         "source_unchanged_during_build": true,
@@ -326,7 +326,7 @@
         "dag_node_statuses": {
           "AUTHF-MATHLIB-HALTING-BRIDGE": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/MathlibBridge.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean",
         "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
         "sha256_after_build": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
         "source_unchanged_during_build": true,
@@ -395,7 +395,7 @@
         "dag_node_statuses": {
           "AUTHF-PD-EXTENSION-NONUNIQUE": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/PDModels.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
         "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
         "sha256_after_build": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
         "source_unchanged_during_build": true,
@@ -452,7 +452,7 @@
           "AUTHF-REPLAY-BOUND-SUBMISSION": "PROVED_LEAN",
           "AUTHF-REPLAY-SUBSTITUTIONS": "COMPUTATIONALLY_CHECKED"
         },
-        "source": "lean4/AuthIncompleteness/Replay.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
         "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
         "sha256_after_build": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
         "source_unchanged_during_build": true,
@@ -537,7 +537,7 @@
           "AUTHF-HALT-NOT-POLICY": "PROVED_LEAN",
           "AUTHF-TAPE-CONTROL-REPORTS": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/TapeControl.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean",
         "sha256": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8",
         "sha256_after_build": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8",
         "source_unchanged_during_build": true,
@@ -597,7 +597,7 @@
           "AUTHF-TRANSITION-ADEQUACY": "PROVED_LEAN",
           "AUTHF-TRANSITION-INVARIANTS": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/TapeTransition.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean",
         "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
         "sha256_after_build": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
         "source_unchanged_during_build": true,
@@ -674,7 +674,7 @@
           "AUTHF-TERMINAL-BOOL-FIXTURE": "PROVED_LEAN",
           "AUTHF-TERMINAL-CLOSED-TWO-SIDED": "PROVED_LEAN"
         },
-        "source": "lean4/AuthIncompleteness/Terminal.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
         "sha256": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99",
         "sha256_after_build": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99",
         "source_unchanged_during_build": true,
@@ -761,7 +761,7 @@
           "AUTHF-DTM1-ROUNDTRIP": "PROVED_LEAN",
           "AUTHF-DTM1-TOKEN-GRAMMAR": "DEFINITION"
         },
-        "source": "lean4/AuthIncompleteness/TokenCode.lean",
+        "source": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
         "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
         "sha256_after_build": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
         "source_unchanged_during_build": true,
@@ -883,7 +883,7 @@
           "COMP-C5-SMALL-MACHINES-CHECKED": "COMPUTATIONALLY_CHECKED",
           "COMP-C5-TM0-STEP-SIMULATION": "PROVED_LEAN"
         },
-        "source": "lean4/GenesisCompTM.lean",
+        "source": "fm/lean/Studies/GenesisCompTM.lean",
         "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
         "sha256_after_build": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
         "source_unchanged_during_build": true,
@@ -1102,7 +1102,7 @@
           "COMP-C7-MACHINE-HALTING-UNDECIDABLE": "PROVED_LEAN",
           "COMP-C7-NF-REACH-UNDECIDABLE": "PROVED_LEAN"
         },
-        "source": "lean4/GenesisCompUniv.lean",
+        "source": "fm/lean/Studies/GenesisCompUniv.lean",
         "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
         "sha256_after_build": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
         "source_unchanged_during_build": true,
@@ -1368,7 +1368,7 @@
           "COMP-C5-MARK-BUDGET-RULE-LIST": "PROVED_LEAN",
           "COMP-C8-BINARY-CODING": "PROVED_LEAN"
         },
-        "source": "lean4/GenesisComputation.lean",
+        "source": "fm/lean/Studies/GenesisComputation.lean",
         "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
         "sha256_after_build": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
         "source_unchanged_during_build": true,
@@ -1829,7 +1829,7 @@
           "QCV-REPAIR-NEEDED-BUT-COSTLY": "PROVED_LEAN",
           "QCV-SELF-OBSTRUCTION-MODEL": "DEFINITION"
         },
-        "source": "lean4/QcConcatenation.lean",
+        "source": "fm/lean/Math/Computation/QcConcatenation.lean",
         "sha256": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63",
         "sha256_after_build": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63",
         "source_unchanged_during_build": true,
@@ -2107,7 +2107,7 @@
           "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY": "PROVED_LEAN",
           "QCV-QUBIT-BLOCH-DECAY-EXACT": "PROVED_LEAN"
         },
-        "source": "lean4/QcEntropySink.lean",
+        "source": "fm/lean/Math/QuantumInfo/QcEntropySink.lean",
         "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
         "sha256_after_build": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
         "source_unchanged_during_build": true,
@@ -2279,7 +2279,7 @@
           "QCV-NET-RATE-BACKLOG-DICHOTOMY": "PROVED_LEAN",
           "QCV-SELF-OBSTRUCTION-MODEL": "DEFINITION"
         },
-        "source": "lean4/QcRepairQueue.lean",
+        "source": "fm/lean/Math/Computation/QcRepairQueue.lean",
         "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
         "sha256_after_build": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
         "source_unchanged_during_build": true,
@@ -2404,7 +2404,7 @@
           "QCV-CONDITIONAL-VIABILITY-CERTIFICATE": "CONDITIONAL",
           "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS": "PROVED_LEAN"
         },
-        "source": "lean4/QcSelfObstruction.lean",
+        "source": "fm/lean/Studies/QcSelfObstruction.lean",
         "sha256": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83",
         "sha256_after_build": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83",
         "source_unchanged_during_build": true,

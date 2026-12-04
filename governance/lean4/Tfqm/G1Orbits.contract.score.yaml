@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/G1Orbits.lean",
+  "artifact": "fm/lean/Tfqm/G1Orbits.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/G1Orbits.lean",
+      "path": "fm/lean/Tfqm/G1Orbits.lean",
       "sha256": "9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "sum6"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/G1Orbits.lean at sha256 9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/G1Orbits.lean at sha256 9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/G1Orbits.lean",
+        "path": "fm/lean/Tfqm/G1Orbits.lean",
         "sha256": "9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282"
       }
     ]
@@ -362,10 +362,104 @@
       "original_paths": [
         "lean4/Tfqm/G1Orbits.lean"
       ]
+    },
+    {
+      "bytes": 2473,
+      "original_paths": [
+        "fm/lean/Tfqm/G1Orbits.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/G1Orbits.lean\",\n    \"sha256\": \"9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:G1Orbits\",\n  \"symbols\": [\n    \"PhaseAngle\",\n    \"PhaseAngle.zero\",\n    \"PhaseAngle.add\",\n    \"PhaseAngle.neg\",\n    \"ComplexMatrix6\",\n    \"is_complex_hadamard\",\n    \"is_dephased\",\n    \"PhaseGauge6\",\n    \"Permutation6\",\n    \"applyHadamardGauge\",\n    \"HadamardEquivalent\",\n    \"PhaseGauge6.id\",\n    \"Permutation6.id\",\n    \"F6_phase\",\n    \"F6_concrete\",\n    \"F6_concrete_is_dephased\",\n    \"F6_matrix\",\n    \"FourierOrbit\",\n    \"D6_family\",\n    \"DitaOrbit\",\n    \"fourier_in_dita_family\",\n    \"Tao_S6_table\",\n    \"Tao_S6_concrete\",\n    \"Tao_S6_concrete_is_dephased\",\n    \"Tao_S6_matrix\",\n    \"ChernyavskyTaoOrbit\",\n    \"Szollosi_B6_family\",\n    \"SzollosiOrbit\",\n    \"InKnownHadamardModuli\",\n    \"fourier_orbit_in_known_moduli\",\n    \"dita_orbit_in_known_moduli\",\n    \"tao_orbit_in_known_moduli\",\n    \"szollosi_orbit_in_known_moduli\",\n    \"triple_transition_hadamard\",\n    \"ModuliCoverageConjecture\",\n    \"PairModuliCoverage\",\n    \"pair_coverage_implies_triple_coverage\",\n    \"AtlasCoversKnownModuli\",\n    \"fourier_triple_lands_in_covered_class\",\n    \"dita_triple_lands_in_covered_class\",\n    \"tao_triple_lands_in_covered_class\",\n    \"szollosi_triple_lands_in_covered_class\",\n    \"known_moduli_triple_lands_in_covered_class\",\n    \"g1_of_moduli_coverage\",\n    \"moduli_coverage_gluing_assembly\",\n    \"zero\",\n    \"one\",\n    \"add\",\n    \"neg\",\n    \"sub\",\n    \"mul\",\n    \"star\",\n    \"normSq\",\n    \"zero_mul\",\n    \"one_mul\",\n    \"add_zero\",\n    \"zero_add\",\n    \"star_zero\",\n    \"star_one\",\n    \"sum6\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/G1Orbits.lean at sha256 9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/G1Orbits.lean\",\n      \"sha256\": \"9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/G1Orbits.lean",
+          "sha256": "9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:G1Orbits",
+        "symbols": [
+          "PhaseAngle",
+          "PhaseAngle.zero",
+          "PhaseAngle.add",
+          "PhaseAngle.neg",
+          "ComplexMatrix6",
+          "is_complex_hadamard",
+          "is_dephased",
+          "PhaseGauge6",
+          "Permutation6",
+          "applyHadamardGauge",
+          "HadamardEquivalent",
+          "PhaseGauge6.id",
+          "Permutation6.id",
+          "F6_phase",
+          "F6_concrete",
+          "F6_concrete_is_dephased",
+          "F6_matrix",
+          "FourierOrbit",
+          "D6_family",
+          "DitaOrbit",
+          "fourier_in_dita_family",
+          "Tao_S6_table",
+          "Tao_S6_concrete",
+          "Tao_S6_concrete_is_dephased",
+          "Tao_S6_matrix",
+          "ChernyavskyTaoOrbit",
+          "Szollosi_B6_family",
+          "SzollosiOrbit",
+          "InKnownHadamardModuli",
+          "fourier_orbit_in_known_moduli",
+          "dita_orbit_in_known_moduli",
+          "tao_orbit_in_known_moduli",
+          "szollosi_orbit_in_known_moduli",
+          "triple_transition_hadamard",
+          "ModuliCoverageConjecture",
+          "PairModuliCoverage",
+          "pair_coverage_implies_triple_coverage",
+          "AtlasCoversKnownModuli",
+          "fourier_triple_lands_in_covered_class",
+          "dita_triple_lands_in_covered_class",
+          "tao_triple_lands_in_covered_class",
+          "szollosi_triple_lands_in_covered_class",
+          "known_moduli_triple_lands_in_covered_class",
+          "g1_of_moduli_coverage",
+          "moduli_coverage_gluing_assembly",
+          "zero",
+          "one",
+          "add",
+          "neg",
+          "sub",
+          "mul",
+          "star",
+          "normSq",
+          "zero_mul",
+          "one_mul",
+          "add_zero",
+          "zero_add",
+          "star_zero",
+          "star_one",
+          "sum6"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/G1Orbits.lean at sha256 9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/G1Orbits.lean",
+            "sha256": "9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282"
+          }
+        ]
+      },
+      "sha256": "35ac80885e97af020e3de5acbb2c8d7d7af23d29bc936784ac6016309692e0f7"
     }
   ],
-  "current_contract": "4c98fa01c7883ee8df0862517d4fde3d7a404e7e5853c6e833020091edc873e1",
-  "current_scoring": "3cabea9aee4a944297dfedc97f07324b54dfbe8856a0ecf754ae51ec1044b56c",
+  "current_contract": "35ac80885e97af020e3de5acbb2c8d7d7af23d29bc936784ac6016309692e0f7",
+  "current_scoring": "b1f2112df8b26291dab367f08b6328bc528371e4eaf5bec1fb7053cfeb82fe6e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -581,6 +675,57 @@
       "original_paths": [
         "lean4/Tfqm/G1Orbits.lean"
       ]
+    },
+    {
+      "bytes": 1137,
+      "original_paths": [
+        "fm/lean/Tfqm/G1Orbits.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/G1Orbits.lean\",\n    \"sha256\": \"9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 636,\n    \"size_bytes\": 25894,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 71\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/G1Orbits.lean\",\n      \"sha256\": \"9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/G1Orbits.lean",
+          "sha256": "9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 636,
+          "size_bytes": 25894,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 71
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/G1Orbits.lean",
+            "sha256": "9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282"
+          }
+        ]
+      },
+      "sha256": "b1f2112df8b26291dab367f08b6328bc528371e4eaf5bec1fb7053cfeb82fe6e"
     }
   ]
 }

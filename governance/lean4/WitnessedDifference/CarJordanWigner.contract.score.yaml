@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CarJordanWigner.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CarJordanWigner.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
       "sha256": "a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CarJordanWigner.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CarJordanWigner.lean",
+        "path": "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
         "sha256": "a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CarJordanWigner.lean (1084 lines, 51421 bytes): 66 theorems/lemmas, 51 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/CarJordanWigner.lean (1084 lines, 51421 bytes): 66 theorems/lemmas, 51 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "bdd2cb2bee64cad0ef0a2fa4a842f7aed7fbb1ecb0d3d85f6ce2d0f9ac77d2e7"
+    },
+    {
+      "bytes": 2246,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CarJordanWigner.lean\",\n    \"sha256\": \"a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CarJordanWigner.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CarJordanWigner.lean\",\n      \"sha256\": \"a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/CarJordanWigner.lean (1084 lines, 51421 bytes): 66 theorems/lemmas, 51 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"consZ\",\n    \"consI\",\n    \"jw\",\n    \"parityString\",\n    \"jw_sized\",\n    \"parityString_sized\",\n    \"jw_top\",\n    \"symp_consZ\",\n    \"jw_symp\",\n    \"herm_consZ\",\n    \"jw_herm\",\n    \"jw_hermitian\",\n    \"jw_mul_self\",\n    \"jw_anticomm\",\n    \"jw_clifford\",\n    \"localParity\",\n    \"zAt\",\n    \"mul_consZ\",\n    \"smul_consI\",\n    \"localParity_eq\",\n    \"parityProd\",\n    \"mul_consI\",\n    \"foldr_consI\",\n    \"foldr_congr_mem\",\n    \"parityProd_eq\",\n    \"parity_act\",\n    \"parity_hermitian\",\n    \"parity_sq\",\n    \"parity_anticomm\",\n    \"parity_comm_bilinear\",\n    \"allBits\",\n    \"allBits_length\",\n    \"mem_allBits\",\n    \"sector_counts\",\n    \"even_sector_card\",\n    \"odd_sector_card\",\n    \"op\",\n    \"comp\",\n    \"AntiCancel\",\n    \"pre\",\n    \"op_nil\",\n    \"comp_succ\",\n    \"antiCancel_pre\",\n    \"antiCancel_symm\",\n    \"car_zero_succ\",\n    \"car_anticommute_ne\",\n    \"car_square_zero\",\n    \"car_mixed_eq\",\n    \"val\",\n    \"val_antiCancel\",\n    \"car_matrix\",\n    \"car_matrix_same\",\n    \"number_op\",\n    \"low_cre_transpose\",\n    \"act_consZ\",\n    \"two_lowering\",\n    \"two_raising\",\n    \"unitG\",\n    \"coeff\",\n    \"twice\",\n    \"lowering_gauss\",\n    \"raising_gauss\",\n    \"jw_words\",\n    \"one_mode_fixture\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
+          "sha256": "a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CarJordanWigner.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
+            "sha256": "a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/CarJordanWigner.lean (1084 lines, 51421 bytes): 66 theorems/lemmas, 51 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "consZ",
+          "consI",
+          "jw",
+          "parityString",
+          "jw_sized",
+          "parityString_sized",
+          "jw_top",
+          "symp_consZ",
+          "jw_symp",
+          "herm_consZ",
+          "jw_herm",
+          "jw_hermitian",
+          "jw_mul_self",
+          "jw_anticomm",
+          "jw_clifford",
+          "localParity",
+          "zAt",
+          "mul_consZ",
+          "smul_consI",
+          "localParity_eq",
+          "parityProd",
+          "mul_consI",
+          "foldr_consI",
+          "foldr_congr_mem",
+          "parityProd_eq",
+          "parity_act",
+          "parity_hermitian",
+          "parity_sq",
+          "parity_anticomm",
+          "parity_comm_bilinear",
+          "allBits",
+          "allBits_length",
+          "mem_allBits",
+          "sector_counts",
+          "even_sector_card",
+          "odd_sector_card",
+          "op",
+          "comp",
+          "AntiCancel",
+          "pre",
+          "op_nil",
+          "comp_succ",
+          "antiCancel_pre",
+          "antiCancel_symm",
+          "car_zero_succ",
+          "car_anticommute_ne",
+          "car_square_zero",
+          "car_mixed_eq",
+          "val",
+          "val_antiCancel",
+          "car_matrix",
+          "car_matrix_same",
+          "number_op",
+          "low_cre_transpose",
+          "act_consZ",
+          "two_lowering",
+          "two_raising",
+          "unitG",
+          "coeff",
+          "twice",
+          "lowering_gauss",
+          "raising_gauss",
+          "jw_words",
+          "one_mode_fixture"
+        ]
+      },
+      "sha256": "b71d7fd595241b9489ca0f18b20b8b116d86edf3c00c4c07a199bb69652aa62f"
     }
   ],
-  "current_contract": "bdd2cb2bee64cad0ef0a2fa4a842f7aed7fbb1ecb0d3d85f6ce2d0f9ac77d2e7",
-  "current_scoring": "495f793897836ac695e3ec7fc60905b4be89d691b51e20f3617d8bd831fd5f93",
+  "current_contract": "b71d7fd595241b9489ca0f18b20b8b116d86edf3c00c4c07a199bb69652aa62f",
+  "current_scoring": "2bd23dbbb10bdcb3f4a9a36326a3d64c274c5c3468b8781cf977f3ca7cdf4868",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "495f793897836ac695e3ec7fc60905b4be89d691b51e20f3617d8bd831fd5f93"
+    },
+    {
+      "bytes": 1047,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CarJordanWigner.lean\",\n    \"sha256\": \"a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CarJordanWigner.lean\",\n      \"sha256\": \"a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 51,\n    \"line_count\": 1084,\n    \"size_bytes\": 51421,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 66\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
+          "sha256": "a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
+            "sha256": "a920436c11a3224678efe178901d3b0d698b4a6b420b479d741bce67a5baf868"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 51,
+          "line_count": 1084,
+          "size_bytes": 51421,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 66
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2bd23dbbb10bdcb3f4a9a36326a3d64c274c5c3468b8781cf977f3ca7cdf4868"
     }
   ]
 }

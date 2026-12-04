@@ -244,7 +244,7 @@
         "remote_tree_blob": "d919c0e3f82b240e3272f0f9124bdd35350ace17"
       },
       {
-        "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "path": "fm/lean/ConstructiveRationalHost.lean",
         "local_blob": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e",
         "remote_pr_blob": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e",
         "remote_tree_blob": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e"
@@ -264,7 +264,7 @@
     ],
     "raw_artifact_verification": [
       {
-        "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "path": "fm/lean/ConstructiveRationalHost.lean",
         "local_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
         "remote_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
       },
@@ -340,7 +340,7 @@
       },
       "reuse": {
         "node": "TFQ-0617",
-        "source": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+        "source": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
         "source_sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
         "source_unchanged": true,
         "referenced_Q_declarations": [
@@ -391,10 +391,10 @@
         "bound_files": [
           "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
           "dag/derivations/09_information/der_9124/evidence/lean.json",
-          "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
-          "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
-          "lean4/WitnessedDifference/DaggerObserverPairing.lean",
-          "lean4/WitnessedDifference/FiniteHermitianization.lean"
+          "fm/lean/AdditiveTensorCompletion.lean",
+          "fm/lean/ConstructiveRationalHost.lean",
+          "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
+          "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean"
         ],
         "scope": "The gated receipt binds its six named Rust/Lean files and import closure. The numerical receipt separately binds the oracle, table, toolchain and custody inputs; neither covers every workspace file."
       },
@@ -685,7 +685,7 @@
     "reused_module": {
       "node": "TFQ-0617",
       "module": "WitnessedDifference.FiniteHermitianization",
-      "source": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "source": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
       "remote_source": "https://github.com/dbccpage/omega_codex/blob/3a321bc8ac73828e20c49252af9baa6d4dfae227/lean4/WitnessedDifference/FiniteHermitianization.lean",
       "bytes_unchanged": true,
@@ -693,11 +693,11 @@
     },
     "inputs": [
       {
-        "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "path": "fm/lean/ConstructiveRationalHost.lean",
         "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
       },
       {
-        "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+        "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
         "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
       },
       {
@@ -972,7 +972,7 @@
         "local_git_match": true
       },
       {
-        "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "path": "fm/lean/ConstructiveRationalHost.lean",
         "blob_sha": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e",
         "remote_tree_match": true,
         "local_git_match": true
@@ -1004,7 +1004,7 @@
     ],
     "raw_files_verified": [
       {
-        "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "path": "fm/lean/ConstructiveRationalHost.lean",
         "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
         "remote_raw_bytes_match": true
       },
@@ -1101,7 +1101,7 @@
         "unchanged": true
       },
       {
-        "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "path": "fm/lean/ConstructiveRationalHost.lean",
         "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
         "unchanged": true
       }
@@ -1210,7 +1210,7 @@
           "unchanged": true
         },
         {
-          "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+          "path": "fm/lean/ConstructiveRationalHost.lean",
           "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
           "unchanged": true
         }

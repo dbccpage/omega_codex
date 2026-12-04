@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/SheafStatus.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/SheafStatus.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.SheafStatus",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.replay-2026-11-24.json",
@@ -30,7 +30,7 @@
     {
       "content_sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
       "kind": "local_disk",
-      "path": "lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
       "role": "document_reference"
     }
   ],

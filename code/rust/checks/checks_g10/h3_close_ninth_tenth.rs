@@ -4,7 +4,7 @@
 //! Sources: `paper/ninth/paper.md` (D11), `paper/ninth/claim_ledger.md`,
 //! `paper/tenth/paper.md` (D12), `paper/tenth/claim_ledger.md` (C-L2),
 //! `lean4/Ninth/Compare.lean`, `lean4/Tenth/Compare.lean`,
-//! `lean4/WitnessedDifference/H3SeedNinthTenth.lean`,
+//! `fm/lean/WitnessedDifference/H3SeedNinthTenth.lean`,
 //! `evidence/ninth/counts.csv`, `evidence/tenth/tagged.json`.
 //!
 //! Ninth task: evaluate the two-term closed form at every total, including 7 and 8.

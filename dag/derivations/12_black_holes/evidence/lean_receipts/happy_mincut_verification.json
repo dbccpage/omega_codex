@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/BlackHoles/HappyMincut.lean",
+  "source": "fm/lean/HappyMincut.lean",
   "source_sha256": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
   "direct_imports": {},
   "import_closure": {},

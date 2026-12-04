@@ -65,7 +65,7 @@
     {
       "content_sha256": "d429923b4e7eb764e89ba1dca2adec36f31d04d4d8509d4d378b58171ccf798b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrIP3ReferenceEngine/P3Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrIP3ReferenceEngine/P3Oracle.lean",
       "role": "document_reference"
     },
     {

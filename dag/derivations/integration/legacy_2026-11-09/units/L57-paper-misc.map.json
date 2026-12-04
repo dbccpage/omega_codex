@@ -68,7 +68,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:tower_persists (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:tower_persists (DER-17)"
    },
    "verdict": "DUPLICATE",
    "reason": "Theorem already reconstructed in Omega; the legacy scope caveat (support-invisible difference) is missing there, see errors."
@@ -130,7 +130,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:support_determines (DER-16)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:support_determines (DER-16)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "support part is duplicate; repairFamily tie-retention and WEquiv invariance (equiv_repairFamily) are absent from Omega."
@@ -162,7 +162,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:panel_equiv (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:panel_equiv (DER-17)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the equivalence-relation law; the certification-equals-joint-quotient and outside-column countermodel are missing."
@@ -179,7 +179,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:tag_separates_reified_modes (DER-09)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:tag_separates_reified_modes (DER-09)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "DER-09 has the hierarchy but not the stepper identity untagged-reify = occurrence; one small lemma."
@@ -197,7 +197,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:min_witnessed_route_closes (DER-23)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:min_witnessed_route_closes (DER-23)"
    },
    "verdict": "DUPLICATE",
    "reason": "Lean core is in Omega DER-23; the target-relative minimum table is Python-bounded only."
@@ -214,7 +214,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:generation_never_dries/finite_marks_outrun/valued_marks_collapse_generation (DER-23)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:generation_never_dries/finite_marks_outrun/valued_marks_collapse_generation (DER-23)"
    },
    "verdict": "DUPLICATE",
    "reason": "All 16 Generator theorems are present in Omega."
@@ -279,7 +279,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence (DER-05)"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence (DER-05)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "ZeroRel is duplicate; the ActiveObstruction conjunction with independence countermodels and proposal-not-transition discipline are absent."
@@ -296,7 +296,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit (TFQ-0553)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit (TFQ-0553)"
    },
    "verdict": "DUPLICATE",
    "reason": "Special case n=3, m=2 of Omega's general pigeonhole resolution limit."
@@ -312,7 +312,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PointedRelation.lean:pointed_relation_independence; lean4/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm"
+    "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:pointed_relation_independence; fm/lean/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has fragments (DER-01, TFQ-0537) but no settled 72-cell matrix with minimum-carrier facts."
@@ -623,7 +623,7 @@
     "DER-16"
    ],
    "depends_on_omega": [
-    "lean4/InternalMetatheory.lean"
+    "fm/lean/Studies/InternalMetatheory.lean"
    ],
    "est_decls": 25,
    "value": "high",
@@ -648,7 +648,7 @@
     "DER-26"
    ],
    "depends_on_omega": [
-    "lean4/ProfilePreorderAndGenerator.lean"
+    "fm/lean/Studies/ProfilePreorderAndGenerator.lean"
    ],
    "est_decls": 18,
    "value": "high",
@@ -663,14 +663,14 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean"
+    "fm/lean/ApartnessSchemaPrices.lean"
    ],
    "dag_attach": [
     "DER-05",
     "DER-01"
    ],
    "depends_on_omega": [
-    "lean4/ZeroEquivalence.lean"
+    "fm/lean/Studies/ZeroEquivalence.lean"
    ],
    "est_decls": 8,
    "value": "high",
@@ -694,8 +694,8 @@
     "DER-43"
    ],
    "depends_on_omega": [
-    "lean4/PrimitiveDifference.lean",
-    "lean4/WitnessedDifference/PointedRelation.lean"
+    "fm/lean/PrimitiveDifference.lean",
+    "fm/lean/Math/WitnessedDifference/PointedRelation.lean"
    ],
    "est_decls": 40,
    "value": "medium",
@@ -718,7 +718,7 @@
     "DER-17"
    ],
    "depends_on_omega": [
-    "lean4/InternalMetatheory.lean"
+    "fm/lean/Studies/InternalMetatheory.lean"
    ],
    "est_decls": 22,
    "value": "medium",
@@ -734,7 +734,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/InternalMetatheory.lean (append)",
+    "fm/lean/Studies/InternalMetatheory.lean (append)",
     "dag: DER-17 statement scope + OWED/IMAGINED node"
    ],
    "dag_attach": [
@@ -742,7 +742,7 @@
     "IMG-10"
    ],
    "depends_on_omega": [
-    "lean4/InternalMetatheory.lean"
+    "fm/lean/Studies/InternalMetatheory.lean"
    ],
    "est_decls": 3,
    "value": "medium",

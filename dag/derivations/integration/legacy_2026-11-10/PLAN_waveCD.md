@@ -38,7 +38,7 @@ Partial overlaps that the builder must check before writing (each named in the s
 | C10 | Coherent non-trivial Z/2 associator | high | none | WitnessedDifference/Z2Associator.lean |
 | C11 | Forward-difference certificates over Omega's Q | medium | none | WitnessedDifference/ForwardDifferenceCertificates.lean |
 | C12 | Prefix vs endpoint admissibility for signed histories | high | none | WitnessedDifference/PrefixEndpointAdmissibility.lean |
-| C13 | Side-record minimum 2^b ≥ max fibre multiplicity; code-count minimum | high | pigeonhole_inj_le, DER-184 | lean4/SideRecordMinimum.lean (root lean_lib) |
+| C13 | Side-record minimum 2^b ≥ max fibre multiplicity; code-count minimum | high | pigeonhole_inj_le, DER-184 | fm/lean/Math/InformationTheory/SideRecordMinimum.lean (root lean_lib) |
 | C14 | Separated words force a DFA state lower bound (4 and 8 fixtures) | high | none | Computation/SeparatedWordsStateBound.lean |
 | C15 | Sorting-network obstructions, n = 4 minimum 5, zero-one principle | medium | none | Computation/SortingNetworkObstructions.lean |
 | C16 | Minkowski repair identities over Q | medium | none | WitnessedDifference/MinkowskiRepair.lean |

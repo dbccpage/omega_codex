@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality"
    },
    "verdict": "DUPLICATE",
    "reason": "Hollow-tetrahedron Phi2=1 is the strong duality min=|bianchiCharge| at unit face; fused case is a finite instance only."
@@ -86,7 +86,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_3cocycle_exact_iff (full Delta4 only)"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_3cocycle_exact_iff (full Delta4 only)"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-05/higher-phi-k-sphere-duals, which already proposes the boundary-of-Delta4 Phi3=1 slice; do not duplicate."
@@ -481,7 +481,7 @@
     "DER-55"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+    "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean"
    ],
    "est_decls": 8,
    "value": "low",

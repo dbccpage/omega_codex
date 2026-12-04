@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Statement mutations on `lean4/WitnessedDifference/LorentzSprinklingObstruction.lean` (`DER-15030`, `DER-15031`, `DER-15032`, `DER-15033`) that must fail to compile. Each mutation drops a required hypothesis or replaces a verified constant w",
+    "purpose": "Statement mutations on `fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean` (`DER-15030`, `DER-15031`, `DER-15032`, `DER-15033`) that must fail to compile. Each mutation drops a required hypothesis or replaces a verified constant w",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -57,9 +57,41 @@
         ]
       },
       "sha256": "23488959cbcc27dea4e9482cb99d2956e79b9858820514a7bfa44adfa9732a44"
+    },
+    {
+      "bytes": 1325,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs\",\n    \"sha256\": \"7e54b9c87b7d5c45a22bab73c21cc62fc76c7eb2f9e07c4a5a6651d622e46204\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Statement mutations on `fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean` (`DER-15030`, `DER-15031`, `DER-15032`, `DER-15033`) that must fail to compile. Each mutation drops a required hypothesis or replaces a verified constant w\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"mutation_anchors_occur_exactly_once\",\n    \"original_compiles_and_mutations_fail_to_compile\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
+          "sha256": "7e54b9c87b7d5c45a22bab73c21cc62fc76c7eb2f9e07c4a5a6651d622e46204"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Statement mutations on `fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean` (`DER-15030`, `DER-15031`, `DER-15032`, `DER-15033`) that must fail to compile. Each mutation drops a required hypothesis or replaces a verified constant w",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "mutation_anchors_occur_exactly_once",
+          "original_compiles_and_mutations_fail_to_compile"
+        ]
+      },
+      "sha256": "1c4a2a731b325a53e27b1e030c18404e092120aa6b9c12d926afcd8c1f330e30"
     }
   ],
-  "current_contract": "23488959cbcc27dea4e9482cb99d2956e79b9858820514a7bfa44adfa9732a44",
+  "current_contract": "1c4a2a731b325a53e27b1e030c18404e092120aa6b9c12d926afcd8c1f330e30",
   "current_scoring": "7cd59e9f107c8c129a18b4bc24c882f27ba7ee407e6d99cbad8075feaf75f989",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

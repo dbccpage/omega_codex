@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/EventEffects.lean",
+  "artifact": "fm/lean/Math/Tfqm/EventEffects.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/EventEffects.lean",
+      "path": "fm/lean/Math/Tfqm/EventEffects.lean",
       "sha256": "4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02",
       "language": "Lean 4"
     },
@@ -29,7 +29,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/EventEffects.lean at sha256 4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/EventEffects.lean at sha256 4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -38,7 +38,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/EventEffects.lean",
+        "path": "fm/lean/Math/Tfqm/EventEffects.lean",
         "sha256": "4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02"
       }
     ]
@@ -223,10 +223,59 @@
       "original_paths": [
         "lean4/Tfqm/EventEffects.lean"
       ]
+    },
+    {
+      "bytes": 1421,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/EventEffects.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/EventEffects.lean\",\n    \"sha256\": \"4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:EventEffects\",\n  \"symbols\": [\n    \"replay\",\n    \"EventEquivalent\",\n    \"TraceEquivalent\",\n    \"Commute\",\n    \"Absorbing\",\n    \"eventEquivalent_refl\",\n    \"eventEquivalent_symm\",\n    \"eventEquivalent_trans\",\n    \"replay_append\",\n    \"eventEquivalent_replay_congruence\",\n    \"commute_allows_adjacent_swap\",\n    \"replay_absorbing\",\n    \"traceEquivalent_refl\",\n    \"traceEquivalent_trans\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/EventEffects.lean at sha256 4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/EventEffects.lean\",\n      \"sha256\": \"4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/EventEffects.lean",
+          "sha256": "4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:EventEffects",
+        "symbols": [
+          "replay",
+          "EventEquivalent",
+          "TraceEquivalent",
+          "Commute",
+          "Absorbing",
+          "eventEquivalent_refl",
+          "eventEquivalent_symm",
+          "eventEquivalent_trans",
+          "replay_append",
+          "eventEquivalent_replay_congruence",
+          "commute_allows_adjacent_swap",
+          "replay_absorbing",
+          "traceEquivalent_refl",
+          "traceEquivalent_trans",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/EventEffects.lean at sha256 4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/EventEffects.lean",
+            "sha256": "4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02"
+          }
+        ]
+      },
+      "sha256": "dca0bc751b17252d8e0ed1690a46ce0ce9109a179ad6aa862f7056f7cfc1f2a3"
     }
   ],
-  "current_contract": "42f89d42f8d583b76597db304d508ab812bf21793b1f177803f55a561881f53a",
-  "current_scoring": "8b87cc1220aeec75bc0f00bb67ff919815a5676ea05abc2adc1148628753a47c",
+  "current_contract": "dca0bc751b17252d8e0ed1690a46ce0ce9109a179ad6aa862f7056f7cfc1f2a3",
+  "current_scoring": "0b2f156541c1fc16b43c31040f5b22b5df91fe9d142f1b4b09099c1a6419b48b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -442,6 +491,57 @@
       "original_paths": [
         "lean4/Tfqm/EventEffects.lean"
       ]
+    },
+    {
+      "bytes": 1153,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/EventEffects.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/EventEffects.lean\",\n    \"sha256\": \"4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 128,\n    \"size_bytes\": 4375,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/EventEffects.lean\",\n      \"sha256\": \"4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/EventEffects.lean",
+          "sha256": "4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 128,
+          "size_bytes": 4375,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/EventEffects.lean",
+            "sha256": "4c55c8d6deda4ec44b92f02fb7e6251418efceb8d08bf65dc370a87dbc06ca02"
+          }
+        ]
+      },
+      "sha256": "0b2f156541c1fc16b43c31040f5b22b5df91fe9d142f1b4b09099c1a6419b48b"
     }
   ]
 }

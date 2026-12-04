@@ -62,8 +62,8 @@ New OWED ids: `OWE-18` to `OWE-46` (29 nodes), assigned from the next free id on
 | V02-cost-bound-attainment | node made | `OWE-41` `OBSTRUCTION-READINGS-COST-BOUND-ATTAINMENT-EVERY-TARGET` | H3V7N5QF@e38945d lean4/Seventeenth/Embed.lean:85 and :94; WAVE2_REPORT section 8 item 2 |
 | V03-eighth-seed-forms | node made | `OWE-42` `TWO-RELATION-COST-ADDITIVITY-WITH-GIVEN-NAMES` | H3V7N5QF@e38945d lean4/Eighth/Cost.lean:49 and lean4/Eighth/Reach.lean:84; WAVE2_REPORT section 8 item 2 |
 | V04-capacity-matching-construction | node made | `OWE-43` `WINDOW-CAPACITY-THRESHOLD-MATCHING-CONSTRUCTION` | 19L57G1@217130a research/two_theorems/CLAIMS.md (TT-07, TT-07c, TT-07o); research/integration/legacy_2026-11-09/PLAN.md section 4 |
-| V05-Bl-cells | node made | `OWE-44` `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS` | 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md; lean4/WitnessedDifference/NineReadings.lean:37-52; PLAN.md:238 |
-| V06-horn-converse | node made | `OWE-45` `HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY` | 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:489-497; lean4/HornSoundnessTransfer.lean:84-92 |
+| V05-Bl-cells | node made | `OWE-44` `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS` | 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md; fm/lean/WitnessedDifference/NineReadings.lean:37-52; PLAN.md:238 |
+| V06-horn-converse | node made | `OWE-45` `HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY` | 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:489-497; fm/lean/Math/Logic/HornSoundnessTransfer.lean:84-92 |
 | V07-noether-smooth-tier | node made | `OWE-46` `SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER` | 19L57G1@217130a research/conservation_ladder/CLAIMS.md:37; WAVE2_REPORT section 8 item 2 |
 
 ## 2. Nodes made (29)
@@ -83,9 +83,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Legacy row AI-18o is OPEN, candidate construction is the closure of the same answers, not in Lean (`19L57G1:research/actor_institution/CLAIMS.md:41`, `AI-18o`): "an evaluator computed from any partition-fixing transcript that is sharp for every consistent actor"
   - Legacy finite check covers transcripts on n <= 5 only (`19L57G1:research/actor_institution/CLAIMS.md:40`, `AI-18c`): "over every transcript on 'n <= 5' points asking each pair at most once"
-  - The merged module lists the converse as OPEN/OWED (`lean4/WitnessedDifference/ProbeAcquisition.lean:68`, `acquires_implies_fixes`): "OPEN/OWED: converse of 'acquires_implies_fixes' (an evaluator computed from a partition-fixing transcript)"
-  - Necessity half as carried (`lean4/WitnessedDifference/ProbeAcquisition.lean:517`, `acquires_implies_fixes`): "(hyp : ∀ p, Consistent T p → Sharp n E p) : Fixes n T"
-  - A transcript-computed evaluator exists in the module (sameT) and is carried sharp on the complete table only (`lean4/WitnessedDifference/ProbeAcquisition.lean:482`, `complete_table_acquires`): "Sharp n (sameT (runP (scripted (allPairs n)) p (allPairs n).length)) p"
+  - The merged module lists the converse as OPEN/OWED (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:68`, `acquires_implies_fixes`): "OPEN/OWED: converse of 'acquires_implies_fixes' (an evaluator computed from a partition-fixing transcript)"
+  - Necessity half as carried (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:517`, `acquires_implies_fixes`): "(hyp : ∀ p, Consistent T p → Sharp n E p) : Fixes n T"
+  - A transcript-computed evaluator exists in the module (sameT) and is carried sharp on the complete table only (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:482`, `complete_table_acquires`): "Sharp n (sameT (runP (scripted (allPairs n)) p (allPairs n).length)) p"
 
 ### OWE-19 `PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT`
 
@@ -101,9 +101,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Legacy rows: AI-19 refutes exactly-N; AI-19c finite check of at-most-N on n <= 6; AI-19o general case OPEN, not in Lean (`19L57G1:research/actor_institution/CLAIMS.md:44`, `AI-19o`): "the "at most 'N'" count for every 'n', and the "exactly 'N'" count for every 'N < n'"
   - Legacy finite model computes the game value under at-most-N and exactly-N promises (`19L57G1:research/actor_institution/model.py:240`, `acquisition_values`): "Exact game values for 'n ≤ max_n': with no promise, with "at most N"
-  - Omega defines promisedCount and refutes the exactly-N reading at n = N = 2 only (`lean4/WitnessedDifference/ProbeAcquisition.lean:551`, `promised_count_refuted`): "promisedCount 2 2 = 1 ∧"
-  - Omega carries the unpromised worst-case cost (all actors on the range) (`lean4/WitnessedDifference/ProbeAcquisition.lean:491`, `acquisition_cost_exact`): "theorem acquisition_cost_exact (n : Nat) :"
-  - Module states exact-N refutation beyond n = N = 2 is not carried (`lean4/WitnessedDifference/ProbeAcquisition.lean:56`, `promised_count_refuted`): "only 'n = N = 2' is decided here"
+  - Omega defines promisedCount and refutes the exactly-N reading at n = N = 2 only (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:551`, `promised_count_refuted`): "promisedCount 2 2 = 1 ∧"
+  - Omega carries the unpromised worst-case cost (all actors on the range) (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:491`, `acquisition_cost_exact`): "theorem acquisition_cost_exact (n : Nat) :"
+  - Module states exact-N refutation beyond n = N = 2 is not carried (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:56`, `promised_count_refuted`): "only 'n = N = 2' is decided here"
   - No at-most-N promise game in lean4: grep returned only an unrelated atMostOne in AdaptiveQueryBudget (`lean4/`, `atMost`): "none relevant"
   - PLAN.md records that AI-19 refutes only the exactly-N reading and at-most-N stays OPEN (`research/integration/legacy_2026-11-09/PLAN.md:239`, `AI-19`): "AI-19 refutes only the "exactly N" reading; "at most N" stays OPEN."
 
@@ -121,7 +121,7 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
   - Legacy states the criterion and calls it a conjecture, not a Lean theorem (`19L57G1:research/exchange_coefficients/EXCHANGE_SIGN_INDEX.md:86`, `linear_forest`): "rephasing exists exactly when every connected site component is a path or"
   - Legacy names the next step as formalizing the criterion (`19L57G1:research/exchange_coefficients/EXCHANGE_SIGN_INDEX.md:114`, `linear_forest`): "The next useful extension is to formalize the linear-forest criterion"
   - Rephasing class is diagonal +-1 only, basis is sorted two-occupant (`19L57G1:research/exchange_coefficients/EXCHANGE_SIGN_INDEX.md:39`, `M(G)`): "The allowed presentation change is only a diagonal basis rephasing by '+1'"
-  - Omega carries the Z/2 gauge iff every closed walk is even, under the supplied RootPaths admission (`lean4/WitnessedDifference/SignedGraphBalance.lean:310`, `gauge_iff_even_closed`): "theorem gauge_iff_even_closed (es : List Edge) (rt : Nat → Nat) (path : Nat → List Step)"
+  - Omega carries the Z/2 gauge iff every closed walk is even, under the supplied RootPaths admission (`fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean:310`, `gauge_iff_even_closed`): "theorem gauge_iff_even_closed (es : List Edge) (rt : Nat → Nat) (path : Nat → List Step)"
   - No linear-forest or rephasing statement found in Omega (`lean4/ scripts/ docs/`, `linear_forest`): "no match"
   - The unit map lists the item as open with admissions two occupants, sorted basis, diagonal +-1 only (`research/integration/legacy_2026-11-09/units/L57-research-06.map.json`, `L57-research-06/ec-linear-forest-conjecture`): "Conjecture: the two-occupant exchange matrix of G is diagonally"
 
@@ -139,11 +139,11 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Legacy leftover X-1 describes the enumeration and its completeness, price one moderate rung (`19L57G1:research/second_index/STATUS.md:138`, `X-1`): "... it complete would discharge the hypothesis of ..."
   - Legacy theorem keeps existence conditional on decidability of HasDemand (`19L57G1:research/second_index/lean/SecondIndex/Index.lean:521`, `first_demand_exists_when_a_demand_is_decidable`): "THE HYPOTHESIS IS NOT DISCHARGED HERE."
-  - Omega's HasDemand is an existential Prop over pairs (`lean4/WitnessedDifference/RungIso.lean:1044`, `HasDemand`): "def HasDemand (S : Stake) (r : RungRegime) : Prop :="
-  - Separability is existential over well-formed contexts, wfCtx is decidable (`lean4/WitnessedDifference/RungIso.lean:242`, `separable`): "∃ c : RungCtx, wfCtx r c ∧"
-  - Omega's computed first index uses the unary Boolean reading, not full contexts (`lean4/WitnessedDifference/WdpBatch10.lean:124`, `unarySeparatedBool`): "Whether a single unary context '⟨f, [none]⟩' separates 'i' and 'j' in regime 'r'."
+  - Omega's HasDemand is an existential Prop over pairs (`fm/lean/WitnessedDifference/RungIso.lean:1044`, `HasDemand`): "def HasDemand (S : Stake) (r : RungRegime) : Prop :="
+  - Separability is existential over well-formed contexts, wfCtx is decidable (`fm/lean/WitnessedDifference/RungIso.lean:242`, `separable`): "∃ c : RungCtx, wfCtx r c ∧"
+  - Omega's computed first index uses the unary Boolean reading, not full contexts (`fm/lean/WitnessedDifference/WdpBatch10.lean:124`, `unarySeparatedBool`): "Whether a single unary context '⟨f, [none]⟩' separates 'i' and 'j' in regime 'r'."
   - No decision instance for HasDemand or Demand in lean4 (`lean4/`, `Decidable (HasDemand`): "no match"
-  - Demand-inertia module lists its own limits without any decision procedure (`lean4/WitnessedDifference/StakeDemandInertia.lean:93`, `demand_iff_apart_of_no_insts`): "## Not carried, OPEN, OWED"
+  - Demand-inertia module lists its own limits without any decision procedure (`fm/lean/WitnessedDifference/StakeDemandInertia.lean:93`, `demand_iff_apart_of_no_insts`): "## Not carried, OPEN, OWED"
 
 ### OWE-22 `UNARY-BOOLEAN-SEPARATION-CONVERSE-ARITY-ONE`
 
@@ -158,8 +158,8 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Legacy Y-4: Boolean checks are sound, no converse carried; arity-one converse is within reach and a first piece of X-1 (`19L57G1:research/second_iso/STATUS.md:190`, `Y-4`): "a check"
   - Legacy carries the arity-one collapse lemma for the soundness side (`19L57G1:research/second_iso/lean/SecondIso/Check.lean:166`, `collapsed_of_unary`): "theorem collapsed_of_unary (r : Regime) (hu : ∀ a ∈ r.forms, a = 1)"
-  - Omega carries soundness of the unary Boolean reading on well-formed regimes (`lean4/WitnessedDifference/RungIso.lean:1487`, `unarySeparated_separable`): "theorem unarySeparated_separable {r : RungRegime} (hwf : wf r) {i j : Nat}"
-  - Omega's fixture: converse of that soundness fails on a well-formed regime with a binary form (`lean4/WitnessedDifference/RungIso.lean:1526`, `unary_reading_differs`): "the converse of 'unarySeparated_separable' fails"
+  - Omega carries soundness of the unary Boolean reading on well-formed regimes (`fm/lean/WitnessedDifference/RungIso.lean:1487`, `unarySeparated_separable`): "theorem unarySeparated_separable {r : RungRegime} (hwf : wf r) {i j : Nat}"
+  - Omega's fixture: converse of that soundness fails on a well-formed regime with a binary form (`fm/lean/WitnessedDifference/RungIso.lean:1526`, `unary_reading_differs`): "the converse of 'unarySeparated_separable' fails"
   - grep for the legacy arity-one lemmas in lean4 and receipts found nothing (`lean4/ docs/`, `collapsed_of_unary`): "no match"
 
 ### OWE-23 `STAKE-RULES-E2-E5-E6-E7-E9-READINGS-ISO-INVARIANCE`
@@ -174,10 +174,10 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Existing OWED nodes checked: OWE-07 and OWE-13 do not concern stake-rule readings; no OWE node is a duplicate.
 - Evidence:
   - Legacy G-3 lists the five rules, says E6's invariance stays OPEN, price moderate (`19L57G1:research/second_engine/STATUS.md:243`, `G-3`): "the other five rules in Lean."
-  - Omega: the five rules that read profile emptiness, size or class count have no reading (`lean4/WitnessedDifference/GenesisIsoTransport.lean:106`, `readings_cover_orbit_cells`): "the five rules"
-  - Omega: E6 stays OPEN, no reading and no result (`lean4/WitnessedDifference/GenesisIsoTransport.lean:95`, `readings_cover_orbit_cells`): "'E6' stays OPEN: it has no"
-  - Omega's declared observable table for the nine rules (`lean4/WitnessedDifference/WdpBatch9.lean:308`, `primaryObservable`): "| .E9 => .classCount"
-  - Omega carries E1, E3, E4, E8 readings with invariance (`lean4/WitnessedDifference/GenesisIsoTransport.lean:32`, `e3_carried`): "'e1_carried', 'e3_carried', 'e4_carried', 'e8_carried'"
+  - Omega: the five rules that read profile emptiness, size or class count have no reading (`fm/lean/WitnessedDifference/GenesisIsoTransport.lean:106`, `readings_cover_orbit_cells`): "the five rules"
+  - Omega: E6 stays OPEN, no reading and no result (`fm/lean/WitnessedDifference/GenesisIsoTransport.lean:95`, `readings_cover_orbit_cells`): "'E6' stays OPEN: it has no"
+  - Omega's declared observable table for the nine rules (`fm/lean/WitnessedDifference/WdpBatch9.lean:308`, `primaryObservable`): "| .E9 => .classCount"
+  - Omega carries E1, E3, E4, E8 readings with invariance (`fm/lean/WitnessedDifference/GenesisIsoTransport.lean:32`, `e3_carried`): "'e1_carried', 'e3_carried', 'e4_carried', 'e8_carried'"
 
 ### OWE-24 `ENGINE-CLASS-SIMULATION-MORPHISM-INITIAL-MEMBER`
 
@@ -192,10 +192,10 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Legacy G-5 and the stated price (`19L57G1:research/second_engine/STATUS.md:249`, `G-5`): "A behavioural simulation of one"
   - Legacy morphisms are inclusions of declarations only (`19L57G1:research/second_engine/STATUS.md:58`, `G-5`): "*Morphisms.* Inclusions of declarations, and nothing else."
-  - Omega: no member is initial under declaration inclusion (`lean4/WitnessedDifference/WdpBatch12.lean:123`, `engine_not_subset_opposite_measure`): "engineDeclSubsetBool e { e with measure := !e.measure } = false"
-  - Omega's EngineDecl has four declaration fields and no run semantics (`lean4/WitnessedDifference/WdpBatch12.lean:40`, `EngineDecl`): "structure EngineDecl where"
-  - Class of 144 members with the no-initial conjunct carried (`lean4/WitnessedDifference/WdpBatch12.lean:144`, `c1_engine_class_144_and_no_initial`): "allEngines.length = 144"
-  - The word simulation occurs in lean4 only in the unrelated monotone-host module (grep file list) (`lean4/WitnessedDifference/SimulationCycleCollapse.lean`, `Simulat`): "one file"
+  - Omega: no member is initial under declaration inclusion (`fm/lean/WitnessedDifference/WdpBatch12.lean:123`, `engine_not_subset_opposite_measure`): "engineDeclSubsetBool e { e with measure := !e.measure } = false"
+  - Omega's EngineDecl has four declaration fields and no run semantics (`fm/lean/WitnessedDifference/WdpBatch12.lean:40`, `EngineDecl`): "structure EngineDecl where"
+  - Class of 144 members with the no-initial conjunct carried (`fm/lean/WitnessedDifference/WdpBatch12.lean:144`, `c1_engine_class_144_and_no_initial`): "allEngines.length = 144"
+  - The word simulation occurs in lean4 only in the unrelated monotone-host module (grep file list) (`fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean`, `Simulat`): "one file"
 
 ### OWE-25 `RULE-LABEL-MAP-CAPABILITY-FINER-COUNT`
 
@@ -211,9 +211,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Source names G-6 as a finer count with a label-map capability (`19L57G1:research/second_engine/STATUS.md:252`): "G-6, a finer count. A capability for the label map of a rule"
   - Source states members reading E-three and E-four declare identical capability lists (`19L57G1:research/second_engine/lean/SecondEngine/Census.lean:149`, `same_caps_e3_e4`): "(Decl.mk .e3 m v g w).caps = (Decl.mk .e4 m v g w).caps"
-  - Omega carries that E3 and E4 give different demand verdicts on a collapsed one-orbit pair, so the difference is stated but not as a capability (`lean4/WitnessedDifference/GenesisIsoTransport.lean:296`, `e3_e4_differ_on_collapsed_orbit`): "ReadDemand E4 r i j /\ Not ReadDemand E3 r i j"
-  - Omega's rule table gives E3 and E4 the same observable (pair-orbit membership) (`lean4/WitnessedDifference/GenesisIsoTransport.lean:42`, `ruleReading_observables`): "pair-orbit membership for 'E3' and 'E4'"
-  - Omega counts observables per rule, not label maps (`lean4/WitnessedDifference/WdpBatch12.lean:54`, `ruleObsCount`): "def ruleObsCount (r : StakeMenuRule) : Nat := (ruleObservables r).length"
+  - Omega carries that E3 and E4 give different demand verdicts on a collapsed one-orbit pair, so the difference is stated but not as a capability (`fm/lean/WitnessedDifference/GenesisIsoTransport.lean:296`, `e3_e4_differ_on_collapsed_orbit`): "ReadDemand E4 r i j /\ Not ReadDemand E3 r i j"
+  - Omega's rule table gives E3 and E4 the same observable (pair-orbit membership) (`fm/lean/WitnessedDifference/GenesisIsoTransport.lean:42`, `ruleReading_observables`): "pair-orbit membership for 'E3' and 'E4'"
+  - Omega counts observables per rule, not label maps (`fm/lean/WitnessedDifference/WdpBatch12.lean:54`, `ruleObsCount`): "def ruleObsCount (r : StakeMenuRule) : Nat := (ruleObservables r).length"
 
 ### OWE-26 `FEEDBACK-RECORD-CARRYING-CRITERION-SUFFICIENCY`
 
@@ -229,9 +229,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Source records O3 as open: sufficiency in Lean, computed on 27 889 pairs, necessity via mass (`H3V7N5QF:paper/sixteenth/claim_ledger.md:101`): "The sufficiency half of the carrying criterion in Lean"
   - Source section 13 states O3 and that necessity is through the mass, not through the map (`H3V7N5QF:paper/sixteenth/paper.md:461`): "O3. The sufficiency half of the carrying criterion in Lean"
-  - Omega carries mass monotonicity along runs (`lean4/WitnessedDifference/FeedbackRecordCost.lean:745`, `reach16_mass_le`): "s.mass <= t.mass"
-  - Omega carries reachability from the empty state for well formed targets (`lean4/WitnessedDifference/FeedbackRecordCost.lean:418`, `result16_iff`): "(exists k, Reach16 empty16 g k) <-> g.WF"
-  - Omega's reachability module lists reach16_admit_all as not carried (`lean4/WitnessedDifference/FeedbackRecordReach.lean:71`, `reach16_admit_all`): "'reach16_admit_all' (admitting every leftover reaches an empty-record state)"
+  - Omega carries mass monotonicity along runs (`fm/lean/WitnessedDifference/FeedbackRecordCost.lean:745`, `reach16_mass_le`): "s.mass <= t.mass"
+  - Omega carries reachability from the empty state for well formed targets (`fm/lean/WitnessedDifference/FeedbackRecordCost.lean:418`, `result16_iff`): "(exists k, Reach16 empty16 g k) <-> g.WF"
+  - Omega's reachability module lists reach16_admit_all as not carried (`fm/lean/WitnessedDifference/FeedbackRecordReach.lean:71`, `reach16_admit_all`): "'reach16_admit_all' (admitting every leftover reaches an empty-record state)"
 
 ### OWE-27 `RUNG-REGIME-CLASS-COUNT-REPRESENTATIVE-LIST-LENGTH`
 
@@ -248,10 +248,10 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Source row: class count as a number is not carried as a theorem, no decision procedure for collapse (`19L57G1:research/second_profile/CLAIM_LEDGER.md:88`): "PRF-9 | Whether any two representative lists of one regime have one length"
   - Source item T-1 needs a decision for collapse or a counting argument, price small after X-1 (`19L57G1:research/second_profile/STATUS.md:193`): "T-1, the class count as a number in Lean"
-  - Omega states the gap in its module docstring (`lean4/WitnessedDifference/TwoNessFloor.lean:105`): "no two representative lists of one regime are shown to have the same length"
-  - Omega defines representative lists and carries their image along Iso with equal length (`lean4/WitnessedDifference/TwoNessFloor.lean:401`, `reps_iso`): "(l.map sigma.dmap).length = l.length"
-  - Omega's collapse quantifies over all well formed contexts of a regime (`lean4/WitnessedDifference/RungIso.lean:247`, `collapsed`): "forall c, wfCtx r c -> (derivableRung r (plugCtx c d) <-> ...)"
-  - Search: grep for collapsedDec, Decidable (collapsed, decideCollapse in lean4/ found only the Regime4 instances at MinimalSeparation.lean:957, none on RungRegime (`lean4/MinimalSeparation.lean:957`): "instance (r : Regime4) (d d' : Nat) : Decidable (collapsed4 r d d')"
+  - Omega states the gap in its module docstring (`fm/lean/WitnessedDifference/TwoNessFloor.lean:105`): "no two representative lists of one regime are shown to have the same length"
+  - Omega defines representative lists and carries their image along Iso with equal length (`fm/lean/WitnessedDifference/TwoNessFloor.lean:401`, `reps_iso`): "(l.map sigma.dmap).length = l.length"
+  - Omega's collapse quantifies over all well formed contexts of a regime (`fm/lean/WitnessedDifference/RungIso.lean:247`, `collapsed`): "forall c, wfCtx r c -> (derivableRung r (plugCtx c d) <-> ...)"
+  - Search: grep for collapsedDec, Decidable (collapsed, decideCollapse in lean4/ found only the Regime4 instances at MinimalSeparation.lean:957, none on RungRegime (`fm/lean/Studies/MinimalSeparation.lean:957`): "instance (r : Regime4) (d d' : Nat) : Decidable (collapsed4 r d d')"
 
 ### OWE-28 `NATURAL-SECTION-HOLONOMY-WITHOUT-ROOT-CHOICE`
 
@@ -264,9 +264,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: section_iff_loops_fixed is carried only under hroot (roots constant along arrows), which the module keeps so that the derivation uses no choice. The report and the docstring both say the statement without hroot holds classically via a base root per component and is not carried; the item to record is the choice-free (or explicitly choice-priced) form, not the classical statement itself. Checked: the classical statement is not carried, so the record does not claim it.
 - Existing OWED nodes checked: OWE-08 (endogenous sheet-flip holonomy forcing and ten-stick carrier selection) is about forcing a flip from the dynamics and selecting a carrier beyond n = 3, not about whether the holonomy criterion needs a root hypothesis, so it is not a duplicate. OWE-01 (host substrate) is the general constructive-host admission and does not name this criterion. OWE-05, OWE-06, OWE-07, OWE-09, OWE-10, OWE-12 to OWE-17 concern other carriers and bridges, none about the criterion of a forest family.
 - Evidence:
-  - Docstring: hroot is sufficient and kept for choice-freeness; the hroot-free form is not carried, it would use Classical.choice (`lean4/WitnessedDifference/NaturalSectionHolonomy.lean:63`, `section_iff_loops_fixed`): "the statement without it holds classically (by choosing a base root per component) and is not carried here"
-  - The carried theorem has hroot as a hypothesis and concludes the loop-fixed form (`lean4/WitnessedDifference/NaturalSectionHolonomy.lean:254`, `section_iff_loops_fixed`): "(hroot : ∀ {i j : D.Obj}, D.Hom i j → T.root i = T.root j)"
-  - OPEN list of the module names the hroot-free criterion (`lean4/WitnessedDifference/NaturalSectionHolonomy.lean:84`, `section_iff_loops_fixed`): "the holonomy criterion without 'hroot' (holds classically)"
+  - Docstring: hroot is sufficient and kept for choice-freeness; the hroot-free form is not carried, it would use Classical.choice (`fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:63`, `section_iff_loops_fixed`): "the statement without it holds classically (by choosing a base root per component) and is not carried here"
+  - The carried theorem has hroot as a hypothesis and concludes the loop-fixed form (`fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:254`, `section_iff_loops_fixed`): "(hroot : ∀ {i j : D.Obj}, D.Hom i j → T.root i = T.root j)"
+  - OPEN list of the module names the hroot-free criterion (`fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:84`, `section_iff_loops_fixed`): "the holonomy criterion without 'hroot' (holds classically)"
   - Legacy states hroot as one base per component, needed only for the holonomy form (`19L57G1:research/natural_sections/STATUS.md:92`): "hroot : Hom a b → root a = root b"
   - Legacy theorem with hroot (`19L57G1:research/natural_sections/lean/NaturalSections.lean:346`): "(hroot : ∀ {a b : D.Obj}, D.Hom a b → T.root a = T.root b)"
   -  (`research/integration/legacy_2026-11-09/WAVE3_REPORT.md:492`): "true classically via a base root per component; uses Classical.choice, so not carried"
@@ -283,11 +283,11 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: The FamilyEmbedding docstring states the embedding with heterogeneous crossing carriers is untouched and both fixtures use one carrier. Checked a lead belief: HFamily and the walk and holonomy theory of NaturalSectionHolonomy already let the carrier vary with the object, so what is open is narrower than the general theory: no carried family has an inhabited arrow between objects of different carrier types, and the flat Family cannot express one.
 - Existing OWED nodes checked: OWE-08 concerns holonomy forcing from dynamics and carrier selection, not arrows between different carrier types of a presentation family; not a duplicate. OWE-10 (profile preorder, closure, continuum) and OWE-16 (quadratic-surd action) are about other carriers. No other OWE names heterogeneous crossing carriers.
 - Evidence:
-  - Docstring marks the embedding with heterogeneous crossing carriers OPEN, both fixtures one carrier (`lean4/WitnessedDifference/FamilyEmbedding.lean:48`, `natural_section_iff_embed`): "OPEN: embedding with heterogeneous crossing carriers (the sealed module's heterogeneous section) is untouched; both fixtures use one carrier."
-  - HFamily lets carrier and readout type vary with the object; PresIso has car : Bij X X' between possibly different carriers (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:200`, `HFamily`): "car : Obj → Type"
-  - The flat Family has one carrier X; so the embedding of a flat family is a one-carrier family (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:182`, `Family`): "structure Family (X R : Type) where"
-  - Walk transport theory is stated over HFamily, so general carriers are in scope of the theorems but not of any fixture (`lean4/WitnessedDifference/NaturalSectionHolonomy.lean:104`, `transport_append`): "variable {D : HFamily}"
-  - Fixture carriers of the holonomy module are Bool, Fin 3, Fin 4 within one family each (same carrier at every object) (`lean4/WitnessedDifference/NaturalSectionHolonomy.lean:566`, `squareFlip_no_natural_section`): "Same six objects, same carrier, same flip rule; only the site adjacency differs"
+  - Docstring marks the embedding with heterogeneous crossing carriers OPEN, both fixtures one carrier (`fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean:48`, `natural_section_iff_embed`): "OPEN: embedding with heterogeneous crossing carriers (the sealed module's heterogeneous section) is untouched; both fixtures use one carrier."
+  - HFamily lets carrier and readout type vary with the object; PresIso has car : Bij X X' between possibly different carriers (`fm/lean/FamilyClosureNaturality.lean:200`, `HFamily`): "car : Obj → Type"
+  - The flat Family has one carrier X; so the embedding of a flat family is a one-carrier family (`fm/lean/FamilyClosureNaturality.lean:182`, `Family`): "structure Family (X R : Type) where"
+  - Walk transport theory is stated over HFamily, so general carriers are in scope of the theorems but not of any fixture (`fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:104`, `transport_append`): "variable {D : HFamily}"
+  - Fixture carriers of the holonomy module are Bool, Fin 3, Fin 4 within one family each (same carrier at every object) (`fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:566`, `squareFlip_no_natural_section`): "Same six objects, same carrier, same flip rule; only the site adjacency differs"
   - Legacy: heterogeneous crossing-carrier open cell of the sealed module is untouched (`19L57G1:research/family_embedding/STATUS.md:87`): "The heterogeneous crossing-carrier OPEN of PresentationNaturality §14 is untouched: both fixtures use one carrier."
   - Legacy later work says carriers varying by object are covered as far as HFamily reaches (`19L57G1:research/natural_sections/STATUS.md:125`): "arrows crossing objects with different carriers -- are now covered by these theorems as far as 'HFamily' reaches"
 
@@ -303,8 +303,8 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Existing OWED nodes checked: OWE-08, OWE-10 and OWE-16 concern holonomy forcing, closure of profile preorders and a surd action respectively, not equality of presentation-isomorphism records or closure of families with relations; none is a duplicate.
 - Integration note: One of four nodes split from one grouped draft at review: the review found that the four parts of CF-18 need four discharges.
 - Evidence:
-  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
-  - OPEN list names the four parts of CF-18 (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
+  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`fm/lean/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
+  - OPEN list names the four parts of CF-18 (`fm/lean/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
   - Legacy ledger entry CF-18 (`19L57G1:research/closed_family/CLAIM_LEDGER.md:26`): "CF-18 | OPEN | Record-level laws; families with declared relations among their arrows; the heterogeneous case"
   - Legacy CF-17 declares the laws at the transported bundle map, not records (`19L57G1:research/closed_family/CLAIM_LEDGER.md:25`): "They are not equalities of 'PresIso' records."
 
@@ -320,8 +320,8 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Existing OWED nodes checked: OWE-08, OWE-10 and OWE-16 concern holonomy forcing, closure of profile preorders and a surd action respectively, not equality of presentation-isomorphism records or closure of families with relations; none is a duplicate.
 - Integration note: One of four nodes split from one grouped draft at review: the review found that the four parts of CF-18 need four discharges.
 - Evidence:
-  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
-  - OPEN list names the four parts of CF-18 (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
+  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`fm/lean/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
+  - OPEN list names the four parts of CF-18 (`fm/lean/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
   - Legacy ledger entry CF-18 (`19L57G1:research/closed_family/CLAIM_LEDGER.md:26`): "CF-18 | OPEN | Record-level laws; families with declared relations among their arrows; the heterogeneous case"
   - Legacy CF-17 declares the laws at the transported bundle map, not records (`19L57G1:research/closed_family/CLAIM_LEDGER.md:25`): "They are not equalities of 'PresIso' records."
 
@@ -337,8 +337,8 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Existing OWED nodes checked: OWE-08, OWE-10 and OWE-16 concern holonomy forcing, closure of profile preorders and a surd action respectively, not equality of presentation-isomorphism records or closure of families with relations; none is a duplicate.
 - Integration note: One of four nodes split from one grouped draft at review: the review found that the four parts of CF-18 need four discharges.
 - Evidence:
-  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
-  - OPEN list names the four parts of CF-18 (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
+  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`fm/lean/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
+  - OPEN list names the four parts of CF-18 (`fm/lean/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
   - Legacy ledger entry CF-18 (`19L57G1:research/closed_family/CLAIM_LEDGER.md:26`): "CF-18 | OPEN | Record-level laws; families with declared relations among their arrows; the heterogeneous case"
   - Legacy CF-17 declares the laws at the transported bundle map, not records (`19L57G1:research/closed_family/CLAIM_LEDGER.md:25`): "They are not equalities of 'PresIso' records."
 
@@ -354,8 +354,8 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Existing OWED nodes checked: OWE-08, OWE-10 and OWE-16 concern holonomy forcing, closure of profile preorders and a surd action respectively, not equality of presentation-isomorphism records or closure of families with relations; none is a duplicate.
 - Integration note: One of four nodes split from one grouped draft at review: the review found that the four parts of CF-18 need four discharges.
 - Evidence:
-  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
-  - OPEN list names the four parts of CF-18 (`lean4/WitnessedDifference/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
+  - Docstring: laws are on mapPair only, no theorem says two PresIso records are equal (`fm/lean/FamilyClosureNaturality.lean:42`, `mapPair_comp`): "The laws are on 'mapPair' only, not on equality of 'PresIso' records"
+  - OPEN list names the four parts of CF-18 (`fm/lean/FamilyClosureNaturality.lean:56`, `closure`): "OPEN, not carried (CF-18): record-level laws on 'PresIso' (equality of records), families with relations among arrows, closure of a heterogeneous 'HFamily'"
   - Legacy ledger entry CF-18 (`19L57G1:research/closed_family/CLAIM_LEDGER.md:26`): "CF-18 | OPEN | Record-level laws; families with declared relations among their arrows; the heterogeneous case"
   - Legacy CF-17 declares the laws at the transported bundle map, not records (`19L57G1:research/closed_family/CLAIM_LEDGER.md:25`): "They are not equalities of 'PresIso' records."
 
@@ -370,7 +370,7 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: Split into two dispositions. NB-15 (no rule selects a translation's target event lists from a source system, none shown canonical) is a node: the Sim structure in SimulationCycleCollapse takes the translation as supplied data and Omega carries no selection rule. NB-17 is handled in the record W06b-NB17 (drop). This record covers NB-15 only. Checked: OWE-12 is cited by the module docstring as the item that the translation lists are supplied, but the DAG text of OWE-12 (bridge between WDP-CH01-D03 prose and legacy Represented/Horizon) does not mention translation lists, so it is not the node for NB-15 and the docstring link looks loose.
 - Existing OWED nodes checked: OWE-12 is cited by the module but its DAG statement concerns the represented-world and horizon bridge, not selection of translation event lists; not a duplicate. OWE-04 (post-seal dynamics, step histories) supplies runs as replays but states no selection rule; not a duplicate.
 - Evidence:
-  - Docstring: NB-15 and NB-17 stay OPEN, OWE-12 mentioned not discharged (`lean4/WitnessedDifference/SimulationCycleCollapse.lean:89`, `lift_cycle_core`): "NB-15 (no rule selects a translation's target event lists from a source system, and none is shown canonical)"
+  - Docstring: NB-15 and NB-17 stay OPEN, OWE-12 mentioned not discharged (`fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean:89`, `lift_cycle_core`): "NB-15 (no rule selects a translation's target event lists from a source system, and none is shown canonical)"
   - Legacy claims table: NB-15 OPEN, translation target event lists are supplied data (`19L57G1:research/native_bridge/CLAIMS.md:24`): "... a translation's target event lists are supplied data. No rule is ..."
   - WAVE3_REPORT.md: lift of runs carried with translation lists supplied (NB-15 open) (`research/integration/legacy_2026-11-09/WAVE3_REPORT.md:339`): "translation lists supplied (NB-15 open)"
   - OWE-12 statement (DAG) is about the D03 represented-world bridge; a search of its statement text for 'translat' found nothing (`dag/derivation_dag.json:OWE-12`): "Source-Level Bridge Between Prose WDP-CH01-D03 and Pinned Legacy Represented/Horizon (OQ-08)"
@@ -387,11 +387,11 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: Both FeedbackRecordCost and FeedbackRecordReach list the map from the record state RSt to the aggregate Totals of AdmissionCount as new mathematics not carried, and AdmissionCount is not imported. One map with one simulation statement serves both modules, so one node. Checked the aggregate side: AdmissionCount.Step has the eight totals relations and carries potential_is_exact_aggregate_minimum.
 - Existing OWED nodes checked: OWE-03 (symmetry, composition, retention and cost target admissions) names the additive cost target as an admission but not a map between two carried change systems; not a duplicate. No other OWE concerns change counting.
 - Evidence:
-  - Cost module: the totals map is not carried, new mathematics (`lean4/WitnessedDifference/FeedbackRecordCost.lean:125`, `fewest_changes16`): "A map from 'RSt' to the aggregate totals of 'WitnessedDifference.AdmissionCount' ... is not carried"
-  - Reach module: aggregate analogue cited, not imported, no map carried (`lean4/WitnessedDifference/FeedbackRecordReach.lean:22`, `reach16_potential_le`): "the aggregate analogue over totals is 'WitnessedDifference.AdmissionCount.every_run_mass_monotone' (not imported)"
-  - Aggregate target: Totals (n, r, s, l) and eight-way Step (`lean4/WitnessedDifference/AdmissionCount.lean:19`, `every_run_mass_monotone`): "structure Totals where"
-  - Aggregate minimum already carried on Totals (`lean4/WitnessedDifference/AdmissionCount.lean:115`, `potential_is_exact_aggregate_minimum`): "Run empty target (potential target) ∧ ∀ k, Run empty target k → potential target ≤ k"
-  - The record state potential and mass (`lean4/WitnessedDifference/FeedbackRecordCost.lean:176`, `fewest_changes16`): "def potential (s : RSt) : Nat := s.st.size + 2 * s.L.length"
+  - Cost module: the totals map is not carried, new mathematics (`fm/lean/WitnessedDifference/FeedbackRecordCost.lean:125`, `fewest_changes16`): "A map from 'RSt' to the aggregate totals of 'WitnessedDifference.AdmissionCount' ... is not carried"
+  - Reach module: aggregate analogue cited, not imported, no map carried (`fm/lean/WitnessedDifference/FeedbackRecordReach.lean:22`, `reach16_potential_le`): "the aggregate analogue over totals is 'WitnessedDifference.AdmissionCount.every_run_mass_monotone' (not imported)"
+  - Aggregate target: Totals (n, r, s, l) and eight-way Step (`fm/lean/WitnessedDifference/AdmissionCount.lean:19`, `every_run_mass_monotone`): "structure Totals where"
+  - Aggregate minimum already carried on Totals (`fm/lean/WitnessedDifference/AdmissionCount.lean:115`, `potential_is_exact_aggregate_minimum`): "Run empty target (potential target) ∧ ∀ k, Run empty target k → potential target ≤ k"
+  - The record state potential and mass (`fm/lean/WitnessedDifference/FeedbackRecordCost.lean:176`, `fewest_changes16`): "def potential (s : RSt) : Nat := s.st.size + 2 * s.L.length"
 
 ### OWE-36 `LEFTOVER-CLASSIFICATION-TOTALITY`
 
@@ -404,10 +404,10 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: The three outcomes are carried as the relation Leftover.holds with pairwise exclusivity, and each case for the four changes is stated, but totality (one outcome holds for every change) is not stated because it needs excluded middle on Undone. Undone is an existential over the changes after H, so deciding it is a search; whether a core decision procedure exists is not checked here and not claimed.
 - Existing OWED nodes checked: OWE-01 (host substrate) is the general constructive-host admission; this item is a specific instance of excluded middle with its own discharge (a decision procedure for Undone or a totality theorem). Not a duplicate. No other OWE concerns classification totality.
 - Evidence:
-  - Docstring: totality needs excluded middle on Undone, outside allowed axioms, not stated (`lean4/WitnessedDifference/IdentificationUndo.lean:70`, `Leftover.holds`): "Totality of the classification (one of the three outcomes holds for every change) needs excluded middle on 'Undone'"
-  - Definition of the three outcomes as a relation (`lean4/WitnessedDifference/IdentificationUndo.lean:425`, `Leftover.holds`): ".uncleared, G, H => H.size + 1 = G.size ∧ ¬ Undone G H"
-  - Definition of Undone as an existential over one later change (`lean4/WitnessedDifference/IdentificationUndo.lean:127`, `Undone`): "def Undone (G H : St) : Prop := ∃ K, Step H K ∧ Renaming K G"
-  - Exclusivity is carried, totality is not (`lean4/WitnessedDifference/IdentificationUndo.lean:460`, `outcomes_exclusive_nl_cl`): "¬ (Leftover.holds .nothingLeft G H ∧ Leftover.holds .clearable G H)"
+  - Docstring: totality needs excluded middle on Undone, outside allowed axioms, not stated (`fm/lean/WitnessedDifference/IdentificationUndo.lean:70`, `Leftover.holds`): "Totality of the classification (one of the three outcomes holds for every change) needs excluded middle on 'Undone'"
+  - Definition of the three outcomes as a relation (`fm/lean/WitnessedDifference/IdentificationUndo.lean:425`, `Leftover.holds`): ".uncleared, G, H => H.size + 1 = G.size ∧ ¬ Undone G H"
+  - Definition of Undone as an existential over one later change (`fm/lean/WitnessedDifference/IdentificationUndo.lean:127`, `Undone`): "def Undone (G H : St) : Prop := ∃ K, Step H K ∧ Renaming K G"
+  - Exclusivity is carried, totality is not (`fm/lean/WitnessedDifference/IdentificationUndo.lean:460`, `outcomes_exclusive_nl_cl`): "¬ (Leftover.holds .nothingLeft G H ∧ Leftover.holds .clearable G H)"
   - Legacy classifier is a noncomputable function (`H3V7N5QF:lean4/Tenth/Step.lean:32`, `leftoverOf`): "noncomputable def leftoverOf (s t : NDSt) : LeftOver :="
   - WAVE3_REPORT records that totality holds classically (needs Classical.choice) and is not stated (`research/integration/legacy_2026-11-09/WAVE3_REPORT.md:865`): "totality needs excluded middle on Undone, outside the allowed axioms, so it is not stated"
 
@@ -424,11 +424,11 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: Both GaugeCostDistance and FilledMarkCost list the translation between the least shift sum over ordered pairs and Phi_1 on edge cochains as OWED, so one node. Checked: CycleL1Minimum states Phi1 only for a k-cycle with its own edge-indexed claims (cycle_unit_minimum: |holonomy| is the least unit-weight cost over Int potentials); a grep for shiftSum, GaugeCost and ordered pairs in that file and in scripts/check_cycle_balance_phi1.py found nothing, and the script is a Python check of Phi1 for integer cochains with its own d0, so neither relates the shift sum to Phi_1. What is missing: a presentation of the n^2 ordered pairs of a St with loops and a non-antisymmetric table as an edge-cochain problem, or a restriction to antisymmetric loop-free tables with factor two.
 - Existing OWED nodes checked: OWE-09 (cross-orbit positive cochain weight ratio selection) concerns weights on non-transitive quotients, not the ordered-pair table of a state; OWE-17 (sqrt 2-homogeneity readout) is about scalars. Not duplicates.
 - Evidence:
-  - GaugeCostDistance caveat: translation OWED, no Phi_1 statement (`lean4/WitnessedDifference/GaugeCostDistance.lean:137`, `shiftSum`): "That translation is OWED."
-  - The caveat's precise gap: n^2 ordered pairs with loops, table not antisymmetric, versus edge cochains of TFQ-0003 (`lean4/WitnessedDifference/GaugeCostDistance.lean:139`, `shiftSum`): "sums '|e(x, y) + g x − g y|' with unit weight over all 'n²' ordered pairs"
-  - FilledMarkCost lists the same OWED translation and assumes nothing about it (`lean4/WitnessedDifference/FilledMarkCost.lean:148`, `cost3_iff_min`): "the carrier translation between 'GaugeCostDistance''s least shift sum over ordered pairs and 'Phi_1' on edge cochains stays OWED"
-  - shiftSum definition: gridSum over the n x n grid of natAbs (excess + g x - g y) (`lean4/WitnessedDifference/GaugeCostDistance.lean:1104`, `shiftSum`): "gridSum G.n (fun x y => (excess G x y + (g x - g y)).natAbs)"
-  - CycleL1Minimum states the unit-weight Phi1 for a k-cycle only; its cost is a sum over k edges (e, (e+1)%k) (`lean4/WitnessedDifference/CycleL1Minimum.lean:320`, `cycle_unit_minimum`): "qabs (hol k c) ≤ cost k (fun _ => 1) c u"
+  - GaugeCostDistance caveat: translation OWED, no Phi_1 statement (`fm/lean/WitnessedDifference/GaugeCostDistance.lean:137`, `shiftSum`): "That translation is OWED."
+  - The caveat's precise gap: n^2 ordered pairs with loops, table not antisymmetric, versus edge cochains of TFQ-0003 (`fm/lean/WitnessedDifference/GaugeCostDistance.lean:139`, `shiftSum`): "sums '|e(x, y) + g x − g y|' with unit weight over all 'n²' ordered pairs"
+  - FilledMarkCost lists the same OWED translation and assumes nothing about it (`fm/lean/WitnessedDifference/FilledMarkCost.lean:148`, `cost3_iff_min`): "the carrier translation between 'GaugeCostDistance''s least shift sum over ordered pairs and 'Phi_1' on edge cochains stays OWED"
+  - shiftSum definition: gridSum over the n x n grid of natAbs (excess + g x - g y) (`fm/lean/WitnessedDifference/GaugeCostDistance.lean:1104`, `shiftSum`): "gridSum G.n (fun x y => (excess G x y + (g x - g y)).natAbs)"
+  - CycleL1Minimum states the unit-weight Phi1 for a k-cycle only; its cost is a sum over k edges (e, (e+1)%k) (`fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean:320`, `cycle_unit_minimum`): "qabs (hol k c) ≤ cost k (fun _ => 1) c u"
   - The Python check treats Phi1 as least L1 distance from w to the image of d0 on integer cochains (`scripts/check_cycle_balance_phi1.py:40`): "Phi1. TASK: the least L1 distance from w to the image of d0."
   - TFQ-0003 (DAG): Phi_1 = min_T ||H - d_0 T||_1,w on a declared finite complex (`dag/derivation_dag.json:TFQ-0003`): "Phi_1([H]) = min_T ||H - d_0 T||_{1,w}"
 
@@ -443,10 +443,10 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: Checked: the split number (Split, LeastSplit) is defined only in CarryingMapObstruction (grep for LeastSplit in lean4/ finds that file alone), and the OPEN line 'a split lower bound by clique size' is in its docstring; AdditiveReachContainment does not define it. The node attaches to DER-147. The legacy text states the monotonicity of the split number (D13) but a grep for 'clique' and 'split number' in the legacy H3V clone found nothing, so the clique bound is an Omega-side open item only.
 - Existing OWED nodes checked: No existing OWE concerns colouring or split numbers; OWE-08 and OWE-10 are on different carriers. Not a duplicate.
 - Evidence:
-  - OPEN line of CarryingMapObstruction (`lean4/WitnessedDifference/CarryingMapObstruction.lean:63`, `least_split_mono`): "OPEN: a split lower bound by clique size."
-  - Split and LeastSplit are defined here (`lean4/WitnessedDifference/CarryingMapObstruction.lean:271`, `LeastSplit`): "def Split (s : St) (k : Nat) : Prop := ∃ c : Nat → Fin k, ∀ p ∈ s.A, c p.1 ≠ c p.2"
-  - Task, comparison class, cost of the split number as stated in the module (`lean4/WitnessedDifference/CarryingMapObstruction.lean:34`, `split_mono`): "Task: split the colours of terms into classes so that no asserted pair lies inside one class. Comparison class: colourings 'c : Nat → Fin k'. Cost measure: 'k'."
-  - Search: LeastSplit occurs only in CarryingMapObstruction; clique occurs only in its docstring (`lean4/WitnessedDifference/CarryingMapObstruction.lean:63`): "OPEN"
+  - OPEN line of CarryingMapObstruction (`fm/lean/WitnessedDifference/CarryingMapObstruction.lean:63`, `least_split_mono`): "OPEN: a split lower bound by clique size."
+  - Split and LeastSplit are defined here (`fm/lean/WitnessedDifference/CarryingMapObstruction.lean:271`, `LeastSplit`): "def Split (s : St) (k : Nat) : Prop := ∃ c : Nat → Fin k, ∀ p ∈ s.A, c p.1 ≠ c p.2"
+  - Task, comparison class, cost of the split number as stated in the module (`fm/lean/WitnessedDifference/CarryingMapObstruction.lean:34`, `split_mono`): "Task: split the colours of terms into classes so that no asserted pair lies inside one class. Comparison class: colourings 'c : Nat → Fin k'. Cost measure: 'k'."
+  - Search: LeastSplit occurs only in CarryingMapObstruction; clique occurs only in its docstring (`fm/lean/WitnessedDifference/CarryingMapObstruction.lean:63`): "OPEN"
   - Legacy D13 states monotonicity of the fewest classes; no clique statement found (`H3V7N5QF:paper/second/paper.md:348`): "The fewest classes of such a split never decreases along a change"
   - Legacy Split definition (`H3V7N5QF:lean4/Second/Carry.lean:136`): "def Split (s : St) (k : ℕ) : Prop := ∃ c : ℕ → Fin k, ∀ p ∈ s.A, c p.1 ≠ c p.2"
 
@@ -462,12 +462,12 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Existing OWED nodes checked: OWE-05..OWE-10 and OWE-12..OWE-17 concern bridge admissions on other carriers (pre-genesis, holonomy, cochains, scalars); none concerns a stake condition on RungRegime, so none is a duplicate.
 - Integration note: Restated as one decision after review: the first draft asked for a condition C(S) of free shape, which the transport statement itself would satisfy.
 - Evidence:
-  - Omega lists the weaker-stake question as OPEN and says LabelPreserved suffices only for the forward direction along one Iso (`lean4/WitnessedDifference/RungIso.lean:164`, `hasDemand_iso_of_uniform`): "OPEN in the source and here: whether a condition on the stake weaker than 'Uniform' suffices"
-  - Uniform is the hypothesis of the two-way demand statement; its negative fixture is one non-uniform stake (`lean4/WitnessedDifference/RungIso.lean:1125`, `hasDemand_iso_of_uniform`): "Under a uniform stake, two related regimes both carry a demand or both carry none."
-  - uniform_needed states one non-uniform stake (indexReader12Stake) and two related regimes with differing demand; it does not say Uniform is necessary (`lean4/WitnessedDifference/RungIso.lean:1202`, `uniform_needed`): "Negative fixture for 'Uniform': 'swapA' and 'swapB' are related"
-  - LabelPreserved is a condition on the stake AND the given Iso, and gives only the forward direction (`lean4/WitnessedDifference/RungIso.lean:1078`, `LabelPreserved`): "def LabelPreserved (S : Stake) {r s : RungRegime} (σ : Iso r s) : Prop :="
+  - Omega lists the weaker-stake question as OPEN and says LabelPreserved suffices only for the forward direction along one Iso (`fm/lean/WitnessedDifference/RungIso.lean:164`, `hasDemand_iso_of_uniform`): "OPEN in the source and here: whether a condition on the stake weaker than 'Uniform' suffices"
+  - Uniform is the hypothesis of the two-way demand statement; its negative fixture is one non-uniform stake (`fm/lean/WitnessedDifference/RungIso.lean:1125`, `hasDemand_iso_of_uniform`): "Under a uniform stake, two related regimes both carry a demand or both carry none."
+  - uniform_needed states one non-uniform stake (indexReader12Stake) and two related regimes with differing demand; it does not say Uniform is necessary (`fm/lean/WitnessedDifference/RungIso.lean:1202`, `uniform_needed`): "Negative fixture for 'Uniform': 'swapA' and 'swapB' are related"
+  - LabelPreserved is a condition on the stake AND the given Iso, and gives only the forward direction (`fm/lean/WitnessedDifference/RungIso.lean:1078`, `LabelPreserved`): "def LabelPreserved (S : Stake) {r s : RungRegime} (σ : Iso r s) : Prop :="
   - Legacy source states the same question as undecided (`19L57G1@217130a:research/second_iso/lean/SecondIso/Transport.lean:25`, `Transport`): "Whether anything weaker than uniformity suffices is NOT decided here"
-  - RungRoundCounts does not use the exhaustion step-keep theorems, and the count statements need no stake condition (`lean4/WitnessedDifference/RungRoundCounts.lean:135`): "Wave 2 left the exhaustion step-keep theorems uncarried; nothing here uses them."
+  - RungRoundCounts does not use the exhaustion step-keep theorems, and the count statements need no stake condition (`fm/lean/WitnessedDifference/RungRoundCounts.lean:135`): "Wave 2 left the exhaustion step-keep theorems uncarried; nothing here uses them."
 
 ### OWE-40 `EXHAUSTION-STEP-KEEP-ON-RUNG-REGIMES`
 
@@ -480,11 +480,11 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: The exhaustion step-keep theorems (exhausted_step_keep, distinguishes_step_keep) and fresh_form_exhausted, no_exhausted_at_genesis, exhaustion_at_one are still not carried by any merged module: grep for these names in lean4/ and docs/*.json finds only the RungIso docstring that lists them as not carried. TwoNessFloor carries holdsTwo_step_keep, a different statement (HoldsTwo, not Exhausted or Distinguishes for a form). Uncertain: this is a legacy statement that looks portable, so the discharge may be routine; it is recorded as OWED because it is stated in the legacy source and not carried, and the Omega carrier RungRegime differs from the legacy one, so the statement must be re-checked there.
 - Existing OWED nodes checked: OWE-07 and OWE-13 (rule acquisition and repair persistence) do not mention exhaustion of a form on RungRegime, so neither is a duplicate; OWE-05..OWE-10, OWE-12 and OWE-14..OWE-17 are on other carriers.
 - Evidence:
-  - RungIso lists the step-keep theorems and three exhaustion-source results as not carried (`lean4/WitnessedDifference/RungIso.lean:157`, `exhausted_step_keep`): "('exhausted_step_keep', 'distinguishes_step_keep', the four begin/end exhibits)"
-  - grep for the names in lean4/ and docs/*.json found only the RungIso docstring lines 158-159 (`lean4/WitnessedDifference/RungIso.lean:158`): "'fresh_form_exhausted', 'no_exhausted_at_genesis', 'exhaustion_at_one'"
-  - RungRoundCounts states that it does not use them (`lean4/WitnessedDifference/RungRoundCounts.lean:135`): "Wave 2 left the exhaustion step-keep theorems uncarried; nothing here uses them."
-  - TwoNessFloor carries step keep for HoldsTwo under supply, datum, form and impose events; this is the statement on a pair of data, not on Exhausted r f (`lean4/WitnessedDifference/TwoNessFloor.lean:321`, `holdsTwo_step_keep`): "Supply, datum, form and impose events keep two-ness on every regime."
-  - Omega Exhausted and Distinguishes are defined per form f over well-formed contexts (`lean4/WitnessedDifference/RungIso.lean:1369`, `Exhausted`): "Every well-formed context on form 'f' reads every two admitted data alike."
+  - RungIso lists the step-keep theorems and three exhaustion-source results as not carried (`fm/lean/WitnessedDifference/RungIso.lean:157`, `exhausted_step_keep`): "('exhausted_step_keep', 'distinguishes_step_keep', the four begin/end exhibits)"
+  - grep for the names in lean4/ and docs/*.json found only the RungIso docstring lines 158-159 (`fm/lean/WitnessedDifference/RungIso.lean:158`): "'fresh_form_exhausted', 'no_exhausted_at_genesis', 'exhaustion_at_one'"
+  - RungRoundCounts states that it does not use them (`fm/lean/WitnessedDifference/RungRoundCounts.lean:135`): "Wave 2 left the exhaustion step-keep theorems uncarried; nothing here uses them."
+  - TwoNessFloor carries step keep for HoldsTwo under supply, datum, form and impose events; this is the statement on a pair of data, not on Exhausted r f (`fm/lean/WitnessedDifference/TwoNessFloor.lean:321`, `holdsTwo_step_keep`): "Supply, datum, form and impose events keep two-ness on every regime."
+  - Omega Exhausted and Distinguishes are defined per form f over well-formed contexts (`fm/lean/WitnessedDifference/RungIso.lean:1369`, `Exhausted`): "Every well-formed context on form 'f' reads every two admitted data alike."
   - Legacy statement of the step-keep for exhaustion: excludes admitDatum and admitInst events (`19L57G1@217130a:research/second_response/lean/SecondResponse/ExhaustStep.lean:158`, `exhausted_step_keep`): "(hd : e ≠ .admitDatum) (hi : ∀ g args, e ≠ .admitInst g args)"
 
 ### OWE-41 `OBSTRUCTION-READINGS-COST-BOUND-ATTAINMENT-EVERY-TARGET`
@@ -498,9 +498,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: ObstructionReadings carries only the lower bound cost_lower_bound_A/B and attainment at two listed targets; its docstring marks attainment for every target OWED. grep for fewest_changes17 in lean4/ outside ObstructionReadings found nothing, and no later merged module restates it. Statement owed, with task, class and measure: Task: reach a loop-free well-formed state g (a = 0, b = 1 or b = 0) from givenA; comparison class: finite sequences of unobstructed changes (Reach17); cost measure: number of changes n; claim: some n has Reach17 givenA g n with n + 3 = costA g, together with the carried bound for all n (the same for givenB with 4 and costB).
 - Existing OWED nodes checked: OWE-05..OWE-10 and OWE-12..OWE-17 are bridge admissions on other carriers; none concerns attainment of a change-count bound on the Reach17 carrier, so none is a duplicate.
 - Evidence:
-  - The docstring says attainment for every target is OWED and gives the legacy names (`lean4/WitnessedDifference/ObstructionReadings.lean:200`, `fewest_changes17_A`): "Attainment of the cost bound for every target ('fewest_changes17_A',"
-  - The carried bound is a lower bound only, stated with task, class and measure (`lean4/WitnessedDifference/ObstructionReadings.lean:1044`, `cost_lower_bound_A`): "theorem cost_lower_bound_A {t : St} {n : Nat} (h : Reach17 givenA t n) : costA t ≤ n + 3"
-  - Attainment is carried at two targets only (`lean4/WitnessedDifference/ObstructionReadings.lean:1081`, `cost_bound_attained`): "Reach17 givenA cleared 1 ∧ costA cleared = 1 + 3 ∧"
+  - The docstring says attainment for every target is OWED and gives the legacy names (`fm/lean/WitnessedDifference/ObstructionReadings.lean:200`, `fewest_changes17_A`): "Attainment of the cost bound for every target ('fewest_changes17_A',"
+  - The carried bound is a lower bound only, stated with task, class and measure (`fm/lean/WitnessedDifference/ObstructionReadings.lean:1044`, `cost_lower_bound_A`): "theorem cost_lower_bound_A {t : St} {n : Nat} (h : Reach17 givenA t n) : costA t ≤ n + 3"
+  - Attainment is carried at two targets only (`fm/lean/WitnessedDifference/ObstructionReadings.lean:1081`, `cost_bound_attained`): "Reach17 givenA cleared 1 ∧ costA cleared = 1 + 3 ∧"
   - Legacy statement of attainment for a legal well-formed state with a = 0 and b in {0,1}; its proof goes through the base Reach, which Omega does not have on this carrier (`H3V7N5QF@e38945d:lean4/Seventeenth/Embed.lean:85`, `fewest_changes17_A`): "(∃ n, Reach17 givenA g n ∧ n + 3 = costA g) ∧"
   - grep for fewest_changes17 in lean4/ outside ObstructionReadings found nothing (`None`): "no match"
 
@@ -515,13 +515,13 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: TwoRelationChangeCost states additivity only on the nothing-given carrier (cost_adds_up); the eighth-seed forms with two given names (costA8_eq: cost = size plus two per destroyed given, additive per relation; reach8_iff_r) are listed OWED in its docstring. The candidate later modules do not carry them: grep for costA8, reach8, givenA4 in lean4/ finds only the TwoRelationChangeCost docstring (and an unrelated word in BalancePreservingEdits). AdditiveReachContainment has two names but on a single assertion predicate and with additions-only steps, so it carries neither a second relation nor a destroyed-given cost; FeedbackRecordCost and IdentificationUndo list nothing about it.
 - Existing OWED nodes checked: OWE-05..OWE-10 and OWE-12..OWE-17 are bridge admissions on other carriers; none is about change-count additivity with named terms, so none is a duplicate.
 - Evidence:
-  - The module lists the eighth-seed statement with names as OWED (`lean4/WitnessedDifference/TwoRelationChangeCost.lean:112`, `costA8_eq`): "The eighth's statement with names is OWED."
-  - The carried form is the nothing-given additivity: minimum cost of g equals the minimum for the q-part plus the atoms of the other relation (`lean4/WitnessedDifference/TwoRelationChangeCost.lean:329`, `cost_adds_up`): "c = a + total q.other g"
+  - The module lists the eighth-seed statement with names as OWED (`fm/lean/WitnessedDifference/TwoRelationChangeCost.lean:112`, `costA8_eq`): "The eighth's statement with names is OWED."
+  - The carried form is the nothing-given additivity: minimum cost of g equals the minimum for the q-part plus the atoms of the other relation (`fm/lean/WitnessedDifference/TwoRelationChangeCost.lean:329`, `cost_adds_up`): "c = a + total q.other g"
   - Legacy eighth-seed additivity with lostA8 (destroyed given) and the s total (`H3V7N5QF@e38945d:lean4/Eighth/Cost.lean:49`, `costA8_eq`): "costA8 s = costA6 (s.proj false) + (s.proj true).total"
   - Legacy reachability: the s parts impose nothing (`H3V7N5QF@e38945d:lean4/Eighth/Reach.lean:84`, `reach8_iff_r`): "(∃ n, Reach8 s g n) ↔ ∃ n, Reach6 (s.proj false) (g.proj false) n"
-  - AdditiveReachContainment: third-seed state with two names but one assertion predicate and additions-only steps (`lean4/WitnessedDifference/AdditiveReachContainment.lean:327`): "A third-seed state: term predicate, assertion predicate, two names."
+  - AdditiveReachContainment: third-seed state with two names but one assertion predicate and additions-only steps (`fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean:327`): "A third-seed state: term predicate, assertion predicate, two names."
   - grep for costA8, reach8, givenA4, givenB4 in lean4/ found only the TwoRelationChangeCost docstring and an unrelated line in BalancePreservingEdits (`None`): "no match"
-  - FeedbackRecordCost lists what it leaves out; it names no eighth-seed form (`lean4/WitnessedDifference/FeedbackRecordCost.lean:123`): "## Left out, open or owed"
+  - FeedbackRecordCost lists what it leaves out; it names no eighth-seed form (`fm/lean/WitnessedDifference/FeedbackRecordCost.lean:123`): "## Left out, open or owed"
 
 ### OWE-43 `WINDOW-CAPACITY-THRESHOLD-MATCHING-CONSTRUCTION`
 
@@ -538,9 +538,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
   - Legacy cell TT-07o is OPEN: exactness for all k >= 1, d >= 0, not in Lean (`19L57G1:research/two_theorems/CLAIMS.md:75`, `TT-07o`): "Exactness of the capacity size for all 'k ≥ 1', 'd ≥ 0'."
   - Legacy finite check of the construction covers k <= 4, d <= 2 (`19L57G1:research/two_theorems/CLAIMS.md:74`, `TT-07c`): "for every 'k ≤ 4', 'd ≤ 2' with 'k^(2d+1) ≤ 1100'"
   - Plan ruling: record as an external theorem, not DERIVED (`research/integration/legacy_2026-11-09/PLAN.md:229`): "TT-07o** is true for all k and d by de Bruijn sequences. Record it as an external theorem, not DERIVED."
-  - The merged module says no matching construction is carried at general k and d (`lean4/LocalStrategyCapacity.lean:178`): "A matching construction for the threshold at general 'k' and 'd' is not carried"
-  - Collision at and above the threshold is carried for every k and d (`lean4/LocalStrategyCapacity.lean:390`, `colour_window_collision`): "(hn : k ^ (2 * d + 1) + 2 * d + 2 ≤ n) : ∃ i j, i < j ∧ d < i ∧ j + d < n ∧ colourBall colour i d = colourBall colour j d"
-  - One below the threshold is carried at k = 2, d = 1 (n = 11) (`lean4/LocalStrategyCapacity.lean:515`, `radius_one_separates_below_threshold`): "11 + 1 = 2 ^ (2 * 1 + 1) + 2 * 1 + 2"
+  - The merged module says no matching construction is carried at general k and d (`fm/lean/LocalStrategyCapacity.lean:178`): "A matching construction for the threshold at general 'k' and 'd' is not carried"
+  - Collision at and above the threshold is carried for every k and d (`fm/lean/LocalStrategyCapacity.lean:390`, `colour_window_collision`): "(hn : k ^ (2 * d + 1) + 2 * d + 2 ≤ n) : ∃ i j, i < j ∧ d < i ∧ j + d < n ∧ colourBall colour i d = colourBall colour j d"
+  - One below the threshold is carried at k = 2, d = 1 (n = 11) (`fm/lean/LocalStrategyCapacity.lean:515`, `radius_one_separates_below_threshold`): "11 + 1 = 2 ^ (2 * 1 + 1) + 2 * 1 + 2"
 
 ### OWE-44 `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS`
 
@@ -554,12 +554,12 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: NineReadings keeps the four cells A->Bl, Bs->Bl, Bc->Bl, F->Bl OPEN: it carries bl_iff_a_of_decidable and the four no_dec_cm_* (no setting with a decidable relation is a countermodel), and ApartnessSchemaPrices carries located_of_decidable and located_schema_implies_wlem (about every observer apartness, not about these cells). PLAN.md section 4 forbids relabelling the cells refuted or independent. One discharge settles all four: each cell is an implication into Bl = A and Located, so the open point is a statement about Located S.r for a Setting S satisfying the premise.
 - Existing OWED nodes checked: OWE-05 (pre-genesis diamond-to-root) and OWE-10 (completion bridge) are different carriers and admissions; none states a locatedness question on Setting, so none is a duplicate or a narrowing.
 - Evidence:
-  - The docstring says the four cells are OPEN, not refuted, not independent, not closed (`lean4/WitnessedDifference/NineReadings.lean:37`): "OPEN, not refuted, not independent, not closed: the four cells 'A -> Bl',"
-  - What is carried: Bl equals A on a decidable relation, and no decidable setting is a countermodel to A -> Bl (`lean4/WitnessedDifference/NineReadings.lean:219`, `bl_iff_a_of_decidable`): "theorem bl_iff_a_of_decidable (S : Setting) [∀ x y, Decidable (S.r x y)] :"
-  - The cell A -> Bl carried form (`lean4/WitnessedDifference/NineReadings.lean:225`, `no_dec_cm_a_bl`): "¬ ∃ S : Setting, ∃ _ : (∀ x y, Decidable (S.r x y)), A S ∧ ¬ Bl S"
-  - Bl is A plus locatedness (`lean4/WitnessedDifference/NineReadings.lean:152`, `Bl`): "def Bl (S : Setting) : Prop := A S ∧ Located S.r"
-  - ApartnessSchemaPrices: every decidable relation is located (`lean4/WitnessedDifference/ApartnessSchemaPrices.lean:179`, `located_of_decidable`): "theorem located_of_decidable {X : Type} (r : X → X → Prop)"
-  - ApartnessSchemaPrices: the schema 'every observer apartness is located' implies WLEM; the converse is stated there as not settled. This concerns observer apartness, not the four cells (`lean4/WitnessedDifference/ApartnessSchemaPrices.lean:160`, `located_schema_implies_wlem`): "(∀ (X R : Type) (O : DiffObs X R), Located (obsApart O)) → WLEM"
+  - The docstring says the four cells are OPEN, not refuted, not independent, not closed (`fm/lean/WitnessedDifference/NineReadings.lean:37`): "OPEN, not refuted, not independent, not closed: the four cells 'A -> Bl',"
+  - What is carried: Bl equals A on a decidable relation, and no decidable setting is a countermodel to A -> Bl (`fm/lean/WitnessedDifference/NineReadings.lean:219`, `bl_iff_a_of_decidable`): "theorem bl_iff_a_of_decidable (S : Setting) [∀ x y, Decidable (S.r x y)] :"
+  - The cell A -> Bl carried form (`fm/lean/WitnessedDifference/NineReadings.lean:225`, `no_dec_cm_a_bl`): "¬ ∃ S : Setting, ∃ _ : (∀ x y, Decidable (S.r x y)), A S ∧ ¬ Bl S"
+  - Bl is A plus locatedness (`fm/lean/WitnessedDifference/NineReadings.lean:152`, `Bl`): "def Bl (S : Setting) : Prop := A S ∧ Located S.r"
+  - ApartnessSchemaPrices: every decidable relation is located (`fm/lean/ApartnessSchemaPrices.lean:179`, `located_of_decidable`): "theorem located_of_decidable {X : Type} (r : X → X → Prop)"
+  - ApartnessSchemaPrices: the schema 'every observer apartness is located' implies WLEM; the converse is stated there as not settled. This concerns observer apartness, not the four cells (`fm/lean/ApartnessSchemaPrices.lean:160`, `located_schema_implies_wlem`): "(∀ (X R : Type) (O : DiffObs X R), Located (obsApart O)) → WLEM"
   -  (`research/integration/legacy_2026-11-09/WAVE2_REPORT.md:53`): "This is an observation for the author, not a result of this change."
   - PLAN ruling (`research/integration/legacy_2026-11-09/PLAN.md`): "The four Bl cells must not be relabelled refuted or independent"
 
@@ -574,11 +574,11 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why a node: HornSoundnessTransfer carries the converse of the above-point identification only with an explicit DecidableEq alpha (transfers_above_point_imp_entails_forces_singleton), and states the converse without the instance is neither carried nor refuted. No later module touches it: grep -rln forcesSingleton lean4/ found only HornSoundnessTransfer.lean. The forward direction (transfers_above_point_of_entails_forces_singleton) holds on every type.
 - Existing OWED nodes checked: OWE-05..OWE-10 and OWE-12..OWE-17 are other carriers; OWE-07 and OWE-13 concern rule acquisition, not Horn clause soundness; no duplicate.
 - Evidence:
-  - The module says the converse without the instance is neither carried nor refuted (`lean4/HornSoundnessTransfer.lean:90`): "Without that instance the converse is neither carried nor refuted here; it stays OPEN in this core-only setting."
-  - The carried converse takes [DecidableEq α] (`lean4/HornSoundnessTransfer.lean:440`, `transfers_above_point_imp_entails_forces_singleton`): "(phi : ClauseSet) (h : TransfersAbovePoint phi) (α : Type) [DecidableEq α]"
-  - The instance is used to split on x = y (`lean4/HornSoundnessTransfer.lean:420`, `forcesSingleton_holds_iff_of_decidableEq`): "(∃ u v : α, u ≠ v) → Irrefl r"
-  - The forward direction is on every type (`lean4/HornSoundnessTransfer.lean:377`, `transfers_above_point_of_entails_forces_singleton`): "theorem transfers_above_point_of_entails_forces_singleton (phi : ClauseSet)"
-  - TransfersAbovePoint quantifies over all types and relations (`lean4/HornSoundnessTransfer.lean:188`, `TransfersAbovePoint`): "∀ (α : Type) (r : α → α → Prop) (a b : α),"
+  - The module says the converse without the instance is neither carried nor refuted (`fm/lean/Math/Logic/HornSoundnessTransfer.lean:90`): "Without that instance the converse is neither carried nor refuted here; it stays OPEN in this core-only setting."
+  - The carried converse takes [DecidableEq α] (`fm/lean/Math/Logic/HornSoundnessTransfer.lean:440`, `transfers_above_point_imp_entails_forces_singleton`): "(phi : ClauseSet) (h : TransfersAbovePoint phi) (α : Type) [DecidableEq α]"
+  - The instance is used to split on x = y (`fm/lean/Math/Logic/HornSoundnessTransfer.lean:420`, `forcesSingleton_holds_iff_of_decidableEq`): "(∃ u v : α, u ≠ v) → Irrefl r"
+  - The forward direction is on every type (`fm/lean/Math/Logic/HornSoundnessTransfer.lean:377`, `transfers_above_point_of_entails_forces_singleton`): "theorem transfers_above_point_of_entails_forces_singleton (phi : ClauseSet)"
+  - TransfersAbovePoint quantifies over all types and relations (`fm/lean/Math/Logic/HornSoundnessTransfer.lean:188`, `TransfersAbovePoint`): "∀ (α : Type) (r : α → α → Prop) (a b : α),"
 
 ### OWE-46 `SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER`
 
@@ -592,9 +592,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Existing OWED nodes checked: OWE-10 (continuum completeness bridge, infinite_completion_admission) concerns completion of finite simplicial and dyadic presentations, not differentiable dynamics on real configurations: a different carrier and discharge, so not a merge. OWE-09 (cross-orbit weights) and the other OWE nodes are unrelated to variational invariance.
 - Integration note: Borderline against a ruling: PLAN.md section 5 keeps physics readings of Noether NONCLAIM and says only finite Int identities are carried, and the legacy row CL-14 puts the smooth tier outside its tree by the author's choice. The node is the mathematical statement only and its admission is an analysis host that core-only Lean does not supply. If the ruling is read as covering the tier, removing the node is one hunk.
 - Evidence:
-  - The module fences physics readings and lists the smooth tier as OPEN (`lean4/WitnessedDifference/DiscreteNoetherLadder.lean:22`): "a Noether theorem for smooth systems or any reading of the integers as physical quantities."
-  - The smooth tier needs an analysis library and is not stated (`lean4/WitnessedDifference/DiscreteNoetherLadder.lean:24`): "stays OPEN: it needs an analysis library and is not stated."
-  - What is carried: the integer charge is constant under invariance and stationarity (`lean4/WitnessedDifference/DiscreteNoetherLadder.lean:371`, `charge_const`): "theorem charge_const (L : Expr) (ξ : P → P) (hinv : Invariant L ξ)"
+  - The module fences physics readings and lists the smooth tier as OPEN (`fm/lean/Math/WitnessedDifference/DiscreteNoetherLadder.lean:22`): "a Noether theorem for smooth systems or any reading of the integers as physical quantities."
+  - The smooth tier needs an analysis library and is not stated (`fm/lean/Math/WitnessedDifference/DiscreteNoetherLadder.lean:24`): "stays OPEN: it needs an analysis library and is not stated."
+  - What is carried: the integer charge is constant under invariance and stationarity (`fm/lean/Math/WitnessedDifference/DiscreteNoetherLadder.lean:371`, `charge_const`): "theorem charge_const (L : Expr) (ξ : P → P) (hinv : Invariant L ξ)"
   - Legacy source: the smooth tier is OPEN by the author's choice of no analysis library (`19L57G1@217130a:research/conservation_ladder/CLAIMS.md:37`, `CL-14`): "that tier needs a separate, explicitly approved package"
   - PLAN keeps physics readings NONCLAIM and carries finite Int identities only (`research/integration/legacy_2026-11-09/PLAN.md:247`): "They stay NONCLAIM per WDP-CH05-N03. Only finite Int identities are carried."
   - OWE-10 admission is infinite_completion_admission, on simplicial cohomology and dyadic towers (`dag/derivation_dag.json`, `OWE-10`): "infinite projective/continuum completion explicit owed admissions"
@@ -608,9 +608,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Evidence:
   - Legacy Y-2 states necessity of uniformity as open and priced after X-1 (`19L57G1:research/second_iso/STATUS.md:181`, `Y-2`): "Whether a stake that is not uniform"
   - Legacy ledger row ISO-NECESSITY is OPEN with a named candidate stake (`19L57G1:research/second_iso/CLAIM_LEDGER.md:70`, `ISO-NECESSITY`): "... is OPEN. The candidate named, and not ..."
-  - Omega records the same question as OPEN (`lean4/WitnessedDifference/RungIso.lean:164`, `hasDemand_iso_of_uniform`): "whether a condition on the stake weaker than 'Uniform'"
-  - Omega carries sufficiency of Uniform and of LabelPreserved for the forward direction (`lean4/WitnessedDifference/RungIso.lean:1125`, `hasDemand_iso_of_uniform`): "theorem hasDemand_iso_of_uniform (hu : Uniform S)"
-  - Omega carries a fixture that first-count equality fails for a non-uniform stake (`lean4/WitnessedDifference/RungIso.lean:1984`, `first_count_needs_uniform`): "theorem first_count_needs_uniform :"
+  - Omega records the same question as OPEN (`fm/lean/WitnessedDifference/RungIso.lean:164`, `hasDemand_iso_of_uniform`): "whether a condition on the stake weaker than 'Uniform'"
+  - Omega carries sufficiency of Uniform and of LabelPreserved for the forward direction (`fm/lean/WitnessedDifference/RungIso.lean:1125`, `hasDemand_iso_of_uniform`): "theorem hasDemand_iso_of_uniform (hu : Uniform S)"
+  - Omega carries a fixture that first-count equality fails for a non-uniform stake (`fm/lean/WitnessedDifference/RungIso.lean:1984`, `first_count_needs_uniform`): "theorem first_count_needs_uniform :"
   - Wave report lists the weaker-than-Uniform question as OPEN (`research/integration/legacy_2026-11-09/WAVE2_REPORT.md:56`, `RungIso`): "Whether a stake condition weaker than Uniform suffices stays OPEN."
 
 ### P12-probe-acquisition-owed-cells
@@ -623,7 +623,7 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
   - Unit slice lists the four results incl. AI-18o and AI-19o (`research/integration/legacy_2026-11-09/units/L57-research-00.map.json:proposed_slices[3]`): "OWED nodes for AI-18o (closure-evaluator sufficiency) and AI-19o (at-most-N count)"
   - AI-18o is the sufficiency half: an evaluator computed from a partition-fixing transcript (`19L57G1:research/actor_institution/CLAIMS.md:41`): "an evaluator computed from any partition-fixing transcript that is sharp for every consistent actor"
   - AI-19o is the at-most-N count (`19L57G1:research/actor_institution/CLAIMS.md:44`): "the "at most N" count for every n"
-  - Omega lists the converse as OPEN/OWED (`lean4/WitnessedDifference/ProbeAcquisition.lean:69`): "OPEN/OWED: converse of 'acquires_implies_fixes'"
+  - Omega lists the converse as OPEN/OWED (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:69`): "OPEN/OWED: converse of 'acquires_implies_fixes'"
 
 ### P15-genesis-continuation
 
@@ -642,8 +642,8 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why one discharge settles it: One discharge (a core Lean theorem that a transcript fixing the partition yields an evaluator sharp for every consistent actor) settles both, so they are one item. Merge, keep the node under P01 and cite DER-122 there.
 - Existing OWED nodes checked: OWE-07 (operational internal witness acquisition) and OWE-13 (multi-round rule acquisition) concern acquisition of rules by the system, not this transcript-to-evaluator statement over equality probes; not duplicates.
 - Evidence:
-  - Omega carries the necessity half only and lists the converse as OPEN/OWED (`lean4/WitnessedDifference/ProbeAcquisition.lean:69`, `acquires_implies_fixes`): "OPEN/OWED: converse of 'acquires_implies_fixes' (an evaluator computed from a partition-fixing transcript)"
-  - Carried direction: sharp evaluator for every consistent actor gives Fixes (`lean4/WitnessedDifference/ProbeAcquisition.lean:517`, `acquires_implies_fixes`): "theorem acquires_implies_fixes (n : Nat) (T : Tr) (E : Eval) (hyp : ∀ p, Consistent T p → Sharp n E p) : Fixes n T"
+  - Omega carries the necessity half only and lists the converse as OPEN/OWED (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:69`, `acquires_implies_fixes`): "OPEN/OWED: converse of 'acquires_implies_fixes' (an evaluator computed from a partition-fixing transcript)"
+  - Carried direction: sharp evaluator for every consistent actor gives Fixes (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean:517`, `acquires_implies_fixes`): "theorem acquires_implies_fixes (n : Nat) (T : Tr) (E : Eval) (hyp : ∀ p, Consistent T p → Sharp n E p) : Fixes n T"
   - Legacy status line labels the converse AI-18o (`19L57G1:textbook/institutions/units/15_fixing_a_partition_and_the_promised_count_refutation.md:25`): "open ('AI-18o': constructive converse of 'acquires_implies_fixes' in Lean;"
   - Legacy says the converse is checked in Python for n <= 4 and remains an open Lean target AI-18o (`19L57G1:textbook/institutions/units/15_fixing_a_partition_and_the_promised_count_refutation.md:325`): "remains an open Lean target ('AI-18o')"
   - PLAN.md lists closure-evaluator sufficiency (AI-18o) as a wave 4 item (`research/integration/legacy_2026-11-09/PLAN.md:164`): "closure-evaluator sufficiency (AI-18o)"
@@ -654,14 +654,14 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Why one discharge settles it: The node for P07-G3 owes the readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism; its discharge includes rule E6, so a discharge of that node settles this item.
 - Existing OWED nodes checked: OWE-05, OWE-06 (genesis to window bridges) concern pre-genesis and window selection, not an invariance cell of a stake rule; OWE-09 and OWE-10 are about cochain weights and profile preorders on other carriers. None is a duplicate.
 - Evidence:
-  - GenesisIsoTransport: E6 has no reading and no result (`lean4/WitnessedDifference/GenesisIsoTransport.lean:95`, `readings_cover_orbit_cells`): "'E6' stays OPEN: it has no reading here and this module states no result about it."
-  - Decided: of the rules reading pair orbits, those with a reading are E3, E4 and the one without is E6 (`lean4/WitnessedDifference/GenesisIsoTransport.lean:341`, `readings_cover_orbit_cells`): "the one without is 'E6'. The rule 'E6' has no reading and no result in this module."
-  - WdpBatch9: E3, E4, E6 not checked invariant, remain open at transport replay (`lean4/WitnessedDifference/WdpBatch9.lean:348`, `rung2b_stake_menu_no_member_both_invariant_and_two_kinded`): "3 ('E3, E4, E6') read pair orbits and remain open at transport replay"
-  - E6 is the only rule that reads two observables (profile size, pair-orbit membership) (`lean4/WitnessedDifference/WdpBatch9.lean:365`, `stake_rule_observables_census`): "'E6' is the only rule that reads two observables, every other rule reads one"
+  - GenesisIsoTransport: E6 has no reading and no result (`fm/lean/WitnessedDifference/GenesisIsoTransport.lean:95`, `readings_cover_orbit_cells`): "'E6' stays OPEN: it has no reading here and this module states no result about it."
+  - Decided: of the rules reading pair orbits, those with a reading are E3, E4 and the one without is E6 (`fm/lean/WitnessedDifference/GenesisIsoTransport.lean:341`, `readings_cover_orbit_cells`): "the one without is 'E6'. The rule 'E6' has no reading and no result in this module."
+  - WdpBatch9: E3, E4, E6 not checked invariant, remain open at transport replay (`fm/lean/WitnessedDifference/WdpBatch9.lean:348`, `rung2b_stake_menu_no_member_both_invariant_and_two_kinded`): "3 ('E3, E4, E6') read pair orbits and remain open at transport replay"
+  - E6 is the only rule that reads two observables (profile size, pair-orbit membership) (`fm/lean/WitnessedDifference/WdpBatch9.lean:365`, `stake_rule_observables_census`): "'E6' is the only rule that reads two observables, every other rule reads one"
   - WAVE2_REPORT.md section 3, entry on the observable tables: E6 stays OPEN (`research/integration/legacy_2026-11-09/WAVE2_REPORT.md:57`): "E6 stays OPEN."
   - Legacy rule: E6 labels SAME when the pair is in one orbit and the profile sizes are equal, else FREE (`19L57G1:research/second_stake/rules.py:96`, `_e6`): "selected = one_orbit(regime, i, j) and profile_size(regime, i) == profile_size(regime, j)"
   - Legacy status: E6 OPEN, 1,345,706 transport cases priced, target labels not exhaustively replayed (`19L57G1:research/second_stake/STATUS.md:87`): "E6 | OPEN | 3,695 source pairs computed; 1,345,706 transport cases priced; target labels not exhaustively replayed"
-  - Search: profile does not appear in RungIso beyond a docstring citation, so profile-size invariance under Iso is not checked here (`lean4/WitnessedDifference/RungIso.lean:20`): "SecondProfile/Carry.lean"
+  - Search: profile does not appear in RungIso beyond a docstring citation, so profile-size invariance under Iso is not checked here (`fm/lean/WitnessedDifference/RungIso.lean:20`): "SecondProfile/Carry.lean"
 
 ## 4. Already settled (2)
 
@@ -669,9 +669,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 
 - What Omega carries: G1 local-class exclusion is carried in restated form: g1_class_exclusion in LocalStrategyCapacity states, for a radius-d strategy with a finite declaration over k colours, failure to clear from the threshold on, not Clears and not IdentityGrade; the source conjuncts on Fires and on the recurring import are not carried (module differences 6 to 8). No new node; the module docstring already narrows OWE-07 and OWE-13 by it.
 - Evidence:
-  - G1 class exclusion carried, scoped to members of the class (`lean4/LocalStrategyCapacity.lean:660`, `g1_class_exclusion`): "not Clears S and not IdentityGrade S, for FiniteDeclaration k S"
-  - The refuted G3 implication is carried as a Lean statement (`lean4/LocalStrategyCapacity.lean:1005`, `clears_does_not_imply_not_fires`): "exists S : LocalStrategy 0, Clears S /\ forall n, 3 <= n -> exists i j, BaseObstructed n i j ..."
-  - Module says OWE-07 and OWE-13 stay OWED and are narrowed by the excluded class (`lean4/LocalStrategyCapacity.lean:173`): "The module narrows both by excluding one declared class"
+  - G1 class exclusion carried, scoped to members of the class (`fm/lean/LocalStrategyCapacity.lean:660`, `g1_class_exclusion`): "not Clears S and not IdentityGrade S, for FiniteDeclaration k S"
+  - The refuted G3 implication is carried as a Lean statement (`fm/lean/LocalStrategyCapacity.lean:1005`, `clears_does_not_imply_not_fires`): "exists S : LocalStrategy 0, Clears S /\ forall n, 3 <= n -> exists i j, BaseObstructed n i j ..."
+  - Module says OWE-07 and OWE-13 stay OWED and are narrowed by the excluded class (`fm/lean/LocalStrategyCapacity.lean:173`): "The module narrows both by excluding one declared class"
   - Source G3 ledger row: counterexample to the implication, missing state-transition hypothesis (`19L57G1:research/g1_local_class/CLAIM_LEDGER.md:82`, `G1-LC-G3`): "Missing hypothesis: a state-transition semantics"
 
 ### P16-Z1-R1X-X
@@ -680,9 +680,9 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 - Integration note: Further carried evidence found in review: clean_replay, no_return_to_class and the fixtures insts_need_nodup, rules_need_nodup, reqs_need_nodup in RungIso. Not checked: regimes that are neither clean nor reached from a common base.
 - Evidence:
   - Source Z-1 and its obstacle: invariant only of duplicate-free regimes (`19L57G1:research/second_symmetry/STATUS.md:178`): "the count is an invariant only of duplicate-free regimes"
-  - Omega: two clean regimes related by Iso have one element count (`lean4/WitnessedDifference/RungIso.lean:740`, `size_iso`): "rungElems r = rungElems s, for Clean r, Clean s, Iso r s"
-  - Omega: regimes reached from one base, no cleanness, related by Iso have one element count (`lean4/WitnessedDifference/RungRoundCounts.lean:1042`, `elems_iso_of_reach`): "rungElems r = rungElems r'"
-  - Omega: Boolean cleanness does not suffice; two related regimes with different counts (`lean4/WitnessedDifference/RungIso.lean:870`, `bool_cleanness_lacks_wf`): "Nonempty (Iso instOutside instOnce) /\ rungElems instOutside != rungElems instOnce"
+  - Omega: two clean regimes related by Iso have one element count (`fm/lean/WitnessedDifference/RungIso.lean:740`, `size_iso`): "rungElems r = rungElems s, for Clean r, Clean s, Iso r s"
+  - Omega: regimes reached from one base, no cleanness, related by Iso have one element count (`fm/lean/WitnessedDifference/RungRoundCounts.lean:1042`, `elems_iso_of_reach`): "rungElems r = rungElems r'"
+  - Omega: Boolean cleanness does not suffice; two related regimes with different counts (`fm/lean/WitnessedDifference/RungIso.lean:870`, `bool_cleanness_lacks_wf`): "Nonempty (Iso instOutside instOnce) /\ rungElems instOutside != rungElems instOnce"
 
 ## 5. Dropped (6)
 
@@ -698,12 +698,12 @@ The statement is the node text in `dag/derivation_dag.json`. It names the source
 
 ### P14b-G3
 
-- Reason: G3 as proposed (clearing implies no inherited firing) is refuted for the current predicates by the carried clears_does_not_imply_not_fires (lean4/LocalStrategyCapacity.lean:1002-1012). What remains in the source is a conjecture that lacks a state-transition hypothesis (19L57G1 research/g1_local_class/CLAIM_LEDGER.md:82-93) and has no definite statement at the pin, so there is nothing to state as owed. Recorded as dropped, not as settled.
+- Reason: G3 as proposed (clearing implies no inherited firing) is refuted for the current predicates by the carried clears_does_not_imply_not_fires (fm/lean/LocalStrategyCapacity.lean:1002-1012). What remains in the source is a conjecture that lacks a state-transition hypothesis (19L57G1 research/g1_local_class/CLAIM_LEDGER.md:82-93) and has no definite statement at the pin, so there is nothing to state as owed. Recorded as dropped, not as settled.
 - Integration note: Split from the P14 record at review.
 - Evidence:
-  - G1 class exclusion carried, scoped to members of the class (`lean4/LocalStrategyCapacity.lean:660`, `g1_class_exclusion`): "not Clears S and not IdentityGrade S, for FiniteDeclaration k S"
-  - The refuted G3 implication is carried as a Lean statement (`lean4/LocalStrategyCapacity.lean:1005`, `clears_does_not_imply_not_fires`): "exists S : LocalStrategy 0, Clears S /\ forall n, 3 <= n -> exists i j, BaseObstructed n i j ..."
-  - Module says OWE-07 and OWE-13 stay OWED and are narrowed by the excluded class (`lean4/LocalStrategyCapacity.lean:173`): "The module narrows both by excluding one declared class"
+  - G1 class exclusion carried, scoped to members of the class (`fm/lean/LocalStrategyCapacity.lean:660`, `g1_class_exclusion`): "not Clears S and not IdentityGrade S, for FiniteDeclaration k S"
+  - The refuted G3 implication is carried as a Lean statement (`fm/lean/LocalStrategyCapacity.lean:1005`, `clears_does_not_imply_not_fires`): "exists S : LocalStrategy 0, Clears S /\ forall n, 3 <= n -> exists i j, BaseObstructed n i j ..."
+  - Module says OWE-07 and OWE-13 stay OWED and are narrowed by the excluded class (`fm/lean/LocalStrategyCapacity.lean:173`): "The module narrows both by excluding one declared class"
   - Source G3 ledger row: counterexample to the implication, missing state-transition hypothesis (`19L57G1:research/g1_local_class/CLAIM_LEDGER.md:82`, `G1-LC-G3`): "Missing hypothesis: a state-transition semantics"
 
 ### P14c-G4

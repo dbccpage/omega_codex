@@ -21,8 +21,8 @@ omega_codex main @ 74299bf; 19L57G1 @ 217130a. Trial Lean: `InvolutionPrimitiveT
 
 | Where | What it concluded |
 |---|---|
-| DER-01 `lean4/PrimitiveDifference.lean` | On Bool, S2 has a unique counterpart involution (`counterpart_unique`), fixed-point free; no swap-invariant unary separator |
-| DER-02 `lean4/TorsorAndOperations.lean` | 4 irreflexive relations on Bool; oriented D2 has trivial Aut; S2Bool has Aut = C2 acting as a **torsor** |
+| DER-01 `fm/lean/PrimitiveDifference.lean` | On Bool, S2 has a unique counterpart involution (`counterpart_unique`), fixed-point free; no swap-invariant unary separator |
+| DER-02 `fm/lean/TorsorAndOperations.lean` | 4 irreflexive relations on Bool; oriented D2 has trivial Aut; S2Bool has Aut = C2 acting as a **torsor** |
 | DER-04 `MirrorNonIdentification.lean` | internal swap-equivariant observation cannot tell the slots apart ("not two, not yet one") |
 | DER-102 `PointedInitiality.lean` | the *oriented* d2 is initial; symmetric s2 is not; the Bool swap preserves S2 but is not a pointed morphism |
 | OWE-04 | one non-identity involution on S2Bool freezes growth at 2; going further needs M1/M2/M3 |

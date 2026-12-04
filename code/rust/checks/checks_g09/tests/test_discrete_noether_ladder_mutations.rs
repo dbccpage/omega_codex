@@ -11,7 +11,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/DiscreteNoetherLadder.lean", "DiscreteNoetherLadderMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/Math/WitnessedDifference/DiscreteNoetherLadder.lean", "DiscreteNoetherLadderMutant.lean");
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

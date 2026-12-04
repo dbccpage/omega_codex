@@ -12,7 +12,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/RungAutomorphismMeet.lean";
+const SOURCE: &str = "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean";
 const STEM: &str = "RungAutomorphismMeet";
 
 /// (label, original text, mutated text)

@@ -3,13 +3,13 @@
     {
       "content_sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "path": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/RelativeCompressionCompat.lean",
       "role": "secondary_lean_source"
     },
     {

@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `e8f3dd08-9230-5b18-a492-64878879803f`  
 > **Parent Derivation(s)**: TFQ-0641  
-> **Lean 4 Correspondence**: `WitnessedDifference.PresentationCompletion` (`lean4/WitnessedDifference/PresentationCompletion.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PresentationCompletion` (`fm/lean/Math/WitnessedDifference/PresentationCompletion.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/presentation_completion.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.PresentationCompletion`
-- **Source File**: `lean4/WitnessedDifference/PresentationCompletion.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/PresentationCompletion.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.PresentationCompletion.relative_control_fiber_constant`

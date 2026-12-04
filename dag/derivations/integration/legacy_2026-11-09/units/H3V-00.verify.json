@@ -6,7 +6,7 @@
    "evidence": "grep: both theorems are at lean4/Third/Answers.lean:54 and :42; Third/Step.lean has no Try2 declarations."},
   {"id": "H3V-00/bra-independent", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "DUPLICATE",
    "evidence": "Same Omega lemma the mapper uses for two-states: TorsorAndOperations.offdiag_nonempty_iff (<-) gives D2 (arb only) and S2Bool (both) irreflexive on Bool; Bool-valued Rel2."},
-  {"id": "H3V-00/bra-independent", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/PointedRelation.lean:pointed_relation_independence (nearby, not symmetry of the given pair)", "new": "lean4/TorsorAndOperations.lean:offdiag_nonempty_iff (D2 vs S2Bool, reverse direction)",
+  {"id": "H3V-00/bra-independent", "field": "omega_counterpart", "old": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:pointed_relation_independence (nearby, not symmetry of the given pair)", "new": "fm/lean/TorsorAndOperations.lean:offdiag_nonempty_iff (D2 vs S2Bool, reverse direction)",
    "evidence": "D2 := (false,true)↦true only; S2Bool := difference. Corollary, not a stated decl; a 2-line wrapper suffices if wanted."}
  ],
  "slice_notes": [

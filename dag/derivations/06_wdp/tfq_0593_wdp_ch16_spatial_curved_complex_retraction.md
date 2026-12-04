@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `fcd66b9a-d10d-5710-aaf7-bac2ab5537ba`  
 > **Parent Derivation(s)**: TFQ-0592  
-> **Lean 4 Correspondence**: `WitnessedDifference.Descent` (`lean4/WitnessedDifference/Descent.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Descent` (`fm/lean/Math/WitnessedDifference/Descent.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch16_spatial_curvature.py` (`evaluate_ch16`)  
 
 ---
@@ -60,7 +60,7 @@ Characterize function descent via explicit obstruction set computation.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Descent`
-- **Source File**: `lean4/WitnessedDifference/Descent.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/Descent.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Descent.function_descends_iff_fiber_constant`

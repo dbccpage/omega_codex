@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "file": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EvaluatorGluingDefect",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_evaluator_gluing_defect_verification.json",
@@ -132,7 +132,7 @@
     {
       "content_sha256": "5f3c62c27e7d8d27c4e809b0b4a2204d97f8160ae201f871ca82311ff727f06f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrSemanticRecovery/BooleanRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrSemanticRecovery/BooleanRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -150,13 +150,13 @@
     {
       "content_sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
       "role": "document_reference"
     },
     {
@@ -174,13 +174,13 @@
     {
       "content_sha256": "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrDetectorRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrDetectorRecovery/Oracle.lean",
       "role": "document_reference"
     }
   ],
@@ -245,8 +245,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/EvaluatorGluingDefect.lean (core-only, constructive reconstruction of LGGR@0b026fa 010_lggr_i_evaluated_path_kernels tiers 01, 02, 07, 10-16, 18, 20-22 and 020_lggr_ii_organizational_gluing 03, 05; layer formal distinction with structural countermodels, no organisational or institutional reading): for an EvalTriple of Booleans (e1, e2, eg), with local verdict e1 && e2 and defect delta = eg - e1*e2 in Int, delta is in {-1,0,1} and exactly one of NGD, ZDR, PGD holds (delta_trichotomy, exactly_one_defect_class, lggr_triple_delta); on an arbitrary list, global passes minus local passes equals the defect sum equals PGD count minus NGD count, and the sum is 0 iff the counts are equal (global_minus_local_eq_sumDelta, sumDelta_eq_pgd_minus_ngd, sumDelta_zero_iff_balance); the nonzero-defect count EGD equals NGD + PGD equals length - ZDR, is 0 iff all triples are ZDR, and EGD + sum = 2 PGD, EGD - sum = 2 NGD (egd_eq_ngd_add_pgd, egd_eq_length_sub_zdr, egd_zero_iff_all_zdr, egd_add_sumDelta, egd_sub_sumDelta); NGD <= local passes, global failures = NGD + LRGR, so NGD < failures iff an LRGR triple exists (ngd_le_local_passes, failures_eq_ngd_add_lrgr, ngd_lt_failures_iff_lrgr); the pair (local verdict, global verdict) determines delta, delta alone determines neither verdict, delta with either verdict determines the other, and packet-with-verdict equality is exactly diagnostic-class equality (delta_determined_by_diag_class, delta_not_determine_local, delta_not_determine_global, delta_plus_local_determines_global, packet_with_local_iff_diag_class); Bool-key minimum (TASK: key the (loc, eg) classes exactly; COMPARISON CLASS: keys into Bool, Fin 3, Fin 4; COST MEASURE: number of key values): 2 values do not suffice (no_bool_key_exact, pigeonhole on three representatives), 3 do not suffice (no_three_valued_key_exact, four classes occur), 4 do (key4_exact, a Fin 4-valued key); LGGR-II: three legal defects can sum outside {-1,0,1}, delta = 0 does not force both verdicts to pass, delta = 0 iff local product equals global verdict so an aligned product collapses the detector on every triple, a copied validator with a failing peer need not collapse (three_legal_defects_leave_range, zero_defect_not_all_pass, delta_zero_iff_aligned, aligned_forces_zero_defects, copied_validator_failing_peer); Part B, for arbitrary carrier maps (universe-polymorphic as in the legacy) pi1, pi2 and verdict maps e1, e2 with evaluators e o pi: two composed traces in one joint-carrier class, one locally green, with different global verdicts, give one trace with delta = -1 and strictly fewer global than local passes on the pair (green_mixed_forces_negative_defect, green_mixed_strict_pass_gap, sample_green_mixed_forces_ngd). Negative fixtures: named samples with equal local pass count and different global count (dashboard_local_count_countermodel), equal length, local, global and defect sum but different EGD, NGD, PGD and ZDR counts (dashboard_rates_countermodel), cancellation with zero sum and EGD 2 (cancellation_countermodel), delta_not_determine_local/global, copied_validator_failing_peer, mixed_needs_class, mixed_needs_mixing, with anti-vacuity demo_green_mixed. Differences from the source: the legacy factorisation through a Primitive-Difference residual quotient is stated as equality of explicit classifiers; the legacy three-class Bool-key claim is sharpened to four classes (3 values also fail, 4 suffice); proofs are constructive where the legacy used Classical.choice or simp; Part B keeps all legacy hypotheses. Admissions: Lean core host, Bool to Int embedding, EvalTriple record and List samples with structural counts, DecidableEq via decide, supplied carrier and verdict maps in Part B, key comparison class Bool/Fin 3/Fin 4. OPEN/OWED: the real-weighted evaluated-mass inequality, the quotient-type packaging, and keys outside the stated comparison class.",
-  "statement_sha256": "9db679ab0837b762c7c76794a9d8378c7e509c7b08218fad7ad50b294d2f636d",
+  "statement": "In fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean (core-only, constructive reconstruction of LGGR@0b026fa 010_lggr_i_evaluated_path_kernels tiers 01, 02, 07, 10-16, 18, 20-22 and 020_lggr_ii_organizational_gluing 03, 05; layer formal distinction with structural countermodels, no organisational or institutional reading): for an EvalTriple of Booleans (e1, e2, eg), with local verdict e1 && e2 and defect delta = eg - e1*e2 in Int, delta is in {-1,0,1} and exactly one of NGD, ZDR, PGD holds (delta_trichotomy, exactly_one_defect_class, lggr_triple_delta); on an arbitrary list, global passes minus local passes equals the defect sum equals PGD count minus NGD count, and the sum is 0 iff the counts are equal (global_minus_local_eq_sumDelta, sumDelta_eq_pgd_minus_ngd, sumDelta_zero_iff_balance); the nonzero-defect count EGD equals NGD + PGD equals length - ZDR, is 0 iff all triples are ZDR, and EGD + sum = 2 PGD, EGD - sum = 2 NGD (egd_eq_ngd_add_pgd, egd_eq_length_sub_zdr, egd_zero_iff_all_zdr, egd_add_sumDelta, egd_sub_sumDelta); NGD <= local passes, global failures = NGD + LRGR, so NGD < failures iff an LRGR triple exists (ngd_le_local_passes, failures_eq_ngd_add_lrgr, ngd_lt_failures_iff_lrgr); the pair (local verdict, global verdict) determines delta, delta alone determines neither verdict, delta with either verdict determines the other, and packet-with-verdict equality is exactly diagnostic-class equality (delta_determined_by_diag_class, delta_not_determine_local, delta_not_determine_global, delta_plus_local_determines_global, packet_with_local_iff_diag_class); Bool-key minimum (TASK: key the (loc, eg) classes exactly; COMPARISON CLASS: keys into Bool, Fin 3, Fin 4; COST MEASURE: number of key values): 2 values do not suffice (no_bool_key_exact, pigeonhole on three representatives), 3 do not suffice (no_three_valued_key_exact, four classes occur), 4 do (key4_exact, a Fin 4-valued key); LGGR-II: three legal defects can sum outside {-1,0,1}, delta = 0 does not force both verdicts to pass, delta = 0 iff local product equals global verdict so an aligned product collapses the detector on every triple, a copied validator with a failing peer need not collapse (three_legal_defects_leave_range, zero_defect_not_all_pass, delta_zero_iff_aligned, aligned_forces_zero_defects, copied_validator_failing_peer); Part B, for arbitrary carrier maps (universe-polymorphic as in the legacy) pi1, pi2 and verdict maps e1, e2 with evaluators e o pi: two composed traces in one joint-carrier class, one locally green, with different global verdicts, give one trace with delta = -1 and strictly fewer global than local passes on the pair (green_mixed_forces_negative_defect, green_mixed_strict_pass_gap, sample_green_mixed_forces_ngd). Negative fixtures: named samples with equal local pass count and different global count (dashboard_local_count_countermodel), equal length, local, global and defect sum but different EGD, NGD, PGD and ZDR counts (dashboard_rates_countermodel), cancellation with zero sum and EGD 2 (cancellation_countermodel), delta_not_determine_local/global, copied_validator_failing_peer, mixed_needs_class, mixed_needs_mixing, with anti-vacuity demo_green_mixed. Differences from the source: the legacy factorisation through a Primitive-Difference residual quotient is stated as equality of explicit classifiers; the legacy three-class Bool-key claim is sharpened to four classes (3 values also fail, 4 suffice); proofs are constructive where the legacy used Classical.choice or simp; Part B keeps all legacy hypotheses. Admissions: Lean core host, Bool to Int embedding, EvalTriple record and List samples with structural counts, DecidableEq via decide, supplied carrier and verdict maps in Part B, key comparison class Bool/Fin 3/Fin 4. OPEN/OWED: the real-weighted evaluated-mass inequality, the quotient-type packaging, and keys outside the stated comparison class.",
+  "statement_sha256": "fa273fc67d266132315ef03c5d683dfa76c8f1adcba62bdce57843973548628e",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-89 — `lean4/WitnessedDifference/LocalToGlobalConfluence.lean`. Mirrors `ReflTransStep`, `Joinable`, `IsLocallyConfluent`, `IsConfluent`, `IsNormalForm`, `IsTerminating`, `Eqv`, `ExternalCa...",
+    "purpose": "DER-89 — `fm/lean/LocalToGlobalConfluence.lean`. Mirrors `ReflTransStep`, `Joinable`, `IsLocallyConfluent`, `IsConfluent`, `IsNormalForm`, `IsTerminating`, `Eqv`, `ExternalCa...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "StepRelation",
@@ -85,9 +85,55 @@
         ]
       },
       "sha256": "e00f837884527b8a6af235fb9cf07ef9b54b6cfe5861c0b2ce1ee2306174884a"
+    },
+    {
+      "bytes": 1398,
+      "original_paths": [
+        "code/rust/src/presentation/observers/rewriting.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/rewriting.rs\",\n    \"sha256\": \"c54b3cd3b525d5477491172aaef08b9f18fb10c85eb38395e73993b1d009a778\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-observers-rewriting.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-89 — `fm/lean/LocalToGlobalConfluence.lean`. Mirrors `ReflTransStep`, `Joinable`, `IsLocallyConfluent`, `IsConfluent`, `IsNormalForm`, `IsTerminating`, `Eqv`, `ExternalCa...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"StepRelation\",\n    \"kleene\",\n    \"new\",\n    \"states\",\n    \"step\",\n    \"reach\",\n    \"join\",\n    \"local_confluence_failure\",\n    \"is_locally_confluent\",\n    \"confluence_failure\",\n    \"is_confluent\",\n    \"is_normal_form\",\n    \"is_terminating\",\n    \"normal_forms_of\",\n    \"normal_form\",\n    \"eqv_classes\",\n    \"is_external_minimizer\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/rewriting.rs",
+          "sha256": "c54b3cd3b525d5477491172aaef08b9f18fb10c85eb38395e73993b1d009a778"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-rewriting.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-89 — `fm/lean/LocalToGlobalConfluence.lean`. Mirrors `ReflTransStep`, `Joinable`, `IsLocallyConfluent`, `IsConfluent`, `IsNormalForm`, `IsTerminating`, `Eqv`, `ExternalCa...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "StepRelation",
+          "kleene",
+          "new",
+          "states",
+          "step",
+          "reach",
+          "join",
+          "local_confluence_failure",
+          "is_locally_confluent",
+          "confluence_failure",
+          "is_confluent",
+          "is_normal_form",
+          "is_terminating",
+          "normal_forms_of",
+          "normal_form",
+          "eqv_classes",
+          "is_external_minimizer"
+        ]
+      },
+      "sha256": "18fca2a6d4c811a0ea3c28eb042618615afc04162859e426d202fbf68812bbc6"
     }
   ],
-  "current_contract": "e00f837884527b8a6af235fb9cf07ef9b54b6cfe5861c0b2ce1ee2306174884a",
+  "current_contract": "18fca2a6d4c811a0ea3c28eb042618615afc04162859e426d202fbf68812bbc6",
   "current_scoring": "d11f88a9d7d577904cf0300a73f69ebdd3ace7f0eac3568d10eb152ec8c37872",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

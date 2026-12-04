@@ -3,7 +3,7 @@
     {
       "content_sha256": "94e1b63c9e3fc557322ed86d65abf12064dc77ea592471c1bf3aac59607e7171",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/CommutingChecks.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/CommutingChecks.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16458. Recovered claim (medium value): Stabilizers ZZI and IZZ commute (symplectic form 0) and the three single-qubit X errors give distinct nonzero syndromes [1,0],[1,1],[0,1]; an anticommuting pair is rejected. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/CommutingChecks.lean (sha256 94e1b63c9e3f), pos_checks_commute, pos_readings_distinct, pos_readings_exact. A check exists (level_engine/CommutingChecks.lean:pos_readings_distinct) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "bb812f8373ebb9da3a08ad2dbde259f3050194e1e9d69a41b1b11f050e052749",
+  "statement": "Discharged by DER-16458. Recovered claim (medium value): Stabilizers ZZI and IZZ commute (symplectic form 0) and the three single-qubit X errors give distinct nonzero syndromes [1,0],[1,1],[0,1]; an anticommuting pair is rejected. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/CommutingChecks.lean (sha256 94e1b63c9e3f), pos_checks_commute, pos_readings_distinct, pos_readings_exact. A check exists (level_engine/CommutingChecks.lean:pos_readings_distinct) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ad49d2fa116b539a021bf01f4cb0428741af235a570913765e954995419f1b2e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

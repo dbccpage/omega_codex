@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DressingFieldContinuumInterface.lean",
+  "artifact": "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DressingFieldContinuumInterface.lean",
+      "path": "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean",
       "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b",
       "language": "Lean 4"
     },
@@ -50,7 +50,7 @@
       "outer_in_footprint"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DressingFieldContinuumInterface.lean at sha256 3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean at sha256 3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -59,7 +59,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DressingFieldContinuumInterface.lean",
+        "path": "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean",
         "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b"
       }
     ]
@@ -331,10 +331,80 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldContinuumInterface.lean"
       ]
+    },
+    {
+      "bytes": 1879,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean\",\n    \"sha256\": \"3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DressingFieldContinuumInterface\",\n  \"symbols\": [\n    \"edges\",\n    \"AgreeOn\",\n    \"transport_agrees\",\n    \"Plan\",\n    \"Plan.footprint\",\n    \"Plan.dressing\",\n    \"Plan.evaluate\",\n    \"Plan.evaluate_formula\",\n    \"Plan.evaluate_agrees\",\n    \"Plan.changed_label\",\n    \"Plan.evaluate_agrees_on_superset\",\n    \"Vtx\",\n    \"Edg\",\n    \"src\",\n    \"dst\",\n    \"incidentChord\",\n    \"outer_misses_star\",\n    \"incident_ePA\",\n    \"incident_eRB\",\n    \"incident_eAB\",\n    \"conn\",\n    \"treePath\",\n    \"treeTransport\",\n    \"treeDressing\",\n    \"transport_a\",\n    \"transport_b\",\n    \"dressed_chord_formula\",\n    \"dressed_chord_witness\",\n    \"star_stable\",\n    \"witness_star_agrees\",\n    \"not_star_local\",\n    \"witness_two_five\",\n    \"witness_two_ne_five\",\n    \"witnessPlan\",\n    \"witness_plan_evaluate\",\n    \"outer_in_footprint\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean at sha256 3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean\",\n      \"sha256\": \"3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean",
+          "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DressingFieldContinuumInterface",
+        "symbols": [
+          "edges",
+          "AgreeOn",
+          "transport_agrees",
+          "Plan",
+          "Plan.footprint",
+          "Plan.dressing",
+          "Plan.evaluate",
+          "Plan.evaluate_formula",
+          "Plan.evaluate_agrees",
+          "Plan.changed_label",
+          "Plan.evaluate_agrees_on_superset",
+          "Vtx",
+          "Edg",
+          "src",
+          "dst",
+          "incidentChord",
+          "outer_misses_star",
+          "incident_ePA",
+          "incident_eRB",
+          "incident_eAB",
+          "conn",
+          "treePath",
+          "treeTransport",
+          "treeDressing",
+          "transport_a",
+          "transport_b",
+          "dressed_chord_formula",
+          "dressed_chord_witness",
+          "star_stable",
+          "witness_star_agrees",
+          "not_star_local",
+          "witness_two_five",
+          "witness_two_ne_five",
+          "witnessPlan",
+          "witness_plan_evaluate",
+          "outer_in_footprint"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean at sha256 3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean",
+            "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b"
+          }
+        ]
+      },
+      "sha256": "ef166975d8ff39812b702bbdd1087cb852cf480eb5490d1a96e1060c166b6217"
     }
   ],
-  "current_contract": "0bc82e5ca660060b59c83a54824b0da910bd36ea04c69712767e5a9a68b34b69",
-  "current_scoring": "4f2b6948f9cede3d782fddee218ca5b61e9ca21c6725dc76cbf882685734c999",
+  "current_contract": "ef166975d8ff39812b702bbdd1087cb852cf480eb5490d1a96e1060c166b6217",
+  "current_scoring": "aadfd709e322f2cbe91774d82344b0fa142c1476e00d7ee82d7ac347f65f4ff8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -637,6 +707,57 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldContinuumInterface.lean"
       ]
+    },
+    {
+      "bytes": 1192,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean\",\n    \"sha256\": \"3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 252,\n    \"size_bytes\": 8790,\n    \"theorem_count\": 20,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 36\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean\",\n      \"sha256\": \"3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean",
+          "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 252,
+          "size_bytes": 8790,
+          "theorem_count": 20,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 36
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldContinuumInterface.lean",
+            "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b"
+          }
+        ]
+      },
+      "sha256": "aadfd709e322f2cbe91774d82344b0fa142c1476e00d7ee82d7ac347f65f4ff8"
     }
   ]
 }

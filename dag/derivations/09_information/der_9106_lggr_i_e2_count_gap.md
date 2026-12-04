@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.LggrICountGap"
-lean_file: "lean4/WitnessedDifference/LggrICountGap.lean"
+lean_file: "fm/lean/WitnessedDifference/LggrICountGap.lean"
 receipt: "dag/derivations/09_information/der_9106/evidence/lean.json"
 parents: ["OWE-01", "DER-162", "DER-9105"]
 children: []

@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `3169d9fd-f036-5016-a294-82e201be7403`  
 > **Parent Derivation(s)**: TFQ-0589  
-> **Lean 4 Correspondence**: `WitnessedDifference.Measurement` (`lean4/WitnessedDifference/Measurement.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Measurement` (`fm/lean/WitnessedDifference/Measurement.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch13_measurement_extension.py` (`evaluate_ch13`)  
 
 ---
@@ -60,7 +60,7 @@ Require every reported measurement to carry explicit uncertainty and calibration
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Measurement`
-- **Source File**: `lean4/WitnessedDifference/Measurement.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Measurement.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.MeasurementPacket.calibration_chain_nonempty`

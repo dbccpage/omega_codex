@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/UniversalRetention.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/UniversalRetention.lean",
+      "path": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
       "sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/UniversalRetention.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/UniversalRetention.lean",
+        "path": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
         "sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/UniversalRetention.lean (59 lines, 2813 bytes): 3 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/UniversalRetention.lean (59 lines, 2813 bytes): 3 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -76,10 +76,51 @@
         ]
       },
       "sha256": "2a36a0039d6a94815ee02477bb7ef4a8cf833396a8e7d01e8773da17c067fd44"
+    },
+    {
+      "bytes": 1245,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/UniversalRetention.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/UniversalRetention.lean\",\n    \"sha256\": \"61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/UniversalRetention.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/UniversalRetention.lean\",\n      \"sha256\": \"61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/UniversalRetention.lean (59 lines, 2813 bytes): 3 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AllReports\",\n    \"SeparateFibres\",\n    \"pairReport\",\n    \"pair_report_admissible\",\n    \"all_reports_iff\",\n    \"OnSupport\",\n    \"Least\",\n    \"least_adequate_iff_chromatic\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
+          "sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/UniversalRetention.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
+            "sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/UniversalRetention.lean (59 lines, 2813 bytes): 3 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AllReports",
+          "SeparateFibres",
+          "pairReport",
+          "pair_report_admissible",
+          "all_reports_iff",
+          "OnSupport",
+          "Least",
+          "least_adequate_iff_chromatic"
+        ]
+      },
+      "sha256": "986b476c352920225881237f30312045b954ca8e20e452c5b1b365c6d60f18ef"
     }
   ],
-  "current_contract": "2a36a0039d6a94815ee02477bb7ef4a8cf833396a8e7d01e8773da17c067fd44",
-  "current_scoring": "51c8b1c260fbc9a455d805628fe73212d42ff5022cf82d71ed54c9db1965eae9",
+  "current_contract": "986b476c352920225881237f30312045b954ca8e20e452c5b1b365c6d60f18ef",
+  "current_scoring": "f69973cda908af411821ed20d5db277a95b9c5fe845a7d6a015bd52f592289a0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -133,6 +174,56 @@
         "score_token": null
       },
       "sha256": "51c8b1c260fbc9a455d805628fe73212d42ff5022cf82d71ed54c9db1965eae9"
+    },
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/UniversalRetention.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/UniversalRetention.lean\",\n    \"sha256\": \"61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/UniversalRetention.lean\",\n      \"sha256\": \"61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 59,\n    \"size_bytes\": 2813,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
+          "sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
+            "sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 59,
+          "size_bytes": 2813,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f69973cda908af411821ed20d5db277a95b9c5fe845a7d6a015bd52f592289a0"
     }
   ]
 }

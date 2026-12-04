@@ -22,7 +22,7 @@
    "best_copy": "TFQM:lean4/WeightedL1Duality.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle (DER-115); lean4/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum (DER-114); lean4/WitnessedDifference/Obstruction.lean:matching_certificate_is_optimal (DER-51); fixed-complex strong instances lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained, lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality (DER-55); OWE-58 cites this note as 'carried elsewhere'",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle (DER-115); fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum (DER-114); fm/lean/Math/WitnessedDifference/Obstruction.lean:matching_certificate_is_optimal (DER-51); fixed-complex strong instances fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained, fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality (DER-55); OWE-58 cites this note as 'carried elsewhere'",
     "gap": "Main has weak duality, certificate optimality, the k-cycle minimum and strong duality only on fixed complexes (triangle, hollow tetrahedron). No Farkas existence lemma, no general LP strong duality, no general weighted-l1 primal-dual existence over Q. Prior maps (L57-research-12, PFP-49) cover only certificate soundness (a Farkas vector refutes), not existence. OWE-58's 'carried elsewhere' therefore points at a theorem main does not have."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -46,7 +46,7 @@
    "best_copy": "TFQM:lean4/BornRationalRayObstruction.lean",
    "omega_counterpart": {
     "kind": "none",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean (Import 4: Gleason frame continuity, unforced; no frame function constructed); DER-94 CabelloParity and DER-116 are Nat-valued parity obstructions in d=4, not frame functions",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean (Import 4: Gleason frame continuity, unforced; no frame function constructed); DER-94 CabelloParity and DER-116 are Nat-valued parity obstructions in d=4, not frame functions",
     "gap": "Main names Gleason continuity as an unforced import but has no countermodel showing it is needed on a rational carrier."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -59,16 +59,16 @@
    "id": "tfqm_other-0/no-binary-frame-function-q3",
    "statement": "No {0,1}-valued frame function exists on the rays of Q^3 (hence none on Q(i)^3): the 49 primitive integer rays in [-2,2]^3 with 26 internal orthogonal triples plus the 138 orthogonal-pair constraints f(a)+f(b)<=1 (from completing each pair by its integer cross product, which may leave the box) admit no binary solution; triples alone or pairs alone are satisfiable (negative controls).",
    "kind": "countermodel",
-   "source_claims": "Lean NoColouring.no_zero_one_frame_function in lean4/BornGaussianRationalNoColouring.lean (553 lines, maxHeartbeats 4000000, linarith case split); independent checker by unit propagation.",
+   "source_claims": "Lean NoColouring.no_zero_one_frame_function in fm/lean/BornGaussianRationalNoColouring.lean (553 lines, maxHeartbeats 4000000, linarith case split); independent checker by unit propagation.",
    "seen": "Read note and the Lean header and opening of the proof (explicit rays gv ...). Not re-run. Mathematically consistent with the known Conway-Kochen 31-ray Kochen-Specker set, whose rays have coordinates in {0,+-1,+-2}.",
    "sources": [
     "TFQM:dag/derivations/independent/fq-gleason-qi3-frame-functions.md:48",
-    "TFQM:lean4/BornGaussianRationalNoColouring.lean:38"
+    "TFQM:fm/lean/BornGaussianRationalNoColouring.lean:38"
    ],
-   "best_copy": "TFQM:lean4/BornGaussianRationalNoColouring.lean",
+   "best_copy": "TFQM:fm/lean/BornGaussianRationalNoColouring.lean",
    "omega_counterpart": {
     "kind": "none",
-    "ref": "lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (d=4 only); lean4/WitnessedDifference/ContextParityCertificates.lean (parity certificates, Mermin-Peres)",
+    "ref": "fm/lean/Math/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (d=4 only); fm/lean/ContextParityCertificates.lean (parity certificates, Mermin-Peres)",
     "gap": "Main has Kochen-Specker type obstructions only in d=4 (Cabello 18 rays) and parity tables; nothing in d=3."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -81,18 +81,18 @@
    "id": "tfqm_other-0/qi3-padic-residual-s3",
    "statement": "On K^3=Q(i)^3: (a) nine-ray tomography: values on e_j, e_j+e_k, e_j+i e_k determine a unique Hermitian trace-one rho, so signed (resp. nonnegative) frame-function rigidity is equivalent to vanishing of every (resp. every bounded) weight-zero frame function vanishing on those nine rays; (b) since 3 is inert in Z[i], v_3(|z|^2) is even, |det[u,v,w]|^2=N(u)N(v)N(w) on frames, so 0 or 2 frame vectors have odd v_3(N); the 3-adic sign of the first 3-leading coordinate defines s3 in {-1,0,1}, a weight-zero frame function vanishing on the nine rays, with s3(1,1,1)=1; hence exoticQi3=(1+s3)/3 is a nonnegative non-quadratic frame function on Q(i)^3 (and, restricted to real vectors, on Q^3). Same for p=7,11 (s7, s11 linearly independent). s3 is eliminated by archimedean continuity at e1, by projector linearity, or by a pure pole and nonnegativity. (c) the exotic Q^3 function of Theorem A has no signed extension to Q(i)^3 (277 vectors, 210 frames, integer certificate summing to 0=32).",
    "kind": "theorem",
-   "source_claims": "Lean lean4/BornGaussianTomographyReduction.lean (8595 lines, Mathlib) and GaussianExtension.no_exotic_extension; claims all four Q(i)^3 rigidity subquestions settled; parent Born-uniqueness gap stays open.",
+   "source_claims": "Lean fm/lean/BornGaussianTomographyReduction.lean (8595 lines, Mathlib) and GaussianExtension.no_exotic_extension; claims all four Q(i)^3 rigidity subquestions settled; parent Born-uniqueness gap stays open.",
    "seen": "Read both notes in full (fq-gleason-qi3-frame-functions.md 546 lines, fq-gleason-qi3-rigidity-reduction.md 720 lines). Checked the nine-ray reconstruction and the inert-prime parity argument by hand; did not open the 8595-line Lean file beyond its existence and imports. 'zero_of_nonneg_zeroWeightFrameFunction' is trivial (nonneg summing to 0). The 9F/9G Piron sandwich results are, by the note's own admission, implied by continuity alone.",
    "sources": [
     "TFQM:dag/derivations/independent/fq-gleason-qi3-rigidity-reduction.md:52",
     "TFQM:dag/derivations/independent/fq-gleason-qi3-rigidity-reduction.md:200",
     "TFQM:dag/derivations/independent/fq-gleason-qi3-frame-functions.md:84",
-    "TFQM:lean4/BornGaussianTomographyReduction.lean:1"
+    "TFQM:fm/lean/BornGaussianTomographyReduction.lean:1"
    ],
    "best_copy": "TFQM:dag/derivations/independent/fq-gleason-qi3-rigidity-reduction.md",
    "omega_counterpart": {
     "kind": "none",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean (Gleason unforced)",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean (Gleason unforced)",
     "gap": "No frame-function theory on main."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -117,7 +117,7 @@
    "best_copy": "TFQM:code/rust/src/fsp/witness.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:260 (Jordan-Wigner boundary sign flip on one matrix element); lean4/WitnessedDifference/CARResponseWitness.lean (submitted 8x8 integer matrix eigen-witness)",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:260 (Jordan-Wigner boundary sign flip on one matrix element); fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean (submitted 8x8 integer matrix eigen-witness)",
     "gap": "Main has no statement that a tree site graph carries a -1 exchange holonomy in two-particle configuration space, and no CAR sign computation from occupation masks."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -140,7 +140,7 @@
    "best_copy": "TFQM:code/rust/src/fsp/fock.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:260; CARResponseWitness",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:260; CARResponseWitness",
     "gap": "No general CAR sign rule on masks on main."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -153,17 +153,17 @@
    "id": "tfqm_other-0/transition-probability-countermodels",
    "statement": "On Q(i)^n with p(x,y)=|<x,y>|^2/(N(x)N(y)): (i) a linear map F with <Fe_i,Fe_j>=0 and <F(e_i+e_j),F(e_i-e_j)>=0 has F^H F = dI, d>0, hence preserves p (finite orthogonality calibration); (ii) fixed-frame tomographic statistics (probes e_i, e_i+e_j, e_i+i e_j) in every state force Tx on the ray of x; (iii) countermodel on Q(i)^2: T(x)=conj(x) if |x0|^2=|x1|^2 else x is an involutive ray bijection preserving norms, coordinate (basis) probabilities, real pair probes, orthogonality both ways and the swap, but p((1,i),(1,2i)) = 9/10 goes to 1/10; (iv) D=diag(1,2) is a linear lattice-order isomorphism of subspaces with p(e0,(1,1))=1/2 -> 1/5.",
    "kind": "countermodel",
-   "source_claims": "Lean lean4/TransitionProbability.lean (600 lines, Mathlib, Submodule.orderIsoMapComap); target stays IMPORTED_ASSUMPTION.",
+   "source_claims": "Lean fm/lean/Math/QuantumInfo/TransitionProbability.lean (600 lines, Mathlib, Submodule.orderIsoMapComap); target stays IMPORTED_ASSUMPTION.",
    "seen": "Read the note in full; recomputed (iii): <a,b>=1+2=3, N(a)=2, N(b)=5, p=9/10; conj(a)=(1,-i), <conj a,b>=1-2=-1, p=1/10. Checked the orthogonality-branch argument. Not re-run.",
    "sources": [
     "TFQM:dag/derivations/independent/l1-imp-transition-probability-law.md:91",
     "TFQM:dag/derivations/independent/l1-imp-transition-probability-law.md:128",
-    "TFQM:lean4/TransitionProbability.lean:1"
+    "TFQM:fm/lean/Math/QuantumInfo/TransitionProbability.lean:1"
    ],
-   "best_copy": "TFQM:lean4/TransitionProbability.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/TransitionProbability.lean",
    "omega_counterpart": {
     "kind": "none",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean (Wigner/unitary dynamics as imports); lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (Gaussian-integer readout carrier)",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean (Wigner/unitary dynamics as imports); fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (Gaussian-integer readout carrier)",
     "gap": "Main has no ray-map countermodel separating orthogonality/Born statistics preservation from transition-probability preservation."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -176,16 +176,16 @@
    "id": "tfqm_other-0/context-decision-procedure",
    "statement": "For every finite Genesis regime (datum count n, form arities, instances, uniform all-tuple rules, requirements): the list of slot tuples over {hole} + Fin n with at least one hole enumerates exactly the well-formed contexts (mem_contexts); collapse of two data (equal derivability in every well-formed context) is decided by a Boolean test (collapseTest_correct); find? returns a sound separating witness, and none iff collapsed; per-datum derivability profiles are equal iff collapsed; classCount = Nat.card of the observational quotient; holding two iff classCount >= 2; uniformly ruled forms are exhausted.",
    "kind": "theorem",
-   "source_claims": "Lean lean4/GenesisContextDecision.lean (251 lines, imports GenesisComputation + Mathlib.Tactic); checker census of 849 regimes (class histogram 11/420/418).",
+   "source_claims": "Lean fm/lean/Studies/GenesisContextDecision.lean (251 lines, imports GenesisComputation + Mathlib.Tactic); checker census of 849 regimes (class histogram 11/420/418).",
    "seen": "Read note in full; not re-run; 0 sorry in the Lean file.",
    "sources": [
     "TFQM:dag/derivations/independent/pgw-context-decision-procedure.md:37",
-    "TFQM:lean4/GenesisContextDecision.lean:1"
+    "TFQM:fm/lean/Studies/GenesisContextDecision.lean:1"
    ],
-   "best_copy": "TFQM:lean4/GenesisContextDecision.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisContextDecision.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4, collapsed4Setoid, collapsed4_iff_all_ctxKernel4_zero (Prop-level, Regime4 without rules); lean4/WitnessedDifference/PrimitiveContextFloor.lean (DER-46, unary/mask contexts)",
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4, collapsed4Setoid, collapsed4_iff_all_ctxKernel4_zero (Prop-level, Regime4 without rules); fm/lean/WitnessedDifference/PrimitiveContextFloor.lean (DER-46, unary/mask contexts)",
     "gap": "Main defines collapse as a Prop over all contexts but has no complete context enumeration, no Decidable instance for collapse, no witness search and no class count; uniform rules are only in MinimalSeparation.derivableWithRules."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -224,10 +224,10 @@
    "sources": [
     "TFQM:dag/derivations/20_continuum_interface/sources/continuum_derivation_spine_note.md:14"
    ],
-   "best_copy": "TFQM:lean4/ContinuumDerivationSpine.lean",
+   "best_copy": "TFQM:fm/lean/Studies/ContinuumDerivationSpine.lean",
    "omega_counterpart": {
     "kind": "none",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean (tensor/local tomography as import)",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean (tensor/local tomography as import)",
     "gap": "No parameter-count separation on main."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -248,7 +248,7 @@
    "best_copy": "TFQM:dag/derivations/20_continuum_interface/tfq_0122_filename_continuum_rs_does_not_discharge_the_continuum_limit_or_the_einstein_equation.md",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr (with trace_commutator, ccr_dim_zero, ccr_c_zero)",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr (with trace_commutator, ccr_dim_zero, ccr_c_zero)",
     "gap": "Omega's is over Int matrices; the statement is the same."
    },
    "verdict": "DUPLICATE",
@@ -284,12 +284,12 @@
    "id": "tfqm_other-0/encoded-instance-nonreachability",
    "statement": "If the mark type is Primcodable and startWord is computable, the normal-form reachability predicate for Rules M0 is not ComputablePred, by composing a decider with startWord to decide NFReach.",
    "kind": "theorem",
-   "source_claims": "lean4/ComputationC7EncodedInstanceReduction.lean (22 lines) equals reach_problem_not_computable in GenesisCompUniv.lean; Mathlib Computable/Primcodable; Python checks only two codes.",
+   "source_claims": "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean (22 lines) equals reach_problem_not_computable in GenesisCompUniv.lean; Mathlib Computable/Primcodable; Python checks only two codes.",
    "seen": "Read in full; it is a one-step pullback of undecidability along a computable map.",
    "sources": [
     "TFQM:dag/derivations/independent/comp-c7-encoded-instance-reduction.md:9"
    ],
-   "best_copy": "TFQM:lean4/ComputationC7EncodedInstanceReduction.lean",
+   "best_copy": "TFQM:fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "lean4/Computation/DiagonalHalting.lean:no_decider_transport, total_decider_pullback, nfReach_no_allowed_decider, nfReach_undecidable_of_fixed_interpreter (DER-182..194)",
@@ -313,7 +313,7 @@
    "best_copy": "TFQM:code/rust/src/fsp/normal_forms.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean (switching/balance); lean4/WitnessedDifference/Obstruction.lean:mk_repair (repair quotient C^1/im d0); scripts/check_cycle_balance_phi1.py (SNF)",
+    "ref": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean (switching/balance); fm/lean/Math/WitnessedDifference/Obstruction.lean:mk_repair (repair quotient C^1/im d0); scripts/check_cycle_balance_phi1.py (SNF)",
     "gap": "none"
    },
    "verdict": "DUPLICATE",
@@ -334,7 +334,7 @@
    "best_copy": "TFQM:lean4/FiniteQedElectroweakShadow.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:dotProduct_residual with the cocycle condition in weak_duality_of_box_cocycle; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:dotProduct_residual with the cocycle condition in weak_duality_of_box_cocycle; fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound",
     "gap": "Main does not use the name 'Ward identity'."
    },
    "verdict": "DUPLICATE",
@@ -355,7 +355,7 @@
    "best_copy": "TFQM:lean4/DyadicDirectLimitCircle.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/FiniteToContinuum/DyadicDualThreads.lean:third_spec, third_not_integer (DER-177, the dual statement); lean4/WitnessedDifference/DyadicPresentation.lean:tower_pairing, restriction_composition (DER-67)",
+    "ref": "lean4/FiniteToContinuum/DyadicDualThreads.lean:third_spec, third_not_integer (DER-177, the dual statement); fm/lean/WitnessedDifference/DyadicPresentation.lean:tower_pairing, restriction_composition (DER-67)",
     "gap": "Main has the dual-side fact (the inverse-of-three 2-adic thread is not an integer) and the tower compatibility; the primal 3m != 2^k is not stated but is one omega step."
    },
    "verdict": "REFERENCE",
@@ -377,7 +377,7 @@
    "best_copy": "TFQM:lean4/DressingFieldRefinementLimit.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/FiniteToContinuum/EnclosureAlgebra.lean (DER-180 discretization defect carriers); lean4/WitnessedDifference/DyadicPresentation.lean (DER-67)",
+    "ref": "lean4/FiniteToContinuum/EnclosureAlgebra.lean (DER-180 discretization defect carriers); fm/lean/WitnessedDifference/DyadicPresentation.lean (DER-67)",
     "gap": "Main's finite-to-continuum layer has enclosures and dyadic towers but no group-transport refinement estimate; limits need completeness, which core Lean does not provide."
    },
    "verdict": "REFERENCE",
@@ -419,7 +419,7 @@
    "best_copy": "TFQM:dag/derivations/independent/dfm-continuum-interface.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64), RootGaugeNormalization.lean (DER-47)",
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean (DER-64), RootGaugeNormalization.lean (DER-47)",
     "gap": "non-abelian tree gauge dressing"
    },
    "verdict": "REFERENCE",
@@ -442,7 +442,7 @@
    "best_copy": "TFQM:lean4/B2SemidirectDressing.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean (DER-47, abelian), MarkedGaugeTransport.lean (DER-64)",
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean (DER-47, abelian), MarkedGaugeTransport.lean (DER-64)",
     "gap": "non-abelian (Borel, SU(3)-block) tree gauge"
    },
    "verdict": "REFERENCE",
@@ -463,7 +463,7 @@
    "best_copy": "TFQM:lean4/ProtectedAnswerTransport.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/Descent.lean:retraction_defect_commutes; GuardedChainTransport.lean",
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:retraction_defect_commutes; GuardedChainTransport.lean",
     "gap": "Counterpart count and answer transport not on main, but they are generic function-extension facts."
    },
    "verdict": "REFERENCE",
@@ -484,7 +484,7 @@
    "best_copy": "TFQM:dag/derivations/independent/tfq-0396.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4Setoid, collapsed4_iff_all_ctxKernel4_zero; lean4/ZeroEquivalence.lean (Kernel); lean4/PrimitiveDifference.lean; DER-124 (Regime4 uncollapse by mention, re-collapse)",
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4Setoid, collapsed4_iff_all_ctxKernel4_zero; fm/lean/Studies/ZeroEquivalence.lean (Kernel); fm/lean/PrimitiveDifference.lean; DER-124 (Regime4 uncollapse by mention, re-collapse)",
     "gap": "Main has the setoid, the kernel bridge and the uncollapse/re-collapse example (DER-124); the descent criterion is Quot.lift."
    },
    "verdict": "REFERENCE",
@@ -507,7 +507,7 @@
    "best_copy": "TFQM:dag/derivations/independent/genesis_hott_shadow.md",
    "omega_counterpart": {
     "kind": "none",
-    "ref": "lean4/HornSoundnessTransfer.lean is Horn clauses, unrelated",
+    "ref": "fm/lean/Math/Logic/HornSoundnessTransfer.lean is Horn clauses, unrelated",
     "gap": "none"
    },
    "verdict": "SKIP",
@@ -528,7 +528,7 @@
    "best_copy": "TFQM:lean4/AdmitCore.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/AdmissionReplay.lean; lean4/WitnessedDifference/ApartnessSchemaPrices.lean; lean4/RetentionAndRefusal.lean",
+    "ref": "fm/lean/Studies/AdmissionReplay.lean; fm/lean/ApartnessSchemaPrices.lean; fm/lean/RetentionAndRefusal.lean",
     "gap": "No quotation layer or import-record syntax on main."
    },
    "verdict": "REFERENCE",
@@ -653,10 +653,10 @@
    "sources": [
     "TFQM:dag/derivations/20_continuum_interface/sources/continuum_derivation_spine_note.md:9"
    ],
-   "best_copy": "TFQM:lean4/ContinuumDerivationSpine.lean",
+   "best_copy": "TFQM:fm/lean/Studies/ContinuumDerivationSpine.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/InstrumentAdapter.lean (Luders/Kraus); FiniteStateEffectReadout.lean; RationalUnitaryReachability.lean; FiniteToContinuum/EnclosureAlgebra.lean (DER-180, discretization defects incl. trapezoid h^2/6)",
+    "ref": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean (Luders/Kraus); FiniteStateEffectReadout.lean; RationalUnitaryReachability.lean; FiniteToContinuum/EnclosureAlgebra.lean (DER-180, discretization defects incl. trapezoid h^2/6)",
     "gap": "Stage 7/8 bounds are elementary."
    },
    "verdict": "REFERENCE",
@@ -704,7 +704,7 @@
    "best_copy": "TFQM:code/rust/src/fsp/hubbard.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/InvolutionCancellation.lean (involution cancellation audit)",
+    "ref": "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean (involution cancellation audit)",
     "gap": "none"
    },
    "verdict": "SKIP",
@@ -908,7 +908,7 @@
    "result_ids": [
     "tfqm_other-0/qi3-padic-residual-s3"
    ],
-   "twin": "TFQM:lean4/BornGaussianTomographyReduction.lean",
+   "twin": "TFQM:fm/lean/BornGaussianTomographyReduction.lean",
    "reading_note": "read in full (720 lines); the 8595-line Lean file was not opened beyond existence and imports"
   },
   {

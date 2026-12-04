@@ -23,27 +23,27 @@
   ],
   "lean_inputs": [
     {
-      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
       "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
       "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
     },
     {
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
       "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
     },
     {
-      "path": "lean4/WitnessedDifference/WolandFinalCandidate.lean",
+      "path": "fm/lean/WitnessedDifference/WolandFinalCandidate.lean",
       "sha256": "d614bc3e24a6ce413b0285f25ad2c7bba100862cf4012c50a98c9de7701a93ce",
       "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
     },
     {
-      "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+      "path": "fm/lean/WitnessedDifference/WolandAcceptanceSuccessor.lean",
       "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c",
       "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
     },
     {
-      "path": "lean4/WitnessedDifference/WolandSuccessorRecheck.lean",
+      "path": "fm/lean/WitnessedDifference/WolandSuccessorRecheck.lean",
       "sha256": "65f46fded45c32ed611a4f89816346d88632979b92240d7c7bcc81294ccc3397",
       "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
     }

@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ActionSufficiency"
-lean_file: "lean4/WitnessedDifference/ActionSufficiency.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/ActionSufficiency.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json"
 parents:
   - "OWE-01"
@@ -71,7 +71,7 @@ Step 8 (negative fixtures). `stop_not_acting`: the zero-test tree does not solve
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ActionSufficiency` in `lean4/WitnessedDifference/ActionSufficiency.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json`: the receipt records 25 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 7; none: 4; propext: 14. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.ActionSufficiency` in `fm/lean/Math/WitnessedDifference/ActionSufficiency.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json`: the receipt records 25 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 7; none: 4; propext: 14. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 25 theorems of the receipt are bound to this node.
 

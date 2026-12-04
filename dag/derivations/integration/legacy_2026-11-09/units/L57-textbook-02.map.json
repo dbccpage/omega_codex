@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence (kernel of joint presentation)"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence (kernel of joint presentation)"
    },
    "verdict": "REFERENCE",
    "reason": "Admitted vocabulary; Omega kernel/zeroRel already covers joint-presentation equality."
@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:decodeFin (first-match, DER-11); atlas/finite_obstruction_calculus/genesis/lean4/Census.lean"
+    "ref": "fm/lean/RetentionAndRefusal.lean:decodeFin (first-match, DER-11); atlas/finite_obstruction_calculus/genesis/lean4/Census.lean"
    },
    "verdict": "DUPLICATE",
    "reason": "First-match choice-free decoding already in Omega DER-11; sealed pQ_exact copy in atlas genesis."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Same descent/fiber-constancy statement as Omega Descent.lean and DER-43; only the 'knows' label differs."
@@ -215,7 +215,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:identity_is_index_not_profile_u0f"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:identity_is_index_not_profile_u0f"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Related to Omega's identity-is-index result but different (family-scoped refutability); cheap to add."
@@ -265,7 +265,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:allPairsCount (arithmetic only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:allPairsCount (arithmetic only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Matching upper+lower bound; Omega only has the n(n-1)/2 count as a definition."
@@ -345,7 +345,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has recollapse witness and Delta monotonicity (DER-06/08), not the mention criterion or family iff."
@@ -410,7 +410,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Also TFQ-0324 and DER-11."
@@ -424,7 +424,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:pair_descends_iff"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:pair_descends_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact counterpart in Omega."
@@ -454,7 +454,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:factor_unique_of_surjective"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:factor_unique_of_surjective"
    },
    "verdict": "DUPLICATE",
    "reason": "Plus DER-11 RT-10 off-image default behaviour."
@@ -518,7 +518,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.vertexBoundary_telescopes"
+    "ref": "fm/lean/GenerativeHistoryCompression.lean:Path.vertexBoundary_telescopes"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega DER-31 has it."
@@ -568,7 +568,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:exact_implies_closed"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:exact_implies_closed"
    },
    "verdict": "DUPLICATE",
    "reason": "Abstract cochain version in Omega; also Succession.exact_duration_path_independent (TFQ-0551)."
@@ -649,7 +649,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/OmegaCodex/Bridge.lean:polarization_identity"
+    "ref": "fm/lean/Math/OmegaCodex/Bridge.lean:polarization_identity"
    },
    "verdict": "REFERENCE",
    "reason": "Interference via polarization already in Omega (Bridge.lean, Interference.lean sorkin_I2_cross)."
@@ -814,7 +814,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean (Regime4, DER-06/DER-07)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean (Regime4, DER-06/DER-07)"
    },
    "verdict": "REFERENCE",
    "reason": "Glossary of concepts already in Omega."
@@ -847,7 +847,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ProbeAcquisition.lean",
+    "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
     "docs/wdp_probe_acquisition_verification.json",
     "dag node DER-86 (new)"
    ],
@@ -875,7 +875,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FamilyKnowledge.lean",
+    "fm/lean/FamilyKnowledge.lean",
     "docs/wdp_family_knowledge_verification.json"
    ],
    "dag_attach": [
@@ -922,7 +922,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FamilyKnowledge.lean (section)",
+    "fm/lean/FamilyKnowledge.lean (section)",
     "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md"
    ],
    "dag_attach": [
@@ -945,7 +945,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse.lean"
+    "fm/lean/Studies/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse.lean"
    ],
    "dag_attach": [
     "DER-06",

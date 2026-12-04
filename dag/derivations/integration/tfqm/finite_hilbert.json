@@ -25,7 +25,7 @@
       ],
       "id": "TFQ-0289",
       "lean4": [
-        "lean4/FiniteDensity.lean"
+        "fm/lean/Math/QuantumInfo/FiniteDensity.lean"
       ],
       "local_id": "A03-011",
       "name": "Diagonal density with coherences unfixed",
@@ -133,8 +133,8 @@
       ],
       "id": "TFQ-0307",
       "lean4": [
-        "lean4/FiniteQM.lean",
-        "lean4/BornNormalization.lean"
+        "fm/lean/FiniteQM.lean",
+        "fm/lean/Math/QuantumInfo/BornNormalization.lean"
       ],
       "local_id": "A03-029",
       "name": "Gleason route for dimension at least three",
@@ -173,7 +173,7 @@
       ],
       "id": "TFQ-0308",
       "lean4": [
-        "lean4/FiniteQM.lean"
+        "fm/lean/FiniteQM.lean"
       ],
       "local_id": "A03-030",
       "name": "Born-uniqueness band slot is still a stub",
@@ -209,11 +209,11 @@
       ],
       "id": "TFQ-0309",
       "lean4": [
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_inner_conj_symm",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_normSq_nonneg",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_sum_one",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_scale_invariant",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_inner_conj_symm",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_normSq_nonneg",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_sum_one",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_scale_invariant",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
       ],
       "local_id": "A03-031",
       "name": "Ingredient ladder stops before the imported ceiling",
@@ -253,13 +253,13 @@
       ],
       "id": "TFQ-0310",
       "lean4": [
-        "lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent",
-        "lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction",
-        "lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq"
+        "fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent",
+        "fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction",
+        "fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq"
       ],
       "local_id": "A03-032",
       "name": "Finite Hilbert boundary from a presented carrier",
@@ -302,16 +302,16 @@
       ],
       "id": "TFQ-0311",
       "lean4": [
-        "lean4/FiniteQM.lean",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_unitary_over_Q_i",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_co_unitary_over_Q_i",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_rat_sq_eq_two",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matNAdj_involutive",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_adj",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_mul",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+        "fm/lean/FiniteQM.lean",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_unitary_over_Q_i",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_co_unitary_over_Q_i",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_rat_sq_eq_two",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matNAdj_involutive",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_adj",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_mul",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
       ],
       "local_id": "A03-033",
       "name": "Ordinary matrix algebra over C is not recovered",
@@ -350,9 +350,9 @@
       ],
       "id": "TFQ-0312",
       "lean4": [
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
       ],
       "local_id": "A03-034",
       "name": "Four necessity verdicts stay open beside the matrix gap",
@@ -390,33 +390,33 @@
         "external:sha256:2e393bc68d356a66b8ea89d908dba76cea0bc184d2addd2d2a78d5463460f3b2",
         "dag/derivations/independent/tfq-0313.md",
         "dag/derivations/09_finite_hilbert/checks/tfq-0313.py",
-        "lean4/Z4ModuleOperatorAlgebra.lean",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean",
         "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json"
       ],
       "id": "TFQ-0313",
       "lean4": [
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_on",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_on",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_additive",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_additive",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_homogeneous",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_homogeneous",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matrix",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matrix",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_matrix",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_ne_ba",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matches_composition",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matches_composition",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.actions_differ_on_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.left_action_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.right_action_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_on_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonals_commute",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonal_product",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_not_scalar",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.coeff_char_four",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_lists_every_vector"
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_on",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_on",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_additive",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_additive",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_homogeneous",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_homogeneous",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matrix",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matrix",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_matrix",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_ne_ba",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matches_composition",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matches_composition",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.actions_differ_on_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.left_action_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.right_action_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_on_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonals_commute",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonal_product",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_not_scalar",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.coeff_char_four",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_lists_every_vector"
       ],
       "local_id": "A03-035",
       "name": "Operator-algebra shadow slot is still a stub",
@@ -490,12 +490,12 @@
       ],
       "id": "TFQ-0315",
       "lean4": [
-        "lean4/FiniteDensity.lean",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
+        "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
       ],
       "local_id": "A03-037",
       "name": "Exact density, ray, and population shadow",
@@ -534,11 +534,11 @@
       ],
       "id": "TFQ-0316",
       "lean4": [
-        "lean4/FiniteDensity.lean",
-        "lean4/DualWitness.lean",
-        "lean4/DualWitness.lean::DualWitness.sesqPairList_conj_symm",
-        "lean4/DualWitness.lean::DualWitness.sesqNormSqList_pos_of_ne_zero",
-        "lean4/DualWitness.lean::DualWitness.gramBraSection_non_canonical"
+        "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean::DualWitness.sesqPairList_conj_symm",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean::DualWitness.sesqNormSqList_pos_of_ne_zero",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean::DualWitness.gramBraSection_non_canonical"
       ],
       "local_id": "A03-038",
       "name": "Package chapter states a conditional lift",
@@ -576,9 +576,9 @@
       ],
       "id": "TFQ-0317",
       "lean4": [
-        "lean4/BornRedundancy.lean",
-        "lean4/BornNormalization.lean",
-        "lean4/FiniteQM.lean"
+        "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
+        "fm/lean/Math/QuantumInfo/BornNormalization.lean",
+        "fm/lean/FiniteQM.lean"
       ],
       "local_id": "A03-039",
       "name": "Three Lean files stay on a narrow carrier",
@@ -655,7 +655,7 @@
         "external:unlocated"
       ],
       "lean": [
-        "lean4/FiniteDensity.lean"
+        "fm/lean/Math/QuantumInfo/FiniteDensity.lean"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/density_matrix.rs"
@@ -723,7 +723,7 @@
         "external:unlocated"
       ],
       "lean": [
-        "lean4/FiniteQM.lean"
+        "fm/lean/FiniteQM.lean"
       ],
       "rust": [],
       "imported_structure": [],
@@ -747,32 +747,32 @@
         "external:sha256:2e393bc68d356a66b8ea89d908dba76cea0bc184d2addd2d2a78d5463460f3b2",
         "dag/derivations/independent/tfq-0313.md",
         "dag/derivations/09_finite_hilbert/checks/tfq-0313.py",
-        "lean4/Z4ModuleOperatorAlgebra.lean",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean",
         "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json"
       ],
       "lean": [
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_on",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_on",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_additive",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_additive",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_homogeneous",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_homogeneous",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matrix",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matrix",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_matrix",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_ne_ba",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matches_composition",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matches_composition",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.actions_differ_on_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.left_action_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.right_action_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_on_e0",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonals_commute",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonal_product",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_not_scalar",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.coeff_char_four",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
-        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_lists_every_vector"
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_on",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_on",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_additive",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_additive",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_homogeneous",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_homogeneous",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matrix",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matrix",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_matrix",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_ne_ba",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matches_composition",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matches_composition",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.actions_differ_on_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.left_action_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.right_action_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_on_e0",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonals_commute",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonal_product",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_not_scalar",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.coeff_char_four",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
+        "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_lists_every_vector"
       ],
       "rust": [],
       "imported_structure": [],
@@ -816,12 +816,12 @@
         "external:sha256:b027b9d2b4ba2080f4056af3e23bb6ce4293c1273afa6002395639f13a66f60c"
       ],
       "lean": [
-        "lean4/FiniteDensity.lean",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
-        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
+        "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
+        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/density_matrix.rs"
@@ -847,11 +847,11 @@
         "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md"
       ],
       "lean": [
-        "lean4/FiniteDensity.lean",
-        "lean4/DualWitness.lean",
-        "lean4/DualWitness.lean::DualWitness.sesqPairList_conj_symm",
-        "lean4/DualWitness.lean::DualWitness.sesqNormSqList_pos_of_ne_zero",
-        "lean4/DualWitness.lean::DualWitness.gramBraSection_non_canonical"
+        "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean::DualWitness.sesqPairList_conj_symm",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean::DualWitness.sesqNormSqList_pos_of_ne_zero",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean::DualWitness.gramBraSection_non_canonical"
       ],
       "rust": [],
       "imported_structure": [],
@@ -1192,9 +1192,9 @@
       "destination": "code/rust/src/tfqm_import/qm/exact_token.rs",
       "destination_blob": "570df7c82d239b5e20daf13c0fefbe76285a2e82"
     },
-    "lean4/BornNormalization.lean": {
+    "fm/lean/Math/QuantumInfo/BornNormalization.lean": {
       "source_blob": "065d7db7f3c82decf809774f5482f2f6e7ce1edb",
-      "destination": "lean4/BornNormalization.lean",
+      "destination": "fm/lean/Math/QuantumInfo/BornNormalization.lean",
       "destination_blob": "065d7db7f3c82decf809774f5482f2f6e7ce1edb"
     },
     "lean4/BornNormalization.contract.score.yaml": {
@@ -1202,9 +1202,9 @@
       "destination": "lean4/BornNormalization.contract.score.yaml",
       "destination_blob": "035cbda8e6f8dea4ac6ccfeffa80a23023d34096"
     },
-    "lean4/BornRedundancy.lean": {
+    "fm/lean/Math/QuantumInfo/BornRedundancy.lean": {
       "source_blob": "550a645585565c27254e94b7b22b1f2c4ca90c67",
-      "destination": "lean4/BornRedundancy.lean",
+      "destination": "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
       "destination_blob": "550a645585565c27254e94b7b22b1f2c4ca90c67"
     },
     "lean4/BornRedundancy.contract.score.yaml": {
@@ -1212,9 +1212,9 @@
       "destination": "lean4/BornRedundancy.contract.score.yaml",
       "destination_blob": "4d81981b3bbb348e3625f5b86763d11aa7232904"
     },
-    "lean4/DualWitness.lean": {
+    "fm/lean/Math/QuantumInfo/DualWitness.lean": {
       "source_blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6",
-      "destination": "lean4/DualWitness.lean",
+      "destination": "fm/lean/Math/QuantumInfo/DualWitness.lean",
       "destination_blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6"
     },
     "lean4/DualWitness.contract.score.yaml": {
@@ -1222,9 +1222,9 @@
       "destination": "lean4/DualWitness.contract.score.yaml",
       "destination_blob": "68f7f01eb53bdf8a724acfa7a6cdac286b337f65"
     },
-    "lean4/FiniteDensity.lean": {
+    "fm/lean/Math/QuantumInfo/FiniteDensity.lean": {
       "source_blob": "7eb53f0870e61f4e877ccc5ec85c2eb8a63541f1",
-      "destination": "lean4/FiniteDensity.lean",
+      "destination": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
       "destination_blob": "7eb53f0870e61f4e877ccc5ec85c2eb8a63541f1"
     },
     "lean4/FiniteDensity.contract.score.yaml": {
@@ -1232,9 +1232,9 @@
       "destination": "lean4/FiniteDensity.contract.score.yaml",
       "destination_blob": "64c535de41bbaa94e2fee3440a34598fb3d11690"
     },
-    "lean4/FiniteHilbertBoundary.lean": {
+    "fm/lean/Studies/FiniteHilbertBoundary.lean": {
       "source_blob": "f77a84aa275a2326545166eb71f82b0163a4d460",
-      "destination": "lean4/FiniteHilbertBoundary.lean",
+      "destination": "fm/lean/Studies/FiniteHilbertBoundary.lean",
       "destination_blob": "f77a84aa275a2326545166eb71f82b0163a4d460"
     },
     "lean4/FiniteHilbertBoundary.contract.score.yaml": {
@@ -1242,9 +1242,9 @@
       "destination": "lean4/FiniteHilbertBoundary.contract.score.yaml",
       "destination_blob": "d7b3c8f8382959358e6ae8e9e461ab8e54ce9f97"
     },
-    "lean4/FiniteQM.lean": {
+    "fm/lean/FiniteQM.lean": {
       "source_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b",
-      "destination": "lean4/FiniteQM.lean",
+      "destination": "fm/lean/FiniteQM.lean",
       "destination_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b"
     },
     "lean4/FiniteQM.contract.score.yaml": {
@@ -1252,9 +1252,9 @@
       "destination": "lean4/FiniteQM.contract.score.yaml",
       "destination_blob": "f876aae94d97905c9eada44438828bc36bf63d71"
     },
-    "lean4/GaussianMatrixRecoveryLift.lean": {
+    "fm/lean/Studies/GaussianMatrixRecoveryLift.lean": {
       "source_blob": "1350a6451c6ebf1ec23f156063f232fb2d91155c",
-      "destination": "lean4/GaussianMatrixRecoveryLift.lean",
+      "destination": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
       "destination_blob": "1350a6451c6ebf1ec23f156063f232fb2d91155c"
     },
     "lean4/GaussianMatrixRecoveryLift.contract.score.yaml": {
@@ -1262,9 +1262,9 @@
       "destination": "lean4/GaussianMatrixRecoveryLift.contract.score.yaml",
       "destination_blob": "8679048644381d5aaa672e8917ed9cbf0f1b7e88"
     },
-    "lean4/Z4ModuleOperatorAlgebra.lean": {
+    "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean": {
       "source_blob": "e582386560d7da2cd33211f5faa541096e25b219",
-      "destination": "lean4/Z4ModuleOperatorAlgebra.lean",
+      "destination": "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean",
       "destination_blob": "e582386560d7da2cd33211f5faa541096e25b219"
     },
     "lean4/Z4ModuleOperatorAlgebra.contract.score.yaml": {
@@ -1272,9 +1272,9 @@
       "destination": "lean4/Z4ModuleOperatorAlgebra.contract.score.yaml",
       "destination_blob": "9d090ade262ab7c98443acd203a23260d3abfed8"
     },
-    "lean4/HWKernel.lean": {
+    "fm/lean/Math/Algebra/HWKernel.lean": {
       "source_blob": "d0f05f57926dae0567f55afa7c34feb0426bab0e",
-      "destination": "lean4/HWKernel.lean",
+      "destination": "fm/lean/Math/Algebra/HWKernel.lean",
       "destination_blob": "d0f05f57926dae0567f55afa7c34feb0426bab0e"
     },
     "lean4/HWKernel.contract.score.yaml": {
@@ -1292,9 +1292,9 @@
       "destination": "lean4/Core.contract.score.yaml",
       "destination_blob": "53fd269068e265d48f813134aad5ff5d2ea35596"
     },
-    "lean4/ReversibilityGate.lean": {
+    "fm/lean/Math/LinearAlgebra/ReversibilityGate.lean": {
       "source_blob": "698d3377618e5002a101999718101c8d4a0d000d",
-      "destination": "lean4/ReversibilityGate.lean",
+      "destination": "fm/lean/Math/LinearAlgebra/ReversibilityGate.lean",
       "destination_blob": "698d3377618e5002a101999718101c8d4a0d000d"
     },
     "lean4/ReversibilityGate.contract.score.yaml": {
@@ -1302,9 +1302,9 @@
       "destination": "lean4/ReversibilityGate.contract.score.yaml",
       "destination_blob": "6799f86f5d0fc59712689a1bb29e72b1a0cc6c86"
     },
-    "lean4/FreeLinearization.lean": {
+    "fm/lean/Math/LinearAlgebra/FreeLinearization.lean": {
       "source_blob": "b4713bfd389e1a65eb57bc69625c2dbf8c8f528e",
-      "destination": "lean4/FreeLinearization.lean",
+      "destination": "fm/lean/Math/LinearAlgebra/FreeLinearization.lean",
       "destination_blob": "b4713bfd389e1a65eb57bc69625c2dbf8c8f528e"
     },
     "lean4/FreeLinearization.contract.score.yaml": {
@@ -1312,9 +1312,9 @@
       "destination": "lean4/FreeLinearization.contract.score.yaml",
       "destination_blob": "ccb43ef99ecee476b9b8572ea3e6d4fa4e9e5d36"
     },
-    "lean4/InnerProductAdmission.lean": {
+    "fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean": {
       "source_blob": "c6c25c4bf8a656fe9a2235538a2161f473958a85",
-      "destination": "lean4/InnerProductAdmission.lean",
+      "destination": "fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean",
       "destination_blob": "c6c25c4bf8a656fe9a2235538a2161f473958a85"
     },
     "lean4/InnerProductAdmission.contract.score.yaml": {
@@ -1322,9 +1322,9 @@
       "destination": "lean4/InnerProductAdmission.contract.score.yaml",
       "destination_blob": "da45ff710f99a0320eb02fcf3bebf5e41f2100fa"
     },
-    "lean4/PermutationUnitary.lean": {
+    "fm/lean/Math/LinearAlgebra/PermutationUnitary.lean": {
       "source_blob": "9661c28618161b69c5ab2ba66da5e4065458246f",
-      "destination": "lean4/PermutationUnitary.lean",
+      "destination": "fm/lean/Math/LinearAlgebra/PermutationUnitary.lean",
       "destination_blob": "9661c28618161b69c5ab2ba66da5e4065458246f"
     },
     "lean4/PermutationUnitary.contract.score.yaml": {
@@ -1332,9 +1332,9 @@
       "destination": "lean4/PermutationUnitary.contract.score.yaml",
       "destination_blob": "b6fae0f4d6d9578980f48a42c47f26ef8eecc5b1"
     },
-    "lean4/HilbertWalkPhaseBlindPresentation.lean": {
+    "fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean": {
       "source_blob": "fd029d4aedb69c598074eec933d21603526a92df",
-      "destination": "lean4/HilbertWalkPhaseBlindPresentation.lean",
+      "destination": "fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean",
       "destination_blob": "fd029d4aedb69c598074eec933d21603526a92df"
     },
     "lean4/HilbertWalkPhaseBlindPresentation.contract.score.yaml": {
@@ -1342,9 +1342,9 @@
       "destination": "lean4/HilbertWalkPhaseBlindPresentation.contract.score.yaml",
       "destination_blob": "c89b39452665107006fc1b0a210619f7a574c74b"
     },
-    "lean4/PhaseFiber.lean": {
+    "fm/lean/Math/QuantumInfo/PhaseFiber.lean": {
       "source_blob": "06dd9817d7c455cb6dad47294ca2b9fdb4b6df29",
-      "destination": "lean4/PhaseFiber.lean",
+      "destination": "fm/lean/Math/QuantumInfo/PhaseFiber.lean",
       "destination_blob": "06dd9817d7c455cb6dad47294ca2b9fdb4b6df29"
     },
     "lean4/PhaseFiber.contract.score.yaml": {
@@ -1352,9 +1352,9 @@
       "destination": "lean4/PhaseFiber.contract.score.yaml",
       "destination_blob": "6ea92bf434b68b4fcce5fee78698d81d26ea56ff"
     },
-    "lean4/InterferenceNonDescent.lean": {
+    "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean": {
       "source_blob": "40e50b9b7368cab788b5b300c25f6922894f2dee",
-      "destination": "lean4/InterferenceNonDescent.lean",
+      "destination": "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean",
       "destination_blob": "40e50b9b7368cab788b5b300c25f6922894f2dee"
     },
     "lean4/InterferenceNonDescent.contract.score.yaml": {
@@ -1362,9 +1362,9 @@
       "destination": "lean4/InterferenceNonDescent.contract.score.yaml",
       "destination_blob": "9b4e7340c5134fed6bb2887880dcbc7d5ef530f0"
     },
-    "lean4/BornPairingBoundary.lean": {
+    "fm/lean/Studies/BornPairingBoundary.lean": {
       "source_blob": "a7af439a6e2eee855cb7bd85b39595e3e48aece6",
-      "destination": "lean4/BornPairingBoundary.lean",
+      "destination": "fm/lean/Studies/BornPairingBoundary.lean",
       "destination_blob": "a7af439a6e2eee855cb7bd85b39595e3e48aece6"
     },
     "lean4/BornPairingBoundary.contract.score.yaml": {
@@ -1372,9 +1372,9 @@
       "destination": "lean4/BornPairingBoundary.contract.score.yaml",
       "destination_blob": "fc9a436e4d1f5e5be743f05beb3793cb9b431896"
     },
-    "lean4/TensorCompositionBoundary.lean": {
+    "fm/lean/Math/Tensor/TensorCompositionBoundary.lean": {
       "source_blob": "628b3e9ca2406cb2ff113581f164d0dee20a5e7b",
-      "destination": "lean4/TensorCompositionBoundary.lean",
+      "destination": "fm/lean/Math/Tensor/TensorCompositionBoundary.lean",
       "destination_blob": "628b3e9ca2406cb2ff113581f164d0dee20a5e7b"
     },
     "lean4/TensorCompositionBoundary.contract.score.yaml": {
@@ -1382,9 +1382,9 @@
       "destination": "lean4/TensorCompositionBoundary.contract.score.yaml",
       "destination_blob": "11c6438dd535b2a99dc8c50dc47eac242c6b1c36"
     },
-    "lean4/IrreversibleFork.lean": {
+    "fm/lean/Math/QuantumInfo/IrreversibleFork.lean": {
       "source_blob": "05562133e73a27aa344b7cbe99a2456ead290428",
-      "destination": "lean4/IrreversibleFork.lean",
+      "destination": "fm/lean/Math/QuantumInfo/IrreversibleFork.lean",
       "destination_blob": "05562133e73a27aa344b7cbe99a2456ead290428"
     },
     "lean4/IrreversibleFork.contract.score.yaml": {
@@ -1392,9 +1392,9 @@
       "destination": "lean4/IrreversibleFork.contract.score.yaml",
       "destination_blob": "55f59f65573844288742aced3513d8c67090c770"
     },
-    "lean4/ContinuousDynamicsFork.lean": {
+    "fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean": {
       "source_blob": "6c5720954838ca39db28e5469ceddce76df97c73",
-      "destination": "lean4/ContinuousDynamicsFork.lean",
+      "destination": "fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean",
       "destination_blob": "6c5720954838ca39db28e5469ceddce76df97c73"
     },
     "lean4/ContinuousDynamicsFork.contract.score.yaml": {
@@ -1410,14 +1410,14 @@
   },
   "lean": {
     "direct": [
-      "lean4/BornNormalization.lean",
-      "lean4/BornRedundancy.lean",
-      "lean4/DualWitness.lean",
-      "lean4/FiniteDensity.lean",
-      "lean4/FiniteHilbertBoundary.lean",
-      "lean4/FiniteQM.lean",
-      "lean4/GaussianMatrixRecoveryLift.lean",
-      "lean4/Z4ModuleOperatorAlgebra.lean"
+      "fm/lean/Math/QuantumInfo/BornNormalization.lean",
+      "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
+      "fm/lean/Math/QuantumInfo/DualWitness.lean",
+      "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
+      "fm/lean/Studies/FiniteHilbertBoundary.lean",
+      "fm/lean/FiniteQM.lean",
+      "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+      "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean"
     ],
     "closure": [
       "BornNormalization",
@@ -1444,7 +1444,7 @@
     ],
     "retained_replay_evidence": [
       {
-        "module": "lean4/Z4ModuleOperatorAlgebra.lean",
+        "module": "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean",
         "sha256": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json",
         "receipt_blob": "e7409efae14e047b42099298ad7c9b0744b0055b",
@@ -1518,7 +1518,7 @@
         }
       },
       {
-        "module": "lean4/GaussianMatrixRecoveryLift.lean",
+        "module": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
         "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json",
         "receipt_blob": "d41f463e7a7dc5dab24e1ba4b8a5589a73df3c3c",
@@ -1562,7 +1562,7 @@
         }
       },
       {
-        "module": "lean4/FiniteQM.lean",
+        "module": "fm/lean/FiniteQM.lean",
         "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0008_lean_replay.json",
         "receipt_blob": "f6e11136d873b2aa532bd869c6b45ca08400c5b5",
@@ -1595,7 +1595,7 @@
         }
       },
       {
-        "module": "lean4/HilbertWalkPhaseBlindPresentation.lean",
+        "module": "fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean",
         "sha256": "e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
         "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
@@ -1610,7 +1610,7 @@
         }
       },
       {
-        "module": "lean4/PhaseFiber.lean",
+        "module": "fm/lean/Math/QuantumInfo/PhaseFiber.lean",
         "sha256": "ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
         "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
@@ -1630,7 +1630,7 @@
         }
       },
       {
-        "module": "lean4/InterferenceNonDescent.lean",
+        "module": "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean",
         "sha256": "a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
         "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
@@ -1645,7 +1645,7 @@
         }
       },
       {
-        "module": "lean4/FiniteQM.lean",
+        "module": "fm/lean/FiniteQM.lean",
         "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
         "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
@@ -1753,7 +1753,7 @@
         }
       },
       {
-        "module": "lean4/DualWitness.lean",
+        "module": "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "sha256": "a2ae9441b216285da098b6f68407b5d3aaf3373a97d99e130fce8703fb720688",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json",
         "receipt_blob": "00f040903c374fcad2259cc6bb34460573562688",
@@ -1765,7 +1765,7 @@
         }
       },
       {
-        "module": "lean4/TensorCompositionBoundary.lean",
+        "module": "fm/lean/Math/Tensor/TensorCompositionBoundary.lean",
         "sha256": "b2b24902375274d46ea58020d2f83ffad245f5b3eefa5a152d1366ac9f47b9e4",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json",
         "receipt_blob": "00f040903c374fcad2259cc6bb34460573562688",
@@ -1774,7 +1774,7 @@
         }
       },
       {
-        "module": "lean4/BornNormalization.lean",
+        "module": "fm/lean/Math/QuantumInfo/BornNormalization.lean",
         "sha256": "83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
         "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
@@ -1786,7 +1786,7 @@
         }
       },
       {
-        "module": "lean4/BornRedundancy.lean",
+        "module": "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
         "sha256": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
         "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
@@ -1831,7 +1831,7 @@
         }
       },
       {
-        "module": "lean4/ReversibilityGate.lean",
+        "module": "fm/lean/Math/LinearAlgebra/ReversibilityGate.lean",
         "sha256": "2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
         "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
@@ -1853,7 +1853,7 @@
         }
       },
       {
-        "module": "lean4/InnerProductAdmission.lean",
+        "module": "fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean",
         "sha256": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
         "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
@@ -1868,7 +1868,7 @@
         }
       },
       {
-        "module": "lean4/PermutationUnitary.lean",
+        "module": "fm/lean/Math/LinearAlgebra/PermutationUnitary.lean",
         "sha256": "7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
         "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
@@ -1906,7 +1906,7 @@
         }
       },
       {
-        "module": "lean4/BornPairingBoundary.lean",
+        "module": "fm/lean/Studies/BornPairingBoundary.lean",
         "sha256": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
         "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
@@ -2244,7 +2244,7 @@
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
-      "label": "`lean4/FiniteDensity.lean`",
+      "label": "`fm/lean/Math/QuantumInfo/FiniteDensity.lean`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteDensity.lean"
     },
@@ -2442,43 +2442,43 @@
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent`",
+      "label": "`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteHilbertBoundary.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction`",
+      "label": "`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteHilbertBoundary.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent`",
+      "label": "`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteHilbertBoundary.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add`",
+      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul`",
+      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj`",
+      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq`",
+      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },
@@ -2664,13 +2664,13 @@
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md",
-      "label": "`lean4/FiniteDensity.lean`",
+      "label": "`fm/lean/Math/QuantumInfo/FiniteDensity.lean`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteDensity.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md",
-      "label": "`lean4/DualWitness.lean`",
+      "label": "`fm/lean/Math/QuantumInfo/DualWitness.lean`",
       "from": "../../lean4/",
       "to": "../../../lean4/DualWitness.lean"
     },

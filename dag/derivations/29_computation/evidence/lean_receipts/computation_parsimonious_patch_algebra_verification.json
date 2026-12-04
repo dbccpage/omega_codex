@@ -13,7 +13,7 @@
     "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
     "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
     "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
-    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+    "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

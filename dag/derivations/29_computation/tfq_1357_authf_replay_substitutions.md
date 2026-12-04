@@ -28,12 +28,12 @@ Kernel evaluation of fixed structures; axiom-free. The selfPass field is present
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution`
 
 ### Rust Certifiers
 - *none*
@@ -55,9 +55,9 @@ Kernel evaluation of fixed structures; axiom-free. The selfPass field is present
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/Replay.lean:244-246`
-  - `lean4/AuthIncompleteness/Replay.lean:248-250`
-  - `lean4/AuthIncompleteness/Replay.lean:252-254`
-  - `lean4/AuthIncompleteness/Replay.lean:256-258`
-  - `lean4/AuthIncompleteness/Replay.lean:260-263`
-  - `lean4/AuthIncompleteness/Replay.lean:265-268`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:244-246`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:248-250`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:252-254`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:256-258`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:260-263`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:265-268`

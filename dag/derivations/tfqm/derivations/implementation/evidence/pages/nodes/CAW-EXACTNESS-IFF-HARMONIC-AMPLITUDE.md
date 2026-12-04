@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ClassicalActionWave.lean`
+### Lean: `fm/lean/Math/Analysis/ClassicalActionWave.lean`
 
-- file: [lean4/ClassicalActionWave.lean](../../../../../../lean4/ClassicalActionWave.lean)
+- file: [fm/lean/Math/Analysis/ClassicalActionWave.lean](../../../../../../lean4/ClassicalActionWave.lean)
 - sha256 (`bytes`): `bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/classical_action_wave_lean_replay.json (ClassicalActionWave), record TFQ-2624
 - replay: `verified`

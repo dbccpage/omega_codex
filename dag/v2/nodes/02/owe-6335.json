@@ -27,8 +27,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): LadderGeneral.d2_zero_dims_2_3_4 conjuncts 1-2 are vacuous (query coefficients off the support); only conjunct 3 checks dimension 4. Legacy source: textbook/units/60_one_guard_for_every_dimension_and_boundary_cancellation.md:LadderGeneral.d2_zero_dims_2_3_4. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/ladder-proof-defect; main carries only a special case or weaker form (lean4/WitnessedDifference/GeneralBoundaryCancellation.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "41588cd30e75f863fb27a9f817f79f6d4b29c9198f9ac0cd743e3695e5467d33",
+  "statement": "Recovered claim (low value): LadderGeneral.d2_zero_dims_2_3_4 conjuncts 1-2 are vacuous (query coefficients off the support); only conjunct 3 checks dimension 4. Legacy source: textbook/units/60_one_guard_for_every_dimension_and_boundary_cancellation.md:LadderGeneral.d2_zero_dims_2_3_4. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/ladder-proof-defect; main carries only a special case or weaker form (fm/lean/GeneralBoundaryCancellation.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2367c712cfaf1dee6d28fb3146e62b951ab802ad55675a4d82658dc7a656e1cd",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

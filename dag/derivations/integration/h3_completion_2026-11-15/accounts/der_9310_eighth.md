@@ -4,7 +4,7 @@ id: DER-9310
 full_recovery_honest: no
 
 Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38.
-Lean: `lean4/WitnessedDifference/H3DischargeEighth.lean`, namespace `WitnessedDifference.H3DischargeEighth`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeEighth.lean`, namespace `WitnessedDifference.H3DischargeEighth`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_eighth.rs`.
 Test: `code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs`.
 

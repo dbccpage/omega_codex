@@ -3,7 +3,7 @@
     {
       "content_sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16459. Recovered claim (medium value): The unit regular tetrahedron's Gram form (d0i+d0j-dij)/2 has all leading minors positive; negative distances fail at minor 2, coincident points at minor 3, d(1,2)=9 at minor 2. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean (sha256 58500cc1c4fd), pos_form_positive, own_neg_*, near_degenerate_*. A check exists (level_engine/DistanceForm.lean:pos_form_positive) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "859e9e667ae39082d3ea0ce6d027216fd97c2d12adc4dcdb47413115ddc76ac2",
+  "statement": "Discharged by DER-16459. Recovered claim (medium value): The unit regular tetrahedron's Gram form (d0i+d0j-dij)/2 has all leading minors positive; negative distances fail at minor 2, coincident points at minor 3, d(1,2)=9 at minor 2. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean (sha256 58500cc1c4fd), pos_form_positive, own_neg_*, near_degenerate_*. A check exists (level_engine/DistanceForm.lean:pos_form_positive) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "00ff5681d137ac038b4316e19ca82601765a594bfb19411c1c601a474c56ebec",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

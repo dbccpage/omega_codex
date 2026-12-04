@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/WdpBatch9.lean",
+      "file": "fm/lean/WitnessedDifference/WdpBatch9.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch9",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch9_verification.json",
@@ -117,8 +117,8 @@
   ],
   "revision": 4,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/WdpBatch9.lean, synthesizes primal-dual cochain repair bounds with quotient descent stability, showing that gauge-equivalent 1-cochains share identical cycle holonomy charges, dual witness pairings lower-bound every repaired residual across the gauge class, and matching primal-dual witnesses certify exact minimum repair cost.",
-  "statement_sha256": "bb966a46cdb3a02697892286e9c0f11751463e32c013da34af01141f6c2489ce",
+  "statement": "In fm/lean/WitnessedDifference/WdpBatch9.lean, synthesizes primal-dual cochain repair bounds with quotient descent stability, showing that gauge-equivalent 1-cochains share identical cycle holonomy charges, dual witness pairings lower-bound every repaired residual across the gauge class, and matching primal-dual witnesses certify exact minimum repair cost.",
+  "statement_sha256": "bedaa3eb25d79f206ee5d6e17afd566d87754486df0e455f232dd7e754c3bfa4",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

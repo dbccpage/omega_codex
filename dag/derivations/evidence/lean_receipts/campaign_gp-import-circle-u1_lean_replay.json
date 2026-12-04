@@ -20,7 +20,7 @@
       {
         "module": "CircleU1Import",
         "dag_node": "GP-IMPORT-CIRCLE-U1",
-        "source": "lean4/CircleU1Import.lean",
+        "source": "fm/lean/Math/GroupTheory/CircleU1Import.lean",
         "sha256": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
         "sha256_after_build": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
         "source_unchanged_during_build": true,
@@ -107,7 +107,7 @@
     "checked_at": "2026-10-25",
     "source_base": "2064d71f81813cb90f819bb123db7152124b0e09",
     "result": "Narrowed to sign squares, the pairs (1, 1) and (1, -1), the unit-norm product of the pair 0, 1, and one three-step cycle. The 2026-10-25 lake build of CircleU1Import exited 0 in 18675 ms, with the module job at 782 ms. Each printed axiom list is empty. The node stays IMPORTED_ASSUMPTION.",
-    "proof_boundary": "This receipt records that lean4/CircleU1Import.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is sign squares to 1, the pairs (1, 1) and (1, -1), the square norm and product of the pair 0, 1, and the cycle 0 to 1 to 2 to 0. The circle group and continuity of a one-parameter phase group stay outside this module. The node stays IMPORTED_ASSUMPTION.",
+    "proof_boundary": "This receipt records that fm/lean/Math/GroupTheory/CircleU1Import.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is sign squares to 1, the pairs (1, 1) and (1, -1), the square norm and product of the pair 0, 1, and the cycle 0 to 1 to 2 to 0. The circle group and continuity of a one-parameter phase group stay outside this module. The node stays IMPORTED_ASSUMPTION.",
     "lean_replay": {
       "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
       "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -126,7 +126,7 @@
         {
           "module": "CircleU1Import",
           "dag_node": "GP-IMPORT-CIRCLE-U1",
-          "source": "lean4/CircleU1Import.lean",
+          "source": "fm/lean/Math/GroupTheory/CircleU1Import.lean",
           "sha256": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
           "sha256_after_build": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
           "source_unchanged_during_build": true,

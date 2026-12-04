@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/FiniteImageAndRoots.lean",
+  "source": "fm/lean/Math/Reasoning/FiniteImageAndRoots.lean",
   "source_sha256": "482ed45050d17bed90ca4a2df580da0c278bc434ef1f2ac64478094a85d60156",
   "direct_imports": {},
   "import_closure": {},

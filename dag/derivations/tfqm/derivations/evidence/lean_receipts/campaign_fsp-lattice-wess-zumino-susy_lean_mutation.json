@@ -2,7 +2,7 @@
   "campaign_node": "FSP-LATTICE-WESS-ZUMINO-SUSY",
   "record_id": "TFQ-1204",
   "source_id": "FSP-DERIV-040",
-  "file": "lean4/FermionSignLatticeWessZuminoSusy.lean",
+  "file": "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean",
   "file_sha256": "66e430ef4fb48d2fdcd5e41f12d06351c9880793a607f9472d67d89567b9e090",
   "total_mutants": 6,
   "killed_mutants": 6,

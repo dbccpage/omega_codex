@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
+  "artifact": "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
+      "path": "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
       "sha256": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149",
       "language": "Lean 4"
     },
@@ -37,7 +37,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FiniteDynamicsInstrumentsPathSums.lean at sha256 4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean at sha256 4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -46,7 +46,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
+        "path": "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
         "sha256": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149"
       }
     ]
@@ -255,10 +255,67 @@
       "original_paths": [
         "lean4/Tfqm/FiniteDynamicsInstrumentsPathSums.lean"
       ]
+    },
+    {
+      "bytes": 1951,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean\",\n    \"sha256\": \"4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FiniteDynamicsInstrumentsPathSums\",\n  \"symbols\": [\n    \"Mat2Q\",\n    \"mat2QTrace\",\n    \"mat2QDet\",\n    \"proj0\",\n    \"proj1\",\n    \"dephasingChannel\",\n    \"bitFlipConj\",\n    \"finite_instrument_trace_preservation_and_idempotence\",\n    \"diamondPathAmplitude\",\n    \"diamond_path_sum_interference_identities\",\n    \"eulerNormSq\",\n    \"cayley_unitary_norm_conservation_exact\",\n    \"euler_first_order_generator_norm_inflation_fence\",\n    \"fq_dynamics_cochain_syndromes_and_shadow_replay\",\n    \"mat2QTranspose\",\n    \"transpose_map_preserves_trace_det_and_diagonal_states\",\n    \"mat2QQuadForm\",\n    \"stochastic_to_cp_gap_partial_transpose_bell_witness\",\n    \"withinTolerance\",\n    \"numerical_cptp_tolerance_false_green_trace_drift_fence\",\n    \"numerical_cptp_tolerance_false_green_negative_choi_eigenvalue_fence\",\n    \"exact_kraus_bit_flip_channel_trace_identity\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean at sha256 4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean\",\n      \"sha256\": \"4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
+          "sha256": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FiniteDynamicsInstrumentsPathSums",
+        "symbols": [
+          "Mat2Q",
+          "mat2QTrace",
+          "mat2QDet",
+          "proj0",
+          "proj1",
+          "dephasingChannel",
+          "bitFlipConj",
+          "finite_instrument_trace_preservation_and_idempotence",
+          "diamondPathAmplitude",
+          "diamond_path_sum_interference_identities",
+          "eulerNormSq",
+          "cayley_unitary_norm_conservation_exact",
+          "euler_first_order_generator_norm_inflation_fence",
+          "fq_dynamics_cochain_syndromes_and_shadow_replay",
+          "mat2QTranspose",
+          "transpose_map_preserves_trace_det_and_diagonal_states",
+          "mat2QQuadForm",
+          "stochastic_to_cp_gap_partial_transpose_bell_witness",
+          "withinTolerance",
+          "numerical_cptp_tolerance_false_green_trace_drift_fence",
+          "numerical_cptp_tolerance_false_green_negative_choi_eigenvalue_fence",
+          "exact_kraus_bit_flip_channel_trace_identity",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean at sha256 4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
+            "sha256": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149"
+          }
+        ]
+      },
+      "sha256": "972350dce8a907a6cb65b68b76d8551550b1df3de97195072b13b835f4d3ead2"
     }
   ],
-  "current_contract": "c501e39167e1f5ca118c1969a3d2538af404d2e8bccdb4ee04535b56fbbac1b7",
-  "current_scoring": "91b8164eddc09c8e58dd9bf80150b35ca4d74a8f8588dcb6629b6be6784953ec",
+  "current_contract": "972350dce8a907a6cb65b68b76d8551550b1df3de97195072b13b835f4d3ead2",
+  "current_scoring": "ffdfcf3662d465e4cfcd2f94a56542b940b91cfa3d5856c16020b8cd114b81dc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0008-registration": "0d762b0f1b23880891ffdee63a598afbfefbb452f63943b41a006c3bedc817a5",
@@ -513,6 +570,57 @@
       "original_paths": [
         "lean4/Tfqm/FiniteDynamicsInstrumentsPathSums.lean"
       ]
+    },
+    {
+      "bytes": 1197,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean\",\n    \"sha256\": \"4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 228,\n    \"size_bytes\": 11747,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean\",\n      \"sha256\": \"4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
+          "sha256": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 228,
+          "size_bytes": 11747,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FiniteDynamicsInstrumentsPathSums.lean",
+            "sha256": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149"
+          }
+        ]
+      },
+      "sha256": "ffdfcf3662d465e4cfcd2f94a56542b940b91cfa3d5856c16020b8cd114b81dc"
     }
   ]
 }

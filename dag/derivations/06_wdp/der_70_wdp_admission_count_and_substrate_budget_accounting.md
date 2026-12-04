@@ -55,7 +55,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.AdmissionCount (12 theorems
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.AdmissionCount`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.AdmissionCount` (`lean4/WitnessedDifference/AdmissionCount.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/admission_count.py`.
+Establish and check the invariant declarations in `WitnessedDifference.AdmissionCount` (`fm/lean/WitnessedDifference/AdmissionCount.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/admission_count.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.AdmissionCount` (`12` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/admission_count.py` within the declared finite discrete model.
@@ -69,7 +69,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Admission
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.AdmissionCount`
-- **Source File**: `lean4/WitnessedDifference/AdmissionCount.lean`
+- **Source File**: `fm/lean/WitnessedDifference/AdmissionCount.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_admission_count_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

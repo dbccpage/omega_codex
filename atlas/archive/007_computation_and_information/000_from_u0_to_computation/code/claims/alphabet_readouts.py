@@ -10,10 +10,10 @@ import re
 NOTE = "derivations/alphabet_readouts.md"
 
 
-GENESIS = "lean4/GenesisComputation.lean"
+GENESIS = "fm/lean/Studies/GenesisComputation.lean"
 
 
-PROFILE = "lean4/ProfilePreorderAndGenerator.lean"
+PROFILE = "fm/lean/Studies/ProfilePreorderAndGenerator.lean"
 
 
 ARCHIVE = "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json"

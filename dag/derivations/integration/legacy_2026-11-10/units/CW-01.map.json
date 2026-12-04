@@ -18,7 +18,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal (generic; no annulus instance)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal (generic; no annulus instance)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Closed-not-exact degree-1 fixture with a certified minimum is absent; Omega's weak-duality lemmas apply directly. Re-checked: primal 9 = dual 9."
@@ -102,7 +102,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's version factors on the report image (no total decoder); also LocalCompatibility.decoder_iff (DER-52)."
@@ -116,7 +116,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder, postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder, postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Same content as the Omega bridge theorems."
@@ -133,7 +133,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:rInfinity_coarsest_congruence, rInfinity_iff_word_kernel"
+    "ref": "fm/lean/FiniteDistinction.lean:rInfinity_coarsest_congruence, rInfinity_iff_word_kernel"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as registry L57-research-14/p201-future-equiv-congruence; also BehavioralQuotient.greatest_invariant_relation (DER-39)."
@@ -149,7 +149,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:rInfinity_coarsest_congruence (instance R := kernel of memory)"
+    "ref": "fm/lean/FiniteDistinction.lean:rInfinity_coarsest_congruence (instance R := kernel of memory)"
    },
    "verdict": "DUPLICATE",
    "reason": "Immediate instance of Omega's coarsest-congruence part 3 with R the memory kernel."
@@ -165,7 +165,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:minimal_runWord (only the quotient instance)"
+    "ref": "fm/lean/FiniteDistinction.lean:minimal_runWord (only the quotient instance)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "General Moore-homomorphism run lemma; 3-line induction, useful for the memory-contract fixture."
@@ -218,7 +218,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:shortest_separating_word, no_escape_equivalence"
+    "ref": "fm/lean/FiniteDistinction.lean:shortest_separating_word, no_escape_equivalence"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Cheap exhaustive oracle cross-check of the Lean separating-word results; low priority."
@@ -288,7 +288,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean (DER-09 refusal leaves state unchanged; related, no archive)"
+    "ref": "fm/lean/RetentionAndRefusal.lean (DER-09 refusal leaves state unchanged; related, no archive)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Operational specification of a functional archive with refusal; small, uses propext only."
@@ -338,7 +338,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:diagNeg_differs_at_self (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:diagNeg_differs_at_self (DER-17)"
    },
    "verdict": "SKIP",
    "reason": "Trivial Bool fact; Omega's diagonal results cover it."
@@ -352,7 +352,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Identical statement; also registry L57-research-08/bool-diagonal-obstruction (InternalMetatheory.diagonal_non_exhaustion)."
@@ -422,7 +422,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (Nat-indexed form)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (Nat-indexed form)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as registry L57-lean4-code/choice-free-pigeonhole; generic-list form only if the slice needs it."
@@ -440,7 +440,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:strict_refinement_count_lower_bound, stabilization_horizon_le_card_sub_b0 (unit-cost increasing form)"
+    "ref": "fm/lean/FiniteDistinction.lean:strict_refinement_count_lower_bound, stabilization_horizon_le_card_sub_b0 (unit-cost increasing form)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Weighted finite-prefix charge conservation and event counting are new; unit case duplicates Omega. Must be re-proved choice-free."
@@ -504,7 +504,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le"
    },
    "verdict": "REFERENCE",
    "reason": "Pigeonhole applied to a product carrier; no new mathematics beyond the single-carrier theorem."
@@ -535,7 +535,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:triangle_d1_d0; lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0, kappa_exact_sequence (DER-51)"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:triangle_d1_d0; fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_d1_d0, kappa_exact_sequence (DER-51)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves d1 o d0 = 0 and the exactness obstruction directly."
@@ -551,7 +551,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
    },
    "verdict": "REFERENCE",
    "reason": "Congruence plus the collision lemma; no separate integration."
@@ -565,7 +565,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:glue_exists_unique (converse direction)"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:glue_exists_unique (converse direction)"
    },
    "verdict": "REFERENCE",
    "reason": "Trivial necessary condition for gluing; Omega has the sufficiency theorem."
@@ -595,7 +595,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:panel_equiv (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:panel_equiv (DER-17)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has panel signature equivalence."
@@ -722,7 +722,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+    "fm/lean/Math/WitnessedDifference/AnnulusRepairMinimum.lean",
     "docs/wdp_annulus_repair_minimum_verification.json",
     "dag node NEW-A01 (DERIVED)"
    ],
@@ -776,7 +776,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/RecordDetermination.lean",
+    "fm/lean/Math/WitnessedDifference/RecordDetermination.lean",
     "docs/wdp_record_determination_verification.json",
     "dag node NEW-A03 (DERIVED)"
    ],

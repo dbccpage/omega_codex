@@ -3,8 +3,8 @@
  "checked": 17,
  "corrections": [
   {"id": "PFP-02/triangle-circ3-not-coboundary", "field": "omega_counterpart",
-   "old": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, oq02_vortex_l1_defect_pos",
-   "new": "lean4/LocalGlobalObstruction.lean:rt04_cyclic_to_simplicial_intertwines + oq02_signed_cyc_int_complex_holds; lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant",
+   "old": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, oq02_vortex_l1_defect_pos",
+   "new": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:rt04_cyclic_to_simplicial_intertwines + oq02_signed_cyc_int_complex_holds; fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant",
    "evidence": "Omega vortex1=(1,1,1) is in simplicial order (e01,e12,e02), d1=1+1-1=1; PFP's (1,1,1) is cyclic a->b->c->a with circ 3 (= simplicial (1,1,-1)). Verdict DUPLICATE stands via cyclic bridge."},
   {"id": "PFP-02/diagonal-excision", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "OccurrenceLadder.lean proves Irrefl W <-> WitnessedBy W id (abstract); it states neither PFP's u=v Edge-constructor guard nor the n^2-n count. Not the same statement; trivial, cite only."},

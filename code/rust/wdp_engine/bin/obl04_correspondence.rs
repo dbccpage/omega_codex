@@ -546,7 +546,7 @@ mod stream_tests {
         fs::write(package.join("Obl04Eval.lean"), b"evaluator").unwrap();
         fs::write(package.join("lean-toolchain"), b"toolchain").unwrap();
         let source = json!({"files": [{
-            "path": "lean4/PricedObservation.lean",
+            "path": "fm/lean/Math/InformationTheory/PricedObservation.lean",
             "sha256": sha256_hex(b"model")
         }]});
         let matching = evaluator_sources(&package, &source);

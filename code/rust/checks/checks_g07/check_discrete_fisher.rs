@@ -10,7 +10,7 @@
 //!     Lap(a)_j  = a_{j+1} + a_{j-1} - 2 a_j
 //!  1. Ring step. For every ring with N = 3..6 and entries in 1..3, every j and every move e in
 //!     [`moves`]: G(a + e at j) - G(a) = -2 e Lap(a)_j + 2 e^2. This is the ring form of
-//!     energy_bump in lean4/WitnessedDifference/DiscreteFisher.lean, which is stated for a
+//!     energy_bump in fm/lean/Math/WitnessedDifference/DiscreteFisher.lean, which is stated for a
 //!     chain.
 //!  2. Three forms. On every such ring: F_mid = 4 G; F_forward - 4 G =
 //!     sum (b - a)^3 (b + 3a) / a^2 over neighbouring pairs (a, b); F_mean - 4 G =

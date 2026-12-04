@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `80c9fff1-f65b-561a-b5e9-253e052c5270`  
 > **Parent Derivation(s)**: TFQ-0675  
-> **Lean 4 Correspondence**: `WitnessedDifference.MeronThermoLimitConstants` (`lean4/WitnessedDifference/MeronThermoLimitConstants.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.MeronThermoLimitConstants` (`fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/meron_thermo.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.MeronThermoLimitConstants`
-- **Source File**: `lean4/WitnessedDifference/MeronThermoLimitConstants.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.MeronThermoLimitConstants.connected_series_converges`

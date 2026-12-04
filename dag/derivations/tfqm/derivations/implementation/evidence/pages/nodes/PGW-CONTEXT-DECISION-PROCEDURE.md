@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/GenesisContextDecision.lean`
+### Lean: `fm/lean/Studies/GenesisContextDecision.lean`
 
-- file: [lean4/GenesisContextDecision.lean](../../../../../../lean4/GenesisContextDecision.lean)
+- file: [fm/lean/Studies/GenesisContextDecision.lean](../../../../../../lean4/GenesisContextDecision.lean)
 - sha256 (`bytes`): `b7d4a08565d18dacd9f3d4f82aa953360601a80ed7ede33392b9d477622f81ed`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_pgw-context-decision-procedure_lean_replay.json (GenesisContextDecision), record TFQ-0497
 - replay: `verified`

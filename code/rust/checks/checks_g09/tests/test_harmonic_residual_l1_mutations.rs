@@ -52,7 +52,7 @@ const TABLE: &[Mutation] = &[
 fn harness() -> Harness {
     Harness {
         timeout: true,
-        ..Harness::new("lean4/WitnessedDifference/HarmonicResidualL1.lean", "HarmonicResidualL1Mutant.lean")
+        ..Harness::new("fm/lean/HarmonicResidualL1.lean", "HarmonicResidualL1Mutant.lean")
     }
 }
 

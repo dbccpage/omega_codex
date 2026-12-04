@@ -18,7 +18,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound,triangle_l1_strong_duality_attained (unit weights, n=3 only); WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound,triangle_l1_strong_duality_attained (unit weights, n=3 only); WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only unweighted triangle duality and a nonneg-residual 4-cycle identity; the general weighted n-cycle value and uniqueness are new and core-provable."
@@ -85,7 +85,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (unweighted value only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (unweighted value only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Instance n=3,h=1 of the weighted-cycle theorem; Omega lacks weighted uniqueness and the uniform-tie countermodel."
@@ -155,7 +155,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Gauge invariance of face sums is in Omega; the 'CUT changes data' distinction belongs in a ledger note."
@@ -206,7 +206,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator,swap_preserves_relation; lean4/TorsorAndOperations.lean:D2_preserve_iff_id,D2_automorphism_trivial,subsingleton_image_no_irrefl_witness"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator,swap_preserves_relation; fm/lean/TorsorAndOperations.lean:D2_preserve_iff_id,D2_automorphism_trivial,subsingleton_image_no_irrefl_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "All five are in Omega; D2_preserve_iff_id is stronger (preservation alone). PFP-05 said D2 rigidity was missing; it is in TorsorAndOperations."
@@ -222,7 +222,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:Kernel,zeroRel_equivalence,classOf_eq_iff_zeroRel"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:Kernel,zeroRel_equivalence,classOf_eq_iff_zeroRel"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's Kernel proves the iff, a stronger result."
@@ -338,7 +338,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean (conservative panel retract, Section 2)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean (conservative panel retract, Section 2)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Matches Omega's separation of syntactic retract from semantic conservativity; record as a ledger countermodel."
@@ -420,7 +420,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:glued_report_unique,equality_constraint_countermodel_no_global"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:glued_report_unique,equality_constraint_countermodel_no_global"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's descent module covers both directions non-vacuously; Level22 has no fibration content."
@@ -617,7 +617,7 @@
   "GrammarCeiling: S(n)=n(n-1) is called 'worst-case mass on a level-n cycle nerve', but the bound simply assumes length<=n and cap n-1; nothing derives these from a nerve.",
   "Level16 'Colimit Quarantine Theorem' is the Nat fact k < 2^(k+1); Level22/23 reindex/restrict are identity copies, so 'fibration' and 'sheaf descent' titles are vacuous (paper 008 Sec 5 admits it).",
   "IdentityTypes.lean presents itself as HoTT identity types; it is an Eq clone with no higher structure or univalence.",
-  "PFP-05 map says D2 rigidity is not in Omega; it is (lean4/TorsorAndOperations.lean:D2_preserve_iff_id, D2_automorphism_trivial).",
+  "PFP-05 map says D2 rigidity is not in Omega; it is (fm/lean/TorsorAndOperations.lean:D2_preserve_iff_id, D2_automorphism_trivial).",
   "completion_supplement.md requires 'at least three edges'; the rho|h| formula holds for any directed cycle length >= 1 (self-loop aside), so the restriction is unnecessary.",
   "Topology50 receipt reports governed 50/50 vs ungoverned 0/50; per the README this is historical, and no comparison class or cost measure is recorded."
  ]

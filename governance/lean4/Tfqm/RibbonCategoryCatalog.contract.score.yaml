@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/RibbonCategoryCatalog.lean",
+  "artifact": "fm/lean/Tfqm/RibbonCategoryCatalog.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/RibbonCategoryCatalog.lean",
+      "path": "fm/lean/Tfqm/RibbonCategoryCatalog.lean",
       "sha256": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50",
       "language": "Lean 4"
     },
@@ -49,7 +49,7 @@
       "tfq0050_catalog_and_su3_level_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/RibbonCategoryCatalog.lean at sha256 8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/RibbonCategoryCatalog.lean at sha256 8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -58,7 +58,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/RibbonCategoryCatalog.lean",
+        "path": "fm/lean/Tfqm/RibbonCategoryCatalog.lean",
         "sha256": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50"
       }
     ]
@@ -291,10 +291,79 @@
       "original_paths": [
         "lean4/Tfqm/RibbonCategoryCatalog.lean"
       ]
+    },
+    {
+      "bytes": 2320,
+      "original_paths": [
+        "fm/lean/Tfqm/RibbonCategoryCatalog.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/RibbonCategoryCatalog.lean\",\n    \"sha256\": \"8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:RibbonCategoryCatalog\",\n  \"symbols\": [\n    \"isingTotalDimSq\",\n    \"semionTotalDimSq\",\n    \"z2x2PointedTotalDimSq\",\n    \"quantumDoubleCyclicRank\",\n    \"catalog_ribbon_ranks_and_total_squared_dimensions\",\n    \"toricCodeSpinParity\",\n    \"threeFermionSpinParity\",\n    \"toric_code_vs_three_fermion_topological_spin_twists\",\n    \"fieldAdmitsRootOrder\",\n    \"isingRootOrder\",\n    \"fibonacciRootOrder\",\n    \"semionRootOrder\",\n    \"su2LevelRootOrder\",\n    \"catalog_cyclotomic_field_admission_and_refusal\",\n    \"su3WeylAlcoveCount\",\n    \"su3_level1_pointed_z3_fusion_vs_higher_level_nonpointed\",\n    \"quantum_double_z3_rank9_not_su3_level_k_fence\",\n    \"su3WeightConjugate\",\n    \"catalog_self_dual_models_not_su3_conjugate_pair_fence\",\n    \"QPhi\",\n    \"qphiAdd\",\n    \"qphiMul\",\n    \"su3Level2Dim10\",\n    \"su3Level2Dim01\",\n    \"su3Level2Dim20\",\n    \"su3_level2_fundamental_quantum_dimension_golden_ratio\",\n    \"ObligationEpistemicKind\",\n    \"su3LevelRepoClassification\",\n    \"absence_of_su3_level_rs_is_open_obligation_not_impossibility_theorem_fence\",\n    \"RibbonCatalogEntryAudit\",\n    \"catalogVerifiedEntry\",\n    \"catalog_ribbon_categories_do_not_assert_material_host_or_qcd_confinement_fence\",\n    \"Tfq0050ScopeLedger\",\n    \"tfq0050RepoLedger\",\n    \"tfq0050_catalog_and_su3_level_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/RibbonCategoryCatalog.lean at sha256 8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/RibbonCategoryCatalog.lean\",\n      \"sha256\": \"8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/RibbonCategoryCatalog.lean",
+          "sha256": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:RibbonCategoryCatalog",
+        "symbols": [
+          "isingTotalDimSq",
+          "semionTotalDimSq",
+          "z2x2PointedTotalDimSq",
+          "quantumDoubleCyclicRank",
+          "catalog_ribbon_ranks_and_total_squared_dimensions",
+          "toricCodeSpinParity",
+          "threeFermionSpinParity",
+          "toric_code_vs_three_fermion_topological_spin_twists",
+          "fieldAdmitsRootOrder",
+          "isingRootOrder",
+          "fibonacciRootOrder",
+          "semionRootOrder",
+          "su2LevelRootOrder",
+          "catalog_cyclotomic_field_admission_and_refusal",
+          "su3WeylAlcoveCount",
+          "su3_level1_pointed_z3_fusion_vs_higher_level_nonpointed",
+          "quantum_double_z3_rank9_not_su3_level_k_fence",
+          "su3WeightConjugate",
+          "catalog_self_dual_models_not_su3_conjugate_pair_fence",
+          "QPhi",
+          "qphiAdd",
+          "qphiMul",
+          "su3Level2Dim10",
+          "su3Level2Dim01",
+          "su3Level2Dim20",
+          "su3_level2_fundamental_quantum_dimension_golden_ratio",
+          "ObligationEpistemicKind",
+          "su3LevelRepoClassification",
+          "absence_of_su3_level_rs_is_open_obligation_not_impossibility_theorem_fence",
+          "RibbonCatalogEntryAudit",
+          "catalogVerifiedEntry",
+          "catalog_ribbon_categories_do_not_assert_material_host_or_qcd_confinement_fence",
+          "Tfq0050ScopeLedger",
+          "tfq0050RepoLedger",
+          "tfq0050_catalog_and_su3_level_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/RibbonCategoryCatalog.lean at sha256 8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/RibbonCategoryCatalog.lean",
+            "sha256": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50"
+          }
+        ]
+      },
+      "sha256": "425b2012b4b88d5b525241d1118f961319e9f17f144dfbaeb54f6e8c031c00d3"
     }
   ],
-  "current_contract": "937ac6501246308811a641d846b1ae8f06b693023a14c5d6fd20a979ec4cce64",
-  "current_scoring": "e4a929af1c98b8f143e4ddc16396756ba7f17bc8c447afcf611a4386e793eb4e",
+  "current_contract": "425b2012b4b88d5b525241d1118f961319e9f17f144dfbaeb54f6e8c031c00d3",
+  "current_scoring": "f079ae9ea2037026fdb004e3d4c056c5bb17fff46a5eb53ff729df1882e24069",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0050-registration": "3c359e7955f82f502c98ae785e87e24d9cbac24135f69d4ffcb677078fa311fd",
@@ -549,6 +618,57 @@
       "original_paths": [
         "lean4/Tfqm/RibbonCategoryCatalog.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Tfqm/RibbonCategoryCatalog.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/RibbonCategoryCatalog.lean\",\n    \"sha256\": \"8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 269,\n    \"size_bytes\": 14531,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/RibbonCategoryCatalog.lean\",\n      \"sha256\": \"8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/RibbonCategoryCatalog.lean",
+          "sha256": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 269,
+          "size_bytes": 14531,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/RibbonCategoryCatalog.lean",
+            "sha256": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50"
+          }
+        ]
+      },
+      "sha256": "f079ae9ea2037026fdb004e3d4c056c5bb17fff46a5eb53ff729df1882e24069"
     }
   ]
 }

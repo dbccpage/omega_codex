@@ -1,5 +1,5 @@
 //! Tests for the succession-naturals check (DER-500; Lean
-//! lean4/WitnessedDifference/SuccessionNaturals.lean). Ported from
+//! fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean). Ported from
 //! tests/test_check_succession_naturals.py, which tested scripts/check_succession_naturals.py at
 //! c4247148381623c7006717dd558b4b81ae74f9e1. A finite check, not a proof: FINITE_COMPUTATION at
 //! the stated bounds (carriers of 1..4 elements; the independent walking rule on 1..3 and on

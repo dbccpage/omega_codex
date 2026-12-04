@@ -8,7 +8,7 @@
   "lggr_deletion_eligible": false,
   "inputs": [
     {
-      "path": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+      "path": "fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean",
       "sha256": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e"
     },
     {
@@ -24,7 +24,7 @@
       "sha256": "571b135271aabb67604125e32464971b908a4d79ab504a39b9258e2b3e0f928f"
     },
     {
-      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+      "path": "fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean",
       "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
     },
     {

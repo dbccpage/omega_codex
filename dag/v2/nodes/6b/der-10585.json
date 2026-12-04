@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+      "file": "fm/lean/CognitiveWarfare/Source/ReplayFiniteCover.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReplayFiniteCover",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_finite_cover_verification.json",

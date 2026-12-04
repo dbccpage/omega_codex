@@ -1,7 +1,7 @@
 //! Statement mutations of Owe41Counterexample (DER-503) that must fail to compile.
 //!
 //! Each mutation changes a fixture value or a theorem statement of
-//! `lean4/WitnessedDifference/Owe41Counterexample.lean` so that it becomes false. A mutation
+//! `fm/lean/WitnessedDifference/Owe41Counterexample.lean` so that it becomes false. A mutation
 //! that still compiles means the refutation of OWE-41 as worded did not carry the content it
 //! claims. Gated like the other real-Lean mutation tests; LEAN_PATH points at the library build.
 //!
@@ -12,7 +12,7 @@ use checks_g09::lean_mutation::{Harness, Mutation};
 
 const HARNESS: Harness = Harness {
     timeout: true,
-    ..Harness::new("lean4/WitnessedDifference/Owe41Counterexample.lean", "Owe41CounterexampleMutant.lean")
+    ..Harness::new("fm/lean/WitnessedDifference/Owe41Counterexample.lean", "Owe41CounterexampleMutant.lean")
 };
 
 /// label, text to replace, replacement

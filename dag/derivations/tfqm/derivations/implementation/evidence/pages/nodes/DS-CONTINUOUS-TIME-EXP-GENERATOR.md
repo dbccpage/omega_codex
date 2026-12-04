@@ -47,9 +47,9 @@ The one-parameter family T(t) = exp(tH), the generator H = log T, and a continuu
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ContinuousDynamicsFork.lean`
+### Lean: `fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean`
 
-- file: [lean4/ContinuousDynamicsFork.lean](../../../../../../lean4/ContinuousDynamicsFork.lean)
+- file: [fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean](../../../../../../lean4/ContinuousDynamicsFork.lean)
 - sha256 (`bytes`): `135a00f4b383fbdc849d9acd1cd61ee738bfd656be50fe2b490db89041c8e36b`
 - cited in: node.lean, record TFQ-1040
 - replay: `none`
@@ -88,9 +88,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1040
 - replay: `verified`

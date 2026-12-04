@@ -35,9 +35,9 @@
     "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs": "540a04cbcb972bcbb77a35c7379b573a129ea08b24b97f31b22f704cbe1e1fbe",
     "dag/derivations/06_wdp/lean_receipts/wdp_cochain_transport_verification.json": "017bb7555ac38a406fde09f789e696f34cf80bfc97245102d70dac70a4c53814",
     "dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json": "5aead55f5c97f5d53af149bc0c7158ad95665f3a063d175be0da0bc00b3f9d1e",
-    "lean4/WitnessedDifference/CochainTransport.lean": "6cf8d0cc8b4288d487fbcdf7fdaa47356fe84e01a32830f69b6ae246c4f9d031",
-    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+    "fm/lean/Math/WitnessedDifference/CochainTransport.lean": "6cf8d0cc8b4288d487fbcdf7fdaa47356fe84e01a32830f69b6ae246c4f9d031",
+    "fm/lean/Math/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

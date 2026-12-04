@@ -3,7 +3,7 @@
     {
       "content_sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24633. Recovered claim (low value): C1 local green does not imply gamma2 global green Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean (sha256 b0e9523436f1), c1_local_green_not_gamma2_global. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:c1_local_green_not_gamma2_global) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "9d28eb8d194daa51f16eacee1b495720ed46f73327eb5eca26dd4181088767d9",
+  "statement": "Discharged by DER-24633. Recovered claim (low value): C1 local green does not imply gamma2 global green Read in fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean (sha256 b0e9523436f1), c1_local_green_not_gamma2_global. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:c1_local_green_not_gamma2_global) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d0fabcec34d62fff21e76f6c4a094e55d703df4d77820c258deedd489ff67050",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

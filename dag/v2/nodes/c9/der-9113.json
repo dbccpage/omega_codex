@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/LggrITwoRateDashboard.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrITwoRateDashboard",
       "receipt_path": "dag/derivations/09_information/der_9113/evidence/lean.json",

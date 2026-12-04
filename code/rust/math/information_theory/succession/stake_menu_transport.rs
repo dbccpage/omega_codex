@@ -1,6 +1,6 @@
 //! DER-16039 (`STAKE-MENU-TRANSPORT`).
 //!
-//! Finite census of `lean4/WitnessedDifference/StakeMenuTransport.lean`.
+//! Finite census of `fm/lean/WitnessedDifference/StakeMenuTransport.lean`.
 //! The Lean file is not changed. `unique_spec`, `mem_profile`, `profile_le`,
 //! `profile_card_iso`, `observe_iso`, `reading_carried`, and
 //! `transport_increasing` stay there. Each quantifies over every context list

@@ -20,7 +20,7 @@
       {
         "module": "ComputationC3NoFixedBound",
         "dag_node": "COMP-C3-NO-FIXED-BOUND",
-        "source": "lean4/ComputationC3NoFixedBound.lean",
+        "source": "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean",
         "sha256": "3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12",
         "sha256_after_build": "3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12",
         "source_unchanged_during_build": true,
@@ -160,7 +160,7 @@
         {
           "module": "ComputationC3NoFixedBound",
           "dag_node": "COMP-C3-NO-FIXED-BOUND",
-          "source": "lean4/ComputationC3NoFixedBound.lean",
+          "source": "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean",
           "sha256": "68a7a1f0716ceccd2fe2c92c75715a9a7536c7d69cb04081b606e9ea4e5df74e",
           "sha256_after_build": "68a7a1f0716ceccd2fe2c92c75715a9a7536c7d69cb04081b606e9ea4e5df74e",
           "source_unchanged_during_build": true,

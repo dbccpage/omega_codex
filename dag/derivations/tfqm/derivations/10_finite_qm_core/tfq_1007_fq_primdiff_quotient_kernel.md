@@ -31,7 +31,7 @@ LEAN PROVED (RECEIPTED) per ledger; Lean header for the H000..H018 family says C
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/PrimitiveDifference.lean::zeroRel_equivalence`
+- `fm/lean/PrimitiveDifference.lean::zeroRel_equivalence`
 - `lean4/FinitePresentedCarrier.lean::sameReport_iff`
 - `lean4/FinitePresentedCarrier.lean::presented_carrier_separates`
 

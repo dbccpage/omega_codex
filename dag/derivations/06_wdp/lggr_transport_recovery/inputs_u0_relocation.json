@@ -109,17 +109,17 @@
       "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
     },
     {
-      "path": "lean4/WitnessedDifference/CochainTransport.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CochainTransport.lean",
       "raw": false,
       "sha256": "6cf8d0cc8b4288d487fbcdf7fdaa47356fe84e01a32830f69b6ae246c4f9d031"
     },
     {
-      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
       "raw": false,
       "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
     },
     {
-      "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean",
       "raw": false,
       "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
     }

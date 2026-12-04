@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24250. Recovered claim (low value): receiver_lowering / receiver_value_preservation: receiver-method and binding constructors execute identically at equal fuel Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Core.lean:receiver_lowering) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c43a226152ff8762eb82e17421d609b5446ab4d886d5a1ac5ba3628f0a1a2aef",
+  "statement": "Discharged by DER-24250. Recovered claim (low value): receiver_lowering / receiver_value_preservation: receiver-method and binding constructors execute identically at equal fuel Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (fm/lean/AutoP/AutoPFinite/Core.lean:receiver_lowering) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "38de786b262d5173710b28f888f133c389eb7426a1f6ee0622b55f5246d9d7b4",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

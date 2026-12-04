@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `96c8524e-2736-5116-b3f8-84c380104181`  
 > **Parent Derivation(s)**: TFQ-0637  
-> **Lean 4 Correspondence**: `WitnessedDifference.ObserverAdapterCompleteness` (`lean4/WitnessedDifference/ObserverAdapterCompleteness.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ObserverAdapterCompleteness` (`fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/adapter_completeness.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ObserverAdapterCompleteness`
-- **Source File**: `lean4/WitnessedDifference/ObserverAdapterCompleteness.lean`
+- **Source File**: `fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ObserverAdapterCompleteness.unique_factorization_iff`

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+  "artifact": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
       "sha256": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIBoolKeyMinimality.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
         "sha256": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean (162 lines, 7921 bytes): 19 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean (162 lines, 7921 bytes): 19 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -108,10 +108,67 @@
         ]
       },
       "sha256": "1c8a00cc852ad7a96cfefc0b1996a64a0082d3a1e98d67aef83951d1c32e1776"
+    },
+    {
+      "bytes": 1848,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean\",\n    \"sha256\": \"d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrIBoolKeyMinimality.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean\",\n      \"sha256\": \"d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean (162 lines, 7921 bytes): 19 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"three_pairwise_distinct_diagnostic_classes\",\n    \"bool_dashboard_cannot_be_exact_diagnostic_dashboard\",\n    \"exact_diagnostic_dashboard_needs_non_bool_key\",\n    \"E16_bool_dashboard_cannot_be_exact\",\n    \"named_witness_correspondence\",\n    \"three_classes_via_omega\",\n    \"source_no_bool_key_via_omega\",\n    \"source_no_three_key_via_omega\",\n    \"sourceKey4\",\n    \"source_key4_exact\",\n    \"sourceKeyFactor\",\n    \"keyRepresentative\",\n    \"classForKey\",\n    \"key_representative_roundtrip\",\n    \"key_factor_mk\",\n    \"key_factor_right_inverse\",\n    \"key_factor_left_inverse\",\n    \"representatives_distinct\",\n    \"source_key_factor_unique\",\n    \"omegaKeyFactor\",\n    \"omega_key_factor_mk\",\n    \"key_factor_correspondence\",\n    \"quotient_no_bool_key\",\n    \"quotient_no_three_key\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+          "sha256": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIBoolKeyMinimality.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+            "sha256": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean (162 lines, 7921 bytes): 19 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "three_pairwise_distinct_diagnostic_classes",
+          "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+          "exact_diagnostic_dashboard_needs_non_bool_key",
+          "E16_bool_dashboard_cannot_be_exact",
+          "named_witness_correspondence",
+          "three_classes_via_omega",
+          "source_no_bool_key_via_omega",
+          "source_no_three_key_via_omega",
+          "sourceKey4",
+          "source_key4_exact",
+          "sourceKeyFactor",
+          "keyRepresentative",
+          "classForKey",
+          "key_representative_roundtrip",
+          "key_factor_mk",
+          "key_factor_right_inverse",
+          "key_factor_left_inverse",
+          "representatives_distinct",
+          "source_key_factor_unique",
+          "omegaKeyFactor",
+          "omega_key_factor_mk",
+          "key_factor_correspondence",
+          "quotient_no_bool_key",
+          "quotient_no_three_key"
+        ]
+      },
+      "sha256": "40452dfd5a25736ce8d44cebcce5f65a9f51efb21aa38ca500675255b7c1c25d"
     }
   ],
-  "current_contract": "1c8a00cc852ad7a96cfefc0b1996a64a0082d3a1e98d67aef83951d1c32e1776",
-  "current_scoring": "0aa60ec60444fba91da67f597959171b3217567113cf9cf346cb8429c8c12916",
+  "current_contract": "40452dfd5a25736ce8d44cebcce5f65a9f51efb21aa38ca500675255b7c1c25d",
+  "current_scoring": "81198e70803848ec2d4ca9274d3018e587d90d09ce8142b8c63684d3a3676509",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -165,6 +222,56 @@
         "score_token": null
       },
       "sha256": "0aa60ec60444fba91da67f597959171b3217567113cf9cf346cb8429c8c12916"
+    },
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean\",\n    \"sha256\": \"d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean\",\n      \"sha256\": \"d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 162,\n    \"size_bytes\": 7921,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+          "sha256": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+            "sha256": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 162,
+          "size_bytes": 7921,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "81198e70803848ec2d4ca9274d3018e587d90d09ce8142b8c63684d3a3676509"
     }
   ]
 }

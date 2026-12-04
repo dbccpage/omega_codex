@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeTwo/Agent2ArchivedTables.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/GradeTwo/Agent2ArchivedTables.lean",
   "source_sha256": "58877d7d25ac0d094d4847a471d98483d4160e4db3fe3ec51cafafb8d25d2465",
   "direct_imports": {},
   "import_closure": {},

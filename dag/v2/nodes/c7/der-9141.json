@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/EnergySlopeExperiment.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EnergySlopeExperiment",
       "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/energy_slope_recovery_verification.json",

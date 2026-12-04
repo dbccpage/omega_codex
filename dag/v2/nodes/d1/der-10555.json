@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/CochainBoundary.lean",
+      "file": "fm/lean/Math/CognitiveWarfare/CochainBoundary.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.CochainBoundary",
       "receipt_path": "dag/derivations/cw_migration/evidence/cochain_boundary_verification.json",

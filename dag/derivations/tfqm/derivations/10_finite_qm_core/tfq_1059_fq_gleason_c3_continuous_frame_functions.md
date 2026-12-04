@@ -16,7 +16,7 @@ For F : C^3 -> R and W : R, assume GleasonComplex.IsFrameFunctionC F W (complex 
 GleasonContinuumDevelopment formalizes continuity-free sInf/sSup bounds (0 <= sInf <= W/3 <= sSup <= W) on S^2 and S^5, continuity-free pure-state and axisymmetric mixed-state Gleason representations, continuity-free reduction of general triaxial mixed states from orthogonal extrema (exists_min_perp_of_max_and_min, mixed_state_gleason_real_of_extrema), compactness extremum attainment under ContinuousOn on sphere3 and sphereC (attainsExtrema_of_continuousOn_sphere3, attainsExtremaC_of_continuousOn_sphereC, nonneg_gleason_real_of_continuousOn_sphere3, complex_eigenvalues_nonneg_and_ordered), and 3D-subspace restriction in finite dimensions d >= 3 (gleason_subspace3D_of_continuousD). Automatic continuity from nonnegativity alone on S^2 without ContinuousOn or AttainsExtrema, and infinite-dimensional trace-class σ-additivity without tightness (IsTightState), remain external to this declaration.
 
 ### Source Status
-gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d >= 3 subspace-restriction theorems in lean4/GleasonContinuumDevelopment.lean and Stage 10 of lean4/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in lean4/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
+gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d >= 3 subspace-restriction theorems in fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean and Stage 10 of fm/lean/Studies/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
 
 ---
 
@@ -34,24 +34,24 @@ gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/Gl
 ### Lean 4 Theorems
 - `lean4/GleasonComplexSphere.lean::GleasonComplex.gleason_complex`
 - `lean4/GleasonRealSphere.lean::GleasonReal.gleason_real`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonReal.sSup_sphere3_bounds_of_nonneg`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonReal.attainsExtrema_of_continuousOn_sphere3`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonReal.exists_min_perp_of_max_and_min`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonReal.pure_state_nonneg_gleason_real`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonReal.axisymmetric_mixed_state_nonneg_gleason_real`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonReal.mixed_state_gleason_real_of_extrema`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonReal.nonneg_gleason_real_of_continuousOn_sphere3`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonComplex.sSup_sphereC_bounds_of_nonnegC`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonComplex.attainsExtremaC_of_continuousOn_sphereC`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonComplex.pure_state_nonneg_gleason_complex`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonComplex.axisymmetric_mixed_state_nonneg_gleason_complex`
-- `lean4/GleasonContinuumDevelopment.lean::GleasonComplex.complex_eigenvalues_nonneg_and_ordered`
-- `lean4/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.nonneg_continuum_frameFunction_bounds`
-- `lean4/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.continuum_piron_subadditivity`
-- `lean4/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.gleason_subspace3D_of_continuousD`
-- `lean4/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.gleason_basis3D_of_continuousD`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.moving_rational_near_maximizer_no_rational_maximizer`
-- `lean4/ContinuumDerivationSpine.lean::BornFinite.ContinuumDerivationSpine.tfq1059_real_and_complex_sphere_spectral_synthesis`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonReal.sSup_sphere3_bounds_of_nonneg`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonReal.attainsExtrema_of_continuousOn_sphere3`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonReal.exists_min_perp_of_max_and_min`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonReal.pure_state_nonneg_gleason_real`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonReal.axisymmetric_mixed_state_nonneg_gleason_real`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonReal.mixed_state_gleason_real_of_extrema`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonReal.nonneg_gleason_real_of_continuousOn_sphere3`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonComplex.sSup_sphereC_bounds_of_nonnegC`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonComplex.attainsExtremaC_of_continuousOn_sphereC`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonComplex.pure_state_nonneg_gleason_complex`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonComplex.axisymmetric_mixed_state_nonneg_gleason_complex`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::GleasonComplex.complex_eigenvalues_nonneg_and_ordered`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.nonneg_continuum_frameFunction_bounds`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.continuum_piron_subadditivity`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.gleason_subspace3D_of_continuousD`
+- `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.gleason_basis3D_of_continuousD`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.moving_rational_near_maximizer_no_rational_maximizer`
+- `fm/lean/Studies/ContinuumDerivationSpine.lean::BornFinite.ContinuumDerivationSpine.tfq1059_real_and_complex_sphere_spectral_synthesis`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/born_gleason.rs::ConditionalUniqueness`
@@ -71,9 +71,9 @@ gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/Gl
   - `dag/derivations/evidence/reviews/pr500/review.md`
   - `lean4/GleasonComplexSphere.lean`
   - `lean4/GleasonRealSphere.lean`
-  - `lean4/BornGaussianFiniteModel.lean`
-  - `lean4/GleasonContinuumDevelopment.lean`
-  - `lean4/ContinuumDerivationSpine.lean`
+  - `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
+  - `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`
+  - `fm/lean/Studies/ContinuumDerivationSpine.lean`
   - `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`
   - `dag/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md`
   - `dag/derivations/evidence/reviews/pr500/manifest.json`

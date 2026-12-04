@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeTwo/Transport.lean",
+      "file": "fm/lean/Math/Reasoning/GradeTwo/Transport.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.Transport",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/Transport.replay-2026-11-24.json",

@@ -2,7 +2,7 @@
 
 Milestone 3 (L1 to L2), sub-derivation 3.6 follow-up to [`DER-12306`](der_12306_gaussian_readout.md) and [`DER-12307`](der_12307_inner_bookkeeping.md), testing on `OWE-10300`, `DER-11040`, `OWE-14`, `OWE-15`, `DER-262`, and `IMG-03` whether any independent operational record term supplies the unit inner-splitting equality $q(1, 1) = q(1, 0) + q(0, 1)$ without assuming complex multiplication.
 
-- Lean: [`lean4/WitnessedDifference/OperationalInnerSplitting.lean`](../../../lean4/WitnessedDifference/OperationalInnerSplitting.lean), 25 theorems, core only, dependencies within `propext` and `Quot.sound`, imports `WitnessedDifference.InnerBookkeeping` (`DER-12307`).
+- Lean: [`fm/lean/Math/WitnessedDifference/OperationalInnerSplitting.lean`](../../../lean4/WitnessedDifference/OperationalInnerSplitting.lean), 25 theorems, core only, dependencies within `propext` and `Quot.sound`, imports `WitnessedDifference.InnerBookkeeping` (`DER-12307`).
 - Receipt: [`lean_receipts/wdp_operational_inner_splitting_verification.json`](evidence/lean_receipts/wdp_operational_inner_splitting_verification.json).
 - Rust: [`operational_inner_splitting.rs`](../../../code/rust/src/spine/information/operational_inner_splitting.rs); checks [`test_operational_inner_splitting.rs`](../../../code/rust/checks/checks_g07/tests/test_operational_inner_splitting.rs) and 8 statement mutations in [`test_operational_inner_splitting_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs).
 

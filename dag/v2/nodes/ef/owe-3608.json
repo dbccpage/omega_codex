@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16833. Recovered claim (medium value): For any function one may define an interpretation sending the uncoded top (none) to it while preserving all coded meanings, so existence of such an assignment cannot ground the boundary. Legacy source: lean4/Derivation/InterpreterBoundary.lean:arbitrary_uncoded_assignment. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/interpreter-arbitrary-uncoded-assignment; main carries only a special case or weaker form (DER-143 / lean4/InterpreterVerdict.lean:vsep_uncoded). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "86ca297c41e911203b88e97630cb8efd53165bf9ea71b5777eca787e95350a77",
+  "statement": "Discharged by DER-16833. Recovered claim (medium value): For any function one may define an interpretation sending the uncoded top (none) to it while preserving all coded meanings, so existence of such an assignment cannot ground the boundary. Legacy source: lean4/Derivation/InterpreterBoundary.lean:arbitrary_uncoded_assignment. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/interpreter-arbitrary-uncoded-assignment; main carries only a special case or weaker form (DER-143 / fm/lean/Studies/InterpreterVerdict.lean:vsep_uncoded). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d1b32952565a2ea51afa3ba4b72abc41d32147d0d89924719b83687ccd4de1db",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

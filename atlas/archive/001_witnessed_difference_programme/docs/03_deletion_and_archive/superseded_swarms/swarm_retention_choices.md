@@ -165,7 +165,7 @@ Lean theorem proves the separate necessary-and-sufficient readout condition.
   **12 passed**, including all 256 typed packets/all sixteen candidate
   relations, the full three-report comparison space, accidental state
   equivalence after refinement, exact regularity counts, and output symmetry.
-- `lean4/WitnessedDifference/RetentionChoices.lean` compiles standalone with
+- `fm/lean/Math/WitnessedDifference/RetentionChoices.lean` compiles standalone with
   Lean **4.33.1**. Its **17 theorem proofs** establish structural recombination,
   greatest forward compatibility, conditional equivalence, well-defined
   quotient updates, exact raw-readout descent, fixed-point correctness,

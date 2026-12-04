@@ -129,7 +129,7 @@ as the earlier smaller-box probe, never implied that an extension existed.
 ## 4. Nine-ray reduction, the global `3`-adic non-quadratic residual `s3`, and regularity/extension elimination
 
 The [supplemental derivation](fq-gleason-qi3-rigidity-reduction.md) and its
-Lean 4 formalization `lean4/BornGaussianTomographyReduction.lean` construct
+Lean 4 formalization `fm/lean/BornGaussianTomographyReduction.lean` construct
 the unique Hermitian trace-one candidate from the values on
 \(e_j\), \(e_j+e_k\), and \(e_j+i e_k\) (`tomography_matches_nine_rays`,
 `tomography_trace_one`, `tomography_unique`, `tomographyForm_quadRay`),
@@ -172,7 +172,7 @@ same \(3\)-leading coordinates and opposite \(3\)-adic unit residue signs
   `exoticQi3(v) = (1 + s3(v)) / 3` is an explicit global \(\{0,1/3,2/3\}\)-valued
   nonnegative non-quadratic frame function on \(K^3\)
   (`exoticQi3_isNonnegFrameFunction`, `exoticQi3_not_quadratic`).
-- Section 9 of `lean4/BornGaussianTomographyReduction.lean` establishes three
+- Section 9 of `fm/lean/BornGaussianTomographyReduction.lean` establishes three
   mechanisms that eliminate `s3` (and, under projector linearity, every
   nine-ray-vanishing residual):
   1. **Archimedean discontinuity at `tomo_e1 = (1, 0, 0)`**: the normalized
@@ -472,7 +472,7 @@ same \(3\)-leading coordinates and opposite \(3\)-adic unit residue signs
   `s7_pythagEqRot_invariant_v7`, `sp11_pythagEqRot_invariant_v11`,
   `orthoParallelogram_at_e1_iff_zero_of_pythagEqRot_one_invariant`,
   `nonneg_pole_perturbation_vanishes_on_equator`) are
-  formalized in `lean4/BornGaussianTomographyReduction.lean` and tested in
+  formalized in `fm/lean/BornGaussianTomographyReduction.lean` and tested in
   `dag/derivations/implementation/checker_tests/test_fq_gleason_qi3_frame_functions.py`.
 
 ## What is assumed

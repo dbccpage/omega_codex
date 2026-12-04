@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/SetoidTransfers.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/SetoidTransfers.lean",
       "kind": "lean_decl",
       "module": "Reasoning.SetoidTransfers",
       "receipt_path": "dag/derivations/integration/parallel_50_after_3391/SetoidTransfers.json",

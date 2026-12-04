@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `lean4/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, a...",
+    "purpose": "DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, a...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "CENSUS_BITS_MAX",
@@ -103,9 +103,64 @@
         ]
       },
       "sha256": "d3d0188baea162cbd53d7bd558fcfb465b1d4112ecb9c66b751a1b211e02ed58"
+    },
+    {
+      "bytes": 1819,
+      "original_paths": [
+        "code/rust/src/spine/succession/symmetric_repair_memory.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/symmetric_repair_memory.rs\",\n    \"sha256\": \"f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-symmetric_repair_memory.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, a...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CENSUS_BITS_MAX\",\n    \"LISTED_BITS_MAX\",\n    \"ROUND_MAX\",\n    \"TRIANGLE_SITES\",\n    \"MARKS\",\n    \"word_count\",\n    \"to_bits\",\n    \"of_bits\",\n    \"first_collision\",\n    \"unused_values_run_out\",\n    \"every_listed_encoder_collides\",\n    \"base_two_separates\",\n    \"shift\",\n    \"rename\",\n    \"fixed_by_rotation\",\n    \"mark_at\",\n    \"rounds\",\n    \"commutes_with_rotation\",\n    \"each_commuting_update\",\n    \"commuting_update_count\",\n    \"indexed_landmark\",\n    \"distinct_length_k_pair\",\n    \"history_collision_for_lengths_zero_through_eight\",\n    \"base_two_separates_once_the_bound_is_two_to_the_k\",\n    \"commuting_rotation_keeps_a_fixed_state_fixed\",\n    \"triangle_sites_zero_and_one_agree_only_with_the_rotation_hypotheses\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/symmetric_repair_memory.rs",
+          "sha256": "f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-symmetric_repair_memory.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, a...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CENSUS_BITS_MAX",
+          "LISTED_BITS_MAX",
+          "ROUND_MAX",
+          "TRIANGLE_SITES",
+          "MARKS",
+          "word_count",
+          "to_bits",
+          "of_bits",
+          "first_collision",
+          "unused_values_run_out",
+          "every_listed_encoder_collides",
+          "base_two_separates",
+          "shift",
+          "rename",
+          "fixed_by_rotation",
+          "mark_at",
+          "rounds",
+          "commutes_with_rotation",
+          "each_commuting_update",
+          "commuting_update_count",
+          "indexed_landmark",
+          "distinct_length_k_pair",
+          "history_collision_for_lengths_zero_through_eight",
+          "base_two_separates_once_the_bound_is_two_to_the_k",
+          "commuting_rotation_keeps_a_fixed_state_fixed",
+          "triangle_sites_zero_and_one_agree_only_with_the_rotation_hypotheses"
+        ]
+      },
+      "sha256": "50e8ef759b00021fcc5efcf0171cb49f48472134e63e05c7ea9b2743fbd75505"
     }
   ],
-  "current_contract": "d3d0188baea162cbd53d7bd558fcfb465b1d4112ecb9c66b751a1b211e02ed58",
+  "current_contract": "50e8ef759b00021fcc5efcf0171cb49f48472134e63e05c7ea9b2743fbd75505",
   "current_scoring": "72bbdf6337e8dde75d9435483d072c9f42542aaf30587bb3beeab7302ac9989b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -3,7 +3,7 @@
     {
       "content_sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+      "path": "fm/lean/Math/CategoryTheory/SlotSelection.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16489. Recovered claim (medium value): Projection to the typed Rees quotient commutes with composition (typed_quotient_substitution). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean (sha256 9c89c489c62a), typed_quotient_substitution. A check exists (woland/SlotSelection.lean:typed_quotient_substitution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "0c760345f5136cac16f0f55aaaeffb22bfecf675da6687d89951b5202befa070",
+  "statement": "Discharged by DER-16489. Recovered claim (medium value): Projection to the typed Rees quotient commutes with composition (typed_quotient_substitution). Read in fm/lean/Math/CategoryTheory/SlotSelection.lean (sha256 9c89c489c62a), typed_quotient_substitution. A check exists (woland/SlotSelection.lean:typed_quotient_substitution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ec2ab0ad495a1b800e61c6e61590dbd08608f03b559991009e06220451361fed",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

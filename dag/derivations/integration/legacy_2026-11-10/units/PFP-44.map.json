@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality (triangle only); general case is PFP-13 slice general_finite_certificate_optimality"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality (triangle only); general case is PFP-13 slice general_finite_certificate_optimality"
    },
    "verdict": "REFERENCE",
    "reason": "Weak duality for general lists is already the PFP-13 GeneralCertificate slice; strong duality is LP theory. Cite; do not add a second general module."
@@ -100,7 +100,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:betti, cycle_rational_betti (rank formula, scalar case)"
+    "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:betti, cycle_rational_betti (rank formula, scalar case)"
    },
    "verdict": "REFERENCE",
    "reason": "Rank-nullity bookkeeping; Omega has the scalar Betti rank formula. Nothing new to formalise."
@@ -117,7 +117,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global (Bool sign twist only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global (Bool sign twist only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Generalises Omega's Bool twisted triangle to any Int scalar holonomy on a 3-cycle: nonzero global section iff a*b*c = 1. Small, low value."
@@ -150,7 +150,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_delta1_delta0_zero, rp2_no_integral_repair_for_single_triangle (RP2 only, TFQ-0549)"
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_delta1_delta0_zero, rp2_no_integral_repair_for_single_triangle (RP2 only, TFQ-0549)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Omega certifies only RP2 torsion. A stdlib SNF check over Moore/lens/Klein fixtures extends TFQ-0549 cheaply; reuse PFP-40's SNF routine if it lands."
@@ -166,7 +166,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle (TFQ-0549)"
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle (TFQ-0549)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega TFQ-0549 already mechanises the RP2 2-torsion obstruction on the same 6-vertex complex."
@@ -199,7 +199,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle (triangle harmonic cycle only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle (triangle harmonic cycle only)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Textbook (Eckmann 1944). Record in a ledger that exact Hodge exists here as a Fraction reference; the Rust estate copy is float-only."
@@ -284,7 +284,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero (abelian pure gauge only)"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero (abelian pure gauge only)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Nonabelian version of an abelian Omega fact; record under IMG-07 as the planned statement. A general Lean proof needs spanning-tree machinery."

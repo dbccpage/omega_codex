@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
+  "source": "fm/lean/Math/Reasoning/AgentFour/FactorsAndCosts.lean",
   "source_sha256": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
   "direct_imports": {},
   "import_closure": {},

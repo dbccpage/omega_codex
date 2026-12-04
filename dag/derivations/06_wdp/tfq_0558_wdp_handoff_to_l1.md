@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `OPEN_OBLIGATION`  
 > **UUID**: `315f5352-fe40-5e3f-89d1-0633412de97d`  
 > **Parent Derivation(s)**: TFQ-0557  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`lean4/WitnessedDifference/WdpBatch5.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`fm/lean/WitnessedDifference/WdpBatch5.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/discrete_gauge_and_topology.py` (`lggr_quotient_verdict`)  
 
 ---
@@ -60,8 +60,8 @@ Define the LGGR verdict and demonstrate separation from raw boundary leakage on 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch5`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch5.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch5Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch5.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch5Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch5.lggrQuotientVerdict`

@@ -1,7 +1,7 @@
 //! DER-348. A finite Noether statement for one relabelling that keeps the step cost.
 //!
 //! Lean module mirrored on finite instances: `WitnessedDifference.RelabelNoether`
-//! (`lean4/WitnessedDifference/RelabelNoether.lean`): `Symmetry`, `twoStepCost`, `charge`,
+//! (`fm/lean/Math/WitnessedDifference/RelabelNoether.lean`): `Symmetry`, `twoStepCost`, `charge`,
 //! `StationaryAt`, `action_kept`, `keep_inverse`, `odd_variation`,
 //! `stationary_iff_charge_kept`, `charge_conserved`, `involution_charge_zero`,
 //! `shift_symmetry`, `quad_charge`, `quad_stationary_has_equal_steps`, `needs_symmetry`.

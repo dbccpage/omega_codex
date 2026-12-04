@@ -28,7 +28,7 @@ placement:
   dependency_law: "primitive_difference <- homological <- functional <- certifier/replay/runner (never the reverse)"
 
 lean_anchor:
-  file: "lean4/PrimitiveDifference.lean"
+  file: "fm/lean/PrimitiveDifference.lean"
   repointed_from: "omega_engine/lean4/…/OmegaCosmology/Primitives/PrimitiveDifference.lean (never present in this repository)"
   in_tree_build: "Root `PrimitiveDifference` of lean_lib MssnSnTower in lean4/lakefile.lean (leanprover/lean4:v4.34.0); core Lean, no imports."
   replay: >

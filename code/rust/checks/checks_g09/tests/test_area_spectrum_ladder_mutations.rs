@@ -50,7 +50,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/WitnessedDifference/AreaSpectrumLadder.lean", "AreaSpectrumLadderMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/WitnessedDifference/AreaSpectrumLadder.lean", "AreaSpectrumLadderMutant.lean") }
 }
 
 #[test]

@@ -41,8 +41,8 @@ UnboundedSupply is a definition (for every L a word longer than L is reachable);
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::UnboundedSupply`
-- `lean4/GenesisComputation.lean::not_closed_of_unbounded`
+- `fm/lean/Studies/GenesisComputation.lean::UnboundedSupply`
+- `fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded`
 
 ### Rust Certifiers
 - *none*

@@ -78,7 +78,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+        "path": "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean",
         "blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662",
         "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c",
         "line": 204,
@@ -102,7 +102,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/AdjointProbing.lean",
+        "path": "fm/lean/Math/WitnessedDifference/AdjointProbing.lean",
         "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
         "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc",
         "line": 214,
@@ -124,7 +124,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/AdjointProbing.lean",
+        "path": "fm/lean/Math/WitnessedDifference/AdjointProbing.lean",
         "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
         "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc",
         "line": 251,
@@ -137,7 +137,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+        "path": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean",
         "blob": "f152b33bcdb7c550dacb3267a3e54283b7d5e940",
         "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e",
         "line": 214,
@@ -172,7 +172,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/WitnessedReasoning.lean",
+        "path": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean",
         "blob": "6ee6e0615d44b491afa653fb6b7a75445aed937e",
         "sha256": "17a743ceee1a52899612613ad7d5f10ed098cd074da044ee0582adbdd82c636d",
         "line": 138,
@@ -187,7 +187,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/ComponentReports.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
         "filename": "WitnessedDifference/ComponentReports.lean",
         "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
         "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
@@ -195,7 +195,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+        "path": "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean",
         "filename": "WitnessedDifference/PrefixEndpointAdmissibility.lean",
         "blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662",
         "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
@@ -203,7 +203,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/AdjointProbing.lean",
+        "path": "fm/lean/Math/WitnessedDifference/AdjointProbing.lean",
         "filename": "WitnessedDifference/AdjointProbing.lean",
         "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
         "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc"
@@ -211,7 +211,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+        "path": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean",
         "filename": "WitnessedDifference/ObserverAdapterCompleteness.lean",
         "blob": "f152b33bcdb7c550dacb3267a3e54283b7d5e940",
         "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
@@ -219,7 +219,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/WitnessedReasoning.lean",
+        "path": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean",
         "filename": "WitnessedDifference/WitnessedReasoning.lean",
         "blob": "6ee6e0615d44b491afa653fb6b7a75445aed937e",
         "sha256": "17a743ceee1a52899612613ad7d5f10ed098cd074da044ee0582adbdd82c636d"

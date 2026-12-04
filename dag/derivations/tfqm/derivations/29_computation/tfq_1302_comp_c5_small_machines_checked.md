@@ -31,7 +31,7 @@ The Rust checks compare every step against the machine step; writeOne_halts is a
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompTM.lean::writeOne_halts`
+- `fm/lean/Studies/GenesisCompTM.lean::writeOne_halts`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::busy_beaver_2`

@@ -10,12 +10,12 @@ const ARCHIVE: &str = "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/
 // These literals are bound by the standard execution receipt through this test file.
 // Editing a separate manifest cannot silently change the checked proof/oracle/source inputs.
 const PINNED_LF_INPUTS: &[(&str, &str)] = &[
-    ("lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
-    ("lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
-    ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean", "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
-    ("lean4/WitnessedDifference/FiberMinimaxAcceptor.lean", "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),
-    ("lean4/ZeroEquivalence.lean", "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"),
-    ("lean4/PrimitiveDifference.lean", "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"),
+    ("fm/lean/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
+    ("fm/lean/ProofChecks/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
+    ("fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean", "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
+    ("fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean", "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),
+    ("fm/lean/Studies/ZeroEquivalence.lean", "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"),
+    ("fm/lean/PrimitiveDifference.lean", "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"),
     ("lean-toolchain", "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
 ];
 const PINNED_RAW_SOURCES: &[(&str, &str)] = &[

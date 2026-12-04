@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/PassageAttachment.lean"
+      "fm/lean/OmegaCodexEschaton/PassageAttachment.lean"
     ]
   ],
   "exit_codes": [
@@ -19,7 +19,7 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/PassageAttachment.lean": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
+    "fm/lean/OmegaCodexEschaton/PassageAttachment.lean": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveContact.lean": "448bd29d6e5db6b3a615aa02b28d704f8604c0163e611cebe50860ee87acc23f",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCore.lean": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",

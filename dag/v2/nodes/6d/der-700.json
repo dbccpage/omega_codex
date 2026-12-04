@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PresentationIdentity.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PresentationIdentity",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json",
@@ -91,8 +91,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/PresentationIdentity.lean (new statements for spine rung 6, Identity of presentations; objects DiffObs, Bij, PresIso from DER-130; layer formal distinction; nothing copied from a legacy repository): a bijection with explicit inverse is fixed by its forward map (Bij.bwd_eq_of_fwd_eq, Bij.ext); a presentation isomorphism is fixed by its carrier and readout forward maps (PresIso.ext); as equalities of records, trans is associative (PresIso.trans_assoc), refl is a unit on both sides (PresIso.refl_trans, PresIso.trans_refl), symm is an inverse on both sides (PresIso.trans_symm, PresIso.symm_trans) and an involution (PresIso.symm_symm). The pair map does not fix the record: on offImageObs (one carrier point, readouts Bool x Bool, delta constantly (false, false), zero meaning first component false) the automorphism offImageSwap, which swaps the two readouts off the image of delta, has the pair map of refl (offImage_pair_maps_equal) and is a different record (offImage_records_differ; helper swapHigh_swapHigh). This meets the discharge criterion written in OWE-30 (legacy 19L57G1@217130a CLAIM_LEDGER row CF-18, first part); OWE-30 itself is left as it was. Rust census code/rust/src/spine/identity.rs and the independent Rust census code/rust/src/checks/checks_g08 (check_presentation_identity) find the off-image automorphism and check that automorphisms close under composition and inverse at the stated bounds. The kernel's public isomorphism predicate refuses maps that are not permutations and malformed presentations.",
-  "statement_sha256": "c642609ded93879e7b9f79cceed57368d5e6ae2c8be6f4e83b848533f1171576",
+  "statement": "In fm/lean/Math/WitnessedDifference/PresentationIdentity.lean (new statements for spine rung 6, Identity of presentations; objects DiffObs, Bij, PresIso from DER-130; layer formal distinction; nothing copied from a legacy repository): a bijection with explicit inverse is fixed by its forward map (Bij.bwd_eq_of_fwd_eq, Bij.ext); a presentation isomorphism is fixed by its carrier and readout forward maps (PresIso.ext); as equalities of records, trans is associative (PresIso.trans_assoc), refl is a unit on both sides (PresIso.refl_trans, PresIso.trans_refl), symm is an inverse on both sides (PresIso.trans_symm, PresIso.symm_trans) and an involution (PresIso.symm_symm). The pair map does not fix the record: on offImageObs (one carrier point, readouts Bool x Bool, delta constantly (false, false), zero meaning first component false) the automorphism offImageSwap, which swaps the two readouts off the image of delta, has the pair map of refl (offImage_pair_maps_equal) and is a different record (offImage_records_differ; helper swapHigh_swapHigh). This meets the discharge criterion written in OWE-30 (legacy 19L57G1@217130a CLAIM_LEDGER row CF-18, first part); OWE-30 itself is left as it was. Rust census code/rust/src/spine/identity.rs and the independent Rust census code/rust/src/checks/checks_g08 (check_presentation_identity) find the off-image automorphism and check that automorphisms close under composition and inverse at the stated bounds. The kernel's public isomorphism predicate refuses maps that are not permutations and malformed presentations.",
+  "statement_sha256": "cbb4fec75a9ff3a6e780cc15e2cb2f61e6e1c8341443232d6d3a2b1d3d8df745",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

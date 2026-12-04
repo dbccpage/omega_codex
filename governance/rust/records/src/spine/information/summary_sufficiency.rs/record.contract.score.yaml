@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Summary sufficiency, answer preservation, and insufficient-summary refusal (`DER-13002`, Milestone 10.3). Mirrors `lean4/Reasoning/SummarySufficiency.lean`: - a summary map `sigma : Raw -> Sum...",
+    "purpose": "Summary sufficiency, answer preservation, and insufficient-summary refusal (`DER-13002`, Milestone 10.3). Mirrors `fm/lean/SummarySufficiency.lean`: - a summary map `sigma : Raw -> Sum...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "SummaryRefusal",
@@ -59,9 +59,42 @@
         ]
       },
       "sha256": "94b269c0de68dccbaf97c8e13669d28e99115acf81b103627f9709c365aacc42"
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "code/rust/src/spine/information/summary_sufficiency.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/summary_sufficiency.rs\",\n    \"sha256\": \"8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-summary_sufficiency.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Summary sufficiency, answer preservation, and insufficient-summary refusal (`DER-13002`, Milestone 10.3). Mirrors `fm/lean/SummarySufficiency.lean`: - a summary map `sigma : Raw -> Sum...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SummaryRefusal\",\n    \"check_sufficiency\",\n    \"evaluate_from_summary\",\n    \"code\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/summary_sufficiency.rs",
+          "sha256": "8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-summary_sufficiency.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Summary sufficiency, answer preservation, and insufficient-summary refusal (`DER-13002`, Milestone 10.3). Mirrors `fm/lean/SummarySufficiency.lean`: - a summary map `sigma : Raw -> Sum...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SummaryRefusal",
+          "check_sufficiency",
+          "evaluate_from_summary",
+          "code"
+        ]
+      },
+      "sha256": "cfb5ddb68d91314af08766d9981387eb15756d119e5af3f66a4de20cc67d33bf"
     }
   ],
-  "current_contract": "94b269c0de68dccbaf97c8e13669d28e99115acf81b103627f9709c365aacc42",
+  "current_contract": "cfb5ddb68d91314af08766d9981387eb15756d119e5af3f66a4de20cc67d33bf",
   "current_scoring": "5d4ccfd34789950bf2cdd218e156b7a673f9c2d65ca765b2d519d95feb44c967",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

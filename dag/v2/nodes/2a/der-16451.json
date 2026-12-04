@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/CategoryWitnesses.lean",
+      "file": "fm/lean/Reasoning/CategoryWitnesses.lean",
       "kind": "lean_decl",
       "module": "Reasoning.CategoryWitnesses",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/CategoryWitnesses.json",

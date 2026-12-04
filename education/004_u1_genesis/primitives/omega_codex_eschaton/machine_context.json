@@ -7,77 +7,77 @@
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "source_files": {
     "ObsDescentBridge.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
       "sha256_lf": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
       "origin": "maintained_omega_codex"
     },
     "Observation.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/Observation.lean",
       "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
       "origin": "maintained_omega_codex"
     },
     "ObservationCompat.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/ObservationCompat.lean",
       "sha256_lf": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
       "origin": "maintained_omega_codex"
     },
     "FactorDomains.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "repo_path": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "sha256_lf": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
       "origin": "maintained_omega_codex"
     },
     "FactorDomainsCompat.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/FactorDomainsCompat.lean",
       "sha256_lf": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
       "origin": "maintained_omega_codex"
     },
     "ObserverPairs.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "repo_path": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "sha256_lf": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
       "origin": "maintained_omega_codex"
     },
     "ObserverPairsCompat.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "sha256_lf": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
       "origin": "maintained_omega_codex"
     },
     "RelativeCompression.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "repo_path": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "sha256_lf": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
       "origin": "maintained_omega_codex"
     },
     "RelativeCompressionCompat.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/RelativeCompressionCompat.lean",
       "sha256_lf": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
       "origin": "maintained_omega_codex"
     },
     "PrimitiveWitness.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
       "sha256_lf": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
       "origin": "maintained_omega_codex"
     },
     "PrimitiveWitnessCompat.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "sha256_lf": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
       "origin": "maintained_omega_codex"
     },
     "PointedOccurrence.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "sha256_lf": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
       "origin": "maintained_omega_codex"
     },
     "PointedOccurrenceCompat.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "sha256_lf": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
       "origin": "maintained_omega_codex"
     },
     "ReportCollision.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/ReportCollision.lean",
       "sha256_lf": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
       "origin": "maintained_omega_codex"
     },
     "ReportCollisionCompat.lean": {
-      "repo_path": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "repo_path": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "sha256_lf": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
       "origin": "maintained_omega_codex"
     }
@@ -389,7 +389,7 @@
         "ObsDescent.descend_iff_factorsOn_all",
         "ObsDescent.fiberConstant_fixed_D_not_classConstant"
       ],
-      "maintained_counterpart": "OmegaCodex.ZeroEquivalence (lean4/ZeroEquivalence.lean)",
+      "maintained_counterpart": "OmegaCodex.ZeroEquivalence (fm/lean/Studies/ZeroEquivalence.lean)",
       "finite_checks": [
         "lesson_001_quotient_and_unary_descent",
         "lesson_001_delta_constant_vs_cross_observer",
@@ -421,7 +421,7 @@
     {
       "id": "extension_three_point",
       "title": "Worked extension: repair and map continuation on Fin 3",
-      "build_status": "classroom_finite_checks (the _ow/oc_eschaton seed copy and replay script are no longer in the tree; the maintained module is lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean)",
+      "build_status": "classroom_finite_checks (the _ow/oc_eschaton seed copy and replay script are no longer in the tree; the maintained module is fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean)",
       "lean_declarations": [
         "DiffInterface.ClosureStep.PreservesMaps",
         "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",

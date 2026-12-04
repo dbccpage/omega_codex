@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `880d7ad8-af13-55eb-b1d2-a2173f6b1a46`  
 > **Parent Derivation(s)**: TFQ-0537  
-> **Lean 4 Correspondence**: `WitnessedDifference.Difference` (`lean4/WitnessedDifference/Difference.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Difference` (`fm/lean/WitnessedDifference/Difference.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch01_admitted_cut.py` (`check_pointed_relation_predicates`)  
 
 ---
@@ -60,7 +60,7 @@ Quantify quotient defect as a non-negative discrete invariant without continuous
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Difference`
-- **Source File**: `lean4/WitnessedDifference/Difference.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Difference.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.PrimitiveDifference.parity_left`

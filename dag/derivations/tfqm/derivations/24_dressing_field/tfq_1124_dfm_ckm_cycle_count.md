@@ -34,7 +34,7 @@ ckm_bipartite_dfm_parameter_count is rational arithmetic by grind; it contains n
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::ckm_bipartite_dfm_parameter_count`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ckm_bipartite_dfm_parameter_count`
 
 ### Rust Certifiers
 - *none*
@@ -57,4 +57,4 @@ ckm_bipartite_dfm_parameter_count is rational arithmetic by grind; it contains n
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:199-203`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:166-176`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:166-176`

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/U1ChebyshevCauchyBridge.lean",
+  "artifact": "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/U1ChebyshevCauchyBridge.lean",
+      "path": "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean",
       "sha256": "f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "linear_functional_is_frobeniusTrace"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/U1ChebyshevCauchyBridge.lean at sha256 f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean at sha256 f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/U1ChebyshevCauchyBridge.lean",
+        "path": "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean",
         "sha256": "f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8"
       }
     ]
@@ -446,10 +446,104 @@
       "original_paths": [
         "lean4/Tfqm/U1ChebyshevCauchyBridge.lean"
       ]
+    },
+    {
+      "bytes": 2554,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean\",\n    \"sha256\": \"f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:U1ChebyshevCauchyBridge\",\n  \"symbols\": [\n    \"chebyshevT\",\n    \"chebyshevU\",\n    \"chebyshevT_two\",\n    \"chebyshevT_three\",\n    \"chebyshevT_four\",\n    \"chebyshevU_one\",\n    \"chebyshevU_two\",\n    \"chebyshevU_three\",\n    \"chebyshev_pell_two\",\n    \"chebyshev_pell_three\",\n    \"chebyshev_pell_four\",\n    \"chebyshev_double_eq_ratCircle_sq\",\n    \"chebyshev_triple_eq_ratCircle_cube\",\n    \"chebyshevIter\",\n    \"chebyshevIter_add\",\n    \"taylorCos0\",\n    \"taylorCos2\",\n    \"taylorCos4\",\n    \"taylorCos6\",\n    \"taylorSin1\",\n    \"taylorSin3\",\n    \"taylorSin5\",\n    \"taylorSin7\",\n    \"taylorCos_nested_enclosure\",\n    \"taylorCos_width_bound\",\n    \"taylorSin_nested_enclosure\",\n    \"taylorSin_width_bound\",\n    \"taylor_pythagorean_defect_identity\",\n    \"taylor_pythagorean_defect_bound\",\n    \"cayleyCirclePoint\",\n    \"cayleyDyadicPoint\",\n    \"cayleyDyadicPoint_on_circle\",\n    \"cayleyCirclePoint_zero\",\n    \"regTaylorCosSeq\",\n    \"regTaylorSinSeq\",\n    \"regTaylorCosSeq_approx_limit\",\n    \"regTaylorSinSeq_approx_limit\",\n    \"HermitianMat2Qi\",\n    \"zero\",\n    \"add\",\n    \"smul\",\n    \"E11\",\n    \"E22\",\n    \"sigmaX\",\n    \"sigmaY\",\n    \"idMat\",\n    \"trace\",\n    \"det\",\n    \"frobeniusTrace\",\n    \"ofRealSym\",\n    \"rankOneKet\",\n    \"basis_decomposition\",\n    \"frobeniusTrace_comm\",\n    \"frobeniusTrace_add_right\",\n    \"frobeniusTrace_smul_right\",\n    \"sigmaY_orthogonal_to_realSym\",\n    \"rankOneKet_det_zero\",\n    \"rankOneKet_trace\",\n    \"frobeniusTrace_rankOneKet_eq_inner_mod_sq\",\n    \"linear_functional_is_frobeniusTrace\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean at sha256 f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean\",\n      \"sha256\": \"f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean",
+          "sha256": "f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:U1ChebyshevCauchyBridge",
+        "symbols": [
+          "chebyshevT",
+          "chebyshevU",
+          "chebyshevT_two",
+          "chebyshevT_three",
+          "chebyshevT_four",
+          "chebyshevU_one",
+          "chebyshevU_two",
+          "chebyshevU_three",
+          "chebyshev_pell_two",
+          "chebyshev_pell_three",
+          "chebyshev_pell_four",
+          "chebyshev_double_eq_ratCircle_sq",
+          "chebyshev_triple_eq_ratCircle_cube",
+          "chebyshevIter",
+          "chebyshevIter_add",
+          "taylorCos0",
+          "taylorCos2",
+          "taylorCos4",
+          "taylorCos6",
+          "taylorSin1",
+          "taylorSin3",
+          "taylorSin5",
+          "taylorSin7",
+          "taylorCos_nested_enclosure",
+          "taylorCos_width_bound",
+          "taylorSin_nested_enclosure",
+          "taylorSin_width_bound",
+          "taylor_pythagorean_defect_identity",
+          "taylor_pythagorean_defect_bound",
+          "cayleyCirclePoint",
+          "cayleyDyadicPoint",
+          "cayleyDyadicPoint_on_circle",
+          "cayleyCirclePoint_zero",
+          "regTaylorCosSeq",
+          "regTaylorSinSeq",
+          "regTaylorCosSeq_approx_limit",
+          "regTaylorSinSeq_approx_limit",
+          "HermitianMat2Qi",
+          "zero",
+          "add",
+          "smul",
+          "E11",
+          "E22",
+          "sigmaX",
+          "sigmaY",
+          "idMat",
+          "trace",
+          "det",
+          "frobeniusTrace",
+          "ofRealSym",
+          "rankOneKet",
+          "basis_decomposition",
+          "frobeniusTrace_comm",
+          "frobeniusTrace_add_right",
+          "frobeniusTrace_smul_right",
+          "sigmaY_orthogonal_to_realSym",
+          "rankOneKet_det_zero",
+          "rankOneKet_trace",
+          "frobeniusTrace_rankOneKet_eq_inner_mod_sq",
+          "linear_functional_is_frobeniusTrace"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean at sha256 f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean",
+            "sha256": "f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8"
+          }
+        ]
+      },
+      "sha256": "927ca9b65f2a256841571ab0276d38397026aa31ea74f7a62ab6b801753f0da2"
     }
   ],
-  "current_contract": "cf9504d40a1fa3105b18e3f1ba6edbc7e1048d9f6fa066b79b35cc44a9e56154",
-  "current_scoring": "037b0c38800445ee74064b21863b1183f867fea9d1d25709b4067277c7810c13",
+  "current_contract": "927ca9b65f2a256841571ab0276d38397026aa31ea74f7a62ab6b801753f0da2",
+  "current_scoring": "2b1608646d0ecf03a3d5b84bb317719add631b4ee32552778ecdca5b715634d8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/U1ChebyshevCauchyBridge.lean.contract.yaml": "53c05278b2ed7e072c401edeecb424fc85d26db0eb3e300e5f0bc4359cfcc813",
@@ -717,6 +811,57 @@
       "original_paths": [
         "lean4/Tfqm/U1ChebyshevCauchyBridge.lean"
       ]
+    },
+    {
+      "bytes": 1177,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean\",\n    \"sha256\": \"f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 543,\n    \"size_bytes\": 25540,\n    \"theorem_count\": 32,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 61\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean\",\n      \"sha256\": \"f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean",
+          "sha256": "f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 543,
+          "size_bytes": 25540,
+          "theorem_count": 32,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 61
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1ChebyshevCauchyBridge.lean",
+            "sha256": "f190de2f3fc09be27bb439e3661022c16eb8cdaee23bf75ee601e54c623484c8"
+          }
+        ]
+      },
+      "sha256": "2b1608646d0ecf03a3d5b84bb317719add631b4ee32552778ecdca5b715634d8"
     }
   ]
 }

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `eab50c07-1c4f-50d4-9589-52f3b9980bcc`  
 > **Parent Derivation(s)**: TFQ-0638  
-> **Lean 4 Correspondence**: `WitnessedDifference.GuardedChainTransport` (`lean4/WitnessedDifference/GuardedChainTransport.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.GuardedChainTransport` (`fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/guarded_chain.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GuardedChainTransport`
-- **Source File**: `lean4/WitnessedDifference/GuardedChainTransport.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.GuardedChainTransport.addVec_subVec_cancel`

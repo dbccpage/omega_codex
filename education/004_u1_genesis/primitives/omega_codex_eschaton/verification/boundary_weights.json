@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/BoundaryWeights.lean"
+      "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean"
     ]
   ],
   "exit_codes": [
@@ -19,7 +19,7 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/BoundaryWeights.lean": "83839058f58818e1c1f1027d9e5565c13cd5a5e26d68fc7049415becbcf7d9ca",
+    "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean": "83839058f58818e1c1f1027d9e5565c13cd5a5e26d68fc7049415becbcf7d9ca",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/BoundaryCancellation.lean": "669de56247a20536c17ae6ca4dd5674f9a098c3ec4c2d5973c443ecaa400f0e5",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/LadderGeneral.lean": "04d5ea0690ff6c5ba3145a9565de3856d9b69e306b1e50c94735765e7c856aa1",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/HigherStructure.lean": "5a14d7c157e19680580cfa2d4d5dc91258273a1a2c78309e2bc071e1bec4cd51",
@@ -32,9 +32,9 @@
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Compression.lean": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TraceAlgebra.lean": "f55f94af1c85460e3671ff22091955f8c8bd868a93ecc255776e0792222cf438",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionAlphabet.lean": "3a880489778eecf23aa773b05a649f0253ad3748ea6d065205e7cc71b84249c5",
-    "lean4/OmegaCodex/Core.lean": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182",
-    "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
-    "lean4/WitnessedDifference/HarmonicResidualL1.lean": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01"
+    "fm/lean/OmegaCodex/Core.lean": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182",
+    "fm/lean/GeneralBoundaryCancellation.lean": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
+    "fm/lean/HarmonicResidualL1.lean": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01"
   },
   "lakefile_sha256_lf": "e014b1f93a320e6326ea8edb02895a35cebdf5d9088b2667d1c04837534110cc",
   "compiler_output": [

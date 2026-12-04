@@ -101,7 +101,7 @@ fn paper002_fixtures_recompute() {
 #[test]
 fn paper002_axioms_and_node_ids() {
     harness::check_module(
-        "lean4/CognitiveWarfare/Paper002Institutions.lean",
+        "fm/lean/CognitiveWarfare/Paper002Institutions.lean",
         "CognitiveWarfare.Paper002Institutions",
         "Paper002Institutions",
         35,

@@ -3,7 +3,7 @@
     {
       "content_sha256": "1da9a426a8285ad612f032f69a4ea567608575da76f661d98875cb915069c18c",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherNaturalTransformation.lean",
+      "path": "fm/lean/Math/CategoryTheory/HigherNaturalTransformation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24497. Recovered claim (low value): Vertical composite of modifications is a modification, via interchange (Modification.vcomp) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherNaturalTransformation.lean (sha256 1da9a426a828), lines 123-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7ed33a3981dbb9b8e92f88f482bfb2238e13d1deec71a9a99c97a381b4120bf7",
+  "statement": "Discharged by DER-24497. Recovered claim (low value): Vertical composite of modifications is a modification, via interchange (Modification.vcomp) Read in fm/lean/Math/CategoryTheory/HigherNaturalTransformation.lean (sha256 1da9a426a828), lines 123-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "98b19a98bc19c8bab44f8ee35f69b2bc2eddcfa27b8a49c2d6f1571b63b762f1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

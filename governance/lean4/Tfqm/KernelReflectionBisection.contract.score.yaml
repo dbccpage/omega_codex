@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/KernelReflectionBisection.lean",
+  "artifact": "fm/lean/Tfqm/KernelReflectionBisection.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/KernelReflectionBisection.lean",
+      "path": "fm/lean/Tfqm/KernelReflectionBisection.lean",
       "sha256": "dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf",
       "language": "Lean 4"
     },
@@ -69,7 +69,7 @@
       "bisection_step_accepted"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/KernelReflectionBisection.lean at sha256 dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/KernelReflectionBisection.lean at sha256 dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -78,7 +78,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/KernelReflectionBisection.lean",
+        "path": "fm/lean/Tfqm/KernelReflectionBisection.lean",
         "sha256": "dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf"
       }
     ]
@@ -299,10 +299,99 @@
       "original_paths": [
         "lean4/Tfqm/KernelReflectionBisection.lean"
       ]
+    },
+    {
+      "bytes": 2468,
+      "original_paths": [
+        "fm/lean/Tfqm/KernelReflectionBisection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/KernelReflectionBisection.lean\",\n    \"sha256\": \"dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:KernelReflectionBisection\",\n  \"symbols\": [\n    \"QRat\",\n    \"QRat.zero\",\n    \"QRat.one\",\n    \"QRat.le\",\n    \"QRat.lt\",\n    \"QRat.add\",\n    \"QRat.sub\",\n    \"QRat.mul\",\n    \"QRat.sq\",\n    \"QRat.midpoint\",\n    \"QRat.pos\",\n    \"one_sixth\",\n    \"RatInterval\",\n    \"RatInterval.valid\",\n    \"RatInterval.width\",\n    \"RatInterval.midpoint\",\n    \"RatInterval.sq\",\n    \"RatInterval.add\",\n    \"RatInterval.contains\",\n    \"RatInterval.disjoint_interior\",\n    \"list_get\",\n    \"list_set\",\n    \"RationalBox\",\n    \"RationalBox.valid\",\n    \"RationalBox.mod_sq\",\n    \"OffTorusWitness\",\n    \"verifyOffTorusWitness\",\n    \"LeafCertificate\",\n    \"checkLeafCertificate\",\n    \"CellReceiptData\",\n    \"cell_schema_version\",\n    \"canonical_residual_expr\",\n    \"checkCell\",\n    \"checkBisectionGeometry\",\n    \"BisectionReceiptData\",\n    \"bisection_schema_version\",\n    \"checkBisection\",\n    \"gap_pos_of_certified_cell\",\n    \"off_torus_witness_verified\",\n    \"bisection_children_valid\",\n    \"bisection_geometry_verified\",\n    \"narrow_coord_iv\",\n    \"concrete_narrow_cell_box\",\n    \"concrete_pilot_gap\",\n    \"concrete_cell_data\",\n    \"concrete_off_torus_box\",\n    \"concrete_off_torus_cell_data\",\n    \"concrete_bisection_left_box\",\n    \"concrete_bisection_right_box\",\n    \"concrete_left_gap\",\n    \"concrete_right_gap\",\n    \"concrete_bisection_data\",\n    \"concrete_cell_certificate_accepted\",\n    \"concrete_off_torus_cell_accepted\",\n    \"bisection_step_accepted\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/KernelReflectionBisection.lean at sha256 dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/KernelReflectionBisection.lean\",\n      \"sha256\": \"dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/KernelReflectionBisection.lean",
+          "sha256": "dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:KernelReflectionBisection",
+        "symbols": [
+          "QRat",
+          "QRat.zero",
+          "QRat.one",
+          "QRat.le",
+          "QRat.lt",
+          "QRat.add",
+          "QRat.sub",
+          "QRat.mul",
+          "QRat.sq",
+          "QRat.midpoint",
+          "QRat.pos",
+          "one_sixth",
+          "RatInterval",
+          "RatInterval.valid",
+          "RatInterval.width",
+          "RatInterval.midpoint",
+          "RatInterval.sq",
+          "RatInterval.add",
+          "RatInterval.contains",
+          "RatInterval.disjoint_interior",
+          "list_get",
+          "list_set",
+          "RationalBox",
+          "RationalBox.valid",
+          "RationalBox.mod_sq",
+          "OffTorusWitness",
+          "verifyOffTorusWitness",
+          "LeafCertificate",
+          "checkLeafCertificate",
+          "CellReceiptData",
+          "cell_schema_version",
+          "canonical_residual_expr",
+          "checkCell",
+          "checkBisectionGeometry",
+          "BisectionReceiptData",
+          "bisection_schema_version",
+          "checkBisection",
+          "gap_pos_of_certified_cell",
+          "off_torus_witness_verified",
+          "bisection_children_valid",
+          "bisection_geometry_verified",
+          "narrow_coord_iv",
+          "concrete_narrow_cell_box",
+          "concrete_pilot_gap",
+          "concrete_cell_data",
+          "concrete_off_torus_box",
+          "concrete_off_torus_cell_data",
+          "concrete_bisection_left_box",
+          "concrete_bisection_right_box",
+          "concrete_left_gap",
+          "concrete_right_gap",
+          "concrete_bisection_data",
+          "concrete_cell_certificate_accepted",
+          "concrete_off_torus_cell_accepted",
+          "bisection_step_accepted"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/KernelReflectionBisection.lean at sha256 dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/KernelReflectionBisection.lean",
+            "sha256": "dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf"
+          }
+        ]
+      },
+      "sha256": "c8382d8a531aa84a763a2fd31901f31032d6f54165b3f0506afa6f55bc055536"
     }
   ],
-  "current_contract": "030705738d8bbcfb965c45b91145f121dd6d0f947c298b0364abda1de87149e3",
-  "current_scoring": "c7a28df92640540444ad8345b605b8b9d9ad5e68175be18c527df5112fcc38d2",
+  "current_contract": "c8382d8a531aa84a763a2fd31901f31032d6f54165b3f0506afa6f55bc055536",
+  "current_scoring": "45e09b1858ae7764e489ec9203cc50870eabf47cac57cac8d182366e6fc203db",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -459,6 +548,57 @@
       "original_paths": [
         "lean4/Tfqm/KernelReflectionBisection.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/Tfqm/KernelReflectionBisection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/KernelReflectionBisection.lean\",\n    \"sha256\": \"dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 400,\n    \"size_bytes\": 14956,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 55\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/KernelReflectionBisection.lean\",\n      \"sha256\": \"dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/KernelReflectionBisection.lean",
+          "sha256": "dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 400,
+          "size_bytes": 14956,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 55
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/KernelReflectionBisection.lean",
+            "sha256": "dae39b36d0c0812f52335b618653a6f5c505763d26096e53facfa910248165cf"
+          }
+        ]
+      },
+      "sha256": "45e09b1858ae7764e489ec9203cc50870eabf47cac57cac8d182366e6fc203db"
     }
   ]
 }

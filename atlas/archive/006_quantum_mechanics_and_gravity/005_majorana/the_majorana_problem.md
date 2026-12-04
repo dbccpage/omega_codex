@@ -66,7 +66,7 @@ Multi-perspective adversarial review identified a **scope-composition failure**,
 | **Institutional Framing** | "Microsoft Technical Bridge Note" as if partner-grade | Retitled as engineering **audience**, not vendor endorsement |
 | **Theorem Inflation** | Exhaustive case-split marketed as device theorem | Definition / decision procedure over **declared** incidence matrices |
 | **Dual SOOT** | Python prototype and engines GF(2) forked | Canonical leaf crate `omega_majorana` and pure Python evaluator `code/majorana_evaluator.py` |
-| **Lean Gap** | Claim path `majorana_parity/` without lake tree | Mechanized proof kernel compiled under `lean4/MajoranaCore.lean` (`po026`) with zero synthetic axioms |
+| **Lean Gap** | Claim path `majorana_parity/` without lake tree | Mechanized proof kernel compiled under `fm/lean/Studies/MajoranaCore.lean` (`po026`) with zero synthetic axioms |
 | **FSP Overclaim** | "Sign-free subclass" read as generic FSP solution | Local positivity under **declared** symmetry only; generic FSP left untouched under PO-023 |
 
 ---
@@ -416,7 +416,7 @@ When electrostatic disorder reaches or exceeds the threshold ($\sigma_V \ge \sig
 
 ## Section 9: Formal Mechanization & Lake Build Certification
 
-The algebraic foundations of this monograph are formalized in Lean 4 under package `po026` in `lean4/MajoranaCore.lean` and `lean4/MajoranaGinCore.lean`.
+The algebraic foundations of this monograph are formalized in Lean 4 under package `po026` in `fm/lean/Studies/MajoranaCore.lean` and `fm/lean/Studies/MajoranaGinCore.lean`.
 
 ### Mechanized Theorems in `MajoranaCore.lean`
 
@@ -435,7 +435,7 @@ The algebraic foundations of this monograph are formalized in Lean 4 under packa
 
 ### Axiom Audit
 
-Recorded note, not a fresh Lake run in this correspondence pass: compilation of `lean4/MajoranaCore.lean` and `lean4/MajoranaGinCore.lean` via Lake (`lake build`, exit code 0) was recorded with zero reported sorries across 40 declarations. The recorded axiom audit (`#print axioms`) says those declarations use `{propext, Quot.sound}`. Reflexivity and `rfl` declarations are among them. MAJ-C3, MAJ-C12, MAJ-C14, and MAJ-C16 name those declarations.
+Recorded note, not a fresh Lake run in this correspondence pass: compilation of `fm/lean/Studies/MajoranaCore.lean` and `fm/lean/Studies/MajoranaGinCore.lean` via Lake (`lake build`, exit code 0) was recorded with zero reported sorries across 40 declarations. The recorded axiom audit (`#print axioms`) says those declarations use `{propext, Quot.sound}`. Reflexivity and `rfl` declarations are among them. MAJ-C3, MAJ-C12, MAJ-C14, and MAJ-C16 name those declarations.
 
 ---
 
@@ -483,7 +483,7 @@ Recorded note, not a fresh Lake run in this correspondence pass: compilation of 
 | :--- | :--- | :--- | :--- |
 | `MAJ-C1` | [DEFINITION] | Microsoft Majorana Problem = packet gap between hardware narratives and declared algebra | Monograph Section 3.1; Lean 4 `transfer_gap_strictly_positive`, `detector_inadequate_when_kernel_nontrivial`; Python `DetectorAdequacyAudit` |
 | `MAJ-C2` | [DERIVED] | $\mathbb{F}_2$ residual trichotomy (`Exact` / `ClosedResidual` / `OpenObstruction`) under $d_1 d_0 = 0$ | Monograph Section 4.1, Theorem 4.1; Lean 4 `coboundary_is_cocycle`, `exact_not_open`, `exact_not_closed_residual`, `closed_residual_not_open`, `trichotomy_pairwise_disjoint`; Python `classify_residual` |
-| `MAJ-C3` | [COMPUTATIONAL] | Lean `gaussian_elimination_cubic_bound` is `Nat.le_refl` of `n * n * n ≤ n * n * n`. It does not exhibit Gaussian elimination. | `lean4/MajoranaCore.lean` |
+| `MAJ-C3` | [COMPUTATIONAL] | Lean `gaussian_elimination_cubic_bound` is `Nat.le_refl` of `n * n * n ≤ n * n * n`. It does not exhibit Gaussian elimination. | `fm/lean/Studies/MajoranaCore.lean` |
 | `MAJ-C4` | [DERIVED] | Boundary refusal (`RepresentationInvalid`) whenever $d_1 d_0 \neq 0$ | Monograph Section 4.3, Proposition 4.3; Lean 4 `coboundary_is_cocycle`, `nilpotency_refusal_sound`; Python `F2CochainComplex.is_nilpotent` |
 | `MAJ-C5` | [SCOPE FENCE] | Multi-plaquette surface toys are diagnostic shadows, not physical threshold proofs | Monograph Section 5.1; Lean 4 `SurfaceCodeShadow`, `surface_code_error_detection_bound`; Python `TetronCarrier` |
 | `MAJ-C6` | [SCOPE FENCE] | 1D Kitaev wire Hamiltonian and topological phase table are imported models | Monograph Section 7.1; Lean 4 `mzm_boundary_decoupling`, `disjoint_majorana_pair_commute`; Python `KitaevSweetSpotChain` |
@@ -491,12 +491,12 @@ Recorded note, not a fresh Lake run in this correspondence pass: compilation of 
 | `MAJ-C8` | [SCOPE FENCE] | $\mathbb{Z}_2$ parity operator algebra does not prove physical quantum capacitance | Monograph Section 7.3; Lean 4 `parity_eigenvalues`, `ParityObservable`; Python `ParityAlgebraModel` |
 | `MAJ-C9` | [SCOPE FENCE] | Local Pfaffian non-negativity under BDI symmetries does not resolve generic FSP | Monograph Section 7.4; Lean 4 `pfaffian_topological_sign`; Python `pfaffian_z2_invariant` |
 | `MAJ-C10` | [Q-HELD] | Experimental transport narratives are quarantined as external observer projections | Monograph Section 3.3; Lean 4 `detector_inadequate_when_kernel_nontrivial`; Python `DetectorAdequacyAudit` |
-| `MAJ-C11` | [DERIVED] | Lean `local_green_not_global_red` restates `is_closed_residual` by `exact h`. It does not by itself prove a surface-schedule theorem. | `lean4/MajoranaCore.lean` |
-| `MAJ-C12` | [DERIVED] | Lean `torus_h1_dimension`, `cylinder_h1_dimension`, and `disk_h1_dimension` are `rfl` on an enum. They do not compute tetron-array homology. | `lean4/MajoranaCore.lean` |
+| `MAJ-C11` | [DERIVED] | Lean `local_green_not_global_red` restates `is_closed_residual` by `exact h`. It does not by itself prove a surface-schedule theorem. | `fm/lean/Studies/MajoranaCore.lean` |
+| `MAJ-C12` | [DERIVED] | Lean `torus_h1_dimension`, `cylinder_h1_dimension`, and `disk_h1_dimension` are `rfl` on an enum. They do not compute tetron-array homology. | `fm/lean/Studies/MajoranaCore.lean` |
 | `MAJ-C13` | [RETRACTION] | Supersession of legacy `tetron_carrier.py` which had $\dim H^1 = 0$ identically | Monograph Section 5.3; Lean 4 `legacy_carrier_obstruction`; Python `audit_legacy_carrier` |
-| `MAJ-C14` | [DERIVED] | Lean `toric_distance_3x4` is `rfl` of `min 3 4`. Lean `torus_3x4_additive_weight` is `rfl` of `3 + 4 = 7`. | `lean4/MajoranaCore.lean` |
+| `MAJ-C14` | [DERIVED] | Lean `toric_distance_3x4` is `rfl` of `min 3 4`. Lean `torus_3x4_additive_weight` is `rfl` of `3 + 4 = 7`. | `fm/lean/Studies/MajoranaCore.lean` |
 | `MAJ-C15` | [COMPLEXITY] | Computing $\Phi_1([r])$ over $\mathbb{F}_2$ across general linear code families is NP-hard syndrome decoding (code-family-dependent for restricted $d_0$); capped searches return upper bounds | Monograph Section 5.5, Theorem 5.5; Lean 4 `candidate_gauge_is_upper_bound`; Python `compute_coset_weight` |
-| `MAJ-C16` | [COMPUTATIONAL] | The cited Lean declaration is the same reflexivity as MAJ-C3. It does not time a \(6 \times 6\) torus. | `lean4/MajoranaCore.lean` |
+| `MAJ-C16` | [COMPUTATIONAL] | The cited Lean declaration is the same reflexivity as MAJ-C3. It does not time a \(6 \times 6\) torus. | `fm/lean/Studies/MajoranaCore.lean` |
 | `MAJ-C17` | [DERIVED] | Exact norm equivalence $\|v\|_p^p = \operatorname{wt}(v)$ on binary cochains; no $\ell^1$-vs-$\ell^2$ separation over $\mathbb{F}_2$ | Monograph Section 6, Theorem 6.1; Lean 4 `f2_weight_l1_l2_coincide`; Python `verify_norm_equivalence` |
 | `MAJ-C18` | [DERIVED] | Analytical continuous-to-discrete transfer upper-bound envelope with positive trade-off minimum $\Delta_{\mathrm{min}} > 0$ under open-system poisoning (`transfer_defect_lower_bound_pos` checks `Nat.mul_pos` on declared positive parameters) | Monograph Section 8.1, Theorem 8.1; Lean 4 `transfer_defect_lower_bound_pos`, `transfer_pareto_defect_pos`, `transfer_gap_strictly_positive`; Python `OpenSystemMajoranaBraidModel` |
 | `MAJ-C19` | [DERIVED] | Analytical non-Markovian transfer envelope model: structured bosonic bath spectra alter Pareto scaling exponent $\beta = 2 / (p+2)$ with $\Delta_{\mathrm{min}} > 0$ | Monograph Section 8.2, Theorem 8.2; Lean 4 `non_markovian_transfer_defect_pos`, `pareto_denominator_pos`, `non_markovian_pareto_defect_pos`, `sub_ohmic_exponent_shift`; Python `NonMarkovianBosonicBathModel` |

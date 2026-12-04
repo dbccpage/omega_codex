@@ -5,7 +5,7 @@ omega: OWE-5004
 full_recovery_honest: no
 
 Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38.
-Lean: `lean4/WitnessedDifference/H3DischargeFifth.lean`, namespace `WitnessedDifference.H3DischargeFifth`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeFifth.lean`, namespace `WitnessedDifference.H3DischargeFifth`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_fifth.rs`.
 Test: `code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs`.
 
@@ -19,7 +19,7 @@ This discharge does not import a sixth-seed module. D19 is not decided here, and
   status: witnessed
   theorem: cleared_minimum
   also: reach_cleared, not_in_one, cost_gap, cost_given, cost_cleared
-  note: the registered witness is `WitnessedDifference.H3DischargeFifth.cleared_minimum`. `lean4/WitnessedDifference/H3SeedFifth.lean` is not a DAG node and not a Lake root.
+  note: the registered witness is `WitnessedDifference.H3DischargeFifth.cleared_minimum`. `fm/lean/WitnessedDifference/H3SeedFifth.lean` is not a DAG node and not a Lake root.
 - text: the rest of Fifth has no live home
   status: still-open
   note: D1–D18 are not all carried. Rows still open are listed below. D19 is left undecided.
@@ -48,7 +48,7 @@ This discharge does not import a sixth-seed module. D19 is not decided here, and
   still-open: that `(a, b)` stays absent after every sequence once the names are one term.
 - D8: partial
   witnessed: cleared_minimum, size_can_fall
-  witnessed on this carrier: `cleared_minimum`. `lean4/WitnessedDifference/H3SeedFifth.lean` is not a DAG node.
+  witnessed on this carrier: `cleared_minimum`. `fm/lean/WitnessedDifference/H3SeedFifth.lean` is not a DAG node.
   still-open: the formula for every state; rise by at most one for every change; every writing; which changes raise the cost by one; every change moves the cost by an odd amount; the FREE closed form.
 - D9: still-open
   note: no theorem that every legal state on this carrier is a result, and no comparison with the fourth seed's results.
@@ -98,7 +98,7 @@ No declared axiom. `cleared_minimum` and `not_in_one` depend on `propext` and `Q
 
 ## Checks
 
-`lean` on `lean4/WitnessedDifference/H3DischargeFifth.lean` exited 0.
+`lean` on `fm/lean/WitnessedDifference/H3DischargeFifth.lean` exited 0.
 `rustc --edition 2021 --test` on `code/rust/checks/checks_g10/src/h3_discharge_fifth.rs` exited 0, and the resulting test binary exited 0 (walk length 2; enumeration matches the series on rounds `0` through `8`).
 `lib.rs` was not edited. `cargo` was not run.
 

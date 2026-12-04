@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/U1PhaseSynthesis.lean",
+  "artifact": "fm/lean/Tfqm/U1PhaseSynthesis.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/U1PhaseSynthesis.lean",
+      "path": "fm/lean/Tfqm/U1PhaseSynthesis.lean",
       "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "u1_phase_structure_master_synthesis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/U1PhaseSynthesis.lean at sha256 5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/U1PhaseSynthesis.lean at sha256 5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/U1PhaseSynthesis.lean",
+        "path": "fm/lean/Tfqm/U1PhaseSynthesis.lean",
         "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
       }
     ]
@@ -310,10 +310,53 @@
       "original_paths": [
         "lean4/Tfqm/U1PhaseSynthesis.lean"
       ]
+    },
+    {
+      "bytes": 1489,
+      "original_paths": [
+        "fm/lean/Tfqm/U1PhaseSynthesis.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/U1PhaseSynthesis.lean\",\n    \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:U1PhaseSynthesis\",\n  \"symbols\": [\n    \"sign_carrier_exponent_two\",\n    \"split_complex_vs_elliptic_anisotropy\",\n    \"affine_cayley_puncture_and_projective_closure\",\n    \"pythagorean_circle_divisibility_and_hom_obstruction\",\n    \"torsion_tower_vs_pythagorean_circle_duality\",\n    \"algebraic_half_angle_and_precompact_cauchy_bridge\",\n    \"chebyshev_taylor_and_hermitian_qi_bridge\",\n    \"iterated_quadratic_tower_and_cayley_stone_bridge\",\n    \"u1_phase_structure_master_synthesis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/U1PhaseSynthesis.lean at sha256 5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/U1PhaseSynthesis.lean\",\n      \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/U1PhaseSynthesis.lean",
+          "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:U1PhaseSynthesis",
+        "symbols": [
+          "sign_carrier_exponent_two",
+          "split_complex_vs_elliptic_anisotropy",
+          "affine_cayley_puncture_and_projective_closure",
+          "pythagorean_circle_divisibility_and_hom_obstruction",
+          "torsion_tower_vs_pythagorean_circle_duality",
+          "algebraic_half_angle_and_precompact_cauchy_bridge",
+          "chebyshev_taylor_and_hermitian_qi_bridge",
+          "iterated_quadratic_tower_and_cayley_stone_bridge",
+          "u1_phase_structure_master_synthesis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/U1PhaseSynthesis.lean at sha256 5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/U1PhaseSynthesis.lean",
+            "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+          }
+        ]
+      },
+      "sha256": "d2779eb55d6602c78fe8370d54534db0fe55e675264cc3fbfff2412630e5bf16"
     }
   ],
-  "current_contract": "345ec2d460ac41920a102f706ea1f7fb0b6775577c216003f99ca342a8d794b0",
-  "current_scoring": "d09c366da14873bce573ffad4414fea2421369a493f1fafbd4483403647eb7cf",
+  "current_contract": "d2779eb55d6602c78fe8370d54534db0fe55e675264cc3fbfff2412630e5bf16",
+  "current_scoring": "55b5a08dac5dc2ef97480ada47cbe56fb502cdef7e64e2597555c590bce82363",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/U1PhaseSynthesis.lean.contract.yaml": "bbb65355016f5c711d477fc5abdea7aa69a78fdf33cf66852403571a1b593731",
@@ -671,6 +714,57 @@
       "original_paths": [
         "lean4/Tfqm/U1PhaseSynthesis.lean"
       ]
+    },
+    {
+      "bytes": 1151,
+      "original_paths": [
+        "fm/lean/Tfqm/U1PhaseSynthesis.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/U1PhaseSynthesis.lean\",\n    \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 262,\n    \"size_bytes\": 15872,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/U1PhaseSynthesis.lean\",\n      \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/U1PhaseSynthesis.lean",
+          "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 262,
+          "size_bytes": 15872,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/U1PhaseSynthesis.lean",
+            "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+          }
+        ]
+      },
+      "sha256": "55b5a08dac5dc2ef97480ada47cbe56fb502cdef7e64e2597555c590bce82363"
     }
   ]
 }

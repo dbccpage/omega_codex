@@ -49,7 +49,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/Reasoning/ObservationIdentity.lean", "ObservationIdentityMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/ObservationIdentity.lean", "ObservationIdentityMutant.lean") }
 }
 
 #[test]

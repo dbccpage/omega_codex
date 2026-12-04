@@ -1,8 +1,8 @@
 //! Statement mutations across the three Stage 4 Lean modules (`DER-14400`, `DER-14401`,
 //! `DER-14402`) that must fail to compile:
-//! - `lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean`
-//! - `lean4/WitnessedDifference/RelatedFamily2Groupoid.lean`
-//! - `lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean`
+//! - `fm/lean/Math/WitnessedDifference/CoherentPresentation2Groupoid.lean`
+//! - `fm/lean/Math/WitnessedDifference/RelatedFamily2Groupoid.lean`
+//! - `fm/lean/Math/WitnessedDifference/MonoidalAssociatorObstruction.lean`
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false or ill-typed. All three unmutated modules are compiled
@@ -14,17 +14,17 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const COHERENT_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+    "fm/lean/Math/WitnessedDifference/CoherentPresentation2Groupoid.lean",
     "CoherentPresentation2GroupoidMutant.lean",
 );
 
 const RELATED_FAMILY_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+    "fm/lean/Math/WitnessedDifference/RelatedFamily2Groupoid.lean",
     "RelatedFamily2GroupoidMutant.lean",
 );
 
 const MONOIDAL_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean",
+    "fm/lean/Math/WitnessedDifference/MonoidalAssociatorObstruction.lean",
     "MonoidalAssociatorObstructionMutant.lean",
 );
 

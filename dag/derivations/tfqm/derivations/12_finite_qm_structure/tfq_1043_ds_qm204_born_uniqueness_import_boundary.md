@@ -31,7 +31,7 @@ QM_204 ledger: stub "Band slot reserved" (QM_204-C0); content carried by QM-210-
 
 ### Lean 4 Theorems
 - `lean4/GleasonTheorem.lean::d2_binary_non_bornian_obstruction`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall`
 - `lean4/BornUniquenessIntegerSlice.lean::BornUniquenessIntegerSlice.pairNorm`
 - `lean4/BornUniquenessIntegerSlice.lean::BornUniquenessIntegerSlice.denom34`
 - `lean4/BornUniquenessIntegerSlice.lean::BornUniquenessIntegerSlice.squares34`

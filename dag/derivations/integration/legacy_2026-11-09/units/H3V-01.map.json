@@ -100,7 +100,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Pair-level refinement of the aggregate potential bound in DER-70; adds a destroyed-given term"
@@ -317,7 +317,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Exact pair-level minimum with given; arb survives merge as ara"
@@ -436,7 +436,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Step"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:Step"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Pair-level counterpart of AdmissionCount.Step (aggregate, from empty); minimal model of the ladder"
@@ -454,7 +454,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Exact +-1 is stronger than the aggregate <=+1 bound; needs identify sum reading"
@@ -472,7 +472,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Pair-level exact minimum (task=reach g from empty, class=Step7 runs, cost=#changes); DER-70 only aggregates"
@@ -586,7 +586,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Totals"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:Totals"
    },
    "verdict": "REFERENCE",
    "reason": "AdmissionCount already tracks r and s aggregates; pair-level two-relation port only after single-relation slice"
@@ -606,7 +606,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Additivity of cost across independent relations; small extension of the single-relation module"
@@ -769,7 +769,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/TwoRelationChangeCost.lean"
+    "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean"
    ],
    "dag_attach": [
     "DER-70"

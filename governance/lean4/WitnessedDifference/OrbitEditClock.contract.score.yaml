@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/OrbitEditClock.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/OrbitEditClock.lean",
+      "path": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
       "sha256": "bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OrbitEditClock.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/OrbitEditClock.lean",
+        "path": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
         "sha256": "bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/OrbitEditClock.lean (60 lines, 2582 bytes): 7 theorems/lemmas, 1 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/OrbitEditClock.lean (60 lines, 2582 bytes): 7 theorems/lemmas, 1 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -80,10 +80,53 @@
         ]
       },
       "sha256": "17dce2f101268d8e26e21310363d4ef11a1f70f4c91f08a7fe6ff759f6870d68"
+    },
+    {
+      "bytes": 1232,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/OrbitEditClock.lean\",\n    \"sha256\": \"bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/OrbitEditClock.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/OrbitEditClock.lean\",\n      \"sha256\": \"bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/OrbitEditClock.lean (60 lines, 2582 bytes): 7 theorems/lemmas, 1 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Profile\",\n    \"Edit\",\n    \"Path\",\n    \"single_edit_bound\",\n    \"elapsed_bound\",\n    \"prepend\",\n    \"appendPath\",\n    \"increment\",\n    \"shortest\",\n    \"two_cycle_calibration\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
+          "sha256": "bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OrbitEditClock.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
+            "sha256": "bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/OrbitEditClock.lean (60 lines, 2582 bytes): 7 theorems/lemmas, 1 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Profile",
+          "Edit",
+          "Path",
+          "single_edit_bound",
+          "elapsed_bound",
+          "prepend",
+          "appendPath",
+          "increment",
+          "shortest",
+          "two_cycle_calibration"
+        ]
+      },
+      "sha256": "812d7018d71d4585c095878e34714623da807fee1190479784c74db365a2a914"
     }
   ],
-  "current_contract": "17dce2f101268d8e26e21310363d4ef11a1f70f4c91f08a7fe6ff759f6870d68",
-  "current_scoring": "115d3c85b4f2ba032023825de38c31a79ba8133d6dc8f32b41f6b974ac4d961b",
+  "current_contract": "812d7018d71d4585c095878e34714623da807fee1190479784c74db365a2a914",
+  "current_scoring": "2dc9814f58651ec8719923b094813e6d1c22c1c8165cad2fd97f45941f8b0c55",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -137,6 +180,56 @@
         "score_token": null
       },
       "sha256": "115d3c85b4f2ba032023825de38c31a79ba8133d6dc8f32b41f6b974ac4d961b"
+    },
+    {
+      "bytes": 1040,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/OrbitEditClock.lean\",\n    \"sha256\": \"bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/OrbitEditClock.lean\",\n      \"sha256\": \"bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 1,\n    \"line_count\": 60,\n    \"size_bytes\": 2582,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
+          "sha256": "bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
+            "sha256": "bf6673c36842e68e56e5a56508b00d060c7f0acfee1825b1d7a7068b2bf45fee"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 1,
+          "line_count": 60,
+          "size_bytes": 2582,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2dc9814f58651ec8719923b094813e6d1c22c1c8165cad2fd97f45941f8b0c55"
     }
   ]
 }

@@ -24,7 +24,7 @@
       "Companion binds exact source path and live SHA-256 digest.",
       "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Test civilization, slice 1: independence of witnesses (DER-10603). Rust twin of `lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean`. A civ has `size` actors `0..size`; the carrier is closed. Each actor may have observed the claim, may have heard it from other actors of the civ, and may wear an",
+    "purpose": "Test civilization, slice 1: independence of witnesses (DER-10603). Rust twin of `fm/lean/CognitiveWarfare/TestCiv/WitnessIndependence.lean`. A civ has `size` actors `0..size`; the carrier is closed. Each actor may have observed the claim, may have heard it from other actors of the civ, and may wear an",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "CivError",
@@ -80,9 +80,52 @@
         ]
       },
       "sha256": "a2c75176688549b1dd5b56f805d832235a9815d64a0682d2985e384658f9a1c8"
+    },
+    {
+      "bytes": 1490,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/witness_independence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/witness_independence.rs\",\n    \"sha256\": \"a2c621f6cfdfce3d0d20d4b3602772ebb5d400f0470542c03c851b6864bda012\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/witness_independence.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:witness_independence\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/witness_independence.rs\",\n      \"sha256\": \"437c74366fe9fbab49f2998c4bfb6cd8cae2a8e6dff593ddc6186fc15827f2a0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Test civilization, slice 1: independence of witnesses (DER-10603). Rust twin of `fm/lean/CognitiveWarfare/TestCiv/WitnessIndependence.lean`. A civ has `size` actors `0..size`; the carrier is closed. Each actor may have observed the claim, may have heard it from other actors of the civ, and may wear an\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CivError\",\n    \"Civ\",\n    \"provenance_separated\",\n    \"star\",\n    \"fan\",\n    \"ring\",\n    \"three_observers\",\n    \"origins_by_closure\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/witness_independence.rs",
+          "sha256": "a2c621f6cfdfce3d0d20d4b3602772ebb5d400f0470542c03c851b6864bda012"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/witness_independence.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:witness_independence",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/witness_independence.rs",
+            "sha256": "437c74366fe9fbab49f2998c4bfb6cd8cae2a8e6dff593ddc6186fc15827f2a0"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Test civilization, slice 1: independence of witnesses (DER-10603). Rust twin of `fm/lean/CognitiveWarfare/TestCiv/WitnessIndependence.lean`. A civ has `size` actors `0..size`; the carrier is closed. Each actor may have observed the claim, may have heard it from other actors of the civ, and may wear an",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CivError",
+          "Civ",
+          "provenance_separated",
+          "star",
+          "fan",
+          "ring",
+          "three_observers",
+          "origins_by_closure"
+        ]
+      },
+      "sha256": "46e762490e25cd0a3c724c410f2418666bbf6fde6f975304874bf264c4acfb12"
     }
   ],
-  "current_contract": "a2c75176688549b1dd5b56f805d832235a9815d64a0682d2985e384658f9a1c8",
+  "current_contract": "46e762490e25cd0a3c724c410f2418666bbf6fde6f975304874bf264c4acfb12",
   "current_scoring": "34a2fa4c818d29e5c47e5047da677f8118b6878dc2764bdcf9c6bcd9d5e5aea6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/SnfRetirement/ExternalBqnf.lean",
+  "artifact": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/SnfRetirement/ExternalBqnf.lean",
+      "path": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
       "sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca",
       "language": "Lean 4"
     },
@@ -52,7 +52,7 @@
       "balanced_defect_is_exact"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/SnfRetirement/ExternalBqnf.lean at sha256 bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca.",
+      "Source identity and static declaration census bound to fm/lean/Math/SnfRetirement/ExternalBqnf.lean at sha256 bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -61,13 +61,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "path": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
         "sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca"
       }
     ]
   },
-  "current_contract": "57f70c118da57d50e868a6c9b366c88502a0e696e1613a55bfdf6977e32ead6f",
-  "current_scoring": "66ff152a303877d7cff4621397431dbf09c65f0bf3c954683c127cffde6014f5",
+  "current_contract": "0448a6f91424023580ce8362648970078b56f0ed66996e683039b6e4ac45b392",
+  "current_scoring": "8522a040d5b82953deab41a529fffecea45faa998ce0bfbfdb2a0bad18907700",
   "contract_history": [
     {
       "sha256": "57f70c118da57d50e868a6c9b366c88502a0e696e1613a55bfdf6977e32ead6f",
@@ -140,6 +140,78 @@
       "original_paths": [
         "lean4/SnfRetirement/ExternalBqnf.lean"
       ]
+    },
+    {
+      "bytes": 2178,
+      "original_paths": [
+        "fm/lean/Math/SnfRetirement/ExternalBqnf.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/SnfRetirement/ExternalBqnf.lean\",\n    \"sha256\": \"bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:SnfRetirement:ExternalBqnf\",\n  \"symbols\": [\n    \"Triangle\",\n    \"d1t\",\n    \"d1t_d0_cancellation\",\n    \"repair_composition\",\n    \"repair_identity\",\n    \"repair_preserves_d1t\",\n    \"circulation_invariant_under_repairs\",\n    \"MeanRatio\",\n    \"MeanRatio.eqv\",\n    \"mean_hist_a_updated\",\n    \"mean_hist_b_updated\",\n    \"histories_share_mean_three\",\n    \"updated_means_distinct\",\n    \"report_insufficiency_scalar_mean\",\n    \"SumCountState\",\n    \"listSum\",\n    \"report\",\n    \"listSum_append\",\n    \"apply_insert\",\n    \"SumCountDelete\",\n    \"apply_delete\",\n    \"apply_update\",\n    \"extended_representation_separates_fibers\",\n    \"extended_insert_sound\",\n    \"extended_update_sound\",\n    \"extended_delete_sound\",\n    \"empty_sum_count_delete_is_refused\",\n    \"BQNFReturnRoute\",\n    \"route_transition\",\n    \"zero_defect_preserves\",\n    \"exact_zero_circulation_is_not_the_zero_potential\",\n    \"obstruction_routes_to_extension\",\n    \"unextended_obstruction_retains_remainder\",\n    \"balanced_defect\",\n    \"balanced_defect_has_zero_circulation\",\n    \"zero_potential_does_not_cancel_balanced_defect\",\n    \"balanced_potential\",\n    \"balanced_defect_is_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/SnfRetirement/ExternalBqnf.lean at sha256 bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/SnfRetirement/ExternalBqnf.lean\",\n      \"sha256\": \"bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
+          "sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:SnfRetirement:ExternalBqnf",
+        "symbols": [
+          "Triangle",
+          "d1t",
+          "d1t_d0_cancellation",
+          "repair_composition",
+          "repair_identity",
+          "repair_preserves_d1t",
+          "circulation_invariant_under_repairs",
+          "MeanRatio",
+          "MeanRatio.eqv",
+          "mean_hist_a_updated",
+          "mean_hist_b_updated",
+          "histories_share_mean_three",
+          "updated_means_distinct",
+          "report_insufficiency_scalar_mean",
+          "SumCountState",
+          "listSum",
+          "report",
+          "listSum_append",
+          "apply_insert",
+          "SumCountDelete",
+          "apply_delete",
+          "apply_update",
+          "extended_representation_separates_fibers",
+          "extended_insert_sound",
+          "extended_update_sound",
+          "extended_delete_sound",
+          "empty_sum_count_delete_is_refused",
+          "BQNFReturnRoute",
+          "route_transition",
+          "zero_defect_preserves",
+          "exact_zero_circulation_is_not_the_zero_potential",
+          "obstruction_routes_to_extension",
+          "unextended_obstruction_retains_remainder",
+          "balanced_defect",
+          "balanced_defect_has_zero_circulation",
+          "zero_potential_does_not_cancel_balanced_defect",
+          "balanced_potential",
+          "balanced_defect_is_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/SnfRetirement/ExternalBqnf.lean at sha256 bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
+            "sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca"
+          }
+        ]
+      },
+      "sha256": "0448a6f91424023580ce8362648970078b56f0ed66996e683039b6e4ac45b392"
     }
   ],
   "scoring_history": [
@@ -193,6 +265,57 @@
       "original_paths": [
         "lean4/SnfRetirement/ExternalBqnf.lean"
       ]
+    },
+    {
+      "bytes": 1172,
+      "original_paths": [
+        "fm/lean/Math/SnfRetirement/ExternalBqnf.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/SnfRetirement/ExternalBqnf.lean\",\n    \"sha256\": \"bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 234,\n    \"size_bytes\": 7928,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 38\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/SnfRetirement/ExternalBqnf.lean\",\n      \"sha256\": \"bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
+          "sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 234,
+          "size_bytes": 7928,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 38
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
+            "sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca"
+          }
+        ]
+      },
+      "sha256": "8522a040d5b82953deab41a529fffecea45faa998ce0bfbfdb2a0bad18907700"
     }
   ]
 }

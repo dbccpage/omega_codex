@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
+  "artifact": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
+      "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
       "sha256": "33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779",
       "language": "Lean 4"
     },
@@ -28,7 +28,7 @@
       "injections"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/ForkSoundness/ForkDisjunction.lean at sha256 33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779.",
+      "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean at sha256 33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -37,13 +37,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
+        "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
         "sha256": "33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779"
       }
     ]
   },
-  "current_contract": "bb772965f24c8fe198891fd7aeea9db2a10d32c00599498fe885426f27621989",
-  "current_scoring": "a360d46c91f72d7616ff94e174adfa6ff6d249cccc32225d596876ac7c703e0d",
+  "current_contract": "6713b395a26e9315afd52345dd35f872cf99f77d3911843a14a9c94acfa1cdbd",
+  "current_scoring": "3a4d72288518a204b127ea6d997fc99c6b189b442a45abc1025efec232071bdc",
   "contract_history": [
     {
       "sha256": "4741487c779c2042c9db6b5c4b6570220dac08bc41ecdc4452737dcc5a745571",
@@ -140,6 +140,54 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkSoundness/ForkDisjunction.lean"
       ]
+    },
+    {
+      "bytes": 1417,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean\",\n    \"sha256\": \"33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:ForkSoundness:ForkDisjunction\",\n  \"symbols\": [\n    \"liftType\",\n    \"lift_small\",\n    \"over_universe\",\n    \"disjunction\",\n    \"or_apply\",\n    \"arrow_small\",\n    \"disjunction_typed\",\n    \"injDomain\",\n    \"branchTy\",\n    \"capture_branch\",\n    \"injectionType\",\n    \"branch_small\",\n    \"branch_forced\",\n    \"injections\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean at sha256 33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean\",\n      \"sha256\": \"33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
+          "sha256": "33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:ForkSoundness:ForkDisjunction",
+        "symbols": [
+          "liftType",
+          "lift_small",
+          "over_universe",
+          "disjunction",
+          "or_apply",
+          "arrow_small",
+          "disjunction_typed",
+          "injDomain",
+          "branchTy",
+          "capture_branch",
+          "injectionType",
+          "branch_small",
+          "branch_forced",
+          "injections"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean at sha256 33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
+            "sha256": "33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779"
+          }
+        ]
+      },
+      "sha256": "6713b395a26e9315afd52345dd35f872cf99f77d3911843a14a9c94acfa1cdbd"
     }
   ],
   "scoring_history": [
@@ -244,6 +292,57 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkSoundness/ForkDisjunction.lean"
       ]
+    },
+    {
+      "bytes": 1205,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean\",\n    \"sha256\": \"33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 106,\n    \"size_bytes\": 4821,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean\",\n      \"sha256\": \"33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
+          "sha256": "33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 106,
+          "size_bytes": 4821,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkDisjunction.lean",
+            "sha256": "33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779"
+          }
+        ]
+      },
+      "sha256": "3a4d72288518a204b127ea6d997fc99c6b189b442a45abc1025efec232071bdc"
     }
   ]
 }

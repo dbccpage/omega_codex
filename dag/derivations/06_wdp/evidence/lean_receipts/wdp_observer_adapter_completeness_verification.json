@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+  "source": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean",
   "source_sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e",
   "direct_imports": {},
   "import_closure": {},

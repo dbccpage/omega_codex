@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `ed1b571e-40b7-547f-b649-414039caa180`  
 > **Parent Derivation(s)**: TFQ-0667  
-> **Lean 4 Correspondence**: `WitnessedDifference.RelationalRetention` (`lean4/WitnessedDifference/RelationalRetention.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.RelationalRetention` (`fm/lean/Math/WitnessedDifference/RelationalRetention.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/relational_retention.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RelationalRetention`
-- **Source File**: `lean4/WitnessedDifference/RelationalRetention.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/RelationalRetention.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.RelationalRetention.identity_bisimulation`

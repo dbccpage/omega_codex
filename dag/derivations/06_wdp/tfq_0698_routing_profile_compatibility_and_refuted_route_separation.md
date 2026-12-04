@@ -39,7 +39,7 @@ Separation between unprofiled routes and refuted routes under declared routing p
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.Routing`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.Routing` (`lean4/WitnessedDifference/Routing.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/prime_triad_router.py`.
+Establish and check the invariant declarations in `WitnessedDifference.Routing` (`fm/lean/WitnessedDifference/Routing.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/prime_triad_router.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.Routing` (`2` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/prime_triad_router.py` within the declared finite discrete model.
@@ -53,7 +53,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Routing` 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Routing`
-- **Source File**: `lean4/WitnessedDifference/Routing.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Routing.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_routing_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

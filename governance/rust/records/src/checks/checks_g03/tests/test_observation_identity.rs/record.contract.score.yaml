@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Milestone 10.2 (DER-13001): the same observation is counted once. The fixtures are those of `lean4/Reasoning/ObservationIdentity.lean`. The exhaustive test runs every list of up to three reports drawn from 48 shapes (112,945 lists) and chec",
+    "purpose": "Milestone 10.2 (DER-13001): the same observation is counted once. The fixtures are those of `fm/lean/ObservationIdentity.lean`. The exhaustive test runs every list of up to three reports drawn from 48 shapes (112,945 lists) and chec",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -65,9 +65,45 @@
         ]
       },
       "sha256": "70cd61fbfb18e4615d73756afab41a1031fbb3381f98172bb36495f74017c199"
+    },
+    {
+      "bytes": 1311,
+      "original_paths": [
+        "code/rust/src/checks/checks_g03/tests/test_observation_identity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/tests/test_observation_identity.rs\",\n    \"sha256\": \"6a6141248b8e805cff3f97bd11f6d538f8867d49db071334595304a7f0fa4c47\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_observation_identity.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Milestone 10.2 (DER-13001): the same observation is counted once. The fixtures are those of `fm/lean/ObservationIdentity.lean`. The exhaustive test runs every list of up to three reports drawn from 48 shapes (112,945 lists) and chec\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rep\",\n    \"from_origin\",\n    \"lean_fixtures\",\n    \"shapes\",\n    \"oracle\",\n    \"every_short_list_agrees_with_the_oracle_and_the_laws\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g03/tests/test_observation_identity.rs",
+          "sha256": "6a6141248b8e805cff3f97bd11f6d538f8867d49db071334595304a7f0fa4c47"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_observation_identity.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Milestone 10.2 (DER-13001): the same observation is counted once. The fixtures are those of `fm/lean/ObservationIdentity.lean`. The exhaustive test runs every list of up to three reports drawn from 48 shapes (112,945 lists) and chec",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rep",
+          "from_origin",
+          "lean_fixtures",
+          "shapes",
+          "oracle",
+          "every_short_list_agrees_with_the_oracle_and_the_laws"
+        ]
+      },
+      "sha256": "bddbb7edc33156b0afbd0b38018deaf616f3089c2e25d2b16dad7a7c7c890958"
     }
   ],
-  "current_contract": "70cd61fbfb18e4615d73756afab41a1031fbb3381f98172bb36495f74017c199",
+  "current_contract": "bddbb7edc33156b0afbd0b38018deaf616f3089c2e25d2b16dad7a7c7c890958",
   "current_scoring": "34e00fbbede7d81555c9da107ca7fdb5fd657b27f8e2f6dff1cfc61cdf4316c9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

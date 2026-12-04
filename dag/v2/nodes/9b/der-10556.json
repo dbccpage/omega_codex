@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/GuardedQuery.lean",
+      "file": "fm/lean/CognitiveWarfare/GuardedQuery.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.GuardedQuery",
       "receipt_path": "dag/derivations/cw_migration/evidence/guarded_query_verification.json",

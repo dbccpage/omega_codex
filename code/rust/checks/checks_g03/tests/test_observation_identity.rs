@@ -1,6 +1,6 @@
 //! Milestone 10.2 (DER-13001): the same observation is counted once.
 //!
-//! The fixtures are those of `lean4/Reasoning/ObservationIdentity.lean`. The
+//! The fixtures are those of `fm/lean/ObservationIdentity.lean`. The
 //! exhaustive test runs every list of up to three reports drawn from 48 shapes
 //! (112,945 lists) and checks the count against an oracle written here, and the
 //! Lean laws: tags, duplicates and relays of bound reports change nothing, and

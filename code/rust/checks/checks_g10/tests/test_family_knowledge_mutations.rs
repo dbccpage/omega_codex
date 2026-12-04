@@ -12,7 +12,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/FamilyKnowledge.lean"],
+    sources: &["fm/lean/FamilyKnowledge.lean"],
     mutant_file: "FamilyKnowledgeMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

@@ -1,11 +1,11 @@
 //! DER-29 (SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE).
 //!
-//! Lean module mirrored exhaustively: `lean4/TorsorAndOperations.lean`, Section 7
+//! Lean module mirrored exhaustively: `fm/lean/TorsorAndOperations.lean`, Section 7
 //! (`diagSwap_involutive_and_free`, `transposePair_fixed_iff_diagonal`,
 //! `pairToFin3_surjective`, `pairToFin3_kernel_iff`,
 //! `pairToFin3_intertwines_swap3_and_offer12`, `pairToFin3Dual_intertwines_swap3`), with
 //! `swap3`, `offer12` of the same file and `counterpart`, `difference` of
-//! `lean4/PrimitiveDifference.lean`.
+//! `fm/lean/PrimitiveDifference.lean`.
 //!
 //! Legacy source: new, no legacy source (written from the Lean statements).
 //!

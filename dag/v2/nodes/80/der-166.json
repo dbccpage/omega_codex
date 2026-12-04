@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+      "file": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SignedGraphBalance",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json",

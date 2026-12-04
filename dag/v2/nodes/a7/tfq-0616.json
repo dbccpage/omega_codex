@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CARResponseWitness.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CARResponseWitness",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_car_response_witness_verification.json",

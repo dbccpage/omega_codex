@@ -81,7 +81,7 @@ arrow differently.
 
 ## Verification scope
 
-The primary receipt binds `lean4/PrimitiveDifference.lean` and gives the
+The primary receipt binds `fm/lean/PrimitiveDifference.lean` and gives the
 axiom dependencies of 26 declarations under Lean 4.33.0. Its allowed axiom
 list is `propext`. The generic characterization ranges over an arbitrary
 supplied type. The two-position classifiers and controls use Bool. The

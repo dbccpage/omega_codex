@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/SurfaceCodeToricTopology.lean",
+  "artifact": "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/SurfaceCodeToricTopology.lean",
+      "path": "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean",
       "sha256": "adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec",
       "language": "Lean 4"
     },
@@ -36,7 +36,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/SurfaceCodeToricTopology.lean at sha256 adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean at sha256 adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -45,7 +45,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/SurfaceCodeToricTopology.lean",
+        "path": "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean",
         "sha256": "adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec"
       }
     ]
@@ -244,10 +244,66 @@
       "original_paths": [
         "lean4/Tfqm/SurfaceCodeToricTopology.lean"
       ]
+    },
+    {
+      "bytes": 1579,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean\",\n    \"sha256\": \"adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SurfaceCodeToricTopology\",\n  \"symbols\": [\n    \"list_sum\",\n    \"dot_list\",\n    \"star_00\",\n    \"star_10\",\n    \"star_01\",\n    \"star_11\",\n    \"plaq_00\",\n    \"plaq_10\",\n    \"plaq_01\",\n    \"plaq_11\",\n    \"star_weights\",\n    \"plaq_weights\",\n    \"star_plaq_commute_phase\",\n    \"all_star_plaq_commute\",\n    \"star_plaq_geometric_overlaps\",\n    \"torus_euler_characteristic\",\n    \"torus_genus\",\n    \"homology_dimension_k2\",\n    \"m_string_puncturing\",\n    \"anyon_loop_string_intersection\",\n    \"anyon_braiding_phase_pi\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean at sha256 adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean\",\n      \"sha256\": \"adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean",
+          "sha256": "adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SurfaceCodeToricTopology",
+        "symbols": [
+          "list_sum",
+          "dot_list",
+          "star_00",
+          "star_10",
+          "star_01",
+          "star_11",
+          "plaq_00",
+          "plaq_10",
+          "plaq_01",
+          "plaq_11",
+          "star_weights",
+          "plaq_weights",
+          "star_plaq_commute_phase",
+          "all_star_plaq_commute",
+          "star_plaq_geometric_overlaps",
+          "torus_euler_characteristic",
+          "torus_genus",
+          "homology_dimension_k2",
+          "m_string_puncturing",
+          "anyon_loop_string_intersection",
+          "anyon_braiding_phase_pi",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean at sha256 adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean",
+            "sha256": "adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec"
+          }
+        ]
+      },
+      "sha256": "11df15bd5a468bc5afda680e4beeb520dca0bc4d4075d41909d360bb264ee071"
     }
   ],
-  "current_contract": "b2b30a0ac3c6408089de56d1bf3aaf7b6baf64b25c3165b87eb85114061cc2bf",
-  "current_scoring": "ea36564ce448eb96241b4a65414a09b65039397d2a28c597fa941ed7ad5fe5a0",
+  "current_contract": "11df15bd5a468bc5afda680e4beeb520dca0bc4d4075d41909d360bb264ee071",
+  "current_scoring": "02c45ea1a31bfe89a3cbc2856d74569b9aba5aabf8c697acd43bcb0969043069",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -463,6 +519,57 @@
       "original_paths": [
         "lean4/Tfqm/SurfaceCodeToricTopology.lean"
       ]
+    },
+    {
+      "bytes": 1176,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean\",\n    \"sha256\": \"adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 85,\n    \"size_bytes\": 3310,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean\",\n      \"sha256\": \"adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean",
+          "sha256": "adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 85,
+          "size_bytes": 3310,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SurfaceCodeToricTopology.lean",
+            "sha256": "adc52228e292fc35de42d6f1ffda4123fac838d50b0b173e4b30bf1caad19bec"
+          }
+        ]
+      },
+      "sha256": "02c45ea1a31bfe89a3cbc2856d74569b9aba5aabf8c697acd43bcb0969043069"
     }
   ]
 }

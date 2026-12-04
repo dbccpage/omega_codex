@@ -31,7 +31,7 @@ Declarations read in this change from the cited Lean file, which is a root in le
 
 ## Connections to this repository
 
-- Route `FRO-R-CQFT-NO-SIGNALLING-PRODUCT-LEAN` (`RECORD_PARENT`) from `DS-QM074-NO-SIGNALING-MARGINAL`: Reading-order link to the no-signalling node whose Lean files are lean4/NoSignalling.lean and lean4/Entanglement.lean. No derivation from that node is asserted.
+- Route `FRO-R-CQFT-NO-SIGNALLING-PRODUCT-LEAN` (`RECORD_PARENT`) from `DS-QM074-NO-SIGNALING-MARGINAL`: Reading-order link to the no-signalling node whose Lean files are fm/lean/Math/QuantumInfo/NoSignalling.lean and lean4/Entanglement.lean. No derivation from that node is asserted.
 
 See also: `DS-QM074-NO-SIGNALING-MARGINAL`, `CQFT-FINITE-STRICT-POSET-SPACELIKE`.
 

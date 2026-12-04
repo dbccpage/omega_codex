@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FaithfulRepresentation.lean",
+      "file": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FaithfulRepresentation",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_faithful_representation_verification.json",

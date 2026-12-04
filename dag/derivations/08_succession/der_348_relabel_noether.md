@@ -7,7 +7,7 @@ spine_rung: 3
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.RelabelNoether"
-lean_file: "lean4/WitnessedDifference/RelabelNoether.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/RelabelNoether.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_relabel_noether_verification.json"
 parents:
   - "OWE-01"

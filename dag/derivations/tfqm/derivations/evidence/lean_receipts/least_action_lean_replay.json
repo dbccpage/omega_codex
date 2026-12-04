@@ -2,7 +2,7 @@
   "schema_version": "omega.pfp.lean-replay.v1",
   "authority_effect": "None",
   "checked_at": "2026-11-13T03:34:08+00:00",
-  "source": "code/rust/src/least_action_replay (direct lean compilation of lean4/ClassicalActionWave.lean and then each module of the table)",
+  "source": "code/rust/src/least_action_replay (direct lean compilation of fm/lean/Math/Analysis/ClassicalActionWave.lean and then each module of the table)",
   "lean_replay": {
     "toolchain": "leanprover/lean4:v4.35.0",
     "executable": {
@@ -166,7 +166,7 @@
       {
         "module": "VarietyGraph",
         "dag_node": "VAR-GRAPH-LEIBNIZ-IFF-TRIVIAL-AUT-LEAN",
-        "source": "lean4/VarietyGraph.lean",
+        "source": "fm/lean/Math/Combinatorics/VarietyGraph.lean",
         "sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
         "sha256_after_build": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
         "source_unchanged_during_build": true,
@@ -201,7 +201,7 @@
       {
         "module": "VarietyGraph",
         "dag_node": "VAR-GRAPH-NO-CONNECTED-LEIBNIZIAN-2-TO-4-LEAN",
-        "source": "lean4/VarietyGraph.lean",
+        "source": "fm/lean/Math/Combinatorics/VarietyGraph.lean",
         "sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
         "sha256_after_build": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
         "source_unchanged_during_build": true,

@@ -1,6 +1,6 @@
 //! Statistical error independence vs shared upstream failure and custody-log lineage (`DER-13004`, `OWE-11001`).
 //!
-//! Mirrors `lean4/Reasoning/JointErrorLineage.lean`:
+//! Mirrors `fm/lean/Reasoning/JointErrorLineage.lean`:
 //! - exact `2 x 2` joint error distribution `(p00, p01, p10, p11)` over `BigRational`;
 //! - statistical error independence `P(E_A = 1, E_B = 1) == P(E_A = 1) P(E_B = 1)` iff `p00 p11 == p01 p10`;
 //! - shared-upstream failure source `s` with local rates `a, b` has exact positive covariance

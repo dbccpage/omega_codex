@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/Interference.lean",
+      "file": "fm/lean/Math/WitnessedDifference/Interference.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Interference",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json",

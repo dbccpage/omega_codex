@@ -1,7 +1,7 @@
 //! TFQ-0696 (WDP-STANDALONE-REJECTION-REUSE) and TFQ-0574 (PGW-WDP-OUT-4-REJECTION-RULE-REUSE).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/WitnessedDifference/RejectionReuse.lean`: `g10_f01`, `g21_f12`, `f12_g21`,
+//! * `fm/lean/WitnessedDifference/RejectionReuse.lean`: `g10_f01`, `g21_f12`, `f12_g21`,
 //!   `decode_encode2`, `f01_g10_image`, `encode_decode_image`, `decoder_carrier1`,
 //!   `decoder_carrier2`, `validity1`, `validity2`, `backward_forward`, `forward_backward`,
 //!   `soundness_iff`, `coverage_iff`, `finite_soundness`, `finite_coverage`, `safe_union`,
@@ -9,7 +9,7 @@
 //!   `guarded_formula`, `operating_threshold`, `setup_threshold`, `maximal_guard_formula`,
 //!   `successful_trace_within_budget`, `nonreset_step`, `fuel_reset_excess`,
 //!   `fixed_rule_blocks_task2`, `installation_unnecessary_witness`.
-//! * `lean4/WitnessedDifference/WdpBatch3.lean`, the reuse block only: `reuse_g10_f01`,
+//! * `fm/lean/WitnessedDifference/WdpBatch3.lean`, the reuse block only: `reuse_g10_f01`,
 //!   `reuse_g21_f12`, `reuse_decode_encode2`, `reuse_encode_decode_image`,
 //!   `reuse_soundness_iff`, `reuse_coverage_iff`, `reuse_scan_thresholds_and_task2_trap`
 //!   (the same definitions under `reuse*` names). The other theorems of `WdpBatch3.lean`

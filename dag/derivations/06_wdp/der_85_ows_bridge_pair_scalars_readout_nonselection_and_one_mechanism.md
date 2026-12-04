@@ -80,7 +80,7 @@ In lean/OmegaCodex/Bridge.lean, with the pair type Rt2 for a + b sqrt 2 (product
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `OmegaCodex.Bridge`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `OmegaCodex.Bridge` (`lean4/OmegaCodex/Bridge.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
+Establish and check the invariant declarations in `OmegaCodex.Bridge` (`fm/lean/Math/OmegaCodex/Bridge.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `OmegaCodex.Bridge` (`29` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py` within the declared finite discrete model.
@@ -94,7 +94,7 @@ Establish and check the invariant declarations in `OmegaCodex.Bridge` (`lean4/Om
 
 ### 2.1 Lean 4 Module
 - **Module**: `OmegaCodex.Bridge`
-- **Source File**: `lean4/OmegaCodex/Bridge.lean`
+- **Source File**: `fm/lean/Math/OmegaCodex/Bridge.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_bridge_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

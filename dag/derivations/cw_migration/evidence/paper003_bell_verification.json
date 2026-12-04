@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/Paper003Bell.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean",
   "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
   "direct_imports": {},
   "import_closure": {},

@@ -2,7 +2,7 @@
 //!
 //! Pin `H3V7N5QF` at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 //! Sources: `paper/ninth/paper.md` (D11), `paper/tenth/paper.md` (D12),
-//! `lean4/WitnessedDifference/H3SeedNinthTenth.lean`,
+//! `fm/lean/WitnessedDifference/H3SeedNinthTenth.lean`,
 //! `evidence/ninth/counts.csv`, `evidence/tenth/tagged.json`,
 //! `code/rust/src/checks/checks_g10/src/h3_accounts.rs`.
 //!

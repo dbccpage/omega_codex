@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
+      "file": "fm/lean/WitnessedDifference/FloorDependencyLedger.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FloorDependencyLedger",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json",
@@ -69,8 +69,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/FloorDependencyLedger.lean, shows on Fin 3 that a symmetric irreflexive full-support partner relation exists while no endomap is a fixed-point-free involution (three_point_no_free_involution) and no partner selector commutes with all permutations of Fin 3 (no_automorphism_invariant_selector_fin3); also separates proof inhabitants in PLift P (proof_carrier_atMostOne) and propositional extensionality collapse on equivalent propositions (propext_collapses_equivalent) from Prop two-ness.",
-  "statement_sha256": "40f91b99b1aac9876b88103f86851bbcbb033244e8cd5b65b6b36040aa106480",
+  "statement": "In fm/lean/WitnessedDifference/FloorDependencyLedger.lean, shows on Fin 3 that a symmetric irreflexive full-support partner relation exists while no endomap is a fixed-point-free involution (three_point_no_free_involution) and no partner selector commutes with all permutations of Fin 3 (no_automorphism_invariant_selector_fin3); also separates proof inhabitants in PLift P (proof_carrier_atMostOne) and propositional extensionality collapse on equivalent propositions (propext_collapses_equivalent) from Prop two-ness.",
+  "statement_sha256": "7c451f97a741f86d95f998a7e6cbe894aaf1afa43a4da02f61cf5450dde4429d",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

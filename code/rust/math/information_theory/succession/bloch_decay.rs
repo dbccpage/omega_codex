@@ -1,6 +1,6 @@
 //! DER-16209 (`BLOCHDECAY`).
 //!
-//! Finite census of `lean4/WitnessedDifference/BlochDecay.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/BlochDecay.lean`.
 //! The Lean file is not changed. `turn_length`, `step_dist`, `history_dist`,
 //! `pauli_square`, `attenuation_bound`, and `decay_le_inv` stay there.
 //! This census does not range over every rational frame or every attenuation.

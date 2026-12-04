@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/RecoveredPassages.lean",
+      "file": "fm/lean/Reasoning/RecoveredPassages.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RecoveredPassages",
       "receipt_path": "dag/derivations/integration/ready_intake_50/evidence/source_layout/RecoveredPassages.json",

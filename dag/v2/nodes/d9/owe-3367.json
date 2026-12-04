@@ -3,7 +3,7 @@
     {
       "content_sha256": "4a411cc41b32f12f333e451895bfc8aea861d3cf5dda9b8e1563235b8f9c37d9",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DerivedCategory.lean",
+      "path": "fm/lean/Math/CategoryTheory/DerivedCategory.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16450. Recovered claim (medium value): Mapping cone block differential ((dY, f),(0, -dX)) squares to the zero block given dY dY'=0, dX dX'=0 and f dY' = dX f' (mapping_cone_differential_sq; canonicalMappingConeData) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DerivedCategory.lean (sha256 4a411cc41b32), lines 94-146. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "46512ef3e02d07485b0f9ded55725cb545e6d2df8cc8c8e25b58c59b0277c29d",
+  "statement": "Discharged by DER-16450. Recovered claim (medium value): Mapping cone block differential ((dY, f),(0, -dX)) squares to the zero block given dY dY'=0, dX dX'=0 and f dY' = dX f' (mapping_cone_differential_sq; canonicalMappingConeData) Read in fm/lean/Math/CategoryTheory/DerivedCategory.lean (sha256 4a411cc41b32), lines 94-146. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1f829a4971a327cdb2c26785f6d97d3307af8786c25e6d5f51808c36626d769d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

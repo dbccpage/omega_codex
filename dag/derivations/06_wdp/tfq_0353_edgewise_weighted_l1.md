@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `6d27377a-8ee5-593d-9afa-a06eb0261ee6`  
 > **Parent Derivation(s)**: TFQ-0352  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`lean4/WitnessedDifference/WdpBatch8.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`fm/lean/WitnessedDifference/WdpBatch8.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/obstruction.py` (`exact_quotient_l1`)  
 
 ---
@@ -61,8 +61,8 @@ Establish scaling and additivity of edgewise L1 and verify CE1–CE5 norm refuta
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch8`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch8.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch8Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch8.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch8Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity`

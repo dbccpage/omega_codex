@@ -79,7 +79,7 @@ the rule is to be reviewed, not dropped.
 Output: `evidence/lean_receipts/least_action_lean_replay.json`, schema `omega.pfp.lean-replay.v1`, one
 row per DAG node, fields as in `evidence/lean_receipts/classical_action_wave_lean_replay.json`, plus
 one extra field, `imports_sha256`, on each row whose module imports `ClassicalActionWave` (the SHA-256
-of `lean4/ClassicalActionWave.lean` at the build). The receipt is written through a temporary file and
+of `fm/lean/Math/Analysis/ClassicalActionWave.lean` at the build). The receipt is written through a temporary file and
 a rename in the same folder, and only if every row passes. On any refusal the receipt file is deleted,
 so a stale success never remains. The `limits` field of the receipt points to the per-package READMEs
 and claims files under `evidence/least_action/`, which say what each anchor states.
@@ -235,7 +235,7 @@ recorded bytes; they say nothing about the statements beyond what the anchors st
 version that parses to 4.35.0; for every table node a row with the table's module, source path and
 anchors, the flags `exit_code == 0`, `admission_scan_passed`, `axiom_audit_passed`, `anchors_reported`,
 axioms within `propext`, `Classical.choice`, `Quot.sound` (the keys of the `axioms` map equal the row's anchors), and the SHA-256 of the module source now;
-for each module that imports it, the SHA-256 of `lean4/ClassicalActionWave.lean` now; and the row
+for each module that imports it, the SHA-256 of `fm/lean/Math/Analysis/ClassicalActionWave.lean` now; and the row
 count. For the verification record it compares the items listed under the Rust half and the SHA-256
 of every expected-output file. It refuses a record whose top-level `errors` key is absent, is not an
 array or is a non-empty array, as stale, even when `passed` is true. It also recomputes the SHA-256 of every source file and build input of

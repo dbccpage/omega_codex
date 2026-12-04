@@ -195,7 +195,7 @@
         "status": "modified"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+        "path": "fm/lean/WitnessedDifference/LggrILocalQuotient.lean",
         "sha": "1d88ac1955643f4a584c5ae0c7d6edc53aee90e6",
         "status": "added"
       },
@@ -217,7 +217,7 @@
     ],
     "preserved_source_and_bridge_hashes": [
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
         "expected": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
         "mode": "raw",
         "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
@@ -287,14 +287,14 @@
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "expected": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "mode": "lf",
         "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "expected": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
         "mode": "lf",
         "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
@@ -308,14 +308,14 @@
         "match": true
       },
       {
-        "path": "lean4/ZeroEquivalence.lean",
+        "path": "fm/lean/Studies/ZeroEquivalence.lean",
         "expected": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
         "mode": "lf",
         "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "expected": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "mode": "lf",
         "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",

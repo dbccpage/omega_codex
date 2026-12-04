@@ -6,7 +6,7 @@
 //!
 //! Lean module mirrored:
 //! - `WitnessedDifference.FiniteCorrespondenceGate`
-//!   (`lean4/WitnessedDifference/FiniteCorrespondenceGate.lean`)
+//!   (`fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean`)
 //!
 //! Exact integers and reduced rationals only; zero floats;
 //! 100% checked arithmetic, `try_from` conversions, and bounds-checked slice

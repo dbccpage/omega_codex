@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
       "sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteProcessComposition.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+        "path": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
         "sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/FiniteProcessComposition.lean (188 lines, 7492 bytes): 22 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean (188 lines, 7492 bytes): 22 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -114,10 +114,70 @@
         ]
       },
       "sha256": "a64a3ae04ceaa9c0198087c97b6f8f85212691ee4c483fed9d7c53106beedab3"
+    },
+    {
+      "bytes": 1741,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean\",\n    \"sha256\": \"380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FiniteProcessComposition.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean\",\n      \"sha256\": \"380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean (188 lines, 7492 bytes): 22 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"mdagger_involutive\",\n    \"mdagger_mmul\",\n    \"mmul_assoc\",\n    \"frobenius_dagger\",\n    \"gram_zero\",\n    \"madd_zero_right\",\n    \"postFactor\",\n    \"post_mass_eq_readout_numerator\",\n    \"post_mass_partition\",\n    \"postFactor_compose\",\n    \"UnitaryFactor\",\n    \"gmul_zero_right\",\n    \"gadd_zero_self\",\n    \"postFactor_zero\",\n    \"unitary_mass_preserving\",\n    \"unitary_reversible\",\n    \"xGate\",\n    \"x_gate_unitary\",\n    \"xUnitary\",\n    \"basisOneFactor\",\n    \"x_gate_transports_basis_factor\",\n    \"x_gate_round_trip\",\n    \"two_mul_sq\",\n    \"two_mul_add_one_sq\",\n    \"nat_sq_parity_decomp\",\n    \"nat_two_mul_sq_ne_sq\",\n    \"int_two_mul_sq_ne_sq\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
+          "sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteProcessComposition.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
+            "sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean (188 lines, 7492 bytes): 22 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "mdagger_involutive",
+          "mdagger_mmul",
+          "mmul_assoc",
+          "frobenius_dagger",
+          "gram_zero",
+          "madd_zero_right",
+          "postFactor",
+          "post_mass_eq_readout_numerator",
+          "post_mass_partition",
+          "postFactor_compose",
+          "UnitaryFactor",
+          "gmul_zero_right",
+          "gadd_zero_self",
+          "postFactor_zero",
+          "unitary_mass_preserving",
+          "unitary_reversible",
+          "xGate",
+          "x_gate_unitary",
+          "xUnitary",
+          "basisOneFactor",
+          "x_gate_transports_basis_factor",
+          "x_gate_round_trip",
+          "two_mul_sq",
+          "two_mul_add_one_sq",
+          "nat_sq_parity_decomp",
+          "nat_two_mul_sq_ne_sq",
+          "int_two_mul_sq_ne_sq"
+        ]
+      },
+      "sha256": "c5004380a87305c6754529e23d1437cecb72b85fb91d67ba6a87f1bbcd9ea4b3"
     }
   ],
-  "current_contract": "a64a3ae04ceaa9c0198087c97b6f8f85212691ee4c483fed9d7c53106beedab3",
-  "current_scoring": "ddfd086c9586e3123b40ed8cb99c12ed34cf9cb4a11325daf7c511ffc55716c1",
+  "current_contract": "c5004380a87305c6754529e23d1437cecb72b85fb91d67ba6a87f1bbcd9ea4b3",
+  "current_scoring": "bb7fe1830f03e1c73c1a92e0fcce6dc4cec9b9bc7773067c5165b2a5780577f4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -171,6 +231,56 @@
         "score_token": null
       },
       "sha256": "ddfd086c9586e3123b40ed8cb99c12ed34cf9cb4a11325daf7c511ffc55716c1"
+    },
+    {
+      "bytes": 1062,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean\",\n    \"sha256\": \"380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean\",\n      \"sha256\": \"380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 188,\n    \"size_bytes\": 7492,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 22\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
+          "sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
+            "sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 188,
+          "size_bytes": 7492,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 22
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "bb7fe1830f03e1c73c1a92e0fcce6dc4cec9b9bc7773067c5165b2a5780577f4"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ResidualSectorWeights.lean",
+  "artifact": "fm/lean/Math/Tfqm/ResidualSectorWeights.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ResidualSectorWeights.lean",
+      "path": "fm/lean/Math/Tfqm/ResidualSectorWeights.lean",
       "sha256": "0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab",
       "language": "Lean 4"
     },
@@ -42,7 +42,7 @@
       "c4_orbit_sum_not_minimizer"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ResidualSectorWeights.lean at sha256 0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ResidualSectorWeights.lean at sha256 0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -51,13 +51,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ResidualSectorWeights.lean",
+        "path": "fm/lean/Math/Tfqm/ResidualSectorWeights.lean",
         "sha256": "0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab"
       }
     ]
   },
-  "current_contract": "cb6f1f7aedb8ce338eaee8e3e9c3b72b57d7622ba224f2ad25b7a601e6585ff4",
-  "current_scoring": "7309bd4692afcc48323f00c95a21872abe8e2710fd21bddcd516a52295faa6b7",
+  "current_contract": "46f82821166fe0943c996b0a5e036ad437c9d7a873c667c47e9359cdb59ed558",
+  "current_scoring": "d86430277257ed72f328a6310261124a14ccc3208879c2c2c7fd7041cbe41aff",
   "contract_history": [
     {
       "sha256": "f5cdb9435b9328f241ab1ad9b00aa73d714ab5f9220ccbcc1845cd572f436abe",
@@ -232,6 +232,68 @@
       "original_paths": [
         "lean4/Tfqm/ResidualSectorWeights.lean"
       ]
+    },
+    {
+      "bytes": 1713,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ResidualSectorWeights.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ResidualSectorWeights.lean\",\n    \"sha256\": \"0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ResidualSectorWeights\",\n  \"symbols\": [\n    \"d0\",\n    \"hol\",\n    \"l1\",\n    \"InClass\",\n    \"IsMin\",\n    \"hol_d0\",\n    \"exists_d0_of_hol_zero\",\n    \"hol_sub\",\n    \"class_iff\",\n    \"abs_hol_le_l1\",\n    \"lower_bound\",\n    \"hol_single\",\n    \"l1_single\",\n    \"phi1_attained_and_lower_bound\",\n    \"l1_eq_abs_hol_iff\",\n    \"isMin_iff\",\n    \"minimizer_iff\",\n    \"minimizers_not_unique\",\n    \"sector_weights_sum_to_phi1\",\n    \"sector_weights_not_determined\",\n    \"minimizer_unique_of_hol_zero\",\n    \"minimizer_unique_of_one_edge\",\n    \"Inv\",\n    \"inv_const\",\n    \"symmetric_integral_iff\",\n    \"symmetric_selector\",\n    \"c4_instance_two_minimizers\",\n    \"c4_orbit_sum_not_minimizer\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ResidualSectorWeights.lean at sha256 0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ResidualSectorWeights.lean\",\n      \"sha256\": \"0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ResidualSectorWeights.lean",
+          "sha256": "0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ResidualSectorWeights",
+        "symbols": [
+          "d0",
+          "hol",
+          "l1",
+          "InClass",
+          "IsMin",
+          "hol_d0",
+          "exists_d0_of_hol_zero",
+          "hol_sub",
+          "class_iff",
+          "abs_hol_le_l1",
+          "lower_bound",
+          "hol_single",
+          "l1_single",
+          "phi1_attained_and_lower_bound",
+          "l1_eq_abs_hol_iff",
+          "isMin_iff",
+          "minimizer_iff",
+          "minimizers_not_unique",
+          "sector_weights_sum_to_phi1",
+          "sector_weights_not_determined",
+          "minimizer_unique_of_hol_zero",
+          "minimizer_unique_of_one_edge",
+          "Inv",
+          "inv_const",
+          "symmetric_integral_iff",
+          "symmetric_selector",
+          "c4_instance_two_minimizers",
+          "c4_orbit_sum_not_minimizer"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ResidualSectorWeights.lean at sha256 0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ResidualSectorWeights.lean",
+            "sha256": "0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab"
+          }
+        ]
+      },
+      "sha256": "46f82821166fe0943c996b0a5e036ad437c9d7a873c667c47e9359cdb59ed558"
     }
   ],
   "scoring_history": [
@@ -383,6 +445,57 @@
       "original_paths": [
         "lean4/Tfqm/ResidualSectorWeights.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ResidualSectorWeights.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ResidualSectorWeights.lean\",\n    \"sha256\": \"0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 418,\n    \"size_bytes\": 19558,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 28\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ResidualSectorWeights.lean\",\n      \"sha256\": \"0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ResidualSectorWeights.lean",
+          "sha256": "0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 418,
+          "size_bytes": 19558,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 28
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ResidualSectorWeights.lean",
+            "sha256": "0409bb9a215f19e3c5a8d30091e4ad25ec7a4e256721b21ae49a1ddc6e3c6dab"
+          }
+        ]
+      },
+      "sha256": "d86430277257ed72f328a6310261124a14ccc3208879c2c2c7fd7041cbe41aff"
     }
   ],
   "legacy_paths": {

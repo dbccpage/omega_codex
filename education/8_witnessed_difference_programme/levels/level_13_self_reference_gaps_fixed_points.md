@@ -239,7 +239,7 @@ Paths are relative to the monograph package
 | Row | Status | Ledger evidence | Lean | Executable binding | Notebook |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `WDP-CH14-D01` | Definition | P | none; `CLAIM_MAP.md` lists it among definition rows without an exact declaration | none | none |
-| `WDP-CH14-P01` | Finite proposition | P; L:exact | `WitnessedDifference.presentation_blind_spot` in `lean4/WitnessedDifference/Observer.lean`; mechanized in Lean, and `axiom_report.txt` lists no axioms for it | none | none |
+| `WDP-CH14-P01` | Finite proposition | P; L:exact | `WitnessedDifference.presentation_blind_spot` in `fm/lean/WitnessedDifference/Observer.lean`; mechanized in Lean, and `axiom_report.txt` lists no axioms for it | none | none |
 | `WDP-CH14-P02` | Finite proposition | P; C | none; prose-only in `CLAIM_MAP.md` | `code/witnessed_difference/presentation_recovery.py`, tested by `code/unit_tests/test_presentation_recovery.py` and `code/integration_tests/test_absorbed_finite_propositions.py` | none |
 | `WDP-CH14-P03` | Finite proposition | P; C | none; prose-only in `CLAIM_MAP.md` | `presentation_recovery.py`, tested as for P02 and by `code/injection_tests/test_mutation_recovery.py`; Euclidean norms over $\mathbb Q$ only | none |
 | `WDP-CH14-N01` | Nonclaim | P | none | none | none |

@@ -3,7 +3,7 @@
     {
       "content_sha256": "670e4493baa6345a265ec54a489e096b6839d070a773c7c16e8d120811fbc271",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/TwoCategory.lean",
+      "path": "fm/lean/Math/CategoryTheory/TwoCategory.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24512. Recovered claim (low value): eqToIso2 of rfl is the identity 2-isomorphism (eqToIso2_refl). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/TwoCategory.lean (sha256 670e4493baa6), theorem eqToIso2_refl. A check exists (higher_category_theory/TwoCategory.lean:eqToIso2_refl) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "69ee886f451e5b6e9e8a5fa38153da9502515c04f8f3857bc39106479afc4a3e",
+  "statement": "Discharged by DER-24512. Recovered claim (low value): eqToIso2 of rfl is the identity 2-isomorphism (eqToIso2_refl). Read in fm/lean/Math/CategoryTheory/TwoCategory.lean (sha256 670e4493baa6), theorem eqToIso2_refl. A check exists (higher_category_theory/TwoCategory.lean:eqToIso2_refl) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ed73632029b211f6bfa9111f94bfb2961ccf3a3344ade8138f7c6bd181f18eff",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

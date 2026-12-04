@@ -1,8 +1,8 @@
 //! Statement mutations across the three Stage 8 Lean modules (`DER-14800`, `DER-14801`,
 //! `DER-14802`) that must fail to compile:
-//! - `lean4/WitnessedDifference/EngineReasoningGates.lean`
-//! - `lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean`
-//! - `lean4/WitnessedDifference/UnaryCheckConverse.lean`
+//! - `fm/lean/WitnessedDifference/EngineReasoningGates.lean`
+//! - `fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean`
+//! - `fm/lean/WitnessedDifference/UnaryCheckConverse.lean`
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false. All three unmutated modules are compiled first as
@@ -14,17 +14,17 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const ENGINE_REASONING_GATES_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/EngineReasoningGates.lean",
+    "fm/lean/WitnessedDifference/EngineReasoningGates.lean",
     "EngineReasoningGatesMutant.lean",
 );
 
 const TRANSCRIPT_CONVERSE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+    "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean",
     "TranscriptEvaluatorConverseMutant.lean",
 );
 
 const UNARY_CONVERSE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/UnaryCheckConverse.lean",
+    "fm/lean/WitnessedDifference/UnaryCheckConverse.lean",
     "UnaryCheckConverseMutant.lean",
 );
 

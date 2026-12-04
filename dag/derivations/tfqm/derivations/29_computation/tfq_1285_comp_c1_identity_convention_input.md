@@ -37,8 +37,8 @@ separated_marks_not_collapsed states that a pairwise separated regime has no col
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::separated_marks_not_collapsed`
-- `lean4/GenesisComputation.lean::IdentityConvention`
+- `fm/lean/Studies/GenesisComputation.lean::separated_marks_not_collapsed`
+- `fm/lean/Studies/GenesisComputation.lean::IdentityConvention`
 
 ### Rust Certifiers
 - *none*

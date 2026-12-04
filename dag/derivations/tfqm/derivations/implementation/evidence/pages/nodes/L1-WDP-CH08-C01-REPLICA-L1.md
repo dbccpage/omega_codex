@@ -52,9 +52,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.lean, record TFQ-0357
 - counts toward the grade: no
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -69,9 +69,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/L1ReplicaScale.lean`
+### Lean: `fm/lean/Math/Analysis/L1ReplicaScale.lean`
 
-- file: [lean4/L1ReplicaScale.lean](../../../../../../lean4/L1ReplicaScale.lean)
+- file: [fm/lean/Math/Analysis/L1ReplicaScale.lean](../../../../../../lean4/L1ReplicaScale.lean)
 - sha256 (`bytes`): `1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json (L1ReplicaScale)
 - replay: `verified`

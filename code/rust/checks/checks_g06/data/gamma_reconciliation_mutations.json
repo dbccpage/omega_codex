@@ -1,6 +1,6 @@
 {
  "description": "Statement mutations of GammaReconciliation that must fail to compile, and a refutation of each mutated statement of kind refute. Converted from tests/test_gamma_reconciliation_mutations.py (MUTATIONS, REFUTATIONS), order kept.",
- "source": "lean4/WitnessedDifference/GammaReconciliation.lean",
+ "source": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
  "end_marker": "end WitnessedDifference.GammaReconciliation",
  "mutant_file": "GammaReconciliationMutant.lean",
  "declaration_prefixes": [

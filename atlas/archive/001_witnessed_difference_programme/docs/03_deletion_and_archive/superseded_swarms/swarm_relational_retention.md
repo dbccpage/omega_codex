@@ -155,7 +155,7 @@ equivalence, univalence, homotopy coherence, nor Kan fibrancy.
   arbitrary relation on all 64 two-state graph/report instances, verifies the
   union characterization, and tests relabelling, trace/bisimulation separation,
   cycles, deadlock, invalid data, empty alphabets, and forged receipts.
-- Formal source: `lean4/WitnessedDifference/RelationalRetention.lean`.
+- Formal source: `fm/lean/Math/WitnessedDifference/RelationalRetention.lean`.
   Standalone Lean **4.33.1** compilation exits **0**. Its 19 theorem proofs
   cover equivalence, greatestness, equivalence-preserving refinement,
   stabilized-approximation correctness, quotient representative independence,

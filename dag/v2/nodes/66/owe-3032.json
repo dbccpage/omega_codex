@@ -3,7 +3,7 @@
     {
       "content_sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16318. Recovered claim (high value): Nested graft associativity at slot i+j: (f ∘_i g) ∘_{i+j} h = f ∘_i (g ∘_j h) for explicit trees (graft_nested). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_nested. A check exists (woland/ExplicitGraftLaws.lean:graft_nested) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f76a755e3147beabc49afb4c62bdd8cf92a02a6377cf69bc59961ef37b6645ac",
+  "statement": "Discharged by DER-16318. Recovered claim (high value): Nested graft associativity at slot i+j: (f ∘_i g) ∘_{i+j} h = f ∘_i (g ∘_j h) for explicit trees (graft_nested). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_nested. A check exists (woland/ExplicitGraftLaws.lean:graft_nested) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ea0a8f0a0061940ca422e92d6f00c60318b851ecb6512aed02a2d167256e4664",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

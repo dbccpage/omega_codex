@@ -21,7 +21,7 @@
   "setup_command": "export LEAN_PATH=\"$(mktemp -d)\" && mkdir -p \"$LEAN_PATH/Owe200\" \"$LEAN_PATH/WitnessedDifference\"",
   "modules": [
     {
-      "source": "lean4/Owe200/ForkIdentityElimination.lean",
+      "source": "fm/lean/Math/Owe200/ForkIdentityElimination.lean",
       "sha256": "c46c0841d1f49c67e05730b02d26a782174b0fd18caaa8c0c60c43014165c6ad",
       "lean_exit_code": 0,
       "declarations": {
@@ -37,7 +37,7 @@
       }
     },
     {
-      "source": "lean4/Owe200/ForkDependentProduct.lean",
+      "source": "fm/lean/Math/Owe200/ForkDependentProduct.lean",
       "sha256": "297c25bc3c4cead5db56b27b4eb8d30424b4a908799d0d5341eaf14f469efa82",
       "lean_exit_code": 0,
       "declarations": {
@@ -66,7 +66,7 @@
       }
     },
     {
-      "source": "lean4/Owe200/ForkQuotient.lean",
+      "source": "fm/lean/Math/Owe200/ForkQuotient.lean",
       "sha256": "9721bff8f9a50c26572875dcde6418a209ba8fcdfa6e59a163a26563fde6bfbd",
       "lean_exit_code": 0,
       "declarations": {
@@ -83,7 +83,7 @@
       }
     },
     {
-      "source": "lean4/Owe200/ForkQuotientConversion.lean",
+      "source": "fm/lean/Math/Owe200/ForkQuotientConversion.lean",
       "sha256": "4ca5d4734dbcf8e508e16d437aa5895a86da0f4d562d9f1e6a42d332166a5969",
       "lean_exit_code": 0,
       "declarations": {
@@ -102,7 +102,7 @@
       }
     },
     {
-      "source": "lean4/Owe200/ForkPiCodes.lean",
+      "source": "fm/lean/Math/Owe200/ForkPiCodes.lean",
       "sha256": "6770721d4e4bdd9ee679758482fec2d3132d20b78c984486fbf1252515f87ae7",
       "lean_exit_code": 0,
       "declarations": {
@@ -124,43 +124,43 @@
       }
     },
     {
-      "source": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "source": "fm/lean/ApartnessSchemaPrices.lean",
       "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
       "lean_exit_code": 0,
       "declarations": {}
     },
     {
-      "source": "lean4/WitnessedDifference/NineReadings.lean",
+      "source": "fm/lean/WitnessedDifference/NineReadings.lean",
       "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
       "lean_exit_code": 0,
       "declarations": {}
     },
     {
-      "source": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "source": "fm/lean/PointedInitiality.lean",
       "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
       "lean_exit_code": 0,
       "declarations": {}
     },
     {
-      "source": "lean4/WitnessedDifference/PointingFloor.lean",
+      "source": "fm/lean/Math/WitnessedDifference/PointingFloor.lean",
       "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
       "lean_exit_code": 0,
       "declarations": {}
     },
     {
-      "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "source": "fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean",
       "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
       "lean_exit_code": 0,
       "declarations": {}
     },
     {
-      "source": "lean4/WitnessedDifference/FiniteHostPrinciples.lean",
+      "source": "fm/lean/Math/WitnessedDifference/FiniteHostPrinciples.lean",
       "sha256": "c61551b4c70742dc11cb622f13a7e5dd055776c0a76e3f5654dcd1dc54c58c9f",
       "lean_exit_code": 0,
       "declarations": {}
     },
     {
-      "source": "lean4/Owe200/TrackedImage.lean",
+      "source": "fm/lean/Math/Owe200/TrackedImage.lean",
       "sha256": "2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81",
       "lean_exit_code": 0,
       "declarations": {

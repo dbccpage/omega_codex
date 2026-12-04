@@ -158,12 +158,59 @@ def legacy_sibling_companion_path(
     return f"{parent}/{filename}" if parent else filename
 
 
+def _placement_inverse() -> dict[str, str]:
+    """Map a placed ``fm/lean`` path back to the ``lean4`` path its governance record uses."""
+    cached = getattr(_placement_inverse, "value", None)
+    if cached is not None:
+        return cached
+    ledger = Path(__file__).resolve().parents[3] / "dag" / "lean4_fm_placement.tsv"
+    inverse: dict[str, str] = {}
+    if ledger.is_file():
+        for line in ledger.read_text(encoding="utf-8").splitlines()[1:]:
+            parts = line.split("\t")
+            if len(parts) < 4:
+                continue
+            source, dest, _blob, disposition = parts[:4]
+            if disposition in {
+                "moved",
+                "already_at_destination",
+                "companion_moved",
+                "already_relocated_before_this_move",
+            }:
+                inverse.setdefault(dest, source)
+    _placement_inverse.value = inverse  # type: ignore[attr-defined]
+    return inverse
+
+
+def _record_kept_for_moved_source(old_source: str) -> str | None:
+    relative = old_source.removeprefix("lean4/")
+    if not relative or relative == old_source:
+        return None
+    path = PurePosixPath(relative)
+    parent = "" if str(path.parent) == "." else str(path.parent)
+    names = (f"{path.name}.contract.score.yaml", f"{path.stem}.contract.score.yaml")
+    found = []
+    root = Path(__file__).resolve().parents[3]
+    for name in names:
+        record = f"governance/lean4/{parent}/{name}" if parent else f"governance/lean4/{name}"
+        if (root / record).is_file():
+            found.append(record)
+    if not found:
+        return None
+    return found[0]
+
+
 def canonical_lean_record_path(
     source_rel: str,
     sibling_exists: Callable[[str], bool],
 ) -> str | None:
-    """Mirror `policy.rs::canonical_lean_record_path` for `lean4/...`."""
+    """Governance companion for a ``lean4`` source or for a source this placement moved."""
     norm = source_rel.replace("\\", "/")
+    if norm.startswith("fm/lean/"):
+        former = _placement_inverse().get(norm)
+        if former is None:
+            return None
+        return _record_kept_for_moved_source(former)
     prefix = "lean4/"
     if not norm.startswith(prefix):
         return None
@@ -724,11 +771,13 @@ def verify_lean_doc_yamls(
 ) -> tuple[int, list[str], list[str]]:
     """Partition `*.lean.doc.yaml` into `(total, matched_to_lean, orphan_docs)`."""
     lean_set = {p.lower(): p for p in lean_files}
+    placed_sources = {source.lower() for source in _placement_inverse().values()}
     matched: list[str] = []
     orphans: list[str] = []
     for doc_rel in sorted(doc_yamls):
         stem_lean = doc_rel.removeprefix("governance/").removesuffix(".doc.yaml")
-        if stem_lean.lower() in lean_set:
+        key = stem_lean.lower()
+        if key in lean_set or key in placed_sources:
             matched.append(doc_rel)
         else:
             orphans.append(doc_rel)

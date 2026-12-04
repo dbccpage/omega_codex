@@ -1,7 +1,7 @@
 //! DER-119. Representative calibration: completeness, sharpness and the minimum probe count.
 //!
 //! Lean module mirrored: `WitnessedDifference.RepresentativeCalibration`
-//! (`lean4/WitnessedDifference/RepresentativeCalibration.lean`): `ClassConst`, `Meets`,
+//! (`fm/lean/Math/WitnessedDifference/RepresentativeCalibration.lean`): `ClassConst`, `Meets`,
 //! `AgreeOn`, `Disj`, `flipOn`, `Valid`, `heads`, `calibration_complete`, `sharpness`,
 //! `valid_iff_meets`, `meets_length`, `heads_meets`, `min_probes`,
 //! `overlap_flip_not_constant`, `overlap_valid_not_meets`, `repeated_legacy_disjoint`,

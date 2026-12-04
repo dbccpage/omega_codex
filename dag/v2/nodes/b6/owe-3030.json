@@ -3,7 +3,7 @@
     {
       "content_sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16316. Recovered claim (high value): Disjoint graft interchange: grafting at two distinct slots commutes, with the later slot shifted to k+m-1 (graft_disjoint, graft_disjoint_ordered). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_disjoint, graft_disjoint_ordered. A check exists (woland/ExplicitGraftLaws.lean:graft_disjoint) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7f8e1f0e4d5e203c2c3cfe60e8353d2e6841d961b09203599974e467adb60fc0",
+  "statement": "Discharged by DER-16316. Recovered claim (high value): Disjoint graft interchange: grafting at two distinct slots commutes, with the later slot shifted to k+m-1 (graft_disjoint, graft_disjoint_ordered). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_disjoint, graft_disjoint_ordered. A check exists (woland/ExplicitGraftLaws.lean:graft_disjoint) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "71adcf8570bcb516ea105a5208588cdda3d6beec20ae6b6b5f14de3aaf5bbd28",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -60,7 +60,7 @@ Definition used for the word: `Forced bill fact := ∀ m, bill m → fact m`.
 
 ## 3. Intended result
 
-### Lean module `lean4/WitnessedDifference/Beginning.lean`
+### Lean module `fm/lean/WitnessedDifference/Beginning.lean`
 
 ```lean
 -- A. Support

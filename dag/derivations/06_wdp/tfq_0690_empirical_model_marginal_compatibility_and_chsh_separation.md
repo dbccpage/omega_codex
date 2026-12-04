@@ -60,7 +60,7 @@ Global table marginalization, no-signaling compatibility, and algebraic CHSH sep
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.EmpiricalModel`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.EmpiricalModel` (`lean4/WitnessedDifference/EmpiricalModel.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch19_unpaid_interfaces.py`.
+Establish and check the invariant declarations in `WitnessedDifference.EmpiricalModel` (`fm/lean/EmpiricalModel.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch19_unpaid_interfaces.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.EmpiricalModel` (`23` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch19_unpaid_interfaces.py` within the declared finite discrete model.
@@ -74,7 +74,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Empirical
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.EmpiricalModel`
-- **Source File**: `lean4/WitnessedDifference/EmpiricalModel.lean`
+- **Source File**: `fm/lean/EmpiricalModel.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_model_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

@@ -1,7 +1,7 @@
 //! Statement mutations across the two Test 1b Gravity-refinement Lean modules
 //! (`DER-15010`, `DER-15011`, `DER-15012`) that must fail to compile:
-//! - `lean4/WitnessedDifference/CayleyMengerSchlafli.lean`
-//! - `lean4/WitnessedDifference/CurvatureRefinement.lean`
+//! - `fm/lean/CayleyMengerSchlafli.lean`
+//! - `fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean`
 //!
 //! Each mutation alters a theorem conclusion to a mathematically false statement over `Q`.
 //! Both unmutated modules are compiled first as controls, and all six mutants (`3` per module)
@@ -12,12 +12,12 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const CMS_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+    "fm/lean/CayleyMengerSchlafli.lean",
     "CayleyMengerSchlafliMutant.lean",
 );
 
 const CURVATURE_REFINEMENT_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/CurvatureRefinement.lean",
+    "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
     "CurvatureRefinementMutant.lean",
 );
 

@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/NetworkFidelity.lean"
+      "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean"
     ]
   ],
   "exit_codes": [
@@ -19,7 +19,7 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/NetworkFidelity.lean": "6d884accf00f046666638f9b3b7149ce393a988706f74f924e7173467d6309e3",
+    "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean": "6d884accf00f046666638f9b3b7149ce393a988706f74f924e7173467d6309e3",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/NoOutsideFidelity.lean": "421e14d82f9619e6647d364117eafa3e387e2e945710b3248b19c5782c7ea546",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/FidelityClosure.lean": "188743dd2ed847608f388612627040ef8ecb2a28d75fbb255a738368ca5dbd7c",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/QuotientRetention.lean": "fe38f8acab7ff1eaa508f8ddb2c89b0559e29d6f8b25ff213b5efe609155a4df",
@@ -47,8 +47,8 @@
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Erasure.lean": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/EndogenousFidelityGenerator.lean": "da23fec966aee7fbdefe171c190748972c7ee12b56fe1ac76a861a4b88026433",
-    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
-    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+    "fm/lean/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6"
   },
   "lakefile_sha256_lf": "cea309035ccb585cb3c99c64359366d91c056affdc0fdc1ebfbde777920a8831",

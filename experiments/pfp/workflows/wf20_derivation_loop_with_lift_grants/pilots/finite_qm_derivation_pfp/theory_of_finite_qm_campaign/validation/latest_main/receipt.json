@@ -527,7 +527,7 @@
     "dag/results/FQ-BELL-CLASSICAL-JOINT-EXTENSION/replay.py": "080b1d430073c16c7182ee724a0d9f514c2c2a8dda36602c67a9330e6da1945d",
     "dag/results/FQ-BELL-CLASSICAL-JOINT-EXTENSION/response.json": "af10220aff4623d92b5dcf83d52afa49a23750ba155d00f12c27141150d6671f",
     "dag/results/FQ-BELL-CLASSICAL-JOINT-EXTENSION/validate.py": "ca5572bddb10a2a9cb78ecfbd95ac06df39271a083cb6fd0b7058fa3c0b4f3cd",
-    "lean4/BellClassicalJointExtension.lean": "28491fd420502713fcf3aaa27389cfc0ad1e4d67b58e62f7fd2d47f84e1a5bfa",
+    "fm/lean/Math/Probability/BellClassicalJointExtension.lean": "28491fd420502713fcf3aaa27389cfc0ad1e4d67b58e62f7fd2d47f84e1a5bfa",
     "lean4/lakefile.lean": "1f4034a828548137ccfceb9c396dcf70896e6501630ae6834805185211d18060"
   },
   "scope": "Current-main integration of the task paths only. 177 prompt contracts and the Bell pilot are checked; no other mathematical prompts are executed and no full-suite claim is made."

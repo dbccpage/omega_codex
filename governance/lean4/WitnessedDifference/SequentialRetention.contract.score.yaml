@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SequentialRetention.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
       "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SequentialRetention.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+        "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
         "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SequentialRetention.lean (307 lines, 15032 bytes): 19 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/SequentialRetention.lean (307 lines, 15032 bytes): 19 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -120,10 +120,73 @@
         ]
       },
       "sha256": "f985ea6a4e6cb3959659276296e9b89c9ce426b2475bb7faeb671f6dbe947cf3"
+    },
+    {
+      "bytes": 1762,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SequentialRetention.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SequentialRetention.lean\",\n    \"sha256\": \"cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SequentialRetention.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SequentialRetention.lean\",\n      \"sha256\": \"cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/SequentialRetention.lean (307 lines, 15032 bytes): 19 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"JointlyDetermined\",\n    \"Adequate\",\n    \"Conflict\",\n    \"Proper\",\n    \"adequate_iff_proper\",\n    \"jointlyDetermined_iff_no_loop\",\n    \"identity_adequate_iff\",\n    \"adequate_jointlyDetermined\",\n    \"adequate_of_factor\",\n    \"lookup\",\n    \"lookup_decodes\",\n    \"adequate_of_decoder\",\n    \"adequate_iff_decoder\",\n    \"one_shot\",\n    \"bits2\",\n    \"parity\",\n    \"parity_keep_bit\",\n    \"parity_constant_fails\",\n    \"parity_needs_two_values\",\n    \"parity_not_one_shot\",\n    \"diag3\",\n    \"repeat_constant_adequate\",\n    \"penta\",\n    \"pentaColour\",\n    \"penta_three_adequate\",\n    \"tau2\",\n    \"penta_two_fails\",\n    \"tau2_eta\",\n    \"penta_needs_three\",\n    \"penta_one_shot_needs_identity\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
+          "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SequentialRetention.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
+            "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/SequentialRetention.lean (307 lines, 15032 bytes): 19 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "JointlyDetermined",
+          "Adequate",
+          "Conflict",
+          "Proper",
+          "adequate_iff_proper",
+          "jointlyDetermined_iff_no_loop",
+          "identity_adequate_iff",
+          "adequate_jointlyDetermined",
+          "adequate_of_factor",
+          "lookup",
+          "lookup_decodes",
+          "adequate_of_decoder",
+          "adequate_iff_decoder",
+          "one_shot",
+          "bits2",
+          "parity",
+          "parity_keep_bit",
+          "parity_constant_fails",
+          "parity_needs_two_values",
+          "parity_not_one_shot",
+          "diag3",
+          "repeat_constant_adequate",
+          "penta",
+          "pentaColour",
+          "penta_three_adequate",
+          "tau2",
+          "penta_two_fails",
+          "tau2_eta",
+          "penta_needs_three",
+          "penta_one_shot_needs_identity"
+        ]
+      },
+      "sha256": "8fb65f05001e82c51f36fc249f262f7a524f9a4c18a28746a70bc187ef360de6"
     }
   ],
-  "current_contract": "f985ea6a4e6cb3959659276296e9b89c9ce426b2475bb7faeb671f6dbe947cf3",
-  "current_scoring": "fb17a354bc0ca00802c945d93074c2371c34a5e4cd2ac3e4c6e37349d5ca95cd",
+  "current_contract": "8fb65f05001e82c51f36fc249f262f7a524f9a4c18a28746a70bc187ef360de6",
+  "current_scoring": "57a3257379e846b313546562e8fb3e5a7dce653ef95912f75a8506a31b907ff0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -177,6 +240,56 @@
         "score_token": null
       },
       "sha256": "fb17a354bc0ca00802c945d93074c2371c34a5e4cd2ac3e4c6e37349d5ca95cd"
+    },
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SequentialRetention.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SequentialRetention.lean\",\n    \"sha256\": \"cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SequentialRetention.lean\",\n      \"sha256\": \"cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 307,\n    \"size_bytes\": 15032,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
+          "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
+            "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 307,
+          "size_bytes": 15032,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "57a3257379e846b313546562e8fb3e5a7dce653ef95912f75a8506a31b907ff0"
     }
   ]
 }

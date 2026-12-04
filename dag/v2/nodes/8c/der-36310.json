@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeTwo/EndpointCoverage.lean",
+      "file": "fm/lean/Math/Reasoning/GradeTwo/EndpointCoverage.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.EndpointCoverage",
       "receipt_path": "dag/derivations/integration/grade_two_nine_row_follow_up/interval/EndpointCoverage.json",

@@ -6466,47 +6466,47 @@
         "lean": [
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.mem_contexts"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.collapseTest_correct"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.witness_none_iff"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.witness_sound"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.profile_eq_iff"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.exhaustionTest_correct"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.uniform_rule_exhausted"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.holdsTwo_iff_classCount"
           },
           {
             "root": "local",
-            "path": "lean4/GenesisContextDecision.lean",
+            "path": "fm/lean/Studies/GenesisContextDecision.lean",
             "symbol": "GenesisContextDecision.classCount_eq_quotient_card"
           }
         ],
@@ -11258,22 +11258,22 @@
           },
           {
             "root": "local",
-            "path": "lean4/ReportFiberDescent.lean",
+            "path": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
             "symbol": "ReportFiberDescent.unique_decoder_iff"
           },
           {
             "root": "local",
-            "path": "lean4/ReportFiberDescent.lean",
+            "path": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
             "symbol": "ReportFiberDescent.postprocess_obstruction"
           },
           {
             "root": "local",
-            "path": "lean4/ReportFiberDescent.lean",
+            "path": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
             "symbol": "ReportFiberDescent.joint_report_sufficient"
           },
           {
             "root": "local",
-            "path": "lean4/ReportFiberDescent.lean",
+            "path": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
             "symbol": "ReportFiberDescent.lost_bit_obstruction"
           },
           {

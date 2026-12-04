@@ -3,7 +3,7 @@
     {
       "content_sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16475. Recovered claim (medium value): Graft preserves well-typedness, the coloured external boundary and the output (graft_wellTyped, graft_boundary, graft_output). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean (sha256 195a6938d621), graft_wellTyped, graft_boundary, graft_output. A check exists (woland/ExplicitInputAction.lean:graft_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5483c9715ad004f4f32544b66becc4d2a4ff7cb69677ca80ed8e68999da7f4b5",
+  "statement": "Discharged by DER-16475. Recovered claim (medium value): Graft preserves well-typedness, the coloured external boundary and the output (graft_wellTyped, graft_boundary, graft_output). Read in fm/lean/Math/CategoryTheory/ExplicitInputAction.lean (sha256 195a6938d621), graft_wellTyped, graft_boundary, graft_output. A check exists (woland/ExplicitInputAction.lean:graft_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "df774840a4b5277d390988478cef95addc7a903df5ce0665c52e3e7691cc0f79",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

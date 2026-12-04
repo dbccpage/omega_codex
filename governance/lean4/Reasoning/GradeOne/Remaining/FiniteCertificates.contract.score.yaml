@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+  "artifact": "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+      "path": "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
       "sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+        "path": "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
         "sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean (180 lines, 7579 bytes): 21 theorems/lemmas, 17 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean (180 lines, 7579 bytes): 21 theorems/lemmas, 17 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -138,10 +138,82 @@
         ]
       },
       "sha256": "e04a916bfae10ec17eb63cba758981816c65917c43239a21b476b7a327e94542"
+    },
+    {
+      "bytes": 1900,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean\",\n    \"sha256\": \"62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/Remaining/FiniteCertificates.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean\",\n      \"sha256\": \"62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean (180 lines, 7579 bytes): 21 theorems/lemmas, 17 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"phase_derivative\",\n    \"tangent_dimensions\",\n    \"cyclePeriod\",\n    \"simultaneous_return\",\n    \"cycle_return\",\n    \"certifies_galois\",\n    \"sections\",\n    \"rank\",\n    \"unrank\",\n    \"productCheck\",\n    \"bounded_products\",\n    \"profitable_deviation\",\n    \"prisoners_dilemma\",\n    \"incident\",\n    \"split_square\",\n    \"retained\",\n    \"contraction_membership\",\n    \"OrderTree\",\n    \"OrderTree.tensors\",\n    \"OrderTree.steps\",\n    \"binary_steps\",\n    \"dim\",\n    \"mergeCost\",\n    \"output\",\n    \"chainCost\",\n    \"three_chain\",\n    \"four_charge_pairs\",\n    \"three_charge_zero\",\n    \"charges\",\n    \"five_charges\",\n    \"validCharges\",\n    \"lesser\",\n    \"lesser_comm\",\n    \"canonical\",\n    \"global_sign\",\n    \"sorted_eq_of_perm\",\n    \"permuted_charges\",\n    \"valid_witness\",\n    \"square_mod_eleven\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+          "sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+            "sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean (180 lines, 7579 bytes): 21 theorems/lemmas, 17 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "phase_derivative",
+          "tangent_dimensions",
+          "cyclePeriod",
+          "simultaneous_return",
+          "cycle_return",
+          "certifies_galois",
+          "sections",
+          "rank",
+          "unrank",
+          "productCheck",
+          "bounded_products",
+          "profitable_deviation",
+          "prisoners_dilemma",
+          "incident",
+          "split_square",
+          "retained",
+          "contraction_membership",
+          "OrderTree",
+          "OrderTree.tensors",
+          "OrderTree.steps",
+          "binary_steps",
+          "dim",
+          "mergeCost",
+          "output",
+          "chainCost",
+          "three_chain",
+          "four_charge_pairs",
+          "three_charge_zero",
+          "charges",
+          "five_charges",
+          "validCharges",
+          "lesser",
+          "lesser_comm",
+          "canonical",
+          "global_sign",
+          "sorted_eq_of_perm",
+          "permuted_charges",
+          "valid_witness",
+          "square_mod_eleven"
+        ]
+      },
+      "sha256": "f05fb6ff33a5ccb0588779508eab7fd1b7bc33b4828824ebea527850b6b65353"
     }
   ],
-  "current_contract": "e04a916bfae10ec17eb63cba758981816c65917c43239a21b476b7a327e94542",
-  "current_scoring": "c133a73c6a4d6a2a6deff456ec5af03864665c2a47846e990321e5a98673ff2a",
+  "current_contract": "f05fb6ff33a5ccb0588779508eab7fd1b7bc33b4828824ebea527850b6b65353",
+  "current_scoring": "5fa4bd53b9a5ae72d8de2ea90da6b03df72784aaedff9d7643504d374d373d5a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -195,6 +267,56 @@
         "score_token": null
       },
       "sha256": "c133a73c6a4d6a2a6deff456ec5af03864665c2a47846e990321e5a98673ff2a"
+    },
+    {
+      "bytes": 1069,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean\",\n    \"sha256\": \"62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean\",\n      \"sha256\": \"62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 17,\n    \"line_count\": 180,\n    \"size_bytes\": 7579,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+          "sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+            "sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 17,
+          "line_count": 180,
+          "size_bytes": 7579,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5fa4bd53b9a5ae72d8de2ea90da6b03df72784aaedff9d7643504d374d373d5a"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CosmologicalCouplingReplay.lean",
+  "artifact": "fm/lean/Tfqm/CosmologicalCouplingReplay.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CosmologicalCouplingReplay.lean",
+      "path": "fm/lean/Tfqm/CosmologicalCouplingReplay.lean",
       "sha256": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677",
       "language": "Lean 4"
     },
@@ -36,7 +36,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CosmologicalCouplingReplay.lean at sha256 8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/CosmologicalCouplingReplay.lean at sha256 8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -45,7 +45,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CosmologicalCouplingReplay.lean",
+        "path": "fm/lean/Tfqm/CosmologicalCouplingReplay.lean",
         "sha256": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677"
       }
     ]
@@ -254,10 +254,66 @@
       "original_paths": [
         "lean4/Tfqm/CosmologicalCouplingReplay.lean"
       ]
+    },
+    {
+      "bytes": 1974,
+      "original_paths": [
+        "fm/lean/Tfqm/CosmologicalCouplingReplay.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/CosmologicalCouplingReplay.lean\",\n    \"sha256\": \"8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CosmologicalCouplingReplay\",\n  \"symbols\": [\n    \"effectiveScalarCurvature\",\n    \"evaluateCosmologicalAction\",\n    \"rust_cosmological_action_unit_test_replay\",\n    \"cosmological_action_zero_iff_curvature_balance\",\n    \"cosmological_action_scaling_and_invariance\",\n    \"lambdaResidual\",\n    \"immirziLambdaResidual\",\n    \"cell_volume_4d_length_rescaling\",\n    \"any_target_lambda_achievable_by_cell_volume_calibration\",\n    \"cell_volume_calibration_injective\",\n    \"immirzi_and_cell_volume_scale_degeneracy\",\n    \"fourHingeMean\",\n    \"default_valency_scaffold_calibration_spread\",\n    \"symTensorComponents\",\n    \"traceFreeSymComponents\",\n    \"four_dim_symmetric_tensor_component_counts\",\n    \"diagonalEinsteinMeanResidual\",\n    \"diagonalEinsteinSqResidual\",\n    \"anisotropic_curvature_vanishing_scalar_mean_fence\",\n    \"anisotropic_profile_violates_tensorial_einstein\",\n    \"diagonal_einstein_iff_sq_residual_zero\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/CosmologicalCouplingReplay.lean at sha256 8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/CosmologicalCouplingReplay.lean\",\n      \"sha256\": \"8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/CosmologicalCouplingReplay.lean",
+          "sha256": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CosmologicalCouplingReplay",
+        "symbols": [
+          "effectiveScalarCurvature",
+          "evaluateCosmologicalAction",
+          "rust_cosmological_action_unit_test_replay",
+          "cosmological_action_zero_iff_curvature_balance",
+          "cosmological_action_scaling_and_invariance",
+          "lambdaResidual",
+          "immirziLambdaResidual",
+          "cell_volume_4d_length_rescaling",
+          "any_target_lambda_achievable_by_cell_volume_calibration",
+          "cell_volume_calibration_injective",
+          "immirzi_and_cell_volume_scale_degeneracy",
+          "fourHingeMean",
+          "default_valency_scaffold_calibration_spread",
+          "symTensorComponents",
+          "traceFreeSymComponents",
+          "four_dim_symmetric_tensor_component_counts",
+          "diagonalEinsteinMeanResidual",
+          "diagonalEinsteinSqResidual",
+          "anisotropic_curvature_vanishing_scalar_mean_fence",
+          "anisotropic_profile_violates_tensorial_einstein",
+          "diagonal_einstein_iff_sq_residual_zero",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/CosmologicalCouplingReplay.lean at sha256 8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/CosmologicalCouplingReplay.lean",
+            "sha256": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677"
+          }
+        ]
+      },
+      "sha256": "a5f460b7b51efda88cd8cb785a309de925af2062ede2f8c4e17c1b5bc66df4a3"
     }
   ],
-  "current_contract": "cee49a1c3b60605721faceb6bd2492f08e0a310e4ef1443c72f81b8b7381a3cc",
-  "current_scoring": "f1183b9c4d019c6d79eb445935e86dbcd7cabb8e38f4c9a7f81c32185252b9b4",
+  "current_contract": "a5f460b7b51efda88cd8cb785a309de925af2062ede2f8c4e17c1b5bc66df4a3",
+  "current_scoring": "9d82ba5051f11d1c23e198d4535bcb27790c805484b3d247436bbd636e285730",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0106-registration": "7629a0d16466cb33dae4908ee3aaca316e2880d0c7be2a026a8f67f486d6047d",
@@ -512,6 +568,57 @@
       "original_paths": [
         "lean4/Tfqm/CosmologicalCouplingReplay.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Tfqm/CosmologicalCouplingReplay.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/CosmologicalCouplingReplay.lean\",\n    \"sha256\": \"8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 279,\n    \"size_bytes\": 15067,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/CosmologicalCouplingReplay.lean\",\n      \"sha256\": \"8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/CosmologicalCouplingReplay.lean",
+          "sha256": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 279,
+          "size_bytes": 15067,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/CosmologicalCouplingReplay.lean",
+            "sha256": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677"
+          }
+        ]
+      },
+      "sha256": "9d82ba5051f11d1c23e198d4535bcb27790c805484b3d247436bbd636e285730"
     }
   ]
 }

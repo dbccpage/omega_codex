@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/InnerSeparability.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/InnerSeparability.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/InnerSeparability.lean",
+      "path": "fm/lean/Math/WitnessedDifference/InnerSeparability.lean",
       "sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/InnerSeparability.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/InnerSeparability.lean",
+        "path": "fm/lean/Math/WitnessedDifference/InnerSeparability.lean",
         "sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/InnerSeparability.lean (229 lines, 10179 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/InnerSeparability.lean (229 lines, 10179 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -90,10 +90,58 @@
         ]
       },
       "sha256": "c9a96f38e678ee60292c7e93d0d4914e97fe2863ae756adf5a9204c0f27434c4"
+    },
+    {
+      "bytes": 1404,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/InnerSeparability.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/InnerSeparability.lean\",\n    \"sha256\": \"ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/InnerSeparability.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/InnerSeparability.lean\",\n      \"sha256\": \"ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/InnerSeparability.lean (229 lines, 10179 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Split\",\n    \"MixLaw\",\n    \"split_scale_two_square\",\n    \"split_mixing\",\n    \"split_square_keeps\",\n    \"MLaw\",\n    \"MPrimeLaw\",\n    \"m_law_iff\",\n    \"m_law_counterexample\",\n    \"mprime_law_iff\",\n    \"mprime_law_iff_quarter_turn\",\n    \"certificate\",\n    \"q3\",\n    \"mod3_certificate_without_background\",\n    \"outer_mixing_not_enough\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/InnerSeparability.lean",
+          "sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/InnerSeparability.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/InnerSeparability.lean",
+            "sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/InnerSeparability.lean (229 lines, 10179 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Split",
+          "MixLaw",
+          "split_scale_two_square",
+          "split_mixing",
+          "split_square_keeps",
+          "MLaw",
+          "MPrimeLaw",
+          "m_law_iff",
+          "m_law_counterexample",
+          "mprime_law_iff",
+          "mprime_law_iff_quarter_turn",
+          "certificate",
+          "q3",
+          "mod3_certificate_without_background",
+          "outer_mixing_not_enough"
+        ]
+      },
+      "sha256": "7e7c3039b33bb25a47eb5626a09a156c4542237d1aaefc011019922e0e9242f9"
     }
   ],
-  "current_contract": "c9a96f38e678ee60292c7e93d0d4914e97fe2863ae756adf5a9204c0f27434c4",
-  "current_scoring": "3826b114891f261c6077c9dcf7b4121fd099898fb58241645a7f4a09bea24266",
+  "current_contract": "7e7c3039b33bb25a47eb5626a09a156c4542237d1aaefc011019922e0e9242f9",
+  "current_scoring": "f39248019337d881cf8920ab55baa396762b2936ac8a1bafa66aac7a729e25b0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -147,6 +195,56 @@
         "score_token": null
       },
       "sha256": "3826b114891f261c6077c9dcf7b4121fd099898fb58241645a7f4a09bea24266"
+    },
+    {
+      "bytes": 1049,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/InnerSeparability.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/InnerSeparability.lean\",\n    \"sha256\": \"ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/InnerSeparability.lean\",\n      \"sha256\": \"ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 229,\n    \"size_bytes\": 10179,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/InnerSeparability.lean",
+          "sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/InnerSeparability.lean",
+            "sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 229,
+          "size_bytes": 10179,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f39248019337d881cf8920ab55baa396762b2936ac8a1bafa66aac7a729e25b0"
     }
   ]
 }

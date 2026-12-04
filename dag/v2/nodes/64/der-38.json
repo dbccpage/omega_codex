@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CochainTransport.lean",
+      "file": "fm/lean/Math/WitnessedDifference/CochainTransport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CochainTransport",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_cochain_transport_verification.json",
@@ -106,19 +106,19 @@
     {
       "content_sha256": "d17a12fcec95282938d87f1103381ae2d66991396949d4f50b75d33b357b717e",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/TransportRecovery.lean",
+      "path": "fm/lean/Studies/N06Wdp/LggrTransportRecovery/TransportRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "6c1a6fba8a6a30fc13f3b648234896f572f361744989b6b2c92ea59be54c6d40",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/Statements.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N06Wdp/LggrTransportRecovery/Statements.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "9de1b507152997bb541b94e6a31d0d42f4ca49ebc19639b2e1515701ab2ed579",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N06Wdp/LggrTransportRecovery/Oracle.lean",
       "role": "document_reference"
     },
     {
@@ -177,8 +177,8 @@
   ],
   "revision": 6,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/CochainTransport.lean, Repairs add d x y means there exists r with y = add x (d r). For arbitrary Type carriers and supplied binary operations, repair_transport sends repairs across maps preserving the operation and commuting with d; composed_square composes two commuting squares; retraction_reflects_repair pulls a target repair back when the backward map preserves the operation, commutes with d, and is a left inverse of the forward cochain map; homotopy_agrees_on_closed_classes gives a repair between two maps under the explicitly supplied filler, zero and right-unit laws on a closed input. These four declarations are the actual module inventory; no standalone pullback, coboundary_pullback or coboundary_diff_transport declaration is claimed. The LGGR C19/C20 package at dag/derivations/06_wdp/lggr_transport_recovery/recovery.json applies the retraction theorem to exact-image repair with right-projection operations, reuses the original generic collision lemma and DER-208 chord-drop results, and retains all source conjuncts. Noninjectivity excludes a left inverse but alone does not exclude reflection of exactness; the chord-drop fixture supplies that failure. Native Lean and exact rational Rust checks cover this transport slice, including the distinct original zero-projection JSON fixture. The Rust matrix checker requires both commuting squares and both degreewise left inverses, a stronger contract than the generic Lean reflection theorem. This is no claim of a full LGGR CLI migration, rational rank theorem, physical interpretation or LGGR retirement.",
-  "statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa",
+  "statement": "In fm/lean/Math/WitnessedDifference/CochainTransport.lean, Repairs add d x y means there exists r with y = add x (d r). For arbitrary Type carriers and supplied binary operations, repair_transport sends repairs across maps preserving the operation and commuting with d; composed_square composes two commuting squares; retraction_reflects_repair pulls a target repair back when the backward map preserves the operation, commutes with d, and is a left inverse of the forward cochain map; homotopy_agrees_on_closed_classes gives a repair between two maps under the explicitly supplied filler, zero and right-unit laws on a closed input. These four declarations are the actual module inventory; no standalone pullback, coboundary_pullback or coboundary_diff_transport declaration is claimed. The LGGR C19/C20 package at dag/derivations/06_wdp/lggr_transport_recovery/recovery.json applies the retraction theorem to exact-image repair with right-projection operations, reuses the original generic collision lemma and DER-208 chord-drop results, and retains all source conjuncts. Noninjectivity excludes a left inverse but alone does not exclude reflection of exactness; the chord-drop fixture supplies that failure. Native Lean and exact rational Rust checks cover this transport slice, including the distinct original zero-projection JSON fixture. The Rust matrix checker requires both commuting squares and both degreewise left inverses, a stronger contract than the generic Lean reflection theorem. This is no claim of a full LGGR CLI migration, rational rank theorem, physical interpretation or LGGR retirement.",
+  "statement_sha256": "296814301538be4cf156c4509456ee0f4ee396cc2d6c84f8f2f2f9860c142fb7",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

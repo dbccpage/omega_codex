@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ThresholdTheoremImport.lean`
+### Lean: `fm/lean/ProofChecks/ThresholdTheoremImport.lean`
 
-- file: [lean4/ThresholdTheoremImport.lean](../../../../../../lean4/ThresholdTheoremImport.lean)
+- file: [fm/lean/ProofChecks/ThresholdTheoremImport.lean](../../../../../../lean4/ThresholdTheoremImport.lean)
 - sha256 (`bytes`): `b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json (ThresholdTheoremImport), record TFQ-1318
 - replay: `verified`

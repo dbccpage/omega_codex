@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ComputationC3NoFixedBound.lean`
+### Lean: `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean`
 
-- file: [lean4/ComputationC3NoFixedBound.lean](../../../../../../lean4/ComputationC3NoFixedBound.lean)
+- file: [fm/lean/Math/Computation/ComputationC3NoFixedBound.lean](../../../../../../lean4/ComputationC3NoFixedBound.lean)
 - sha256 (`bytes`): `3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c3-no-fixed-bound_lean_replay.json (ComputationC3NoFixedBound), receipt dag/derivations/evidence/lean_receipts/pr_383_round2_replay.json (ComputationC3NoFixedBound), record TFQ-1295
 - replay: `verified`

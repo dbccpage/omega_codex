@@ -26,21 +26,21 @@
       "propext"
     ],
     "local_import_source_sha256": {
-      "lean4/TransitionProbability.lean": "c1049f591250df2dfcb3f87f2f7a8c4e2b3ba51949d08f86a3d53d23fcf82b42",
-      "lean4/FiniteWignerSimilarity.lean": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
-      "lean4/FiniteWignerTheorem.lean": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
-      "lean4/FiniteWignerKernel.lean": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab",
-      "lean4/BornHermitianCarrier.lean": "ce59c8f922be95483f8e6c6319d92dfcca15244f23067af62a2564419e388336",
-      "lean4/BornEffectValuation.lean": "667f6f7a73ca630a4c395a424a68398c9daebfba404d5284abe56dfdbe2955cc",
-      "lean4/BornGaussRat.lean": "b3cd5a1f31afc2f074455cc29337108b57366739b707668448f2328d16c2c056",
-      "lean4/BornHermitianPsdDecomposition.lean": "35fe7beaeab4e29cc2c0b710a911d403aa1a573db5634e9c92af9618ce16eb32",
-      "lean4/SectorFormHermitian.lean": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
+      "fm/lean/Math/QuantumInfo/TransitionProbability.lean": "c1049f591250df2dfcb3f87f2f7a8c4e2b3ba51949d08f86a3d53d23fcf82b42",
+      "fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
+      "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
+      "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab",
+      "fm/lean/BornHermitianCarrier.lean": "ce59c8f922be95483f8e6c6319d92dfcca15244f23067af62a2564419e388336",
+      "fm/lean/BornEffectValuation.lean": "667f6f7a73ca630a4c395a424a68398c9daebfba404d5284abe56dfdbe2955cc",
+      "fm/lean/BornGaussRat.lean": "b3cd5a1f31afc2f074455cc29337108b57366739b707668448f2328d16c2c056",
+      "fm/lean/BornHermitianPsdDecomposition.lean": "35fe7beaeab4e29cc2c0b710a911d403aa1a573db5634e9c92af9618ce16eb32",
+      "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
     },
     "results": [
       {
         "module": "TransitionProbability",
         "dag_node": "L1-IMP-TRANSITION-PROBABILITY-LAW",
-        "source": "lean4/TransitionProbability.lean",
+        "source": "fm/lean/Math/QuantumInfo/TransitionProbability.lean",
         "sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
         "sha256_after_build": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
         "source_unchanged_during_build": true,

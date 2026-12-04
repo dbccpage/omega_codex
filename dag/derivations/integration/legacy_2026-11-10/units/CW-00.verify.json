@@ -2,7 +2,7 @@
  "corrections": [
   {"id": "CW-00/feasibility-not-authority", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "Omega evaluation_does_not_determine_authorization only shows const-true report cannot decode Bool id; CW's authorized=evaluated&&mandate and transmit/revise no-promotion (rfl) have no Omega twin."},
-  {"id": "CW-00/feasibility-not-authority", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization", "new": "lean4/WitnessedDifference/WdpBatch13.lean:o05_authorization_firewall_and_policy_enforcement_separation (closer analogue)",
+  {"id": "CW-00/feasibility-not-authority", "field": "omega_counterpart", "old": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization", "new": "fm/lean/WitnessedDifference/WdpBatch13.lean:o05_authorization_firewall_and_policy_enforcement_separation (closer analogue)",
    "evidence": "o05 separates software-verified/permitted from institutional jurisdiction, the nearest Omega form of 'feasibility is not authority'; still not the same statement."},
   {"id": "CW-00/full-signature-impossibility-certificate", "field": "status", "old": "prose_only", "new": "python_checked",
    "evidence": "claims.md ACT-06: 'Prose proof; independent certificate checker tested' (test_budget_and_no_solution_separate)."}

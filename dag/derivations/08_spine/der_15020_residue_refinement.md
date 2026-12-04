@@ -6,7 +6,7 @@ stage: "08_spine"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ResidueRefinement"
-lean_file: "lean4/WitnessedDifference/ResidueRefinement.lean"
+lean_file: "fm/lean/WitnessedDifference/ResidueRefinement.lean"
 parents:
   - "DER-13004"
   - "DER-13005"
@@ -98,7 +98,7 @@ unseen-label generalization or statistical learning rate.
 
 ## 2. Lean 4 Correspondence and Dependencies
 
-Module: `WitnessedDifference.ResidueRefinement` (`lean4/WitnessedDifference/ResidueRefinement.lean`).
+Module: `WitnessedDifference.ResidueRefinement` (`fm/lean/WitnessedDifference/ResidueRefinement.lean`).
 Dependencies verified via `#print axioms` on every exported theorem: strictly within
 `{propext, Quot.sound}` (zero Mathlib, zero `Classical.choice`, zero `sorry`, zero `admit`,
 zero `native_decide`).

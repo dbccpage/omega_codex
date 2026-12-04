@@ -20,7 +20,7 @@
       "seconds": 24.29,
       "source_unchanged": true,
       "log_sha256": "c2f3877fcf08dcfc71b65ccbe3a327c6d393aeb6cfe0542729a3969f8ccee03b",
-      "source_path": "lean4/BornGaussRat.lean",
+      "source_path": "fm/lean/BornGaussRat.lean",
       "output_path": "dag/research/pr500_review/BornGaussRat.txt"
     },
     {
@@ -30,7 +30,7 @@
       "seconds": 12.29,
       "source_unchanged": true,
       "log_sha256": "0ad31ceded84855fc843f5357ef532d3cd86b34c1d9e0a2c087d6531b6c48bea",
-      "source_path": "lean4/BornGaussianRationalFrameObstruction.lean",
+      "source_path": "fm/lean/BornGaussianRationalFrameObstruction.lean",
       "output_path": "dag/research/pr500_review/BornGaussianRationalFrameObstruction.txt"
     },
     {
@@ -40,7 +40,7 @@
       "seconds": 35.03,
       "source_unchanged": true,
       "log_sha256": "0267a8acaa7eee3662c0e515a4fd8648a459f60cdaf0141063a8a16fe43cb7be",
-      "source_path": "lean4/BornGaussianFrameRays.lean",
+      "source_path": "fm/lean/BornGaussianFrameRays.lean",
       "output_path": "dag/research/pr500_review/BornGaussianFrameRays.txt"
     },
     {
@@ -50,7 +50,7 @@
       "seconds": 98.83,
       "source_unchanged": true,
       "log_sha256": "5df666fed96dd28c02cbc4423d9d4aa952a7ffbf3cd9c48f62ca3f93ce8170e6",
-      "source_path": "lean4/BornGaussianTomographyReduction.lean",
+      "source_path": "fm/lean/BornGaussianTomographyReduction.lean",
       "output_path": "dag/research/pr500_review/BornGaussianTomographyReduction.txt"
     },
     {
@@ -60,7 +60,7 @@
       "seconds": 19.99,
       "source_unchanged": true,
       "log_sha256": "6b41e01b8e7d11c785c7d2e638a2da522dfc87222a424d293d152b7fffbf3014",
-      "source_path": "lean4/BornGaussianParallelogramRigidity.lean",
+      "source_path": "fm/lean/BornGaussianParallelogramRigidity.lean",
       "output_path": "dag/research/pr500_review/BornGaussianParallelogramRigidity.txt"
     },
     {
@@ -90,7 +90,7 @@
       "seconds": 24.15,
       "source_unchanged": true,
       "log_sha256": "e35763d42f9274c7450bff70a2a87d70b6ef9f7b9bbc54e00dc68bf7ad4a248c",
-      "source_path": "lean4/GleasonGaussianBridge.lean",
+      "source_path": "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
       "output_path": "dag/research/pr500_review/GleasonGaussianBridge.txt"
     }
   ],

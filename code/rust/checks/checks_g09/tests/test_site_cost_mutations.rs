@@ -39,7 +39,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/PhaseKernels/SiteCost.lean", "SiteCostMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/PhaseKernels/SiteCost.lean", "SiteCostMutant.lean") }
 }
 
 #[test]

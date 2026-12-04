@@ -3,13 +3,13 @@
   "source": "lean4/Computation/BoundaryProjectionBridge.lean",
   "source_sha256": "d76f951b7aa0c986686c29fd0b7c5ea5d20a65166687a0f3a2c86224b89accfd",
   "direct_imports": {
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-    "lean4/BookedPhase/Kernel.lean": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "fm/lean/Math/BookedPhase/Kernel.lean": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b",
     "lean4/Computation/FanoRetractionAndMatchgates.lean": "ac101cbb2ef279090e675ad8a6053ea53c302ca577d3c9bcd6cf732e2d79ca2d",
     "lean4/Computation/CountDerivLowerBounds.lean": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
   },
   "import_closure": {
-    "lean4/BookedPhase/Kernel.lean": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b",
+    "fm/lean/Math/BookedPhase/Kernel.lean": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b",
     "lean4/Computation/CountDerivLowerBounds.lean": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26",
     "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
     "lean4/Computation/FanoRetractionAndMatchgates.lean": "ac101cbb2ef279090e675ad8a6053ea53c302ca577d3c9bcd6cf732e2d79ca2d",
@@ -21,10 +21,10 @@
     "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
     "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
     "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
-    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

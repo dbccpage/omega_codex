@@ -598,9 +598,9 @@ Source paths in this digest are intake names. [source_pin_manifest.json](source_
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/lean.json
 
 - path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/lean.json
-- statement: The receipt says `"verified": true` for `lean4/WitnessedDifference/EdgeWithoutNodes.lean`, source SHA-256 `465012b4306b211659e898c9d84be20f42e4cad575bd6c976ebb873e3e368f96`, toolchain `leanprover/lean4:v4.33.0`, `theorems_checked` 7. Allowed axioms are `Quot.sound` and `propext`. Five declarations have an empty dependency list; `path_has_one_junction` uses `propext`; `no_local_junction_classifier` uses `propext` and `Quot.sound`.
+- statement: The receipt says `"verified": true` for `fm/lean/EdgeWithoutNodes.lean`, source SHA-256 `465012b4306b211659e898c9d84be20f42e4cad575bd6c976ebb873e3e368f96`, toolchain `leanprover/lean4:v4.33.0`, `theorems_checked` 7. Allowed axioms are `Quot.sound` and `propext`. Five declarations have an empty dependency list; `path_has_one_junction` uses `propext`; `no_local_junction_classifier` uses `propext` and `Quot.sound`.
 - scope: The receipt's own scope string is "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim." The import closure lists only `IncidenceIdentity.lean`. It does not restate the mathematical claim of the seven theorems.
-- depends_on: Direct import `lean4/IncidenceIdentity.lean` at SHA-256 `a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd`. `scoped_lakefile_sha256` `30c2153e5a7c3258d0b2ef4ab7d3b3f5fd0c25d11cd1af13b0c5b0e1a2845a1c`.
+- depends_on: Direct import `fm/lean/IncidenceIdentity.lean` at SHA-256 `a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd`. `scoped_lakefile_sha256` `30c2153e5a7c3258d0b2ef4ab7d3b3f5fd0c25d11cd1af13b0c5b0e1a2845a1c`.
 - gap: The census is not a global minimality claim and not a physical execution. It does not discharge `OWE-05`.
 
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/mark_byte_positions.md

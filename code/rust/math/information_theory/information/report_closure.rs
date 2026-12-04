@@ -1,6 +1,6 @@
 //! Closure under shared reports (Milestone 10.3, DER-13004).
 //!
-//! Rust form of `lean4/Reasoning/ReportClosure.lean`. A readout is recoverable
+//! Rust form of `fm/lean/Math/Reasoning/ReportClosure.lean`. A readout is recoverable
 //! from a family of jointly used reports exactly when no two records that every
 //! report identifies differ in the readout. [`closure_check`] returns the
 //! decoder on joint reports, a typed shape refusal when tables do not share one

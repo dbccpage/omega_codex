@@ -59,7 +59,7 @@ Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.TwoMoves`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.TwoMoves` (`lean4/WitnessedDifference/TwoMoves.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
+Establish and check the invariant declarations in `WitnessedDifference.TwoMoves` (`fm/lean/Math/WitnessedDifference/TwoMoves.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.TwoMoves` (`9` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch08_multiplicity_weight.py` within the declared finite discrete model.
@@ -73,7 +73,7 @@ Establish and check the invariant declarations in `WitnessedDifference.TwoMoves`
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.TwoMoves`
-- **Source File**: `lean4/WitnessedDifference/TwoMoves.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/TwoMoves.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

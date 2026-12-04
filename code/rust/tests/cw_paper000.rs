@@ -86,7 +86,7 @@ fn paper000_fixtures_recompute() {
 #[test]
 fn paper000_axioms_and_node_ids() {
     harness::check_module(
-        "lean4/CognitiveWarfare/Paper000Relational.lean",
+        "fm/lean/CognitiveWarfare/Paper000Relational.lean",
         "CognitiveWarfare.Paper000Relational",
         "Paper000Relational",
         55,

@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general, U0F_4 (cost floor only; markF 2 non-iso absent)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general, U0F_4 (cost floor only; markF 2 non-iso absent)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Cost-1 floor is in Omega; the reading-F binary-diagonal tie markF 2 and its non-isomorphism to U0F are not. Ports to Regime4/Iso4."
@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_perm_invariant"
    },
    "verdict": "REFERENCE",
    "reason": "Relabelling control for F5; Omega's permutation invariance covers the transport; no separate value."
@@ -83,7 +83,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:genesis_mark_not_separable4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:genesis_mark_not_separable4"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as genesis_mark_not_separable4 (registry L57-textbook-04/mu2-unique-F)."
@@ -99,7 +99,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mu2_unique_F_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mu2_unique_F_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's general-phi version subsumes it (registry L57-textbook-01/mu2-unique-mark)."
@@ -199,7 +199,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:index_is_not_a_function_of_the_reached_regime, demand_can_cease"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:index_is_not_a_function_of_the_reached_regime, demand_can_cease"
    },
    "verdict": "DUPLICATE",
    "reason": "Registry L57-research-19/idx-countermodels; copy of the 19L57G1 source."
@@ -215,7 +215,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:first_demand_unique (uniqueness only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:first_demand_unique (uniqueness only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Registry L57-research-19/idx-least-witness-existence already queues the existence half; reuse that slice, not a new one."
@@ -267,7 +267,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_perm_invariant"
    },
    "verdict": "REFERENCE",
    "reason": "Finite invariance check of a declared adapter; Omega proves permutation invariance of separability in general."
@@ -301,7 +301,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:closed_baseline_reading_l_and_f_tree_census (TFQ-0449)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:closed_baseline_reading_l_and_f_tree_census (TFQ-0449)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Omega records node and branch counts but not tie widths; a bounded observation to note as OWED, not a theorem."
@@ -353,7 +353,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AxiomReport.lean"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Registry L57-lean4-code/parked-audit (REFERENCE); copy of 19L57G1 CI."
@@ -404,7 +404,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (hollow tetrahedron, boundary of 4-simplex only)"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (hollow tetrahedron, boundary of 4-simplex only)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Errors in source demo dossiers; Omega should record them so the false Betti claims are never cited. No new theorem."

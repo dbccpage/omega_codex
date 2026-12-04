@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `237845e8-d091-5e0a-a268-9e4a89500a20`  
 > **Parent Derivation(s)**: TFQ-0591  
-> **Lean 4 Correspondence**: `WitnessedDifference.PolicyObserverAdapter` (`lean4/WitnessedDifference/PolicyObserverAdapter.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PolicyObserverAdapter` (`fm/lean/WitnessedDifference/PolicyObserverAdapter.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch15_authority_isolation.py` (`evaluate_ch15`)  
 
 ---
@@ -59,7 +59,7 @@ Maintain strict firewall preventing authority claims from overriding failed math
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch6`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch6.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch6.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch6.receipt_verification_independent_of_jurisdiction`

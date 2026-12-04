@@ -4,7 +4,7 @@
   "title": "Probe acquisition: exact n(n-1)/2 adaptive lower bound, split into lower bound and sufficiency",
   "depends_on": "S17 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/ProbeAcquisition.lean"
+   "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean"
   ],
   "unit_slices": [
    {
@@ -24,7 +24,7 @@
      "OWE-07"
     ],
     "depends_on_omega": [
-     "lean4/RetentionAndRefusal.lean (FactorsOn)"
+     "fm/lean/RetentionAndRefusal.lean (FactorsOn)"
     ],
     "est_decls": 35
    },
@@ -35,7 +35,7 @@
     "goal": "Core-only Lean: equality-probe protocols, run_congr, merge adversary, no_acquisition_below_half_square and complete-table sufficiency giving acquisition_cost_exact; record task/class/cost.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/ProbeAcquisition.lean",
+     "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
      "docs/wdp_probe_acquisition_verification.json",
      "dag node DER-122 (new)"
     ],
@@ -182,7 +182,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch7.lean:allPairsCount (arithmetic only)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:allPairsCount (arithmetic only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -239,7 +239,7 @@
   "title": "Assert/demur policy and scoped authorization",
   "depends_on": "S17 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/ScopedAuthorization.lean"
+   "fm/lean/WitnessedDifference/ScopedAuthorization.lean"
   ],
   "unit_slices": [
    {
@@ -249,14 +249,14 @@
     "goal": "respond with retained residuals, demurred claim always known, ScopedSound as named admission with knowsB greatest, authorization/determination not correctness, pair-claim outcome asymmetry.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/ScopedAuthorization.lean"
+     "fm/lean/WitnessedDifference/ScopedAuthorization.lean"
     ],
     "dag_attach": [
      "DER-82"
     ],
     "depends_on_omega": [
      "lean4/WitnessedDifference/InstitutionKnowledge.lean (slice 2)",
-     "lean4/WitnessedDifference/ProposalAdmissionBridge.lean"
+     "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean"
     ],
     "est_decls": 25
    },
@@ -267,7 +267,7 @@
     "goal": "Lean lemmas determination_not_truth, knowsB largest scoped-sound rule, authorization_not_correctness, same_never_established; link from TFQ-0570/TFQ-0592 firewall prose.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/FamilyKnowledge.lean (section)",
+     "fm/lean/FamilyKnowledge.lean (section)",
      "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md"
     ],
     "dag_attach": [
@@ -341,7 +341,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -358,7 +358,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization (related, different statement)"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization (related, different statement)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -422,7 +422,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch7.lean:identity_is_index_not_profile_u0f"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:identity_is_index_not_profile_u0f"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -446,7 +446,7 @@
   "title": "Regime4 uncollapse-by-mention and requirement-refused recollapse",
   "depends_on": "S23 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/Regime4Uncollapse.lean (or a new section only if the file is new",
+   "fm/lean/WitnessedDifference/Regime4Uncollapse.lean (or a new section only if the file is new",
    "do not edit MinimalSeparation.lean)"
   ],
   "unit_slices": [
@@ -457,7 +457,7 @@
     "goal": "Prove on Regime4: one admitted item uncollapses only if it is an instance mentioning a target datum; mention not sufficient; instance recollapse fails validResponse4 via reqs.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse4.lean"
+     "fm/lean/Studies/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse4.lean"
     ],
     "dag_attach": [
      "DER-06",
@@ -475,7 +475,7 @@
     "goal": "Port uncollapse_family_sep_iff and the mention-only uncollapse criterion onto Omega's Regime4/applyDelta4, plus family_index_dependence.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse.lean"
+     "fm/lean/Studies/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse.lean"
     ],
     "dag_attach": [
      "DER-06",
@@ -518,7 +518,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness, validResponse4"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness, validResponse4"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -532,7 +532,7 @@
     "admissions": [],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:separable4 (wf ctx restricts slots, not compared data)"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4 (wf ctx restricts slots, not compared data)"
     },
     "verdict": "INTEGRATE_CHECK",
     "verifier_corrections": []
@@ -549,7 +549,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -589,7 +589,7 @@
   "title": "Path-dependent cost: additive vs exact costs over an action, commit-order witness",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/PathDependentCost.lean"
+   "fm/lean/Math/WitnessedDifference/PathDependentCost.lean"
   ],
   "unit_slices": [
    {
@@ -599,7 +599,7 @@
     "goal": "Core-only Lean module proving additive costs = edge weightings, the two-route exactness test, monotone closed-walk stationarity, and the Nat x Bool commit-early/late non-exact countermodel.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/PathDependentCost.lean",
+     "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
      "docs/path_dependent_cost_verification.json",
      "dag node DER-xx (new)"
     ],
@@ -607,7 +607,7 @@
      "OWE-03"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/SemiringTransport.lean (cite holonomy_telescope as the vertex-potential special case)"
+     "fm/lean/Math/WitnessedDifference/SemiringTransport.lean (cite holonomy_telescope as the vertex-potential special case)"
     ],
     "est_decls": 18
    },
@@ -678,7 +678,7 @@
     "admissions": [],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+     "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -759,7 +759,7 @@
     "admissions": [
      "two-token toy action keep/grow on Nat"
     ],
-    "omega_counterpart": "lean_decl lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; doc atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md s7.4 Unit tally",
+    "omega_counterpart": "lean_decl fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; doc atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md s7.4 Unit tally",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -801,7 +801,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
+     "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -830,7 +830,7 @@
   "title": "Prefix threads and orbit eventual periodicity",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/PrefixThreads.lean"
+   "fm/lean/Math/WitnessedDifference/PrefixThreads.lean"
   ],
   "unit_slices": [
    {
@@ -840,7 +840,7 @@
     "goal": "Port Limits.lean (thread=sequence bijection, eventual-not-compatible, even cofinal restriction, shift_not_local) and the generic orbit eventual-periodicity bound i+k<=n reusing Omega's pigeonhole.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/PrefixThreads.lean",
+     "fm/lean/Math/WitnessedDifference/PrefixThreads.lean",
      "docs/prefix_threads_verification.json",
      "OWE-10 note: topology declared, fork thread needs choice"
     ],
@@ -889,7 +889,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:restriction_composition (dyadic tower only; no thread/sequence bijection)"
+     "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean:restriction_composition (dyadic tower only; no thread/sequence bijection)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -968,7 +968,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (Bool only)"
+     "ref": "fm/lean/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (Bool only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1041,7 +1041,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DyadicPresentation.lean (dyadic tower, no thread/sequence bijection)"
+     "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean (dyadic tower, no thread/sequence bijection)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1130,7 +1130,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DyadicCompactOpen.lean:dyadicPoint (rational dyadic points, no twin valuation)"
+     "ref": "fm/lean/Math/WitnessedDifference/DyadicCompactOpen.lean:dyadicPoint (rational dyadic points, no twin valuation)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1154,7 +1154,7 @@
   "title": "Simulation into a monotone host: cycle core collapse",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/SimulationCycleCollapse.lean"
+   "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean"
   ],
   "unit_slices": [
    {
@@ -1164,7 +1164,7 @@
     "goal": "Core-only Lean: Sim (enc, tr, comm), composition, replay square, and a host-generic theorem that a source cycle collapses core under a size-monotone host; instances: faithful counter, Bool swap, Int period-4 step.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+     "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
      "docs/simulation_cycle_collapse_verification.json",
      "dag node addition DER-127 (or next free id)"
     ],
@@ -1173,7 +1173,7 @@
      "IMG-09"
     ],
     "depends_on_omega": [
-     "lean4/InternalMetatheory.lean (strict_measure_no_return, for the cross-reference only)"
+     "fm/lean/Studies/InternalMetatheory.lean (strict_measure_no_return, for the cross-reference only)"
     ],
     "est_decls": 14
    },
@@ -1229,7 +1229,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
@@ -1267,7 +1267,7 @@
      "keep-or-grow measure supplied",
      "core projection supplied"
     ],
-    "omega_counterpart": "lean_decl lean4/InternalMetatheory.lean:strict_measure_no_return,PlusStep (strict special case, DER-18)",
+    "omega_counterpart": "lean_decl fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return,PlusStep (strict special case, DER-18)",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -1287,7 +1287,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:Transport"
+     "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:Transport"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1359,7 +1359,7 @@
   "title": "Footprint-derived commuting squares (adapter to commuting_swap_preserves_run)",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/FootprintCommutation.lean"
+   "fm/lean/Math/WitnessedDifference/FootprintCommutation.lean"
   ],
   "unit_slices": [
    {
@@ -1369,7 +1369,7 @@
     "goal": "Derive commutation of two state maps from disjoint read/write footprints (Bernstein) over a locus-indexed carrier, with write-write and read-write countermodels; feed commuting_swap_preserves_run.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/FootprintCommutation.lean",
+     "fm/lean/Math/WitnessedDifference/FootprintCommutation.lean",
      "docs/footprint_commutation_verification.json"
     ],
     "dag_attach": [
@@ -1415,7 +1415,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (assumes commutation, does not derive it)"
+     "ref": "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (assumes commutation, does not derive it)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1481,7 +1481,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
+     "ref": "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -1515,7 +1515,7 @@
      "two loci only",
      "destutter projection chosen as readout"
     ],
-    "omega_counterpart": "lean_decl lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (partial: outcome-level swap only)",
+    "omega_counterpart": "lean_decl fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (partial: outcome-level swap only)",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -1543,7 +1543,7 @@
   "title": "Cancellation certificate iff per-magnitude domination, plus refusal check",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/CancellationCertificate.lean",
+   "fm/lean/Math/WitnessedDifference/CancellationCertificate.lean",
    "scripts/check_certificate_refusal.py"
   ],
   "unit_slices": [
@@ -1554,7 +1554,7 @@
     "goal": "Port certificate_iff_dominated for Int lists (pairs of opposites plus single-signed residual) with the [-2,-2,-1,2,2,2] countermodel and the bounded census.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/CancellationCertificate.lean"
+     "fm/lean/Math/WitnessedDifference/CancellationCertificate.lean"
     ],
     "dag_attach": [
      "DER-71",
@@ -1666,7 +1666,7 @@
   "title": "Presentation-family base, then family closure naturality",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/FamilyClosureNaturality.lean"
+   "fm/lean/FamilyClosureNaturality.lean"
   ],
   "unit_slices": [
    {
@@ -1676,7 +1676,7 @@
     "goal": "Core-Lean module: words with formal inverses over a declared family of presentation isomorphisms; prove natural_iff_natural_closure and has_natural_section_iff on the transported bundle.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+     "fm/lean/FamilyClosureNaturality.lean",
      "docs/family_closure_naturality_verification.json",
      "dag node DER-130 (new) child of DER-15"
     ],
@@ -1753,7 +1753,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc"
+     "ref": "fm/lean/GenerativeHistoryCompression.lean:Path.comp_assoc"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -1786,7 +1786,7 @@
   "title": "Flat family into heterogeneous family: section-existence iff",
   "depends_on": "S40a",
   "targets": [
-   "lean4/WitnessedDifference/FamilyEmbedding.lean"
+   "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean"
   ],
   "unit_slices": [
    {
@@ -1796,7 +1796,7 @@
     "goal": "Reconstruct minimal DiffObs/PresIso/Family/HFamily, prove natural_section_iff_embed with transport lemmas, plus obstructed and clean two-object fixtures.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/FamilyEmbedding.lean",
+     "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
      "docs/family_embedding_verification.json",
      "dag node extending DER-15 + OWED residual for heterogeneous carriers"
     ],
@@ -1854,7 +1854,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
+     "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1928,7 +1928,7 @@
   "title": "Many-object natural sections: forest and holonomy criterion",
   "depends_on": "S40a",
   "targets": [
-   "lean4/WitnessedDifference/NaturalSectionHolonomy.lean"
+   "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean"
   ],
   "unit_slices": [
    {
@@ -1938,7 +1938,7 @@
     "goal": "Reconstruct walks, transport bijection, forest generator iff and holonomy iff over Omega's AdmissiblePair, recover DER-15 as the one-object case, plus the chain/square/star hop fixture.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+     "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean",
      "docs/wdp_natural_section_holonomy_verification.json",
      "dag node DER-132 (extends DER-15)"
     ],
@@ -2035,7 +2035,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (holonomy invariance under marked gauge)"
+     "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean (holonomy invariance under marked gauge)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2088,7 +2088,7 @@
   "title": "Chord square: section iff faces flat, and the exact repair price",
   "depends_on": "S40c",
   "targets": [
-   "lean4/WitnessedDifference/ChordSquareRepairPrice.lean"
+   "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean"
   ],
   "unit_slices": [
    {
@@ -2098,7 +2098,7 @@
     "goal": "Port the chord-square group-valued family: outer flux = sum of face fluxes, section iff both faces flat, outer-blind countermodel, and support-mass repair trichotomy (0 / <=1 / <=2).",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+     "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean",
      "scripts or code check for Z_N survey N<=4"
     ],
     "dag_attach": [
@@ -2161,7 +2161,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant"
+     "ref": "fm/lean/AmplitudeBridge.lean:holonomy_gauge_invariant"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2196,7 +2196,7 @@
   "title": "RungRegime history-recursive round counts, recurrence and timing",
   "depends_on": "S24 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/RungRoundCounts.lean"
+   "fm/lean/WitnessedDifference/RungRoundCounts.lean"
   ],
   "unit_slices": [
    {
@@ -2206,7 +2206,7 @@
     "goal": "Prove growths/rest/changes_counted, still_of_no_changes, no_return_class, recurrence_is_stutter, counts_of_class, counts_not_of_class, naming_bounded, pinned_by_requirement.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/RungRoundCounts.lean"
+     "fm/lean/WitnessedDifference/RungRoundCounts.lean"
     ],
     "dag_attach": [
      "DER-73"
@@ -2231,7 +2231,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2248,7 +2248,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:no_return_class_and_recurrence_is_stutter"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:no_return_class_and_recurrence_is_stutter"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2262,7 +2262,7 @@
     "admissions": [
      "Lean reading R2L holds the requirement (differs from Python reading)"
     ],
-    "omega_counterpart": "lean_decl lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels",
+    "omega_counterpart": "lean_decl fm/lean/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -2305,7 +2305,7 @@
   "title": "Genesis iso transport: E3/E4 carried on the Lean side (E6 stays OPEN)",
   "depends_on": "S24 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/GenesisIsoTransport.lean"
+   "fm/lean/WitnessedDifference/GenesisIsoTransport.lean"
   ],
   "unit_slices": [
    {
@@ -2359,7 +2359,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch9.lean:readsPairOrbit, checkedInvariantOnRectangle"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:readsPairOrbit, checkedInvariantOnRectangle"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2375,7 +2375,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial (allApartStake at baseR2L proxy)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial (allApartStake at baseR2L proxy)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2394,7 +2394,7 @@
   "title": "Stake demand inertia over full sealed contexts",
   "depends_on": "S24 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/StakeDemandInertia.lean"
+   "fm/lean/WitnessedDifference/StakeDemandInertia.lean"
   ],
   "unit_slices": [
    {
@@ -2404,7 +2404,7 @@
     "goal": "Prop Demand over WdpBatch9 RungRegime with wf contexts; prove label-locality, supply/impose/admitForm inertia, demands_replay_inert, no first demand under inert runs.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/StakeDemandInertia.lean",
+     "fm/lean/WitnessedDifference/StakeDemandInertia.lean",
      "docs/wdp_stake_demand_inertia_verification.json",
      "dag node DER-xx (extends DER-72)"
     ],
@@ -2507,7 +2507,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2525,7 +2525,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool_false_of_no_insts"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool_false_of_no_insts"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2544,7 +2544,7 @@
   "title": "Two-ness floor and step-keep over all histories",
   "depends_on": "S24 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/TwoNessFloor.lean"
+   "fm/lean/WitnessedDifference/TwoNessFloor.lean"
   ],
   "unit_slices": [
    {
@@ -2554,7 +2554,7 @@
     "goal": "Prove HoldsTwo (Prop, wf contexts) needs >=2 data, a form and an instance; every genesis history reaching it has >=4 events (attained); four kinds keep it; inst/rule can lose it.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/TwoNessFloor.lean",
+     "fm/lean/WitnessedDifference/TwoNessFloor.lean",
      "docs/wdp_twoness_floor_verification.json"
     ],
     "dag_attach": [
@@ -2580,7 +2580,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch9.lean:stepRung_elems_le/replayRung_elems_le"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:stepRung_elems_le/replayRung_elems_le"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2598,7 +2598,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2615,7 +2615,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2633,7 +2633,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:holdsTwoBool"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:holdsTwoBool"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2652,7 +2652,7 @@
   "title": "Separation needs a mentioning instance",
   "depends_on": "S24 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/SeparationNeedsMention.lean"
+   "fm/lean/WitnessedDifference/SeparationNeedsMention.lean"
   ],
   "unit_slices": [
    {
@@ -2662,7 +2662,7 @@
     "goal": "Prove step_wf, collapsed_step_keep, derivable_inst_unmentioned and separation_needs_mention / collapse_needs_mention_or_rule over RungRegime histories.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+     "fm/lean/WitnessedDifference/SeparationNeedsMention.lean",
      "docs/wdp_separation_needs_mention_verification.json"
     ],
     "dag_attach": [
@@ -2724,7 +2724,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
@@ -2748,7 +2748,7 @@
   "title": "Exact changing-count succession on RungRegime",
   "depends_on": "S24 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/RungSuccessionCount.lean"
+   "fm/lean/WitnessedDifference/RungSuccessionCount.lean"
   ],
   "unit_slices": [
    {
@@ -2758,7 +2758,7 @@
     "goal": "Prove size r = size b + changes b h along replayRung, its path-free/given-base/from-genesis corollaries, changes<=admitting<=length, the three non-definability countermodels and regime no_return.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/RungSuccessionCount.lean",
+     "fm/lean/WitnessedDifference/RungSuccessionCount.lean",
      "docs/wdp_rung_succession_count_verification.json"
     ],
     "dag_attach": [
@@ -2784,7 +2784,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:stepRung_change_eq_elems_diff (one step); WdpBatch9.lean:replayRung_elems_le (inequality only)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:stepRung_change_eq_elems_diff (one step); WdpBatch9.lean:replayRung_elems_le (inequality only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2812,7 +2812,7 @@
     "admissions": [],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels (concrete equalities only)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels (concrete equalities only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2826,7 +2826,7 @@
     "admissions": [],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2840,7 +2840,7 @@
     "admissions": [],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:admittingCount_le_everyCount"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:admittingCount_le_everyCount"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2875,7 +2875,7 @@
   "title": "Binary-regime separability is row/column visibility",
   "depends_on": "S24 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/BinaryVisibility.lean"
+   "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean"
   ],
   "unit_slices": [
    {
@@ -2885,7 +2885,7 @@
     "goal": "Define a binary regime with wf contexts, prove separable_iff_visible, collapsed_iff_not_visible, row/column redundancy, and the A-internal / W-collapsed two-point exhibits.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/BinaryVisibility.lean",
+     "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
      "docs/wdp_binary_visibility_verification.json"
     ],
     "dag_attach": [
@@ -2912,7 +2912,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false (decision by context enumeration only)"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false (decision by context enumeration only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2947,7 +2947,7 @@
   "title": "Automorphism fixer meet along sealed events",
   "depends_on": "S42",
   "targets": [
-   "lean4/WitnessedDifference/RungAutomorphismMeet.lean"
+   "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean"
   ],
   "unit_slices": [
    {
@@ -2957,7 +2957,7 @@
     "goal": "On RungRegime with an Iso structure, prove supply_keeps, datum_lift, form_lift, inst/rule/req meet theorems and the six loss/gain witnesses.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/RungAutomorphismMeet.lean"
+     "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean"
     ],
     "dag_attach": [
      "DER-72"
@@ -3037,7 +3037,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (admitInst only, S3 count)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (admitInst only, S3 count)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3056,7 +3056,7 @@
   "title": "Support-lawful diagonal over InternalMetatheory World",
   "depends_on": "S28 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/LawfulDiagonal.lean"
+   "fm/lean/WitnessedDifference/LawfulDiagonal.lean"
   ],
   "unit_slices": [
    {
@@ -3066,7 +3066,7 @@
     "goal": "Add Lawful, indexWorld, opDiag, tower_persists_operational, opDiag_not_lawful, lawful_escape_iff, lawful_no_escape, plus a lemma that diagEvent agrees in supp with step at (genesis, note 0).",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/LawfulDiagonal.lean",
+     "fm/lean/WitnessedDifference/LawfulDiagonal.lean",
      "docs/lawful_diagonal_verification.json",
      "dag node DER-17 extension"
     ],
@@ -3092,7 +3092,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:tower_persists (differs only in notes)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:tower_persists (differs only in notes)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3124,7 +3124,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists_at_every_stage (DER-17)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists_at_every_stage (DER-17)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -3143,7 +3143,7 @@
   "title": "InterpreterVerdict: verdict-level interpreter boundary on Omega World, and well-formed reachable separation witness",
   "depends_on": "S49a",
   "targets": [
-   "lean4/InterpreterVerdict.lean (root lean_lib)"
+   "fm/lean/Studies/InterpreterVerdict.lean (root lean_lib)"
   ],
   "unit_slices": [
    {
@@ -3153,7 +3153,7 @@
     "goal": "Reconstruct V1,V2,V2s,V3,V3l,V4,V5,V6,V8,V9 over InternalMetatheory World/interpStep: one-guard verdict, derived apartness VSep, collapse obstruction, alignment countermodel, guard-needed lemma.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/InterpreterVerdict.lean",
+     "fm/lean/Studies/InterpreterVerdict.lean",
      "docs/interpreter_verdict_verification.json",
      "dag: new DER node extending DER-17 (+ admission entry for Interprets/Quotes laws)"
     ],
@@ -3174,7 +3174,7 @@
     "goal": "Add a WF predicate for InternalMetatheory World, prove wf_interpStep for non-require guards, the genesis witness leaves WF, and accWorld separation with WF outcomes.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/InterpreterVerdict.lean (section) or lean4/InterpreterVerdictWF.lean"
+     "fm/lean/Studies/InterpreterVerdict.lean (section) or lean4/InterpreterVerdictWF.lean"
     ],
     "dag_attach": [
      "DER-17"
@@ -3198,7 +3198,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:interpStep, quiescentB, obstructedB (definitions only; theorem absent)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:interpStep, quiescentB, obstructedB (definitions only; theorem absent)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3215,7 +3215,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists (diagonal form, not verdict form)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists (diagonal form, not verdict form)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3229,7 +3229,7 @@
     "admissions": [
      "NoOutside.support_quiescent"
     ],
-    "omega_counterpart": "lean4/InternalMetatheory.lean:effectual_outside_dichotomy (quiescence conjunct at h=[])",
+    "omega_counterpart": "fm/lean/Studies/InternalMetatheory.lean:effectual_outside_dichotomy (quiescence conjunct at h=[])",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -3250,7 +3250,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:interp_describe (self-description only)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:interp_describe (self-description only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3281,7 +3281,7 @@
      "carrier Option ConstitutionDesc (65 occurrences)",
      "Bool decide for cotransitivity"
     ],
-    "omega_counterpart": "lean4/PrimitiveDifference.lean:Irrefl; evalOpt is lean4/InternalMetatheory.lean:evalOpt",
+    "omega_counterpart": "fm/lean/PrimitiveDifference.lean:Irrefl; evalOpt is fm/lean/Studies/InternalMetatheory.lean:evalOpt",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -3301,7 +3301,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne (generic Irrefl lemma only)"
+     "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne (generic Irrefl lemma only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3317,7 +3317,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:guard_independence_six_countermodels (probe-level, not quiescence-level)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:guard_independence_six_countermodels (probe-level, not quiescence-level)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3347,7 +3347,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:interp_describe (kernel case only)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:interp_describe (kernel case only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3404,7 +3404,7 @@
   "title": "Pair-level feedback cost: record state projecting onto AdmissionCount (sixteenth seed)",
   "depends_on": "S15 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/FeedbackRecordCost.lean"
+   "fm/lean/WitnessedDifference/FeedbackRecordCost.lean"
   ],
   "unit_slices": [
    {
@@ -3414,7 +3414,7 @@
     "goal": "Rebuild RSt (core-only token lists), Step16, projection to AdmissionCount.Step, potential +-1, fewest_changes16, no_fall_on_shortest, admission_costs_three, size fails off empty record",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+     "fm/lean/WitnessedDifference/FeedbackRecordCost.lean",
      "docs/wdp_feedback_record_cost_verification.json",
      "dag node DER-144 (pair-level refinement of DER-70)"
     ],
@@ -3444,7 +3444,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Step"
+     "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:Step"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3486,7 +3486,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+     "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3507,7 +3507,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+     "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3638,7 +3638,7 @@
   "title": "Feedback irreversibility and non-termination",
   "depends_on": "H01",
   "targets": [
-   "lean4/WitnessedDifference/FeedbackRecordReach.lean"
+   "fm/lean/WitnessedDifference/FeedbackRecordReach.lean"
   ],
   "unit_slices": [
    {
@@ -3648,7 +3648,7 @@
     "goal": "On the slice-1 state: mass monotone via projection, one_way16 and has-term criterion failure, two-change cycles and Reach16.unbounded, result16_iff (reachable iff WF)",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+     "fm/lean/WitnessedDifference/FeedbackRecordReach.lean",
      "docs/wdp_feedback_record_reach_verification.json"
     ],
     "dag_attach": [
@@ -3678,7 +3678,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_run_mass_monotone"
+     "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:every_run_mass_monotone"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3760,7 +3760,7 @@
   "title": "Identification is undone in one change iff a term is bare",
   "depends_on": "S15 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/IdentificationUndo.lean"
+   "fm/lean/WitnessedDifference/IdentificationUndo.lean"
   ],
   "unit_slices": [
    {
@@ -3770,7 +3770,7 @@
     "goal": "Core Lean: leftover classification of each change (C-L1) and the bare-term criterion via the bare-count invariant, with tenth and twelfth instances; discharges tenth O1.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/IdentificationUndo.lean",
+     "fm/lean/WitnessedDifference/IdentificationUndo.lean",
      "docs/wdp_identification_undo_verification.json",
      "dag node addition (DERIVED) under IMG-09"
     ],
@@ -3866,7 +3866,7 @@
   "title": "Carrying-map history and colouring-number monotonicity",
   "depends_on": "S01 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/CarryingMapObstruction.lean"
+   "fm/lean/WitnessedDifference/CarryingMapObstruction.lean"
   ],
   "unit_slices": [
    {
@@ -3876,7 +3876,7 @@
     "goal": "Under identify/add changes, every history yields a relation homomorphism; obstructions persist along sequences; the fewest independent-class split number never decreases.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/CarryingMapObstruction.lean"
+     "fm/lean/WitnessedDifference/CarryingMapObstruction.lean"
     ],
     "dag_attach": [
      "TFQ-0537",
@@ -3953,7 +3953,7 @@
   "title": "Filled marks: additive cost, parity failure, identify-dependent reachability (seeds 24/25); must not assume the OWED S13 carrier translation",
   "depends_on": "S13 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/FilledMarkCost.lean"
+   "fm/lean/WitnessedDifference/FilledMarkCost.lean"
   ],
   "unit_slices": [
    {
@@ -3963,7 +3963,7 @@
     "goal": "Loop-mark balance/told criterion and not_told_cases; cost = cost3 + #fills for loop and triple fills; parity-failure witnesses; persistence under C-I1 (24) vs vanishing (25) reach criteria",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/FilledMarkCost.lean",
+     "fm/lean/WitnessedDifference/FilledMarkCost.lean",
      "docs/wdp_filled_mark_cost_verification.json"
     ],
     "dag_attach": [
@@ -3992,7 +3992,7 @@
      "chosen C-F1: filling marks x and asserts nothing",
      "FSt with F : Nat -> Bool"
     ],
-    "omega_counterpart": "partial: lean4/WitnessedDifference/WdpBatch4.lean:same24_balances_iff (balance is a Same24 invariant)",
+    "omega_counterpart": "partial: fm/lean/WitnessedDifference/WdpBatch4.lean:same24_balances_iff (balance is a Same24 invariant)",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -4098,7 +4098,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Source25PairTransport.lean:sourceStep (steps only, no reachability)"
+     "ref": "fm/lean/WitnessedDifference/Source25PairTransport.lean:sourceStep (steps only, no reachability)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -4117,7 +4117,7 @@
   "title": "Additive reachability = containment, unique length, no return",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/AdditiveReachContainment.lean"
+   "fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean"
   ],
   "unit_slices": [
    {
@@ -4127,7 +4127,7 @@
     "goal": "Core-only states: additions-only steps raise size by 1; reach iff containment; unique length; antisymmetry; counted variant with pointwise multiplicity, conservative on simple states.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+     "fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean",
      "docs/wdp_additive_reach_containment_verification.json"
     ],
     "dag_attach": [
@@ -4170,7 +4170,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18, general strict-measure version)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return (DER-18, general strict-measure version)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []

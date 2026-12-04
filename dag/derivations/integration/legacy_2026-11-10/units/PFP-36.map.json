@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:amp_gauge (Int phase cochains only)"
+    "ref": "fm/lean/AmplitudeBridge.lean:amp_gauge (Int phase cochains only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same as PFP-31/walk-transport-covariance. Omega's amp_gauge is Int-phase only; a nonabelian permutation covariance lemma is missing."
@@ -100,7 +100,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (DER-91)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean (DER-91)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-31/signed-cells-boundary. Omega DER-91 GeneralBoundaryCancellation.lean proves signed boundary cancellation in general."
@@ -187,7 +187,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:born_projector_mass_partition"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:born_projector_mass_partition"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-31/split-weights-born (tower_evidence v1 copy). Omega already proves projector mass partition; the restatement's non-forcing caveat matches TFQ-0579"
@@ -219,7 +219,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteProcessComposition.lean:unitary_mass_preserving"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean:unitary_mass_preserving"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-31/size-keeping-unitary (tower_evidence v1 copy). Omega already has unitary mass preservation; the shear row-sampling countermodel is a one-line led"
@@ -252,7 +252,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/TrotterCharPoly.lean (DER-49 char poly identity)"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean (DER-49 char poly identity)"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-31. Re-verified: (809/500)^2-809/500-1 = -19/250000. Omega has char-poly machinery (TrotterCharPoly.lean, DER-49)."
@@ -368,7 +368,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
+    "ref": "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-31/squares-on-every-state: bisimulation squares checked on every state, not a start state; Omega IdentificationObstruction.lean (DER-87)."
@@ -503,7 +503,7 @@
     "DER-91"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+    "fm/lean/GeneralBoundaryCancellation.lean"
    ],
    "est_decls": 10,
    "value": "high",
@@ -518,14 +518,14 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+    "fm/lean/Math/WitnessedDifference/WalkTransportCovariance.lean",
     "docs/walk_transport_covariance_verification.json"
    ],
    "dag_attach": [
     "DER-15"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/AmplitudeBridge.lean"
+    "fm/lean/AmplitudeBridge.lean"
    ],
    "est_decls": 8,
    "value": "medium",

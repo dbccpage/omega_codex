@@ -36,7 +36,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2Delta0Table,rp2Delta1Table (RP^2 coboundary tables only; no cup square)"
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2Delta0Table,rp2Delta1Table (RP^2 coboundary tables only; no cup square)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has RP^2 coboundaries and torsion (TFQ-0549) but no cochain operation; extends those tables with a nonvanishing square."
@@ -87,7 +87,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_global_table"
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_le_two_of_global_table"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves the local bound 2 and PR-box 4; a rational vector-model excess 14/5 is absent (grep 14/5: 0 hits); small decide module."
@@ -104,7 +104,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_deterministic_le"
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_deterministic_le"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves the deterministic CHSH bound 2."
@@ -122,7 +122,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Composition.lean:noSignalling_right,noSignalling_left"
+    "ref": "fm/lean/Math/WitnessedDifference/Composition.lean:noSignalling_right,noSignalling_left"
    },
    "verdict": "DUPLICATE",
    "reason": "No-signalling marginals already proved generally in Omega Composition."
@@ -140,7 +140,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "TFQ-0619 / lean4/WitnessedDifference/FiniteStateEffectReadout.lean"
+    "ref": "TFQ-0619 / fm/lean/FiniteStateEffectReadout.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Fixture instance of effect-readout normalisation already covered by Omega's finite state/effect modules; no Born-rule derivation claimed."
@@ -157,7 +157,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProjectiveFrameRigidity.lean (TFQ-0618 spectral resolution)"
+    "ref": "fm/lean/Math/WitnessedDifference/ProjectiveFrameRigidity.lean (TFQ-0618 spectral resolution)"
    },
    "verdict": "REFERENCE",
    "reason": "Instance-level spectral split; Omega covers spectral resolution in the projective-frame module."
@@ -174,7 +174,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean; lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:gmul,gconj,gnorm"
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean; fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:gmul,gconj,gnorm"
    },
    "verdict": "DUPLICATE",
    "reason": "Gaussian-rational arithmetic, norms and unitaries already exist generally in Omega."
@@ -191,7 +191,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DaggerObserverPairing.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Fixture checks of entanglement rank / reduced table; Omega has rank and dagger pairing; nothing general to port."
@@ -210,7 +210,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the tetrahedron total deficit (4 corners, k=3) symbolically; the fixture adds only exact-cosine readout."
@@ -227,7 +227,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (d2_zero_unrestricted port)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean (d2_zero_unrestricted port)"
    },
    "verdict": "DUPLICATE",
    "reason": "General signed boundary cancellation already proved in Omega for all list cells."
@@ -244,7 +244,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Orientability fixture on 19L57G1 sealed grammar (level 004); no new general fact."
@@ -261,7 +261,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle; research/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle; research/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Discrete Hodge instance; Omega has harmonic-cycle facts; fixture-only, nothing general to port."
@@ -296,7 +296,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean; DER-64"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean; DER-64"
    },
    "verdict": "DUPLICATE",
    "reason": "Gauge-covariance of holonomy is DER-64 / MarkedGaugeTransport in Omega, proved generally."
@@ -349,7 +349,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+    "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Odd-cycle parity frustration already proved in Omega LocalCompatibility."
@@ -365,7 +365,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible,glued_report_unique"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible,glued_report_unique"
    },
    "verdict": "DUPLICATE",
    "reason": "Gluing/sheaf condition proved generally in Omega ObserverDescent (DER-43)."
@@ -382,7 +382,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:dot,commutation_quotient_dimension"
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:dot,commutation_quotient_dimension"
    },
    "verdict": "REFERENCE",
    "reason": "Symplectic commutation already in Omega's toric module; the repetition-code fixture adds nothing general."
@@ -399,7 +399,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/TrotterCharPoly.lean; DER-49"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean; DER-49"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has characteristic polynomials (DER-49); fixtures add the scope-fence refusal pattern only."
@@ -433,7 +433,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Probability.lean:sum_normalizedMultiplicity; lean4/WitnessedDifference/ClassicalCorner.lean:IsStochastic"
+    "ref": "fm/lean/Math/WitnessedDifference/Probability.lean:sum_normalizedMultiplicity; fm/lean/Math/WitnessedDifference/ClassicalCorner.lean:IsStochastic"
    },
    "verdict": "REFERENCE",
    "reason": "Finite stochastic normalisation already in Omega; fixture updates add nothing general."
@@ -484,7 +484,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean (primal-dual repair, DER-50)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean (primal-dual repair, DER-50)"
    },
    "verdict": "REFERENCE",
    "reason": "Zero-gap certificate on one fixture; Omega has primal-dual repair duality."
@@ -517,7 +517,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Composition.lean; lean4/WitnessedDifference/PresentationCompletion.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/Composition.lean; fm/lean/Math/WitnessedDifference/PresentationCompletion.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Structural table audits; Omega has path categories and presentation completion (DER-31); no general new fact."
@@ -533,7 +533,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RelationalRetention.lean; lean4/WitnessedDifference/CochainTransport.lean:homotopy_agrees_on_closed_classes"
+    "ref": "fm/lean/Math/WitnessedDifference/RelationalRetention.lean; fm/lean/Math/WitnessedDifference/CochainTransport.lean:homotopy_agrees_on_closed_classes"
    },
    "verdict": "DUPLICATE",
    "reason": "Simulation/bisimulation (DER-35) and homotopy-on-classes already proved generally in Omega."
@@ -549,7 +549,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:obstruction_empty_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:obstruction_empty_iff_fiber_constant"
    },
    "verdict": "REFERENCE",
    "reason": "Loss-ledger fixture of presentation descent; Omega's Descent covers the fact."
@@ -565,7 +565,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:local_to_global_confluence; DER-89"
+    "ref": "fm/lean/LocalToGlobalConfluence.lean:local_to_global_confluence; DER-89"
    },
    "verdict": "REFERENCE",
    "reason": "Critical-pair replay fixture; Newman lemma is DER-89 in Omega."
@@ -599,7 +599,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Cancellation-certificate audit; covered in spirit by Omega's boundary cancellation."
@@ -617,7 +617,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean (Horn derivations, TFQ-0691)"
+    "ref": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean (Horn derivations, TFQ-0691)"
    },
    "verdict": "REFERENCE",
    "reason": "Proof-replay fixtures; Omega's ExecutableReasoning covers derivation soundness generally."
@@ -634,7 +634,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean (ranked termination, TFQ-0652)"
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean (ranked termination, TFQ-0652)"
    },
    "verdict": "REFERENCE",
    "reason": "Execution-replay fixtures; Omega has ranked-termination certificates."
@@ -719,7 +719,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisConstruction.lean:literal_supply_replay"
+    "ref": "fm/lean/WitnessedDifference/GenesisConstruction.lean:literal_supply_replay"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves replay retains the literal supply \"<>\" generally."
@@ -737,7 +737,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
    },
    "verdict": "REFERENCE",
    "reason": "Matches claim L57-research-16 (mu1 6/10, mu2 2) if a class is a mirror pair of minima; counts are in classes."
@@ -808,7 +808,7 @@
     "TFQ-0549"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/WdpBatch2.lean"
+    "fm/lean/Math/WitnessedDifference/WdpBatch2.lean"
    ],
    "est_decls": 10,
    "value": "medium",
@@ -830,7 +830,7 @@
     "DER-84"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/EmpiricalModel.lean"
+    "fm/lean/EmpiricalModel.lean"
    ],
    "est_decls": 5,
    "value": "medium",

@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/LocalToGlobalConfluence.lean"],
+    sources: &["fm/lean/LocalToGlobalConfluence.lean"],
     mutant_file: "LocalToGlobalConfluenceMutant.lean",
     lake_build: Some("WitnessedDifference.LocalToGlobalConfluence"),
     timeout: Timeout::None,

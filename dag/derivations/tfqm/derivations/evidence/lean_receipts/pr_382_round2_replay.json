@@ -20,7 +20,7 @@
       {
         "module": "MajoranaLegacyCarrierRetraction",
         "dag_node": "MAJ-LEGACY-CARRIER-RETRACTION",
-        "source": "lean4/MajoranaLegacyCarrierRetraction.lean",
+        "source": "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean",
         "sha256": "81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06",
         "sha256_after_build": "81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06",
         "source_unchanged_during_build": true,

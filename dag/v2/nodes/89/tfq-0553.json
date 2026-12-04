@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ObserverResolution.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ObserverResolution",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_resolution_verification.json",

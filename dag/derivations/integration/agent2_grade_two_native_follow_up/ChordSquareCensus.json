@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeTwo/ChordSquareCensus.lean",
+  "source": "fm/lean/Math/Reasoning/GradeTwo/ChordSquareCensus.lean",
   "source_sha256": "d8a3b83def734d69b0d8f3bc79cc1001601eebfe7056e4c49f79ff7251a37cf2",
   "direct_imports": {},
   "import_closure": {},

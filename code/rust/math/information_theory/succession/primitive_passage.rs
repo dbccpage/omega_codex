@@ -1,6 +1,6 @@
 //! DER-250 (PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP).
 //!
-//! Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrimitivePassage.lean`
+//! Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/PrimitivePassage.lean`
 //! (`zeroP_cons`, `obstP_factors`, `obst_of_gates`, `gates_of_obst`,
 //! `obstP_reads_three_stores`, `undeclared_gates`, `obs_gates_not_both_false`,
 //! `strict_gate_entails_declared`, `obst_requires_observation`, `obst_agrees_when_declared`,

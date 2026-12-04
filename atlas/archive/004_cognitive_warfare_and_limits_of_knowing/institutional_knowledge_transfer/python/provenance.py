@@ -62,7 +62,7 @@ def make(g):
     for p in ["AGENTS.md","CONTRIBUTING.md","lean-toolchain","lakefile.toml","dag/derivation_dag.json","code/rust/Cargo.toml","code/cognitive_warfare/Cargo.toml",
               "code/cognitive_warfare/src/institution.rs","code/cognitive_warfare/src/institutional_correction.rs","code/cognitive_warfare/src/situated_inquiry.rs",
               "code/cognitive_warfare/src/report_fibers.rs","code/cognitive_warfare/src/minimum_rsi.rs","code/rust/src/lib.rs",
-              "lean4/RetentionAndRefusal.lean","lean4/WitnessedDifference/SequentialRetention.lean"]:paths.add(p)
+              "fm/lean/RetentionAndRefusal.lean","fm/lean/Math/WitnessedDifference/SequentialRetention.lean"]:paths.add(p)
     for p in list(lggr.glob("*.json"))+list((OUT/"audit/formal").glob("*.md"))+list((OUT/"audit/encounters").glob("*.md")):
         paths.add(rel(p))
     for p in (OUT/"receipts").glob("formal*.json"):paths.add(rel(p))

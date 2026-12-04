@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:World, sepB, satB, violB, quiescentB"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:World, sepB, satB, violB, quiescentB"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega InternalMetatheory already carries the identical World and decidable observation semantics."
@@ -35,7 +35,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:demandAtPairBool, Stake (sibling on RungRegime, not on World)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:demandAtPairBool, Stake (sibling on RungRegime, not on World)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Demand-as-read-off-state over InternalMetatheory.World is absent; WdpBatch10 has a stake analogue on a different state."
@@ -85,7 +85,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts (RungRegime analogue, needs insts=[])"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts (RungRegime analogue, needs insts=[])"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "General World-level version (any views, any C) is stronger than the RungRegime special case in WdpBatch10."
@@ -135,7 +135,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:free_stake_carries_no_demand"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:free_stake_carries_no_demand"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Matching negative on World; Omega has the RungRegime freeStake analogue only."
@@ -233,7 +233,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:equivariant_fixed_point_preserved"
+    "ref": "fm/lean/TorsorAndOperations.lean:equivariant_fixed_point_preserved"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement (sigma single map vs act g family; trivial specialization)."
@@ -267,7 +267,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:swap3_deterministic_vs_multi_offer"
+    "ref": "fm/lean/TorsorAndOperations.lean:swap3_deterministic_vs_multi_offer"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega swap3/offer12 theorem bundles all three facts (DER-03)."
@@ -317,7 +317,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:swap3_deterministic_vs_multi_offer (Fin 3 size-2 case only)"
+    "ref": "fm/lean/TorsorAndOperations.lean:swap3_deterministic_vs_multi_offer (Fin 3 size-2 case only)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Extends DER-03 price-2 instance to a priced finite carrier with task, class and cost stated."
@@ -399,7 +399,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (admission/budget accounting, different state)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean (admission/budget accounting, different state)"
    },
    "verdict": "REFERENCE",
    "reason": "Resource bookkeeping identities by definition; Omega already has budget-conservation identities (DER-70)."
@@ -451,7 +451,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean (dyadic tower, no thread/sequence bijection)"
+    "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean (dyadic tower, no thread/sequence bijection)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Constructive inverse-limit = sequence space is missing in Omega and is the base for twin quotient results."
@@ -585,7 +585,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicCompactOpen.lean:dyadicPoint (rational dyadic points, no twin valuation)"
+    "ref": "fm/lean/Math/WitnessedDifference/DyadicCompactOpen.lean:dyadicPoint (rational dyadic points, no twin valuation)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Links twins to dyadic readout; small."
@@ -650,7 +650,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne (irreflexive class only)"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne (irreflexive class only)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Well-formed minimum (task, class, cost stated) with retained tie; not in Omega."
@@ -699,7 +699,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:generation_never_dries"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:generation_never_dries"
    },
    "verdict": "REFERENCE",
    "reason": "Restates sealed results; Omega already has generation_never_dries; nothing new to prove."
@@ -717,7 +717,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:Stake, StakeLabel, demandAtPairBool"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:Stake, StakeLabel, demandAtPairBool"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega WdpBatch10 already formalises the apart/same/free stake with demand read-off."
@@ -878,7 +878,7 @@
    ],
    "kind": "check_script",
    "target_paths": [
-    "lean4/TorsorAndOperations.lean (floor_iterated)",
+    "fm/lean/TorsorAndOperations.lean (floor_iterated)",
     "audit/checks/symmetry_floor_carrier.py"
    ],
    "dag_attach": [

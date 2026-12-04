@@ -1,6 +1,6 @@
 //! Milestone 10.3 (DER-13002, DER-13003): report descent, memory bounds and
 //! additive transport, replayed in exact integers against the Lean fixtures of
-//! `lean4/Reasoning/ReportDescent.lean` and `lean4/Reasoning/WalkHolonomy.lean`.
+//! `fm/lean/ReportDescent.lean` and `fm/lean/WalkHolonomy.lean`.
 //! The overflow regressions run under both overflow-check settings
 //! (`cargo test` and `cargo test --release`).
 

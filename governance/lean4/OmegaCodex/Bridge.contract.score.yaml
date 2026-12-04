@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/OmegaCodex/Bridge.lean",
+  "artifact": "fm/lean/Math/OmegaCodex/Bridge.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/OmegaCodex/Bridge.lean",
+      "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
       "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f",
       "language": "Lean 4"
     },
@@ -80,7 +80,7 @@
       "rational_chsh_example_scaled"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/OmegaCodex/Bridge.lean at sha256 845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f.",
+      "Source identity and static declaration census bound to fm/lean/Math/OmegaCodex/Bridge.lean at sha256 845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -89,13 +89,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/OmegaCodex/Bridge.lean",
+        "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
         "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f"
       }
     ]
   },
-  "current_contract": "c147e92be3b8727bd59f94ce7ee8ce73296a3ec4a7c430c384e84cc94ec13ca6",
-  "current_scoring": "09c3d8ca197d8b01565277456e573d17d70adcd0d25ad754f04fa1697ce5fa84",
+  "current_contract": "2f6e85935e82875dfac0c92b18bb65f230a55060e375dde64db5bf1adbc15050",
+  "current_scoring": "d677ac0da48290f9cfc85e874e3c575f19e2f4ad992748f95b2c42f485f73bf9",
   "contract_history": [
     {
       "sha256": "c147e92be3b8727bd59f94ce7ee8ce73296a3ec4a7c430c384e84cc94ec13ca6",
@@ -196,6 +196,106 @@
       "original_paths": [
         "lean4/OmegaCodex/Bridge.lean"
       ]
+    },
+    {
+      "bytes": 2642,
+      "original_paths": [
+        "fm/lean/Math/OmegaCodex/Bridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/OmegaCodex/Bridge.lean\",\n    \"sha256\": \"845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:OmegaCodex:Bridge\",\n  \"symbols\": [\n    \"Rt2\",\n    \"rt2zero\",\n    \"rt2one\",\n    \"sqrt2\",\n    \"rt2add\",\n    \"rt2sub\",\n    \"rt2mul\",\n    \"rt2conj\",\n    \"rt2double\",\n    \"rt2pos\",\n    \"rt2lt\",\n    \"sqrt2_squares_to_two\",\n    \"conj_involutive\",\n    \"sqrt2_times\",\n    \"rt2double_add\",\n    \"gQuad\",\n    \"gConj\",\n    \"gMid2\",\n    \"cmpPlus\",\n    \"cmpMinus\",\n    \"quartic_rival_not_conserved\",\n    \"c1\",\n    \"c2\",\n    \"conjugate_state_divergence\",\n    \"conjugate_readout_reverses_order\",\n    \"cross_identity\",\n    \"quadratic_readout_conserves\",\n    \"quadratic_readout_sqrt2_homogeneous\",\n    \"quadratic_readout_conserves_normalized\",\n    \"Sqrt2Homogeneous\",\n    \"quadratic_readout_is_sqrt2_homogeneous\",\n    \"grid\",\n    \"conservesOn\",\n    \"conservation_on_grid\",\n    \"conjugate_sqrt2_homogeneous_on_grid\",\n    \"rt2mul_comm\",\n    \"rt2conj_mul\",\n    \"rt2mul_assoc\",\n    \"gConj_mul\",\n    \"gMid_not_multiplicative\",\n    \"quadCapacity\",\n    \"quadCapacity_conserves\",\n    \"quadCapacity_nonneg\",\n    \"quadCapacity_reciprocity\",\n    \"countCapacity_violates_law\",\n    \"polarization_identity\",\n    \"sum_sq_identity\",\n    \"gram_pairing_is_polarization\",\n    \"gram_capacity_conserves\",\n    \"no_integer_scalar_squares_to_two\",\n    \"shared_part_has_no_integer_normalizer\",\n    \"pairing_from_law\",\n    \"counting_third_order_sum_zero\",\n    \"indefiniteCapacity\",\n    \"indefinite_capacity_conserves\",\n    \"weak_positivity_does_not_give_pairing\",\n    \"no_counting_symmetry_mixes_sectors\",\n    \"ratCap\",\n    \"ratF\",\n    \"ratG\",\n    \"ratCap_conserves\",\n    \"sq_scale\",\n    \"ratProbe_bound\",\n    \"ratF_bound\",\n    \"ratG_bound\",\n    \"rational_chsh_example_scaled\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/OmegaCodex/Bridge.lean at sha256 845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/OmegaCodex/Bridge.lean\",\n      \"sha256\": \"845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
+          "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:OmegaCodex:Bridge",
+        "symbols": [
+          "Rt2",
+          "rt2zero",
+          "rt2one",
+          "sqrt2",
+          "rt2add",
+          "rt2sub",
+          "rt2mul",
+          "rt2conj",
+          "rt2double",
+          "rt2pos",
+          "rt2lt",
+          "sqrt2_squares_to_two",
+          "conj_involutive",
+          "sqrt2_times",
+          "rt2double_add",
+          "gQuad",
+          "gConj",
+          "gMid2",
+          "cmpPlus",
+          "cmpMinus",
+          "quartic_rival_not_conserved",
+          "c1",
+          "c2",
+          "conjugate_state_divergence",
+          "conjugate_readout_reverses_order",
+          "cross_identity",
+          "quadratic_readout_conserves",
+          "quadratic_readout_sqrt2_homogeneous",
+          "quadratic_readout_conserves_normalized",
+          "Sqrt2Homogeneous",
+          "quadratic_readout_is_sqrt2_homogeneous",
+          "grid",
+          "conservesOn",
+          "conservation_on_grid",
+          "conjugate_sqrt2_homogeneous_on_grid",
+          "rt2mul_comm",
+          "rt2conj_mul",
+          "rt2mul_assoc",
+          "gConj_mul",
+          "gMid_not_multiplicative",
+          "quadCapacity",
+          "quadCapacity_conserves",
+          "quadCapacity_nonneg",
+          "quadCapacity_reciprocity",
+          "countCapacity_violates_law",
+          "polarization_identity",
+          "sum_sq_identity",
+          "gram_pairing_is_polarization",
+          "gram_capacity_conserves",
+          "no_integer_scalar_squares_to_two",
+          "shared_part_has_no_integer_normalizer",
+          "pairing_from_law",
+          "counting_third_order_sum_zero",
+          "indefiniteCapacity",
+          "indefinite_capacity_conserves",
+          "weak_positivity_does_not_give_pairing",
+          "no_counting_symmetry_mixes_sectors",
+          "ratCap",
+          "ratF",
+          "ratG",
+          "ratCap_conserves",
+          "sq_scale",
+          "ratProbe_bound",
+          "ratF_bound",
+          "ratG_bound",
+          "rational_chsh_example_scaled"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/OmegaCodex/Bridge.lean at sha256 845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
+            "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f"
+          }
+        ]
+      },
+      "sha256": "2f6e85935e82875dfac0c92b18bb65f230a55060e375dde64db5bf1adbc15050"
     }
   ],
   "scoring_history": [
@@ -249,6 +349,57 @@
       "original_paths": [
         "lean4/OmegaCodex/Bridge.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Math/OmegaCodex/Bridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/OmegaCodex/Bridge.lean\",\n    \"sha256\": \"845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 457,\n    \"size_bytes\": 20077,\n    \"theorem_count\": 40,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 66\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/OmegaCodex/Bridge.lean\",\n      \"sha256\": \"845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
+          "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 457,
+          "size_bytes": 20077,
+          "theorem_count": 40,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 66
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
+            "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f"
+          }
+        ]
+      },
+      "sha256": "d677ac0da48290f9cfc85e874e3c575f19e2f4ad992748f95b2c42f485f73bf9"
     }
   ]
 }

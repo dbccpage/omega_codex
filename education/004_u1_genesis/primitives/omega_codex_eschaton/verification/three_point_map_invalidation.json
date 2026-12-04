@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean"
+      "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean"
     ]
   ],
   "exit_codes": [
@@ -19,7 +19,7 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+    "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/DiffInterface.lean": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469"
   },
   "lakefile_sha256_lf": "222703cf75d2ecc28957544692ec9758647bec53d36c48fc7a4164f2081097d3",

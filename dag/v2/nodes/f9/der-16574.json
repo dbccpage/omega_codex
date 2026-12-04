@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+      "file": "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.MetricInducedReggeHolonomy",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",

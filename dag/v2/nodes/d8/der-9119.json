@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "lean4/WitnessedDifference/LggrIDefectKindNormalForm.lean",
+      "file": "fm/lean/WitnessedDifference/LggrIDefectKindNormalForm.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIDefectKindNormalForm",
       "receipt_path": "dag/derivations/09_information/der_9119/evidence/lean.json",

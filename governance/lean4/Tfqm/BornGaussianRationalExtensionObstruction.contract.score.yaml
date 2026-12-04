@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/BornGaussianRationalExtensionObstruction.lean",
+  "artifact": "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/BornGaussianRationalExtensionObstruction.lean",
+      "path": "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean",
       "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33",
       "language": "Lean 4"
     },
@@ -16,7 +16,7 @@
       "no_exotic_extension"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/BornGaussianRationalExtensionObstruction.lean at sha256 aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean at sha256 aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -25,7 +25,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/BornGaussianRationalExtensionObstruction.lean",
+        "path": "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean",
         "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
       }
     ]
@@ -205,10 +205,46 @@
       "original_paths": [
         "lean4/Tfqm/BornGaussianRationalExtensionObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1219,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean\",\n    \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:BornGaussianRationalExtensionObstruction\",\n  \"symbols\": [\n    \"no_prescribed_frame_function\",\n    \"no_exotic_extension\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean at sha256 aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean\",\n      \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean",
+          "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:BornGaussianRationalExtensionObstruction",
+        "symbols": [
+          "no_prescribed_frame_function",
+          "no_exotic_extension"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean at sha256 aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean",
+            "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
+          }
+        ]
+      },
+      "sha256": "367a3136163db21a844c59e4c18d47e8be8bb36f929e43785b07fc085a11d602"
     }
   ],
-  "current_contract": "4fc466b58dec1acecc537ef3dcc980b8df6b2786162851c488d95c6883517e7e",
-  "current_scoring": "8e0c4c6d3bd71e21db900298f9808a84ecc39a19f588493911299d69828237c3",
+  "current_contract": "367a3136163db21a844c59e4c18d47e8be8bb36f929e43785b07fc085a11d602",
+  "current_scoring": "e0b2bd55df8db043b6a3ccbeae8c80b32b1a2a56bc04481d5cd8533a50da62e1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -448,6 +484,57 @@
       "original_paths": [
         "lean4/Tfqm/BornGaussianRationalExtensionObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1209,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean\",\n    \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 778,\n    \"size_bytes\": 64586,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 2\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean\",\n      \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean",
+          "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 778,
+          "size_bytes": 64586,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 2
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BornGaussianRationalExtensionObstruction.lean",
+            "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
+          }
+        ]
+      },
+      "sha256": "e0b2bd55df8db043b6a3ccbeae8c80b32b1a2a56bc04481d5cd8533a50da62e1"
     }
   ]
 }

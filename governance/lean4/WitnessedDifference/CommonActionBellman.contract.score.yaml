@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CommonActionBellman.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CommonActionBellman.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean",
       "sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CommonActionBellman.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CommonActionBellman.lean",
+        "path": "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean",
         "sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CommonActionBellman.lean (312 lines, 12361 bytes): 12 theorems/lemmas, 16 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/CommonActionBellman.lean (312 lines, 12361 bytes): 12 theorems/lemmas, 16 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -128,10 +128,77 @@
         ]
       },
       "sha256": "58bc11761e98c35874422a9af42cf5445b2679ab532c15e6baa71b5c58835ae9"
+    },
+    {
+      "bytes": 1722,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CommonActionBellman.lean\",\n    \"sha256\": \"3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CommonActionBellman.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CommonActionBellman.lean\",\n      \"sha256\": \"3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/CommonActionBellman.lean (312 lines, 12361 bytes): 12 theorems/lemmas, 16 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Model\",\n    \"common\",\n    \"splits\",\n    \"SolvesWithin\",\n    \"Fits\",\n    \"fits_mono\",\n    \"Choice\",\n    \"Row\",\n    \"ReadFits\",\n    \"worst\",\n    \"worst_fits\",\n    \"readValue\",\n    \"read_value_fits\",\n    \"ValidChoice\",\n    \"ExactRows\",\n    \"Checked\",\n    \"exact_rows_checked\",\n    \"any_plan_bounds_row\",\n    \"checked_row_constructs_plan\",\n    \"checked_row_iff_budget\",\n    \"checked_row_exact_minimum\",\n    \"checked_row_none_iff\",\n    \"bellman_certificate\",\n    \"Residual\",\n    \"worlds\",\n    \"permitted\",\n    \"children\",\n    \"model\",\n    \"price\",\n    \"table\",\n    \"affordableReadBound\",\n    \"table_exact\",\n    \"minimum_one\",\n    \"rowSignature\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean",
+          "sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CommonActionBellman.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean",
+            "sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/CommonActionBellman.lean (312 lines, 12361 bytes): 12 theorems/lemmas, 16 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Model",
+          "common",
+          "splits",
+          "SolvesWithin",
+          "Fits",
+          "fits_mono",
+          "Choice",
+          "Row",
+          "ReadFits",
+          "worst",
+          "worst_fits",
+          "readValue",
+          "read_value_fits",
+          "ValidChoice",
+          "ExactRows",
+          "Checked",
+          "exact_rows_checked",
+          "any_plan_bounds_row",
+          "checked_row_constructs_plan",
+          "checked_row_iff_budget",
+          "checked_row_exact_minimum",
+          "checked_row_none_iff",
+          "bellman_certificate",
+          "Residual",
+          "worlds",
+          "permitted",
+          "children",
+          "model",
+          "price",
+          "table",
+          "affordableReadBound",
+          "table_exact",
+          "minimum_one",
+          "rowSignature"
+        ]
+      },
+      "sha256": "974dd22e6184a9dccc574ddd53963091455ec45e9a162e2b92afeb0602be8fb7"
     }
   ],
-  "current_contract": "58bc11761e98c35874422a9af42cf5445b2679ab532c15e6baa71b5c58835ae9",
-  "current_scoring": "e508e0d32fbcc54c1f737e939e8aca2607d04197df0368d019b1f82b8b5cc420",
+  "current_contract": "974dd22e6184a9dccc574ddd53963091455ec45e9a162e2b92afeb0602be8fb7",
+  "current_scoring": "5311809c3320a39879088bc0dbba27eae9a7bcd3a8a0e0509efdc244e7ea9ac8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -185,6 +252,56 @@
         "score_token": null
       },
       "sha256": "e508e0d32fbcc54c1f737e939e8aca2607d04197df0368d019b1f82b8b5cc420"
+    },
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CommonActionBellman.lean\",\n    \"sha256\": \"3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CommonActionBellman.lean\",\n      \"sha256\": \"3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 16,\n    \"line_count\": 312,\n    \"size_bytes\": 12361,\n    \"sorry_count\": 0,\n    \"struct_count\": 6,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean",
+          "sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CommonActionBellman.lean",
+            "sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 16,
+          "line_count": 312,
+          "size_bytes": 12361,
+          "sorry_count": 0,
+          "struct_count": 6,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5311809c3320a39879088bc0dbba27eae9a7bcd3a8a0e0509efdc244e7ea9ac8"
     }
   ]
 }

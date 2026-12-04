@@ -1,7 +1,7 @@
 //! The named rays of the finite Gleason model and the ray constructions built from them.
 //!
 //! AuthorityEffect: None. Each function mirrors the Lean definition named in its comment
-//! (`lean4/BornGaussianFiniteModel.lean`).
+//! (`fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`).
 
 use crate::exact::{q, q1, qi, Q};
 use crate::gauss::{GVec, GaussRat};

@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:rename_predicate_iff (predicate-level only, no formula induction)"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean:rename_predicate_iff (predicate-level only, no formula induction)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has predicate renaming, not structural induction over a formula syntax; genuine but small theorem worth a core-only port."
@@ -101,7 +101,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (analogous context-word discrimination)"
+    "ref": "fm/lean/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (analogous context-word discrimination)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Definitional; reference is relative to a supplied intervention list. Record as an operational-specification note against DER-39, no new code."
@@ -117,7 +117,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:greatest_invariant_relation / behavioral_eq_observation"
+    "ref": "fm/lean/BehavioralQuotient.lean:greatest_invariant_relation / behavioral_eq_observation"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's BehavioralEq over all context words is stronger; decorative_distinction_rejected is h_cong itself."
@@ -134,7 +134,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Same content as Omega's equal-report/opposite-decision no-decoder theorem: a lossy projection, copied N times, cannot determine truth."
@@ -151,7 +151,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop / unpermitted_proposal_noop"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop / unpermitted_proposal_noop"
    },
    "verdict": "DUPLICATE",
    "reason": "Guarded step returning the input on failed guard is Omega's admittedStep no-op law; unfolds the definition."
@@ -286,7 +286,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:admitted_proposal_transition"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:admitted_proposal_transition"
    },
    "verdict": "REFERENCE",
    "reason": "Viability is checked by the guard and then read back; guard-implies-postcondition is already Omega's admittedStep pattern."
@@ -303,7 +303,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:unpermitted_proposal_noop"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:unpermitted_proposal_noop"
    },
    "verdict": "DUPLICATE",
    "reason": "Guarded-step refusal/no-op laws; budget monotonicity is a Nat subtraction fact. Omega covers the no-op pattern."

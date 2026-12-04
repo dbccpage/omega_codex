@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SmithCertificate.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/SmithCertificate.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SmithCertificate.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SmithCertificate.lean",
       "sha256": "0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SmithCertificate.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SmithCertificate.lean",
+        "path": "fm/lean/Math/WitnessedDifference/SmithCertificate.lean",
         "sha256": "0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SmithCertificate.lean (877 lines, 45550 bytes): 50 theorems/lemmas, 33 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/SmithCertificate.lean (877 lines, 45550 bytes): 50 theorems/lemmas, 33 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "c2a139faf5c262a7457e1c4aec11d22bbaed25ec4e4dd9c3a17f87fd634c28db"
+    },
+    {
+      "bytes": 2262,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SmithCertificate.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SmithCertificate.lean\",\n    \"sha256\": \"0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SmithCertificate.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SmithCertificate.lean\",\n      \"sha256\": \"0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/SmithCertificate.lean (877 lines, 45550 bytes): 50 theorems/lemmas, 33 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sumTo\",\n    \"sumTo_congr\",\n    \"sumTo_add\",\n    \"sumTo_mul_left\",\n    \"sumTo_zero\",\n    \"sumTo_swap\",\n    \"sumTo_single\",\n    \"sumTo_dvd\",\n    \"mul\",\n    \"mv\",\n    \"idm\",\n    \"tr\",\n    \"mv_mul\",\n    \"mul_assoc\",\n    \"mv_congr\",\n    \"mv_congr_mat\",\n    \"mv_idm\",\n    \"mv_add\",\n    \"mv_smul\",\n    \"InImage\",\n    \"InImageMod\",\n    \"not_in_image_mod_of_witness\",\n    \"not_in_image_of_witness\",\n    \"odd_weight_not_coboundary_mod2\",\n    \"SnfCert\",\n    \"Diag\",\n    \"dval\",\n    \"Chain\",\n    \"image_iff_diag_image\",\n    \"mv_diag\",\n    \"diag_image_iff\",\n    \"image_iff_divisibility\",\n    \"row_annihilates\",\n    \"cert_witness_not_in_image\",\n    \"mul_tr\",\n    \"cert_transpose\",\n    \"cert_diag_transpose\",\n    \"rank_split_identity\",\n    \"bock\",\n    \"bockstein_representative_shift\",\n    \"tbl\",\n    \"I1\",\n    \"swap2\",\n    \"I2\",\n    \"rp2CellD2\",\n    \"kleinCellD2\",\n    \"kleinCellSnf\",\n    \"torusCellD2\",\n    \"moore3D2\",\n    \"moore4D2\",\n    \"rp2_cell_cert\",\n    \"klein_cell_cert\",\n    \"torus_cell_cert\",\n    \"moore3_cert\",\n    \"rp2_cell_h1\",\n    \"klein_cell_h1\",\n    \"torus_cell_h1\",\n    \"moore3_h1\",\n    \"moore3_invisible_mod2\",\n    \"cell_torsion_witnesses\",\n    \"rp2U\",\n    \"rp2L\",\n    \"rp2V\",\n    \"rp2R\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SmithCertificate.lean",
+          "sha256": "0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SmithCertificate.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SmithCertificate.lean",
+            "sha256": "0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/SmithCertificate.lean (877 lines, 45550 bytes): 50 theorems/lemmas, 33 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sumTo",
+          "sumTo_congr",
+          "sumTo_add",
+          "sumTo_mul_left",
+          "sumTo_zero",
+          "sumTo_swap",
+          "sumTo_single",
+          "sumTo_dvd",
+          "mul",
+          "mv",
+          "idm",
+          "tr",
+          "mv_mul",
+          "mul_assoc",
+          "mv_congr",
+          "mv_congr_mat",
+          "mv_idm",
+          "mv_add",
+          "mv_smul",
+          "InImage",
+          "InImageMod",
+          "not_in_image_mod_of_witness",
+          "not_in_image_of_witness",
+          "odd_weight_not_coboundary_mod2",
+          "SnfCert",
+          "Diag",
+          "dval",
+          "Chain",
+          "image_iff_diag_image",
+          "mv_diag",
+          "diag_image_iff",
+          "image_iff_divisibility",
+          "row_annihilates",
+          "cert_witness_not_in_image",
+          "mul_tr",
+          "cert_transpose",
+          "cert_diag_transpose",
+          "rank_split_identity",
+          "bock",
+          "bockstein_representative_shift",
+          "tbl",
+          "I1",
+          "swap2",
+          "I2",
+          "rp2CellD2",
+          "kleinCellD2",
+          "kleinCellSnf",
+          "torusCellD2",
+          "moore3D2",
+          "moore4D2",
+          "rp2_cell_cert",
+          "klein_cell_cert",
+          "torus_cell_cert",
+          "moore3_cert",
+          "rp2_cell_h1",
+          "klein_cell_h1",
+          "torus_cell_h1",
+          "moore3_h1",
+          "moore3_invisible_mod2",
+          "cell_torsion_witnesses",
+          "rp2U",
+          "rp2L",
+          "rp2V",
+          "rp2R"
+        ]
+      },
+      "sha256": "28a00895075f28fdb69df0ea72c275c35f5e3faff292751dd32e96863cb3ac35"
     }
   ],
-  "current_contract": "c2a139faf5c262a7457e1c4aec11d22bbaed25ec4e4dd9c3a17f87fd634c28db",
-  "current_scoring": "79ecb55dc5e1c99ef497990f0a38201661bfc920f6485307d77088f901c28436",
+  "current_contract": "28a00895075f28fdb69df0ea72c275c35f5e3faff292751dd32e96863cb3ac35",
+  "current_scoring": "080aa36749f6c393635c0253f9620613e73cf105edf3707552e087ae6f673f9d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "79ecb55dc5e1c99ef497990f0a38201661bfc920f6485307d77088f901c28436"
+    },
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SmithCertificate.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SmithCertificate.lean\",\n    \"sha256\": \"0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SmithCertificate.lean\",\n      \"sha256\": \"0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 33,\n    \"line_count\": 877,\n    \"size_bytes\": 45550,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 50\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SmithCertificate.lean",
+          "sha256": "0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SmithCertificate.lean",
+            "sha256": "0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 33,
+          "line_count": 877,
+          "size_bytes": 45550,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 50
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "080aa36749f6c393635c0253f9620613e73cf105edf3707552e087ae6f673f9d"
     }
   ]
 }

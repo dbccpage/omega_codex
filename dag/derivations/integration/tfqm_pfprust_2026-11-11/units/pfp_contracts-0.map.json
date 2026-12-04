@@ -5,7 +5,7 @@
   "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
   "omega": "76df7a9"
  },
- "summary": "44 PFP governance contracts (five pairs are byte-identical copies under math/ and contracts_oe/) and one core_mub process packet, giving 39 results. As the plan assumes, they are indexes: they state laws and bind Rust symbols and test names, and compute nothing; most results point to Rust modules already mapped in other units, and six fusion-category results point to modules owned by gauge_field-0, which is not yet mapped (plan T17). Three laws are in no mapped module and not on main: spanning-forest attainment of graph Phi1 (solver_graph_phi1_distance.rs, which actually replays a dual, contrary to its contract), the F2 Alexander-Whitney Leibniz rule (cup_product.rs), and lift non-exactification (DDC-TAPE-09), plus a derivation note that No Free Decrease follows from the T04 step rules. Every Lean citation here is stale: the PFP pin has no lean4 directory, the Ddc.* theorems exist in no repo, and the proved_in_lean primitive-difference results are in TFQM lean4/PrimitiveDifference.lean and Omega ZeroEquivalence, which makes those contracts DUPLICATE. Other findings: the character-sum contract states the Gauss-sum norm law for characteristic 2, where it is false; one log_form required test is missing; and the MUB(6) wall packet depends on crates and a PSD artifact that are absent.",
+ "summary": "44 PFP governance contracts (five pairs are byte-identical copies under math/ and contracts_oe/) and one core_mub process packet, giving 39 results. As the plan assumes, they are indexes: they state laws and bind Rust symbols and test names, and compute nothing; most results point to Rust modules already mapped in other units, and six fusion-category results point to modules owned by gauge_field-0, which is not yet mapped (plan T17). Three laws are in no mapped module and not on main: spanning-forest attainment of graph Phi1 (solver_graph_phi1_distance.rs, which actually replays a dual, contrary to its contract), the F2 Alexander-Whitney Leibniz rule (cup_product.rs), and lift non-exactification (DDC-TAPE-09), plus a derivation note that No Free Decrease follows from the T04 step rules. Every Lean citation here is stale: the PFP pin has no lean4 directory, the Ddc.* theorems exist in no repo, and the proved_in_lean primitive-difference results are in TFQM fm/lean/PrimitiveDifference.lean and Omega ZeroEquivalence, which makes those contracts DUPLICATE. Other findings: the character-sum contract states the Gauss-sum norm law for characteristic 2, where it is false; one log_form required test is missing; and the MUB(6) wall packet depends on crates and a PSD artifact that are absent.",
  "results": [
   {
    "id": "pfp_contracts-0/mub6-wall-index",
@@ -46,7 +46,7 @@
    "best_copy": "TFQM:code/rust/src/wdp/ddc/degree_tower.rs",
    "omega_counterpart": {
     "kind": "script",
-    "ref": "scripts/check_f2_degree_tower.py:phi, in_image (MAX_EXHAUSTIVE_DOMAIN_DIM = 20, same fallback); lean4/WitnessedDifference/F2WitnessTrichotomy.lean:unit_packet, simplex_packets",
+    "ref": "scripts/check_f2_degree_tower.py:phi, in_image (MAX_EXHAUSTIVE_DOMAIN_DIM = 20, same fallback); fm/lean/Math/WitnessedDifference/F2WitnessTrichotomy.lean:unit_packet, simplex_packets",
     "gap": "none for the Hamming Phi1; the n > 20 weight-one branch is in the script"
    },
    "verdict": "DUPLICATE",
@@ -91,7 +91,7 @@
    "best_copy": "PFP:code/rust/core_functional/src/gamma_reconciliation.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "wdp_functional-0/gamma-vertex-farkas-criterion (INTEGRATE_CHECK T05); wdp_functional-1/gamma-vertex-table-sufficiency, gamma-farkas-value-gap; Omega lean4/WitnessedDifference/ComponentRepair.lean:countermodel_values_differ (TFQ-0659)",
+    "ref": "wdp_functional-0/gamma-vertex-farkas-criterion (INTEGRATE_CHECK T05); wdp_functional-1/gamma-vertex-table-sufficiency, gamma-farkas-value-gap; Omega fm/lean/Math/WitnessedDifference/ComponentRepair.lean:countermodel_values_differ (TFQ-0659)",
     "gap": "general vertex criterion, as recorded in those results"
    },
    "verdict": "REFERENCE",
@@ -116,7 +116,7 @@
    "best_copy": "PFP:code/rust/core_solvers/src/solver_graph_phi1_distance.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CycleL1Minimum.lean (DER-114: weighted L1 minimum on a k-cycle only); lean4/WitnessedDifference/SignedGraphBalance.lean (DER-155) explicitly leaves spanning-forest construction out; scripts/check_cycle_balance_phi1.py (cycle balance, no forest enumeration)",
+    "ref": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean (DER-114: weighted L1 minimum on a k-cycle only); fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean (DER-155) explicitly leaves spanning-forest construction out; scripts/check_cycle_balance_phi1.py (cycle balance, no forest enumeration)",
     "gap": "no general graph statement that Phi1 is attained at a spanning-forest-tight gauge, and no forest-enumeration check; the module is in no mapped unit"
    },
    "verdict": "INTEGRATE_CHECK",
@@ -162,7 +162,7 @@
    "best_copy": "PFP:code/rust/core_functional/src/phi2.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "wdp_functional-0/phi2-hollow-tet -> lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality (DER-55); DER-115",
+    "ref": "wdp_functional-0/phi2-hollow-tet -> fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality (DER-55); DER-115",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -277,7 +277,7 @@
    "best_copy": "TFQM:code/rust/src/wdp/ddc/op_verification.rs",
    "omega_counterpart": {
     "kind": "script",
-    "ref": "scripts/check_f2_degree_tower.py ('Descent needs a loss ledger'; must change the carrier); lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:lossless_split_iff_no_spurious (a different lossless notion)",
+    "ref": "scripts/check_f2_degree_tower.py ('Descent needs a loss ledger'; must change the carrier); fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean:lossless_split_iff_no_spurious (a different lossless notion)",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -322,7 +322,7 @@
    "best_copy": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CycleL1Minimum.lean:tie_two_minimisers (DER-114: minimiser is not unique); wdp_functional-0/phi1-minimiser-nonunique (DUPLICATE)",
+    "ref": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean:tie_two_minimisers (DER-114: minimiser is not unique); wdp_functional-0/phi1-minimiser-nonunique (DUPLICATE)",
     "gap": "no canonical selector or its idempotence on main"
    },
    "verdict": "REFERENCE",
@@ -335,19 +335,19 @@
    "id": "pfp_contracts-0/primitive-difference-kernel",
    "statement": "For a primitive difference delta : A -> A -> B with predicate Zero: ZeroRel(x,y) := Zero(delta x y) is an equivalence (PD-L0); ResidualQuotient is the quotient (PD-L1); delta factors through the quotient iff DeltaCongruent (PD-L2), and not otherwise (PD-L3); local-green-global-red pair obstruction. PD-L4..L7: the same on a finite sub-carrier {x // S x}, and finite class representatives enumerate the classes without repetition.",
    "kind": "theorem",
-   "source_claims": "PD-L0, PD-L2, PD-L3 'proved_in_lean' (lean4/PrimitiveDifference.lean, 'Root of lean_lib MssnSnTower in lean4/lakefile.lean'); PD-L4..L7 'lean_source_missing' with prior_status proved_in_lean.",
-   "seen": "Read in full (262 lines). The PFP pin has no lean4 directory, so the anchor cannot be seen in this repo. The same theorems are in TFQM lean4/PrimitiveDifference.lean:33 (zeroRel_equivalence), :96 (deltaFactor_exists_iff_deltaCongruent), :431 (localGreenGlobalRed_pair_obstruction). The Rust kernel (core_homotopy_type_theory/src/primitive_difference.rs, 802 lines) has all 14 required tests. PD-L4, L6, L7 are the general theorems applied to the subtype carrier; only PD-L5 (List representatives Nodup and onto the classes) is a separate small lemma.",
+   "source_claims": "PD-L0, PD-L2, PD-L3 'proved_in_lean' (fm/lean/PrimitiveDifference.lean, 'Root of lean_lib MssnSnTower in lean4/lakefile.lean'); PD-L4..L7 'lean_source_missing' with prior_status proved_in_lean.",
+   "seen": "Read in full (262 lines). The PFP pin has no lean4 directory, so the anchor cannot be seen in this repo. The same theorems are in TFQM fm/lean/PrimitiveDifference.lean:33 (zeroRel_equivalence), :96 (deltaFactor_exists_iff_deltaCongruent), :431 (localGreenGlobalRed_pair_obstruction). The Rust kernel (core_homotopy_type_theory/src/primitive_difference.rs, 802 lines) has all 14 required tests. PD-L4, L6, L7 are the general theorems applied to the subtype carrier; only PD-L5 (List representatives Nodup and onto the classes) is a separate small lemma.",
    "sources": [
     "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/primitive_difference.yaml:211",
     "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/primitive_difference.yaml:228",
     "PFP:code/rust/core_homotopy_type_theory/src/primitive_difference.rs",
-    "TFQM:lean4/PrimitiveDifference.lean:96",
+    "TFQM:fm/lean/PrimitiveDifference.lean:96",
     "TFQM:code/rust/src/homotopy_type_theory/primitive_difference.rs"
    ],
-   "best_copy": "TFQM:lean4/PrimitiveDifference.lean",
+   "best_copy": "TFQM:fm/lean/PrimitiveDifference.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence, ResidualQuotient, classOf, deltaFactor_exists_iff_deltaCongruent, binary_no_factor_of_witness, localGreenGlobalRed_pair_obstruction (DER-05; kernel DER-01)",
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence, ResidualQuotient, classOf, deltaFactor_exists_iff_deltaCongruent, binary_no_factor_of_witness, localGreenGlobalRed_pair_obstruction (DER-05; kernel DER-01)",
     "gap": "PD-L5 finite representative enumeration only; PD-L4/L6/L7 are instances of the general theorems on a subtype"
    },
    "verdict": "DUPLICATE",
@@ -369,7 +369,7 @@
    "best_copy": "PFP:code/rust/core_homology/src/cochain_primitive_difference.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "finite_automata-0/cochain-l1-quotient-certificate (DUPLICATE: repair witness d0 s = omega or separator v^T d0 = 0, v^T omega != 0, DER-115); lean4/WitnessedDifference/F2WitnessTrichotomy.lean (F2 trichotomy); lean4/ZeroEquivalence.lean:Kernel",
+    "ref": "finite_automata-0/cochain-l1-quotient-certificate (DUPLICATE: repair witness d0 s = omega or separator v^T d0 = 0, v^T omega != 0, DER-115); fm/lean/Math/WitnessedDifference/F2WitnessTrichotomy.lean (F2 trichotomy); fm/lean/Studies/ZeroEquivalence.lean:Kernel",
     "gap": "no named Kernel instance with Zero := in-range-of-d0 over Q; completeness is carried by the separator certificate instead of rank"
    },
    "verdict": "DUPLICATE",
@@ -663,7 +663,7 @@
    "best_copy": "PFP:code/rust/core_lie_theory/src/heisenberg.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "fermion_lie-0/char-p-ccr-countermodel (INTEGRATE_LEAN NEW:char-p-ccr); lean4/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr (DER-113)",
+    "ref": "fermion_lie-0/char-p-ccr-countermodel (INTEGRATE_LEAN NEW:char-p-ccr); fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr (DER-113)",
     "gap": "as recorded there"
    },
    "verdict": "REFERENCE",
@@ -819,7 +819,7 @@
    "best_copy": "PFP:code/rust/core_finite_probability/src/markov_chain.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "contextuality-0/markov-chain-suite (REFERENCE); lean4/WitnessedDifference/FiniteRouting.lean:fixed_point_stationary",
+    "ref": "contextuality-0/markov-chain-suite (REFERENCE); fm/lean/Math/WitnessedDifference/FiniteRouting.lean:fixed_point_stationary",
     "gap": "as recorded there"
    },
    "verdict": "REFERENCE",
@@ -886,7 +886,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/finite_chsh_correlations.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "pfp_quantum-0/operator-sos-tsirelson (INTEGRATE_LEAN T07); qm_python-1/zeta8-chsh-sos-certificate (T07); lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity, bs_quad_le (TFQ-0661, ZZ+XX only)",
+    "ref": "pfp_quantum-0/operator-sos-tsirelson (INTEGRATE_LEAN T07); qm_python-1/zeta8-chsh-sos-certificate (T07); fm/lean/ComponentQuantum.lean:sos_identity, bs_quad_le (TFQ-0661, ZZ+XX only)",
     "gap": "general operator SOS, as recorded under T07"
    },
    "verdict": "REFERENCE",
@@ -1047,7 +1047,7 @@
    "result_ids": [
     "pfp_contracts-0/primitive-difference-kernel"
    ],
-   "twin": "TFQM:lean4/PrimitiveDifference.lean",
+   "twin": "TFQM:fm/lean/PrimitiveDifference.lean",
    "reading_note": "read in full (262 lines)"
   },
   {
@@ -1367,8 +1367,8 @@
   },
   {
    "source": "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/primitive_difference.yaml:31",
-   "claim": "Lean anchor lean4/PrimitiveDifference.lean, root of lean_lib MssnSnTower in lean4/lakefile.lean; PD-L0, PD-L2, PD-L3 proved_in_lean.",
-   "finding": "Stale for this repo: there is no lean4 directory at the PFP pin. The theorems do exist in TFQM lean4/PrimitiveDifference.lean:33, 96, 431 and on Omega main in lean4/ZeroEquivalence.lean. PD-L4..L7 are honestly marked lean_source_missing; their 'prior_status: proved_in_lean' cannot be checked anywhere."
+   "claim": "Lean anchor fm/lean/PrimitiveDifference.lean, root of lean_lib MssnSnTower in lean4/lakefile.lean; PD-L0, PD-L2, PD-L3 proved_in_lean.",
+   "finding": "Stale for this repo: there is no lean4 directory at the PFP pin. The theorems do exist in TFQM fm/lean/PrimitiveDifference.lean:33, 96, 431 and on Omega main in lean4/ZeroEquivalence.lean. PD-L4..L7 are honestly marked lean_source_missing; their 'prior_status: proved_in_lean' cannot be checked anywhere."
   },
   {
    "source": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml:44",

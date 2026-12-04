@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Exact checks for local tomography and tensor composition (the census and count results that accompany lean4/WitnessedDifference/LocalTomographyTensor.lean). Port of the former `scripts/check_local_tomography.py`. Every figure is FINITE_COMP",
+    "purpose": "Exact checks for local tomography and tensor composition (the census and count results that accompany fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean). Port of the former `scripts/check_local_tomography.py`. Every figure is FINITE_COMP",
     "role": "workspace check or tooling source",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -113,9 +113,69 @@
         ]
       },
       "sha256": "77ecd34fb071ddeb2e570a1b4b9d7f8d81c8e137dc6e979bcb651c3a11b13171"
+    },
+    {
+      "bytes": 1638,
+      "original_paths": [
+        "code/rust/src/checks/checks_g04/src/local_tomography.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g04/src/local_tomography.rs\",\n    \"sha256\": \"2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g04/src/local_tomography.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact checks for local tomography and tensor composition (the census and count results that accompany fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean). Port of the former `scripts/check_local_tomography.py`. Every figure is FINITE_COMP\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"G\",\n    \"H\",\n    \"Scalar\",\n    \"GM\",\n    \"gvec\",\n    \"basis_vec\",\n    \"mmul\",\n    \"adj\",\n    \"kron\",\n    \"outer\",\n    \"scale\",\n    \"madd\",\n    \"ident\",\n    \"trace\",\n    \"pairing\",\n    \"conjugate_by\",\n    \"quad\",\n    \"herm_coords\",\n    \"pt_a\",\n    \"controlled_shift\",\n    \"verify_unitary\",\n    \"k_dim\",\n    \"verify_count_claim\",\n    \"case_counts\",\n    \"herm_basis\",\n    \"SpanTuple\",\n    \"span_report\",\n    \"SPAN_EXPECT\",\n    \"verify_span_claim\",\n    \"case_spans\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g04/src/local_tomography.rs",
+          "sha256": "2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g04/src/local_tomography.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact checks for local tomography and tensor composition (the census and count results that accompany fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean). Port of the former `scripts/check_local_tomography.py`. Every figure is FINITE_COMP",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "G",
+          "H",
+          "Scalar",
+          "GM",
+          "gvec",
+          "basis_vec",
+          "mmul",
+          "adj",
+          "kron",
+          "outer",
+          "scale",
+          "madd",
+          "ident",
+          "trace",
+          "pairing",
+          "conjugate_by",
+          "quad",
+          "herm_coords",
+          "pt_a",
+          "controlled_shift",
+          "verify_unitary",
+          "k_dim",
+          "verify_count_claim",
+          "case_counts",
+          "herm_basis",
+          "SpanTuple",
+          "span_report",
+          "SPAN_EXPECT",
+          "verify_span_claim",
+          "case_spans"
+        ]
+      },
+      "sha256": "f6273fc6b904a6493e4b7f670f4e4f9982ef313ff30b8aa67ccc07a90142924c"
     }
   ],
-  "current_contract": "77ecd34fb071ddeb2e570a1b4b9d7f8d81c8e137dc6e979bcb651c3a11b13171",
+  "current_contract": "f6273fc6b904a6493e4b7f670f4e4f9982ef313ff30b8aa67ccc07a90142924c",
   "current_scoring": "8bbf438021de6664c45eea1519c26f27535ebaea515252b1620e725eae5552e8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

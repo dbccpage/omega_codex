@@ -32,10 +32,10 @@ Structural induction on the rule list with simp; the tag lemmas print no axioms 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove`
 
 ### Rust Certifiers
 - *none*
@@ -57,7 +57,7 @@ Structural induction on the rule list with simp; the tag lemmas print no axioms 
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/TokenCode.lean:108-110`
-  - `lean4/AuthIncompleteness/TokenCode.lean:113-115`
-  - `lean4/AuthIncompleteness/TokenCode.lean:118-127`
-  - `lean4/AuthIncompleteness/TokenCode.lean:131-135`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:108-110`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:113-115`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:118-127`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:131-135`

@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+      "file": "fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PrimitiveTermsFloor",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_terms_floor_verification.json",
@@ -111,8 +111,8 @@
   ],
   "revision": 5,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
-  "statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+  "statement": "In fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
+  "statement_sha256": "c22b99c5ba044645df501f1abb6dba7b6c3c90a561a3a96b1affdbb510eb472b",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

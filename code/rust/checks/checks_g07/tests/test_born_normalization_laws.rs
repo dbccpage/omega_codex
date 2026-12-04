@@ -1,4 +1,4 @@
-//! Exact mirror of `lean4/WitnessedDifference/BornNormalizationLaws.lean` (QM-020 Theorems 1, 2a,
+//! Exact mirror of `fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean` (QM-020 Theorems 1, 2a,
 //! 7 and the 2026-10-20 supplement), checked exhaustively on small instances with negative controls.
 
 use num_bigint::BigInt;

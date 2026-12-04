@@ -1,19 +1,19 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Research/UnnamedStructure/C1/Mutants/M03.lean",
+  "artifact": "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Research/UnnamedStructure/C1/Mutants/M03.lean",
+      "path": "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean",
       "sha256": "a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98",
       "language": "Lean 4"
     },
     "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C1:Mutants:M03",
     "symbols": [],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C1/Mutants/M03.lean at sha256 a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean at sha256 a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -22,13 +22,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Research/UnnamedStructure/C1/Mutants/M03.lean",
+        "path": "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean",
         "sha256": "a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98"
       }
     ]
   },
-  "current_contract": "8acf875747f292034978ce771aed604d665f5e402b5edd81890664521869f577",
-  "current_scoring": "957180a6bcba840dde3b2a782739c82bbd7babbd5072122043eff1cccb2fb192",
+  "current_contract": "7924a1591dd6b37810c724b34ca5b5d8dc5a9b9f06ee44434270324e98b7ac6f",
+  "current_scoring": "96677193cff1669bf761c55d0a6eb486ef2da8375df06c7fc022e1307c65e354",
   "contract_history": [
     {
       "sha256": "e7d6b3322ee762256fe263752eb2fb059658c4eb00ef454cd7865e3e4d6cefcb",
@@ -95,6 +95,39 @@
       "original_paths": [
         "lean4/Research/UnnamedStructure/C1/Mutants/M03.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean\",\n    \"sha256\": \"a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Research:UnnamedStructure:C1:Mutants:M03\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean at sha256 a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean\",\n      \"sha256\": \"a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean",
+          "sha256": "a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C1:Mutants:M03",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean at sha256 a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean",
+            "sha256": "a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98"
+          }
+        ]
+      },
+      "sha256": "7924a1591dd6b37810c724b34ca5b5d8dc5a9b9f06ee44434270324e98b7ac6f"
     }
   ],
   "scoring_history": [
@@ -199,6 +232,57 @@
       "original_paths": [
         "lean4/Research/UnnamedStructure/C1/Mutants/M03.lean"
       ]
+    },
+    {
+      "bytes": 1209,
+      "original_paths": [
+        "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean\",\n    \"sha256\": \"a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 4,\n    \"size_bytes\": 203,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean\",\n      \"sha256\": \"a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean",
+          "sha256": "a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 4,
+          "size_bytes": 203,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants/M03.lean",
+            "sha256": "a84158bea7a747c0e2d50dc1c86ebc197c7e2df92fa7deb2495dbc8b8679fd98"
+          }
+        ]
+      },
+      "sha256": "96677193cff1669bf761c55d0a6eb486ef2da8375df06c7fc022e1307c65e354"
     }
   ]
 }

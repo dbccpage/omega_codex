@@ -1,14 +1,14 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/BellFragmentBoundary.lean",
+  "source": "fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean",
   "source_sha256": "ece58c4dcf81d44656a291e7cea864adec62aae01d48a6041204378e812c84b0",
   "direct_imports": {
-    "lean4/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
-    "lean4/WitnessedDifference/SignedBellReconstruction.lean": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826"
+    "fm/lean/Math/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
+    "fm/lean/Math/WitnessedDifference/SignedBellReconstruction.lean": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
-    "lean4/WitnessedDifference/SignedBellReconstruction.lean": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826"
+    "fm/lean/Math/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
+    "fm/lean/Math/WitnessedDifference/SignedBellReconstruction.lean": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

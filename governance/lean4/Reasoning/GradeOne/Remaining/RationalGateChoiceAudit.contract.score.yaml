@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+  "artifact": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
       "sha256": "ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01"
     },
     "boundaries": [
@@ -16,12 +16,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+        "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
         "sha256": "ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean (96 lines, 3615 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean (96 lines, 3615 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -74,10 +74,50 @@
         ]
       },
       "sha256": "c1312d7eacefdc1695dbc0bb988c479db918bed8d77c2203222de4c856993f7f"
+    },
+    {
+      "bytes": 1370,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean\",\n    \"sha256\": \"ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\",\n    \"Contains partial def; unverified termination is excluded from exact proof claims (RULE_LEAN_004).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean\",\n      \"sha256\": \"ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean (96 lines, 3615 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"pathToChoice\",\n    \"rflControl\",\n    \"reducedCollapsed\",\n    \"reducedPasses\",\n    \"sameOutput\",\n    \"exactReplay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+          "sha256": "ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).",
+          "Contains partial def; unverified termination is excluded from exact proof claims (RULE_LEAN_004)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+            "sha256": "ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean (96 lines, 3615 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "pathToChoice",
+          "rflControl",
+          "reducedCollapsed",
+          "reducedPasses",
+          "sameOutput",
+          "exactReplay"
+        ]
+      },
+      "sha256": "bd712c6072c686537802aeb988916f4d9737632dd31cd60c705f097a39584c8f"
     }
   ],
-  "current_contract": "c1312d7eacefdc1695dbc0bb988c479db918bed8d77c2203222de4c856993f7f",
-  "current_scoring": "9783e11362b17829a06ffbb77e771f0c866cfb0e12eb027f4b36891fdee6c0bd",
+  "current_contract": "bd712c6072c686537802aeb988916f4d9737632dd31cd60c705f097a39584c8f",
+  "current_scoring": "ed2acc82d4d2d659f8bfcd582b95ad7e76e0d9bc592ea8b7e2c4672a4f5ce49d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -131,6 +171,56 @@
         "score_token": null
       },
       "sha256": "9783e11362b17829a06ffbb77e771f0c866cfb0e12eb027f4b36891fdee6c0bd"
+    },
+    {
+      "bytes": 1090,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean\",\n    \"sha256\": \"ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean\",\n      \"sha256\": \"ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 96,\n    \"size_bytes\": 3615,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+          "sha256": "ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean",
+            "sha256": "ce08cd6b386b6cd90804ee0c1a3031ab58cbf66eb6f257c60e2c416e4a710a01"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 96,
+          "size_bytes": 3615,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ed2acc82d4d2d659f8bfcd582b95ad7e76e0d9bc592ea8b7e2c4672a4f5ce49d"
     }
   ]
 }

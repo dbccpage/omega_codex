@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `48f85611-e001-5b94-a31e-985f39adbc5d`  
 > **Parent Derivation(s)**: TFQ-0671  
-> **Lean 4 Correspondence**: `WitnessedDifference.BalancePreservingEdits` (`lean4/WitnessedDifference/BalancePreservingEdits.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.BalancePreservingEdits` (`fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/balance_edits.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.BalancePreservingEdits`
-- **Source File**: `lean4/WitnessedDifference/BalancePreservingEdits.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.BalancePreservingEdits.gradient_balanced`

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisOngoingRename.lean",
+  "artifact": "fm/lean/Tfqm/GenesisOngoingRename.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisOngoingRename.lean",
+      "path": "fm/lean/Tfqm/GenesisOngoingRename.lean",
       "sha256": "971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2",
       "language": "Lean 4"
     },
@@ -54,7 +54,7 @@
       "obstruction_persists_reach"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisOngoingRename.lean at sha256 971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisOngoingRename.lean at sha256 971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -63,7 +63,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisOngoingRename.lean",
+        "path": "fm/lean/Tfqm/GenesisOngoingRename.lean",
         "sha256": "971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2"
       }
     ]
@@ -497,10 +497,84 @@
       "original_paths": [
         "lean4/Tfqm/GenesisOngoingRename.lean"
       ]
+    },
+    {
+      "bytes": 2008,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisOngoingRename.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisOngoingRename.lean\",\n    \"sha256\": \"971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisOngoingRename\",\n  \"symbols\": [\n    \"rename\",\n    \"rename_addTerm\",\n    \"rename_addAssertion\",\n    \"merge_rename\",\n    \"rename_identify\",\n    \"mem_rename_T\",\n    \"mem_rename_A\",\n    \"Step3.rename\",\n    \"Reach3.rename\",\n    \"size_rename\",\n    \"rename_rename\",\n    \"rename_id\",\n    \"rename_symm_apply\",\n    \"legal_rename\",\n    \"wf_rename\",\n    \"rename_a\",\n    \"rename_b\",\n    \"exists_perm_of_ne\",\n    \"rename_givenA_arb\",\n    \"rename_givenB_arb\",\n    \"rename_givenB_bra\",\n    \"result_iff_A\",\n    \"result_iff_B\",\n    \"fewest_changes3_every_writing_A\",\n    \"fewest_changes3_every_writing_B\",\n    \"rename_remove\",\n    \"Step.rename\",\n    \"Reach.rename\",\n    \"miss_rename\",\n    \"lostA_rename\",\n    \"lostB_rename\",\n    \"costA_rename\",\n    \"costB_rename\",\n    \"fewest_changes_every_writing_A\",\n    \"fewest_changes_every_writing_B\",\n    \"ReachNoRemove\",\n    \"ReachNoRemove.toReach\",\n    \"ReachNoRemove.pair_mem\",\n    \"ReachNoRemove.obstruction_persists\",\n    \"obstruction_persists_reach\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GenesisOngoingRename.lean at sha256 971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisOngoingRename.lean\",\n      \"sha256\": \"971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisOngoingRename.lean",
+          "sha256": "971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisOngoingRename",
+        "symbols": [
+          "rename",
+          "rename_addTerm",
+          "rename_addAssertion",
+          "merge_rename",
+          "rename_identify",
+          "mem_rename_T",
+          "mem_rename_A",
+          "Step3.rename",
+          "Reach3.rename",
+          "size_rename",
+          "rename_rename",
+          "rename_id",
+          "rename_symm_apply",
+          "legal_rename",
+          "wf_rename",
+          "rename_a",
+          "rename_b",
+          "exists_perm_of_ne",
+          "rename_givenA_arb",
+          "rename_givenB_arb",
+          "rename_givenB_bra",
+          "result_iff_A",
+          "result_iff_B",
+          "fewest_changes3_every_writing_A",
+          "fewest_changes3_every_writing_B",
+          "rename_remove",
+          "Step.rename",
+          "Reach.rename",
+          "miss_rename",
+          "lostA_rename",
+          "lostB_rename",
+          "costA_rename",
+          "costB_rename",
+          "fewest_changes_every_writing_A",
+          "fewest_changes_every_writing_B",
+          "ReachNoRemove",
+          "ReachNoRemove.toReach",
+          "ReachNoRemove.pair_mem",
+          "ReachNoRemove.obstruction_persists",
+          "obstruction_persists_reach"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisOngoingRename.lean at sha256 971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisOngoingRename.lean",
+            "sha256": "971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2"
+          }
+        ]
+      },
+      "sha256": "0de0254381bb2502bea449d44015439870bcb2aa0fbdecfd90a72556aa715c5b"
     }
   ],
-  "current_contract": "a1df7a1f9b516a3e15bd2d66242dc6955f108ce316bb76ee1a1ae05ba2af62c6",
-  "current_scoring": "d3ddbf857e52fb0e846088328d84a8ca7e68a24cde17549eb7afbbe47e9a221b",
+  "current_contract": "0de0254381bb2502bea449d44015439870bcb2aa0fbdecfd90a72556aa715c5b",
+  "current_scoring": "e5770a125832f00368e31b6c66c5f25a6b42fb50d6dcf579b68e0e9ad8166639",
   "legacy_paths": {
     "lean4/CampaignGenesisOngoingRename.contract.score.yaml#campaign-pg-gen-ongoing-fewest-changes-contract": "0834425fe9ed7680878f2c8f49dfb8582e68a9fcd3114b35bf58cbb17436f723",
     "lean4/CampaignGenesisOngoingRename.contract.score.yaml#campaign-pg-gen-ongoing-fewest-changes-scoring": "b26696ef0d1f0478fb6e1457bc2dbb127cfa6c370b3f915c3f75864f95b8b3ba"
@@ -1080,6 +1154,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisOngoingRename.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisOngoingRename.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisOngoingRename.lean\",\n    \"sha256\": \"971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 516,\n    \"size_bytes\": 24398,\n    \"theorem_count\": 38,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 40\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisOngoingRename.lean\",\n      \"sha256\": \"971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisOngoingRename.lean",
+          "sha256": "971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 516,
+          "size_bytes": 24398,
+          "theorem_count": 38,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 40
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisOngoingRename.lean",
+            "sha256": "971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2"
+          }
+        ]
+      },
+      "sha256": "e5770a125832f00368e31b6c66c5f25a6b42fb50d6dcf579b68e0e9ad8166639"
     }
   ]
 }

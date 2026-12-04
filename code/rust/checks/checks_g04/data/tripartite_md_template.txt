@@ -86,22 +86,22 @@ These {n_cond} nodes have complete Lean 4 formalizations, executable Rust checks
 ### Detailed Analysis of Conditional Nodes
 
 1. **`DER-12` (`RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM`)**:
-   - *Checked in Lean*: `lean4/RetentionAndRefusal.lean` (`oq08_refinement_commutes_at_zero_adm_ret_cost`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`, 8 theorems total).
+   - *Checked in Lean*: `fm/lean/RetentionAndRefusal.lean` (`oq08_refinement_commutes_at_zero_adm_ret_cost`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`, 8 theorems total).
    - *Checked in Rust*: `code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs`. The historical Python script `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py` is kept as a record under `legacy_audit_scripts` and is not run.
    - *Why Conditional*: Replay commutation is verified for zero admission/retention cost (`cAdm = 0, cRet = 0`) and singleton views. Unconditional discharge requires bridge `OWE-12` (non-singleton multi-locus view translation and positive admission/retention cost-accounting reconciliation).
 
 2. **`DER-22` (`SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS`)**:
-   - *Checked in Lean*: `lean4/ProfilePreorderAndGenerator.lean` (9 theorems covering `reflectIndex10_involutive`, `stickLeft_reflect_eq_stickRight`, `proj2_intertwines_counterpart`, `step4_period_four`).
+   - *Checked in Lean*: `fm/lean/Studies/ProfilePreorderAndGenerator.lean` (9 theorems covering `reflectIndex10_involutive`, `stickLeft_reflect_eq_stickRight`, `proj2_intertwines_counterpart`, `step4_period_four`).
    - *Checked in Rust*: `code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
    - *Why Conditional*: The 10-stick carrier and 4-state cycle are supplied structures. Unconditional discharge requires bridge `OWE-08` (endogenous forcing of non-trivial 2-step sheet-flip holonomy over trivial lift, and endogenous carrier selection of $n = 10$ over the minimal $n = 3$ reflection residuality threshold).
 
 3. **`DER-23` (`SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION`)**:
-   - *Checked in Lean*: `lean4/ProfilePreorderAndGenerator.lean` (35 theorems covering `stepM_lower_bound_two_steps`, `reflective_chain_growth`, `depth_d_obstruction`, `finite_marks_outrun`).
+   - *Checked in Lean*: `fm/lean/Studies/ProfilePreorderAndGenerator.lean` (35 theorems covering `stepM_lower_bound_two_steps`, `reflective_chain_growth`, `depth_d_obstruction`, `finite_marks_outrun`).
    - *Checked in Rust*: `code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
    - *Why Conditional*: Formalization assumes the two-constructor `MItem` split (`tok` vs. `receipt`) and external step scheduling. Unconditional discharge requires bridges `OWE-07` (endogenous witnessing rule acquisition without constructor splitting) and `OWE-13` (endogenous state-mutation repair under fixed-radius observation or bounded memory).
 
 4. **`DER-82` (`WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS`)**:
-   - *Checked in Lean*: `lean4/WitnessedDifference/TwoMoves.lean` (9 theorems covering `upper_implies_law`, `polar_additive`, `polar_int_homogeneous`, `law_implies_capacity_bound`, `law_implies_reciprocity`, `polar_is_the_readout`).
+   - *Checked in Lean*: `fm/lean/Math/WitnessedDifference/TwoMoves.lean` (9 theorems covering `upper_implies_law`, `polar_additive`, `polar_int_homogeneous`, `law_implies_capacity_bound`, `law_implies_reciprocity`, `polar_is_the_readout`).
    - *Checked in Rust*: `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs`.
    - *Why Conditional*: Polar bi-additivity, integer homogeneity, discrete Cauchy-Schwarz, and readout uniqueness over `Int` are conditional on admitting presentation-observation reciprocity (`OWE-14`), witness capacity conservation (`OWE-15`), and a fixed real-embedded `sqrt(2)` scalar action (`OWE-16`).
 

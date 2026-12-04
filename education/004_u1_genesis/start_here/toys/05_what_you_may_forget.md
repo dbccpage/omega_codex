@@ -27,13 +27,13 @@ The sorting that keeps "same or not?" and joins as much as possible is **E**. An
 ## What the project actually establishes
 | Plain statement | Status | Where |
 |---|---|---|
-| A drawer plan keeps "same or not?" exactly when it joins only pairs E already calls same. | PROVED: `zero_status_descends_iff_refines`, `zero_status_descends_own` | `lean4/ZeroEquivalence.lean` |
+| A drawer plan keeps "same or not?" exactly when it joins only pairs E already calls same. | PROVED: `zero_status_descends_iff_refines`, `zero_status_descends_own` | `fm/lean/Studies/ZeroEquivalence.lean` |
 | Joining a pair E calls different breaks it. | PROVED: `zero_status_refuses_nonzero_identification` | same |
 | The four finite cases keep "same or not?"; two of them lose the exact scores. | PROVED: `four_fixtures_zero_status_descends`, `nonconstantAllZero_not_exact_descends`, `rich_not_exact_descends` | same |
 | Keeping one reading (always false) does not keep another (the label). | PROVED: `finite_localGreenGlobalRed` | same |
 | Two kernels with the same E can differ in exact-score behaviour. | COUNTERMODEL: `same_zeroRel_different_descent` | same |
 | The isolated edge is not the "different" relation of any sorting. | COUNTERMODEL: `isolatedEdge_not_equivalence_complement` | same |
-| No single move separates 0 from 1 in the two-sock start. | PROVED: `cost1_insufficient_general` | `lean4/MinimalSeparation.lean` |
+| No single move separates 0 from 1 in the two-sock start. | PROVED: `cost1_insufficient_general` | `fm/lean/Studies/MinimalSeparation.lean` |
 | Under strictly increasing arity weights, two-move responses with total weight at most that of a one-hole type are unique up to renaming. | PROVED: `mu2_unique_general` | same |
 | If a one-hole type weighs 0 and length is free, a three-move response also works. | COUNTERMODEL: `rt01_zero_unary_weight_three_item_countermodel` | same |
 | Reusing an old type can re-collapse a pair; a fresh type does not (class counts 2, 2, 3). | COUNTERMODEL and PROVED: `rt09_unrequested_pair_recollapse_witness`, `rt09_fresh_form_strictly_refines_all_pairs`, `rt09_class_count_comparison` | same |
@@ -65,7 +65,7 @@ The "minimum" of step 6, stated as the Lean file states it: the **task** is to m
 
 ## Where this lives
 - [docs/zero_equivalence.md](../../../../dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md)
-- [lean4/ZeroEquivalence.lean](../../../../lean4/ZeroEquivalence.lean)
+- [fm/lean/Studies/ZeroEquivalence.lean](../../../../lean4/ZeroEquivalence.lean)
 - [Rust zero-equivalence models](../../../../code/rust/checks/checks_g10/zero_equivalence_models.rs) (independent finite check of the four cases)
-- [lean4/MinimalSeparation.lean](../../../../lean4/MinimalSeparation.lean)
+- [fm/lean/Studies/MinimalSeparation.lean](../../../../lean4/MinimalSeparation.lean)
 - [dag/derivation_dag.json](../../../../dag/derivation_dag.json) (DER-05 to DER-08, DER-24)

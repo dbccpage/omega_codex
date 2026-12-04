@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ReturnOrbit.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ReturnOrbit.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean",
       "sha256": "d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ReturnOrbit.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ReturnOrbit.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean",
         "sha256": "d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ReturnOrbit.lean (241 lines, 10751 bytes): 14 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ReturnOrbit.lean (241 lines, 10751 bytes): 14 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -104,10 +104,65 @@
         ]
       },
       "sha256": "8216122675af873d6ab3920615ca32e207c6fda373ca71c2ef25d5431a633345"
+    },
+    {
+      "bytes": 1798,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ReturnOrbit.lean\",\n    \"sha256\": \"d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ReturnOrbit.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ReturnOrbit.lean\",\n      \"sha256\": \"d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ReturnOrbit.lean (241 lines, 10751 bytes): 14 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"advance\",\n    \"advance_add\",\n    \"follow\",\n    \"inverse_pair_cancels_in_any_continuation\",\n    \"own_undo_forces_half_turn_collapse\",\n    \"TwoEvenArrivals\",\n    \"two_even_arrivals_force_four_step_closure\",\n    \"labelIndex\",\n    \"orbit\",\n    \"recovered_orbit_intertwines_step\",\n    \"recovered_orbit_intertwines_product\",\n    \"orbit_has_exactly_four_distinct_labels\",\n    \"closing_orbit_factors_all_forward_histories\",\n    \"two_even_arrival_criterion_is_exact\",\n    \"labelOfSmall\",\n    \"label_round_trip\",\n    \"arrival_equality_is_exactly_mod_four\",\n    \"historyLabel\",\n    \"reversible_histories_follow_the_recovered_lift\",\n    \"reversible_arrivals_equal_iff_lifted_labels_equal\",\n    \"rotateSix\",\n    \"inverse_cancellation_and_parity_allow_six_steps\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean",
+          "sha256": "d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ReturnOrbit.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean",
+            "sha256": "d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ReturnOrbit.lean (241 lines, 10751 bytes): 14 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "advance",
+          "advance_add",
+          "follow",
+          "inverse_pair_cancels_in_any_continuation",
+          "own_undo_forces_half_turn_collapse",
+          "TwoEvenArrivals",
+          "two_even_arrivals_force_four_step_closure",
+          "labelIndex",
+          "orbit",
+          "recovered_orbit_intertwines_step",
+          "recovered_orbit_intertwines_product",
+          "orbit_has_exactly_four_distinct_labels",
+          "closing_orbit_factors_all_forward_histories",
+          "two_even_arrival_criterion_is_exact",
+          "labelOfSmall",
+          "label_round_trip",
+          "arrival_equality_is_exactly_mod_four",
+          "historyLabel",
+          "reversible_histories_follow_the_recovered_lift",
+          "reversible_arrivals_equal_iff_lifted_labels_equal",
+          "rotateSix",
+          "inverse_cancellation_and_parity_allow_six_steps"
+        ]
+      },
+      "sha256": "1f63fd541286feadbf28fba90cad58437788113e0c9d9a0ff3a4b49fa94d9456"
     }
   ],
-  "current_contract": "8216122675af873d6ab3920615ca32e207c6fda373ca71c2ef25d5431a633345",
-  "current_scoring": "7782bd9ceb935b2da8f92c767cdb52b7e297c96f5d9b960614d897348fdcf6fe",
+  "current_contract": "1f63fd541286feadbf28fba90cad58437788113e0c9d9a0ff3a4b49fa94d9456",
+  "current_scoring": "d3127b265b39b8f122f4f36b04ad195107e952adb79a05b3bf7284507acb80e8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -161,6 +216,56 @@
         "score_token": null
       },
       "sha256": "7782bd9ceb935b2da8f92c767cdb52b7e297c96f5d9b960614d897348fdcf6fe"
+    },
+    {
+      "bytes": 1037,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ReturnOrbit.lean\",\n    \"sha256\": \"d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ReturnOrbit.lean\",\n      \"sha256\": \"d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 241,\n    \"size_bytes\": 10751,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean",
+          "sha256": "d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ReturnOrbit.lean",
+            "sha256": "d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 241,
+          "size_bytes": 10751,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "d3127b265b39b8f122f4f36b04ad195107e952adb79a05b3bf7284507acb80e8"
     }
   ]
 }

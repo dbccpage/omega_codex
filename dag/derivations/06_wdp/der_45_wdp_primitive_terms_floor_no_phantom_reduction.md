@@ -47,14 +47,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-45` (`WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.
+In fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Terms**: `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S3_endomorphism_composition`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.PrimitiveTermsFloor`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.PrimitiveTermsFloor` (`lean4/WitnessedDifference/PrimitiveTermsFloor.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/primitive_floor.py`.
+Establish and check the invariant declarations in `WitnessedDifference.PrimitiveTermsFloor` (`fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/primitive_floor.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.PrimitiveTermsFloor` (`8` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/primitive_floor.py` within the declared finite discrete model.
@@ -68,7 +68,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Primitive
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.PrimitiveTermsFloor`
-- **Source File**: `lean4/WitnessedDifference/PrimitiveTermsFloor.lean`
+- **Source File**: `fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_terms_floor_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

@@ -2268,7 +2268,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 158.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/Paper000Relational.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/Paper000Relational.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper000Relational`.
 - Expected Rust check: `code/rust/tests/cw_paper000.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper000`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -2436,7 +2436,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 247.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/Paper001Contextual.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/Paper001Contextual.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper001Contextual`.
 - Expected Rust check: `code/rust/tests/cw_paper001.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper001`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -2693,7 +2693,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 48.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/Paper002Institutions.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/Paper002Institutions.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper002Institutions`.
 - Expected Rust check: `code/rust/tests/cw_paper002.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper002`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -2751,7 +2751,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 124.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/Paper003Bell.lean`.
+- Expected Lean module: `fm/lean/Math/CognitiveWarfare/Paper003Bell.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper003Bell`.
 - Expected Rust check: `code/rust/tests/cw_paper003.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper003`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -2885,7 +2885,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 31.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/Papers004to008.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/Papers004to008.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Papers004to008`.
 - Expected Rust check: `code/rust/tests/cw_papers004.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_papers004`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -2926,7 +2926,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 65.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/Papers009to014.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/Papers009to014.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Papers009to014`.
 - Expected Rust check: `code/rust/tests/cw_papers009.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_papers009`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3001,7 +3001,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 210.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/ResearchDossiers.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/ResearchDossiers.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ResearchDossiers`.
 - Expected Rust check: `code/rust/tests/cw_research_dossiers.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_research_dossiers`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3221,7 +3221,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 3.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/AtlasSpineLinks.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/AtlasSpineLinks.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.AtlasSpineLinks`.
 - Expected Rust check: `code/rust/tests/cw_atlas_spine.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_atlas_spine`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3234,7 +3234,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 8.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/CodeArena.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/CodeArena.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.CodeArena`.
 - Expected Rust check: `code/rust/tests/cw_code_arena.rs`.
 - Done test: `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p code_manipulation && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_code_arena`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3252,7 +3252,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 7.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/PerceptionDivergence.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/PerceptionDivergence.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.PerceptionDivergence`.
 - Expected Rust check: `code/rust/tests/cw_divergence.rs`.
 - Done test: `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p perception-divergence && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_divergence`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3269,7 +3269,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 17.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/DeficiencyLp.lean`.
+- Expected Lean module: `fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.DeficiencyLp`.
 - Expected Rust check: `code/rust/tests/cw_deficiency_lp.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_deficiency_lp`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3296,7 +3296,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 22.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/ProbabilisticGluing.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/ProbabilisticGluing.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ProbabilisticGluing`.
 - Expected Rust check: `code/rust/tests/cw_probabilistic_gluing.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_probabilistic_gluing`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3328,7 +3328,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 6.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/CochainBoundary.lean`.
+- Expected Lean module: `fm/lean/Math/CognitiveWarfare/CochainBoundary.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.CochainBoundary`.
 - Expected Rust check: `code/rust/tests/cw_cochain_boundary.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_cochain_boundary`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3344,7 +3344,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 17.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/GuardedQuery.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/GuardedQuery.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.GuardedQuery`.
 - Expected Rust check: `code/rust/tests/cw_guarded_query.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_guarded_query`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3371,7 +3371,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 15.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/ReportFibers.lean`.
+- Expected Lean module: `fm/lean/CognitiveWarfare/ReportFibers.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReportFibers`.
 - Expected Rust check: `code/rust/tests/cw_report_fibers.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_report_fibers`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
@@ -3396,7 +3396,7 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 
 - Files: 61.
 - Expected new node ids: next free in range.
-- Expected Lean module: `lean4/CognitiveWarfare/SyntheticTrials.lean`.
+- Expected Lean module: `fm/lean/ProofChecks/CognitiveWarfare/SyntheticTrials.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.SyntheticTrials`.
 - Expected Rust check: `code/rust/tests/cw_synthetic_trials.rs`.
 - Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_synthetic_trials`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.

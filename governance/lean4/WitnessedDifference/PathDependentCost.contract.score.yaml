@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/PathDependentCost.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/PathDependentCost.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
       "sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PathDependentCost.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/PathDependentCost.lean",
+        "path": "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
         "sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/PathDependentCost.lean (481 lines, 21402 bytes): 35 theorems/lemmas, 15 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/PathDependentCost.lean (481 lines, 21402 bytes): 35 theorems/lemmas, 15 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -164,10 +164,95 @@
         ]
       },
       "sha256": "a0ccf497d8f06c12018818a0bc5aa20df33cabfd3d84150b4b887fa387c75c95"
+    },
+    {
+      "bytes": 2170,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/PathDependentCost.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/PathDependentCost.lean\",\n    \"sha256\": \"88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PathDependentCost.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/PathDependentCost.lean\",\n      \"sha256\": \"88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/PathDependentCost.lean (481 lines, 21402 bytes): 35 theorems/lemmas, 15 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"act\",\n    \"act_append\",\n    \"Additive\",\n    \"edgeSum\",\n    \"edgeSum_additive\",\n    \"additive_empty_zero\",\n    \"additive_eq_edgeSum\",\n    \"Closed\",\n    \"Exact\",\n    \"exact_agrees_on_routes\",\n    \"not_exact_of_routes\",\n    \"le_act\",\n    \"closed_walk_stationary\",\n    \"closed_walk_instance\",\n    \"closed_walk_needs_anti\",\n    \"closed_walk_needs_mono\",\n    \"closed_walk_needs_trans\",\n    \"St\",\n    \"Move\",\n    \"step\",\n    \"span\",\n    \"unit\",\n    \"span_reads_state\",\n    \"span_square_commutes\",\n    \"span_early\",\n    \"span_late\",\n    \"span_prices_order\",\n    \"span_additive\",\n    \"span_not_exact\",\n    \"unit_count_blind\",\n    \"Ev\",\n    \"PS\",\n    \"writes\",\n    \"loop\",\n    \"Cell\",\n    \"writes_closed\",\n    \"writes_loop_cost\",\n    \"loop_returns\",\n    \"writes_not_exact\",\n    \"writes_swap_needs_commute\",\n    \"writes_closed_instance\",\n    \"cell_length\",\n    \"nonempty_not_erased\",\n    \"cell_cost\",\n    \"cannot_erase_loop\",\n    \"cell_instance\",\n    \"NatAdditive\",\n    \"natDiff\",\n    \"natDiff_additive_of_diff\",\n    \"natDiff_additive_of_mono\",\n    \"natDiff_not_additive\",\n    \"natDiff_additive_needs_mono\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
+          "sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PathDependentCost.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
+            "sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/PathDependentCost.lean (481 lines, 21402 bytes): 35 theorems/lemmas, 15 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "act",
+          "act_append",
+          "Additive",
+          "edgeSum",
+          "edgeSum_additive",
+          "additive_empty_zero",
+          "additive_eq_edgeSum",
+          "Closed",
+          "Exact",
+          "exact_agrees_on_routes",
+          "not_exact_of_routes",
+          "le_act",
+          "closed_walk_stationary",
+          "closed_walk_instance",
+          "closed_walk_needs_anti",
+          "closed_walk_needs_mono",
+          "closed_walk_needs_trans",
+          "St",
+          "Move",
+          "step",
+          "span",
+          "unit",
+          "span_reads_state",
+          "span_square_commutes",
+          "span_early",
+          "span_late",
+          "span_prices_order",
+          "span_additive",
+          "span_not_exact",
+          "unit_count_blind",
+          "Ev",
+          "PS",
+          "writes",
+          "loop",
+          "Cell",
+          "writes_closed",
+          "writes_loop_cost",
+          "loop_returns",
+          "writes_not_exact",
+          "writes_swap_needs_commute",
+          "writes_closed_instance",
+          "cell_length",
+          "nonempty_not_erased",
+          "cell_cost",
+          "cannot_erase_loop",
+          "cell_instance",
+          "NatAdditive",
+          "natDiff",
+          "natDiff_additive_of_diff",
+          "natDiff_additive_of_mono",
+          "natDiff_not_additive",
+          "natDiff_additive_needs_mono"
+        ]
+      },
+      "sha256": "b1a7413335d2adff001285419def8a6b1fc9bb87cb2d2934b9e40fda73c05a47"
     }
   ],
-  "current_contract": "a0ccf497d8f06c12018818a0bc5aa20df33cabfd3d84150b4b887fa387c75c95",
-  "current_scoring": "01a33b228bf61ce54c8e1ff061f87b2ea2b43d1079ef106acfee8b96ff0a067f",
+  "current_contract": "b1a7413335d2adff001285419def8a6b1fc9bb87cb2d2934b9e40fda73c05a47",
+  "current_scoring": "77f0f2bc649c929835be759522d0e6e9f664793a514eb6375267cdf91b02614e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -221,6 +306,56 @@
         "score_token": null
       },
       "sha256": "01a33b228bf61ce54c8e1ff061f87b2ea2b43d1079ef106acfee8b96ff0a067f"
+    },
+    {
+      "bytes": 1050,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/PathDependentCost.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/PathDependentCost.lean\",\n    \"sha256\": \"88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/PathDependentCost.lean\",\n      \"sha256\": \"88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 15,\n    \"line_count\": 481,\n    \"size_bytes\": 21402,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 35\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
+          "sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/PathDependentCost.lean",
+            "sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 15,
+          "line_count": 481,
+          "size_bytes": 21402,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 35
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "77f0f2bc649c929835be759522d0e6e9f664793a514eb6375267cdf91b02614e"
     }
   ]
 }

@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/SignedTriangleSwitching.lean`
+### Lean: `fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean`
 
-- file: [lean4/SignedTriangleSwitching.lean](../../../../../../lean4/SignedTriangleSwitching.lean)
+- file: [fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean](../../../../../../lean4/SignedTriangleSwitching.lean)
 - sha256 (`bytes`): `4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json (SignedTriangleSwitching), record TFQ-1211
 - replay: `verified`

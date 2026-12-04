@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.RungRoundCounts"
-lean_file: "lean4/WitnessedDifference/RungRoundCounts.lean"
+lean_file: "fm/lean/WitnessedDifference/RungRoundCounts.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json"
 parents:
   - "DER-106"
@@ -120,7 +120,7 @@ plus growths, so the rest term is needed), `tail_needs_empty_base_naming`,
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.RungRoundCounts` in `lean4/WitnessedDifference/RungRoundCounts.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json`: 51 theorems, axiom tally Quot.sound, propext: 40; none: 1; propext: 10. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.RungRoundCounts` in `fm/lean/WitnessedDifference/RungRoundCounts.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json`: 51 theorems, axiom tally Quot.sound, propext: 40; none: 1; propext: 10. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 51 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

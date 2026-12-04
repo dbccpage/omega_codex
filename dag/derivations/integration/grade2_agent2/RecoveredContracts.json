@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/GradeTwo/RecoveredContracts.lean",
+  "source": "fm/lean/GradeTwo/RecoveredContracts.lean",
   "source_sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
   "direct_imports": {},
   "import_closure": {},

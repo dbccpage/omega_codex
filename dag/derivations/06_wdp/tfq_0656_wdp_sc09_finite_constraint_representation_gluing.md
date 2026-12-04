@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `489dd85f-1d71-5bc3-857a-17688b0ab85e`  
 > **Parent Derivation(s)**: TFQ-0655  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteConstraintRepresentation` (`lean4/WitnessedDifference/FiniteConstraintRepresentation.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteConstraintRepresentation` (`fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/finite_constraint.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteConstraintRepresentation`
-- **Source File**: `lean4/WitnessedDifference/FiniteConstraintRepresentation.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FiniteConstraintRepresentation.restrict_compatible`

@@ -1,6 +1,6 @@
 //! Four-run tally ladder gluing joint, `1/sqrt(2)` incommensurability, and retention attenuation (`DER-11101`).
 //!
-//! Mirrors `lean4/WitnessedDifference/TallyLadderFourRun.lean`:
+//! Mirrors `fm/lean/Math/WitnessedDifference/TallyLadderFourRun.lean`:
 //! - exact rational contraction caps `c_1 = 2, c_2 = 1, c_3 = 4/5, c_4 = 2/3` (`2 N / (N^2 - N + 2)`
 //!   at `N <= 3` vs `2 / (N - 1)` for `N >= 4`);
 //! - exact four-run gluing joint residual `c * lhs - rhs == (2/3 - c) * sum sq + (2/3) * (b + c_mid) * (d1 + d3)`

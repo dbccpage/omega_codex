@@ -22,7 +22,7 @@ For every pair of rationals, the stock and repaired builds each prove that subtr
 Run from the repository root with Git and the pinned Lean 4.33.0 release, including its shipped sources.
 
 ```sh
-lean --run lean4/Reasoning/GradeOne/OriginalLiftsSub/Replay.lean
+lean --run fm/lean/ProofChecks/Reasoning/GradeOne/OriginalLiftsSub/Replay.lean
 ```
 
 The replay verifies the Git blobs for the two upstream Lean sources, the archived Lifts source and its receipt. It also checks the four obligation-to-theorem assignments against the historical worksheet. It compiles three times in a temporary directory, first with the stock library, then with the core patch, and finally with both patches. The last build recompiles the unchanged `Init.Data.Rat.Lemmas` against the repaired normalization proof. Lean's module setup selects these artifacts for the process. An optional Lean file argument lets a caller import `tfqm.Imported.OperatorLifts.Lifts` and use the repaired public declarations in that same build. [Replay driver](../../../../lean4/Reasoning/GradeOne/OriginalLiftsSub/Replay.lean)

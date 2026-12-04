@@ -1,7 +1,7 @@
 //! DER-11040. Gauges that add up over disjoint supports.
 //!
 //! Lean module mirrored: `WitnessedDifference.DisjointAdditiveGauge`
-//! (`lean4/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`, `DisjointAdditive`,
+//! (`fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`, `DisjointAdditive`,
 //! `AxisHomogeneous`, `single`, `l1`, `disjoint_additive_is_weighted_l1`,
 //! `symmetric_is_multiple_of_l1`, `weighted`, `weighted_has_both_properties`,
 //! `weighted_is_not_l1`.

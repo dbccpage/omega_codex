@@ -7,7 +7,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrIMetricDefinitions"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "LggrE1Mutant.lean",
     )
 };
@@ -102,7 +102,7 @@ fn e1_source_correspondence_and_custody() {
         let end = text[start..].find(r["end"].as_str().unwrap()).unwrap() + start;
         copied += &text[start..end];
     }
-    let target = norm("lean4/WitnessedDifference/LggrIMetricDefinitions.lean");
+    let target = norm("fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean");
     assert_eq!(
         copied.trim(),
         target[target.find("def isNGD").unwrap()..target.find("end Source").unwrap()].trim()

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/InstantonDyonGas.lean",
+  "artifact": "fm/lean/Math/Tfqm/InstantonDyonGas.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/InstantonDyonGas.lean",
+      "path": "fm/lean/Math/Tfqm/InstantonDyonGas.lean",
       "sha256": "fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385",
       "language": "Lean 4"
     },
@@ -29,7 +29,7 @@
       "plasma_action_gap_separates_weights"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/InstantonDyonGas.lean at sha256 fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/InstantonDyonGas.lean at sha256 fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -38,7 +38,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/InstantonDyonGas.lean",
+        "path": "fm/lean/Math/Tfqm/InstantonDyonGas.lean",
         "sha256": "fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385"
       }
     ]
@@ -179,10 +179,59 @@
       "original_paths": [
         "lean4/Tfqm/InstantonDyonGas.lean"
       ]
+    },
+    {
+      "bytes": 1601,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/InstantonDyonGas.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/InstantonDyonGas.lean\",\n    \"sha256\": \"fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:InstantonDyonGas\",\n  \"symbols\": [\n    \"DyonSpecies\",\n    \"magnetic_charge\",\n    \"topological_charge_units\",\n    \"kvbll_fractional_charge_sum\",\n    \"neutral_dipole_magnetic_charge_is_zero\",\n    \"neutral_dipole_topological_charge_is_zero\",\n    \"neutral_quartet_topological_charge_is_zero\",\n    \"dirac_phase\",\n    \"unlinked_dirac_phase_is_positive\",\n    \"linked_dirac_phase_is_negative\",\n    \"dyonDefectMass\",\n    \"molecular_cluster_nullifies_defect\",\n    \"monopole_braiding_obstructs_sign\",\n    \"dyonic_involution_pair_cancels_sign\",\n    \"plasma_action_gap_separates_weights\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/InstantonDyonGas.lean at sha256 fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/InstantonDyonGas.lean\",\n      \"sha256\": \"fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/InstantonDyonGas.lean",
+          "sha256": "fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:InstantonDyonGas",
+        "symbols": [
+          "DyonSpecies",
+          "magnetic_charge",
+          "topological_charge_units",
+          "kvbll_fractional_charge_sum",
+          "neutral_dipole_magnetic_charge_is_zero",
+          "neutral_dipole_topological_charge_is_zero",
+          "neutral_quartet_topological_charge_is_zero",
+          "dirac_phase",
+          "unlinked_dirac_phase_is_positive",
+          "linked_dirac_phase_is_negative",
+          "dyonDefectMass",
+          "molecular_cluster_nullifies_defect",
+          "monopole_braiding_obstructs_sign",
+          "dyonic_involution_pair_cancels_sign",
+          "plasma_action_gap_separates_weights"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/InstantonDyonGas.lean at sha256 fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/InstantonDyonGas.lean",
+            "sha256": "fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385"
+          }
+        ]
+      },
+      "sha256": "e62d42910d37305664805e4264623b8e63222f3812f08a50b824425a342317b6"
     }
   ],
-  "current_contract": "042db63c0d0027a6e371e0082480fda56b27b264f44cce129ca9c58364618ff3",
-  "current_scoring": "ab40a9885a0886df6f7a3283d3fa61936424bd3c9a082b535e1987a65b5ac6df",
+  "current_contract": "e62d42910d37305664805e4264623b8e63222f3812f08a50b824425a342317b6",
+  "current_scoring": "6b40888021316003af9260395a5faca543be6604e3989fc7e2a50fe7b59b65b8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -339,6 +388,57 @@
       "original_paths": [
         "lean4/Tfqm/InstantonDyonGas.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/InstantonDyonGas.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/InstantonDyonGas.lean\",\n    \"sha256\": \"fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 83,\n    \"size_bytes\": 2396,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/InstantonDyonGas.lean\",\n      \"sha256\": \"fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/InstantonDyonGas.lean",
+          "sha256": "fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 83,
+          "size_bytes": 2396,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/InstantonDyonGas.lean",
+            "sha256": "fb58e06fdc5aca6e109889e87fa6e4a1ef3a0aabb6d83980b5f8b6db3b983385"
+          }
+        ]
+      },
+      "sha256": "6b40888021316003af9260395a5faca543be6604e3989fc7e2a50fe7b59b65b8"
     }
   ]
 }

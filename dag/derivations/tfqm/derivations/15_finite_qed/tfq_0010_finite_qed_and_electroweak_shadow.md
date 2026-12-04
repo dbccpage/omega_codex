@@ -39,7 +39,7 @@ In accordance with strict constructive principles:
   - `FiniteQedElectroweakShadow.f002_interface_inventory_does_not_derive_continuum_qed_fence`
   - `FiniteQedElectroweakShadow.finite_qed_computational_controls_scope_separation_fence`
   - `FiniteQedElectroweakShadow.tfq0010_finite_qed_and_electroweak_shadow_ledger_fence`
-- `lean4/FiniteQM.lean`:
+- `fm/lean/FiniteQM.lean`:
   - `FiniteQM.weinberg_projectors_complete_orthogonal_idempotent`
   - `FiniteQM.ew_custodial_rho_eq_one`
   - `FiniteQM.sm_gell_mann_nishijima_charge_identities`
@@ -64,6 +64,6 @@ In accordance with strict constructive principles:
 
 - **Atlas Lineage**: `F001.S000`, `F002.S001`
 - **Primary Source Paths**:
-  - `lean4/FiniteQM.lean`
+  - `fm/lean/FiniteQM.lean`
   - `lean4/FiniteQedElectroweakShadow.lean`
   - `dag/derivations/15_finite_qed/checks/tfq-0010.py`

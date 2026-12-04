@@ -18,7 +18,7 @@ use checks_g02::tempdir::TempDir;
 use codex_check_common::{repo_path, repo_root};
 use std::process::Command;
 
-const SOURCE: &str = "lean4/WitnessedDifference/PhaseMultiplicity.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean";
 
 /// (label, text in the source, replacement).
 const MUTATIONS: &[(&str, &str, &str)] = &[

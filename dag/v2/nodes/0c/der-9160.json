@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/NoisyTriangleMarginals.lean",
+      "file": "fm/lean/Math/WitnessedDifference/NoisyTriangleMarginals.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.NoisyTriangleMarginals",
       "receipt_path": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/evidence/lean.json",

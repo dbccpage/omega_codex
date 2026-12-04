@@ -28,6 +28,20 @@ def lean_source(module: str) -> str:
 
 CHECKPOINT_SOURCE_MOVES = {lean_source(old): lean_source(new) for old, new in CHECKPOINT_IMPORT_MOVES.items()}
 CHECKPOINT_FORWARDER_MOVES = {"ImportAliases/" + path: "Compatibility/" + path for path in CHECKPOINT_SOURCE_MOVES}
+# These five receipt paths keep their recorded names. The placement moved the bytes.
+LEAN4_CHECKPOINT_HOMES = {
+    "lean4/OmegaCodex/Core.lean": "fm/lean/OmegaCodex/Core.lean",
+    "lean4/OmegaCodex/HistogramDescent.lean": "fm/lean/OmegaCodex/HistogramDescent.lean",
+    "lean4/OmegaCodexEschaton/Observation.lean": "fm/lean/OmegaCodexEschaton/Observation.lean",
+    "lean4/OmegaCodexEschaton/PrimitiveWitness.lean": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
+    "lean4/Tfqm/LggrFiniteResults.lean": "fm/lean/Math/Tfqm/LggrFiniteResults.lean",
+}
+LEAN4_CHECKPOINT_REVERSE = {dest: source for source, dest in LEAN4_CHECKPOINT_HOMES.items()}
+
+
+def checkout_path(recorded: str) -> str:
+    """Return the placed file for a receipt path that still names lean4/."""
+    return LEAN4_CHECKPOINT_HOMES.get(recorded, recorded)
 QUANTUM_SOURCE_ROOT = "sciences/physics/quantum"
 # Source root, former flat modules, and the dependency that keeps them in SpineReferences.
 CHECKPOINT_FLAT_LIBRARIES = {
@@ -172,6 +186,8 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
 
 def current_checkpoint_path(recorded: str) -> str:
     """Resolve source roots recorded by earlier FM checkpoint layouts."""
+    if recorded in LEAN4_CHECKPOINT_HOMES:
+        return LEAN4_CHECKPOINT_HOMES[recorded]
     prefix = "fm/lean/" if recorded.startswith("fm/lean/") else ""
     relative = recorded.removeprefix(prefix)
     if relative in CHECKPOINT_SOURCE_MOVES:
@@ -463,7 +479,7 @@ def check_source_walk(package: Path, manifest: dict) -> dict[str, list[str]]:
     lake = tomllib.loads((package / "lakefile.toml").read_text(encoding="utf-8"))
     shared = {n for n, row in sources.items() if row["disposition"] == "shared implementation"}
     lib, = [lib for lib in lake["lean_lib"] if lib["name"] == "SourceWalkShared"]
-    if set(lib["roots"]) != shared or lib["srcDir"] != "../../lean4":
+    if set(lib["roots"]) != shared or lib["srcDir"] != ".":
         raise ValueError("The shared-source Lake roots do not match the source walk")
     registered = lake_sources(package, lake["lean_lib"])
     result = {}
@@ -479,7 +495,7 @@ def check_source_walk(package: Path, manifest: dict) -> dict[str, list[str]]:
         rel = "lean4/" + name.replace(".", "/") + ".lean"
         if row["path"] != rel:
             raise ValueError(f"Unexpected shared source path: {name}")
-        raw = (package.parent.parent / rel).read_bytes()
+        raw = (package.parent.parent / LEAN4_CHECKPOINT_HOMES[rel]).read_bytes()
         if hashlib.sha256(raw).hexdigest() != row["source_sha256"]:
             raise ValueError(f"Shared source hash mismatch: {name}")
         if source.read_text(encoding="utf-8").strip() != "import " + name:
@@ -524,7 +540,7 @@ def verify_upstream(package: Path, manifest: dict) -> int:
             continue
         original = raw.decode("utf-8-sig")
         if row["disposition"] == "shared implementation":
-            local = (package.parent.parent / row["path"]).read_text(encoding="utf-8-sig")
+            local = (package.parent.parent / checkout_path(row["path"])).read_text(encoding="utf-8-sig")
         else:
             local = (package / current_checkpoint_path(row["file"])).read_text(encoding="utf-8-sig")
         adapted_imports = ([walk["root_import_mapping"][dep] for dep in imports(original)] if name in roots
@@ -618,7 +634,7 @@ def check_research_spine(package: Path, manifest: dict) -> None:
     kernel = manifest["kernel_spine"]
     lines = {}
     for owner, location in kernel["declaring_sources"].items():
-        source = (package.parent.parent / location["file"]).resolve()
+        source = (package.parent.parent / checkout_path(location["file"])).resolve()
         if not source.is_relative_to(package.parent.parent.resolve()):
             raise ValueError(f"Declaring source is outside the checkout: {owner}")
         raw = source.read_bytes()
@@ -637,7 +653,7 @@ def check_research_spine(package: Path, manifest: dict) -> None:
         if "declaration" not in row:
             continue
         # A flat entry point may contain just an import of a shared proof body.
-        source = (package.parent.parent / row["source"]) if "source" in row else package / row["file"]
+        source = (package.parent.parent / checkout_path(row["source"])) if "source" in row else package / row["file"]
         code = without_comments(source.read_text(encoding="utf-8-sig"))
         leaf = row["declaration"].rsplit(".", 1)[-1]
         pattern = r"(?m)^\s*(?:def|theorem|abbrev|structure|inductive)\s+" + re.escape(leaf) + r"(?=\s|\{|:|\()"
@@ -752,6 +768,13 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
         raise ValueError("Scoped build transcript contains a failed or additional build")
     # Reconstruct just the source roots used by this receipt. All other Lake bytes remain bound.
     config = (package / "lakefile.toml").read_bytes()
+    for live, former in (
+        (b'name = "SourceWalkShared"\nsrcDir = "."', b'name = "SourceWalkShared"\nsrcDir = "../../lean4"'),
+        (b'name = "FiniteReportMeasures"\nsrcDir = "Math"', b'name = "FiniteReportMeasures"\nsrcDir = "../../lean4"'),
+    ):
+        if config.count(live) != 1:
+            raise ValueError("Build configuration changed: lakefile.toml")
+        config = config.replace(live, former, 1)
     recorded = run["scoped_source_paths"]
     if b'name = "QuantumPhysics"' in config and hashlib.sha256(config).hexdigest() != run["lakefile_sha256"]:
         config = before_quantum_placement(config)
@@ -820,6 +843,7 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
         former = {f"fm/lean/U1/{name}.lean": f"fm/lean/LegacyImports/{name}.lean"
                   for name in manifest["u1_import_aliases"]}
         paths = {former.get(path, path) for path in paths}
+    paths = {LEAN4_CHECKPOINT_REVERSE.get(path, path) for path in paths}
     if historical_math:
         paths = {p.replace("fm/lean/Math/", "fm/lean/math/", 1) for p in paths}
     if recorded != sorted(paths):
@@ -909,13 +933,13 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
         local = Path(entry["file"]).stem
         sources[local] = package / entry["file"]
         if entry["disposition"] == "shared implementation":
-            sources[owner] = root / entry["path"]
+            sources[owner] = root / checkout_path(entry["path"])
             shims.add(local)
     if data["modules"].keys() != sources.keys():
         raise ValueError("Declaration export module coverage differs from the scoped source walk")
     for owner, source in sources.items():
         module = data["modules"][owner]
-        if (source.relative_to(root).as_posix() != module["source"]
+        if (source.relative_to(root).as_posix() != checkout_path(module["source"])
                 or hashlib.sha256(source.read_bytes()).hexdigest() != module["source_sha256"]
                 or not re.fullmatch(r"[0-9a-f]{64}", module["olean_sha256"])):
             raise ValueError(f"Declaration export source or object identity differs: {owner}")
@@ -1087,9 +1111,22 @@ def registered_study_sources(package: Path) -> set[Path]:
                     raise ValueError(f"Conflicting study source editions: {home}")
                 continue
             source = package / relative
-            if not source.is_file() or source.is_symlink() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
+            if not source.is_file() or source.is_symlink():
                 raise ValueError(f"Study source missing or changed: {home}")
-            owners[relative] = digest
+            file_digest = hashlib.sha256(source.read_bytes()).hexdigest()
+            if file_digest != digest:
+                # The cohort hash stays on the earlier edition. The placement column
+                # records that the current blob is the edition now on disk.
+                import subprocess
+                actual_blob = subprocess.check_output(
+                    ["git", "-C", str(root), "hash-object", "--", source.as_posix()],
+                    text=True,
+                ).strip()
+                if (row["placement"] != "at_original_current_edition_changed"
+                        or actual_blob != row["current_blob"]):
+                    raise ValueError(f"Study source missing or changed: {home}")
+                file_digest = digest
+            owners[relative] = file_digest
     # The relocation ledger binds archived DAG editions and independently replayed proofs.
     layout = root / "dag/derivation_layout.tsv"
     if layout.is_file():
@@ -1222,8 +1259,21 @@ def check_nested_sources(package: Path) -> None:
                 subdirs.remove("Math")
             continue
         nested.update((path / name).relative_to(package) for name in filenames if name.endswith(".lean"))
-    if nested != registered:
-        raise ValueError(f"Unexpected nested source inventory: {sorted(nested ^ registered)}")
+    placed = set()
+    ledger = package.parents[1] / "dag" / "lean4_fm_placement.tsv"
+    if ledger.is_file():
+        for line in ledger.read_text(encoding="utf-8").splitlines()[1:]:
+            destination = line.split("\t")[1]
+            if not (destination.startswith("fm/lean/") and destination.endswith(".lean")):
+                continue
+            relative = Path(destination).relative_to("fm/lean")
+            if separate_math and relative.parts[0] == "Math":
+                continue
+            placed.add(relative)
+    unexpected = nested - registered - placed
+    missing = registered - nested
+    if unexpected or missing:
+        raise ValueError(f"Unexpected nested source inventory: {sorted(unexpected | missing)}")
 
 
 def checkpoint_sources(package: Path, recorded_names: dict[str, str]) -> dict[str, Path]:
@@ -1235,6 +1285,8 @@ def checkpoint_sources(package: Path, recorded_names: dict[str, str]) -> dict[st
     for constructed in lake_sources(package, libs).values():
         resolved = constructed.resolve()
         if resolved.is_relative_to(package_root) and resolved.parent != package_root:
+            if registered_repo_relative(constructed, package.parents[1]) in LEAN4_CHECKPOINT_REVERSE:
+                continue
             relative = registered_repo_relative(constructed, package)
             if relative not in forwarders:
                 recorded_name = recorded_names.get(relative, relative)

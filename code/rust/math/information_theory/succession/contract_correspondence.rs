@@ -1,6 +1,6 @@
 //! DER-16203 (`CONTRACTCORRESPONDENCE`).
 //!
-//! Finite census of `lean4/WitnessedDifference/ContractCorrespondence.lean`.
+//! Finite census of `fm/lean/ProofChecks/WitnessedDifference/ContractCorrespondence.lean`.
 //! The Lean file is not changed. `equal_history_replay`, `bcnf_implies_3nf`,
 //! and `axis_energy_quadrature` stay there. This census does not range over
 //! every grid, every attribute type, or every event list.

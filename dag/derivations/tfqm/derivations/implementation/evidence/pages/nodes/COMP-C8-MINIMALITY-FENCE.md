@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ComputationC8MinimalityFence.lean`
+### Lean: `fm/lean/ProofChecks/ComputationC8MinimalityFence.lean`
 
-- file: [lean4/ComputationC8MinimalityFence.lean](../../../../../../lean4/ComputationC8MinimalityFence.lean)
+- file: [fm/lean/ProofChecks/ComputationC8MinimalityFence.lean](../../../../../../lean4/ComputationC8MinimalityFence.lean)
 - sha256 (`bytes`): `25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c8-minimality-fence_lean_replay.json (ComputationC8MinimalityFence), receipt dag/derivations/evidence/lean_receipts/pr_370_review_replay.json (ComputationC8MinimalityFence), record TFQ-1313
 - replay: `verified`

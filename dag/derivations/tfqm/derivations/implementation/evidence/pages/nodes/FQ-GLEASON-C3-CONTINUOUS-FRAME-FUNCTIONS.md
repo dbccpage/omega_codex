@@ -34,7 +34,7 @@ GleasonContinuumDevelopment formalizes continuity-free sInf/sSup bounds (0 \<= s
 
 ## Source status
 
-gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d \>= 3 subspace-restriction theorems in lean4/GleasonContinuumDevelopment.lean and Stage 10 of lean4/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in lean4/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
+gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d \>= 3 subspace-restriction theorems in fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean and Stage 10 of fm/lean/Studies/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
 
 ## Review
 
@@ -44,9 +44,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BornGaussianFiniteModel.lean`
+### Lean: `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
 
-- file: [lean4/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
+- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
 - sha256 (`bytes`): `da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055`
 - cited in: node.lean, node.source, record TFQ-1059
 - replay: `none`
@@ -58,9 +58,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/ContinuumDerivationSpine.lean`
+### Lean: `fm/lean/Studies/ContinuumDerivationSpine.lean`
 
-- file: [lean4/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
+- file: [fm/lean/Studies/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
 - sha256 (`bytes`): `f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068`
 - cited in: node.lean, node.source, record TFQ-1059
 - replay: `none`
@@ -87,9 +87,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/GleasonContinuumDevelopment.lean`
+### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`
 
-- file: [lean4/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
+- file: [fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
 - sha256 (`bytes`): `955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225`
 - cited in: node.lean, node.source, record TFQ-1059
 - replay: `none`

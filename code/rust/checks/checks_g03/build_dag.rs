@@ -270,7 +270,7 @@ fn list(v: &J) -> Vec<String> {
     v.items().iter().filter_map(|x| x.as_str().map(String::from)).collect()
 }
 
-const DER_86_STATEMENT: &str = "In lean4/OccurrenceLadder.lean: separates asserted difference, irreflexive difference, \
+const DER_86_STATEMENT: &str = "In fm/lean/Studies/OccurrenceLadder.lean: separates asserted difference, irreflexive difference, \
 readout separation, recorded occurrence, and retained observable consequence across the EvModel \
 witness schema, LogState reread dynamics, and ReceiptState event-time receipts. Establishes that \
 possible witnessing reduces to irreflexivity via the identity readout (irrefl_iff_possibly_witnessed), \
@@ -572,7 +572,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         (
             "artifacts",
             J::obj(vec![
-                ("lean_file", J::s("lean4/OccurrenceLadder.lean")),
+                ("lean_file", J::s("fm/lean/Studies/OccurrenceLadder.lean")),
                 ("lean_module", J::s("OccurrenceLadder")),
                 ("receipt_json", J::Str(occ_rec)),
                 ("lean_theorems", J::strs(&occ_theorems)),

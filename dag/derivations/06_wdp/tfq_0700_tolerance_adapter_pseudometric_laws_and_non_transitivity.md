@@ -62,7 +62,7 @@ Reflexivity and symmetry of threshold tolerance relations, additive slack compos
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ToleranceAdapter`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ToleranceAdapter` (`lean4/WitnessedDifference/ToleranceAdapter.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ToleranceAdapter` (`fm/lean/Math/WitnessedDifference/ToleranceAdapter.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ToleranceAdapter` (`25` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py` within the declared finite discrete model.
@@ -76,7 +76,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Tolerance
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ToleranceAdapter`
-- **Source File**: `lean4/WitnessedDifference/ToleranceAdapter.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ToleranceAdapter.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_tolerance_adapter_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

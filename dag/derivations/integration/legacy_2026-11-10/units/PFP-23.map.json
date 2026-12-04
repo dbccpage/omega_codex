@@ -117,7 +117,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
    },
    "verdict": "REFERENCE",
    "reason": "Refusal-is-noop already proved abstractly; fuel accounting is operational specification. Same as PFP-16/host-fuel-rollback."
@@ -231,7 +231,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same as PFP-17/weighted-cycle-min-rho-h; Omega has only the 4-cycle nonneg identity and unweighted triangle duality."
@@ -283,7 +283,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator; lean4/ZeroEquivalence.lean:zeroRel_equivalence"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator; fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-17/sn-tower-witness-and-rigidity and primitive-difference-quotient."
@@ -299,7 +299,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "Exactness criterion already in Omega; column-sum fact is trivial (PFP-17/incidence-column-sum)."
@@ -366,7 +366,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
    },
    "verdict": "REFERENCE",
    "reason": "Refusal-is-noop is abstractly proved; 'missing is not zero' is a useful ledger phrase only."
@@ -383,7 +383,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (unweighted only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (unweighted only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Weighted instance of the rho|h| slice; add as a decide fixture there."
@@ -399,7 +399,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
    },
    "verdict": "REFERENCE",
    "reason": "Local/global distinction already carried by Omega's cycle-residual invariance."
@@ -432,7 +432,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:stepRefusal (refusal-mode retention, no storage model)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:stepRefusal (refusal-mode retention, no storage model)"
    },
    "verdict": "REFERENCE",
    "reason": "Storage integrity is operational; Omega keeps refusal semantics, not storage. Hash chain is not authentication."
@@ -467,7 +467,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope (analogous telescoping)"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope (analogous telescoping)"
    },
    "verdict": "REFERENCE",
    "reason": "Correct elementary telescoping of floor differences; policy arithmetic, not worth a module."

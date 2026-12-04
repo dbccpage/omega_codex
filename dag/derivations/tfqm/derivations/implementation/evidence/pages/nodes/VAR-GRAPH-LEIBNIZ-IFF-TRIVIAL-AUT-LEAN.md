@@ -32,7 +32,7 @@ B-FIN (open, finite): that indiscernibility at every radius is the same as at ra
 
 ## Source status
 
-lean4/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); leibnizian_iff_trivial_automorphisms, aut_of_indiff_all, automorphism_indiff, indiff_zero, k_ge_one and r_ge_one report only propext, Classical.choice and Quot.sound. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
+fm/lean/Math/Combinatorics/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); leibnizian_iff_trivial_automorphisms, aut_of_indiff_all, automorphism_indiff, indiff_zero, k_ge_one and r_ge_one report only propext, Classical.choice and Quot.sound. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
 
 ## Review
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/VarietyGraph.lean`
+### Lean: `fm/lean/Math/Combinatorics/VarietyGraph.lean`
 
-- file: [lean4/VarietyGraph.lean](../../../../../../lean4/VarietyGraph.lean)
+- file: [fm/lean/Math/Combinatorics/VarietyGraph.lean](../../../../../../lean4/VarietyGraph.lean)
 - sha256 (`bytes`): `a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/least_action_lean_replay.json (VarietyGraph), record TFQ-2653
 - replay: `verified`

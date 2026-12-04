@@ -13,11 +13,11 @@
    "bottleneck": "O01..O05 remain open in the register. PregenesisWdpBridgeObligations records the symmetrised-adjacency candidate only: it is not a directed-step certificate, while the identity on adjacency is one, so O02 is not refuted. The integer relation p * p = 2 * q * q has no positive solution and is not the O04 scalar or Hilbert choice. No source admission system is given a preservation map. Checked slice, status unchanged. Narrowed finite case, status left OPEN: on any finite window, symmetrised adjacency is false at a pair exactly when both directed adjacencies are false; on two vertices that symmetrisation is not a directed-step certificate, since edge01 and edge10 differ as directed steps and both have pair-defect true at (0,1); the identity on adjacency is a directed-step certificate on every finite window; and no positive integers p, q satisfy p * p = 2 * q * q, with the numerical case 1 * 1 = 1 and 2 * 1 * 1 = 2. O01, O03, O04, O05, and the existence of an O02 map from a source admission system stay open.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.genesis_to_wdp_bridge_preserves_and_reflects",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o03_o05_coherence_readout_and_standing_separation",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.genesis_to_wdp_bridge_preserves_and_reflects",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o03_o05_coherence_readout_and_standing_separation",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl",
     "lean4/PregenesisWdpBridgeObligations.lean::PregenesisWdpBridgeObligations.pairDefect_false_iff",
     "lean4/PregenesisWdpBridgeObligations.lean::PregenesisWdpBridgeObligations.idAdj_is_certificate",
     "lean4/PregenesisWdpBridgeObligations.lean::PregenesisWdpBridgeObligations.some_certificate_exists",
@@ -53,14 +53,14 @@
     "lean4/L1ResidualSectorWeights.lean::weights_differ",
     "lean4/L1ResidualSectorWeights.lean::holonomy_two_not_divisible",
     "lean4/L1ResidualSectorWeights.lean::holonomy_four_divisible",
-    "lean4/BornRedundancy.lean::normalize",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.even_cycle_sector_weights_require_selector",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_even_cycle_symmetry_orbit_canonical_sector_weights",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector"
+    "fm/lean/Math/QuantumInfo/BornRedundancy.lean::normalize",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.even_cycle_sector_weights_require_selector",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_even_cycle_symmetry_orbit_canonical_sector_weights",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector"
    ],
    "rust": [
     "external:sha256:10accdc18b88414a6a931a9e7fc887c41090315925cc258605a210ae3a97c286::try_from_weights",
@@ -87,7 +87,7 @@
    "bottleneck": "List each imported structure the finite Hilbert lift still requires, and do not discharge them by naming quantum mechanics. Checked slice, status unchanged. Narrowed in Lean 4 and an independent Python verifier to three exact finite/algebraic components and non-discharge fences: (1) Gaussian-integer 2x2 matrix algebra recovery (QM_122 Pauli involutions and commutator sigmaX * sigmaY = i * sigmaZ, norm multiplicativity) and QM_122 / QM_020 C_4 cochain syndromes (gauss_int_norm_multiplicative, qm122_pauli_gaussian_integer_commutators_and_squares, qm122_and_qm020_cochain_syndrome_and_shadow_replay); (2) non-recovery of the square-root field ((2p + 1)^2 != 2q^2), complex division (unnormalized Hadamard squares to 2 * sigmaI != sigmaI with 2 * sigmaI non-invertible in M_2(Z[i])), and continuous U(1) phases (only 4 units in Z[i] vs. Pythagorean (3/5, 4/5) in Q[i]) (import_fence_sqrt_two_parity_obstruction, import_fence_gaussian_integers_not_a_field_hadamard_unnormalized, import_fence_gaussian_units_vs_u1_phases); and (3) L1 norm violation of the Jordan-von Neumann parallelogram law (8 != 4), orthogonal-additivity cross-term and sign-phase averaging, L1 stochastic vs. L2 isometric norm contraction, and the 7-field HilbertLiftImportLedger truth-table fence (import_fence_l1_norm_fails_parallelogram_law, import_fence_orthogonal_additivity_and_phase_averaging, import_fence_l1_stochastic_not_l2_isometry, seven_hilbert_lift_imports_audit_fence).",
    "imported_structure": [],
    "lean": [
-    "lean4/GaussianMatrixRecoveryLift.lean"
+    "fm/lean/Studies/GaussianMatrixRecoveryLift.lean"
    ],
    "rust": [],
    "python": [],
@@ -110,21 +110,21 @@
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.Generated",
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.invariant_of_generated",
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.diag_const_of_transitive",
-    "lean4/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Invariant",
-    "lean4/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Generated",
-    "lean4/PermutationUnitary.lean::HilbertWalk.PermutationUnitary.permutation_isometry",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.Invariant",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.TransitiveOn",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.Generated",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.InSameOrbit",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_on_orbit",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive_generated",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one_generated",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_2",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_3",
-    "lean4/L1SectorSymmetry.lean::L1SectorSymmetry.unif12_not_sectorAdditive"
+    "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Invariant",
+    "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Generated",
+    "fm/lean/Math/LinearAlgebra/PermutationUnitary.lean::HilbertWalk.PermutationUnitary.permutation_isometry",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.Invariant",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.TransitiveOn",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.Generated",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.InSameOrbit",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_on_orbit",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive_generated",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one_generated",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_2",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_3",
+    "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.unif12_not_sectorAdditive"
    ],
    "rust": [
     "code/rust/src/qm/inner_product_uniqueness.rs::invariance_certificate",
@@ -147,7 +147,7 @@
    "lean": [
     "lean4/U1SelectorBoundary.lean::selector_not_free",
     "lean4/HilbertWalkCircle.lean::sign_excluded_circle_still_imported",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
    ],
    "rust": [
     "external:sha256:ddaee3d0d77722244a6451750ca1e5acf7a57b4f02e75ecec70e810976d57d9e",
@@ -171,7 +171,7 @@
    "lean": [
     "lean4/BilinearProduct.lean::embed_eq_tensor",
     "lean4/HilbertWalkInterface.lean::two_combinings_share_interface_and_disagree",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels",
     "lean4/TensorProductImport.lean::tensor_pointwise",
     "lean4/TensorProductImport.lean::embed_eq_tensor",
     "lean4/TensorProductImport.lean::dumpRight_false_coord",
@@ -205,8 +205,8 @@
     "positive normalized preparation weights (assumption)"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -230,20 +230,20 @@
     "Stone's theorem: import"
    ],
    "lean": [
-    "lean4/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.no_report_half_step",
-    "lean4/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.continuous_dynamics_fork",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
-    "lean4/ContinuousTimeImport.lean::toggle_images",
-    "lean4/ContinuousTimeImport.lean::no_toggle_square_root",
-    "lean4/ContinuousTimeImport.lean::gAdd_coords",
-    "lean4/ContinuousTimeImport.lean::gMul_coords",
-    "lean4/ContinuousTimeImport.lean::swap_exchanges",
-    "lean4/ContinuousTimeImport.lean::scale4_swap",
-    "lean4/ContinuousTimeImport.lean::interp_twice_is_scaled_swap",
-    "lean4/ContinuousTimeImport.lean::interpNeg_twice_is_scaled_swap",
-    "lean4/ContinuousTimeImport.lean::witness_interp",
-    "lean4/ContinuousTimeImport.lean::witness_neg",
-    "lean4/ContinuousTimeImport.lean::interpolants_differ"
+    "fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.no_report_half_step",
+    "fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.continuous_dynamics_fork",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::toggle_images",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::no_toggle_square_root",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::gAdd_coords",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::gMul_coords",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::swap_exchanges",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::scale4_swap",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::interp_twice_is_scaled_swap",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::interpNeg_twice_is_scaled_swap",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::witness_interp",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::witness_neg",
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::interpolants_differ"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -266,18 +266,18 @@
    ],
    "lean": [
     "lean4/CollapseDilations.lean::four_reversible_dilations_of_collapse",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
-    "lean4/CptpClassImport.lean::collapse_both_false",
-    "lean4/CptpClassImport.lean::collapse_labels_agree",
-    "lean4/CptpClassImport.lean::collapse_no_two_sided_inverse",
-    "lean4/CptpClassImport.lean::collapseMass_coords",
-    "lean4/CptpClassImport.lean::collapseMass_preserves_sum",
-    "lean4/CptpClassImport.lean::collapseMass_nonneg",
-    "lean4/CptpClassImport.lean::collapseMass_two_three",
-    "lean4/CptpClassImport.lean::prepared_is_false",
-    "lean4/CptpClassImport.lean::four_maps_pairwise_unequal",
-    "lean4/CptpClassImport.lean::four_named_are_dilations",
-    "lean4/CptpClassImport.lean::every_dilation_agrees"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_both_false",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_labels_agree",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_no_two_sided_inverse",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_coords",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_preserves_sum",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_nonneg",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_two_three",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::prepared_is_false",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::four_maps_pairwise_unequal",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::four_named_are_dilations",
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean::every_dilation_agrees"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -303,8 +303,8 @@
     "observer/record availability (assumption)"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates"
    ],
    "rust": [
     "external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1::HilbertSpace",
@@ -359,7 +359,7 @@
    "lean": [
     "lean4/U1TorsionExclusion.lean::torsion_order_excluded",
     "lean4/U1TorsionExclusion.lean::period_lattice_infinite",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels",
     "lean4/U1ResiduesOrderFour.lean::U1ResiduesOrderFour.alias4",
     "lean4/U1ResiduesOrderFour.lean::U1ResiduesOrderFour.rem0",
     "lean4/U1ResiduesOrderFour.lean::U1ResiduesOrderFour.rem1",
@@ -409,11 +409,11 @@
     "complex field C: assumption (completion Q -> R/C is obstructed on the finite host, PRICE-ALG-01)"
    ],
    "lean": [
-    "lean4/ComplexFieldImport.lean::onePlusI_mul_coords",
-    "lean4/ComplexFieldImport.lean::onePlusI_not_unit",
-    "lean4/ComplexFieldImport.lean::fib_conjugate_transpose",
-    "lean4/ComplexFieldImport.lean::fib_mulVec",
-    "lean4/ComplexFieldImport.lean::fib_no_gauss_eigenpair"
+    "fm/lean/Math/Algebra/ComplexFieldImport.lean::onePlusI_mul_coords",
+    "fm/lean/Math/Algebra/ComplexFieldImport.lean::onePlusI_not_unit",
+    "fm/lean/Math/Algebra/ComplexFieldImport.lean::fib_conjugate_transpose",
+    "fm/lean/Math/Algebra/ComplexFieldImport.lean::fib_mulVec",
+    "fm/lean/Math/Algebra/ComplexFieldImport.lean::fib_no_gauss_eigenpair"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -437,8 +437,8 @@
     "complex field (assumption)"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
     "lean4/DecoherenceFunctionalGram.lean::DecoherenceFunctionalGram.negMulNeg",
     "lean4/DecoherenceFunctionalGram.lean::DecoherenceFunctionalGram.squareNonneg",
     "lean4/DecoherenceFunctionalGram.lean::DecoherenceFunctionalGram.gramValueNonneg",
@@ -479,9 +479,9 @@
     "real closed field or algebraic closure of weights: assumption"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
    ],
    "rust": [
     "external:sha256:2367d7d43e194cf155298ace7054041ae444c67ab6cd71f51cc12cfacda6f3d4::exact_amplitudes",
@@ -518,10 +518,10 @@
    "bottleneck": "A conditional record citing the standard threshold theorem. The cited Lean evaluates a declared Boolean certificate; the rate inequality at scale is open.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_relative_state_and_qm101_threshold_five_obligations",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_relative_state_and_qm101_threshold_five_obligations",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
@@ -596,10 +596,10 @@
     "stated Hubbard model and protected symmetry hypotheses"
    ],
    "lean": [
-    "lean4/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted",
-    "lean4/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.not_unconditional_positivity",
-    "lean4/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg",
-    "lean4/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.attractive_weight_nonneg"
+    "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted",
+    "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.not_unconditional_positivity",
+    "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg",
+    "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.attractive_weight_nonneg"
    ],
    "rust": [],
    "python": [],
@@ -688,15 +688,15 @@
    "bottleneck": "The finite context, class-count, holding-two and exhaustion clauses have local Lean evidence for arbitrary finite regimes in the declared slot/all-tuples-rule language. The bundled node remains OPEN for first-count existence, Y-2 necessity and the external Python/Rust refinement; the earlier unary-only mirror is not used as a full context decider.",
    "imported_structure": [],
    "lean": [
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.mem_contexts",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.witness_none_iff",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.witness_sound",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.profile_eq_iff",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.exhaustionTest_correct",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.uniform_rule_exhausted",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.holdsTwo_iff_classCount",
-    "lean4/GenesisContextDecision.lean::GenesisContextDecision.classCount_eq_quotient_card"
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.mem_contexts",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.witness_none_iff",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.witness_sound",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.profile_eq_iff",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.exhaustionTest_correct",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.uniform_rule_exhausted",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.holdsTwo_iff_classCount",
+    "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.classCount_eq_quotient_card"
    ],
    "rust": [
     "atlas/papers/finite_obstruction_calculus/genesis/code/rust/src/context.rs::contexts"
@@ -716,14 +716,14 @@
     "Callan-Harvey continuum anomaly inflow (literature)"
    ],
    "lean": [
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
-    "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
+    "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
    ],
    "rust": [],
    "python": [],
@@ -741,22 +741,22 @@
     "lattice SU(2) gauge theory with adjoint Dirac fermions (standard)"
    ],
    "lean": [
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
-    "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
+    "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
    ],
    "rust": [],
    "python": [],
@@ -769,31 +769,31 @@
    "downstream_nodes": 18,
    "score": 18,
    "statement": "For lattice Dirac operators with chemical potential, gamma5 D(mu) gamma5 = D(-mu*)^dagger, hence det D(mu)^* = det D(-mu*); for real mu != 0 this relates D(mu) to D(-mu) only and det D(mu) is in general complex.",
-   "bottleneck": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; lean4/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; lean4/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while checks/independent/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
+   "bottleneck": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while checks/independent/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
    "imported_structure": [
     "lattice QCD with staggered quarks at chemical potential (standard)"
    ],
    "lean": [
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
-    "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_gamma5_intertwine",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_det_inv_eq_star",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
+    "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_gamma5_intertwine",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_det_inv_eq_star",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
    ],
    "rust": [],
    "python": [],
@@ -827,12 +827,12 @@
     "imaginary chemical potential and Roberge-Weiss periodicity (literature)"
    ],
    "lean": [
-    "lean4/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
-    "lean4/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
-    "lean4/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
-    "lean4/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
-    "lean4/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
-    "lean4/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
+    "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
+    "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
+    "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
+    "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
+    "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
+    "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
    ],
    "rust": [],
    "python": [],
@@ -869,9 +869,9 @@
     "continuum measure and convergence oracle (assumption)"
    ],
    "lean": [
-    "lean4/ContinuousDynamicsFork.lean::continuous_dynamics_fork",
+    "fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean::continuous_dynamics_fork",
     "lean4/DiscreteDynamicsStone.lean::stone_discrete_generator_ambiguity",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels",
     "lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.toggleImages",
     "lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.noToggleSquare",
     "lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.gAddCoords",
@@ -901,35 +901,35 @@
    "downstream_nodes": 15,
    "score": 15,
    "statement": "Claimed: a finite-lattice 2D N=1 Wess-Zumino model with supercharges obeying {Q_a, Q_b} = 2 delta_ab H, H >= 0 and exact boson-fermion pairing of nonzero levels; no such lattice construction exists in this checkout, and lattice discretizations generally keep at most a subalgebra exact.",
-   "bottleneck": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; lean4/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while checks/independent/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
+   "bottleneck": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while checks/independent/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
    "imported_structure": [],
    "lean": [
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
-    "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
+    "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
    ],
    "rust": [],
    "python": [],
@@ -949,21 +949,21 @@
     "For the fixed-frame route: Nonvanishing and TomographicStatistics; these force each ray to be fixed."
    ],
    "lean": [
-    "lean4/FiniteWignerTheorem.lean::WignerFinite.Theorem.TpPreserving",
-    "lean4/FiniteWignerKernel.lean::WignerFinite.Kernel.tp",
-    "lean4/FiniteWignerKernel.lean::WignerFinite.Kernel.tp_eq_born",
-    "lean4/FiniteWignerSimilarity.lean::WignerFinite.Similarity.tpPreserving_iff_born",
-    "lean4/FiniteWignerTheorem.lean::WignerFinite.Theorem.tpPreserving_of_similarity",
-    "lean4/TransitionProbability.lean::TransitionProbability.linear_calibration_tpPreserving",
-    "lean4/TransitionProbability.lean::TransitionProbability.linear_calibration_wigner",
-    "lean4/TransitionProbability.lean::TransitionProbability.tomography_tpPreserving",
-    "lean4/TransitionProbability.lean::TransitionProbability.tomography_sameRay",
-    "lean4/TransitionProbability.lean::TransitionProbability.insufficient_operational_package",
-    "lean4/TransitionProbability.lean::TransitionProbability.countermodelRayEquiv",
-    "lean4/TransitionProbability.lean::TransitionProbability.conditionalConjugation_realProbes",
-    "lean4/TransitionProbability.lean::TransitionProbability.insufficient_lattice_package",
-    "lean4/TransitionProbability.lean::TransitionProbability.stretchRayEquiv",
-    "lean4/TransitionProbability.lean::TransitionProbability.oneSector_tpPreserving"
+    "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean::WignerFinite.Theorem.TpPreserving",
+    "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean::WignerFinite.Kernel.tp",
+    "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean::WignerFinite.Kernel.tp_eq_born",
+    "fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean::WignerFinite.Similarity.tpPreserving_iff_born",
+    "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean::WignerFinite.Theorem.tpPreserving_of_similarity",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.linear_calibration_tpPreserving",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.linear_calibration_wigner",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.tomography_tpPreserving",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.tomography_sameRay",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.insufficient_operational_package",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.countermodelRayEquiv",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.conditionalConjugation_realProbes",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.insufficient_lattice_package",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.stretchRayEquiv",
+    "fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.oneSector_tpPreserving"
    ],
    "rust": [
     "code/rust/src/qm/finite_wigner.rs::transition_probability",
@@ -986,13 +986,13 @@
     "fermion parity superselection (physical postulate)"
    ],
    "lean": [
-    "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
-    "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
-    "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
-    "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
-    "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
-    "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
-    "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
+    "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
+    "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
+    "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
+    "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
+    "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
+    "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
+    "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
    ],
    "rust": [],
    "python": [],
@@ -1010,8 +1010,8 @@
     "exact supercharge with H = {Q, Q^dagger} on a finite graded space (assumption)"
    ],
    "lean": [
-    "lean4/WittenPairing.lean::WittenPairing.paired_trace",
-    "lean4/WittenPairing.lean::WittenPairing.weight_independent"
+    "fm/lean/Math/MathematicalPhysics/WittenPairing.lean::WittenPairing.paired_trace",
+    "fm/lean/Math/MathematicalPhysics/WittenPairing.lean::WittenPairing.weight_independent"
    ],
    "rust": [],
    "python": [],
@@ -1029,13 +1029,13 @@
     "Kitaev honeycomb spin model and its Majorana representation (Kitaev 2006)"
    ],
    "lean": [
-    "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
-    "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
-    "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
-    "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
-    "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
-    "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
-    "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
    ],
    "rust": [],
    "python": [],
@@ -1056,20 +1056,20 @@
    "lean": [
     "lean4/FrameAdditivity.lean",
     "lean4/HilbertWalkSameContract.lean::two_effect_rules_share_unit_total_and_disagree",
-    "lean4/BornPairingBoundary.lean::quartic_rival",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels",
+    "fm/lean/Studies/BornPairingBoundary.lean::quartic_rival",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels",
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.offdiag_pair_sum_eq_zero",
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.offdiag_eq_zero",
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.eq_diagonal_of_sectorAdditive",
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.qf_eq_sum_diag_sq_of_sectorAdditive",
     "lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.l1_disjoint_additive",
-    "lean4/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.offdiag_eq_zero",
-    "lean4/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive",
-    "lean4/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.pairSum",
-    "lean4/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.entriesNotZero",
-    "lean4/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.readout",
-    "lean4/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.axisSum",
-    "lean4/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.negCross"
+    "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.offdiag_eq_zero",
+    "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive",
+    "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.pairSum",
+    "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.entriesNotZero",
+    "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.readout",
+    "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.axisSum",
+    "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean::L1OrthogonalAdditivity.negCross"
    ],
    "rust": [
     "external:sha256:ae888a69f68011cf2bdbe26b173cbe6cf818f2a9c044b25aa7b39f5592b688c5",
@@ -1094,10 +1094,10 @@
    ],
    "lean": [
     "lean4/Imported/WitnessedDifference/WitnessedDifference/ProposalAdmissionBridge.lean::factorization_iff_fiber_constancy",
-    "lean4/ReportFiberDescent.lean::ReportFiberDescent.unique_decoder_iff",
-    "lean4/ReportFiberDescent.lean::ReportFiberDescent.postprocess_obstruction",
-    "lean4/ReportFiberDescent.lean::ReportFiberDescent.joint_report_sufficient",
-    "lean4/ReportFiberDescent.lean::ReportFiberDescent.lost_bit_obstruction"
+    "fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.unique_decoder_iff",
+    "fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.postprocess_obstruction",
+    "fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.joint_report_sufficient",
+    "fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.lost_bit_obstruction"
    ],
    "rust": [
     "external:sha256:8f12bd5921d1b1e472ecaf9c5d7ccbc467a2b808ccd452c695dcfbac42e7bc55::ProposalAdmissionModel"
@@ -1137,9 +1137,9 @@
     "Laughlin nu = 1/m state and quasihole Berry phase (literature)"
    ],
    "lean": [
-    "lean4/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
-    "lean4/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
-    "lean4/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
+    "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
+    "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
+    "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
    ],
    "rust": [],
    "python": [],
@@ -1172,7 +1172,7 @@
    ],
    "lean": [
     "lean4/TraceZeroDuality.lean::trace_zero_duality_gap_zero",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction"
    ],
    "rust": [
     "external:sha256:8de9a137f60908341dba42d28fa768bf1da772772d76f839787a5fcc9b56f170::TraceNormCertificate",
@@ -1191,12 +1191,12 @@
    "bottleneck": "The result concerns the explicitly defined Z2 cochain model and normalized rephasings. It constructs no BF state sum, 2-group gauge dynamics, knotted-worldsheet amplitude or three-loop braiding observable. No general cancellation or sign-free theorem follows. Original target retained as an obligation: Claimed: in BF theory on finite cell complexes, the Postnikov class in H^3(G, A) governs cancellation of higher 2-group sign anomalies on knotted worldsheets; no BF model, linking computation or cancellation identity exists in this checkout. Prior boundary: Define the finite BF or 2-group gauge model, compute the 3-loop braiding phases and state exactly which weights become nonnegative; ledger GIN-C19 to GIN-C21 withdraw the fixture readings.",
    "imported_structure": [],
    "lean": [
-    "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_cocycle",
-    "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.cocycle_identity",
-    "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_coboundary_at_generator",
-    "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.not_a_normalized_coboundary",
-    "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.generator_sign_survives_rephasing",
-    "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive"
+    "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_cocycle",
+    "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.cocycle_identity",
+    "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_coboundary_at_generator",
+    "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.not_a_normalized_coboundary",
+    "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.generator_sign_survives_rephasing",
+    "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive"
    ],
    "rust": [],
    "python": [],
@@ -1299,13 +1299,13 @@
    "bottleneck": "Only diagonal vertex-sign switching on one three-cycle is classified. No spin bordism group, eta invariant, fermion representation, bulk cancellation or obstruction over all representations is computed. The original cobordism-based intrinsic-sign claim remains open. Original target retained as an obligation: Claimed: a 4D boundary fermion theory with nontrivial invariant exp(2 pi i eta) in Omega_5^Spin(B Z2) has an unremovable sign problem curable only by a 5D bulk; no computation of the bordism group, eta invariant or sign obstruction exists in this checkout. Prior boundary: Relate the anomaly invariant to the sign of a declared finite representation and rule out every representation in a stated class; anomaly-based intrinsic sign results in the literature are class specific.",
    "imported_structure": [],
    "lean": [
-    "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.parity_invariant",
-    "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.switching_normal_form",
-    "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.positive_switching_iff",
-    "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.negative_cycle_obstruction",
-    "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.edge_product_is_cycle_sign",
-    "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.explicit_negative_cycle",
-    "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.balanced_negative_edges_are_removable"
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.parity_invariant",
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.switching_normal_form",
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.positive_switching_iff",
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.negative_cycle_obstruction",
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.edge_product_is_cycle_sign",
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.explicit_negative_cycle",
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.balanced_negative_edges_are_removable"
    ],
    "rust": [],
    "python": [],
@@ -1323,12 +1323,12 @@
     "Regge calculus (Regge 1961; Cheeger-Mueller-Schrader convergence)"
    ],
    "lean": [
-    "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.deficit_expansion",
-    "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.area_linearity",
-    "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.flat_deficits_give_zero",
-    "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.same_deficit_area_split",
-    "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.zero_action_does_not_imply_flat",
-    "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.declared_areas_change_action"
+    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.deficit_expansion",
+    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.area_linearity",
+    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.flat_deficits_give_zero",
+    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.same_deficit_area_split",
+    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.zero_action_does_not_imply_flat",
+    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.declared_areas_change_action"
    ],
    "rust": [],
    "python": [],
@@ -1349,8 +1349,8 @@
    ],
    "lean": [
     "lean4/CptpChannelsStinespring.lean::stinespring_requires_extension_verified",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels",
     "lean4/CptpCompletePositivity.lean::CptpCompletePositivity.negMulNeg",
     "lean4/CptpCompletePositivity.lean::CptpCompletePositivity.squareNonneg",
     "lean4/CptpCompletePositivity.lean::CptpCompletePositivity.mulOfNat",
@@ -1385,7 +1385,7 @@
    ],
    "lean": [
     "lean4/GleasonTheorem.lean::d2_binary_non_bornian_obstruction",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall",
     "lean4/BornUniquenessIntegerSlice.lean::BornUniquenessIntegerSlice.pairNorm",
     "lean4/BornUniquenessIntegerSlice.lean::BornUniquenessIntegerSlice.denom34",
     "lean4/BornUniquenessIntegerSlice.lean::BornUniquenessIntegerSlice.squares34",
@@ -1412,15 +1412,15 @@
    "bottleneck": "This is a declared finite-dimensional integer model; its set of integer triples is infinite. It constructs no discrete Wheeler-DeWitt operator, triangulation dynamics, diffeomorphism action, physical state space or continuum limit. Its counterexample concerns an inference from symmetry and a nonzero kernel to positivity or idempotence, not a specified gravitational model. Original target retained as an obligation: Claimed: a discrete Wheeler-DeWitt operator H_perp on spatial triangulations is nonnegative and acts as a projection on diffeomorphism-invariant states; no such operator is constructed here, and the DeWitt supermetric of the continuum constraint is indefinite. Prior boundary: Construct H_perp on a declared finite state space and determine its spectrum; the manuscript separates the constraint H_perp Psi = 0 from thermal Hamiltonians (Section 2.5).",
    "imported_structure": [],
    "lean": [
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_symmetric",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.kernel_characterization",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_idempotent",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projected_vector_satisfies_constraint",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_fixes_exactly_kernel",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projection_residual_orthogonal_to_kernel",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.nontrivial_kernel",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_indefinite",
-    "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_not_projector"
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_symmetric",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.kernel_characterization",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_idempotent",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projected_vector_satisfies_constraint",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_fixes_exactly_kernel",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projection_residual_orthogonal_to_kernel",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.nontrivial_kernel",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_indefinite",
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_not_projector"
    ],
    "rust": [],
    "python": [],
@@ -1438,8 +1438,8 @@
     "Banach quotient construction on finite-dim packet: lift"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
    ],
    "rust": [
     "external:sha256:0afca57b5b9d44930fdafc79b2199989c1617b63981a2718bcfd3960a957dfd0",
@@ -1519,7 +1519,7 @@
    "imported_structure": [],
    "lean": [
     "lean4/MesonColorChannels.lean",
-    "lean4/FiniteQM.lean"
+    "fm/lean/FiniteQM.lean"
    ],
    "rust": [],
    "python": [],
@@ -1550,7 +1550,7 @@
    "imported_structure": [],
    "lean": [
     "lean4/DiquarkAntitripletChannel.lean",
-    "lean4/FiniteQM.lean"
+    "fm/lean/FiniteQM.lean"
    ],
    "rust": [],
    "python": [],
@@ -1606,15 +1606,15 @@
     "Berlekamp-McEliece-van Tilborg 1978 hardness of coset weights"
    ],
    "lean": [
-    "lean4/MajoranaCosetWeightImport.lean::length_sixteen",
-    "lean4/MajoranaCosetWeightImport.lean::row1_matches",
-    "lean4/MajoranaCosetWeightImport.lean::row2_matches",
-    "lean4/MajoranaCosetWeightImport.lean::coset_is",
-    "lean4/MajoranaCosetWeightImport.lean::coset_weights",
-    "lean4/MajoranaCosetWeightImport.lean::min_weight_one",
-    "lean4/MajoranaCosetWeightImport.lean::weight_one_labels",
-    "lean4/MajoranaCosetWeightImport.lean::label_one_coordinates",
-    "lean4/MajoranaCosetWeightImport.lean::kernel_is"
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::length_sixteen",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::row1_matches",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::row2_matches",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::coset_is",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::coset_weights",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::min_weight_one",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::weight_one_labels",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::label_one_coordinates",
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::kernel_is"
    ],
    "rust": [],
    "python": [],
@@ -1630,11 +1630,11 @@
    "bottleneck": "The Lindblad derivation, the four-mode braiding model, the exponential poisoning term, the Landau-Zener square, and a positive lower bound on the physical transfer defect stay open. Older Nat positivity facts in MajoranaCore do not state this envelope. A positive envelope value stays separate from a positive transfer defect.",
    "imported_structure": [],
    "lean": [
-    "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_one",
-    "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_two",
-    "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_three",
-    "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_positive",
-    "lean4/MajoranaOpenLindbladTransferEnvelope.lean::defect_zero_below_envelope"
+    "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_one",
+    "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_two",
+    "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_three",
+    "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_positive",
+    "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::defect_zero_below_envelope"
    ],
    "rust": [],
    "python": [],
@@ -1666,10 +1666,10 @@
    "bottleneck": "The obstruction is a record of what must be imported, not a theorem. The cited Lean consists of integer identities for fixed 2x2 matrices.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche2_row_sparsity_bell_torsion_and_structure_witness",
@@ -1711,14 +1711,14 @@
     "continuity of one-parameter phase group: assumption"
    ],
    "lean": [
-    "lean4/CircleU1Import.lean::signSquare",
-    "lean4/CircleU1Import.lean::pairsDiffer",
-    "lean4/CircleU1Import.lean::pairCoordsAreSigns",
-    "lean4/CircleU1Import.lean::iNorm",
-    "lean4/CircleU1Import.lean::iSquare",
-    "lean4/CircleU1Import.lean::iSquareNeOne",
-    "lean4/CircleU1Import.lean::cycTwice",
-    "lean4/CircleU1Import.lean::cycThrice"
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::signSquare",
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::pairsDiffer",
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::pairCoordsAreSigns",
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::iNorm",
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::iSquare",
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::iSquareNeOne",
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::cycTwice",
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean::cycThrice"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -1740,12 +1740,12 @@
     "dimension >= 3: assumption"
    ],
    "lean": [
-    "lean4/GleasonImport.lean::twoLabelsBelowThree",
-    "lean4/GleasonImport.lean::dimensionExtraFails",
-    "lean4/GleasonImport.lean::noThreeDistinctLabels",
-    "lean4/GleasonImport.lean::squaredWeights",
-    "lean4/GleasonImport.lean::unitPairingsAgree",
-    "lean4/GleasonImport.lean::falseIndicatorDisagrees"
+    "fm/lean/ProofChecks/GleasonImport.lean::twoLabelsBelowThree",
+    "fm/lean/ProofChecks/GleasonImport.lean::dimensionExtraFails",
+    "fm/lean/ProofChecks/GleasonImport.lean::noThreeDistinctLabels",
+    "fm/lean/ProofChecks/GleasonImport.lean::squaredWeights",
+    "fm/lean/ProofChecks/GleasonImport.lean::unitPairingsAgree",
+    "fm/lean/ProofChecks/GleasonImport.lean::falseIndicatorDisagrees"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -1769,7 +1769,7 @@
    ],
    "lean": [
     "lean4/Imported/ConditionalDensityLift/Xi.lean",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz"
    ],
    "rust": [
     "external:sha256:ee8cc328a4002a16738b268758f63f60c3ce2d23632ab39a6cd65382cd457c2f::DensityLift",
@@ -1792,9 +1792,9 @@
     "independence of phases: assumption"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
    ],
    "rust": [
     "external:sha256:726fa8afa05803e040d092cf665b4a775fb5f3626f1631071aac9763510e15d5::phase_group_average",
@@ -2102,10 +2102,10 @@
     "papers/core/majorana/lean4/MajoranaCore.lean::KitaevSweetSpotChain",
     "papers/core/majorana/lean4/MajoranaCore.lean::mzm_boundary_decoupling",
     "papers/core/majorana/lean4/MajoranaCore.lean::disjoint_majorana_pair_commute",
-    "lean4/KitaevChainImport.lean::KitaevChainImport.edgeAbsent",
-    "lean4/KitaevChainImport.lean::KitaevChainImport.edgeWitness",
-    "lean4/KitaevChainImport.lean::KitaevChainImport.insidePoint",
-    "lean4/KitaevChainImport.lean::KitaevChainImport.outsidePoint"
+    "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.edgeAbsent",
+    "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.edgeWitness",
+    "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.insidePoint",
+    "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.outsidePoint"
    ],
    "rust": [],
    "python": [],
@@ -2609,14 +2609,14 @@
     "lean4/FiniteQcdColorWilsonLoops.lean::FiniteQcdColorWilsonLoops.lattice_dirac_doubling_recorded_as_explicit_obstruction_fence",
     "lean4/FiniteQcdColorWilsonLoops.lean::FiniteQcdColorWilsonLoops.f002_continuum_qcd_remains_open_interface_fence",
     "lean4/FiniteQcdColorWilsonLoops.lean::FiniteQcdColorWilsonLoops.tfq0011_finite_qcd_shadow_scope_ledger_fence",
-    "lean4/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities",
-    "lean4/FiniteQM.lean::FiniteQM.su3_fierz_diagonal_and_offdiagonal_identities",
-    "lean4/FiniteQM.lean::FiniteQM.qcd_beta0_asymptotic_freedom_window",
-    "lean4/FiniteQM.lean::FiniteQM.qcd_beta1_and_banks_zaks_fixed_point",
-    "lean4/FiniteQM.lean::FiniteQM.wilson_creutz_ratio_area_vs_perimeter",
-    "lean4/FiniteQM.lean::FiniteQM.wilson_lattice_3x3_dfm_betti_identity",
-    "lean4/FiniteQM.lean::FiniteQM.su3_diagonal_klein_four_landau_gribov_copies",
-    "lean4/FiniteQM.lean::FiniteQM.spanning_tree_dfm_eliminates_gribov_copies"
+    "fm/lean/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities",
+    "fm/lean/FiniteQM.lean::FiniteQM.su3_fierz_diagonal_and_offdiagonal_identities",
+    "fm/lean/FiniteQM.lean::FiniteQM.qcd_beta0_asymptotic_freedom_window",
+    "fm/lean/FiniteQM.lean::FiniteQM.qcd_beta1_and_banks_zaks_fixed_point",
+    "fm/lean/FiniteQM.lean::FiniteQM.wilson_creutz_ratio_area_vs_perimeter",
+    "fm/lean/FiniteQM.lean::FiniteQM.wilson_lattice_3x3_dfm_betti_identity",
+    "fm/lean/FiniteQM.lean::FiniteQM.su3_diagonal_klein_four_landau_gribov_copies",
+    "fm/lean/FiniteQM.lean::FiniteQM.spanning_tree_dfm_eliminates_gribov_copies"
    ],
    "rust": [],
    "python": [],
@@ -2920,9 +2920,9 @@
     "probability pairing and normalization (assumption)"
    ],
    "lean": [
-    "lean4/BornPairingBoundary.lean::born_pairing_boundary",
+    "fm/lean/Studies/BornPairingBoundary.lean::born_pairing_boundary",
     "lean4/GleasonTheorem.lean::d2_binary_non_bornian_obstruction",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -2945,8 +2945,8 @@
     "continuous Lie group / spacetime (assumption)"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -2969,8 +2969,8 @@
     "Dirac gamma matrices / spinors (assumption)"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_032_034_destructive_interference_and_cayley_vs_euler_norm"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_032_034_destructive_interference_and_cayley_vs_euler_norm"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche4_edgewise_l1_u1_holonomy_chsh_and_cayley_witness",
@@ -2990,10 +2990,10 @@
    "bottleneck": "A record of three admissions, not a theorem. The cited Lean has finite CHSH identities and a Boolean conjunction.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche2_row_sparsity_bell_torsion_and_structure_witness",
@@ -3021,8 +3021,8 @@
     "spectral theorem (assumption)"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
@@ -3041,10 +3041,10 @@
    "bottleneck": "The node records an open question. The cited Lean is integer arithmetic and Boolean conjunctions.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_qm_uniqueness_tier3_gpt_dimension_and_pr_box_exclusion",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_qm_uniqueness_tier3_gpt_dimension_and_pr_box_exclusion",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche2_row_sparsity_bell_torsion_and_structure_witness",
@@ -3108,8 +3108,8 @@
    "bottleneck": "Complete or retire the rewrite; no derivation content.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -3149,55 +3149,55 @@
    "bottleneck": "The {0,1}-valued variant is excluded by a finite real-ray obstruction. The specific exotic Q^3 frame function has no signed extension, by an exact finite linear certificate. Nine-ray Hermitian tomography reconstruction, operator-space ray projector duality and nine-ray spanning of HermForm3, non-unit orthogonal frame sums, zero-vector normalization, the signed and bounded nonnegative residual-reduction equivalences, the (1+i)-adic norm-parity characterization on primitive Gaussian-integer vectors, the explicit global {-1, 0, +1}-valued 3-adic zero-weight residual s3 and {0, 1/3, 2/3}-valued nonnegative non-quadratic frame function exoticQi3 = (1 + s3) / 3 (settling both signed and nonnegative quadratic rigidity on Q(i)^3 in the negative), and Section 9 elimination theorems (archimedean discontinuity at tomo_e1, Q(i, sqrt(3))^3 even-v3 frame obstruction, and operator-space projector linearity quadratic_rigidity_iff_factorsThroughRayProjLinear) are formalized in lean4/BornGaussianTomographyReduction.lean. Parameterized formalization of s_p for all inert primes p == 3 (mod 4) without projector linearity and closure of FQ-GAP-BORN-UNIQUENESS-GLEASON remain open.",
    "imported_structure": [],
    "lean": [
-    "lean4/BornGaussianRationalNoColouring.lean::BornFinite.GaussianFrames.NoColouring.no_zero_one_frame_function",
+    "fm/lean/BornGaussianRationalNoColouring.lean::BornFinite.GaussianFrames.NoColouring.no_zero_one_frame_function",
     "lean4/BornGaussianRationalExtensionObstruction.lean::BornFinite.GaussianExtension.no_prescribed_frame_function",
     "lean4/BornGaussianRationalExtensionObstruction.lean::BornFinite.GaussianExtension.no_exotic_extension",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadRay_frame_sum",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_matches_nine_rays",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_unique",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.signed_rigidity_iff_zero_residual",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.nonneg_rigidity_iff_bounded_zero_residual",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.primitive_gaussian_norm_mod_four_iff",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.eq_quadRay_all_of_zero_at_zero",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.traceInner_self_eq_zero_iff",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.traceInner_ext",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.traceInner_rayProj",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.rayProj_frame_sum",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.rayProj_nine_rays_span_hermForm3",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.v3Rat_normSq_even",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.frame_v3Rat_sum_even",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.ortho_coord_identity_x",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_isZeroWeightFrameFunction",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_isBoundedOnRays",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_vanishes_on_nine_rays",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_111_primitive",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_div_four_shell_primitive",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_div_eight_shell_primitive",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.exists_nonzero_bounded_zero_residual",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_signed_quadratic_rigidity",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_nonneg_quadratic_rigidity",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.exoticQi3_isNonnegFrameFunction",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.exoticQi3_not_quadratic",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.rayProj_witness_111_decomp",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadRay_witness_111_kernel_relation",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_witness_111_kernel_separation",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_oscillates_near_tomo_e1",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_archimedeanContinuousAt_s3_tomo_e1",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_archimedeanContinuousAt_exoticQi3_tomo_e1",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_coeff_zero_of_archimedeanContinuousAt_tomo_e1",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.archimedeanContinuousAt_quadRay_tomo_e1",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadRay_add_smul_s3_archimedeanContinuousAt_tomo_e1_iff",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.no_unit_norm_smul_witness_111_in_qi3",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_111_unit_sqrt3_normSq",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.isFrameSqrt3_witness_111_even_norms",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.zero_on_witness_111_of_sqrt3_even_v3_vanishing",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.no_s3_even_v3_extension_to_sqrt3",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.unit_norm_in_sqrtP_of_normSqVec_eq",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.fourSquarePartner_ortho_and_normSqRatP",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.isFrameSqrt7_witness_p7_norms",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.zero_of_vanishesOnNineRays_and_factorsThroughRayProjLinear",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_factorsThroughRayProjLinear_s3",
-    "lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadratic_rigidity_iff_factorsThroughRayProjLinear"
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadRay_frame_sum",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_matches_nine_rays",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_unique",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.signed_rigidity_iff_zero_residual",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.nonneg_rigidity_iff_bounded_zero_residual",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.primitive_gaussian_norm_mod_four_iff",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.eq_quadRay_all_of_zero_at_zero",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.traceInner_self_eq_zero_iff",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.traceInner_ext",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.traceInner_rayProj",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.rayProj_frame_sum",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.rayProj_nine_rays_span_hermForm3",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.v3Rat_normSq_even",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.frame_v3Rat_sum_even",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.ortho_coord_identity_x",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_isZeroWeightFrameFunction",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_isBoundedOnRays",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_vanishes_on_nine_rays",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_111_primitive",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_div_four_shell_primitive",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_div_eight_shell_primitive",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.exists_nonzero_bounded_zero_residual",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_signed_quadratic_rigidity",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_nonneg_quadratic_rigidity",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.exoticQi3_isNonnegFrameFunction",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.exoticQi3_not_quadratic",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.rayProj_witness_111_decomp",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadRay_witness_111_kernel_relation",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_witness_111_kernel_separation",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_oscillates_near_tomo_e1",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_archimedeanContinuousAt_s3_tomo_e1",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_archimedeanContinuousAt_exoticQi3_tomo_e1",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.s3_coeff_zero_of_archimedeanContinuousAt_tomo_e1",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.archimedeanContinuousAt_quadRay_tomo_e1",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadRay_add_smul_s3_archimedeanContinuousAt_tomo_e1_iff",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.no_unit_norm_smul_witness_111_in_qi3",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.witness_111_unit_sqrt3_normSq",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.isFrameSqrt3_witness_111_even_norms",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.zero_on_witness_111_of_sqrt3_even_v3_vanishing",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.no_s3_even_v3_extension_to_sqrt3",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.unit_norm_in_sqrtP_of_normSqVec_eq",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.fourSquarePartner_ortho_and_normSqRatP",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.isFrameSqrt7_witness_p7_norms",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.zero_of_vanishesOnNineRays_and_factorsThroughRayProjLinear",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.not_factorsThroughRayProjLinear_s3",
+    "fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.quadratic_rigidity_iff_factorsThroughRayProjLinear"
    ],
    "rust": [],
    "python": [],
@@ -3245,7 +3245,7 @@
     "all of FQ-DECLARED-QUANTUM-INTERFACE (assumption)"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap",
     "lean4/PrimToQmSelection.lean::quad_weights",
     "lean4/PrimToQmSelection.lean::quart_weights",
     "lean4/PrimToQmSelection.lean::normalized_first_weights_differ",
@@ -3285,12 +3285,12 @@
    "bottleneck": "Prove the bound by a convergent strong-coupling (cluster) expansion in the style of Osterwalder-Seiler (1978), with explicit constants. The bound would replace the declared area-law formula of TFQ-0024 by a derived inequality at strong coupling; it says nothing about weak coupling or the continuum.",
    "imported_structure": [],
    "lean": [
-    "lean4/FQCD/StrongCouplingAreaLaw.lean",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.theta_vacuum_cp_symmetry_and_luscher_sector_partition_sum",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_wilson_dirac_operator_gamma5_hermiticity_identity",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_assembled_wilson_dirac_gamma5_hermiticity",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDirac_composes_fermionSignWilsonDiracGamma5_det_positivity",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.theta_vacuum_cp_symmetry_and_luscher_sector_partition_sum",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_wilson_dirac_operator_gamma5_hermiticity_identity",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_assembled_wilson_dirac_gamma5_hermiticity",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDirac_composes_fermionSignWilsonDiracGamma5_det_positivity",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
    ],
    "rust": [
     "code/rust/src/fqcd/strong_coupling_area_law.rs",
@@ -3306,14 +3306,14 @@
    "downstream_nodes": 0,
    "score": 0,
    "statement": "On a finite periodic hypercubic lattice in dimension 2 or 4 with arbitrary unitary link matrices U_mu(x), Hermitian Euclidean gamma matrices and gamma5 anticommuting with each gamma_mu, the Wilson-Dirac operator D_W = m + sum_mu [gamma_mu (nabla_mu + nabla*_mu)/2 - (r/2) nabla*_mu nabla_mu] with real m and r satisfies gamma5 D_W gamma5 = D_W^dagger.",
-   "bottleneck": "Prove the operator identity in Lean for the finite lattice. A proof would supply the hypothesis that FSP-WILSON-DIRAC-GAMMA5 now imports; lean4/FermionSignWilsonDiracGamma5.lean states only the Clifford and determinant lemmas, not this identity.",
+   "bottleneck": "Prove the operator identity in Lean for the finite lattice. A proof would supply the hypothesis that FSP-WILSON-DIRAC-GAMMA5 now imports; fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean states only the Clifford and determinant lemmas, not this identity.",
    "imported_structure": [],
    "lean": [
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.wilson_dirac_gamma5_hermiticity_and_two_flavor_det_positivity",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_wilson_dirac_operator_gamma5_hermiticity_identity",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_assembled_wilson_dirac_gamma5_hermiticity",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDirac_composes_fermionSignWilsonDiracGamma5_det_positivity",
-    "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.wilson_dirac_gamma5_hermiticity_and_two_flavor_det_positivity",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_wilson_dirac_operator_gamma5_hermiticity_identity",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_lattice_assembled_wilson_dirac_gamma5_hermiticity",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDirac_composes_fermionSignWilsonDiracGamma5_det_positivity",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
    ],
    "rust": [
     "code/rust/src/fqcd/strong_coupling_area_law.rs::wilson_dirac_gamma5_and_two_flavor_positivity",
@@ -3364,31 +3364,31 @@
     "lattice topological charge Q_top and theta vacuum term (standard)"
    ],
    "lean": [
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
-    "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
    ],
    "rust": [],
    "python": [],
@@ -3421,19 +3421,19 @@
     "metric completion: lift"
    ],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.closedTail",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.scaledTailIsOne",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.sumDiff",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.halves",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSquares",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSum",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowScaled",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.pow4Four",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowIsSum",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.squareDiffs",
-    "lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.noPositiveDoubleOfOne"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.closedTail",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.scaledTailIsOne",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.sumDiff",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.halves",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSquares",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSum",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowScaled",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.pow4Four",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowIsSum",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.squareDiffs",
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.noPositiveDoubleOfOne"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -3500,16 +3500,16 @@
    "bottleneck": "Checked slice (L1SignedPermutationGauge), two integer coordinates only: On two integer coordinates, for all integers x, y, and k and every coordinate swap and pair of coordinate signs, the aggregate |x| + |y| is unchanged by that signed permutation, equals |x| + |0| plus |0| + |y|, and after scaling both coordinates by k equals |k| times (|x| + |y|). The eight signed permutations send (1, 2) to (1, 2), (-1, 2), (1, -2), (-1, -2), (2, 1), (2, -1), (-2, 1), and (-2, -1), and these eight pairs are distinct, so equal images of (1, 2) force equal bit choices. For natural weights w1 and w2, w1 |x| + w2 |y| is unchanged by swapping the two coordinates for every integer pair if and only if w1 = w2, and in that case it equals w1 times (|x| + |y|). The weights 1 and 2 give 1 on (1, 0) and 2 on (0, 1). The pairs (3, 4) and (5, 0) both have squared length 25, and their aggregates are 7 and 5. A faithful, edge-additive, maximal bounded-linear symmetry on a general gauge presentation is not derived, and weighted l1 is not obtained as that symmetry outer aggregation. Route L1-R-GS001 from L1-OBSERVER-AXIOMS-H1-H5 stays GAP_NO_DERIVATION. The conditional norming package in gs001_maximal_symmetry_direction_independence_and_gauge_proportionality remains a hypothesis package.",
    "imported_structure": [],
    "lean": [
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.signed_permutation_gauge_shadow",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.signed_permutation_preserves_l1",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.edge_additive",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.absolutely_homogeneous",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.eight_images_of_one_two",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.faithful_on_one_two",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.swap_invariant_weighted_iff",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.equal_weight_is_scaled_l1",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.unequal_weights_separate_axes",
-    "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.equal_squared_length_splits_l1"
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.signed_permutation_gauge_shadow",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.signed_permutation_preserves_l1",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.edge_additive",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.absolutely_homogeneous",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.eight_images_of_one_two",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.faithful_on_one_two",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.swap_invariant_weighted_iff",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.equal_weight_is_scaled_l1",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.unequal_weights_separate_axes",
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.equal_squared_length_splits_l1"
    ],
    "rust": [
     "external:sha256:97b89a12d973cc3fa80d33c83b782f78b54982645db2d58ab9c4ac58c98aed40::standard_l1",
@@ -3532,10 +3532,10 @@
    "bottleneck": "Interpretive readings (branch localization, many worlds) are not formalised. The cited Lean has 2x2 pinching and sign identities, which bear on dephasing but not on the readings.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
@@ -3559,15 +3559,15 @@
     "real analysis (Minkowski, strict convexity): assumption"
    ],
    "lean": [
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_expansion",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cross_positive",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_strict",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cross_zero_left",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_eq_left_zero",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cross_zero_right",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_eq_right_zero",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cubic_sum",
-    "lean4/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.disjoint_pair_squares"
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_expansion",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cross_positive",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_strict",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cross_zero_left",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_eq_left_zero",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cross_zero_right",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.square_eq_right_zero",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.cubic_sum",
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean::L1MinkowskiSquareExpansion.disjoint_pair_squares"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -3588,10 +3588,10 @@
    "lean": [
     "lean4/HilbertWalkGleasonFinish.lean",
     "lean4/HilbertWalkGleasonFin.lean",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche2_row_sparsity_bell_torsion_and_structure_witness",
@@ -3615,23 +3615,23 @@
    "imported_structure": [],
    "lean": [
     "lean4/U1SelectorBoundary.lean::selector_not_free",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step1",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step2",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step3",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step4",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step5",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step6",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step7",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step8",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.norms",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.solutions_iff",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight_distinct",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.earlier_ne_one",
-    "lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.not_axis"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step1",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step2",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step3",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step4",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step5",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step6",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step7",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step8",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.norms",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.solutions_iff",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight_distinct",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.earlier_ne_one",
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.not_axis"
    ],
    "rust": [
     "external:sha256:ddaee3d0d77722244a6451750ca1e5acf7a57b4f02e75ecec70e810976d57d9e",
@@ -3655,21 +3655,21 @@
    "bottleneck": "No classification is formalised. Checked slice (L1ReplicaScale), Nat arithmetic only: For all natural numbers c, a, and b, c * a + c * b equals c * (a + b), and (c * a) * (c * a) + (c * b) * (c * b) equals (c * c) * (a * a + b * b). On a = 3 and b = 4, a + b = 7, a * a + b * b = 25, 5 * 5 = 25, (a + b) * (a + b) = 49, and 25 is not 49. On c = 2, c * (a + b) = 14, (c * a) * (c * a) + (c * b) * (c * b) = 100, c * (a * a + b * b) = 50, and 100 is not 50. Deriving l1 from replica extensivity, and a reading that l2 is excluded, stay outside this slice. The older citation wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation records finite-sum additivity and the closed facts (2*3)^2+(2*4)^2=100 and 3^2+4^2=5^2, and does not discharge the open reading.",
    "imported_structure": [],
    "lean": [
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
-    "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.scaleSum",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.scaleSquares",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSum",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSquares",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleFive",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSumSquare",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSquaresNeSumSquare",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledSum",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledSquares",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleLinearScale",
-    "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledNeLinear"
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
+    "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.scaleSum",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.scaleSquares",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleSum",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleSquares",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleFive",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleSumSquare",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleSquaresNeSumSquare",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledSum",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledSquares",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleLinearScale",
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledNeLinear"
    ],
    "rust": [
     "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
@@ -3724,12 +3724,12 @@
    "bottleneck": "The checked slice is the identity coboundary on functions Fin t to Bool: d1 after d0 is the zero function on one coordinate, every 1-cochain is exact, and none is a closed residual, including the sizes t = 1, 2, 3 and 4. The recorded measurement that tetron_carrier.py had dim H1 = 0 at those sizes is not in this checkout. A logical-sector reading of that missing file, and a comparison with the tetron-array family, stay open. The older citation legacy_carrier_obstruction assumes trivial first cohomology and does not discharge this slice.",
    "imported_structure": [],
    "lean": [
-    "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.d0_id",
-    "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.nilpotent",
-    "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_cocycle",
-    "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_exact",
-    "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.no_closed",
-    "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.window_no_closed",
+    "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.d0_id",
+    "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.nilpotent",
+    "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_cocycle",
+    "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_exact",
+    "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.no_closed",
+    "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.window_no_closed",
     "papers/core/majorana/lean4/MajoranaCore.lean::legacy_carrier_obstruction"
    ],
    "rust": [],
@@ -3760,9 +3760,9 @@
    "bottleneck": "No laboratory protocol, device model, density operator, or measurement map from a physical apparatus is supplied. These two coordinate maps are not that protocol. Whether any declared laboratory map separates topological zero modes from Andreev bound states stays open.",
    "imported_structure": [],
    "lean": [
-    "lean4/MajoranaOpenEvidenceAdequacy.lean::diff_is_zero_neg_one",
-    "lean4/MajoranaOpenEvidenceAdequacy.lean::first_coord_kernel",
-    "lean4/MajoranaOpenEvidenceAdequacy.lean::second_coord_separates"
+    "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean::diff_is_zero_neg_one",
+    "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean::first_coord_kernel",
+    "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean::second_coord_separates"
    ],
    "rust": [],
    "python": [],
@@ -4412,13 +4412,13 @@
     "lean4/FiniteQedElectroweakShadow.lean::FiniteQedElectroweakShadow.f002_interface_inventory_does_not_derive_continuum_qed_fence",
     "lean4/FiniteQedElectroweakShadow.lean::FiniteQedElectroweakShadow.finite_qed_computational_controls_scope_separation_fence",
     "lean4/FiniteQedElectroweakShadow.lean::FiniteQedElectroweakShadow.tfq0010_finite_qed_and_electroweak_shadow_ledger_fence",
-    "lean4/FiniteQM.lean::FiniteQM.weinberg_projectors_complete_orthogonal_idempotent",
-    "lean4/FiniteQM.lean::FiniteQM.ew_custodial_rho_eq_one",
-    "lean4/FiniteQM.lean::FiniteQM.sm_gell_mann_nishijima_charge_identities",
-    "lean4/FiniteQM.lean::FiniteQM.sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1",
-    "lean4/FiniteQM.lean::FiniteQM.car_clifford_nilpotency_and_occupation_projector",
-    "lean4/FiniteQM.lean::FiniteQM.dirac_coulomb_fine_structure_n2_and_darwin_spin_orbit_degeneracy",
-    "lean4/FiniteQM.lean::FiniteQM.qed_one_loop_lamb_shift_contact_and_bethe_lifting"
+    "fm/lean/FiniteQM.lean::FiniteQM.weinberg_projectors_complete_orthogonal_idempotent",
+    "fm/lean/FiniteQM.lean::FiniteQM.ew_custodial_rho_eq_one",
+    "fm/lean/FiniteQM.lean::FiniteQM.sm_gell_mann_nishijima_charge_identities",
+    "fm/lean/FiniteQM.lean::FiniteQM.sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1",
+    "fm/lean/FiniteQM.lean::FiniteQM.car_clifford_nilpotency_and_occupation_projector",
+    "fm/lean/FiniteQM.lean::FiniteQM.dirac_coulomb_fine_structure_n2_and_darwin_spin_orbit_degeneracy",
+    "fm/lean/FiniteQM.lean::FiniteQM.qed_one_loop_lamb_shift_contact_and_bethe_lifting"
    ],
    "rust": [],
    "python": [],
@@ -4444,7 +4444,7 @@
     "lean4/ConfK5TorsionReadings.lean::ConfK5TorsionReadings.python_comment_order_two_claim_exceeds_certificate_fence",
     "lean4/ConfK5TorsionReadings.lean::ConfK5TorsionReadings.k5_rank_mismatch_recorded_beside_certificate_fence",
     "lean4/ConfK5TorsionReadings.lean::ConfK5TorsionReadings.tfq0038_k5_torsion_and_exchange_loop_scope_ledger_fence",
-    "lean4/FiniteQM.lean::FiniteQM.graph_conf2_exchange_betti_and_character_collapse"
+    "fm/lean/FiniteQM.lean::FiniteQM.graph_conf2_exchange_betti_and_character_collapse"
    ],
    "rust": [],
    "python": [],
@@ -4470,18 +4470,18 @@
     "lean4/ColorTwinCoverage.lean::ColorTwinCoverage.f002_s001_remains_open_bridge_fence",
     "lean4/ColorTwinCoverage.lean::ColorTwinCoverage.float_print_cannot_authorize_exact_identity_fence",
     "lean4/ColorTwinCoverage.lean::ColorTwinCoverage.tfq0040_tri_language_audit_and_f002_s001_scope_ledger_fence",
-    "lean4/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities",
-    "lean4/FiniteQM.lean::FiniteQM.su3_fierz_diagonal_and_offdiagonal_identities",
-    "lean4/FiniteQM.lean::FiniteQM.qcd_beta0_asymptotic_freedom_window",
-    "lean4/FiniteQM.lean::FiniteQM.qcd_beta1_and_banks_zaks_fixed_point",
-    "lean4/FiniteQM.lean::FiniteQM.wilson_creutz_ratio_area_vs_perimeter",
-    "lean4/FiniteQM.lean::FiniteQM.su3_diagonal_klein_four_landau_gribov_copies",
-    "lean4/FiniteQM.lean::FiniteQM.spanning_tree_dfm_eliminates_gribov_copies",
-    "lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.abj_factor_closed",
-    "lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.abj_factor_values",
-    "lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.abj_rate_ratio",
-    "lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gmo_octet",
-    "lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gmo_decuplet_equal_spacing"
+    "fm/lean/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities",
+    "fm/lean/FiniteQM.lean::FiniteQM.su3_fierz_diagonal_and_offdiagonal_identities",
+    "fm/lean/FiniteQM.lean::FiniteQM.qcd_beta0_asymptotic_freedom_window",
+    "fm/lean/FiniteQM.lean::FiniteQM.qcd_beta1_and_banks_zaks_fixed_point",
+    "fm/lean/FiniteQM.lean::FiniteQM.wilson_creutz_ratio_area_vs_perimeter",
+    "fm/lean/FiniteQM.lean::FiniteQM.su3_diagonal_klein_four_landau_gribov_copies",
+    "fm/lean/FiniteQM.lean::FiniteQM.spanning_tree_dfm_eliminates_gribov_copies",
+    "fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.abj_factor_closed",
+    "fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.abj_factor_values",
+    "fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.abj_rate_ratio",
+    "fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gmo_octet",
+    "fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gmo_decuplet_equal_spacing"
    ],
    "rust": [],
    "python": [],
@@ -4507,8 +4507,8 @@
     "lean4/Su3GribovDiamond.lean::Su3GribovDiamond.missing_006_finite_qm_python_twin_and_independent_replay_fence",
     "lean4/Su3GribovDiamond.lean::Su3GribovDiamond.gribov_diamond_control_does_not_derive_continuum_qcd_fence",
     "lean4/Su3GribovDiamond.lean::Su3GribovDiamond.tfq0042_gribov_diamond_and_title_scope_ledger_fence",
-    "lean4/FiniteQM.lean::FiniteQM.su3_diagonal_klein_four_landau_gribov_copies",
-    "lean4/FiniteQM.lean::FiniteQM.spanning_tree_dfm_eliminates_gribov_copies"
+    "fm/lean/FiniteQM.lean::FiniteQM.su3_diagonal_klein_four_landau_gribov_copies",
+    "fm/lean/FiniteQM.lean::FiniteQM.spanning_tree_dfm_eliminates_gribov_copies"
    ],
    "rust": [],
    "python": [],
@@ -4773,7 +4773,7 @@
     "lean4/GravityProxyVsReggeSum.lean::GravityProxyVsReggeSum.finite_qft_and_gravity_pi_sqrt_free_identities",
     "lean4/GravityProxyVsReggeSum.lean::GravityProxyVsReggeSum.canonical_gravity_shadow_fence_valid",
     "lean4/GravityProxyVsReggeSum.lean::GravityProxyVsReggeSum.tfq0199_gr_holonomy_regge_not_4d_gravity_shadow_scope_certificate",
-    "lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gr_deflection_twice_newton"
+    "fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gr_deflection_twice_newton"
    ],
    "rust": [
     "code/rust/src/general_relativity/exact_regge/action.rs::rational_regge_proxy",

@@ -50,14 +50,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-42` (`WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/GuardedHistoryCoherence.lean, establishes guarded history coherence across parallel path comparisons, exact boundary annihilation on coherent history 2-cells, quotient descent of coherent history evaluations, and positive defect lower bounds whenever parallel guarded histories disagree on a declared cochain functional.
+In fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean, establishes guarded history coherence across parallel path comparisons, exact boundary annihilation on coherent history 2-cells, quotient descent of coherent history evaluations, and positive defect lower bounds whenever parallel guarded histories disagree on a declared cochain functional.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.GuardedHistoryCoherence`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.GuardedHistoryCoherence` (`lean4/WitnessedDifference/GuardedHistoryCoherence.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/history_coherence.py`.
+Establish and check the invariant declarations in `WitnessedDifference.GuardedHistoryCoherence` (`fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/history_coherence.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.GuardedHistoryCoherence` (`11` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/history_coherence.py` within the declared finite discrete model.
@@ -71,7 +71,7 @@ Establish and check the invariant declarations in `WitnessedDifference.GuardedHi
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GuardedHistoryCoherence`
-- **Source File**: `lean4/WitnessedDifference/GuardedHistoryCoherence.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_history_coherence_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

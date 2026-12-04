@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `4519df8d-2968-57be-b447-27b99fa07eae`  
 > **Parent Derivation(s)**: TFQ-0554, TFQ-0574  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`lean4/WitnessedDifference/WdpBatch6.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`fm/lean/WitnessedDifference/WdpBatch6.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/witness.py` (`verify_witness`)  
 
 ---
@@ -60,8 +60,8 @@ Establish witness verification independence from institutional jurisdiction flag
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch6`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch6.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch6Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch6.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch6Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch6.receipt_verification_independent_of_jurisdiction`

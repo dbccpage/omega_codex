@@ -17,7 +17,7 @@ ledger_rows:
   - "N12"
   - "N17"
 lean_module: "RuleCoverageBlindness"
-lean_file: "lean4/RuleCoverageBlindness.lean"
+lean_file: "fm/lean/Studies/RuleCoverageBlindness.lean"
 receipt: "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json"
 lean_theorems:
   - "covered_context_identifies"
@@ -67,7 +67,7 @@ Node `DER-104` (`L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE`), bucket `DERIVED
 
 The statement field of the node in `dag/derivation_dag.json`, verbatim:
 
-> In lean4/RuleCoverageBlindness.lean: (core-only reconstruction of 19L57G1@217130a:research/limit_and_observer/lean/LimitObserver.lean; formal distinction): states that a context whose form is in the rule list identifies every pair of data under derivableWithRules, that full form coverage removes all rule-separation (covered_context_identifies, full_coverage_no_rule_separation), and that the converse of separableWithRules_implies_separable4 is false, with the explicit regime coveredRegime = (2 data, forms [1], insts [(0,[0])]) where separable4 holds for (0,1) and the rule list [0] separates no pair (countermodel_explicit, covered_separable4, covered_not_rule_separated, rule_separation_converse_false). Negative fixtures: no_rules_separates and uncovered_rule_still_separates (empty or non-covering rule list still separates). Bool-level facts, labelled as not regime results: sealedDerivable c a = c || a is blind where covered and reads admission where uncovered, the admission-only rival separates where sealed identifies and agrees where coverage is absent, behaviour determines separation, and the 16 enumerated truth tables give exactly 4 behaviours with 4 preimages each (decide). Differences from the source: the regime-level statements have no legacy counterpart; the Bool-level readout (coverage, admission) is a chosen abstraction. OPEN: a characterisation of all separable4-but-not-rule-separated triples is not given; no minimum is claimed.
+> In fm/lean/Studies/RuleCoverageBlindness.lean: (core-only reconstruction of 19L57G1@217130a:research/limit_and_observer/lean/LimitObserver.lean; formal distinction): states that a context whose form is in the rule list identifies every pair of data under derivableWithRules, that full form coverage removes all rule-separation (covered_context_identifies, full_coverage_no_rule_separation), and that the converse of separableWithRules_implies_separable4 is false, with the explicit regime coveredRegime = (2 data, forms [1], insts [(0,[0])]) where separable4 holds for (0,1) and the rule list [0] separates no pair (countermodel_explicit, covered_separable4, covered_not_rule_separated, rule_separation_converse_false). Negative fixtures: no_rules_separates and uncovered_rule_still_separates (empty or non-covering rule list still separates). Bool-level facts, labelled as not regime results: sealedDerivable c a = c || a is blind where covered and reads admission where uncovered, the admission-only rival separates where sealed identifies and agrees where coverage is absent, behaviour determines separation, and the 16 enumerated truth tables give exactly 4 behaviours with 4 preimages each (decide). Differences from the source: the regime-level statements have no legacy counterpart; the Bool-level readout (coverage, admission) is a chosen abstraction. OPEN: a characterisation of all separable4-but-not-rule-separated triples is not given; no minimum is claimed.
 
 ### 1.3 What is supplied
 
@@ -113,7 +113,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 2.1 Module and receipt
 
-- **Module**: `RuleCoverageBlindness`, file `lean4/RuleCoverageBlindness.lean`.
+- **Module**: `RuleCoverageBlindness`, file `fm/lean/Studies/RuleCoverageBlindness.lean`.
 - **Imports**: `MinimalSeparation`. No Mathlib.
 - **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `d6264c94595882bf3fd61c2636eb965affa1134006d892b1c83030eee40b44b0` (equal to the SHA-256 of the file when this paper was written).

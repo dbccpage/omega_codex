@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.LggrINormalForms"
-lean_file: "lean4/WitnessedDifference/LggrINormalForms.lean"
+lean_file: "fm/lean/WitnessedDifference/LggrINormalForms.lean"
 receipt: "dag/derivations/09_information/der_9109/evidence/lean.json"
 parents: ["OWE-01", "DER-162", "DER-9105", "DER-9106"]
 children: []

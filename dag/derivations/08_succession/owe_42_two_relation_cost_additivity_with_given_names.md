@@ -54,13 +54,13 @@ where used.
 
 ## §3. Partial Results Already Carried
 
-In `lean4/WitnessedDifference/TwoRelationChangeCost.lean` (DER-99), nothing given:
+In `fm/lean/WitnessedDifference/TwoRelationChangeCost.lean` (DER-99), nothing given:
 `cost_adds_up` (for a well-formed `g` and a relation `q`: the least change count from empty to
 `g` equals the least change count of the `q`-part plus the number of atoms of the other
 relation). Beside it, `cost_not_sum_of_parts` (the two single-relation minima add up to the
 two-relation minimum plus the number of terms, which both parts count).
 
-In `lean4/WitnessedDifference/ObstructionReadings.lean` (DER-95), one relation with two names:
+In `fm/lean/WitnessedDifference/ObstructionReadings.lean` (DER-95), one relation with two names:
 the definitions `costA`, `costB` and the lower bounds `cost_lower_bound_A`, `cost_lower_bound_B`.
 
 No carrier in the repository has both a second relation and the two names, so neither owed
@@ -74,7 +74,7 @@ Core-only Lean theorems of the stated shapes on a carrier combining the two-rela
 Item 1 depends on what "the cost of the `r`-part" means with names given. If it is the exact
 minimum, it leans on OWE-41 (attainment for every target). OWE-41 as originally worded is refuted
 on listings, checked in Lean by `owe41_counterexample`
-(`lean4/WitnessedDifference/Owe41Counterexample.lean`), and its corrected form is open; a
+(`fm/lean/WitnessedDifference/Owe41Counterexample.lean`), and its corrected form is open; a
 discharge of item 1 should say which reading it uses, and under the exact-minimum reading it
 needs a corrected OWE-41 first.
 

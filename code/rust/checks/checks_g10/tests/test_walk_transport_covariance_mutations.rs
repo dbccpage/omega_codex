@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/WalkTransportCovariance.lean"],
+    sources: &["fm/lean/Math/WitnessedDifference/WalkTransportCovariance.lean"],
     mutant_file: "WalkTransportCovarianceMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

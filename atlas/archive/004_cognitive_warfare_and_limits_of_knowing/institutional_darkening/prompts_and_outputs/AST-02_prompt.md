@@ -2804,7 +2804,7 @@ The engine checks a claim by splicing it into `dag/derivation_dag.json` with the
 |---|---|
 | `Terms`, `Receipt`, `Claim`, `fragment`, `splice`, `admit`, `local_terms_ok` | `code/rust/checks/checks_g03/src/claim_terms.rs` |
 | Tests against the canonical DAG (12) | `code/rust/checks/checks_g03/tests/test_claim_terms.rs` |
-| Lean statement of the terms rules and their locality (19 theorems) | `lean4/Reasoning/ClaimTerms.lean` |
+| Lean statement of the terms rules and their locality (19 theorems) | `fm/lean/Reasoning/ClaimTerms.lean` |
 | Statement mutations (7) | `code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs` |
 
 ## Lean
@@ -2891,7 +2891,7 @@ binding) and not statistical independence, which needs a joint error model (OWE-
 
 | Piece | Where |
 |---|---|
-| Lean, 18 theorems, no imports | `lean4/Reasoning/ObservationIdentity.lean` |
+| Lean, 18 theorems, no imports | `fm/lean/ObservationIdentity.lean` |
 | Rust kernel | `code/rust/src/spine/information/observation_identity.rs` |
 | Rust tests (fixtures, 112,945 lists) | `code/rust/checks/checks_g03/tests/test_observation_identity.rs` |
 | Statement mutations (7) | `code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs` |
@@ -2956,8 +2956,8 @@ descends through what was kept.
 
 | Piece | Where |
 |---|---|
-| Lean, 16 theorems, no imports | `lean4/Reasoning/ReportDescent.lean` |
-| Lean, 16 theorems, no imports | `lean4/Reasoning/WalkHolonomy.lean` |
+| Lean, 16 theorems, no imports | `fm/lean/ReportDescent.lean` |
+| Lean, 16 theorems, no imports | `fm/lean/WalkHolonomy.lean` |
 | Rust kernel (descent check, memory, exactness; checked `i128`, carrier and shape refusals) | `code/rust/src/spine/information/report_descent.rs` |
 | Rust tests (fixtures, 7,381 tables, source census) | `code/rust/checks/checks_g03/tests/test_report_descent.rs` |
 
@@ -3017,7 +3017,7 @@ step from "this report omits a distinction" to "every report must omit it".
 
 | Piece | Where |
 |---|---|
-| Lean, 12 theorems, imports `Reasoning.WalkHolonomy` | `lean4/Reasoning/ReportClosure.lean` |
+| Lean, 12 theorems, imports `Reasoning.WalkHolonomy` | `fm/lean/Math/Reasoning/ReportClosure.lean` |
 | Rust kernel (closure check, refinement, shape refusals) | `code/rust/src/spine/information/report_closure.rs` |
 | Rust tests (fixtures, unequal-table refusals, 160,434 cases, sharpness to n = 7) | `code/rust/checks/checks_g03/tests/test_report_closure.rs` |
 
@@ -3058,11 +3058,11 @@ Any reading of a tally, flag or predicate as experience is OWE-11004.
 ## Source and Scope
 
 - Lean modules and receipts:
-  - `lean4/BlackHoles/FibreSizeInvariance.lean` (`dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json`)
+  - `fm/lean/Math/BlackHoles/FibreSizeInvariance.lean` (`dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json`)
   - `lean4/Computation/PhiOneDichotomyFixtures.lean` (`dag/derivations/07_computation/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json`)
-  - `lean4/Reasoning/SummarySufficiency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json`)
-  - `lean4/Reasoning/ContextualInconsistency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json`)
-  - `lean4/Reasoning/JointErrorLineage.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json`)
+  - `fm/lean/SummarySufficiency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json`)
+  - `fm/lean/Math/Reasoning/ContextualInconsistency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json`)
+  - `fm/lean/Reasoning/JointErrorLineage.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json`)
 - Rust kernels and checks in `omega_codex`:
   - `code/rust/src/spine/information/{fibre_size_invariance,phi_one_dichotomy_fixtures,summary_sufficiency,contextual_inconsistency,joint_error_lineage,omega_solvers_terms_gate_bench}.rs`
   - `code/rust/checks/checks_g07/tests/{test_black_holes_and_phi1_m8_m9,test_reasoning_m10_gates}.rs`
@@ -3091,7 +3091,7 @@ Any reading of a tally, flag or predicate as experience is OWE-11004.
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/InstitutionsCore.lean` (SHA-256: `5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf`)
+### Repo File: `fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean` (SHA-256: `5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf`)
 ``````lean
 /- Institutions That Can Know, version 0.1.0.
 Recovery is relative to declared functions on a source domain. These proofs do
@@ -3186,7 +3186,7 @@ end InstitutionalReasoning
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/Institution.lean` (SHA-256: `a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291`)
+### Repo File: `fm/lean/CognitiveWarfare/Source/Institution.lean` (SHA-256: `a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291`)
 ``````lean
 import Std.Tactic
 
@@ -3237,7 +3237,7 @@ end Institution
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/AdaptiveQueries.lean` (SHA-256: `5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930`)
+### Repo File: `fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean` (SHA-256: `5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930`)
 ``````lean
 /-! Bounded binary query feasibility and the four-world separation. -/
 
@@ -3600,7 +3600,7 @@ end AdaptiveQueries
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/InquiryBoundary.lean` (SHA-256: `a228781e46e8c528be7bd8dcfead06fea5476fb049c1b51061ed9944e29c624b`)
+### Repo File: `fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean` (SHA-256: `a228781e46e8c528be7bd8dcfead06fea5476fb049c1b51061ed9944e29c624b`)
 ``````lean
 /- Review companion, 2026-11-12. These are elementary conditional results,
 not a foundation without admissions or a discovery algorithm. InstitutionsCore is the
@@ -3714,7 +3714,7 @@ end InquiryBoundary
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/CheckedArchive.lean` (SHA-256: `cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab`)
+### Repo File: `fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean` (SHA-256: `cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab`)
 ``````lean
 /-! Exact append and recall checks on finite record/value archives. -/
 -- Lean 4.33 port shim (omega_codex, 2026-11-17): 4.35 names for if_pos/if_neg/dif_pos.
@@ -3792,7 +3792,7 @@ end CheckedArchive
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean` (SHA-256: `4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1`)
+### Repo File: `fm/lean/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean` (SHA-256: `4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1`)
 ``````lean
 /-! A finite planner boundary: accept a state-changing plan only with a checked
 receipt, otherwise return the untouched initial state and a typed refusal. -/
@@ -3963,7 +3963,7 @@ end CertifiedGuardedTransitionPlanner
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Papers009to014.lean` (SHA-256: `0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1`)
+### Repo File: `fm/lean/CognitiveWarfare/Papers009to014.lean` (SHA-256: `0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1`)
 ``````lean
 /-!
 Choice-free finite checks for papers 009 through 014.
@@ -4677,7 +4677,7 @@ end Papers009to014
 
 ``````
 
-### Repo File: `lean4/Reasoning/ClaimTerms.lean` (SHA-256: `1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f`)
+### Repo File: `fm/lean/Reasoning/ClaimTerms.lean` (SHA-256: `1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f`)
 ``````lean
 /-!
 # A claim is a node with terms and a receipt (Milestone 10.1)
@@ -4912,7 +4912,7 @@ end OmegaCodex.Reasoning.ClaimTerms
 
 ``````
 
-### Repo File: `lean4/Reasoning/ObservationIdentity.lean` (SHA-256: `65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc`)
+### Repo File: `fm/lean/ObservationIdentity.lean` (SHA-256: `65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc`)
 ``````lean
 /-!
 # Count the same observation once (Milestone 10.2)
@@ -5098,7 +5098,7 @@ end OmegaCodex.Reasoning.ObservationIdentity
 
 ``````
 
-### Repo File: `lean4/Reasoning/ReportDescent.lean` (SHA-256: `caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e`)
+### Repo File: `fm/lean/ReportDescent.lean` (SHA-256: `caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e`)
 ``````lean
 /-!
 # Report descent and the memory it costs (Milestone 10.3)
@@ -5336,7 +5336,7 @@ end OmegaCodex.Reasoning.ReportDescent
 
 ``````
 
-### Repo File: `lean4/Reasoning/ReportClosure.lean` (SHA-256: `7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d`)
+### Repo File: `fm/lean/Math/Reasoning/ReportClosure.lean` (SHA-256: `7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d`)
 ``````lean
 import Reasoning.WalkHolonomy
 
@@ -5578,7 +5578,7 @@ end OmegaCodex.Reasoning.ReportClosure
 
 ``````
 
-### Repo File: `lean4/Reasoning/SummarySufficiency.lean` (SHA-256: `1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e`)
+### Repo File: `fm/lean/SummarySufficiency.lean` (SHA-256: `1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e`)
 ``````lean
 /-!
 # Summary sufficiency across updates and phase-erasing counterexample (Milestone 10.3)

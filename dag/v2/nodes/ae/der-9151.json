@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PairedPartnerReturn.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PairedPartnerReturn.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PairedPartnerReturn",
       "receipt_path": "dag/derivations/06_wdp/paired_partner_return/evidence/lean.json",

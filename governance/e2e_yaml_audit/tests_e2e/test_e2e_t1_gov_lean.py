@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Any
 
 import pytest
@@ -15,7 +16,7 @@ from tests_e2e.conftest import expected_lean_record_rel
 @pytest.mark.tier1
 def test_f7_exact_3651_lean_files_enumerated_excl_lake(lean_corpus: dict[str, Any]) -> None:
     lean_files = lean_corpus["lean_files"]
-    assert len(lean_files) == 3668, f"Expected 3668 .lean files, got {len(lean_files)}"
+    assert len(lean_files) == 2042, f"Expected 2042 .lean files, got {len(lean_files)}"
     assert not any("/.lake/" in p for p in lean_files), "Excluded .lake/ leaked into lean_files"
 
 
@@ -40,29 +41,32 @@ def test_f7_100pct_coverage_3648_lean_contracts(
 
 @pytest.mark.tier1
 def test_f7_fqcd_atpu_autop_lggr_git_case_parity(
+    repo_root: Path,
     lean_corpus: dict[str, Any],
     lean_records_loaded: dict[str, Any],
 ) -> None:
     lean_files = set(lean_corpus["lean_files"])
     sibling_set = set(lean_corpus["git_lean_all"])
     by_rel = lean_records_loaded["by_rel"]
-
     prefixes = ("lean4/FQCD/", "lean4/Atpu/", "lean4/AutoP/", "lean4/LGGR/")
-    expected_git_cased = [
-        p
-        for p in sorted(lean_files)
-        if p.startswith(prefixes)
-    ]
-    assert len(expected_git_cased) == 18, (
-        f"Expected 18 Git-cased FQCD/atpu/autop/LGGR Lean files, got {len(expected_git_cased)}"
-    )
-    for pfx in prefixes:
-        assert any(p.startswith(pfx) for p in expected_git_cased), f"Expected >= 1 file under {pfx}"
-    missing = [
-        (src, expected_lean_record_rel(src, sibling_set))
-        for src in expected_git_cased
-        if expected_lean_record_rel(src, sibling_set) not in by_rel
-    ]
+    placed: list[tuple[str, str]] = []
+    ledger = repo_root / "dag" / "lean4_fm_placement.tsv"
+    for line in ledger.read_text(encoding="utf-8").splitlines()[1:]:
+        source, dest, _blob, disposition = line.split("\t")
+        if source.startswith(prefixes) and disposition != "blocked_different_bytes":
+            placed.append((source, dest))
+    assert len(placed) == 16, f"Expected 16 FQCD/Atpu/AutoP/LGGR placements, got {len(placed)}"
+    for prefix in prefixes:
+        assert any(source.startswith(prefix) for source, _dest in placed), f"Expected a placement under {prefix}"
+    missing = []
+    for source, dest in placed:
+        current = dest if dest in lean_files else source
+        if current not in lean_files:
+            missing.append((source, dest))
+            continue
+        record = expected_lean_record_rel(current, sibling_set)
+        if record not in by_rel:
+            missing.append((current, record))
     assert missing == [], f"Case-parity governance contract misses: {missing[:10]}"
 
 

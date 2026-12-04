@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/RuleCoverageBlindness.lean"],
+    sources: &["fm/lean/Studies/RuleCoverageBlindness.lean"],
     mutant_file: "RuleCoverageBlindness.lean",
     lake_build: None,
     timeout: Timeout::Fixed(600),

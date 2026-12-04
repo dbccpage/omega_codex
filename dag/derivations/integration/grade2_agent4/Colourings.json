@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeTwo/Colourings.lean",
+  "source": "fm/lean/Math/Reasoning/GradeTwo/Colourings.lean",
   "source_sha256": "d5bbeb5ba2074d2007a9729e847c353261903dfec772436f157d001f87fda3de",
   "direct_imports": {},
   "import_closure": {},

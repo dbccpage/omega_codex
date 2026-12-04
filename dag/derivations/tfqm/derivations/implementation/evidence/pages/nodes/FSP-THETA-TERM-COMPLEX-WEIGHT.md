@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FermionSignThetaTermComplexWeight.lean`
+### Lean: `fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean`
 
-- file: [lean4/FermionSignThetaTermComplexWeight.lean](../../../../../../lean4/FermionSignThetaTermComplexWeight.lean)
+- file: [fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean](../../../../../../lean4/FermionSignThetaTermComplexWeight.lean)
 - sha256 (`bytes`): `8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-theta-term-complex-weight_lean_replay.json (FermionSignThetaTermComplexWeight), record TFQ-1198
 - replay: `verified`

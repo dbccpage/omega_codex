@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/Incidence.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/Incidence.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Incidence",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/Incidence.replay-2026-11-24.json",

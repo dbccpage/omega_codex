@@ -30,14 +30,14 @@
       }
     ],
     "operations": {
-      "scope_boundary": "The finite Kochen-Specker hypergraph of `lean4/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.",
+      "scope_boundary": "The finite Kochen-Specker hypergraph of `fm/lean/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.",
       "source_identity": "The exact source bytes identified by subject and source_sha256."
     },
     "owned_invariants": [
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "The finite Kochen-Specker hypergraph of `lean4/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.",
+    "purpose": "The finite Kochen-Specker hypergraph of `fm/lean/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b",
@@ -92,9 +92,58 @@
         "subject": "code/rust/src/gleason_checks/src/ks_no_colouring.rs"
       },
       "sha256": "d4079bc25d5b85e4024659bc133c75f7872f924c1e29e33d42ecf3523184cd3d"
+    },
+    {
+      "bytes": 1979,
+      "original_paths": [
+        "code/rust/src/gleason_checks/src/ks_no_colouring.contract.score.yaml#gleason-checks-2026-11-17-ks_no_colouring.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/src/ks_no_colouring.rs\",\n    \"sha256\": \"698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite witnesses, frames, rays and grids only; the general statements are the Lean modules and DAG nodes the receipts cite, not this code.\",\n    \"Exact BigRational and Gaussian-rational arithmetic; no floating point.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-gleason-checks-ks-no-colouring-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/src/ks_no_colouring.rs\",\n      \"sha256\": \"698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"274641b34e6356cff1ab99b4c72089341085013c587da9b09c064bc02c71f77b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"The finite Kochen-Specker hypergraph of `fm/lean/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"The finite Kochen-Specker hypergraph of `fm/lean/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b\",\n  \"subject\": \"code/rust/src/gleason_checks/src/ks_no_colouring.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/src/ks_no_colouring.rs",
+          "sha256": "698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite witnesses, frames, rays and grids only; the general statements are the Lean modules and DAG nodes the receipts cite, not this code.",
+          "Exact BigRational and Gaussian-rational arithmetic; no floating point.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-gleason-checks-ks-no-colouring-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/src/ks_no_colouring.rs",
+            "sha256": "698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "274641b34e6356cff1ab99b4c72089341085013c587da9b09c064bc02c71f77b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "The finite Kochen-Specker hypergraph of `fm/lean/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "The finite Kochen-Specker hypergraph of `fm/lean/BornGaussianRationalNoColouring.lean`, read back from the Lean source and replayed in exact arithmetic.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b",
+        "subject": "code/rust/src/gleason_checks/src/ks_no_colouring.rs"
+      },
+      "sha256": "375c511bb625f138089965237308500f3a5c03e851bdb8389591d64b477ed908"
     }
   ],
-  "current_contract": "d4079bc25d5b85e4024659bc133c75f7872f924c1e29e33d42ecf3523184cd3d",
+  "current_contract": "375c511bb625f138089965237308500f3a5c03e851bdb8389591d64b477ed908",
   "current_scoring": "98bcab18be11e75876322d4a1bca1284adcb37d268947331a13613f6999de6d4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

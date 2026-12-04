@@ -34,7 +34,7 @@ halting_not_computable turns a decider for the predicate into a decider for (eva
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompUniv.lean::halting_not_computable`
+- `fm/lean/Studies/GenesisCompUniv.lean::halting_not_computable`
 
 ### Rust Certifiers
 - *none*
@@ -57,4 +57,4 @@ halting_not_computable turns a decider for the predicate into a decider for (eva
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:129-134`
-  - `lean4/GenesisCompUniv.lean:189-197`
+  - `fm/lean/Studies/GenesisCompUniv.lean:189-197`

@@ -1,6 +1,6 @@
 {
- "description": "Statement mutations of lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean that must fail to compile, and refutations of the mutated statements. Read by code/rust/checks/checks_g03/tests/test_shadow_phase_blind_descent_mutations.rs. kind 'decide': the first error is a decide failure in the named declaration. kind 'refute': the refutation of the same label is an example deriving False from the mutated statement; all refutations are appended to the unmutated module and must compile.",
- "source": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+ "description": "Statement mutations of fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean that must fail to compile, and refutations of the mutated statements. Read by code/rust/checks/checks_g03/tests/test_shadow_phase_blind_descent_mutations.rs. kind 'decide': the first error is a decide failure in the named declaration. kind 'refute': the refutation of the same label is an example deriving False from the mutated statement; all refutations are appended to the unmutated module and must compile.",
+ "source": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
  "mutations": [
   {
    "label": "M1_rotation_defect_entry_wrong",

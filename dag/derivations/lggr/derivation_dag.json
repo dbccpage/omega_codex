@@ -102,7 +102,7 @@
     },
     {
       "module": "WorldLGGRWitness",
-      "source": "lean4/WorldLGGRWitness.lean",
+      "source": "fm/lean/Studies/WorldLGGRWitness.lean",
       "theorems": 3,
       "uses_classical_choice": [
         "OmegaWorld.LGGRWitness.exactPairFactorOrLGGRWitness",
@@ -112,7 +112,7 @@
     },
     {
       "module": "PrimitiveDifference",
-      "source": "lean4/PrimitiveDifference.lean",
+      "source": "fm/lean/PrimitiveDifference.lean",
       "theorems": 75,
       "uses_classical_choice": [],
       "axioms_recorded": 0
@@ -3549,7 +3549,7 @@
       "status": "PROVED_LEAN",
       "scope": "as stated in the Lean theorem",
       "sources": [
-        "lean4/WorldLGGRWitness.lean"
+        "fm/lean/Studies/WorldLGGRWitness.lean"
       ],
       "lean_theorems": [
         "OmegaWorld.LGGRWitness.setoidPairFactorOrLGGRWitness"
@@ -3568,7 +3568,7 @@
       "status": "PROVED_LEAN",
       "scope": "as stated in the Lean theorem",
       "sources": [
-        "lean4/WorldLGGRWitness.lean"
+        "fm/lean/Studies/WorldLGGRWitness.lean"
       ],
       "lean_theorems": [
         "OmegaWorld.LGGRWitness.scope_boundary_snapshot"
@@ -3587,7 +3587,7 @@
       "status": "PROVED_LEAN",
       "scope": "support library",
       "sources": [
-        "lean4/PrimitiveDifference.lean"
+        "fm/lean/PrimitiveDifference.lean"
       ],
       "lean_theorems": [
         "OmegaCore.PrimitiveDifference.zeroRel_refl",

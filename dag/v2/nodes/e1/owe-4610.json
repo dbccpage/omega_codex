@@ -3,7 +3,7 @@
     {
       "content_sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
       "role": "document_reference"
     },
     {
@@ -40,8 +40,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "DER-24610. The zero triple at p=0 has power sum 3 because every coordinate contributes 0⁰=1. The source proof assumes p≥1. Recovered claim (low value): Sum of three p-th powers of absolute values is zero iff all are zero Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean (sha256 32fa7244ac18), lp_pow3_zero_iff. A check exists (l1_native_cohomology/l1c_lp_strict_uniqueness.lean:lp_pow3_zero_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+  "statement": "DER-24610. The zero triple at p=0 has power sum 3 because every coordinate contributes 0⁰=1. The source proof assumes p≥1. Recovered claim (low value): Sum of three p-th powers of absolute values is zero iff all are zero Read in fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean (sha256 32fa7244ac18), lp_pow3_zero_iff. A check exists (l1_native_cohomology/l1c_lp_strict_uniqueness.lean:lp_pow3_zero_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6557c02b0571f104cece924c2a5c2d31f553f158893932748bf4fee5fc1e7693",
   "status_detail": "PRICED_PROOF_OBLIGATION",
   "subjects": [
     {

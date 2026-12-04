@@ -3,7 +3,7 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean",
+      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24371. Recovered claim (low value): Observer preorder (lag budget <=, scopes subset) is reflexive and transitive; scope check precedes; missing lag gives ConservativeInvalidate; lag<=budget AuthorizedFresh else RefreshRequired Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 331-383. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b3d13175919280d65f83af84e6832dbb131faf5cba156cf915ab404181341382",
+  "statement": "Discharged by DER-24371. Recovered claim (low value): Observer preorder (lag budget <=, scopes subset) is reflexive and transitive; scope check precedes; missing lag gives ConservativeInvalidate; lag<=budget AuthorizedFresh else RefreshRequired Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 331-383. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2d3548e929574f1ae691ebc6b7458c4a753f437165b56f51a6504429aa742aa3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

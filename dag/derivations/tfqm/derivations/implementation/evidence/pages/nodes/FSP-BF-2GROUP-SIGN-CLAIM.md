@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BfCocycleObstruction.lean`
+### Lean: `fm/lean/Math/Algebra/BfCocycleObstruction.lean`
 
-- file: [lean4/BfCocycleObstruction.lean](../../../../../../lean4/BfCocycleObstruction.lean)
+- file: [fm/lean/Math/Algebra/BfCocycleObstruction.lean](../../../../../../lean4/BfCocycleObstruction.lean)
 - sha256 (`bytes`): `0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-bf-2group-sign-claim_lean_replay.json (BfCocycleObstruction), record TFQ-1210
 - replay: `verified`

@@ -42,14 +42,14 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/AuthIncompleteness/MathlibBridge.lean`
+### Lean: `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean`
 
-- file: [lean4/AuthIncompleteness/MathlibBridge.lean](../../../../../../lean4/AuthIncompleteness/MathlibBridge.lean)
+- file: [fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean](../../../../../../lean4/AuthIncompleteness/MathlibBridge.lean)
 - sha256 (`bytes`): `ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49`
 - cited in: node.lean, node.source, record TFQ-1348
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json) (module `AuthIncompleteness.MathlibBridge`): recorded sha256 `ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/AuthIncompleteness/MathlibBridge.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|

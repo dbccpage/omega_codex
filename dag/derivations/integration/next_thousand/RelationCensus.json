@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/RelationCensus.lean",
+  "source": "fm/lean/Math/Reasoning/RelationCensus.lean",
   "source_sha256": "48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318",
   "direct_imports": {},
   "import_closure": {},

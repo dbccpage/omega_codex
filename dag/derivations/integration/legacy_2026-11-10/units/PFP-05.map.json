@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality, matching_objective_lower_bound; lean4/WitnessedDifference/WdpBatch9.lean:hol4_d0_zero"
+    "ref": "fm/lean/EmpiricalRepair.lean:weak_duality, matching_objective_lower_bound; fm/lean/WitnessedDifference/WdpBatch9.lean:hol4_d0_zero"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has general LP weak duality and 4-cycle holonomy invariance, but no closed C4 L1 certificate; fixture for the unit-cycle Phi1=|circ| slice."
@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean (DER-54 window trichotomy); lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean (DER-54 window trichotomy); fm/lean/Math/Algebra/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Face-declared vs face-free comparison is new as a 4-cycle fixture; fold into the unit-cycle slice as a two-carrier decide check."
@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "DER-51 (lean4/WitnessedDifference/Obstruction.lean:kappa_well_defined); DER-71 (BalancePreservingEdits.lean)"
+    "ref": "DER-51 (fm/lean/Math/WitnessedDifference/Obstruction.lean:kappa_well_defined); DER-71 (BalancePreservingEdits.lean)"
    },
    "verdict": "DUPLICATE",
    "reason": "Quotient-level well-definedness of Phi1 and coboundary perturbation invariance are DER-51/DER-71."
@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:matching_objective_lower_bound"
+    "ref": "fm/lean/EmpiricalRepair.lean:matching_objective_lower_bound"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Two negative decide cases (gap 3, infeasible dual) belong in the C4 certificate module."
@@ -100,7 +100,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (value only, no minimizer-set characterisation)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (value only, no minimizer-set characterisation)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves the value, not the minimizer set; on a unit cycle, x in the coset is L1-minimal iff all coordinates share the circulation's sign."
@@ -134,7 +134,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:canonical_minimizer_elimination (different selector)"
+    "ref": "fm/lean/LocalToGlobalConfluence.lean:canonical_minimizer_elimination (different selector)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Deterministic tie-break is a policy, not mathematics; a small exact check of the 3-cycle answer and order dependence suffices."
@@ -151,7 +151,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, triangle_int_exact_iff; lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, triangle_int_exact_iff; fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
    },
    "verdict": "DUPLICATE",
    "reason": "0 in c+im d0 iff c in im d0, refuted by oq02_vortex_not_in_im_d0; the L2 numerics add nothing formal."
@@ -183,7 +183,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality, matching_objective_lower_bound; lean4/ProjectionObstruction/DualWitness/WeakDuality.lean:weak_duality_bound"
+    "ref": "fm/lean/EmpiricalRepair.lean:weak_duality, matching_objective_lower_bound; lean4/ProjectionObstruction/DualWitness/WeakDuality.lean:weak_duality_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves weak duality and the matching-objective certificate."
@@ -200,7 +200,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:counterpart_unique, swap_preserves_relation (S2 side only)"
+    "ref": "fm/lean/PrimitiveDifference.lean:counterpart_unique, swap_preserves_relation (S2 side only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "S2 symmetry is in Omega; D2 rigidity is not. Proof lives in papers/pfp/004_.../lean4/SnTower.lean; doc link to lean4/SnTower.lean is broken."
@@ -216,7 +216,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne, no_invariant_unary_separator; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean:no_cut_on_subsingleton"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne, no_invariant_unary_separator; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean:no_cut_on_subsingleton"
    },
    "verdict": "DUPLICATE",
    "reason": "All three are DER-01/DER-45 declarations."
@@ -233,7 +233,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl, static_relation_does_not_force_refusal"
+    "ref": "fm/lean/PrimitiveDifference.lean:local_pair_does_not_force_irrefl, static_relation_does_not_force_refusal"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already separates the bare mark from declared relations; the self-loop expansion even clashes with irreflexive difference, so it is a remark only."
@@ -250,7 +250,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:finite_exhaustion; lean4/RetentionAndRefusal.lean (DER-09 refusal hierarchy)"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:finite_exhaustion; fm/lean/RetentionAndRefusal.lean (DER-09 refusal hierarchy)"
    },
    "verdict": "REFERENCE",
    "reason": "True by definition of exhaustion; an operational specification, not derived structure."
@@ -301,7 +301,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean (DER-54 degree-1 quotient descent iff d1 o d0 = 0); lean4/WitnessedDifference/CochainTransport.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean (DER-54 degree-1 quotient descent iff d1 o d0 = 0); fm/lean/Math/WitnessedDifference/CochainTransport.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Standard; Omega's DER-38/DER-54 already treat cochain-map transport and descent."
@@ -317,7 +317,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:d1_rank_nullity, cycle_rational_betti; lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
+    "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:d1_rank_nullity, cycle_rational_betti; fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
    },
    "verdict": "DUPLICATE",
    "reason": "Tree exactness and Betti counts are DER-47 and GenesisIncidence."
@@ -333,7 +333,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace; lean4/WitnessedDifference/TrotterCharPoly.lean (related trace/charpoly)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace; fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean (related trace/charpoly)"
    },
    "verdict": "REFERENCE",
    "reason": "Textbook symbolic dynamics, arithmetic correct; no Omega node needs it."
@@ -412,7 +412,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (related syndrome algebra)"
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean (related syndrome algebra)"
    },
    "verdict": "REFERENCE",
    "reason": "Textbook; correction noted; no new formal content."
@@ -429,7 +429,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment; lean4/LocalGlobalObstruction.lean:triangle_f2_exact_iff"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment; fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_f2_exact_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "F2 triangle frustration and exactness are in Omega (same as PFP-01/spin-triangle-f2)."
@@ -459,7 +459,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DaggerObserverPairing.lean (DER-61 contra-involutive composition)"
+    "ref": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean (DER-61 contra-involutive composition)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-61 already proves contra-involutive composition."
@@ -476,7 +476,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Degree 2 is DUPLICATE; degree-3 L1 strong duality on the pentachoron boundary is missing from Omega and follows the same pattern."
@@ -526,7 +526,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (abelian); lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (abelian); lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "The stated cancellation is a free-group identity valid for any transports; record that it is combinatorial, against the note's metric-dependence claim."
@@ -559,7 +559,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:local_to_global_confluence, termination_hypothesis_needed"
+    "ref": "fm/lean/LocalToGlobalConfluence.lean:local_to_global_confluence, termination_hypothesis_needed"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-89 proves constructive Newman with the Kleene countermodel."
@@ -576,7 +576,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (related)"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (related)"
    },
    "verdict": "REFERENCE",
    "reason": "Tautological by construction of the screen; zero FP on S says nothing off-panel."
@@ -757,8 +757,8 @@
     "DER-30"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/EmpiricalRepair.lean",
-    "lean4/WitnessedDifference/WdpBatch9.lean"
+    "fm/lean/EmpiricalRepair.lean",
+    "fm/lean/WitnessedDifference/WdpBatch9.lean"
    ],
    "est_decls": 12,
    "value": "high",
@@ -781,7 +781,7 @@
     "DER-88"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Difference.lean"
+    "fm/lean/WitnessedDifference/Difference.lean"
    ],
    "est_decls": 6,
    "value": "medium",
@@ -795,14 +795,14 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (append) or PentachoronDuality.lean"
+    "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (append) or PentachoronDuality.lean"
    ],
    "dag_attach": [
     "DER-55",
     "IMG-01"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+    "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean"
    ],
    "est_decls": 5,
    "value": "medium",
@@ -816,13 +816,13 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/PrimitiveDifference.lean (append)"
+    "fm/lean/PrimitiveDifference.lean (append)"
    ],
    "dag_attach": [
     "DER-01"
    ],
    "depends_on_omega": [
-    "lean4/PrimitiveDifference.lean"
+    "fm/lean/PrimitiveDifference.lean"
    ],
    "est_decls": 2,
    "value": "low",
@@ -842,7 +842,7 @@
     "IMG-01"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+    "fm/lean/GeneralBoundaryCancellation.lean"
    ],
    "est_decls": 8,
    "value": "low",

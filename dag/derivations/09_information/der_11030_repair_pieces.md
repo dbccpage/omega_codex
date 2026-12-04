@@ -14,7 +14,7 @@ out. This node carries part of that rule. The rule for every graph is open as OW
 
 ## §2. What Lean checks
 
-`lean4/WitnessedDifference/RepairPieces.lean`: core only, no imports, axioms within propext and
+`fm/lean/Math/WitnessedDifference/RepairPieces.lean`: core only, no imports, axioms within propext and
 Quot.sound, 18 theorems.
 
 **Part 1, for every length `k`.**

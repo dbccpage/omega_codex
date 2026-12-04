@@ -19,7 +19,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/PauliStrings.lean";
+const SOURCE: &str = "fm/lean/PauliStrings.lean";
 const STEM: &str = "PauliStrings";
 
 /// (label, original text, mutated text, declaration of the first error, kind)

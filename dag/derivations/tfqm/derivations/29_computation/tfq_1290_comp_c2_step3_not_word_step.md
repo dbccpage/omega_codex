@@ -34,11 +34,11 @@ ComputationC2Step3NotWordStep records three concrete one-hole list moves and the
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ComputationC2Step3NotWordStep.lean::addTermWordStep`
-- `lean4/ComputationC2Step3NotWordStep.lean::addAssertionWordStep`
-- `lean4/ComputationC2Step3NotWordStep.lean::identifyWordStep`
-- `lean4/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero`
-- `lean4/ComputationC2Step3NotWordStep.lean::merge01FixesOther`
+- `fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addTermWordStep`
+- `fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addAssertionWordStep`
+- `fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::identifyWordStep`
+- `fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero`
+- `fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01FixesOther`
 
 ### Rust Certifiers
 - *none*

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/OrderedPolynomialControls.lean",
+      "file": "fm/lean/Math/Reasoning/OrderedPolynomialControls.lean",
       "kind": "lean_decl",
       "module": "Reasoning.OrderedPolynomialControls",
       "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.replay-2026-11-24.json",

@@ -46,9 +46,9 @@ DEFINITION (boundary ledger C1); DEFINED (ENC-1138); GTLA rule 2 'admitted root'
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteDensity.lean`
+### Lean: `fm/lean/Math/QuantumInfo/FiniteDensity.lean`
 
-- file: [lean4/FiniteDensity.lean](../../../../../../lean4/FiniteDensity.lean)
+- file: [fm/lean/Math/QuantumInfo/FiniteDensity.lean](../../../../../../lean4/FiniteDensity.lean)
 - sha256 (`bytes`): `e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763`
 - cited in: record TFQ-0086 (shared)
 - replay: `none`

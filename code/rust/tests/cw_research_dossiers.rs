@@ -117,7 +117,7 @@ fn card_and_index_fixtures() {
 #[test]
 fn research_dossiers_axioms_and_node_ids() {
     harness::check_module(
-        "lean4/CognitiveWarfare/ResearchDossiers.lean",
+        "fm/lean/CognitiveWarfare/ResearchDossiers.lean",
         "CognitiveWarfare.ResearchDossiers",
         "ResearchDossiers",
         43,

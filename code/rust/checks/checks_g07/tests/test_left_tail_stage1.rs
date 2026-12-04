@@ -513,7 +513,7 @@ fn candidate5_lean_and_rust_bill_tables_match_row_for_row() {
             .to_string_lossy()
             .into_owned()
     });
-    let lean_path = std::path::Path::new(&root).join("lean4/WitnessedDifference/LeftTailMinimality.lean");
+    let lean_path = std::path::Path::new(&root).join("fm/lean/WitnessedDifference/LeftTailMinimality.lean");
     let lean_src = std::fs::read_to_string(&lean_path)
         .unwrap_or_else(|e| panic!("failed to read {}: {e}", lean_path.display()));
 

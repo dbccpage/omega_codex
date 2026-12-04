@@ -3,10 +3,10 @@
  "checked": 25,
  "corrections": [
   {"id": "H3V-06/p06-budget-conservation", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_DOC",
-   "evidence": "lean4/WitnessedDifference/AdmissionCount.lean has no budget decl (only potential/mass/Run lemmas); DER-70 statement claims budget conservation its 12 listed theorems do not prove."},
-  {"id": "H3V-06/p06-budget-conservation", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70 budget conservation)", "new": "none in Lean; nearest lean4/AdmissionReplay.lean step_*_budget (private) and DER-70 prose",
+   "evidence": "fm/lean/WitnessedDifference/AdmissionCount.lean has no budget decl (only potential/mass/Run lemmas); DER-70 statement claims budget conservation its 12 listed theorems do not prove."},
+  {"id": "H3V-06/p06-budget-conservation", "field": "omega_counterpart", "old": "fm/lean/WitnessedDifference/AdmissionCount.lean (DER-70 budget conservation)", "new": "none in Lean; nearest fm/lean/Studies/AdmissionReplay.lean step_*_budget (private) and DER-70 prose",
    "evidence": "grep budget in AdmissionCount.lean returns nothing; AdmissionReplay keeps budget unchanged per event, not budget = remaining + spent."},
-  {"id": "H3V-06/p06-budget-characterization", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70)", "new": "lean4/WitnessedDifference/CertifiedProgress.lean:budget_forgets_cost (BudgetReach -> Reach, generic game)",
+  {"id": "H3V-06/p06-budget-characterization", "field": "omega_counterpart", "old": "fm/lean/WitnessedDifference/AdmissionCount.lean (DER-70)", "new": "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean:budget_forgets_cost (BudgetReach -> Reach, generic game)",
    "evidence": "budget_forgets_cost is the to_reach direction in general form; the converse at budget 4 and the n<=4 truncation are not in Omega."},
   {"id": "H3V-06/p10-empty-costs-unchanged", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
    "evidence": "Legacy NDSt=(n,r,s) with ninth+swap steps; Omega Totals=(n,r,s,l) with 8 sixteenth kinds, no swap. Same shape, different carrier and step set; already in slice 2."},
@@ -14,7 +14,7 @@
    "evidence": "comparison.json: bra_True_free seventeenth_replace total 19, seventeenth_perform total 68."},
   {"id": "H3V-06/p05-census-vs-seventeenth", "field": "statement", "old": "reason: strictly between refuse and perform readings", "new": "between only in loop-state counts (0 < 57 < 114); total states 298 exceed perform's 165",
    "evidence": "comparison.json totals: memory 298/144/303/144 vs perform 165/63/165/68; the refusal list enlarges the state space."},
-  {"id": "H3V-06/p01-bare-removal-returns-empty", "field": "omega_counterpart", "old": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18 ... 'measure not strict' boundary)", "new": "none; the broken law is 'empty has in-degree 0', not a strict-measure no-return",
+  {"id": "H3V-06/p01-bare-removal-returns-empty", "field": "omega_counterpart", "old": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return (DER-18 ... 'measure not strict' boundary)", "new": "none; the broken law is 'empty has in-degree 0', not a strict-measure no-return",
    "evidence": "Parent Step already has identify and removeAssertion (size-lowering, cycles exist); bare removal only adds an edge into empty. DER-18 hypothesis is not what fails."}
  ],
  "slice_notes": [
@@ -30,7 +30,7 @@
    "note": "No path collision, but dag/derivations/06_wdp files use tfq_NNNN_ naming; rename. Fix p05 census numbers; add DER-70 budget-claim gap; pin e38945d and note atlas copy differs (02, 03, 04 files)."}
  ],
  "new_errors_or_overclaims": [
-  "Omega DER-70 statement claims budget conservation initial = remaining + spent, but lean4/WitnessedDifference/AdmissionCount.lean proves no budget theorem; DAG node overclaims its Lean.",
+  "Omega DER-70 statement claims budget conservation initial = remaining + spent, but fm/lean/WitnessedDifference/AdmissionCount.lean proves no budget theorem; DAG node overclaims its Lean.",
   "Mapper p01 reason: ninth/seventh already have size-lowering changes, so no strict-measure no-return law exists to kill; only empty's in-degree-0 property fails.",
   "Mapper p05 reason 'strictly between refuse and perform' is false for total-state counts (298 > 165); holds only for loop counts.",
   "Atlas copy of meta/next_ten differs from e38945d beyond climbing: 02 (cost.py, formal_status.json, model.py), 03, 04 Derivation.lean, 08 paper.md. Slices must pin the e38945d sources."

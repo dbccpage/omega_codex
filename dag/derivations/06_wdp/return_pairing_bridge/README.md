@@ -79,7 +79,7 @@ entries, and each of these rejects descent in at least one of the two
 tests. All three tests pass.
 
 ```powershell
-lake env lean lean4/WitnessedDifference/ReturnPairingBridge.lean
+lake env lean fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_return_pairing_bridge
 ```
 

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/LocalObservationCompletion.lean",
+  "source": "fm/lean/Math/WitnessedDifference/LocalObservationCompletion.lean",
   "source_sha256": "60e65899d16c3e711d33e218b50a03b9c014c82a93b42c701884d3e26395ee91",
   "direct_imports": {},
   "import_closure": {},

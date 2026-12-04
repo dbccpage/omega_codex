@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ContextReflection.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ContextReflection.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
       "sha256": "b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ContextReflection.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ContextReflection.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
         "sha256": "b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ContextReflection.lean (183 lines, 6833 bytes): 14 theorems/lemmas, 9 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ContextReflection.lean (183 lines, 6833 bytes): 14 theorems/lemmas, 9 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -114,10 +114,70 @@
         ]
       },
       "sha256": "94002ac479407d8b11ef7d99930f426acbbacc76d56f18957f8049b888195d74"
+    },
+    {
+      "bytes": 1669,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ContextReflection.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ContextReflection.lean\",\n    \"sha256\": \"b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ContextReflection.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ContextReflection.lean\",\n      \"sha256\": \"b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ContextReflection.lean (183 lines, 6833 bytes): 14 theorems/lemmas, 9 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"System\",\n    \"Hom\",\n    \"Congruent\",\n    \"identity\",\n    \"compose\",\n    \"hom_ext\",\n    \"identity_left\",\n    \"identity_right\",\n    \"composition_associative\",\n    \"Closure\",\n    \"reflection\",\n    \"reflection_congruent\",\n    \"unit\",\n    \"closure_preserved\",\n    \"factor\",\n    \"reflection_initial\",\n    \"reflectHom\",\n    \"reflection_identity\",\n    \"reflection_composition\",\n    \"unit_natural\",\n    \"reflecting_unit_requires_congruence\",\n    \"no_reflecting_completion\",\n    \"Three\",\n    \"report\",\n    \"countermodel\",\n    \"countermodel_noncongruent\",\n    \"countermodel_has_no_reflecting_initial_object\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
+          "sha256": "b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ContextReflection.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
+            "sha256": "b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ContextReflection.lean (183 lines, 6833 bytes): 14 theorems/lemmas, 9 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "System",
+          "Hom",
+          "Congruent",
+          "identity",
+          "compose",
+          "hom_ext",
+          "identity_left",
+          "identity_right",
+          "composition_associative",
+          "Closure",
+          "reflection",
+          "reflection_congruent",
+          "unit",
+          "closure_preserved",
+          "factor",
+          "reflection_initial",
+          "reflectHom",
+          "reflection_identity",
+          "reflection_composition",
+          "unit_natural",
+          "reflecting_unit_requires_congruence",
+          "no_reflecting_completion",
+          "Three",
+          "report",
+          "countermodel",
+          "countermodel_noncongruent",
+          "countermodel_has_no_reflecting_initial_object"
+        ]
+      },
+      "sha256": "ec9afff342cfdac6e7b7fc30d01f460c23c1623808a1d70862fa187b7a157bec"
     }
   ],
-  "current_contract": "94002ac479407d8b11ef7d99930f426acbbacc76d56f18957f8049b888195d74",
-  "current_scoring": "6810f56c913b47257450dd3b483166be0955dc01d2b3b0828dc242db0942a99b",
+  "current_contract": "ec9afff342cfdac6e7b7fc30d01f460c23c1623808a1d70862fa187b7a157bec",
+  "current_scoring": "bbb2436ee022a6bd8b78f87b64d56efeba34361a92e0af2741de27e0b3ea57ce",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -171,6 +231,56 @@
         "score_token": null
       },
       "sha256": "6810f56c913b47257450dd3b483166be0955dc01d2b3b0828dc242db0942a99b"
+    },
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ContextReflection.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ContextReflection.lean\",\n    \"sha256\": \"b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ContextReflection.lean\",\n      \"sha256\": \"b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 183,\n    \"size_bytes\": 6833,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
+          "sha256": "b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
+            "sha256": "b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 183,
+          "size_bytes": 6833,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "bbb2436ee022a6bd8b78f87b64d56efeba34361a92e0af2741de27e0b3ea57ce"
     }
   ]
 }

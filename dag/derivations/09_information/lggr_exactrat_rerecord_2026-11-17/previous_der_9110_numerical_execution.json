@@ -28,7 +28,7 @@
     "commit": "c2a6b60a4733c78bded7eb009bd1c5821709cef7"
   },
   "source_sha256_lf": {
-    "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+    "fm/lean/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
     "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
     "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs": "3ea24cdf2bc8110c5e78e5ad5d267dabb9b74883e7cacf9060e31e873d84fc6a",
     "dag/derivations/09_information/der_9110/evidence/E6Oracle.lean": "291ec9c6baf6c74c7687ec3729cb3c332ce0925e2fe2ffe243a8b0cad9c88101",
@@ -36,11 +36,11 @@
     "dag/derivations/09_information/der_9110/evidence/theorem_types.txt": "4f78c24d6507b19aab943223d97b38b248e27bf1133e37ba8d0343b3893f2510",
     "dag/derivations/09_information/der_9110/evidence/LegacyProofAudit.lean": "3058538a54226fef63d361aa2c1edf872c7a9e0e1e52e0bd0ffc7e7fff0e1c8d",
     "dag/derivations/09_information/der_9110/evidence/legacy_proof_audit.txt": "264969349af4aa3314943ee1be0f458d139bb0438478960812a82265ae63dbc1",
-    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
-    "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+    "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+    "fm/lean/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
     "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
   },
   "log_sha256": "cec0e5bf1a63c4a0cc8e87f90710891e3ed760a6da2625b0caf7edea447be6f4",
   "scope": "Actual source/Omega list counts, universal Boolean values, three classes, signed sums and occurrence flags on every ordered list of lengths zero through five. The arbitrary-list iff is proved separately in Lean; no empirical or publication migration closure."

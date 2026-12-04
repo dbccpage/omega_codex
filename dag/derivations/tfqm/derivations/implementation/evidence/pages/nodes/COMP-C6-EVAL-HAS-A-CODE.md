@@ -43,9 +43,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/GenesisCompUniv.lean`
+### Lean: `fm/lean/Studies/GenesisCompUniv.lean`
 
-- file: [lean4/GenesisCompUniv.lean](../../../../../../lean4/GenesisCompUniv.lean)
+- file: [fm/lean/Studies/GenesisCompUniv.lean](../../../../../../lean4/GenesisCompUniv.lean)
 - sha256 (`bytes`): `966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3`
 - cited in: node.lean, node.source, record TFQ-1303
 - replay: `verified`

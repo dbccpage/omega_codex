@@ -4,7 +4,7 @@ Test 2 (`H_lorentz`, part 4 — exact finite positive) of the Hypothesis `H` rec
 
 ## 1. Record
 
-- **Lean 4.33.0 core module:** [`lean4/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../lean4/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
+- **Lean 4.33.0 core module:** [`fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../lean4/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
 - **Primary theorems:**
   - `boost_preserves_rank_pairs` (explicit `(t, x)` coordinates) & `nullRescale_preserves_rank_pairs` (explicit `(u, v)` coordinates)
   - `relabel_bijection_preserves_relCount_and_dist`

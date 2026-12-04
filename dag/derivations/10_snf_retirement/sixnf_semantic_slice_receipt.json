@@ -12,7 +12,7 @@
   "toolchain": "leanprover/lean4:v4.33.0",
   "source_hash_encoding": "utf8-lf",
   "sources": {
-    "lean4/SnfRetirement/SixNf.lean": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431",
+    "fm/lean/Math/SnfRetirement/SixNf.lean": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431",
     "lakefile.toml": "6da2e2042cc89f857f2473c7907a923ba9e92d41b8a77145605e02449fd58612",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
   },

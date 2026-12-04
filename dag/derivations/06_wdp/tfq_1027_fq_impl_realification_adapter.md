@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `COMPUTATIONAL_CONTROL`  
 > **UUID**: `ede28733-9821-5833-8771-7cc0bfce6c1d`  
 > **Parent Derivation(s)**: TFQ-1007  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`lean4/WitnessedDifference/WdpBatch8.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`fm/lean/WitnessedDifference/WdpBatch8.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_and_sn.py` (`realify_2x2`)  
 
 ---
@@ -60,8 +60,8 @@ Establish multiplicative homomorphism, transpose-conjugate correspondence, and t
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch8`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch8.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch8Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch8.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch8Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch8.realify2x2_mul_and_transpose_hom`

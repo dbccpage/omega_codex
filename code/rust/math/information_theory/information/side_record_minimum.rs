@@ -1,7 +1,7 @@
 //! DER-209. Side-record minimum: `b` side bits recover the profile iff every fibre holds
 //! at most `2^b` profiles; code-count minimum.
 //!
-//! Lean module mirrored: `SideRecordMinimum` (`lean4/SideRecordMinimum.lean`): `undup`,
+//! Lean module mirrored: `SideRecordMinimum` (`fm/lean/Math/InformationTheory/SideRecordMinimum.lean`): `undup`,
 //! `fibreVals`, `mult`, `maxMult`, `SideRecovers`, `side_record_lower_bound`, `sideIndex`,
 //! `tableDecoder`, `side_record_attained`, `side_record_iff`, `clog2`, `clog2_le_iff`,
 //! `minSideBits`, `side_record_min`, `below_min_fails`, `codeCount`, `code_count_minimum`,

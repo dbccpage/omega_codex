@@ -68,9 +68,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianRationalNoColouring.lean`
+### Lean: `fm/lean/BornGaussianRationalNoColouring.lean`
 
-- file: [lean4/BornGaussianRationalNoColouring.lean](../../../../../../lean4/BornGaussianRationalNoColouring.lean)
+- file: [fm/lean/BornGaussianRationalNoColouring.lean](../../../../../../lean4/BornGaussianRationalNoColouring.lean)
 - sha256 (`bytes`): `fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_lean_replay.json (BornGaussianRationalNoColouring), record TFQ-1055
 - replay: `verified`
@@ -83,9 +83,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianTomographyReduction.lean`
+### Lean: `fm/lean/BornGaussianTomographyReduction.lean`
 
-- file: [lean4/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
+- file: [fm/lean/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
 - sha256 (`bytes`): `745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_lean_replay.json (BornGaussianTomographyReduction), record TFQ-1055
 - replay: `verified`

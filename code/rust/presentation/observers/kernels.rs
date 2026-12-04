@@ -5,7 +5,7 @@ use super::finite::{canonical, factor_through, fiber_constant, merge, Res};
 use std::collections::BTreeMap;
 
 // ---------------------------------------------------------------------------
-// DER-158 — `lean4/WitnessedDifference/KernelJoin.lean`.
+// DER-158 — `fm/lean/Math/WitnessedDifference/KernelJoin.lean`.
 // Mirrors `Join`, `CommonInvariant`, `joinObserver`, `pairObserver`,
 // `kernelLeBool`, and `join_equivalence`, `common_invariant_const_on_join`,
 // `join_observer_common`, `join_observer_finest`, `join_is_least_upper_bound`,
@@ -65,7 +65,7 @@ pub fn relabel<A: Clone>(observer: &[A], tau: &[usize]) -> Res<Vec<A>> {
 }
 
 // ---------------------------------------------------------------------------
-// DER-118 — `lean4/WitnessedDifference/UniversalImageDescent.lean`.
+// DER-118 — `fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`.
 // Mirrors `allAlong`, `PropFiberConstant`, and `allAlong_adjunction`,
 // `allAlong_sound`, `allAlong_maximal`, `allAlong_greatest_sound`,
 // `allAlong_exact_iff`, `propFiberConstant_iff_descent`, `allAlong_comp`,
@@ -307,7 +307,7 @@ pub fn with_extra<E: Clone>(
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0701 — `lean4/WitnessedDifference/TransferLaws.lean`.
+// TFQ-0701 — `fm/lean/WitnessedDifference/TransferLaws.lean`.
 // Mirrors `Compatible`, `Lifted`, and `partial_report_extends`,
 // `compatible_iff_lifted`, `answer_transfers_to_lift`, `outer_support_sound`,
 // `verified_answer_correct`, `shared_report_forces_abstention`.
@@ -388,7 +388,7 @@ pub fn verified_answer<A: Eq + Clone>(candidates: &[bool], q: &[A]) -> Res<A> {
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0556 — `lean4/WitnessedDifference/WdpBatch4.lean`, section 5 only.
+// TFQ-0556 — `fm/lean/WitnessedDifference/WdpBatch4.lean`, section 5 only.
 // Mirrors `OccupiedReport`, `liftToOccupied`, `FiberConstant`,
 // `clampedFold`, and `report_quotient_decoder_iff`,
 // `report_fiber_decoder_iff`, `event_multiset_loses_final_state`,

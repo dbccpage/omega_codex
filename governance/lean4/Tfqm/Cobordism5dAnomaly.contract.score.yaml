@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Cobordism5dAnomaly.lean",
+  "artifact": "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Cobordism5dAnomaly.lean",
+      "path": "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean",
       "sha256": "651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde",
       "language": "Lean 4"
     },
@@ -25,7 +25,7 @@
       "anomalous_doubled_trace_is_negative"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Cobordism5dAnomaly.lean at sha256 651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean at sha256 651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -34,7 +34,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Cobordism5dAnomaly.lean",
+        "path": "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean",
         "sha256": "651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde"
       }
     ]
@@ -167,10 +167,55 @@
       "original_paths": [
         "lean4/Tfqm/Cobordism5dAnomaly.lean"
       ]
+    },
+    {
+      "bytes": 1433,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean\",\n    \"sha256\": \"651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Cobordism5dAnomaly\",\n  \"symbols\": [\n    \"CobordismClass5D\",\n    \"nu5\",\n    \"SignInt\",\n    \"mappingTorusHolonomy\",\n    \"anomaly_free_holonomy_is_positive\",\n    \"gravitational_anomaly_holonomy_is_negative\",\n    \"cobordismDefectMass\",\n    \"anomaly_free_nullifies_defect\",\n    \"gravitational_anomaly_obstructs_sign_cancellation\",\n    \"mappingTorusDoubledTrace\",\n    \"anomalous_doubled_trace_is_negative\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean at sha256 651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean\",\n      \"sha256\": \"651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean",
+          "sha256": "651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Cobordism5dAnomaly",
+        "symbols": [
+          "CobordismClass5D",
+          "nu5",
+          "SignInt",
+          "mappingTorusHolonomy",
+          "anomaly_free_holonomy_is_positive",
+          "gravitational_anomaly_holonomy_is_negative",
+          "cobordismDefectMass",
+          "anomaly_free_nullifies_defect",
+          "gravitational_anomaly_obstructs_sign_cancellation",
+          "mappingTorusDoubledTrace",
+          "anomalous_doubled_trace_is_negative"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean at sha256 651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean",
+            "sha256": "651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde"
+          }
+        ]
+      },
+      "sha256": "76d2eaf9134229556bcfc4fb5276fd9efc24550d4b9e8255bff906259c9cebca"
     }
   ],
-  "current_contract": "937dd31e26a76945da4070c41783c7a27d8cef560682ddafbba5c5ec5c81a108",
-  "current_scoring": "05a45325c73fb250f20346a0445cc1db9458a685b0bc7268db850e401c18acb7",
+  "current_contract": "76d2eaf9134229556bcfc4fb5276fd9efc24550d4b9e8255bff906259c9cebca",
+  "current_scoring": "1a07ac1b361e95bffd9a8630d057ccd79cb2382d5261109a0ea50cad433eb5c5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -327,6 +372,57 @@
       "original_paths": [
         "lean4/Tfqm/Cobordism5dAnomaly.lean"
       ]
+    },
+    {
+      "bytes": 1164,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean\",\n    \"sha256\": \"651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 59,\n    \"size_bytes\": 1680,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean\",\n      \"sha256\": \"651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean",
+          "sha256": "651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 59,
+          "size_bytes": 1680,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/Cobordism5dAnomaly.lean",
+            "sha256": "651909eb775e29100f8d7798a90b3f960eb08d4eb042d1ea9a9dc507d1cd0bde"
+          }
+        ]
+      },
+      "sha256": "1a07ac1b361e95bffd9a8630d057ccd79cb2382d5261109a0ea50cad433eb5c5"
     }
   ]
 }

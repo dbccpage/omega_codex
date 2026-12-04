@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `babf6243-4731-537b-b461-b1c19f4e40d2`  
 > **Parent Derivation(s)**: TFQ-0670  
-> **Lean 4 Correspondence**: `WitnessedDifference.ComplexGrowth` (`lean4/WitnessedDifference/ComplexGrowth.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ComplexGrowth` (`fm/lean/Math/WitnessedDifference/ComplexGrowth.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/complex_growth.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ComplexGrowth`
-- **Source File**: `lean4/WitnessedDifference/ComplexGrowth.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ComplexGrowth.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ComplexGrowth.sumOver_append`

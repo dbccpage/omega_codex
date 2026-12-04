@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetA7ZeroRelVariety.lean",
+  "artifact": "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetA7ZeroRelVariety.lean",
+      "path": "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean",
       "sha256": "f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461",
       "language": "Lean 4"
     },
@@ -39,7 +39,7 @@
       "target_a7_moduli_reduction_grand_synthesis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetA7ZeroRelVariety.lean at sha256 f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TargetA7ZeroRelVariety.lean at sha256 f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -48,7 +48,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetA7ZeroRelVariety.lean",
+        "path": "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean",
         "sha256": "f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461"
       }
     ]
@@ -253,10 +253,69 @@
       "original_paths": [
         "lean4/Tfqm/TargetA7ZeroRelVariety.lean"
       ]
+    },
+    {
+      "bytes": 1981,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetA7ZeroRelVariety.lean\",\n    \"sha256\": \"f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetA7ZeroRelVariety\",\n  \"symbols\": [\n    \"CertifiedCurvatureMargin\",\n    \"CertifiedCurvatureMargin.is_positive\",\n    \"certified_margin_pos\",\n    \"margin_dita\",\n    \"margin_szollosi\",\n    \"margin_tao\",\n    \"margin_dita_pos\",\n    \"margin_szollosi_pos\",\n    \"margin_tao_pos\",\n    \"ClassRepresentativeWitness\",\n    \"rep_zerorel_empty\",\n    \"rep_no_fourth_basis\",\n    \"rep_wall_certified\",\n    \"curvature_wall_certified_atlas_of_lookup\",\n    \"wall_certified_atlas_of_representatives\",\n    \"zerorel_empty_gauge_invariant\",\n    \"transport_invariance_from_orbit_connectedness\",\n    \"target_a7_g2_variety_synthesis\",\n    \"target_a7_g2_synthesis\",\n    \"unconditional_curvature_wall_certified_atlas\",\n    \"unconditional_target_a7_g2_variety_synthesis\",\n    \"unconditional_target_a7_g2_synthesis\",\n    \"sdp_witness_obstruction_implies_zerorel_empty\",\n    \"global_cover_obstruction_implies_class_variety_empty\",\n    \"target_a7_moduli_reduction_grand_synthesis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TargetA7ZeroRelVariety.lean at sha256 f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetA7ZeroRelVariety.lean\",\n      \"sha256\": \"f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean",
+          "sha256": "f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetA7ZeroRelVariety",
+        "symbols": [
+          "CertifiedCurvatureMargin",
+          "CertifiedCurvatureMargin.is_positive",
+          "certified_margin_pos",
+          "margin_dita",
+          "margin_szollosi",
+          "margin_tao",
+          "margin_dita_pos",
+          "margin_szollosi_pos",
+          "margin_tao_pos",
+          "ClassRepresentativeWitness",
+          "rep_zerorel_empty",
+          "rep_no_fourth_basis",
+          "rep_wall_certified",
+          "curvature_wall_certified_atlas_of_lookup",
+          "wall_certified_atlas_of_representatives",
+          "zerorel_empty_gauge_invariant",
+          "transport_invariance_from_orbit_connectedness",
+          "target_a7_g2_variety_synthesis",
+          "target_a7_g2_synthesis",
+          "unconditional_curvature_wall_certified_atlas",
+          "unconditional_target_a7_g2_variety_synthesis",
+          "unconditional_target_a7_g2_synthesis",
+          "sdp_witness_obstruction_implies_zerorel_empty",
+          "global_cover_obstruction_implies_class_variety_empty",
+          "target_a7_moduli_reduction_grand_synthesis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TargetA7ZeroRelVariety.lean at sha256 f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean",
+            "sha256": "f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461"
+          }
+        ]
+      },
+      "sha256": "6f0f5043656c253e27a19b91e13104ccfde4f12f64229191ff84bfbfa06dce67"
     }
   ],
-  "current_contract": "24ab2a9e6df9193f726348ccba5a9b7fbd069b74787c008fb0158d0f6c638dbf",
-  "current_scoring": "601ca11df5732f2cbc526376c09fbeb7fb525130d76dd93e40005f993b6df8e9",
+  "current_contract": "6f0f5043656c253e27a19b91e13104ccfde4f12f64229191ff84bfbfa06dce67",
+  "current_scoring": "f098fa8338ca48ae02e8e3417c7d82fa3710710338e01f399239948879191434",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -472,6 +531,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetA7ZeroRelVariety.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetA7ZeroRelVariety.lean\",\n    \"sha256\": \"f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 249,\n    \"size_bytes\": 10232,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetA7ZeroRelVariety.lean\",\n      \"sha256\": \"f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean",
+          "sha256": "f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 249,
+          "size_bytes": 10232,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetA7ZeroRelVariety.lean",
+            "sha256": "f6fecf00dde8b70930ae19627784bae4ae9d4f13f25b6c24b83389a274e16461"
+          }
+        ]
+      },
+      "sha256": "f098fa8338ca48ae02e8e3417c7d82fa3710710338e01f399239948879191434"
     }
   ]
 }

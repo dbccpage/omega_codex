@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
   - `ColorTwinCoverage.f002_s001_remains_open_bridge_fence`
   - `ColorTwinCoverage.float_print_cannot_authorize_exact_identity_fence`
   - `ColorTwinCoverage.tfq0040_tri_language_audit_and_f002_s001_scope_ledger_fence`
-- `lean4/FiniteQM.lean`:
+- `fm/lean/FiniteQM.lean`:
   - `FiniteQM.su3_casimir_and_channel_identities`
   - `FiniteQM.su3_fierz_diagonal_and_offdiagonal_identities`
   - `FiniteQM.qcd_beta0_asymptotic_freedom_window`
@@ -45,7 +45,7 @@ In accordance with strict constructive principles:
   - `FiniteQM.wilson_creutz_ratio_area_vs_perimeter`
   - `FiniteQM.su3_diagonal_klein_four_landau_gribov_copies`
   - `FiniteQM.spanning_tree_dfm_eliminates_gribov_copies`
-- `lean4/FiniteQFTAndGravity.lean`:
+- `fm/lean/FiniteQFTAndGravity.lean`:
   - `FiniteQFTAndGravity.abj_factor_closed`
   - `FiniteQFTAndGravity.abj_factor_values`
   - `FiniteQFTAndGravity.abj_rate_ratio`
@@ -68,7 +68,7 @@ In accordance with strict constructive principles:
 
 - **Atlas Lineage**: `F001.S000`, `F002.S001`
 - **Primary Source Paths**:
-  - `lean4/FiniteQM.lean`
-  - `lean4/FiniteQFTAndGravity.lean`
+  - `fm/lean/FiniteQM.lean`
+  - `fm/lean/FiniteQFTAndGravity.lean`
   - `lean4/ColorTwinCoverage.lean`
   - `dag/derivations/17_finite_qcd/checks/tfq-0040.py`

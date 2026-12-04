@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/Research/UnnamedStructure/C4/ContextualModels.lean",
+      "file": "fm/lean/Math/Contextuality/ContextualModels.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C4.ContextualModels",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.replay-2026-11-24.json",

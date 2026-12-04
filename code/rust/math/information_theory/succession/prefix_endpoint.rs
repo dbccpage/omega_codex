@@ -1,7 +1,7 @@
 //! DER-208 (WDP-PREFIX-ENDPOINT-ADMISSIBILITY).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`,
+//! `fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`,
 //! `prefix_implies_endpoint`, `endpoint_not_implies_prefix`,
 //! `prefixBounded_iff_every_prefix_endpoint`, `prefix_breach_persists`,
 //! `endpoint_breach_not_persistent`, `steps_endpoint_bound`, `steps_not_endpoint`,

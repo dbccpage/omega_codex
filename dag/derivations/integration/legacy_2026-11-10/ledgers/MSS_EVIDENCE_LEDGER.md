@@ -61,7 +61,7 @@ Every number in this section was recounted from the pinned files for this ledger
 | 55 | `tree_witness_off_class` | the joint table holds weights but no joined row over Q(i) and no near or far split | `qlevels.json:688` |
 | 71 | `tree_witness_off_class` | the only convergent sequence held is a periodic floor count, which no ratio of polynomials equals for all large n | `qlevels.json:951` |
 
-Levels 12 and 20 have no grade-table record and no reach row at all. The embargo name `duration_under_changing` for 12 and 20 is the same reading that Omega states with countermodels in `lean4/WitnessedDifference/WdpBatch11.lean:127` (`rung7_duration_under_changing_and_gap_countermodels`, node DER-73). That theorem is the Omega counterpart of the embargo reason only; it says nothing about MSS levels, and this ledger is not attached to DER-73.
+Levels 12 and 20 have no grade-table record and no reach row at all. The embargo name `duration_under_changing` for 12 and 20 is the same reading that Omega states with countermodels in `fm/lean/WitnessedDifference/WdpBatch11.lean:127` (`rung7_duration_under_changing_and_gap_countermodels`, node DER-73). That theorem is the Omega counterpart of the embargo reason only; it says nothing about MSS levels, and this ledger is not attached to DER-73.
 
 ### Reach numbers and depth
 

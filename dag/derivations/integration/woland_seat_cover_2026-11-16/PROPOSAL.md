@@ -86,7 +86,7 @@ answers glue, every claim classified once, and the gaps named.
 
 ## Lean module
 
-`lean4/WitnessedDifference/SeatCoverGluing.lean`, one new root in the `WitnessedDifference`
+`fm/lean/WitnessedDifference/SeatCoverGluing.lean`, one new root in the `WitnessedDifference`
 library of `lakefile.toml`. It imports `WitnessedDifference.ComponentReports` and
 `WitnessedDifference.F2WitnessTrichotomy` and edits neither. Statements:
 

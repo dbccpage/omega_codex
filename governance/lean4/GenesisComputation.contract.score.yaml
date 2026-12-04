@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/GenesisComputation.lean",
+  "artifact": "fm/lean/Studies/GenesisComputation.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/GenesisComputation.lean",
+      "path": "fm/lean/Studies/GenesisComputation.lean",
       "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "mem_reachN_self"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/GenesisComputation.lean at sha256 f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994.",
+      "Source identity and static declaration census bound to fm/lean/Studies/GenesisComputation.lean at sha256 f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,13 +83,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/GenesisComputation.lean",
+        "path": "fm/lean/Studies/GenesisComputation.lean",
         "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
       }
     ]
   },
-  "current_contract": "f7382bd7b9b261b4bd2f0344515224277105a94936d84cc52839fda48fa88b25",
-  "current_scoring": "f7616db330b42579d52d77a8f1e44ab8c9a94e52b3ea7c9e2b6cf8647fa0bf46",
+  "current_contract": "6c9a7f2c89bed16d07bd49b94dcbb33923d89980dbd107732f126c70daff9d10",
+  "current_scoring": "ae5cbfcd3d8601079d70c55736bcaa59efe16d39e21f8f98e08bee3a9f2ef646",
   "contract_history": [
     {
       "sha256": "7920bcda4d708563bdffe7a8b82879d5599ed74ecebe93148bd41cca162647c5",
@@ -344,6 +344,100 @@
       "original_paths": [
         "lean4/GenesisComputation.lean"
       ]
+    },
+    {
+      "bytes": 2354,
+      "original_paths": [
+        "fm/lean/Studies/GenesisComputation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/GenesisComputation.lean\",\n    \"sha256\": \"f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:GenesisComputation\",\n  \"symbols\": [\n    \"Inst\",\n    \"insertNew\",\n    \"Regime\",\n    \"Event\",\n    \"stepE\",\n    \"replayE\",\n    \"emptyRegime\",\n    \"UnarySep\",\n    \"unarySep_iff\",\n    \"Collapsed\",\n    \"PairwiseSeparated\",\n    \"pairwiseSeparated_iff\",\n    \"firstSeparationHistory\",\n    \"firstSeparationRegime\",\n    \"first_separation_replay\",\n    \"first_separation_pairwise\",\n    \"Mark2\",\n    \"Mark2.card\",\n    \"mark0_ne_mark1\",\n    \"Mark2.toDatum\",\n    \"Mark2.toDatum_bijective\",\n    \"canonicalRegime\",\n    \"canonicalRegime_pairwise\",\n    \"canonicalRegime_four_pairwise_decide\",\n    \"two_marks_without_forms_collapsed\",\n    \"IdentityConvention\",\n    \"separated_marks_not_collapsed\",\n    \"Ctx\",\n    \"Ctx.plug\",\n    \"Step\",\n    \"Reach\",\n    \"step_iff_plug\",\n    \"Step.context\",\n    \"Reach.context\",\n    \"Step.mono\",\n    \"Reach.mono\",\n    \"mapRule\",\n    \"Step.map\",\n    \"Reach.map\",\n    \"Step.exists_of_map\",\n    \"Reach.exists_of_map\",\n    \"Reach.of_map\",\n    \"GCtx\",\n    \"plug1\",\n    \"holes\",\n    \"ofSplit\",\n    \"plug1_ofSplit\",\n    \"plug1_ofSplit_eq_plug\",\n    \"holes_map_some\",\n    \"holes_ofSplit\",\n    \"exists_allSome\",\n    \"oneHole_iff_split\",\n    \"ofSplit_injective\",\n    \"allCtxs\",\n    \"genesis_context_count_n2_a3\",\n    \"genesis_one_hole_count_n2_a3\",\n    \"reachN\",\n    \"reachN_succ_subset\",\n    \"reachN_mono\",\n    \"mem_reachN_self\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Studies/GenesisComputation.lean at sha256 f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/GenesisComputation.lean\",\n      \"sha256\": \"f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/GenesisComputation.lean",
+          "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:GenesisComputation",
+        "symbols": [
+          "Inst",
+          "insertNew",
+          "Regime",
+          "Event",
+          "stepE",
+          "replayE",
+          "emptyRegime",
+          "UnarySep",
+          "unarySep_iff",
+          "Collapsed",
+          "PairwiseSeparated",
+          "pairwiseSeparated_iff",
+          "firstSeparationHistory",
+          "firstSeparationRegime",
+          "first_separation_replay",
+          "first_separation_pairwise",
+          "Mark2",
+          "Mark2.card",
+          "mark0_ne_mark1",
+          "Mark2.toDatum",
+          "Mark2.toDatum_bijective",
+          "canonicalRegime",
+          "canonicalRegime_pairwise",
+          "canonicalRegime_four_pairwise_decide",
+          "two_marks_without_forms_collapsed",
+          "IdentityConvention",
+          "separated_marks_not_collapsed",
+          "Ctx",
+          "Ctx.plug",
+          "Step",
+          "Reach",
+          "step_iff_plug",
+          "Step.context",
+          "Reach.context",
+          "Step.mono",
+          "Reach.mono",
+          "mapRule",
+          "Step.map",
+          "Reach.map",
+          "Step.exists_of_map",
+          "Reach.exists_of_map",
+          "Reach.of_map",
+          "GCtx",
+          "plug1",
+          "holes",
+          "ofSplit",
+          "plug1_ofSplit",
+          "plug1_ofSplit_eq_plug",
+          "holes_map_some",
+          "holes_ofSplit",
+          "exists_allSome",
+          "oneHole_iff_split",
+          "ofSplit_injective",
+          "allCtxs",
+          "genesis_context_count_n2_a3",
+          "genesis_one_hole_count_n2_a3",
+          "reachN",
+          "reachN_succ_subset",
+          "reachN_mono",
+          "mem_reachN_self"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Studies/GenesisComputation.lean at sha256 f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/GenesisComputation.lean",
+            "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
+          }
+        ]
+      },
+      "sha256": "6c9a7f2c89bed16d07bd49b94dcbb33923d89980dbd107732f126c70daff9d10"
     }
   ],
   "scoring_history": [
@@ -442,6 +536,57 @@
       "original_paths": [
         "lean4/GenesisComputation.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Studies/GenesisComputation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/GenesisComputation.lean\",\n    \"sha256\": \"f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1114,\n    \"size_bytes\": 47579,\n    \"theorem_count\": 80,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 131\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/GenesisComputation.lean\",\n      \"sha256\": \"f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/GenesisComputation.lean",
+          "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1114,
+          "size_bytes": 47579,
+          "theorem_count": 80,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 131
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/GenesisComputation.lean",
+            "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
+          }
+        ]
+      },
+      "sha256": "ae5cbfcd3d8601079d70c55736bcaa59efe16d39e21f8f98e08bee3a9f2ef646"
     }
   ],
   "legacy_paths": {

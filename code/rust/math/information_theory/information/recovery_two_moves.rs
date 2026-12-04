@@ -2,7 +2,7 @@
 //! moves: the capacity law, the polarized pairing, reciprocity.
 //!
 //! Lean modules mirrored:
-//! * `OmegaCodex.Recovery` (`lean4/OmegaCodex/Recovery.lean`, DER-84): `sq_sum_le_twice`,
+//! * `OmegaCodex.Recovery` (`fm/lean/Math/OmegaCodex/Recovery.lean`, DER-84): `sq_sum_le_twice`,
 //!   `BitClause`, `chsh_sq_le_eight_of_bitClause`, `counting_table_violates_bitClause`,
 //!   `all_agree_table_meets_bitClause`, `counting_table_capacity_eight`,
 //!   `counting_account_violates_bitClause`, `CapacityConservation`, `UpperHalf`,

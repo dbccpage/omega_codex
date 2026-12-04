@@ -4,7 +4,7 @@
     "dag/derivations/17_finite_qcd/checks/check_tfq_1052_fqcd_strong_coupling_area_law.py": {
       "role": "Bounded exact strong-coupling verification application with an immutable subgroup invariant table, conservative arithmetic work admission and invocation-owned typed case/CLI protocol",
       "profile": "Exact",
-      "origin": "lean4/FQCD/StrongCouplingAreaLaw.lean",
+      "origin": "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean",
       "cost": "Integer parameters <=4096; rational input components <=4096 bits; combined exponent estimates <=65536 bits; phase uses O(log |q|) integer products. Direct overlap is fixed 2x2. Invariant tables admit <=32 scalar and <=32 interval rows with <=128-character unique names. Default run has 250 named obligations and fixed independent 8x8 determinant cases.",
       "groups": [
         {

@@ -8,7 +8,7 @@
 
 ## Source, assumptions, result, checks, unresolved
 
-The source is `lean4/WitnessedDifference/RefinedMarkPairs.lean`. The receipt allows only `propext` and `Quot.sound`. The census assumes the operations written in that file and exact integer arithmetic. The intended result is the finite census in the statement, not a second proof for every carrier. The check is the Rust test target above. Unresolved here, and left in Lean: every carrier, every renaming, and every integer pair. The ordinary-pair fixed-point count stays in the readout note.
+The source is `fm/lean/Math/WitnessedDifference/RefinedMarkPairs.lean`. The receipt allows only `propext` and `Quot.sound`. The census assumes the operations written in that file and exact integer arithmetic. The intended result is the finite census in the statement, not a second proof for every carrier. The check is the Rust test target above. Unresolved here, and left in Lean: every carrier, every renaming, and every integer pair. The ordinary-pair fixed-point count stays in the readout note.
 
 ## Census
 

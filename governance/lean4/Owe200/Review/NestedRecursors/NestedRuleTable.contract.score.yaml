@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
+  "artifact": "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
+      "path": "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
       "sha256": "b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4",
       "language": "Lean 4"
     },
@@ -36,7 +36,7 @@
       "substituted"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/NestedRecursors/NestedRuleTable.lean at sha256 b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4.",
+      "Source identity and static declaration census bound to fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean at sha256 b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -45,13 +45,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
+        "path": "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
         "sha256": "b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4"
       }
     ]
   },
-  "current_contract": "ada5b2ec7f76f02f453bbc0b847530baea1fa279271a2cceebfee8d28515add0",
-  "current_scoring": "5d5e34a7efd95b47c9afb0d3ed277cdcee89e466ff95aae578cbedb2d9788c19",
+  "current_contract": "dfe65c1b4e6ce3ff5639ab8ea6cd9b55cdf51271754f1a06552d01ef93f25327",
+  "current_scoring": "6bcb725aac08b28c198ea9955c46cb3255d782649db7826704cf630476dc8a59",
   "contract_history": [
     {
       "sha256": "191125a55ae2bf0b27b4c11ba47c2e8d10afb66a30ec506683701b6d7443fab1",
@@ -164,6 +164,62 @@
       "original_paths": [
         "lean4/Owe200/Review/NestedRecursors/NestedRuleTable.lean"
       ]
+    },
+    {
+      "bytes": 1533,
+      "original_paths": [
+        "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean\",\n    \"sha256\": \"b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:NestedRecursors:NestedRuleTable\",\n  \"symbols\": [\n    \"Row\",\n    \"Row.recursor\",\n    \"Row.ctor\",\n    \"Row.fields\",\n    \"endpoints\",\n    \"NativeRow\",\n    \"OpenCase\",\n    \"readRow\",\n    \"schema\",\n    \"headers\",\n    \"orderedHeaders\",\n    \"prior_ordered\",\n    \"signature\",\n    \"signature_ordered\",\n    \"before_rules\",\n    \"rows\",\n    \"library\",\n    \"install_rules\",\n    \"library_ordered\",\n    \"license\",\n    \"auxiliary_typed\",\n    \"substituted\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean at sha256 b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean\",\n      \"sha256\": \"b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
+          "sha256": "b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:NestedRecursors:NestedRuleTable",
+        "symbols": [
+          "Row",
+          "Row.recursor",
+          "Row.ctor",
+          "Row.fields",
+          "endpoints",
+          "NativeRow",
+          "OpenCase",
+          "readRow",
+          "schema",
+          "headers",
+          "orderedHeaders",
+          "prior_ordered",
+          "signature",
+          "signature_ordered",
+          "before_rules",
+          "rows",
+          "library",
+          "install_rules",
+          "library_ordered",
+          "license",
+          "auxiliary_typed",
+          "substituted"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean at sha256 b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
+            "sha256": "b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4"
+          }
+        ]
+      },
+      "sha256": "dfe65c1b4e6ce3ff5639ab8ea6cd9b55cdf51271754f1a06552d01ef93f25327"
     }
   ],
   "scoring_history": [
@@ -268,6 +324,57 @@
       "original_paths": [
         "lean4/Owe200/Review/NestedRecursors/NestedRuleTable.lean"
       ]
+    },
+    {
+      "bytes": 1199,
+      "original_paths": [
+        "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean\",\n    \"sha256\": \"b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 200,\n    \"size_bytes\": 8709,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean\",\n      \"sha256\": \"b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
+          "sha256": "b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 200,
+          "size_bytes": 8709,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Owe200/Review/NestedRecursors/NestedRuleTable.lean",
+            "sha256": "b526c653b83a81d2fadeebe00533fc723ed77bdb3e1ce017a2e8865904964dd4"
+          }
+        ]
+      },
+      "sha256": "6bcb725aac08b28c198ea9955c46cb3255d782649db7826704cf630476dc8a59"
     }
   ]
 }

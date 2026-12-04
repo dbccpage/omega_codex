@@ -3,7 +3,7 @@
     {
       "content_sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/Proposal.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16501. Recovered claim (medium value): Two states with the same Phi are split by translation Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean (sha256 cc3cef35e113), same_phi_split_by_translation. A check exists (papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "158482318b4a66dfc4acb362318312d9cb8bf7326b31a4ca3f1dc3503b3cfaa4",
+  "statement": "Discharged by DER-16501. Recovered claim (medium value): Two states with the same Phi are split by translation Read in fm/lean/Math/AlgebraicTopology/Proposal.lean (sha256 cc3cef35e113), same_phi_split_by_translation. A check exists (papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3e5965d4a5af5262a000c92d3652539b956743e39d295fbdb5a9c23ee91e729a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

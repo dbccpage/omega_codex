@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/AdmitImport.lean",
+  "artifact": "fm/lean/Tfqm/AdmitImport.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/AdmitImport.lean",
+      "path": "fm/lean/Tfqm/AdmitImport.lean",
       "sha256": "e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489",
       "language": "Lean 4"
     },
@@ -29,7 +29,7 @@
       "named_nonderivable_apart"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/AdmitImport.lean at sha256 e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/AdmitImport.lean at sha256 e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -38,7 +38,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/AdmitImport.lean",
+        "path": "fm/lean/Tfqm/AdmitImport.lean",
         "sha256": "e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489"
       }
     ]
@@ -179,10 +179,59 @@
       "original_paths": [
         "lean4/Tfqm/AdmitImport.lean"
       ]
+    },
+    {
+      "bytes": 1370,
+      "original_paths": [
+        "fm/lean/Tfqm/AdmitImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/AdmitImport.lean\",\n    \"sha256\": \"e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:AdmitImport\",\n  \"symbols\": [\n    \"ConsStatus\",\n    \"ImportRecord\",\n    \"Packed\",\n    \"coreHolds\",\n    \"writeImport\",\n    \"write_import_iff\",\n    \"coreHolds_eq_regime\",\n    \"snImport\",\n    \"mssnImport\",\n    \"rulesImport\",\n    \"NonDerivability\",\n    \"apartOnEmpty\",\n    \"import_is_not_a_core_derivation\",\n    \"sn_import_does_not_derive_apart\",\n    \"named_nonderivable_apart\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/AdmitImport.lean at sha256 e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/AdmitImport.lean\",\n      \"sha256\": \"e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/AdmitImport.lean",
+          "sha256": "e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:AdmitImport",
+        "symbols": [
+          "ConsStatus",
+          "ImportRecord",
+          "Packed",
+          "coreHolds",
+          "writeImport",
+          "write_import_iff",
+          "coreHolds_eq_regime",
+          "snImport",
+          "mssnImport",
+          "rulesImport",
+          "NonDerivability",
+          "apartOnEmpty",
+          "import_is_not_a_core_derivation",
+          "sn_import_does_not_derive_apart",
+          "named_nonderivable_apart"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/AdmitImport.lean at sha256 e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/AdmitImport.lean",
+            "sha256": "e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489"
+          }
+        ]
+      },
+      "sha256": "2415444c953965a3756b7c4a4ec05ec1a2275dafbbb89ebfd0ea8ad59d0750c7"
     }
   ],
-  "current_contract": "6dd8c49f85d322082e63988c0432fbc0859b8eebb1d3c738c4339b3a34f48bee",
-  "current_scoring": "fad7553b7c6cb485c87b9d49b7d3a6bda96434a4100f76ea6d2a92309a24cf88",
+  "current_contract": "2415444c953965a3756b7c4a4ec05ec1a2275dafbbb89ebfd0ea8ad59d0750c7",
+  "current_scoring": "8dd0a2b912a1062ad94dc11a2e171125faa69746e835b81d28b61bce2a20fcfc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -339,6 +388,57 @@
       "original_paths": [
         "lean4/Tfqm/AdmitImport.lean"
       ]
+    },
+    {
+      "bytes": 1141,
+      "original_paths": [
+        "fm/lean/Tfqm/AdmitImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/AdmitImport.lean\",\n    \"sha256\": \"e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 101,\n    \"size_bytes\": 3324,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/AdmitImport.lean\",\n      \"sha256\": \"e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/AdmitImport.lean",
+          "sha256": "e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 101,
+          "size_bytes": 3324,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/AdmitImport.lean",
+            "sha256": "e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489"
+          }
+        ]
+      },
+      "sha256": "8dd0a2b912a1062ad94dc11a2e171125faa69746e835b81d28b61bce2a20fcfc"
     }
   ]
 }

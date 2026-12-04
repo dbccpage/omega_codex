@@ -55,7 +55,7 @@ The axioms used by every headline theorem are among `propext`, `Classical.choice
 
 ### 3.1 C1. Alphabet from separation
 
-The mirror of the sealed events is copied byte for byte into `lean4/GenesisComputation.lean` (lines 60 to 110, namespace `GenesisCopy`), with its custody note. On it:
+The mirror of the sealed events is copied byte for byte into `fm/lean/Studies/GenesisComputation.lean` (lines 60 to 110, namespace `GenesisCopy`), with its custody note. On it:
 
 - `first_separation_replay`: the history `[admitDatum, admitDatum, admitForm 1, admitInst 0 [0], impose 0 1]` replays from the empty regime to the regime with two data, one unary form, the instance `(0,[0])` and the demand `(0,1)`. This is a fixed instance, checked by `decide`. It is the cost-two SHAPE (one form, one instance); the cost-two minimum itself is `TFQ-0381`, whose Lean twin is not in this checkout.
 - `UnarySep` (line 123) is a mirror, defined here, of the hole-only unary case of the Genesis `separable` (`TFQ-0433`) with derivability by instance membership. It is not the external definition. It is decidable (`unarySep_iff` and the `Decidable` instances), and so are `Collapsed` and `PairwiseSeparated`.
@@ -100,7 +100,7 @@ Let `α` be a finite alphabet and `RL` a finite rule list.
 
 ### 3.5 C5. Turing machines as rewriting regimes
 
-`lean4/GenesisCompTM.lean`. A Mathlib `Turing.TM0.Machine Γ Λ` is encoded on configuration words over `Sym Γ Λ` (end markers `lend`, `rend`, state marks `st q`, tape marks `sym a`): `lend · (left cells, far to near) · q · a · (right cells, near to far) · rend` (`cfgWord`). `Rep c w` says that `w` represents `c`, with arbitrary blank padding at the far ends. The rule set `Rules M` has five shapes (write, right, right-end, left, left-end). The two end rules write a fresh blank mark exactly when the head leaves the written part of the tape; this is the only place where words grow.
+`fm/lean/Studies/GenesisCompTM.lean`. A Mathlib `Turing.TM0.Machine Γ Λ` is encoded on configuration words over `Sym Γ Λ` (end markers `lend`, `rend`, state marks `st q`, tape marks `sym a`): `lend · (left cells, far to near) · q · a · (right cells, near to far) · rend` (`cfgWord`). `Rep c w` says that `w` represents `c`, with arbitrary blank padding at the far ends. The rule set `Rules M` has five shapes (write, right, right-end, left, left-end). The two end rules write a fresh blank mark exactly when the head leaves the written part of the tape; this is the only place where words grow.
 
 - `step_fwd`: if `TM0.step M c = some c'` and `Rep c w`, then a step of `Rules M` takes `w` to a word `w'` with `Rep c' w'`.
 - `step_bwd`: if `Rep c w` and `Step (Rules M) w w'`, then `TM0.step M c = some c'` with `Rep c' w'`. So the rewriting is deterministic on represented words, and a halted configuration has no rewrite.
@@ -113,7 +113,7 @@ Let `α` be a finite alphabet and `RL` a finite rule list.
 
 ### 3.6 C6. A general-purpose evaluator
 
-`lean4/GenesisCompUniv.lean`. Imported from Mathlib (names verified in the installed v4.35.0; the module names differ from earlier Mathlib: there is no `Mathlib.Computability.TMToPartrec` or `Mathlib.Computability.TuringMachine` file, the files are `Mathlib/Computability/TuringMachine/{Tape,PostTuringMachine,StackTuringMachine,Config,ToPartrec,Computable}.lean`): `Nat.Partrec.Code.eval`, `eval_part`, `exists_code`; `Turing.ToPartrec.Code.exists_code`; `Turing.PartrecToTM2.tr`, `init`, `tr_eval`, `tr_supports`, `codeSupp`; `Turing.TM2to1.tr`, `tr_respects`, `tr_supports`; `Turing.TM1to0.tr`, `tr_respects`, `tr_supports`; `StateTransition.tr_eval_dom`, `mem_eval`; `ComputablePred.halting_problem`.
+`fm/lean/Studies/GenesisCompUniv.lean`. Imported from Mathlib (names verified in the installed v4.35.0; the module names differ from earlier Mathlib: there is no `Mathlib.Computability.TMToPartrec` or `Mathlib.Computability.TuringMachine` file, the files are `Mathlib/Computability/TuringMachine/{Tape,PostTuringMachine,StackTuringMachine,Config,ToPartrec,Computable}.lean`): `Nat.Partrec.Code.eval`, `eval_part`, `exists_code`; `Turing.ToPartrec.Code.exists_code`; `Turing.PartrecToTM2.tr`, `init`, `tr_eval`, `tr_supports`, `codeSupp`; `Turing.TM2to1.tr`, `tr_respects`, `tr_supports`; `Turing.TM1to0.tr`, `tr_respects`, `tr_supports`; `StateTransition.tr_eval_dom`, `mem_eval`; `ComputablePred.halting_problem`.
 
 New here:
 
@@ -161,7 +161,7 @@ Commands and results (this checkout, branch `comp-utm`):
 
 ## 6. Source map
 
-- Lean: `lean4/GenesisComputation.lean` (C1 to C4, C8), `lean4/GenesisCompTM.lean` (C5), `lean4/GenesisCompUniv.lean` (C6, C7).
+- Lean: `fm/lean/Studies/GenesisComputation.lean` (C1 to C4, C8), `fm/lean/Studies/GenesisCompTM.lean` (C5), `fm/lean/Studies/GenesisCompUniv.lean` (C6, C7).
 - Rust: `code/rust/src/wdp/genesis_tm.rs` (engine, bounded decider, TM0 encoding, Genesis event mirror, contexts, binary coding), `code/rust/src/genesis_tm/Cargo.toml`.
 - Python: `code/python/src/qm/genesis_tm.py`, `code/python/tests/test_genesis_tm.py`.
 - Axioms: `dag/derivations/evidence/axiom_reports/genesis_to_universal_computation.axioms.txt`.

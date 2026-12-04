@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/OperationalTomography.lean",
+  "artifact": "fm/lean/Math/Tfqm/OperationalTomography.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/OperationalTomography.lean",
+      "path": "fm/lean/Math/Tfqm/OperationalTomography.lean",
       "sha256": "d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68",
       "language": "Lean 4"
     },
@@ -58,7 +58,7 @@
       "doubled_product_not_irreducible"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/OperationalTomography.lean at sha256 d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/OperationalTomography.lean at sha256 d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -67,7 +67,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/OperationalTomography.lean",
+        "path": "fm/lean/Math/Tfqm/OperationalTomography.lean",
         "sha256": "d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68"
       }
     ]
@@ -266,10 +266,88 @@
       "original_paths": [
         "lean4/Tfqm/OperationalTomography.lean"
       ]
+    },
+    {
+      "bytes": 2286,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/OperationalTomography.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/OperationalTomography.lean\",\n    \"sha256\": \"d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:OperationalTomography\",\n  \"symbols\": [\n    \"Calibrated\",\n    \"hidden\",\n    \"observe_surjective\",\n    \"prepare_injective\",\n    \"observe_hidden\",\n    \"hidden_prepare\",\n    \"hidden_idempotent\",\n    \"reconstruction_plus_hidden\",\n    \"tomography_iff_reconstruction\",\n    \"tomography_iff_hidden_zero\",\n    \"dimension_defect\",\n    \"ofDualFrame\",\n    \"ofProductFrame\",\n    \"product_dimension\",\n    \"descent_comp\",\n    \"coordinateAction\",\n    \"descent_of_test_pullback\",\n    \"Invariant\",\n    \"Irreducible\",\n    \"kernel_invariant\",\n    \"tomography_of_irreducible\",\n    \"calibrated_tomography\",\n    \"normalization_obstructs_irreducibility\",\n    \"matrixUnit\",\n    \"matrix_units_irreducible\",\n    \"classical_filter_positive\",\n    \"classical_filter_subnormalized\",\n    \"doubled\",\n    \"doubled_calibrated_not_tomographic\",\n    \"doubled_protected_question\",\n    \"protected_question_cannot_descend\",\n    \"identityCalibration\",\n    \"PairIndex\",\n    \"DoubledIndex\",\n    \"PairCoordinates\",\n    \"DoubledCoordinates\",\n    \"doubledProduct\",\n    \"doubledProductOps\",\n    \"doubled_product_calibration\",\n    \"doubled_product_descent\",\n    \"pointState\",\n    \"doubled_product_equal_observations\",\n    \"doubled_product_not_injective\",\n    \"doubled_product_not_irreducible\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/OperationalTomography.lean at sha256 d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/OperationalTomography.lean\",\n      \"sha256\": \"d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/OperationalTomography.lean",
+          "sha256": "d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:OperationalTomography",
+        "symbols": [
+          "Calibrated",
+          "hidden",
+          "observe_surjective",
+          "prepare_injective",
+          "observe_hidden",
+          "hidden_prepare",
+          "hidden_idempotent",
+          "reconstruction_plus_hidden",
+          "tomography_iff_reconstruction",
+          "tomography_iff_hidden_zero",
+          "dimension_defect",
+          "ofDualFrame",
+          "ofProductFrame",
+          "product_dimension",
+          "descent_comp",
+          "coordinateAction",
+          "descent_of_test_pullback",
+          "Invariant",
+          "Irreducible",
+          "kernel_invariant",
+          "tomography_of_irreducible",
+          "calibrated_tomography",
+          "normalization_obstructs_irreducibility",
+          "matrixUnit",
+          "matrix_units_irreducible",
+          "classical_filter_positive",
+          "classical_filter_subnormalized",
+          "doubled",
+          "doubled_calibrated_not_tomographic",
+          "doubled_protected_question",
+          "protected_question_cannot_descend",
+          "identityCalibration",
+          "PairIndex",
+          "DoubledIndex",
+          "PairCoordinates",
+          "DoubledCoordinates",
+          "doubledProduct",
+          "doubledProductOps",
+          "doubled_product_calibration",
+          "doubled_product_descent",
+          "pointState",
+          "doubled_product_equal_observations",
+          "doubled_product_not_injective",
+          "doubled_product_not_irreducible"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/OperationalTomography.lean at sha256 d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/OperationalTomography.lean",
+            "sha256": "d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68"
+          }
+        ]
+      },
+      "sha256": "b222d940589e3e6ed2190952b490a86ef473566b54ee427fdb41063cca337423"
     }
   ],
-  "current_contract": "83df89ba042c199c2698cc77016ecc1776f2d14907b6e066ca6844db4f125c44",
-  "current_scoring": "14e3fda45cdffd64a8ed57aa43aefa7a92dd752b6a39b4e1eaf689864f585fb3",
+  "current_contract": "b222d940589e3e6ed2190952b490a86ef473566b54ee427fdb41063cca337423",
+  "current_scoring": "9486d95df48e24bd549810d04f67be8b7ec892c601cd75928f8d317cb6d1624d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -426,6 +504,57 @@
       "original_paths": [
         "lean4/Tfqm/OperationalTomography.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/OperationalTomography.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/OperationalTomography.lean\",\n    \"sha256\": \"d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 356,\n    \"size_bytes\": 15080,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 44\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/OperationalTomography.lean\",\n      \"sha256\": \"d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/OperationalTomography.lean",
+          "sha256": "d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 356,
+          "size_bytes": 15080,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 44
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/OperationalTomography.lean",
+            "sha256": "d98cd34c7b11ed96ac0763486145c53e09fcb3eccd956cda45f1a5b887cdfd68"
+          }
+        ]
+      },
+      "sha256": "9486d95df48e24bd549810d04f67be8b7ec892c601cd75928f8d317cb6d1624d"
     }
   ]
 }

@@ -12,7 +12,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.FiniteCorrespondenceGate",
-      "lean_file": "lean4/WitnessedDifference/FiniteCorrespondenceGate.lean",
+      "lean_file": "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/finite_correspondence_gate.rs"
@@ -31,7 +31,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
-      "lean_file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
@@ -50,7 +50,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
-      "lean_file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
@@ -69,7 +69,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
-      "lean_file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
@@ -88,7 +88,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.CayleyMengerSchlafli",
-      "lean_file": "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+      "lean_file": "fm/lean/CayleyMengerSchlafli.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/cayley_menger_schlafli.rs"
@@ -107,7 +107,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.CayleyMengerSchlafli",
-      "lean_file": "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+      "lean_file": "fm/lean/CayleyMengerSchlafli.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/cayley_menger_schlafli.rs"
@@ -126,7 +126,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.CurvatureRefinement",
-      "lean_file": "lean4/WitnessedDifference/CurvatureRefinement.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/cayley_menger_schlafli.rs"
@@ -145,7 +145,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
@@ -164,7 +164,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
@@ -183,7 +183,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
@@ -202,7 +202,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
@@ -221,7 +221,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.ResidueRefinement",
-      "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "lean_file": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/residue_refinement.rs"
@@ -240,7 +240,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.ResidueRefinement",
-      "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "lean_file": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/residue_refinement.rs"
@@ -259,7 +259,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.ResidueRefinement",
-      "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "lean_file": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/residue_refinement.rs"
@@ -278,7 +278,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "BlackHoles.HappyThreeReadings",
-      "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "lean_file": "fm/lean/BlackHoles/HappyThreeReadings.lean",
       "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/happy_three_readings.rs"
@@ -297,7 +297,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "BlackHoles.HappyThreeReadings",
-      "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "lean_file": "fm/lean/BlackHoles/HappyThreeReadings.lean",
       "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/happy_three_readings.rs"
@@ -316,7 +316,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "BlackHoles.HappyThreeReadings",
-      "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "lean_file": "fm/lean/BlackHoles/HappyThreeReadings.lean",
       "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/happy_three_readings.rs"
@@ -335,7 +335,7 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.EngineObstructionGate",
-      "lean_file": "lean4/WitnessedDifference/EngineObstructionGate.lean",
+      "lean_file": "fm/lean/WitnessedDifference/EngineObstructionGate.lean",
       "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json",
       "rust_modules": [
         "code/rust/src/spine/information/engine_obstruction_gate.rs"

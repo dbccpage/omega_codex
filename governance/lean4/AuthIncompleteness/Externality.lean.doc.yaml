@@ -1,5 +1,5 @@
 schema_id: finite-qm.code-companion.v1
-subject: lean4/AuthIncompleteness/Externality.lean
+subject: fm/lean/Authorization/AuthIncompleteness/Externality.lean
 source_sha256: dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f
 authority_effect: None
 purpose: 'Finite Site-label model: physical separation is neither necessary nor sufficient for a bounded

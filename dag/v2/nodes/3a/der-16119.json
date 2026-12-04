@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/SymmetricRepairMemory.lean",
+      "file": "fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SymmetricRepairMemory",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16119.json",

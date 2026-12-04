@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ReturnPairingBridge.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ReturnPairingBridge.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean",
       "sha256": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ReturnPairingBridge.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ReturnPairingBridge.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean",
         "sha256": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ReturnPairingBridge.lean (288 lines, 14307 bytes): 12 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean (288 lines, 14307 bytes): 12 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -104,10 +104,65 @@
         ]
       },
       "sha256": "970ffc063db6403fdabc320a674fc23d16c295c3066f64626a524eff5e1eefab"
+    },
+    {
+      "bytes": 1827,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean\",\n    \"sha256\": \"d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ReturnPairingBridge.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean\",\n      \"sha256\": \"d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean (288 lines, 14307 bytes): 12 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"stagedCharge\",\n    \"stagedCharge_is_scaled_claim_charge\",\n    \"stagedCharge_eq_iff_active_agreement\",\n    \"stagedCharge_zero_iff_active_zero\",\n    \"shared_staging_polarizations\",\n    \"returnRow\",\n    \"returnRow_advances_by_turn\",\n    \"attained_partner_order_carries_repair_pairing\",\n    \"common_quarter_turn_preserves_product\",\n    \"common_anchor_shift_preserves_pairing\",\n    \"shifting_both_return_seeds_preserves_pairing\",\n    \"unitSector\",\n    \"singleOdd\",\n    \"independent_anchor_shift_can_change_pairing\",\n    \"Cleared\",\n    \"Cleared.entry\",\n    \"finite_entries_admit_common_denominator\",\n    \"rationalMatrixNumerator\",\n    \"rationalMatrixAction\",\n    \"RationalNormsEqual\",\n    \"RationalDescends\",\n    \"rational_norm_descent_iff_row_sparse\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean",
+          "sha256": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ReturnPairingBridge.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean",
+            "sha256": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean (288 lines, 14307 bytes): 12 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "stagedCharge",
+          "stagedCharge_is_scaled_claim_charge",
+          "stagedCharge_eq_iff_active_agreement",
+          "stagedCharge_zero_iff_active_zero",
+          "shared_staging_polarizations",
+          "returnRow",
+          "returnRow_advances_by_turn",
+          "attained_partner_order_carries_repair_pairing",
+          "common_quarter_turn_preserves_product",
+          "common_anchor_shift_preserves_pairing",
+          "shifting_both_return_seeds_preserves_pairing",
+          "unitSector",
+          "singleOdd",
+          "independent_anchor_shift_can_change_pairing",
+          "Cleared",
+          "Cleared.entry",
+          "finite_entries_admit_common_denominator",
+          "rationalMatrixNumerator",
+          "rationalMatrixAction",
+          "RationalNormsEqual",
+          "RationalDescends",
+          "rational_norm_descent_iff_row_sparse"
+        ]
+      },
+      "sha256": "213ef75d72ed900ca5907118f2c205b077089cfce9384daa7fb11a223644f224"
     }
   ],
-  "current_contract": "970ffc063db6403fdabc320a674fc23d16c295c3066f64626a524eff5e1eefab",
-  "current_scoring": "05375e9c84f2db88b8dd512365296d1f68c31ee54bb19ec8a96b36ac79222812",
+  "current_contract": "213ef75d72ed900ca5907118f2c205b077089cfce9384daa7fb11a223644f224",
+  "current_scoring": "050ce9ccb3631eb37dc40d5fd6bf28781d747892df431039203615e889d6ed2c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -161,6 +216,56 @@
         "score_token": null
       },
       "sha256": "05375e9c84f2db88b8dd512365296d1f68c31ee54bb19ec8a96b36ac79222812"
+    },
+    {
+      "bytes": 1053,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean\",\n    \"sha256\": \"d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean\",\n      \"sha256\": \"d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 288,\n    \"size_bytes\": 14307,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean",
+          "sha256": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean",
+            "sha256": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 288,
+          "size_bytes": 14307,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "050ce9ccb3631eb37dc40d5fd6bf28781d747892df431039203615e889d6ed2c"
     }
   ]
 }

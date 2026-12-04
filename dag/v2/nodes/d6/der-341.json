@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/WitnessRoleAdapter.lean",
+      "file": "fm/lean/WitnessedDifference/WitnessRoleAdapter.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WitnessRoleAdapter",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/WitnessRoleAdapter.verification.json",

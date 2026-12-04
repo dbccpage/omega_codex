@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/ComponentQuantum.lean",
+  "source": "fm/lean/ComponentQuantum.lean",
   "source_sha256": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
   "direct_imports": {},
   "import_closure": {},

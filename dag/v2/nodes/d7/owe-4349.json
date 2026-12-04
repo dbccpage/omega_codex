@@ -3,7 +3,7 @@
     {
       "content_sha256": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean",
+      "path": "fm/lean/Math/Algebra/ExactRat/Basic.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16564. Recovered claim (low value): Cross-multiplication on Frac is an equivalence and add, neg, mul, inv (invPair, zero to zero) and positivity respect it, so QN = Quotient Frac.setoid carries well-defined field operations (eqv_trans, add_respects, mul_respects, inv_respects, pos_respects) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean (sha256 0589343819d4), lines 28-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ebe3830731ade2ecb3924a2ef72c61e11dfed4f08b1e4b89de17bf1a01761b37",
+  "statement": "Discharged by DER-16564. Recovered claim (low value): Cross-multiplication on Frac is an equivalence and add, neg, mul, inv (invPair, zero to zero) and positivity respect it, so QN = Quotient Frac.setoid carries well-defined field operations (eqv_trans, add_respects, mul_respects, inv_respects, pos_respects) Read in fm/lean/Math/Algebra/ExactRat/Basic.lean (sha256 0589343819d4), lines 28-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "22a2d5d656d994157c470c63e4147e8228d6d05d02381f664a2ce33d222a420f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

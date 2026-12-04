@@ -22,7 +22,7 @@ def normalize_evidence_reference(raw: str) -> NormalizedRef:
     """Split a raw DAG evidence string into (resolved_path, fragment, annotation).
 
     Handles:
-      - plain paths: 'lean4/PrimitiveDifference.lean'
+      - plain paths: 'fm/lean/PrimitiveDifference.lean'
       - anchored paths: 'dag/derivations/foo.md#section-1'
       - annotated paths: 'code/rust/.../foo.rs#sym (counterexample note)'
       - prose notes (no slash): returns resolved_path=None, annotation=raw

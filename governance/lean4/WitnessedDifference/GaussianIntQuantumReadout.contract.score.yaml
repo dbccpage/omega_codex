@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
+  "artifact": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
+      "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
       "sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GaussianIntQuantumReadout.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
+        "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
         "sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (303 lines, 13929 bytes): 24 theorems/lemmas, 31 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (303 lines, 13929 bytes): 24 theorems/lemmas, 31 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -176,10 +176,101 @@
         ]
       },
       "sha256": "d565fc3e966d07c41cdf37b2ae55a53d0c97682c8907cb0f152ae4e88dfd1821"
+    },
+    {
+      "bytes": 2331,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean\",\n    \"sha256\": \"2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/GaussianIntQuantumReadout.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean\",\n      \"sha256\": \"2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (303 lines, 13929 bytes): 24 theorems/lemmas, 31 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GaussianInt\",\n    \"gaussian_ext\",\n    \"gzero\",\n    \"gone\",\n    \"gi\",\n    \"gadd\",\n    \"gneg\",\n    \"gmul\",\n    \"gconj\",\n    \"gnorm\",\n    \"gi_square\",\n    \"gconj_involutive\",\n    \"int_sq_nonneg\",\n    \"gnorm_nonneg\",\n    \"parseval_two_point_identity\",\n    \"orientation_reversal_changes_hermitian_pairing\",\n    \"GMatrix2\",\n    \"mzero\",\n    \"midentity\",\n    \"mneg\",\n    \"madd\",\n    \"mdagger\",\n    \"mmul\",\n    \"gram\",\n    \"mtrace\",\n    \"frobeniusSquare\",\n    \"frobenius_nonneg\",\n    \"proj0\",\n    \"proj1\",\n    \"xGate\",\n    \"zGate\",\n    \"sGate\",\n    \"scaledHadamard\",\n    \"binary_projector_completeness\",\n    \"born_projector_mass_partition\",\n    \"unitary_and_scaled_hadamard_certificates\",\n    \"two_mul_sq\",\n    \"two_mul_add_one_sq\",\n    \"nat_sq_parity_decomp\",\n    \"nat_two_mul_sq_ne_sq\",\n    \"int_two_mul_sq_ne_sq\",\n    \"xz_anticommutation\",\n    \"GVec2\",\n    \"inner2\",\n    \"overlapSq\",\n    \"z0\",\n    \"z1\",\n    \"xPlus\",\n    \"xMinus\",\n    \"yPlus\",\n    \"yMinus\",\n    \"mub2_three_bases_orthogonality_and_unbiasedness\",\n    \"product_state_schmidt_det_zero\",\n    \"bell_state_nonfactorizable\",\n    \"discrete_noether_charge_conserved\",\n    \"landauer_merger_irreversible\",\n    \"self_hosting_diagonal_obstruction\",\n    \"substrate_admissions_s1_m1_boundary\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
+          "sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GaussianIntQuantumReadout.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
+            "sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (303 lines, 13929 bytes): 24 theorems/lemmas, 31 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GaussianInt",
+          "gaussian_ext",
+          "gzero",
+          "gone",
+          "gi",
+          "gadd",
+          "gneg",
+          "gmul",
+          "gconj",
+          "gnorm",
+          "gi_square",
+          "gconj_involutive",
+          "int_sq_nonneg",
+          "gnorm_nonneg",
+          "parseval_two_point_identity",
+          "orientation_reversal_changes_hermitian_pairing",
+          "GMatrix2",
+          "mzero",
+          "midentity",
+          "mneg",
+          "madd",
+          "mdagger",
+          "mmul",
+          "gram",
+          "mtrace",
+          "frobeniusSquare",
+          "frobenius_nonneg",
+          "proj0",
+          "proj1",
+          "xGate",
+          "zGate",
+          "sGate",
+          "scaledHadamard",
+          "binary_projector_completeness",
+          "born_projector_mass_partition",
+          "unitary_and_scaled_hadamard_certificates",
+          "two_mul_sq",
+          "two_mul_add_one_sq",
+          "nat_sq_parity_decomp",
+          "nat_two_mul_sq_ne_sq",
+          "int_two_mul_sq_ne_sq",
+          "xz_anticommutation",
+          "GVec2",
+          "inner2",
+          "overlapSq",
+          "z0",
+          "z1",
+          "xPlus",
+          "xMinus",
+          "yPlus",
+          "yMinus",
+          "mub2_three_bases_orthogonality_and_unbiasedness",
+          "product_state_schmidt_det_zero",
+          "bell_state_nonfactorizable",
+          "discrete_noether_charge_conserved",
+          "landauer_merger_irreversible",
+          "self_hosting_diagonal_obstruction",
+          "substrate_admissions_s1_m1_boundary"
+        ]
+      },
+      "sha256": "a5bb8887e10c02aab84f0242d3df366e02bc058751c904c9d4fd857fb146e9a5"
     }
   ],
-  "current_contract": "d565fc3e966d07c41cdf37b2ae55a53d0c97682c8907cb0f152ae4e88dfd1821",
-  "current_scoring": "185c8b81f5f0f4844e1b19d8b12f0c2bd4f369d132ca58ed04bc080fcd1d14ca",
+  "current_contract": "a5bb8887e10c02aab84f0242d3df366e02bc058751c904c9d4fd857fb146e9a5",
+  "current_scoring": "dc1b1faac94a64e36a55e831e4811155b57ccd59a2c650c8d2a5e328b5030a11",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -233,6 +324,56 @@
         "score_token": null
       },
       "sha256": "185c8b81f5f0f4844e1b19d8b12f0c2bd4f369d132ca58ed04bc080fcd1d14ca"
+    },
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean\",\n    \"sha256\": \"2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean\",\n      \"sha256\": \"2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 31,\n    \"line_count\": 303,\n    \"size_bytes\": 13929,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 24\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
+          "sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
+            "sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 31,
+          "line_count": 303,
+          "size_bytes": 13929,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 24
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "dc1b1faac94a64e36a55e831e4811155b57ccd59a2c650c8d2a5e328b5030a11"
     }
   ]
 }

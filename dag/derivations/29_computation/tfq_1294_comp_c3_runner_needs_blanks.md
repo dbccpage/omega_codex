@@ -31,12 +31,12 @@ runner_step applies the right-end rule once per step so runnerWord n goes to run
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompTM.lean::runner_unbounded`
-- `lean4/GenesisCompTM.lean::runner_step`
-- `lean4/GenesisCompTM.lean::runner_not_closed`
-- `lean4/GenesisCompTM.lean::runner_unboundedSupply`
-- `lean4/GenesisComputation.lean::not_closed_of_unbounded`
-- `lean4/GenesisComputation.lean::closed_bounds_reach`
+- `fm/lean/Studies/GenesisCompTM.lean::runner_unbounded`
+- `fm/lean/Studies/GenesisCompTM.lean::runner_step`
+- `fm/lean/Studies/GenesisCompTM.lean::runner_not_closed`
+- `fm/lean/Studies/GenesisCompTM.lean::runner_unboundedSupply`
+- `fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded`
+- `fm/lean/Studies/GenesisComputation.lean::closed_bounds_reach`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::right_runner`
@@ -60,4 +60,4 @@ runner_step applies the right-end rule once per step so runnerWord n goes to run
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:90-90`
-  - `lean4/GenesisCompTM.lean:448-468`
+  - `fm/lean/Studies/GenesisCompTM.lean:448-468`

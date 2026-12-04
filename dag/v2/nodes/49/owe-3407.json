@@ -3,7 +3,7 @@
     {
       "content_sha256": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/PlanarTree.lean",
+      "path": "fm/lean/Math/CategoryTheory/PlanarTree.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16483. Recovered claim (medium value): Filling disjoint holes in either order gives the same tree; the later slot index shifts to k+arity-1 and the left slot precedes the right (Fork.disjoint_substitution, Fork.right_index_reindexed). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/PlanarTree.lean (sha256 fcc2a3d5a2f5), Fork.disjoint_substitution, Fork.right_index_reindexed, Fork.left_precedes_right. A check exists (woland/PlanarTree.lean:Fork.disjoint_substitution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "32b74135b664b603e70229646ce099a8268f23f1ed17f6ff6bb22d1044999a34",
+  "statement": "Discharged by DER-16483. Recovered claim (medium value): Filling disjoint holes in either order gives the same tree; the later slot index shifts to k+arity-1 and the left slot precedes the right (Fork.disjoint_substitution, Fork.right_index_reindexed). Read in fm/lean/Math/CategoryTheory/PlanarTree.lean (sha256 fcc2a3d5a2f5), Fork.disjoint_substitution, Fork.right_index_reindexed, Fork.left_precedes_right. A check exists (woland/PlanarTree.lean:Fork.disjoint_substitution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "434eed32bec44895da2574883689574ff6afaf4a5f920027f5c5c97f743bf3e7",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

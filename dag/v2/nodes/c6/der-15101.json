@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ClassicalActionWave.lean",
+      "file": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
       "kind": "lean_decl",
       "module": "ClassicalActionWave",
       "receipt_path": "dag/derivations/integration/tfqm/evidence/classical_action_wave_verification.json",

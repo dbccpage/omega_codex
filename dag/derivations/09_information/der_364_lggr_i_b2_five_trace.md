@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.LggrIFiveTrace"
-lean_file: "lean4/WitnessedDifference/LggrIFiveTrace.lean"
+lean_file: "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean"
 receipt: "dag/derivations/09_information/der_364/evidence/lean_adapter.json"
 parents:
   - "OWE-01"
@@ -43,7 +43,7 @@ This is the B2 computed fixture, not a population estimate.
 ## §2. Derivation
 
 DER-365 registers the retained source declarations. The existing standalone source leaf is copied byte for byte into
-`lean4/WitnessedDifference/LggrIFiveTraceSource.lean`. It contains the original
+`fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean`. It contains the original
 five proofs, plus the two small B1 declarations sharing that leaf. No source
 proof was rewritten. The five published root aliases are preserved as a
 [bounded source excerpt](der_364/evidence/published_B2_aliases.lean.txt).

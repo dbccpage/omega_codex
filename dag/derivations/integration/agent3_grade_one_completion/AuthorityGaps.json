@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeOne/AuthorityGaps.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/GradeOne/AuthorityGaps.lean",
   "source_sha256": "fc8201d99d91fa5d9bf7737712571a7c954813ef15c768173f521d1ca6b634f8",
   "direct_imports": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N005TheAuthorityGap/Lean4/AuthorityGap.lean": "94982201338429c18df28d814b25b2e31148d8a6cb41b5f9a483e71ef1630533"

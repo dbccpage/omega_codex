@@ -393,7 +393,7 @@
   "import_closure": [
     {
       "module": "PhaseFiber",
-      "path": "lean4/PhaseFiber.lean",
+      "path": "fm/lean/Math/QuantumInfo/PhaseFiber.lean",
       "sha256": "ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300",
       "imports": [
         "HWKernel",
@@ -407,7 +407,7 @@
     },
     {
       "module": "QuotientFiber",
-      "path": "lean4/QuotientFiber.lean",
+      "path": "fm/lean/Math/QuantumInfo/QuotientFiber.lean",
       "sha256": "8ed781915448a59c6e03cdeb631853c83056ead151694877ee12e535026c5890",
       "imports": [
         "PhaseBlindPresentation"
@@ -418,7 +418,7 @@
     },
     {
       "module": "Superposition",
-      "path": "lean4/Superposition.lean",
+      "path": "fm/lean/Math/QuantumInfo/Superposition.lean",
       "sha256": "9139d0631afbf39b834bef82e7c46aa05d75784012720819da6ec3efd8ac6043",
       "imports": [],
       "already_on_archive_base": false,
@@ -427,7 +427,7 @@
     },
     {
       "module": "InterferenceDeficit",
-      "path": "lean4/InterferenceDeficit.lean",
+      "path": "fm/lean/Math/QuantumInfo/InterferenceDeficit.lean",
       "sha256": "bdbcd7f2fc6acc5ed136b1e089fa22f27051eff8ee6f98cb54786f7ba629cb3f",
       "imports": [
         "GaussIntKernel"
@@ -438,7 +438,7 @@
     },
     {
       "module": "InterferenceNonDescent",
-      "path": "lean4/InterferenceNonDescent.lean",
+      "path": "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean",
       "sha256": "a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94",
       "imports": [
         "HWKernel",
@@ -452,7 +452,7 @@
     },
     {
       "module": "PhaseBlindFiber",
-      "path": "lean4/PhaseBlindFiber.lean",
+      "path": "fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean",
       "sha256": "302e3a2da088ad7de12570522d30a4bbd1f5c03099a22d4b7ff6be6baa75ad6d",
       "imports": [
         "Mathlib.Tactic.Ring",
@@ -466,7 +466,7 @@
     },
     {
       "module": "ReportFiberDescent",
-      "path": "lean4/ReportFiberDescent.lean",
+      "path": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
       "sha256": "10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237",
       "imports": [
         "Std"
@@ -477,7 +477,7 @@
     },
     {
       "module": "BornRedundancy",
-      "path": "lean4/BornRedundancy.lean",
+      "path": "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
       "sha256": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
       "imports": [],
       "already_on_archive_base": true,
@@ -486,7 +486,7 @@
     },
     {
       "module": "RationalSector",
-      "path": "lean4/RationalSector.lean",
+      "path": "fm/lean/Math/QuantumInfo/RationalSector.lean",
       "sha256": "60a60ca5bb7130f1e6f972532eeadb7f0ccb0dd4dac17b307c32201c566d8d6b",
       "imports": [],
       "already_on_archive_base": false,
@@ -495,7 +495,7 @@
     },
     {
       "module": "FiniteQFTAndGravity",
-      "path": "lean4/FiniteQFTAndGravity.lean",
+      "path": "fm/lean/FiniteQFTAndGravity.lean",
       "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
       "imports": [],
       "already_on_archive_base": false,
@@ -504,7 +504,7 @@
     },
     {
       "module": "HWKernel",
-      "path": "lean4/HWKernel.lean",
+      "path": "fm/lean/Math/Algebra/HWKernel.lean",
       "sha256": "de495ad4e6a259383fb7932d8877a6962feca321c0f1f1211ae51b56de24e04b",
       "imports": [],
       "already_on_archive_base": true,
@@ -522,7 +522,7 @@
     },
     {
       "module": "FreeLinearization",
-      "path": "lean4/FreeLinearization.lean",
+      "path": "fm/lean/Math/LinearAlgebra/FreeLinearization.lean",
       "sha256": "df797ac754faae1dd75b73b4f1447a7cb7ec5b0e74db3ca805fecd98a34dc03e",
       "imports": [
         "HWKernel"
@@ -533,7 +533,7 @@
     },
     {
       "module": "HilbertWalkPhaseBlindPresentation",
-      "path": "lean4/HilbertWalkPhaseBlindPresentation.lean",
+      "path": "fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean",
       "sha256": "e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04",
       "imports": [
         "HWKernel",
@@ -546,7 +546,7 @@
     },
     {
       "module": "PhaseBlindPresentation",
-      "path": "lean4/PhaseBlindPresentation.lean",
+      "path": "fm/lean/Math/QuantumInfo/PhaseBlindPresentation.lean",
       "sha256": "f939ff1d2348e7d38654b12c3d6629d075f4af754f2cffc2cdd277228f89cd2c",
       "imports": [
         "GaussIntKernel"
@@ -557,7 +557,7 @@
     },
     {
       "module": "GaussIntKernel",
-      "path": "lean4/GaussIntKernel.lean",
+      "path": "fm/lean/Math/NumberTheory/GaussIntKernel.lean",
       "sha256": "a69328ae095b07a576f818b4eb4f19aef93ad9090840d44258f31566ad67d1ce",
       "imports": [],
       "already_on_archive_base": false,
@@ -566,7 +566,7 @@
     },
     {
       "module": "InnerProductAdmission",
-      "path": "lean4/InnerProductAdmission.lean",
+      "path": "fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean",
       "sha256": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
       "imports": [
         "HWKernel",
@@ -579,7 +579,7 @@
   ],
   "declarations": [
     {
-      "module": "lean4/PhaseFiber.lean",
+      "module": "fm/lean/Math/QuantumInfo/PhaseFiber.lean",
       "declaration": "HilbertWalk.PhaseFiber.relative_phase_in_fiber",
       "line": 44,
       "statement": "theorem relative_phase_in_fiber :\n    ZeroRel (phasePD Bool) psi1 psi2 ∧ psi1 ≠ psi2",
@@ -592,28 +592,28 @@
       }
     },
     {
-      "module": "lean4/QuotientFiber.lean",
+      "module": "fm/lean/Math/QuantumInfo/QuotientFiber.lean",
       "declaration": "SuperpositionQuotientFiber.fiber_exceeds_global_gauge_orbit",
       "line": 53,
       "statement": "theorem fiber_exceeds_global_gauge_orbit :\n    ¬ ∃ (u : GaussInt), ∀ q : Bool, psi2 q = GaussInt.mul u (psi1 q)",
       "historical_axiom_report": null
     },
     {
-      "module": "lean4/Superposition.lean",
+      "module": "fm/lean/Math/QuantumInfo/Superposition.lean",
       "declaration": "Superposition.beam_splitter_interference_expansion",
       "line": 64,
       "statement": "theorem beam_splitter_interference_expansion (ψ : DiscreteState2) :\n    beam_splitter_prob0 ψ = classical_prob_sum ψ + interference_cross_term ψ",
       "historical_axiom_report": null
     },
     {
-      "module": "lean4/Superposition.lean",
+      "module": "fm/lean/Math/QuantumInfo/Superposition.lean",
       "declaration": "Superposition.sorkin_third_order_interference_vanishes",
       "line": 96,
       "statement": "theorem sorkin_third_order_interference_vanishes (a b c : Int) :\n    sorkin_i3 a b c = 0",
       "historical_axiom_report": null
     },
     {
-      "module": "lean4/InterferenceDeficit.lean",
+      "module": "fm/lean/Math/QuantumInfo/InterferenceDeficit.lean",
       "declaration": "InterferenceNonL1Resource.deficit_eq_cross_term",
       "line": 33,
       "statement": "theorem deficit_eq_cross_term (v : Vec GaussInt Bool) :\n    interference_deficit v = 2 * (v false).re * (v true).re + 2 * (v false).im * (v true).im",
@@ -627,7 +627,7 @@
       }
     },
     {
-      "module": "lean4/InterferenceDeficit.lean",
+      "module": "fm/lean/Math/QuantumInfo/InterferenceDeficit.lean",
       "declaration": "InterferenceNonL1Resource.L1_cannot_compute_interference",
       "line": 46,
       "statement": "theorem L1_cannot_compute_interference :\n    ¬ ∃ f : Int → Int, ∀ v : Vec GaussInt Bool, interfered_weight v = f (L1_norm v)",
@@ -638,7 +638,7 @@
       }
     },
     {
-      "module": "lean4/InterferenceNonDescent.lean",
+      "module": "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean",
       "declaration": "HilbertWalk.InterferenceNonDescent.no_descent_through_fiber",
       "line": 48,
       "statement": "theorem no_descent_through_fiber :\n    ¬ ∃ f : (Bool → Int) → (Bool → Int),\n      ∀ v : Vec GaussInt Bool, readout v = f (phaseBlind v)",
@@ -651,7 +651,7 @@
       }
     },
     {
-      "module": "lean4/InterferenceNonDescent.lean",
+      "module": "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean",
       "declaration": "HilbertWalk.InterferenceNonDescent.mix_separates",
       "line": 35,
       "statement": "theorem mix_separates : ¬(∀ q : Bool, readout psi1 q = readout psi2 q)",
@@ -662,7 +662,7 @@
       }
     },
     {
-      "module": "lean4/PhaseBlindFiber.lean",
+      "module": "fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean",
       "declaration": "PhaseBlindFiber.no_descent",
       "line": 124,
       "statement": "theorem no_descent (a b : G) (ha : a ≠ 0) (hb : b ≠ 0) :\n    ¬ ∃ f : Int × Int → Int × Int, ∀ x y : G, w x = w a → w y = w b → readout x y = f (w x, w y)",
@@ -677,7 +677,7 @@
       }
     },
     {
-      "module": "lean4/ReportFiberDescent.lean",
+      "module": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
       "declaration": "ReportFiberDescent.unique_decoder_iff",
       "line": 9,
       "statement": "theorem unique_decoder_iff {X : Type u} {R : Type v} {D : Type w}\n    (report : X → R) (decision : X → D) :\n    (∃ decoder : Image report → D, (∀ x, decoder (lifted report x) = decision x) ∧\n      ∀ other : Image report → D, (∀ x, other (lifted report x) = decision x) → other = decoder) ↔\n    ConstantOnFibers report decision",
@@ -691,7 +691,7 @@
       }
     },
     {
-      "module": "lean4/ReportFiberDescent.lean",
+      "module": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
       "declaration": "ReportFiberDescent.postprocess_obstruction",
       "line": 29,
       "statement": "theorem postprocess_obstruction {X : Type u} {R : Type v} {S : Type z} {D : Type w}\n    (r : X → R) (p : R → S) (d : X → D) (x y : X)\n    (same : r x = r y) (different : d x ≠ d y) :\n    ¬ ConstantOnFibers (p ∘ r) d",
@@ -702,7 +702,7 @@
       }
     },
     {
-      "module": "lean4/BornRedundancy.lean",
+      "module": "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
       "declaration": "BornRedundancy.descent_compatible_iff_row_sparse",
       "line": 299,
       "statement": "theorem descent_compatible_iff_row_sparse (M : Mat2) :\n    DescentCompatible M ↔ RowSparse M",
@@ -716,7 +716,7 @@
       }
     },
     {
-      "module": "lean4/RationalSector.lean",
+      "module": "fm/lean/Math/QuantumInfo/RationalSector.lean",
       "declaration": "HilbertWalk.RationalSector.rational_finegraining_exists",
       "line": 26,
       "statement": "theorem rational_finegraining_exists (p0 p1 D : Nat) (hD : D > 0) (hSum : p0 + p1 = D) :\n    ∃ fg : FineGraining2, ReproducesPair fg p0 p1 D",
@@ -727,7 +727,7 @@
       }
     },
     {
-      "module": "lean4/RationalSector.lean",
+      "module": "fm/lean/Math/QuantumInfo/RationalSector.lean",
       "declaration": "HilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root",
       "line": 73,
       "statement": "theorem witness_poly_has_no_candidate_rational_root :\n    (5 * (1 : Int) * 1 - 5 * 1 * 1 + 1 * 1 ≠ 0) ∧\n    (5 * (-1 : Int) * (-1) - 5 * (-1) * 1 + 1 * 1 ≠ 0) ∧\n    (5 * (1 : Int) * 1 - 5 * 1 * 5 + 5 * 5 ≠ 0) ∧\n    (5 * (-1 : Int) * (-1) - 5 * (-1) * 5 + 5 * 5 ≠ 0)",
@@ -738,7 +738,7 @@
       }
     },
     {
-      "module": "lean4/FiniteQFTAndGravity.lean",
+      "module": "fm/lean/FiniteQFTAndGravity.lean",
       "declaration": "FiniteQFTAndGravity.phase_damping_coherence_three_steps",
       "line": 524,
       "statement": "theorem phase_damping_coherence_three_steps :\n    2 * (dampStep (dampStep (dampStep rhoPlus))).a01.re = (3 / 5) * (3 / 5) * (3 / 5)",

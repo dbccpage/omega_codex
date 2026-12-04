@@ -32,7 +32,7 @@ B-N5 (open, finite): N = 5 is not decided in Lean. B-N6-COUNT and B-N6-MAXV (ope
 
 ## Source status
 
-lean4/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); no_connected_leibnizian_2, _3, _4, checkAll_sound, gk2_leibnizian and gk2_R0 report only propext, Classical.choice and Quot.sound; the decided cases use decide +kernel. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
+fm/lean/Math/Combinatorics/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); no_connected_leibnizian_2, _3, _4, checkAll_sound, gk2_leibnizian and gk2_R0 report only propext, Classical.choice and Quot.sound; the decided cases use decide +kernel. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
 
 ## Review
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/VarietyGraph.lean`
+### Lean: `fm/lean/Math/Combinatorics/VarietyGraph.lean`
 
-- file: [lean4/VarietyGraph.lean](../../../../../../lean4/VarietyGraph.lean)
+- file: [fm/lean/Math/Combinatorics/VarietyGraph.lean](../../../../../../lean4/VarietyGraph.lean)
 - sha256 (`bytes`): `a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/least_action_lean_replay.json (VarietyGraph), record TFQ-2654
 - replay: `verified`

@@ -1,7 +1,7 @@
 //! Finite measurement scenarios: a list of rays and a list of 3-frames among them.
 //!
 //! AuthorityEffect: None. Mirrors `FiniteFrameScenario` in
-//! `lean4/BornGaussianFiniteModel.lean`.
+//! `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`.
 
 use crate::exact::{q0, q1, Q};
 use crate::gauss::{is_frame, GVec};

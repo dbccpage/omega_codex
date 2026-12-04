@@ -256,7 +256,7 @@
   },
   "origins": [
     {
-      "path": "lean4/ConstraintKernelProjector.lean",
+      "path": "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean",
       "sha256": "daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f"
     }
   ]

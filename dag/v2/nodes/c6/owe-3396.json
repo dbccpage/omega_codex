@@ -3,7 +3,7 @@
     {
       "content_sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16474. Recovered claim (medium value): flatten/unflatten is a bijection between replacement coordinates and Fin (n+m-1) (flatten_unflatten, unflatten_flatten). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean (sha256 195a6938d621), flatten_unflatten, unflatten_flatten. A check exists (woland/ExplicitInputAction.lean:flatten_unflatten) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7cb715f4fbc19b40a7c85fb74ed670870e3c751656e92569537818e173737e37",
+  "statement": "Discharged by DER-16474. Recovered claim (medium value): flatten/unflatten is a bijection between replacement coordinates and Fin (n+m-1) (flatten_unflatten, unflatten_flatten). Read in fm/lean/Math/CategoryTheory/ExplicitInputAction.lean (sha256 195a6938d621), flatten_unflatten, unflatten_flatten. A check exists (woland/ExplicitInputAction.lean:flatten_unflatten) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bf7a113287a8ae4a61a21e3bd6a5fb8e77741984e1b3a3f5aa209839a598bbc9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

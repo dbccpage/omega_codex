@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TrotterCharPoly",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_char_poly_verification.json",

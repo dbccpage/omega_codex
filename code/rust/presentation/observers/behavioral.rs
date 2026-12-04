@@ -1,4 +1,4 @@
-//! DER-39 — `lean4/WitnessedDifference/BehavioralQuotient.lean`.
+//! DER-39 — `fm/lean/BehavioralQuotient.lean`.
 //! Mirrors `run`, `BehavioralEq`, `BoundedBehavioralEq`, and the theorems
 //! `behavioral_eq_observation`, `behavioral_eq_action`,
 //! `greatest_invariant_relation`, `bounded_zero_iff_observation`,

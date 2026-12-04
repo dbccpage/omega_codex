@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CheapPhases/WeightsFromTable.lean",
+      "file": "fm/lean/Math/CheapPhases/WeightsFromTable.lean",
       "kind": "lean_decl",
       "module": "CheapPhases.WeightsFromTable",
       "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/weights_from_table/evidence/lean.json",
@@ -72,8 +72,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/CheapPhases/WeightsFromTable.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). The states reached from the zero state by V, P and the controlled sign number 6 (one register) and 60 (two registers), closed under the generators with exact halving and pairwise not proportional; for two registers the 60 are written out and certified (each is reached from the zero state by a recorded gate word, and the list is closed), so the list is the orbit. Every such state has squared amplitudes 0 or N/s with support size s in {1, 2} or {1, 2, 4}; each two-register state is fixed up to sign by exactly 4 Pauli strings, and its support size equals the number of distinct x parts among them. This is the weight form of the Gottesman-Knill theorem for one and two registers; the all-register amplitude form is DER-9802 (clifford_amplitude). A Rust check extends the weight statement to three and four registers (1080 and 36720 states, affine supports). Known results; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
-  "statement_sha256": "8deb89d8f89b768efa485b695f0bbd9836c5da5ec98fc411aabe9784fc42b2a2",
+  "statement": "In fm/lean/Math/CheapPhases/WeightsFromTable.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). The states reached from the zero state by V, P and the controlled sign number 6 (one register) and 60 (two registers), closed under the generators with exact halving and pairwise not proportional; for two registers the 60 are written out and certified (each is reached from the zero state by a recorded gate word, and the list is closed), so the list is the orbit. Every such state has squared amplitudes 0 or N/s with support size s in {1, 2} or {1, 2, 4}; each two-register state is fixed up to sign by exactly 4 Pauli strings, and its support size equals the number of distinct x parts among them. This is the weight form of the Gottesman-Knill theorem for one and two registers; the all-register amplitude form is DER-9802 (clifford_amplitude). A Rust check extends the weight statement to three and four registers (1080 and 36720 states, affine supports). Known results; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+  "statement_sha256": "36e6663359bcea0e20d2462ee0148e12996af96e423bfb5e9cbcd0e62e2aea04",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

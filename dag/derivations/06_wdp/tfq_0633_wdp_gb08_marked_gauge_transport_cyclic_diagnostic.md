@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `16a316dc-ae14-53c2-8b3f-89a001f9dc8d`  
 > **Parent Derivation(s)**: TFQ-0632  
-> **Lean 4 Correspondence**: `WitnessedDifference.MarkedGaugeTransport` (`lean4/WitnessedDifference/MarkedGaugeTransport.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.MarkedGaugeTransport` (`fm/lean/WitnessedDifference/MarkedGaugeTransport.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/marked_gauge.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.MarkedGaugeTransport`
-- **Source File**: `lean4/WitnessedDifference/MarkedGaugeTransport.lean`
+- **Source File**: `fm/lean/WitnessedDifference/MarkedGaugeTransport.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.MarkedGaugeTransport.cyclic_diagnostic`

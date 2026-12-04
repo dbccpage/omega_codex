@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+  "artifact": "fm/lean/ComplexTensorBalancing.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "path": "fm/lean/ComplexTensorBalancing.lean",
       "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ComplexTensorBalancing.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+        "path": "fm/lean/ComplexTensorBalancing.lean",
         "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ComplexTensorBalancing.lean (128 lines, 4195 bytes): 14 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ComplexTensorBalancing.lean (128 lines, 4195 bytes): 14 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -118,10 +118,72 @@
         ]
       },
       "sha256": "4ff835cb99ec1aed2f2a8c41aac94f5857bb44bc3245e237786e35c071b3b27d"
+    },
+    {
+      "bytes": 1639,
+      "original_paths": [
+        "fm/lean/ComplexTensorBalancing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ComplexTensorBalancing.lean\",\n    \"sha256\": \"f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ComplexTensorBalancing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ComplexTensorBalancing.lean\",\n      \"sha256\": \"f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ComplexTensorBalancing.lean (128 lines, 4195 bytes): 14 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Pair\",\n    \"Quad\",\n    \"balance\",\n    \"sectionMap\",\n    \"twiceProject\",\n    \"doublePair\",\n    \"doubleQuad\",\n    \"j\",\n    \"jLeft\",\n    \"jRight\",\n    \"negative\",\n    \"subtract\",\n    \"mul\",\n    \"leftAction\",\n    \"rightAction\",\n    \"balance_section\",\n    \"twice_project_square\",\n    \"balance_kernel_iff\",\n    \"j_left_square\",\n    \"j_right_square\",\n    \"local_structures_commute\",\n    \"balance_intertwines_left\",\n    \"balance_intertwines_right\",\n    \"twice_project_formula\",\n    \"balance_annihilates_relation\",\n    \"kernel_is_relation_image\",\n    \"balance_left_action\",\n    \"balance_right_action\",\n    \"balance_associativity\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ComplexTensorBalancing.lean",
+          "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ComplexTensorBalancing.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ComplexTensorBalancing.lean",
+            "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ComplexTensorBalancing.lean (128 lines, 4195 bytes): 14 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Pair",
+          "Quad",
+          "balance",
+          "sectionMap",
+          "twiceProject",
+          "doublePair",
+          "doubleQuad",
+          "j",
+          "jLeft",
+          "jRight",
+          "negative",
+          "subtract",
+          "mul",
+          "leftAction",
+          "rightAction",
+          "balance_section",
+          "twice_project_square",
+          "balance_kernel_iff",
+          "j_left_square",
+          "j_right_square",
+          "local_structures_commute",
+          "balance_intertwines_left",
+          "balance_intertwines_right",
+          "twice_project_formula",
+          "balance_annihilates_relation",
+          "kernel_is_relation_image",
+          "balance_left_action",
+          "balance_right_action",
+          "balance_associativity"
+        ]
+      },
+      "sha256": "c6ce5a8937b0bb8d8d9d119063a07bc8dce2e105e0fa2d916c311ca00f7a37b5"
     }
   ],
-  "current_contract": "4ff835cb99ec1aed2f2a8c41aac94f5857bb44bc3245e237786e35c071b3b27d",
-  "current_scoring": "d35cb017956b6fd79c6dba1a8a511ec26df1384d72791c84e2c677f71e79cda5",
+  "current_contract": "c6ce5a8937b0bb8d8d9d119063a07bc8dce2e105e0fa2d916c311ca00f7a37b5",
+  "current_scoring": "0f866c7190a82e5cfe47a1cb8194331a346ebe052c4fc055527f98a281b999a4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -175,6 +237,56 @@
         "score_token": null
       },
       "sha256": "d35cb017956b6fd79c6dba1a8a511ec26df1384d72791c84e2c677f71e79cda5"
+    },
+    {
+      "bytes": 1009,
+      "original_paths": [
+        "fm/lean/ComplexTensorBalancing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ComplexTensorBalancing.lean\",\n    \"sha256\": \"f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ComplexTensorBalancing.lean\",\n      \"sha256\": \"f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 128,\n    \"size_bytes\": 4195,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ComplexTensorBalancing.lean",
+          "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ComplexTensorBalancing.lean",
+            "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 128,
+          "size_bytes": 4195,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0f866c7190a82e5cfe47a1cb8194331a346ebe052c4fc055527f98a281b999a4"
     }
   ]
 }

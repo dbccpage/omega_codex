@@ -32,10 +32,10 @@ universal_code applies exists_code to the partial recursive function m -> eval (
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompUniv.lean::univFun_partrec`
-- `lean4/GenesisCompUniv.lean::universal_code`
-- `lean4/GenesisCompUniv.lean::univCode_exists`
-- `lean4/GenesisCompUniv.lean::univCode_eval`
+- `fm/lean/Studies/GenesisCompUniv.lean::univFun_partrec`
+- `fm/lean/Studies/GenesisCompUniv.lean::universal_code`
+- `fm/lean/Studies/GenesisCompUniv.lean::univCode_exists`
+- `fm/lean/Studies/GenesisCompUniv.lean::univCode_eval`
 
 ### Rust Certifiers
 - *none*
@@ -58,4 +58,4 @@ universal_code applies exists_code to the partial recursive function m -> eval (
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:114-127`
-  - `lean4/GenesisCompUniv.lean:62-76`
+  - `fm/lean/Studies/GenesisCompUniv.lean:62-76`

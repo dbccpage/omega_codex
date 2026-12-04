@@ -14,7 +14,7 @@
 use checks_g09::lean_mutation::{declaration_at, gate_on, Harness};
 use checks_g09::textscan::located_errors;
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/SignatureCensus.lean", "SignatureCensusMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/WitnessedDifference/SignatureCensus.lean", "SignatureCensusMutant.lean");
 
 // label -> (expected declaration of the first error, [(old, new), ...])
 const RW: &str = "retention_witness_check";

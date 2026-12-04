@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_path_dependent_cost_verification.json": "d54e50ab4c1a2df6a13ead8e2dc810ec35ae6f47a7a0cb8de3b1057f0923bb03",
-    "lean4/WitnessedDifference/PathDependentCost.lean": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91",
+    "fm/lean/Math/WitnessedDifference/PathDependentCost.lean": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91",
     "tests/test_path_dependent_cost_mutations.py": "e0417287d67aba1e11b4cafc14641e4665503456378ac97e0978b9ad178dbc9e"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

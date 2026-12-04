@@ -166,7 +166,7 @@ def check(data):
         ]
         if row["inertia"] != inertia or inertia != [4 * row["M"], 1, 4 * row["M"] - 1]:
             raise ValueError("incorrect finite inertia")
-    lean = regular(ROOT / "lean4/WitnessedDifference/CARResponseWitness.lean").decode("utf-8")
+    lean = regular(ROOT / "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean").decode("utf-8")
     den = int(re.search(r"def denominator : Int := (\d+)", lean)[1])
     scaled = json.loads(
         re.search(r"def scaledMatrix : List \(List Int\) := (\[.*?\n\])", lean, re.S)[1]

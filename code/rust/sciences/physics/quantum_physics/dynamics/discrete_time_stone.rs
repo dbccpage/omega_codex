@@ -32,7 +32,7 @@
 //! * the order of a rotation on a finite window: `rotation(0, 1)` has order 4 while `R345`
 //!   never returns, consistent with the kernel-checked
 //!   `fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction`
-//!   (`lean4/DerivationDagQMClosure.lean`) and the scalar
+//!   (`fm/lean/DerivationDagQMClosure.lean`) and the scalar
 //!   `U1PowerMapInjectivity.u345_infinite_order` cited by the specification.
 //!
 //! Continuous time and generator selection are not derived: a ℚ-parameter group with
@@ -59,7 +59,7 @@ pub const PROVENANCE: &str = "Replays the Lean specification \
      R345_det, R345_pow_orthogonal, four_fifths_not_rat_square, no_rational_half_step, \
      no_qparam_group_through_R345), the kernel-checked \
      fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction of \
-     lean4/DerivationDagQMClosure.lean, and the Python twin \
+     fm/lean/DerivationDagQMClosure.lean, and the Python twin \
      code/python/src/qm/discrete_time_stone.py.";
 
 /// A rational matrix as rows; every public entry point re-admits it through [`matrix2`].

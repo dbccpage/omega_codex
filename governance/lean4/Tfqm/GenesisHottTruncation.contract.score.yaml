@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisHottTruncation.lean",
+  "artifact": "fm/lean/Tfqm/GenesisHottTruncation.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisHottTruncation.lean",
+      "path": "fm/lean/Tfqm/GenesisHottTruncation.lean",
       "sha256": "70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157",
       "language": "Lean 4"
     },
@@ -66,7 +66,7 @@
       "bz2_nerve_satisfies_truncation_predicate"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisHottTruncation.lean at sha256 70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottTruncation.lean at sha256 70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -75,7 +75,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisHottTruncation.lean",
+        "path": "fm/lean/Tfqm/GenesisHottTruncation.lean",
         "sha256": "70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157"
       }
     ]
@@ -290,10 +290,96 @@
       "original_paths": [
         "lean4/Tfqm/GenesisHottTruncation.lean"
       ]
+    },
+    {
+      "bytes": 2410,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisHottTruncation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisHottTruncation.lean\",\n    \"sha256\": \"70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisHottTruncation\",\n  \"symbols\": [\n    \"cutEdge\",\n    \"pathEdge\",\n    \"cutComponent\",\n    \"walkCut\",\n    \"walkPath\",\n    \"cut_edge_symmetric\",\n    \"cut_edge_irreflexive\",\n    \"path_edge_symmetric\",\n    \"path_edge_irreflexive\",\n    \"cutEdgeExhibited\",\n    \"pathEdgeExhibited\",\n    \"cut_edge_endpoints_apart\",\n    \"walkCut_iff_component\",\n    \"walkCut_refl\",\n    \"walkCut_symm\",\n    \"walkCut_trans\",\n    \"cutEdge_implies_walk\",\n    \"cutPi0\",\n    \"cut_edge_pi0_card\",\n    \"walkPath_all\",\n    \"pathPi0\",\n    \"path_edge_pi0_card\",\n    \"exhibited_cut_does_not_determine_pi0\",\n    \"RedLabel\",\n    \"redSrc\",\n    \"redTgt\",\n    \"labelOf\",\n    \"labelOf_src_tgt\",\n    \"labelOf_some_iff_component\",\n    \"labelOf_0_2\",\n    \"red_label_agrees\",\n    \"CutVertex\",\n    \"cutVertexEquiv\",\n    \"cut_vertex_card\",\n    \"CutArrow\",\n    \"cut_inv_cancels\",\n    \"cut_arrow_nonempty_iff\",\n    \"cut_arrow_iff_label\",\n    \"sameComponentPairs\",\n    \"mem_sameComponentPairs\",\n    \"cut_groupoid_morphism_count\",\n    \"cut_endomorphism_trivial\",\n    \"recon_recovers_cut_components\",\n    \"component_report_fiber_constant\",\n    \"bz2_morphism_card\",\n    \"bz2_object_subsingleton\",\n    \"bz2_generator_square\",\n    \"bz2_is_not_cut_edge_groupoid\",\n    \"IsSSetTruncatedAt\",\n    \"sset_truncation_predicate_is_not_a_presentation\",\n    \"bz2_nerve_zero_simplices_equiv_objects\",\n    \"bz2_nerve_satisfies_truncation_predicate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottTruncation.lean at sha256 70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisHottTruncation.lean\",\n      \"sha256\": \"70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisHottTruncation.lean",
+          "sha256": "70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisHottTruncation",
+        "symbols": [
+          "cutEdge",
+          "pathEdge",
+          "cutComponent",
+          "walkCut",
+          "walkPath",
+          "cut_edge_symmetric",
+          "cut_edge_irreflexive",
+          "path_edge_symmetric",
+          "path_edge_irreflexive",
+          "cutEdgeExhibited",
+          "pathEdgeExhibited",
+          "cut_edge_endpoints_apart",
+          "walkCut_iff_component",
+          "walkCut_refl",
+          "walkCut_symm",
+          "walkCut_trans",
+          "cutEdge_implies_walk",
+          "cutPi0",
+          "cut_edge_pi0_card",
+          "walkPath_all",
+          "pathPi0",
+          "path_edge_pi0_card",
+          "exhibited_cut_does_not_determine_pi0",
+          "RedLabel",
+          "redSrc",
+          "redTgt",
+          "labelOf",
+          "labelOf_src_tgt",
+          "labelOf_some_iff_component",
+          "labelOf_0_2",
+          "red_label_agrees",
+          "CutVertex",
+          "cutVertexEquiv",
+          "cut_vertex_card",
+          "CutArrow",
+          "cut_inv_cancels",
+          "cut_arrow_nonempty_iff",
+          "cut_arrow_iff_label",
+          "sameComponentPairs",
+          "mem_sameComponentPairs",
+          "cut_groupoid_morphism_count",
+          "cut_endomorphism_trivial",
+          "recon_recovers_cut_components",
+          "component_report_fiber_constant",
+          "bz2_morphism_card",
+          "bz2_object_subsingleton",
+          "bz2_generator_square",
+          "bz2_is_not_cut_edge_groupoid",
+          "IsSSetTruncatedAt",
+          "sset_truncation_predicate_is_not_a_presentation",
+          "bz2_nerve_zero_simplices_equiv_objects",
+          "bz2_nerve_satisfies_truncation_predicate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottTruncation.lean at sha256 70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisHottTruncation.lean",
+            "sha256": "70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157"
+          }
+        ]
+      },
+      "sha256": "942d628f634dc12c578809d5f2f50e18e5e6b287bf045b6c03df5b8e920b37f7"
     }
   ],
-  "current_contract": "8ce3fe090dc3122946def78c5173f6b052e472c69e6d5dd1efd77ca8f759ca54",
-  "current_scoring": "06959b2ad0ef4fbc82c7f44206645bd9de67d0520b7a1330e161cba31dba1640",
+  "current_contract": "942d628f634dc12c578809d5f2f50e18e5e6b287bf045b6c03df5b8e920b37f7",
+  "current_scoring": "84c1f2090f5e098b90fae31000a63a385430553c4d4bc981c8aa23524b7e1bcf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -450,6 +536,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisHottTruncation.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisHottTruncation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisHottTruncation.lean\",\n    \"sha256\": \"70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 458,\n    \"size_bytes\": 18683,\n    \"theorem_count\": 34,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 52\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisHottTruncation.lean\",\n      \"sha256\": \"70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisHottTruncation.lean",
+          "sha256": "70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 458,
+          "size_bytes": 18683,
+          "theorem_count": 34,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 52
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisHottTruncation.lean",
+            "sha256": "70bd1b03efa3a0bdda3b3eb5f838293b8067b1b3d84a5504cf5a21e261ff1157"
+          }
+        ]
+      },
+      "sha256": "84c1f2090f5e098b90fae31000a63a385430553c4d4bc981c8aa23524b7e1bcf"
     }
   ]
 }

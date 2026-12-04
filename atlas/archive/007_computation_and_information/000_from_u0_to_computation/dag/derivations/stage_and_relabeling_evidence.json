@@ -64,7 +64,7 @@
             "source": "lean4/Computation/BooleFromDifference.lean",
             "source_sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7",
             "import_closure": {
-              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+              "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
             },
             "declarations_checked": 24,
             "axioms": [
@@ -104,11 +104,11 @@
             "source": "lean4/Computation/BinaryCoding.lean",
             "source_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
             "import_closure": {
-              "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-              "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
-              "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-              "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+              "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+              "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+              "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+              "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+              "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
             },
             "declarations_checked": 19,
             "axioms": [
@@ -268,8 +268,8 @@
             "source": "lean4/Computation/AuthorizationBoundary.lean",
             "source_sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
             "import_closure": {
-              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-              "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+              "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+              "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
             },
             "declarations_checked": 52,
             "axioms": [
@@ -392,7 +392,7 @@
             "source": "lean4/Computation/TagColouring.lean",
             "source_sha256": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
             "import_closure": {
-              "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+              "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
             },
             "declarations_checked": 78,
             "axioms": [
@@ -1175,7 +1175,7 @@
         ]
       },
       "WitnessedDifference.PresentationIdentity": {
-        "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+        "path": "fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
         "sha256": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
         "git_blob": "2a019387ea490980bc19ef175de07d7f27f02580",
         "imports": [
@@ -1186,7 +1186,7 @@
         ]
       },
       "WitnessedDifference.ReachCheckerAsReach": {
-        "path": "lean4/WitnessedDifference/ReachCheckerAsReach.lean",
+        "path": "fm/lean/WitnessedDifference/ReachCheckerAsReach.lean",
         "sha256": "e01b18ba15934eeb722599dabbdec354d8d9794f9167d37b8ebef1768f4b5c38",
         "git_blob": "74f88a81b2d3066215661a590a0f7652197bc0fa",
         "imports": [
@@ -1201,7 +1201,7 @@
         ]
       },
       "WitnessedDifference.WitnessedUnivalencePrice": {
-        "path": "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+        "path": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
         "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac",
         "git_blob": "ad4333e18a16629524eb70da9d04939d9a2883f5",
         "imports": [
@@ -1218,13 +1218,13 @@
         "imports": []
       },
       "WitnessedDifference.FamilyClosureNaturality": {
-        "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+        "path": "fm/lean/FamilyClosureNaturality.lean",
         "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
         "git_blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
         "imports": []
       },
       "WitnessedDifference.WitnessedIdentityGroupoid": {
-        "path": "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean",
+        "path": "fm/lean/Math/WitnessedDifference/WitnessedIdentityGroupoid.lean",
         "sha256": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af",
         "git_blob": "cda6afd9f34e9ff6f030e4c852d02a0737de2799",
         "imports": [

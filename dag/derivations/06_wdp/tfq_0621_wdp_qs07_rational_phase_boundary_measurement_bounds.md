@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `f433dd3f-e4b3-5cf8-beee-35793d4814ef`  
 > **Parent Derivation(s)**: TFQ-0620  
-> **Lean 4 Correspondence**: `WitnessedDifference.RationalPhaseBoundary` (`lean4/WitnessedDifference/RationalPhaseBoundary.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.RationalPhaseBoundary` (`fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/phase_boundary.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RationalPhaseBoundary`
-- **Source File**: `lean4/WitnessedDifference/RationalPhaseBoundary.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.RationalPhaseBoundary.path_coboundary_telescopes`

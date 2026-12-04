@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ObserverPresheafAxis3Relabeling.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ObserverPresheafAxis3Relabeling.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean",
       "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e",
       "language": "Lean 4"
     },
@@ -18,7 +18,7 @@
       "lengthVerdictRelabel"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ObserverPresheafAxis3Relabeling.lean at sha256 99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean at sha256 99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -27,7 +27,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ObserverPresheafAxis3Relabeling.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean",
         "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e"
       }
     ]
@@ -194,10 +194,48 @@
       "original_paths": [
         "lean4/Tfqm/ObserverPresheafAxis3Relabeling.lean"
       ]
+    },
+    {
+      "bytes": 1237,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean\",\n    \"sha256\": \"99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ObserverPresheafAxis3Relabeling\",\n  \"symbols\": [\n    \"swap01\",\n    \"exportVerdictRelabel\",\n    \"lengthMapInvariant\",\n    \"lengthVerdictRelabel\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean at sha256 99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean\",\n      \"sha256\": \"99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean",
+          "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ObserverPresheafAxis3Relabeling",
+        "symbols": [
+          "swap01",
+          "exportVerdictRelabel",
+          "lengthMapInvariant",
+          "lengthVerdictRelabel"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean at sha256 99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean",
+            "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e"
+          }
+        ]
+      },
+      "sha256": "c1f415df5d7504a6bf14f14286af36c164d9bb85a04c5a6b48cc4b3d2e6b1630"
     }
   ],
-  "current_contract": "72139716191a4066799faf4a343465894765a254b047ee2139b904ba947f61a6",
-  "current_scoring": "ee3462527f7626f1663e7499b7b3bcc3f55e5437a7f2a4bb524b084a64424ab1",
+  "current_contract": "c1f415df5d7504a6bf14f14286af36c164d9bb85a04c5a6b48cc4b3d2e6b1630",
+  "current_scoring": "4222a75c5b13cea198090adc7f5cd548730e5d46d1d704a8caa5f8a1ff120293",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -423,6 +461,57 @@
       "original_paths": [
         "lean4/Tfqm/ObserverPresheafAxis3Relabeling.lean"
       ]
+    },
+    {
+      "bytes": 1203,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean\",\n    \"sha256\": \"99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 38,\n    \"size_bytes\": 1098,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 4\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean\",\n      \"sha256\": \"99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean",
+          "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 38,
+          "size_bytes": 1098,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 4
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/ObserverPresheafAxis3Relabeling.lean",
+            "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e"
+          }
+        ]
+      },
+      "sha256": "4222a75c5b13cea198090adc7f5cd548730e5d46d1d704a8caa5f8a1ff120293"
     }
   ]
 }

@@ -15627,7 +15627,7 @@
       "sha256": "3098ce5d29fd2dafe95aba064aae2ce0829ec8e19f910a8f19cbe81a879d14b3"
     },
     {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba"
     },
     {

@@ -52,7 +52,7 @@ Constructive Lean 4.33.0 formalization in WitnessedDifference.ReadoutPlurality (
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ReadoutPlurality`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ReadoutPlurality` (`lean4/WitnessedDifference/ReadoutPlurality.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ReadoutPlurality` (`fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ReadoutPlurality` (`10` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch08_multiplicity_weight.py` within the declared finite discrete model.
@@ -66,7 +66,7 @@ Establish and check the invariant declarations in `WitnessedDifference.ReadoutPl
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ReadoutPlurality`
-- **Source File**: `lean4/WitnessedDifference/ReadoutPlurality.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_readout_plurality_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

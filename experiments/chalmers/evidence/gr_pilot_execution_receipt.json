@@ -32,7 +32,7 @@
     "experiments/general_relativity/lean4/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "experiments/general_relativity/lean4/GR002/ExactRat.lean": "f74c6fc607463ea98132b7e15544908eb79edd2fc8ed695ec64ed30c2113704f",
     "experiments/general_relativity/lean4/GR002/ConformalScaleDescent.lean": "01aab542fa50fda0235a14a267f030308d8e302f8331b7abc132ada547affd0d",
-    "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe"
+    "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe"
   },
   "working_directory": "repository root",
   "python": {
@@ -125,7 +125,7 @@
     "commands": [
       "lean -o \"$lean_artifacts/GR002/ExactRat.olean\" experiments/general_relativity/lean4/GR002/ExactRat.lean",
       "lean -o \"$lean_artifacts/GR002/ConformalScaleDescent.olean\" experiments/general_relativity/lean4/GR002/ConformalScaleDescent.lean",
-      "lean -o \"$lean_artifacts/WitnessedDifference/JointLorentzianCausalSpinor.olean\" lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "lean -o \"$lean_artifacts/WitnessedDifference/JointLorentzianCausalSpinor.olean\" fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "lean experiments/chalmers/lean4/review/ConformalCrossover.lean",
       "lean experiments/chalmers/lean4/review/S4bCoupledCapstone.lean"
     ],

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/SemiringCoarseGraining.lean",
+      "file": "fm/lean/Math/WitnessedDifference/SemiringCoarseGraining.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SemiringCoarseGraining",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_semiring_coarse_graining_verification.json",

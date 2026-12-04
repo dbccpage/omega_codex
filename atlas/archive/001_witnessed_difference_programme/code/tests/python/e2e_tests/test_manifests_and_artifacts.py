@@ -430,7 +430,7 @@ def test_release_manifest_binds_the_complete_intentional_package() -> None:
         "lean4/lakefile.lean",
         "lean4/lean-toolchain",
         "lean4/VERIFICATION.md",
-        "lean4/WitnessedDifference/AxiomReport.lean",
+        "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean",
     }
     assert required <= listed
     assert not any(".egg-info/" in path for path in listed)

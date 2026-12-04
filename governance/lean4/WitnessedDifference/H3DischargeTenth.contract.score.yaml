@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/H3DischargeTenth.lean",
+  "artifact": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/H3DischargeTenth.lean",
+      "path": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
       "sha256": "5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3DischargeTenth.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/H3DischargeTenth.lean",
+        "path": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
         "sha256": "5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/H3DischargeTenth.lean (232 lines, 7520 bytes): 12 theorems/lemmas, 15 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/H3DischargeTenth.lean (232 lines, 7520 bytes): 12 theorems/lemmas, 15 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -132,10 +132,79 @@
         ]
       },
       "sha256": "e78493aafe525820c02f5582998df7c366e7c2cdf54945aeeadf53fccbb32fcd"
+    },
+    {
+      "bytes": 1701,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/H3DischargeTenth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/H3DischargeTenth.lean\",\n    \"sha256\": \"5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/H3DischargeTenth.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/H3DischargeTenth.lean\",\n      \"sha256\": \"5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/H3DischargeTenth.lean (232 lines, 7520 bytes): 12 theorems/lemmas, 15 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Shape\",\n    \"Tag\",\n    \"T\",\n    \"Step\",\n    \"Reach\",\n    \"start\",\n    \"oneNothing\",\n    \"oneClear\",\n    \"oneTermSize\",\n    \"Reach.zero_eq\",\n    \"tagged_one_nothing\",\n    \"tagged_clearable_route\",\n    \"tagged_extra\",\n    \"c_l2_tags_the_result\",\n    \"clearable_not_sooner\",\n    \"clearable_minimum\",\n    \"clearable_costs_three_against_size\",\n    \"bare\",\n    \"IdTag\",\n    \"idTag\",\n    \"one_step_bare\",\n    \"cross_not_bare\",\n    \"Rel\",\n    \"RAtom\",\n    \"swapRel\",\n    \"swapRel_invol\",\n    \"swapR\",\n    \"Tiny\",\n    \"Tiny.size\",\n    \"Tiny.swap\",\n    \"loopState\",\n    \"addTermTiny\",\n    \"dropLoop\",\n    \"Out\",\n    \"outcome\",\n    \"relation_swap_one_state\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
+          "sha256": "5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3DischargeTenth.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
+            "sha256": "5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/H3DischargeTenth.lean (232 lines, 7520 bytes): 12 theorems/lemmas, 15 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Shape",
+          "Tag",
+          "T",
+          "Step",
+          "Reach",
+          "start",
+          "oneNothing",
+          "oneClear",
+          "oneTermSize",
+          "Reach.zero_eq",
+          "tagged_one_nothing",
+          "tagged_clearable_route",
+          "tagged_extra",
+          "c_l2_tags_the_result",
+          "clearable_not_sooner",
+          "clearable_minimum",
+          "clearable_costs_three_against_size",
+          "bare",
+          "IdTag",
+          "idTag",
+          "one_step_bare",
+          "cross_not_bare",
+          "Rel",
+          "RAtom",
+          "swapRel",
+          "swapRel_invol",
+          "swapR",
+          "Tiny",
+          "Tiny.size",
+          "Tiny.swap",
+          "loopState",
+          "addTermTiny",
+          "dropLoop",
+          "Out",
+          "outcome",
+          "relation_swap_one_state"
+        ]
+      },
+      "sha256": "863b8897224a87d1d15defc93001567fc023e7d2eb1c4219d270c46f87f3858f"
     }
   ],
-  "current_contract": "e78493aafe525820c02f5582998df7c366e7c2cdf54945aeeadf53fccbb32fcd",
-  "current_scoring": "b77942f07defb2b6f34b04b4ca4ed1908506d149e5d2686a92efea7f6aba5ea8",
+  "current_contract": "863b8897224a87d1d15defc93001567fc023e7d2eb1c4219d270c46f87f3858f",
+  "current_scoring": "6b9a5eb33a0110bdca4b5759a35efed12dd9cf7db949f050b269e214b48a1718",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -189,6 +258,56 @@
         "score_token": null
       },
       "sha256": "b77942f07defb2b6f34b04b4ca4ed1908506d149e5d2686a92efea7f6aba5ea8"
+    },
+    {
+      "bytes": 1037,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/H3DischargeTenth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/H3DischargeTenth.lean\",\n    \"sha256\": \"5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/H3DischargeTenth.lean\",\n      \"sha256\": \"5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 15,\n    \"line_count\": 232,\n    \"size_bytes\": 7520,\n    \"sorry_count\": 0,\n    \"struct_count\": 9,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
+          "sha256": "5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
+            "sha256": "5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 15,
+          "line_count": 232,
+          "size_bytes": 7520,
+          "sorry_count": 0,
+          "struct_count": 9,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "6b9a5eb33a0110bdca4b5759a35efed12dd9cf7db949f050b269e214b48a1718"
     }
   ]
 }

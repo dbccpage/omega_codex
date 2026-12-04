@@ -200,7 +200,7 @@
         "status": "modified"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+        "path": "fm/lean/WitnessedDifference/LggrISignedBalance.lean",
         "sha": "9ca186316ffa2637f051bca100bacc7107e40121",
         "status": "added"
       },
@@ -222,7 +222,7 @@
     ],
     "preserved_source_and_bridge_hashes": [
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
         "expected": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
         "mode": "raw",
         "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
@@ -299,14 +299,14 @@
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "expected": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "mode": "LF",
         "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "expected": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
         "mode": "LF",
         "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
@@ -327,7 +327,7 @@
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
         "expected": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
         "mode": "LF",
         "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
@@ -341,14 +341,14 @@
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIDecomposition.lean",
         "expected": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
         "mode": "LF",
         "sha256": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "expected": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "mode": "LF",
         "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",

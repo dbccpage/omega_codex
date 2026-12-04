@@ -1,6 +1,6 @@
 //! DER-16117 (`BINARY-WINDOW-COST`).
 //!
-//! Finite census of `lean4/WitnessedDifference/BinaryWindowCost.lean`:
+//! Finite census of `fm/lean/Math/WitnessedDifference/BinaryWindowCost.lean`:
 //! `minimum_two_fields` (`ThreeReadings n ↔ 2 ≤ n`) and
 //! `invariant_alternating_face_zero`.
 //!

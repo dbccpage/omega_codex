@@ -6,7 +6,7 @@
 //! Standalone, no dependencies. From the repository root:
 //!
 //!     rustc --edition 2021 -O atlas/finite_carriers_to_born/review_controls.rs -o review_controls
-//!     ./review_controls lean4/BornGaussianFiniteModel.lean
+//!     ./review_controls fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean
 //!
 //! Exit code 0 means every control holds.
 
@@ -182,7 +182,7 @@ fn colourable(n_rays: usize, frames: &[[usize; 3]]) -> Option<Vec<u8>> {
 fn main() {
     let path = env::args()
         .nth(1)
-        .unwrap_or_else(|| "lean4/BornGaussianFiniteModel.lean".to_string());
+        .unwrap_or_else(|| "fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean".to_string());
     let src = fs::read_to_string(&path).expect("read the Lean source");
 
     // 1. Kochen-Specker scenario: 49 box rays, completion rays, 108 frames.

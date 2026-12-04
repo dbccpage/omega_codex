@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+      "path": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
       "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RelativeHolonomyBridge.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+        "path": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
         "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/RelativeHolonomyBridge.lean (710 lines, 35950 bytes): 43 theorems/lemmas, 14 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean (710 lines, 35950 bytes): 43 theorems/lemmas, 14 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -176,10 +176,101 @@
         ]
       },
       "sha256": "5f723034f0c22839150ad52111bab40e94b951dddfd8f4a02c146007226467c3"
+    },
+    {
+      "bytes": 2590,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean\",\n    \"sha256\": \"fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/RelativeHolonomyBridge.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean\",\n      \"sha256\": \"fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean (710 lines, 35950 bytes): 43 theorems/lemmas, 14 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"fixed_lift_minima_differ\",\n    \"mul_trichotomy\",\n    \"largestGap\",\n    \"gapCostN\",\n    \"gapCostN_lower\",\n    \"gapCostN_attained\",\n    \"cost_shift\",\n    \"min_cost_is_gapCostN\",\n    \"gapCostN_nonneg\",\n    \"RelativeHolonomy6\",\n    \"relHol6\",\n    \"relHol6_cast\",\n    \"relHol6_is_cycle_holonomy_mod_six\",\n    \"relHol6_image\",\n    \"relHol6_eq_iff\",\n    \"hCost\",\n    \"hIntensity\",\n    \"hCost_nonneg\",\n    \"min_cost_is_hCost_of_relHol6\",\n    \"min_cost_factors_through_relHol6\",\n    \"sixthRoot_mod\",\n    \"intensity3_residues\",\n    \"eNorm_mul\",\n    \"eMul_assoc\",\n    \"eMul_eAdd\",\n    \"sixthRoot_succ\",\n    \"sixthRoot_add\",\n    \"sixthRoot_norm\",\n    \"eNorm_unit_mul\",\n    \"intensity3_shift\",\n    \"relHol6_residues\",\n    \"intensity_is_hIntensity_of_relHol6\",\n    \"intensity_on_residues\",\n    \"intensity_factors_through_relHol6\",\n    \"intensity_does_not_factor_through_min_cost\",\n    \"hIntensity_does_not_factor_through_hCost\",\n    \"cost_intensity_table_on_classes\",\n    \"cost_intensity_table_order6\",\n    \"costOfIntensity6\",\n    \"min_cost_factors_through_intensity_order6\",\n    \"Cyc24\",\n    \"cyc24Add\",\n    \"cyc24MulX\",\n    \"cyc24Const\",\n    \"root24Pow\",\n    \"root24\",\n    \"root24_order\",\n    \"intensity24\",\n    \"intensity24_order6\",\n    \"intensity24_pair\",\n    \"minCost24\",\n    \"minCost24_is_min\",\n    \"minCost24_pair\",\n    \"min_cost_does_not_factor_through_intensity_order24\",\n    \"three_readouts_decode_relative_phase_exact\",\n    \"relative_data_norm\",\n    \"readout_coherence\",\n    \"readout_tuple_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
+          "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RelativeHolonomyBridge.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
+            "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean (710 lines, 35950 bytes): 43 theorems/lemmas, 14 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "fixed_lift_minima_differ",
+          "mul_trichotomy",
+          "largestGap",
+          "gapCostN",
+          "gapCostN_lower",
+          "gapCostN_attained",
+          "cost_shift",
+          "min_cost_is_gapCostN",
+          "gapCostN_nonneg",
+          "RelativeHolonomy6",
+          "relHol6",
+          "relHol6_cast",
+          "relHol6_is_cycle_holonomy_mod_six",
+          "relHol6_image",
+          "relHol6_eq_iff",
+          "hCost",
+          "hIntensity",
+          "hCost_nonneg",
+          "min_cost_is_hCost_of_relHol6",
+          "min_cost_factors_through_relHol6",
+          "sixthRoot_mod",
+          "intensity3_residues",
+          "eNorm_mul",
+          "eMul_assoc",
+          "eMul_eAdd",
+          "sixthRoot_succ",
+          "sixthRoot_add",
+          "sixthRoot_norm",
+          "eNorm_unit_mul",
+          "intensity3_shift",
+          "relHol6_residues",
+          "intensity_is_hIntensity_of_relHol6",
+          "intensity_on_residues",
+          "intensity_factors_through_relHol6",
+          "intensity_does_not_factor_through_min_cost",
+          "hIntensity_does_not_factor_through_hCost",
+          "cost_intensity_table_on_classes",
+          "cost_intensity_table_order6",
+          "costOfIntensity6",
+          "min_cost_factors_through_intensity_order6",
+          "Cyc24",
+          "cyc24Add",
+          "cyc24MulX",
+          "cyc24Const",
+          "root24Pow",
+          "root24",
+          "root24_order",
+          "intensity24",
+          "intensity24_order6",
+          "intensity24_pair",
+          "minCost24",
+          "minCost24_is_min",
+          "minCost24_pair",
+          "min_cost_does_not_factor_through_intensity_order24",
+          "three_readouts_decode_relative_phase_exact",
+          "relative_data_norm",
+          "readout_coherence",
+          "readout_tuple_refused"
+        ]
+      },
+      "sha256": "387f9ad98942137cadee814c02834a6cec5d40f9939b7dfcf5441870e7894baf"
     }
   ],
-  "current_contract": "5f723034f0c22839150ad52111bab40e94b951dddfd8f4a02c146007226467c3",
-  "current_scoring": "684fcd3695a5a2938aa30bb74beeb7c2b005c1453a09a94ff42c2b31bff2aba7",
+  "current_contract": "387f9ad98942137cadee814c02834a6cec5d40f9939b7dfcf5441870e7894baf",
+  "current_scoring": "76a6f7ab4cb24f084b91b03182a8128a05c0a6696322d11952000e399388310d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -233,6 +324,56 @@
         "score_token": null
       },
       "sha256": "684fcd3695a5a2938aa30bb74beeb7c2b005c1453a09a94ff42c2b31bff2aba7"
+    },
+    {
+      "bytes": 1060,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean\",\n    \"sha256\": \"fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean\",\n      \"sha256\": \"fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 14,\n    \"line_count\": 710,\n    \"size_bytes\": 35950,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 43\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
+          "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
+            "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 14,
+          "line_count": 710,
+          "size_bytes": 35950,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 43
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "76a6f7ab4cb24f084b91b03182a8128a05c0a6696322d11952000e399388310d"
     }
   ]
 }

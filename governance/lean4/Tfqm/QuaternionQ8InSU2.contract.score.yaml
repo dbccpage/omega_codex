@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/QuaternionQ8InSU2.lean",
+  "artifact": "fm/lean/Tfqm/QuaternionQ8InSU2.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/QuaternionQ8InSU2.lean",
+      "path": "fm/lean/Tfqm/QuaternionQ8InSU2.lean",
       "sha256": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7",
       "language": "Lean 4"
     },
@@ -40,7 +40,7 @@
       "tfq0017_su2_shadow_kept_on_gauge_side_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/QuaternionQ8InSU2.lean at sha256 c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/QuaternionQ8InSU2.lean at sha256 c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -49,7 +49,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/QuaternionQ8InSU2.lean",
+        "path": "fm/lean/Tfqm/QuaternionQ8InSU2.lean",
         "sha256": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7"
       }
     ]
@@ -264,10 +264,70 @@
       "original_paths": [
         "lean4/Tfqm/QuaternionQ8InSU2.lean"
       ]
+    },
+    {
+      "bytes": 1920,
+      "original_paths": [
+        "fm/lean/Tfqm/QuaternionQ8InSU2.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/QuaternionQ8InSU2.lean\",\n    \"sha256\": \"c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:QuaternionQ8InSU2\",\n  \"symbols\": [\n    \"QuatQ\",\n    \"quatOne\",\n    \"quatNeg\",\n    \"quatConj\",\n    \"quatMul\",\n    \"quatNormSq\",\n    \"quat_norm_multiplicative_four_square_identity\",\n    \"q8_proper_subgroup_of_su2_pythagorean_witness\",\n    \"quatAdjoint\",\n    \"su2_adjoint_cover_two_to_one_kernel\",\n    \"su2FiniteSubgroupOrder\",\n    \"binary_polyhedral_orders_and_2d_carrier\",\n    \"Diag3Q\",\n    \"diag3Trace\",\n    \"diag3Inner\",\n    \"gellMannLambda3\",\n    \"gellMannLambda8Scaled\",\n    \"su2_cartan_rank_one_vs_su3_gell_mann_cartan_rank_two_fence\",\n    \"gell_mann_diagonal_orthogonality_and_three_color_separation\",\n    \"su2_cartan_cannot_span_gell_mann_lambda8_fence\",\n    \"diag3Sq\",\n    \"su2_zero_d_symbol_vs_su3_lambda8_square_fence\",\n    \"q8_finite_order_four_vs_continuous_lie_generator_fence\",\n    \"Tfq0017ScopeLedger\",\n    \"tfq0017RepoLedger\",\n    \"tfq0017_su2_shadow_kept_on_gauge_side_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/QuaternionQ8InSU2.lean at sha256 c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/QuaternionQ8InSU2.lean\",\n      \"sha256\": \"c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/QuaternionQ8InSU2.lean",
+          "sha256": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:QuaternionQ8InSU2",
+        "symbols": [
+          "QuatQ",
+          "quatOne",
+          "quatNeg",
+          "quatConj",
+          "quatMul",
+          "quatNormSq",
+          "quat_norm_multiplicative_four_square_identity",
+          "q8_proper_subgroup_of_su2_pythagorean_witness",
+          "quatAdjoint",
+          "su2_adjoint_cover_two_to_one_kernel",
+          "su2FiniteSubgroupOrder",
+          "binary_polyhedral_orders_and_2d_carrier",
+          "Diag3Q",
+          "diag3Trace",
+          "diag3Inner",
+          "gellMannLambda3",
+          "gellMannLambda8Scaled",
+          "su2_cartan_rank_one_vs_su3_gell_mann_cartan_rank_two_fence",
+          "gell_mann_diagonal_orthogonality_and_three_color_separation",
+          "su2_cartan_cannot_span_gell_mann_lambda8_fence",
+          "diag3Sq",
+          "su2_zero_d_symbol_vs_su3_lambda8_square_fence",
+          "q8_finite_order_four_vs_continuous_lie_generator_fence",
+          "Tfq0017ScopeLedger",
+          "tfq0017RepoLedger",
+          "tfq0017_su2_shadow_kept_on_gauge_side_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/QuaternionQ8InSU2.lean at sha256 c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/QuaternionQ8InSU2.lean",
+            "sha256": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7"
+          }
+        ]
+      },
+      "sha256": "c71a4cdbaa5e7675f3d4331f2b245f0f911e7e51e9bd310b0b4960b978507cd7"
     }
   ],
-  "current_contract": "a903fc1933abd2c96a1ba46049c1b6cf38414088dcd66411cec7ad409a8b9d46",
-  "current_scoring": "6c1731437dbd52c240436fd6f308ead4b2df9e6d8480899045a144d35cb72967",
+  "current_contract": "c71a4cdbaa5e7675f3d4331f2b245f0f911e7e51e9bd310b0b4960b978507cd7",
+  "current_scoring": "67dfe659e97b445e17d8e450234aab02b853a78bea539fb6e282229f5d8d6e72",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0017-registration": "faa4a762cb16f0ae20045bb3ad161c3bb23753c05d5568939aa5803e643b5e1d",
@@ -522,6 +582,57 @@
       "original_paths": [
         "lean4/Tfqm/QuaternionQ8InSU2.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Tfqm/QuaternionQ8InSU2.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/QuaternionQ8InSU2.lean\",\n    \"sha256\": \"c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 264,\n    \"size_bytes\": 13180,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/QuaternionQ8InSU2.lean\",\n      \"sha256\": \"c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/QuaternionQ8InSU2.lean",
+          "sha256": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 264,
+          "size_bytes": 13180,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/QuaternionQ8InSU2.lean",
+            "sha256": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7"
+          }
+        ]
+      },
+      "sha256": "67dfe659e97b445e17d8e450234aab02b853a78bea539fb6e282229f5d8d6e72"
     }
   ]
 }

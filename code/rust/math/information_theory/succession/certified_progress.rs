@@ -1,7 +1,7 @@
 //! TFQ-0652 (PGW-WDP-SC05-CERTIFIED-PROGRESS) and TFQ-0654 (PGW-WDP-SC07-EXACT-PROGRESS).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/WitnessedDifference/CertifiedProgress.lean`: `reach_target`, `reach_step`,
+//! * `fm/lean/Math/WitnessedDifference/CertifiedProgress.lean`: `reach_target`, `reach_step`,
 //!   `reach_mono`, `finite_successor_bound`, `winning_fixed_point`, `least_closed_region`,
 //!   `trap_excludes_reach`, `trap_excludes_winning`, `losing_complement_is_trap`,
 //!   `loss_iff_trap_at_initial`, `dead_end_is_losing_only_when_not_target`,
@@ -10,10 +10,10 @@
 //!   `certificate_exact_optimality`, `successful_terminal_cannot_be_stalled_loss`,
 //!   `positive_upper_step_decreases_value`, `terminal_boundary_blocks_constant_shift`,
 //!   `operating_savings_do_not_imply_setup_payback`.
-//! * `lean4/WitnessedDifference/ExactProgressQuotient.lean`: the `FiberExact` laws, the
+//! * `fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean`: the `FiberExact` laws, the
 //!   `quotient` game, `exact_preserves_all_budgets`, `stabilized_reports_preserved`,
 //!   `coarsest_reported_refinement`, `reported_refinement_fixed` (with `Compatible`,
-//!   `refinePairs`, `stabilize` of `lean4/WitnessedDifference/BeliefGameQuotient.lean`).
+//!   `refinePairs`, `stabilize` of `fm/lean/Math/WitnessedDifference/BeliefGameQuotient.lean`).
 //!   `fiber_laws_construct_exact`, `exact_implies_fiber_laws` and
 //!   `exact_quotient_exists_iff` are stated through `TwoSided`, which this kernel does not
 //!   model; their consequence `exact_preserves_all_budgets` is what is checked.

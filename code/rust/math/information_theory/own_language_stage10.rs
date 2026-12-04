@@ -3,9 +3,9 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.SelfUpdateAdoptionGate`
-//!   (`lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean`, `DER-14900`, `R7`)
+//!   (`fm/lean/WitnessedDifference/SelfUpdateAdoptionGate.lean`, `DER-14900`, `R7`)
 //! - `WitnessedDifference.ReachCheckerAsReach`
-//!   (`lean4/WitnessedDifference/ReachCheckerAsReach.lean`, `DER-14901`, `R7`)
+//!   (`fm/lean/WitnessedDifference/ReachCheckerAsReach.lean`, `DER-14901`, `R7`)
 //!
 //! Integers only; zero floats; 100 percent checked arithmetic, bounds-checked
 //! slice access, `try_from` width conversions, and SHA-256 refusal receipts on

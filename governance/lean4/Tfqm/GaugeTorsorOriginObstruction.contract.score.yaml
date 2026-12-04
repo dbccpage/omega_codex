@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeTorsorOriginObstruction.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeTorsorOriginObstruction.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean",
       "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8",
       "language": "Lean 4"
     },
@@ -18,7 +18,7 @@
       "every_chosen_point_has_identity_laws"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeTorsorOriginObstruction.lean at sha256 0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean at sha256 0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -27,7 +27,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeTorsorOriginObstruction.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean",
         "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8"
       }
     ]
@@ -198,10 +198,48 @@
       "original_paths": [
         "lean4/Tfqm/GaugeTorsorOriginObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1279,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean\",\n    \"sha256\": \"0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeTorsorOriginObstruction\",\n  \"symbols\": [\n    \"translation_preserves_heap\",\n    \"nonzero_translation_moves\",\n    \"no_translation_invariant_origin\",\n    \"every_chosen_point_has_identity_laws\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean at sha256 0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean\",\n      \"sha256\": \"0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean",
+          "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeTorsorOriginObstruction",
+        "symbols": [
+          "translation_preserves_heap",
+          "nonzero_translation_moves",
+          "no_translation_invariant_origin",
+          "every_chosen_point_has_identity_laws"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean at sha256 0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean",
+            "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8"
+          }
+        ]
+      },
+      "sha256": "313a76fa6653ea98b12fc82eb673bd45dabf6fa6626b847d0e8768ca9d4f66b1"
     }
   ],
-  "current_contract": "21ad04ffd15cb6d32d79dc44ffcff88c580bae0fa8c96ce837113b63a62df5cb",
-  "current_scoring": "1d77fbe375b4912ffb11d9d7b5e4e30fe33e57f2b743ecb530332eddabff9c64",
+  "current_contract": "313a76fa6653ea98b12fc82eb673bd45dabf6fa6626b847d0e8768ca9d4f66b1",
+  "current_scoring": "02b0e9c8d5f013ccc51f5cf31bbb42b03a5b7ca7cbe4150104c2bb3d96bd0bc7",
   "history_order": "Append order; first review record.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -423,6 +461,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeTorsorOriginObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1197,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean\",\n    \"sha256\": \"0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 47,\n    \"size_bytes\": 1982,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 4\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean\",\n      \"sha256\": \"0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean",
+          "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 47,
+          "size_bytes": 1982,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 4
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeTorsorOriginObstruction.lean",
+            "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8"
+          }
+        ]
+      },
+      "sha256": "02b0e9c8d5f013ccc51f5cf31bbb42b03a5b7ca7cbe4150104c2bb3d96bd0bc7"
     }
   ]
 }

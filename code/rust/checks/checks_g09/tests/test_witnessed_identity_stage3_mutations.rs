@@ -1,8 +1,8 @@
 //! Statement mutations across the three Stage 3 Lean modules (`DER-14300`, `DER-14301`,
 //! `DER-14302`) that must fail to compile:
-//! - `lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean`
-//! - `lean4/WitnessedDifference/ReadoutPathDescent.lean`
-//! - `lean4/WitnessedDifference/WitnessedUnivalencePrice.lean`
+//! - `fm/lean/Math/WitnessedDifference/WitnessedIdentityGroupoid.lean`
+//! - `fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean`
+//! - `fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean`
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false or ill-typed. All three unmutated modules are compiled
@@ -14,17 +14,17 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const GROUPOID_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean",
+    "fm/lean/Math/WitnessedDifference/WitnessedIdentityGroupoid.lean",
     "WitnessedIdentityGroupoidMutant.lean",
 );
 
 const DESCENT_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/ReadoutPathDescent.lean",
+    "fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean",
     "ReadoutPathDescentMutant.lean",
 );
 
 const UNIVALENCE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+    "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
     "WitnessedUnivalencePriceMutant.lean",
 );
 

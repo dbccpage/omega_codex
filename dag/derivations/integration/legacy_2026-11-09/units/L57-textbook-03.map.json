@@ -18,7 +18,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega counts a supplied literal list of 6; deriving the 14/6/3 population by enumeration over Regime4 would discharge it from the regime."
@@ -53,7 +53,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Already proved in Omega Regime4."
@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mu2_unique_general,mu2_unique_F_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mu2_unique_general,mu2_unique_F_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the general-phi versions."
@@ -102,7 +102,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
    },
    "verdict": "REFERENCE",
    "reason": "Same phenomenon as Omega RT-09 re-collapse witness; instance only."
@@ -170,7 +170,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:decode_implies_fiber_const"
+    "ref": "fm/lean/RetentionAndRefusal.lean:decode_implies_fiber_const"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega DER-11 has the general fiber-constancy direction and the converse."
@@ -235,7 +235,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch3.lean:general_horizon_sharp_collision"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch3.lean:general_horizon_sharp_collision"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Uniform-in-H witness that finite-window agreement does not extend; Omega's sharp collision concerns clipped counts, not readout horizons."
@@ -286,7 +286,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:move_step_commutes"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:move_step_commutes"
    },
    "verdict": "REFERENCE",
    "reason": "Commutation from actual dependencies is already Omega's theme (DER-12, GuardedHistoryCoherence); these are toy instances."

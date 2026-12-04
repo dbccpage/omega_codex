@@ -58,14 +58,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-53` (`WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/DiscreteGaussBonnet.lean, constructs the Classical.choice-free Lean-core port of CochainCurvatureReggeDeficit and discrete Gauss-Bonnet combinatorial identities: verifies tetrahedral cochain curvature d1(d0 phi) = 0, gauge invariance, linear scaling, and the oriented Bianchi identity bianchiCycleSum(d1 omega) = 0 (cochain2_ext, cochain_curvature_of_coboundary_zero, cochain_curvature_gauge_invariant, cochain_curvature_linear_scaling, tetrahedral_bianchi_identity), establishes the OBL-R03 split between scale-linear cochain curvature and scale-invariant Regge vertex deficit (obl_r03_scaling_dichotomy_cochain_vs_regge, obl_r03_flat_hinge_with_arbitrary_cochain_curvature, obl_r03_zero_cochain_curvature_with_positive_regge_deficit, obl_r03_gauss_bonnet_vs_bianchi_sum_contrast), derives the combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) for closed triangulated surfaces and Platonic solids (discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet), and formalizes OBL-R01 lattice light-cone spacing calibration and Manhattan vs. Euclidean anisotropy (obl_r01_any_light_cone_slope_by_spacing_calibration, obl_r01_spacing_calibration_injective, obl_r01_causal_character_depends_on_uncalibrated_spacing, obl_r01_manhattan_vs_euclidean_light_cone_anisotropy).
+In fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean, constructs the Classical.choice-free Lean-core port of CochainCurvatureReggeDeficit and discrete Gauss-Bonnet combinatorial identities: verifies tetrahedral cochain curvature d1(d0 phi) = 0, gauge invariance, linear scaling, and the oriented Bianchi identity bianchiCycleSum(d1 omega) = 0 (cochain2_ext, cochain_curvature_of_coboundary_zero, cochain_curvature_gauge_invariant, cochain_curvature_linear_scaling, tetrahedral_bianchi_identity), establishes the OBL-R03 split between scale-linear cochain curvature and scale-invariant Regge vertex deficit (obl_r03_scaling_dichotomy_cochain_vs_regge, obl_r03_flat_hinge_with_arbitrary_cochain_curvature, obl_r03_zero_cochain_curvature_with_positive_regge_deficit, obl_r03_gauss_bonnet_vs_bianchi_sum_contrast), derives the combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) for closed triangulated surfaces and Platonic solids (discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet), and formalizes OBL-R01 lattice light-cone spacing calibration and Manhattan vs. Euclidean anisotropy (obl_r01_any_light_cone_slope_by_spacing_calibration, obl_r01_spacing_calibration_injective, obl_r01_causal_character_depends_on_uncalibrated_spacing, obl_r01_manhattan_vs_euclidean_light_cone_anisotropy).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.DiscreteGaussBonnet`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.DiscreteGaussBonnet` (`lean4/WitnessedDifference/DiscreteGaussBonnet.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/discrete_gauge_and_topology.py`.
+Establish and check the invariant declarations in `WitnessedDifference.DiscreteGaussBonnet` (`fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/discrete_gauge_and_topology.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.DiscreteGaussBonnet` (`15` checked declaration(s)) and the executable checks in `code/python/src/wdp/discrete_gauge_and_topology.py` within the declared finite discrete model.
@@ -79,7 +79,7 @@ Establish and check the invariant declarations in `WitnessedDifference.DiscreteG
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DiscreteGaussBonnet`
-- **Source File**: `lean4/WitnessedDifference/DiscreteGaussBonnet.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_discrete_gauss_bonnet_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

@@ -11,7 +11,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness { timeout: true, ..Harness::new("lean4/WitnessedDifference/PathAction.lean", "PathActionMutant.lean") };
+const HARNESS: Harness = Harness { timeout: true, ..Harness::new("fm/lean/Math/WitnessedDifference/PathAction.lean", "PathActionMutant.lean") };
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

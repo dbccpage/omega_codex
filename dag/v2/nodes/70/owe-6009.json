@@ -27,8 +27,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Frontier conjecture: the description/interpreter distinction is a Primitive Difference; needs a denotational bridge with an operationally effective non-identification. Legacy source: paper/primitive_interpreter_boundary.md:I5; InterpreterBoundary.openDenotationalBridge. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/interpreter-boundary-is-pd-open; main carries only a special case or weaker form (lean4/InternalMetatheory.lean (InterpreterBoundary docstring)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "067212f977ca2f2cc494458af916faa2630ecd0f64421ea1463a07198f33166e",
+  "statement": "Recovered claim (low value): Frontier conjecture: the description/interpreter distinction is a Primitive Difference; needs a denotational bridge with an operationally effective non-identification. Legacy source: paper/primitive_interpreter_boundary.md:I5; InterpreterBoundary.openDenotationalBridge. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/interpreter-boundary-is-pd-open; main carries only a special case or weaker form (fm/lean/Studies/InternalMetatheory.lean (InterpreterBoundary docstring)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7fc2b808cd4038bff7e481e6dff248d339989c7d69e73109d5559de4dc86dbf0",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

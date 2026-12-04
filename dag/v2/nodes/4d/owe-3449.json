@@ -3,7 +3,7 @@
     {
       "content_sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/Proposal.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16501. Recovered claim (medium value): Translation operator splits the kernel class Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean (sha256 cc3cef35e113), translation_splits_kernel. A check exists (papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:translation_splits_kernel) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f4a59b032b92f9cecdf351fe9db903b4512d07c49e17cc6d2b3e161f5e8f4a71",
+  "statement": "Discharged by DER-16501. Recovered claim (medium value): Translation operator splits the kernel class Read in fm/lean/Math/AlgebraicTopology/Proposal.lean (sha256 cc3cef35e113), translation_splits_kernel. A check exists (papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:translation_splits_kernel) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0aa15962b6a432be94b506f246754da5edae4c48a2c4c177087989c58cbe3b99",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

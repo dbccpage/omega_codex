@@ -8,7 +8,7 @@
 //! claim is checked by the same validator as the DAG, with no second rule set.
 //!
 //! [`local_terms_ok`] is the terms part of that validator for one claim, as stated in
-//! `lean4/Reasoning/ClaimTerms.lean` (`nodeOk`). `splice_ok_iff` there says that when the
+//! `fm/lean/Reasoning/ClaimTerms.lean` (`nodeOk`). `splice_ok_iff` there says that when the
 //! base passes and no new link ends at a base node, the spliced DAG passes the terms rules
 //! exactly when each new claim does. The tests compare the two verdicts on a family of
 //! mutations. The receipt is also re-read here: a receipt whose digest no longer matches

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `2ac56c81-421d-5128-a1b4-865c7a0f433b`  
 > **Parent Derivation(s)**: TFQ-0666  
-> **Lean 4 Correspondence**: `WitnessedDifference.EmpiricalRepair` (`lean4/WitnessedDifference/EmpiricalRepair.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.EmpiricalRepair` (`fm/lean/EmpiricalRepair.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/empirical_repair.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.EmpiricalRepair`
-- **Source File**: `lean4/WitnessedDifference/EmpiricalRepair.lean`
+- **Source File**: `fm/lean/EmpiricalRepair.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.EmpiricalRepair.sum_add`

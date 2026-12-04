@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/T2MarkedFreeLift.lean",
+  "artifact": "fm/lean/Tfqm/T2MarkedFreeLift.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/T2MarkedFreeLift.lean",
+      "path": "fm/lean/Tfqm/T2MarkedFreeLift.lean",
       "sha256": "ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1",
       "language": "Lean 4"
     },
@@ -30,7 +30,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/T2MarkedFreeLift.lean at sha256 ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/T2MarkedFreeLift.lean at sha256 ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -39,7 +39,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/T2MarkedFreeLift.lean",
+        "path": "fm/lean/Tfqm/T2MarkedFreeLift.lean",
         "sha256": "ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1"
       }
     ]
@@ -182,10 +182,60 @@
       "original_paths": [
         "lean4/Tfqm/T2MarkedFreeLift.lean"
       ]
+    },
+    {
+      "bytes": 1462,
+      "original_paths": [
+        "fm/lean/Tfqm/T2MarkedFreeLift.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/T2MarkedFreeLift.lean\",\n    \"sha256\": \"ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:T2MarkedFreeLift\",\n  \"symbols\": [\n    \"add_eq_add_self_implies_zero\",\n    \"additive_zero\",\n    \"additive_succ\",\n    \"additive_on_nat\",\n    \"additive_neg\",\n    \"unique_additive_from_int\",\n    \"markedLift\",\n    \"markedLift_one\",\n    \"markedLift_add\",\n    \"markedLift_is_the_unique_additive\",\n    \"emod_eq_zero_iff_dvd\",\n    \"no_nonzero_int_killed_by_n\",\n    \"ScopeBoundary\",\n    \"scopeBoundary\",\n    \"scope_boundary_refuses_kills\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/T2MarkedFreeLift.lean at sha256 ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/T2MarkedFreeLift.lean\",\n      \"sha256\": \"ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/T2MarkedFreeLift.lean",
+          "sha256": "ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:T2MarkedFreeLift",
+        "symbols": [
+          "add_eq_add_self_implies_zero",
+          "additive_zero",
+          "additive_succ",
+          "additive_on_nat",
+          "additive_neg",
+          "unique_additive_from_int",
+          "markedLift",
+          "markedLift_one",
+          "markedLift_add",
+          "markedLift_is_the_unique_additive",
+          "emod_eq_zero_iff_dvd",
+          "no_nonzero_int_killed_by_n",
+          "ScopeBoundary",
+          "scopeBoundary",
+          "scope_boundary_refuses_kills",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/T2MarkedFreeLift.lean at sha256 ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/T2MarkedFreeLift.lean",
+            "sha256": "ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1"
+          }
+        ]
+      },
+      "sha256": "288dcc25c7f0e8ac59fadfe542c220f0a3f6205aca19218bf349f3c21e502e62"
     }
   ],
-  "current_contract": "35c3464dd13a551426ba36a0e7c5ff9af1b3d8fe0eb0253d5871d7978a599076",
-  "current_scoring": "d0a4ea6ba25be7027104a83e13de5c42f47ff523a36f08817dc83eedd7ef8cc8",
+  "current_contract": "288dcc25c7f0e8ac59fadfe542c220f0a3f6205aca19218bf349f3c21e502e62",
+  "current_scoring": "7135d2e0e9d5c58abdd1803c1c02103fbfa675dc2f7ba6514cdd03226aa8d7ba",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -342,6 +392,57 @@
       "original_paths": [
         "lean4/Tfqm/T2MarkedFreeLift.lean"
       ]
+    },
+    {
+      "bytes": 1152,
+      "original_paths": [
+        "fm/lean/Tfqm/T2MarkedFreeLift.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/T2MarkedFreeLift.lean\",\n    \"sha256\": \"ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 130,\n    \"size_bytes\": 3930,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/T2MarkedFreeLift.lean\",\n      \"sha256\": \"ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/T2MarkedFreeLift.lean",
+          "sha256": "ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 130,
+          "size_bytes": 3930,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/T2MarkedFreeLift.lean",
+            "sha256": "ad6b572baf118bbe59269b5fd93927c70f1cbc7f9a944c64744e843bf3856ef1"
+          }
+        ]
+      },
+      "sha256": "7135d2e0e9d5c58abdd1803c1c02103fbfa675dc2f7ba6514cdd03226aa8d7ba"
     }
   ]
 }

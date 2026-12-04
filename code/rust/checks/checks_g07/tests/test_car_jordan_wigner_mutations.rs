@@ -32,7 +32,7 @@ use std::process::Command;
 use std::time::Duration;
 
 const SUITE: Suite = Suite {
-    source: "lean4/WitnessedDifference/CarJordanWigner.lean",
+    source: "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
     mutant_file: "CarJordanWignerMutant.lean",
     namespace_end: "end WitnessedDifference.CarJordanWigner",
     decl_keywords: &["theorem", "def", "abbrev", "example", "instance", "structure", "@[reducible] def"],
@@ -609,7 +609,7 @@ example (H : ∀ (n j : Nat) (c : List Bool) (hj : j < n),
     ),
 ];
 
-const DEPENDENCY: &str = "lean4/WitnessedDifference/PauliStrings.lean";
+const DEPENDENCY: &str = "fm/lean/PauliStrings.lean";
 const BUILD: &str = ".lake/build/lib/lean";
 
 /// The compile command and environment for this module, with the temporary object directory

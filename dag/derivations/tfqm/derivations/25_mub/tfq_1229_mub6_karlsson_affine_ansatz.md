@@ -28,7 +28,7 @@ The Lean docstring itself says no equivalence to the full Karlsson family is sup
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/MasterClassification.lean::karlssonMatrix_isCH6`
+- `fm/lean/Studies/MasterClassification.lean::karlssonMatrix_isCH6`
 
 ### Rust Certifiers
 - *none*

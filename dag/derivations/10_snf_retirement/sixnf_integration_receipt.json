@@ -60,7 +60,7 @@
   "sources": {
     "lakefile.toml": "27278e62de1353e1e383a1cc24633e35e57475f0e6954e4e6a6b56745cbfb4ad",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
-    "lean4/SnfRetirement/SixNf.lean": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431"
+    "fm/lean/Math/SnfRetirement/SixNf.lean": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "verification_mode": "cached_module_replayed_by_lake"

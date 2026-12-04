@@ -193,7 +193,7 @@
   },
   "origins": [
     {
-      "path": "lean4/BfCocycleObstruction.lean",
+      "path": "fm/lean/Math/Algebra/BfCocycleObstruction.lean",
       "sha256": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0"
     }
   ]

@@ -3,7 +3,7 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean",
+      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24375. Recovered claim (low value): Zero gap gives equal objectives; positive gap routes Escalate (zfnf_*; gap assumed, not derived) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 502-525. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "309c58cdffa678d1f3d4aeb066da893b82711bce7b5ef02366c0419b782e0520",
+  "statement": "Discharged by DER-24375. Recovered claim (low value): Zero gap gives equal objectives; positive gap routes Escalate (zfnf_*; gap assumed, not derived) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 502-525. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a52990c47567adcfc20a4c3aad631a72fde67861332cf8f41d1cee6c828ba896",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

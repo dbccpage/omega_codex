@@ -4,7 +4,7 @@
  "corrections": [
   {"id": "L57-lean4-code/compression", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
    "evidence": "Only factors_iff_fiberConstant has an Omega match (Descent.function_descends_iff_fiber_constant). pQ_coarsest, absolute_adequacy_iff_injective, list-general chain_bounded: no Omega decl."},
-  {"id": "L57-lean4-code/compression", "field": "omega_counterpart", "old": "...;lean4/MinimalSeparation.lean:classCount4_le", "new": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant (factorisation part only)",
+  {"id": "L57-lean4-code/compression", "field": "omega_counterpart", "old": "...;fm/lean/Studies/MinimalSeparation.lean:classCount4_le", "new": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant (factorisation part only)",
    "evidence": "classCount4_le is the fixed 4-slot regime count, not a strict-chain bound over an arbitrary list D. The mapper's reason ('all present in Omega') is wrong."},
   {"id": "L57-lean4-code/fidelity-closure", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
    "evidence": "Omega faithful_network_descent_forces_trivial_loops has 2 carriers and an explicit e12/e21. No TranslationNetwork, class_eq_iff_coherent_path or HolonomyResidual refusal in Omega."},

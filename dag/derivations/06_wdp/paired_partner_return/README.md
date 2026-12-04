@@ -67,7 +67,7 @@ through the Cargo target and in a standalone binary compiled with
 `rustc --edition 2021 --test`.
 
 ```powershell
-lake env lean lean4/WitnessedDifference/PairedPartnerReturn.lean
+lake env lean fm/lean/Math/WitnessedDifference/PairedPartnerReturn.lean
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_paired_partner_return
 ```
 

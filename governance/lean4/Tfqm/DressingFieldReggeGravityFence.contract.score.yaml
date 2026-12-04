@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DressingFieldReggeGravityFence.lean",
+  "artifact": "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DressingFieldReggeGravityFence.lean",
+      "path": "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean",
       "sha256": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "cosine_sum_ne_block_trace"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DressingFieldReggeGravityFence.lean at sha256 09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean at sha256 09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,7 +31,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DressingFieldReggeGravityFence.lean",
+        "path": "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean",
         "sha256": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80"
       }
     ]
@@ -298,10 +298,52 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldReggeGravityFence.lean"
       ]
+    },
+    {
+      "bytes": 1272,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean\",\n    \"sha256\": \"09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DressingFieldReggeGravityFence\",\n  \"symbols\": [\n    \"cosNum\",\n    \"cosLaw\",\n    \"gamma\",\n    \"blockTrace\",\n    \"numerator_sum\",\n    \"lengths_345\",\n    \"block_trace_half\",\n    \"cosine_sum_ne_block_trace\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean at sha256 09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean\",\n      \"sha256\": \"09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean",
+          "sha256": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DressingFieldReggeGravityFence",
+        "symbols": [
+          "cosNum",
+          "cosLaw",
+          "gamma",
+          "blockTrace",
+          "numerator_sum",
+          "lengths_345",
+          "block_trace_half",
+          "cosine_sum_ne_block_trace"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean at sha256 09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean",
+            "sha256": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80"
+          }
+        ]
+      },
+      "sha256": "c301083c2fcaab192639294c38a69a1318723dc65d2babe1abf60388b5abbd73"
     }
   ],
-  "current_contract": "30951b66d909c13b30e888f1922be4e18d1d42b1c1f9d48c67474a58121b1d2c",
-  "current_scoring": "17de4ba7ece75214495d8d9975c92bd1afb0e3dff861e0b0c20345b6c995fd6c",
+  "current_contract": "c301083c2fcaab192639294c38a69a1318723dc65d2babe1abf60388b5abbd73",
+  "current_scoring": "ac31badfbecb84a298fab8bedce31a8bf447a9f9a5fa88fb3372ec73d9021c4c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/CampaignDfmReggeGravityFence.contract.score.yaml#pr237-final-base-contract": "f224b0dd26fc63a7b802478452805f3101b1c62432d94ecd9f1e0f1a9cd88f26",
@@ -666,6 +708,57 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldReggeGravityFence.lean"
       ]
+    },
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean\",\n    \"sha256\": \"09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 65,\n    \"size_bytes\": 2131,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean\",\n      \"sha256\": \"09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean",
+          "sha256": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 65,
+          "size_bytes": 2131,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldReggeGravityFence.lean",
+            "sha256": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80"
+          }
+        ]
+      },
+      "sha256": "ac31badfbecb84a298fab8bedce31a8bf447a9f9a5fa88fb3372ec73d9021c4c"
     }
   ]
 }

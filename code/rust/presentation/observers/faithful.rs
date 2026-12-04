@@ -1,4 +1,4 @@
-//! DER-41, TFQ-0597, TFQ-0655 — `lean4/WitnessedDifference/FaithfulRepresentation.lean`.
+//! DER-41, TFQ-0597, TFQ-0655 — `fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`.
 //! Mirrors `System`, `Sound`, `Coverage`, `Transport` (`identity`, `comp`),
 //! `History`, `scan`, `Fair`, `enumerationPrefix`, `interleave`, `Anchor`,
 //! `Frame`, `GuardedStep`, `Reentry`, and the theorems `transported_sound`,

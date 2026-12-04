@@ -2,7 +2,7 @@
 
 Scope: branch derive/QCV-CONDITIONAL-VIABILITY-CERTIFICATE before the pull request, merge base c50dc1b47259. Reviewed against the statements as they stand in this worktree. Rule applied: PROVED_LEAN only if Lean declarations in the repository state the node's full statement and compile with only propext, Classical.choice and Quot.sound.
 
-Method: read the domain record in dag/derivations/implementation/fragments/unified_dag.json, lean4/CampaignQcvConditionalViabilityCertificate.lean, and lean4/QcSelfObstruction.lean lines 78-108. Scanner: python -I -X utf8 scripts/overclaim_scan.py --changed-since origin/main --strict (HIGH 0, MEDIUM 0, LOW 3). The lake build of CampaignQcvConditionalViabilityCertificate exited 0 before this review and is recorded in the campaign receipt. This review pass did not run lake again.
+Method: read the domain record in dag/derivations/implementation/fragments/unified_dag.json, lean4/CampaignQcvConditionalViabilityCertificate.lean, and fm/lean/Studies/QcSelfObstruction.lean lines 78-108. Scanner: python -I -X utf8 scripts/overclaim_scan.py --changed-since origin/main --strict (HIGH 0, MEDIUM 0, LOW 3). The lake build of CampaignQcvConditionalViabilityCertificate exited 0 before this review and is recorded in the campaign receipt. This review pass did not run lake again.
 
 Result: 1 node FULL, 0 NARROWED, 0 OVERCLAIM. This review raises nothing. The campaign statement was already narrowed to a nonnegative initial backlog.
 

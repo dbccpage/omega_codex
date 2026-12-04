@@ -31,14 +31,14 @@ The campaign module checks the single-letter words [], [0] and [0,0], length bou
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq`
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self`
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in`
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in`
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len`
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out`
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long`
-- `lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long`
+- `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty`
 
 ### Rust Certifiers
 - *none*

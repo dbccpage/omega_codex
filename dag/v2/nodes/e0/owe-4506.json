@@ -3,7 +3,7 @@
     {
       "content_sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+      "path": "fm/lean/Math/CategoryTheory/Regression.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24506. Recovered claim (low value): Bool with xor is a one-object category, and with identity associator but unitors = true it is a monoidal category satisfying pentagon and triangle (twistedUnitMonoidal) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean (sha256 eb10852868d3), lines 6-33. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "bfdfacca76d218703370f3315cf9207831f200913b7b668d89bff71bbdf6bc68",
+  "statement": "Discharged by DER-24506. Recovered claim (low value): Bool with xor is a one-object category, and with identity associator but unitors = true it is a monoidal category satisfying pentagon and triangle (twistedUnitMonoidal) Read in fm/lean/Math/CategoryTheory/Regression.lean (sha256 eb10852868d3), lines 6-33. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7368ca3f48d5837af36b455288f18ddbdc86c97de15bdfd6b30e0801fa76344b",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
+  "artifact": "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
+      "path": "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
       "sha256": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd",
       "language": "Lean 4"
     },
@@ -44,7 +44,7 @@
       "commutator_derivation_breaks_grouplike_multiplicativity_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FiniteGroupoidConvolutionAlgebra.lean at sha256 ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean at sha256 ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -53,7 +53,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
+        "path": "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
         "sha256": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd"
       }
     ]
@@ -276,10 +276,74 @@
       "original_paths": [
         "lean4/Tfqm/FiniteGroupoidConvolutionAlgebra.lean"
       ]
+    },
+    {
+      "bytes": 2003,
+      "original_paths": [
+        "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean\",\n    \"sha256\": \"ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FiniteGroupoidConvolutionAlgebra\",\n  \"symbols\": [\n    \"GaussInt\",\n    \"giZero\",\n    \"giOne\",\n    \"giAdd\",\n    \"giSub\",\n    \"giMul\",\n    \"PairGroupoid2\",\n    \"groupoidZero\",\n    \"groupoidId\",\n    \"objIdem0\",\n    \"objIdem1\",\n    \"groupoidConv\",\n    \"pair_groupoid_convolution_associative\",\n    \"pair_groupoid_unit_and_orthogonal_object_idempotents\",\n    \"groupoid_cstar_norm_requires_sqrt_extension_fence\",\n    \"groupoidAdd\",\n    \"groupoidSub\",\n    \"groupoidScale\",\n    \"mat2GITrace\",\n    \"packetD0\",\n    \"packet_d0_commutator_trace_zero\",\n    \"packet_d0_scalar_kernel_and_leibniz_derivation\",\n    \"packet_d0_jacobi_identity\",\n    \"groupoid_convolution_vs_packet_d0_distinct_objects_fence\",\n    \"suFundCasimir\",\n    \"m2_packet_vs_su3_color_dimension_and_casimir_fence\",\n    \"Tfq0014ScopeLedger\",\n    \"tfq0014RepoLedger\",\n    \"neither_module_is_hopf_or_su3_scope_ledger_fence\",\n    \"commutator_derivation_breaks_grouplike_multiplicativity_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean at sha256 ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean\",\n      \"sha256\": \"ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
+          "sha256": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FiniteGroupoidConvolutionAlgebra",
+        "symbols": [
+          "GaussInt",
+          "giZero",
+          "giOne",
+          "giAdd",
+          "giSub",
+          "giMul",
+          "PairGroupoid2",
+          "groupoidZero",
+          "groupoidId",
+          "objIdem0",
+          "objIdem1",
+          "groupoidConv",
+          "pair_groupoid_convolution_associative",
+          "pair_groupoid_unit_and_orthogonal_object_idempotents",
+          "groupoid_cstar_norm_requires_sqrt_extension_fence",
+          "groupoidAdd",
+          "groupoidSub",
+          "groupoidScale",
+          "mat2GITrace",
+          "packetD0",
+          "packet_d0_commutator_trace_zero",
+          "packet_d0_scalar_kernel_and_leibniz_derivation",
+          "packet_d0_jacobi_identity",
+          "groupoid_convolution_vs_packet_d0_distinct_objects_fence",
+          "suFundCasimir",
+          "m2_packet_vs_su3_color_dimension_and_casimir_fence",
+          "Tfq0014ScopeLedger",
+          "tfq0014RepoLedger",
+          "neither_module_is_hopf_or_su3_scope_ledger_fence",
+          "commutator_derivation_breaks_grouplike_multiplicativity_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean at sha256 ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
+            "sha256": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd"
+          }
+        ]
+      },
+      "sha256": "b5dba92349246a37650166f6294382aa6ac9a263b870780512d9e966754d5db5"
     }
   ],
-  "current_contract": "71c1b7f502c5caacec799e393c5088ff328526a2a0831db668a59ec7041f679e",
-  "current_scoring": "a39add66634209897cad485879cf67d47988b28c15a0dfec6b2b698084f7fbdb",
+  "current_contract": "b5dba92349246a37650166f6294382aa6ac9a263b870780512d9e966754d5db5",
+  "current_scoring": "cded7cb90b862afdf642f3c4799e3372882bffcf5e9206390986605837b2c67d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0014-registration": "fb62ab92a6c9b4ebf9aefc9987c6fc9187bb48a9017dd6b8023e97526e020718",
@@ -534,6 +598,57 @@
       "original_paths": [
         "lean4/Tfqm/FiniteGroupoidConvolutionAlgebra.lean"
       ]
+    },
+    {
+      "bytes": 1185,
+      "original_paths": [
+        "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean\",\n    \"sha256\": \"ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 266,\n    \"size_bytes\": 13473,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 30\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean\",\n      \"sha256\": \"ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
+          "sha256": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 266,
+          "size_bytes": 13473,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 30
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/FiniteGroupoidConvolutionAlgebra.lean",
+            "sha256": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd"
+          }
+        ]
+      },
+      "sha256": "cded7cb90b862afdf642f3c4799e3372882bffcf5e9206390986605837b2c67d"
     }
   ]
 }

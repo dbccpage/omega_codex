@@ -1,4 +1,4 @@
-> Moved: `IntervalDomain.lean` now lives at [lean4/WitnessedDifference/F2/IntervalDomain.lean](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean) (module `WitnessedDifference.F2.IntervalDomain`, a `WitnessedDifference` Lake root).
+> Moved: `IntervalDomain.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean) (module `WitnessedDifference.F2.IntervalDomain`, a `WitnessedDifference` Lake root).
 
 # F2 interval-domain slice
 

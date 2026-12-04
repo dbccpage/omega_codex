@@ -4,7 +4,7 @@
   "checked_at": "2026-10-26",
   "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
   "result": "Narrowed to the sweet-spot index split for every natural L at least 2 and every bulk index j, the L = 2 witness, and two integer comparisons of mu * mu with (2 * t) * (2 * t). The 2026-10-26 lake build of KitaevChainImport exited 0 in 17077 ms, with the module job at 755 ms. Printed axioms are among propext, Classical.choice and Quot.sound. The node stays IMPORTED_ASSUMPTION.",
-  "proof_boundary": "This receipt records that lean4/KitaevChainImport.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the index split 2 * j and 2 * j + 1 against 1 and 2 * L, the witness 2, 3 and 4, and the comparisons 1 < 4 and the failure of 9 < 4. The fermion Hamiltonian, the BdG spectrum, and a physical wire stay outside this module. The node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "This receipt records that fm/lean/ProofChecks/KitaevChainImport.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the index split 2 * j and 2 * j + 1 against 1 and 2 * L, the witness 2, 3 and 4, and the comparisons 1 < 4 and the failure of 9 < 4. The fermion Hamiltonian, the BdG spectrum, and a physical wire stay outside this module. The node stays IMPORTED_ASSUMPTION.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -23,7 +23,7 @@
       {
         "module": "KitaevChainImport",
         "dag_node": "MAJ-IMPORT-KITAEV-CHAIN",
-        "source": "lean4/KitaevChainImport.lean",
+        "source": "fm/lean/ProofChecks/KitaevChainImport.lean",
         "sha256": "1a3b19e68a5eabbcc2e289a60aaa9f0ca22d0bf5ce93d4800d69a5813998b36f",
         "sha256_after_build": "1a3b19e68a5eabbcc2e289a60aaa9f0ca22d0bf5ce93d4800d69a5813998b36f",
         "source_unchanged_during_build": true,

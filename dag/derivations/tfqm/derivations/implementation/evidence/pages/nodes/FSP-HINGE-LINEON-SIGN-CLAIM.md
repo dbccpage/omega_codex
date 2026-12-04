@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FoliatedFracton2Gauge.lean`
+### Lean: `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean`
 
-- file: [lean4/FoliatedFracton2Gauge.lean](../../../../../../lean4/FoliatedFracton2Gauge.lean)
+- file: [fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean](../../../../../../lean4/FoliatedFracton2Gauge.lean)
 - sha256 (`bytes`): `94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_tfq-1219_lean_replay.json (FoliatedFracton2Gauge), record TFQ-1219
 - replay: `verified`

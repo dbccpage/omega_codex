@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldObserverFunctoriality.lean",
+  "artifact": "fm/lean/Tfqm/WorldObserverFunctoriality.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldObserverFunctoriality.lean",
+      "path": "fm/lean/Tfqm/WorldObserverFunctoriality.lean",
       "sha256": "771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73",
       "language": "Lean 4"
     },
@@ -66,7 +66,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldObserverFunctoriality.lean at sha256 771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WorldObserverFunctoriality.lean at sha256 771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -75,7 +75,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldObserverFunctoriality.lean",
+        "path": "fm/lean/Tfqm/WorldObserverFunctoriality.lean",
         "sha256": "771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73"
       }
     ]
@@ -378,10 +378,96 @@
       "original_paths": [
         "lean4/Tfqm/WorldObserverFunctoriality.lean"
       ]
+    },
+    {
+      "bytes": 2469,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldObserverFunctoriality.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldObserverFunctoriality.lean\",\n    \"sha256\": \"771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldObserverFunctoriality\",\n  \"symbols\": [\n    \"ObserverSystem\",\n    \"Residual\",\n    \"classOf\",\n    \"ZeroRel\",\n    \"PreservesZeroRel\",\n    \"SysMorph\",\n    \"identity\",\n    \"compose\",\n    \"ext\",\n    \"identity_toFun\",\n    \"compose_toFun\",\n    \"identity_comp\",\n    \"comp_identity\",\n    \"comp_assoc\",\n    \"quotientMap\",\n    \"quotientMap_classOf\",\n    \"preserves_iff_exists_quotient_factor\",\n    \"quotient_factor_unique\",\n    \"UniqueQuotientFactor\",\n    \"preserves_iff_existsUnique_quotient_factor\",\n    \"quotientMap_identity\",\n    \"quotientMap_compose\",\n    \"RawMapCandidate\",\n    \"DescentFailure\",\n    \"not_preserves\",\n    \"no_quotient_factor\",\n    \"source_points_distinct\",\n    \"target_images_distinct\",\n    \"preserves_of_subsingleton_source\",\n    \"preserves_of_subsingleton_target\",\n    \"observerDifference\",\n    \"observerDifference_zeroRel_iff\",\n    \"fin2ConstantObserve\",\n    \"fin2SeparatingObserve\",\n    \"fin2ConstantSystem\",\n    \"fin2SeparatingSystem\",\n    \"fin2IdentityCandidate\",\n    \"fin2_source_zero\",\n    \"fin2_target_nonzero\",\n    \"fin2IdentityFailure\",\n    \"fin2_identity_not_preserving\",\n    \"fin2_identity_not_a_sysMorph\",\n    \"fin2_identity_no_quotient_factor\",\n    \"fin2_failure_coordinatewise_minimal\",\n    \"ReturningActionWitness\",\n    \"ReturningActionWitness.toDescentFailure\",\n    \"AuthorityEffect\",\n    \"ScopeFence\",\n    \"scopeFence\",\n    \"scopeFence_exact\",\n    \"authority_effect_none\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WorldObserverFunctoriality.lean at sha256 771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldObserverFunctoriality.lean\",\n      \"sha256\": \"771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldObserverFunctoriality.lean",
+          "sha256": "771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldObserverFunctoriality",
+        "symbols": [
+          "ObserverSystem",
+          "Residual",
+          "classOf",
+          "ZeroRel",
+          "PreservesZeroRel",
+          "SysMorph",
+          "identity",
+          "compose",
+          "ext",
+          "identity_toFun",
+          "compose_toFun",
+          "identity_comp",
+          "comp_identity",
+          "comp_assoc",
+          "quotientMap",
+          "quotientMap_classOf",
+          "preserves_iff_exists_quotient_factor",
+          "quotient_factor_unique",
+          "UniqueQuotientFactor",
+          "preserves_iff_existsUnique_quotient_factor",
+          "quotientMap_identity",
+          "quotientMap_compose",
+          "RawMapCandidate",
+          "DescentFailure",
+          "not_preserves",
+          "no_quotient_factor",
+          "source_points_distinct",
+          "target_images_distinct",
+          "preserves_of_subsingleton_source",
+          "preserves_of_subsingleton_target",
+          "observerDifference",
+          "observerDifference_zeroRel_iff",
+          "fin2ConstantObserve",
+          "fin2SeparatingObserve",
+          "fin2ConstantSystem",
+          "fin2SeparatingSystem",
+          "fin2IdentityCandidate",
+          "fin2_source_zero",
+          "fin2_target_nonzero",
+          "fin2IdentityFailure",
+          "fin2_identity_not_preserving",
+          "fin2_identity_not_a_sysMorph",
+          "fin2_identity_no_quotient_factor",
+          "fin2_failure_coordinatewise_minimal",
+          "ReturningActionWitness",
+          "ReturningActionWitness.toDescentFailure",
+          "AuthorityEffect",
+          "ScopeFence",
+          "scopeFence",
+          "scopeFence_exact",
+          "authority_effect_none",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WorldObserverFunctoriality.lean at sha256 771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldObserverFunctoriality.lean",
+            "sha256": "771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73"
+          }
+        ]
+      },
+      "sha256": "254538b868987593d2b1cd957dfd574fdff19d76f5ea82e47501c63e66cd646d"
     }
   ],
-  "current_contract": "b9e5275350e386630b6bb1b2db7069f713b00809ef1824f0e82d1c8601ff686b",
-  "current_scoring": "62914a1e0dc01d03cd44bbffc6489e1f6bbb27f478f2d3fd1097efe78537de63",
+  "current_contract": "254538b868987593d2b1cd957dfd574fdff19d76f5ea82e47501c63e66cd646d",
+  "current_scoring": "7d1ee9a1cee63adc664ede280e9e6f44372d1160227457523ef1e8506c329918",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -656,6 +742,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldObserverFunctoriality.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldObserverFunctoriality.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldObserverFunctoriality.lean\",\n    \"sha256\": \"771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 426,\n    \"size_bytes\": 14036,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 52\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldObserverFunctoriality.lean\",\n      \"sha256\": \"771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldObserverFunctoriality.lean",
+          "sha256": "771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 426,
+          "size_bytes": 14036,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 52
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldObserverFunctoriality.lean",
+            "sha256": "771bfcc08791533819cf7ce5b463061483c2b77216893e49520e0ad1e21dfa73"
+          }
+        ]
+      },
+      "sha256": "7d1ee9a1cee63adc664ede280e9e6f44372d1160227457523ef1e8506c329918"
     }
   ]
 }

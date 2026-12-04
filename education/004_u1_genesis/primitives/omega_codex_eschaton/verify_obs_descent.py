@@ -46,9 +46,9 @@ SUPPLY_DEPENDENCIES = {
     "EschatonFrozenTraceAlgebra": ("Derivation.TraceAlgebra", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),
 }
 NATIVE_SOURCES = {
-    "lean4/OmegaCodexEschaton/Observation.lean",
-    "lean4/ZeroEquivalence.lean",
-    "lean4/PrimitiveDifference.lean",
+    "fm/lean/OmegaCodexEschaton/Observation.lean",
+    "fm/lean/Studies/ZeroEquivalence.lean",
+    "fm/lean/PrimitiveDifference.lean",
 }
 
 

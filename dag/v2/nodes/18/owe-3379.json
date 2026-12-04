@@ -3,7 +3,7 @@
     {
       "content_sha256": "b70a77008c38baf347feda868d717f0b9e2e4f3a5f6424d7fbed62b5fcb316bd",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FilteredPages.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FilteredPages.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16461. Recovered claim (medium value): Filtered filled triangle over F2: column reduction pairs (1,3),(2,4),(5,6) with gap 2; pages r=1,2 keep all 7 cells, page r=3 keeps only vertex 0; differentials square to zero. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FilteredPages.lean (sha256 b70a77008c38), pos_square_zero, pos_pages_recomputed. A check exists (level_engine/FilteredPages.lean:pos_pages_recomputed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e30095c434d636d6b0c698cd9de1c9b8fa946a43ad89018b06fdd70f48de5d6f",
+  "statement": "Discharged by DER-16461. Recovered claim (medium value): Filtered filled triangle over F2: column reduction pairs (1,3),(2,4),(5,6) with gap 2; pages r=1,2 keep all 7 cells, page r=3 keeps only vertex 0; differentials square to zero. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FilteredPages.lean (sha256 b70a77008c38), pos_square_zero, pos_pages_recomputed. A check exists (level_engine/FilteredPages.lean:pos_pages_recomputed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9201205c231adf99e4a4c28b843df804bac802a0098d29ede56d43b2d1198f5b",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

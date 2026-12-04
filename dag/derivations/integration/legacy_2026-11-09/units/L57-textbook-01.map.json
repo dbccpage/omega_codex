@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mem_allWfCtxs4_iff,separable4_iff_collapsed4Bool_false"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mem_allWfCtxs4_iff,separable4_iff_collapsed4Bool_false"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega Regime4 already has the finite context enumeration and Bool decision of collapse/separability."
@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false"
    },
    "verdict": "DUPLICATE",
    "reason": "Same constructive content already in Omega Regime4 decision procedure."
@@ -96,7 +96,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_not_collapsed4,collapsed4_of_no_insts"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_not_collapsed4,collapsed4_of_no_insts"
    },
    "verdict": "DUPLICATE",
    "reason": "Regime4 versions exist natively (DER-06)."
@@ -112,7 +112,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separableWithRules_implies_separable4"
    },
    "verdict": "REFERENCE",
    "reason": "Omega covers rule direction; example is pedagogical."
@@ -145,7 +145,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_datum_imp"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_fresh_datum_imp"
    },
    "verdict": "DUPLICATE",
    "reason": "Native Regime4 fresh-datum lemma."
@@ -161,7 +161,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Factorization/fiber criterion native in Omega."
@@ -209,7 +209,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Native general cost-1 insufficiency."
@@ -243,7 +243,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mu2_unique_general,mu2_unique_F_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mu2_unique_general,mu2_unique_F_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Native general mu2 uniqueness, both readings."
@@ -259,7 +259,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl"
+    "ref": "fm/lean/PrimitiveDifference.lean:local_pair_does_not_force_irrefl"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the non-forcing of irreflexivity."
@@ -273,7 +273,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,irrefl_iff_soundness"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne,irrefl_iff_soundness"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact native counterpart."
@@ -289,7 +289,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:identified_witness_violates_irrefl"
+    "ref": "fm/lean/PrimitiveDifference.lean:identified_witness_violates_irrefl"
    },
    "verdict": "DUPLICATE",
    "reason": "Native identified-witness obstruction; transitivity contrast is pedagogical extra."
@@ -303,7 +303,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl"
+    "ref": "fm/lean/PrimitiveDifference.lean:local_pair_does_not_force_irrefl"
    },
    "verdict": "DUPLICATE",
    "reason": "Same non-entailment natively."
@@ -319,7 +319,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff,unary_no_factor_of_witness"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff,unary_no_factor_of_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Native descent criterion."
@@ -336,7 +336,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Native pair round bound (DER-24)."
@@ -352,7 +352,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_perm_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Native permutation invariance (DER-06)."
@@ -368,7 +368,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_form_iff"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_fresh_form_iff"
    },
    "verdict": "REFERENCE",
    "reason": "Mention irrelevance native (DER-06); stale-instance probe shows wf hypothesis is necessary."
@@ -400,7 +400,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:applyDelta4_freshUnaryDelta4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:applyDelta4_freshUnaryDelta4"
    },
    "verdict": "DUPLICATE",
    "reason": "Native fresh-unary delta."
@@ -482,7 +482,7 @@
    ],
    "omega_counterpart": {
     "kind": "doc",
-    "ref": "lean4/WitnessedDifference/AxiomReport.lean"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Useful hygiene note for Omega axiom receipts; trivially reproducible, belongs in verification docs."
@@ -561,7 +561,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm"
+    "ref": "fm/lean/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact native countermodel edge01OnFin3."
@@ -738,7 +738,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ReconstructionClassification.lean:factors_of_fibre_invariance,fibre_invariance_of_factorization"
+    "ref": "fm/lean/Math/WitnessedDifference/ReconstructionClassification.lean:factors_of_fibre_invariance,fibre_invariance_of_factorization"
    },
    "verdict": "REFERENCE",
    "reason": "Pedagogy over existing factorization facts; 64-table correspondence is encoding-specific."
@@ -813,7 +813,7 @@
     "DER-70"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/AdmissionCount.lean"
+    "fm/lean/WitnessedDifference/AdmissionCount.lean"
    ],
    "est_decls": 8,
    "value": "medium",
@@ -855,7 +855,7 @@
     "DER-69"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Observer.lean"
+    "fm/lean/WitnessedDifference/Observer.lean"
    ],
    "est_decls": 3,
    "value": "low",
@@ -875,7 +875,7 @@
     "DER-11"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/AxiomReport.lean"
+    "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean"
    ],
    "est_decls": 0,
    "value": "low",

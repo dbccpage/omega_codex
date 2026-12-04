@@ -226,59 +226,59 @@
       "sha256": "4b5d920be9594b424927c95d6a507cd1d02b5654a152d336b7f83d192f25377c"
     },
     "LGGR.PrimitiveDifference": {
-      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "path": "fm/lean/LGGRPrimitiveDifference.lean",
       "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
     },
     "MirrorNonIdentification": {
-      "path": "lean4/MirrorNonIdentification.lean",
+      "path": "fm/lean/MirrorNonIdentification.lean",
       "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
     },
     "PrimitiveDifference": {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
     },
     "ProfilePreorderAndGenerator": {
-      "path": "lean4/ProfilePreorderAndGenerator.lean",
+      "path": "fm/lean/Studies/ProfilePreorderAndGenerator.lean",
       "sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
     },
     "TorsorAndOperations": {
-      "path": "lean4/TorsorAndOperations.lean",
+      "path": "fm/lean/TorsorAndOperations.lean",
       "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb"
     },
     "WitnessedDifference.AdditiveTensorCompletion": {
-      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "path": "fm/lean/AdditiveTensorCompletion.lean",
       "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
     },
     "WitnessedDifference.BehavioralQuotient": {
-      "path": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "path": "fm/lean/BehavioralQuotient.lean",
       "sha256": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1"
     },
     "WitnessedDifference.Core": {
-      "path": "lean4/WitnessedDifference/Core.lean",
+      "path": "fm/lean/Core.lean",
       "sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
     },
     "WitnessedDifference.DaggerObserverPairing": {
-      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
       "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
     },
     "WitnessedDifference.DiagonalFlip": {
-      "path": "lean4/WitnessedDifference/DiagonalFlip.lean",
+      "path": "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean",
       "sha256": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3"
     },
     "WitnessedDifference.FiniteHermitianization": {
-      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
     },
     "WitnessedDifference.ObserverResolution": {
-      "path": "lean4/WitnessedDifference/ObserverResolution.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean",
       "sha256": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
     },
     "WitnessedDifference.SignedGraphBalance": {
-      "path": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean",
       "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
     },
     "ZeroEquivalence": {
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
     },
     "Computation.ParsimoniousPatchAlgebra": {

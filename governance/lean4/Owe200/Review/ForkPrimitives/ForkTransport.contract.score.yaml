@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/ForkPrimitives/ForkTransport.lean",
+  "artifact": "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/ForkPrimitives/ForkTransport.lean",
+      "path": "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean",
       "sha256": "83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86",
       "language": "Lean 4"
     },
@@ -21,7 +21,7 @@
       "transport_leaf"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/ForkPrimitives/ForkTransport.lean at sha256 83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86.",
+      "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean at sha256 83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -30,13 +30,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/ForkPrimitives/ForkTransport.lean",
+        "path": "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean",
         "sha256": "83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86"
       }
     ]
   },
-  "current_contract": "8e8b5a9e2a0a3c3da7399ac82aba4d2de954f169ccb4f3999be16d178aebe310",
-  "current_scoring": "935b15e9a368df9dccbb6d22d15d67473637f428355ae181dcbcb13182fe4d3c",
+  "current_contract": "7e5e6a8c62e597c13bc43f2788113a0b553bdda061aa11d5cb8250bc476db3fb",
+  "current_scoring": "5d6189be1c23d805940644e1816c8852689eee346a57fa64ba5b31a697bc9006",
   "contract_history": [
     {
       "sha256": "fd0ec72fabf3b4cb174cd565826f6081cceb16b7bcdb79e52451938a860d1349",
@@ -119,6 +119,47 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkPrimitives/ForkTransport.lean"
       ]
+    },
+    {
+      "bytes": 1280,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean\",\n    \"sha256\": \"83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:ForkPrimitives:ForkTransport\",\n  \"symbols\": [\n    \"eqRecEnv\",\n    \"eqRecValue\",\n    \"withEqRec\",\n    \"eqRec_ordered\",\n    \"eqRec_model\",\n    \"transport_value\",\n    \"transport_leaf\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean at sha256 83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean\",\n      \"sha256\": \"83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean",
+          "sha256": "83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:ForkPrimitives:ForkTransport",
+        "symbols": [
+          "eqRecEnv",
+          "eqRecValue",
+          "withEqRec",
+          "eqRec_ordered",
+          "eqRec_model",
+          "transport_value",
+          "transport_leaf"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean at sha256 83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean",
+            "sha256": "83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86"
+          }
+        ]
+      },
+      "sha256": "7e5e6a8c62e597c13bc43f2788113a0b553bdda061aa11d5cb8250bc476db3fb"
     }
   ],
   "scoring_history": [
@@ -223,6 +264,57 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkPrimitives/ForkTransport.lean"
       ]
+    },
+    {
+      "bytes": 1201,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean\",\n    \"sha256\": \"83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 63,\n    \"size_bytes\": 2992,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean\",\n      \"sha256\": \"83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean",
+          "sha256": "83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 63,
+          "size_bytes": 2992,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/ForkPrimitives/ForkTransport.lean",
+            "sha256": "83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86"
+          }
+        ]
+      },
+      "sha256": "5d6189be1c23d805940644e1816c8852689eee346a57fa64ba5b31a697bc9006"
     }
   ]
 }

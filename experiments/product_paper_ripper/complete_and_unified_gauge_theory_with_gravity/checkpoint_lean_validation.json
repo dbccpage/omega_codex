@@ -17,7 +17,7 @@
   "records": [
     {
       "module": "EntropyDichotomy",
-      "path": "lean4/EntropyDichotomy.lean",
+      "path": "fm/lean/Math/Probability/EntropyDichotomy.lean",
       "sha256": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c",
       "exit_code": 0,
       "seconds": 89.062,
@@ -31,7 +31,7 @@
     },
     {
       "module": "NoSignalling",
-      "path": "lean4/NoSignalling.lean",
+      "path": "fm/lean/Math/QuantumInfo/NoSignalling.lean",
       "sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2",
       "exit_code": 0,
       "seconds": 2.704,

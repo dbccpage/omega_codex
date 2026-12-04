@@ -35,7 +35,7 @@ imported; unique only on the named bilinear Kronecker interface
 ### Lean 4 Theorems
 - `lean4/BilinearProduct.lean::embed_eq_tensor`
 - `lean4/HilbertWalkInterface.lean::two_combinings_share_interface_and_disagree`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`
 - `lean4/TensorProductImport.lean::tensor_pointwise`
 - `lean4/TensorProductImport.lean::embed_eq_tensor`
 - `lean4/TensorProductImport.lean::dumpRight_false_coord`

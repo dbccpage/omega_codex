@@ -3,7 +3,7 @@
     {
       "content_sha256": "ec0541c28c2c05d0686e92c7547efd32f2295cce848a7319544bca5b3ace921c",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/Der9114/Evidence/E10Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9114/Evidence/E10Oracle.lean",
       "role": "document_reference"
     }
   ],
@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Over all lists of length <=5 there are exactly 21 distinct (EGD, signed sum) classes and 56 distinct (length, EGD, signed sum) classes, each with unique NGD/PGD (and ZDR) counts. Read in lean4/DerivationSources/N09Information/Der9114/Evidence/E10Oracle.lean (sha256 ec0541c28c2c), main, final require. A check exists (lean4/DerivationSources/N09Information/Der9114/Evidence/E10Oracle.lean:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "6112220b49c3267fd058eb39805a8f3fc886e3258e98dcd7746c785fded6f2d1",
+  "statement": "Recovered claim (low value): Over all lists of length <=5 there are exactly 21 distinct (EGD, signed sum) classes and 56 distinct (length, EGD, signed sum) classes, each with unique NGD/PGD (and ZDR) counts. Read in fm/lean/ProofChecks/DerivationSources/N09Information/Der9114/Evidence/E10Oracle.lean (sha256 ec0541c28c2c), main, final require. A check exists (fm/lean/ProofChecks/DerivationSources/N09Information/Der9114/Evidence/E10Oracle.lean:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e015c73ea54ac203173dac74d159ad6034cd7d3b0cfe8c80787a543cdace366d",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

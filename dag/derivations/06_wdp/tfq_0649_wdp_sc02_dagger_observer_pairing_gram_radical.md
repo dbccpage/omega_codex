@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `aa48fae3-499d-5af2-a38b-369bac53dfce`  
 > **Parent Derivation(s)**: TFQ-0648  
-> **Lean 4 Correspondence**: `WitnessedDifference.DaggerObserverPairing` (`lean4/WitnessedDifference/DaggerObserverPairing.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.DaggerObserverPairing` (`fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/dagger_pairing.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DaggerObserverPairing`
-- **Source File**: `lean4/WitnessedDifference/DaggerObserverPairing.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.DaggerObserverPairing.signedDagger_unit`

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `f1fffab0-d543-5f87-8211-3535671833d7`  
 > **Parent Derivation(s)**: TFQ-0572  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`lean4/WitnessedDifference/WdpBatch6.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`fm/lean/WitnessedDifference/WdpBatch6.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/swap_coherence.py` (`guarded_3cube_paths`)  
 
 ---
@@ -61,8 +61,8 @@ Establish path-independence on the unpunctured 3-cube and exhibit obstruction on
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch6`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch6.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch6Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch6.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch6Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch6.guarded_3cube_boundary_d2_d1_zero`

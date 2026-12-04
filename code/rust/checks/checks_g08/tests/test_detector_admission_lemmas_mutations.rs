@@ -11,7 +11,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean";
+const SOURCE: &str = "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean";
 const STEM: &str = "DetectorAdmissionLemmas";
 
 /// (label, original text, mutated text)

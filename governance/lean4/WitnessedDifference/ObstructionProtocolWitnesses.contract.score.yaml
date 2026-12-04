@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+  "artifact": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+      "path": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
       "sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ObstructionProtocolWitnesses.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+        "path": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
         "sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean (590 lines, 32093 bytes): 28 theorems/lemmas, 8 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean (590 lines, 32093 bytes): 28 theorems/lemmas, 8 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -148,10 +148,87 @@
         ]
       },
       "sha256": "afe3b49f39ad09c0fd5143accac6337886652eccd2a4b2a9c57c2d0d33d64f2e"
+    },
+    {
+      "bytes": 2140,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean\",\n    \"sha256\": \"435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ObstructionProtocolWitnesses.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean\",\n      \"sha256\": \"435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean (590 lines, 32093 bytes): 28 theorems/lemmas, 8 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Change\",\n    \"perform\",\n    \"Obstructed\",\n    \"written\",\n    \"written_spec\",\n    \"perform_loopFree\",\n    \"RefusalSt\",\n    \"StepRM\",\n    \"ReachRM\",\n    \"ReachRM.zero_eq\",\n    \"ReachRM.one_step\",\n    \"StepRM.loop_only_by_override\",\n    \"one_attempt_no_loop\",\n    \"refusal_step_iff\",\n    \"second_attempt_performs\",\n    \"performed_within_double\",\n    \"rootA\",\n    \"two_attempt_difference\",\n    \"two_attempt_add_loop\",\n    \"one_attempt_fixtures\",\n    \"attempts_exceed_changes\",\n    \"idle_attempt\",\n    \"StepG\",\n    \"ReachG\",\n    \"StepGEdit\",\n    \"ReachGEdit\",\n    \"StepG.toStep\",\n    \"ReachG.toReach\",\n    \"StepGEdit.toStepG\",\n    \"ReachGEdit.toReachG\",\n    \"DisjointSupport\",\n    \"Overlapping\",\n    \"disjoint_iff_not_overlapping\",\n    \"add_keeps_disjoint\",\n    \"StepGEdit.disjoint\",\n    \"StepG.disjoint_or_identify\",\n    \"ReachGEdit.disjoint\",\n    \"overlapping_unreachable_without_identification\",\n    \"rLoop\",\n    \"guard_blocks_addition\",\n    \"sPre\",\n    \"sPre_reached\",\n    \"identification_bypasses_guard\",\n    \"overlap_reached_from_empty\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+          "sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ObstructionProtocolWitnesses.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+            "sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean (590 lines, 32093 bytes): 28 theorems/lemmas, 8 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Change",
+          "perform",
+          "Obstructed",
+          "written",
+          "written_spec",
+          "perform_loopFree",
+          "RefusalSt",
+          "StepRM",
+          "ReachRM",
+          "ReachRM.zero_eq",
+          "ReachRM.one_step",
+          "StepRM.loop_only_by_override",
+          "one_attempt_no_loop",
+          "refusal_step_iff",
+          "second_attempt_performs",
+          "performed_within_double",
+          "rootA",
+          "two_attempt_difference",
+          "two_attempt_add_loop",
+          "one_attempt_fixtures",
+          "attempts_exceed_changes",
+          "idle_attempt",
+          "StepG",
+          "ReachG",
+          "StepGEdit",
+          "ReachGEdit",
+          "StepG.toStep",
+          "ReachG.toReach",
+          "StepGEdit.toStepG",
+          "ReachGEdit.toReachG",
+          "DisjointSupport",
+          "Overlapping",
+          "disjoint_iff_not_overlapping",
+          "add_keeps_disjoint",
+          "StepGEdit.disjoint",
+          "StepG.disjoint_or_identify",
+          "ReachGEdit.disjoint",
+          "overlapping_unreachable_without_identification",
+          "rLoop",
+          "guard_blocks_addition",
+          "sPre",
+          "sPre_reached",
+          "identification_bypasses_guard",
+          "overlap_reached_from_empty"
+        ]
+      },
+      "sha256": "372c5eeaa08130cfceba51462b773b207999abc822f4417341fdf0b71a9e30b5"
     }
   ],
-  "current_contract": "afe3b49f39ad09c0fd5143accac6337886652eccd2a4b2a9c57c2d0d33d64f2e",
-  "current_scoring": "3cf5a8e459c220ffc78bcec4b0157b99a48f6b7459e9b8e296162fbc3a3c9e82",
+  "current_contract": "372c5eeaa08130cfceba51462b773b207999abc822f4417341fdf0b71a9e30b5",
+  "current_scoring": "e1e462a00202bf43c036b42c0f0499ac7250f66a8058b6cd8b134a70a543223d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -205,6 +282,56 @@
         "score_token": null
       },
       "sha256": "3cf5a8e459c220ffc78bcec4b0157b99a48f6b7459e9b8e296162fbc3a3c9e82"
+    },
+    {
+      "bytes": 1061,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean\",\n    \"sha256\": \"435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean\",\n      \"sha256\": \"435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 590,\n    \"size_bytes\": 32093,\n    \"sorry_count\": 0,\n    \"struct_count\": 8,\n    \"theorem_count\": 28\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+          "sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+            "sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 590,
+          "size_bytes": 32093,
+          "sorry_count": 0,
+          "struct_count": 8,
+          "theorem_count": 28
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e1e462a00202bf43c036b42c0f0499ac7250f66a8058b6cd8b134a70a543223d"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DressingFieldGribovContinuumFence.lean",
+  "artifact": "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DressingFieldGribovContinuumFence.lean",
+      "path": "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean",
       "sha256": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "forms_differ"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DressingFieldGribovContinuumFence.lean at sha256 5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean at sha256 5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,7 +36,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DressingFieldGribovContinuumFence.lean",
+        "path": "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean",
         "sha256": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7"
       }
     ]
@@ -173,10 +173,57 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldGribovContinuumFence.lean"
       ]
+    },
+    {
+      "bytes": 1324,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean\",\n    \"sha256\": \"5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DressingFieldGribovContinuumFence\",\n  \"symbols\": [\n    \"M3\",\n    \"mul\",\n    \"trace\",\n    \"diag\",\n    \"eye\",\n    \"omega1\",\n    \"h23\",\n    \"h12\",\n    \"h23_square\",\n    \"h12_square\",\n    \"omega1_square_and_det\",\n    \"trace_pair\",\n    \"forms_differ\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean at sha256 5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean\",\n      \"sha256\": \"5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean",
+          "sha256": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DressingFieldGribovContinuumFence",
+        "symbols": [
+          "M3",
+          "mul",
+          "trace",
+          "diag",
+          "eye",
+          "omega1",
+          "h23",
+          "h12",
+          "h23_square",
+          "h12_square",
+          "omega1_square_and_det",
+          "trace_pair",
+          "forms_differ"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean at sha256 5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean",
+            "sha256": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7"
+          }
+        ]
+      },
+      "sha256": "701f8bf2206550cf64a702645de3e97e31a4d4bdd151b6966cb0fa979bedeb22"
     }
   ],
-  "current_contract": "fef1d2c091e3aa7f03d86c4c852a82bc6ba208c72b092df748328ad9addfad6e",
-  "current_scoring": "5f90400567352ae45dfd59af6d3b394ecac577b17b22dcd3e381e17c83a55195",
+  "current_contract": "701f8bf2206550cf64a702645de3e97e31a4d4bdd151b6966cb0fa979bedeb22",
+  "current_scoring": "71f1de2a1f12538a36c3820941fc0d0f4df0dba12eb15f87185797acb294bc45",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -333,6 +380,57 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldGribovContinuumFence.lean"
       ]
+    },
+    {
+      "bytes": 1195,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean\",\n    \"sha256\": \"5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 114,\n    \"size_bytes\": 2924,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean\",\n      \"sha256\": \"5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean",
+          "sha256": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 114,
+          "size_bytes": 2924,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldGribovContinuumFence.lean",
+            "sha256": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7"
+          }
+        ]
+      },
+      "sha256": "71f1de2a1f12538a36c3820941fc0d0f4df0dba12eb15f87185797acb294bc45"
     }
   ]
 }

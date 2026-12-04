@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/MajoranaOpenLindbladTransferEnvelope.lean`
+### Lean: `fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean`
 
-- file: [lean4/MajoranaOpenLindbladTransferEnvelope.lean](../../../../../../lean4/MajoranaOpenLindbladTransferEnvelope.lean)
+- file: [fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean](../../../../../../lean4/MajoranaOpenLindbladTransferEnvelope.lean)
 - sha256 (`bytes`): `155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_maj-open-lindblad-transfer-envelope_lean_replay.json (MajoranaOpenLindbladTransferEnvelope), receipt dag/derivations/evidence/lean_receipts/pr_360_review_replay.json (MajoranaOpenLindbladTransferEnvelope), record TFQ-1177
 - replay: `verified`

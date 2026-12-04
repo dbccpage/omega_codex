@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0; lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0; fm/lean/Math/Algebra/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves triangle d1∘d0=0 for any additive group and signed tetrahedral cancellation; PFP-00/boundary-squared-zero already maps this."
@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves triangle Phi1 = |circulation| by weak/strong duality; chord orientation only flips a sign; same as PFP-00/unit-triangle-phi1-equals-abs-circ."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals); lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals); fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the 4-cycle concentration identity and generic certificates but no n-cycle theorem Phi1 = (min_e w_e)|circ|; extends PFP-00 unit-cycle slice."
@@ -83,7 +83,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti, filled_rational_betti, d1_rank_nullity"
+    "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti, filled_rational_betti, d1_rank_nullity"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves rational Betti numbers (1,1) for the cycle and filled cases via rank-nullity."
@@ -99,7 +99,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, oq02_vortex_l1_defect_pos"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, oq02_vortex_l1_defect_pos"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact Omega counterpart (vortex1 = (1,1,1)). Meron framing in the title is not checked."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
    },
    "verdict": "DUPLICATE",
    "reason": "Contrapositive of Omega's coboundary-has-trivial-holonomy theorem; same as PFP-00/nonexact-iff-nonzero-circulation."
@@ -132,7 +132,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves pairwise-solvable/no-global countermodel; LGGR-00/rep-false-green covers the tolerance version."
@@ -149,7 +149,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy (RED soundness)"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy (RED soundness)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "RED half is Omega-proved; GREEN-needs-adequacy and ceiling ladder belong with LGGR-01/af-replay-not-adequacy in a doc ledger (operational spec, not theorem)."
@@ -199,7 +199,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:rayProjection, projection_idempotent, projection_selfadjoint"
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedPreservers.lean:rayProjection, projection_idempotent, projection_selfadjoint"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already has exact rank-one ray projectors; the H^1 bridge is not class-invariant (rho depends on representative), so no new result."
@@ -217,7 +217,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (related exact readout)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (related exact readout)"
    },
    "verdict": "REFERENCE",
    "reason": "Standard finite facts; LGGR-04 notes Omega has no density-operator module; not worth a slice from these toys."
@@ -413,7 +413,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisConstruction.lean:literalRoot"
+    "ref": "fm/lean/WitnessedDifference/GenesisConstruction.lean:literalRoot"
    },
    "verdict": "REFERENCE",
    "reason": "Omega uses '<>' as literal root; packet grammar slice already proposed in PFP-00/packet-grammar."
@@ -429,7 +429,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/OccurrenceLadder.lean (asserted -> irreflexive difference, DER-86)"
+    "ref": "fm/lean/Studies/OccurrenceLadder.lean (asserted -> irreflexive difference, DER-86)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's occurrence ladder already treats irreflexive difference; counting is trivial."
@@ -582,7 +582,7 @@
     "DER-14"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Obstruction.lean",
+    "fm/lean/Math/WitnessedDifference/Obstruction.lean",
     "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean"
    ],
    "est_decls": 7,
@@ -628,7 +628,7 @@
     "DER-51"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Obstruction.lean"
+    "fm/lean/Math/WitnessedDifference/Obstruction.lean"
    ],
    "est_decls": 5,
    "value": "low",

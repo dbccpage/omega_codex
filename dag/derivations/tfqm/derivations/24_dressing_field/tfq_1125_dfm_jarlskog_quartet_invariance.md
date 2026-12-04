@@ -34,7 +34,7 @@ The Lean theorem covers rephasing at one up vertex (and a column bilinear), not 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_ckm_jarlskog_bipartite_dfm_control`
@@ -61,5 +61,5 @@ The Lean theorem covers rephasing at one up vertex (and a column bilinear), not 
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:204`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:178-197`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:178-197`
   - `code/rust/src/ravera_dfm/lib.rs`

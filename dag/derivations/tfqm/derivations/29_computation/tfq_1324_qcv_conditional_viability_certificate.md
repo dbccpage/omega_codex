@@ -41,13 +41,13 @@ viability_nonneg_initial is conditional_viability with nonnegative initial backl
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcSelfObstruction.lean::conditional_viability`
-- `lean4/QcSelfObstruction.lean::conditional_viability_explicit`
-- `lean4/QcSelfObstruction.lean::conditional_viability_instance`
-- `lean4/QcSelfObstruction.lean::level_error_le`
-- `lean4/QcSelfObstruction.lean::explicit_level`
-- `lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial`
-- `lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level`
+- `fm/lean/Studies/QcSelfObstruction.lean::conditional_viability`
+- `fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_explicit`
+- `fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_instance`
+- `fm/lean/Studies/QcSelfObstruction.lean::level_error_le`
+- `fm/lean/Studies/QcSelfObstruction.lean::explicit_level`
+- `fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial`
+- `fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report`
@@ -74,4 +74,4 @@ viability_nonneg_initial is conditional_viability with nonnegative initial backl
 - **Cited Sources**:
   - `dag/derivations/29_computation/quantum_computation_self_obstruction.md:123-136`
   - `dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:51-55`
-  - `lean4/NoisyComputationViabilityCertificate.lean:9-35`
+  - `fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean:9-35`

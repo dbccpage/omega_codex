@@ -5,7 +5,7 @@
 //!
 //! Lean module mirrored:
 //! - `WitnessedDifference.EngineObstructionGate`
-//!   (`lean4/WitnessedDifference/EngineObstructionGate.lean`)
+//!   (`fm/lean/WitnessedDifference/EngineObstructionGate.lean`)
 //!
 //! Exact integers and booleans only; zero floats; zero `unwrap`/`expect`/`panic!`;
 //! 100% checked arithmetic and bounds-checked slice lookups returning typed [`Refused`].

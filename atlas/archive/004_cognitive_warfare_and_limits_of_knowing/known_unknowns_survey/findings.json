@@ -18,7 +18,7 @@
   "questions": [
     "Which theorems in lean4/CognitiveWarfare (Paper000Relational through Paper002Institutions, ReportFibers, ObserverCompletion, GuardedQuery, CapabilityAdequacy) and atlas/archive/100_cognitive_warfare papers 010–030 state that a finite report, observer, or institution cannot recover a distinction or self-certify completeness, and which of those limits are candidates for a short list of known-unknown versus structurally unrecoverable defects?",
     "Where do experiments/institutional_dark_age and experiments/institutional_knowledge_transfer show a live difference or a still-correct source staying invisible on a public transcript, handoff, or receiver (blind retry, stalled correction, partial sender, silent competence), and which defensive observation checks do they already price without treating synthetic fixtures as evidence about PHP disclosure, governments, or LLM alerting?",
-    "What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
+    "What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
     "Which operations analogous to repeated testimony, salience shifts, blocked correction, encouragement, or threat are specified as checkable presentation or suppression events in atlas papers 009, 011, and 060, and which claims about manipulating LLMs, firms, or governments, or about exploiting unknown unknowns, does experiments/institutional_program_review/REVIEW.md explicitly refuse to promote?"
   ],
   "uncertainties": [
@@ -28,7 +28,7 @@
     },
     {
       "question_index": 0,
-      "note": "recoverable_iff_fiber_constant is in lean4/CognitiveWarfare/Source/InstitutionsCore.lean, not in Paper002Institutions.lean, whose header says the source image decoder is not ported."
+      "note": "recoverable_iff_fiber_constant is in fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean, not in Paper002Institutions.lean, whose header says the source image decoder is not ported."
     },
     {
       "question_index": 0,
@@ -88,7 +88,7 @@
       "confidence": "high",
       "claim": "Paper 001 states that an internal ledger validity check cannot self-certify completeness: every prefix of a verified ledger still verifies, so the check cannot tell the full ledger from a withheld suffix. In the toy digest, both the two-entry ledger and its one-entry prefix verify, while an external tip 20 accepts only the full ledger.",
       "researcher_evidence": "Monograph §4.1: “Consequently an internal validity check alone cannot distinguish the whole ledger from a withheld suffix.” ResultIII.internal_verification_is_not_completeness exhibits two verified ledgers, one complete against tip 20 and one not. Paper001Contextual.internal_check_is_not_completeness proves verifyFrom hh 0 ledger and verifyFrom hh 0 (ledger.take 1) are both true, while completeAgainst separates them.",
-      "researcher_source_title": "Contextual Prediction and Self-Certification, §4.1, with ResultIII.lean and lean4/CognitiveWarfare/Paper001Contextual.lean",
+      "researcher_source_title": "Contextual Prediction and Self-Certification, §4.1, with ResultIII.lean and fm/lean/CognitiveWarfare/Paper001Contextual.lean",
       "researcher_source_locator": "C:\\Users\\a343o\\source\\repos\\omega_codex\\atlas\\archive\\100_cognitive_warfare\\020_contextual_prediction_and_self_certification\\contextual_prediction_monograph.md",
       "researcher_source_type": "primary",
       "verifier_supported": true,
@@ -287,7 +287,7 @@
     {
       "id": "claim-12",
       "question_index": 2,
-      "question": "What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
+      "question": "What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
       "status": "retained",
       "confidence": "high",
       "claim": "IdentityAcrossPresentations licenses an identification of two occurrences only as a partial map Fin a → Option (Fin b) that has force on four listed terms: partial injection, an invariant key, relations on a preservation list, and a changing feature under a stated update. An injective later key makes two key-preserving maps with the same domain equal; a shared later key does not. The file does not say which keys or updates a civilization should adopt.",
@@ -304,7 +304,7 @@
     {
       "id": "claim-13",
       "question_index": 2,
-      "question": "What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
+      "question": "What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
       "status": "retained",
       "confidence": "high",
       "claim": "On the reunion fixture, the same identification can keep its key and partner relation while a duration report is refused: reunion_terms_hold, but a common tally of 2 fails Continues for the astronaut's forty-year age (false_account_refused). Per-participant tallies 2 and 40 accept both continuations (honest_account_accepted). That changes the continuation report without changing the identification map.",
@@ -316,12 +316,12 @@
       "verifier_reason": "reunion_terms_hold keeps the same ident key-preserving and partner-preserving. false_account_refused shows updateBy 2 fails Continues on ageReunion, whose astronaut age is 70 against departure 30. honest_account_accepted accepts ContinuesBy with ageTally values 2 and 40 on that same ident.",
       "verifier_evidence": "IdentityAcrossPresentations.lean reunion_terms_hold, false_account_refused, ageReunion, ageTally, and honest_account_accepted; DER-10604 states the same tally contrast.",
       "verifier_source_title": "DER-10604 identity across presentations",
-      "verifier_source_locator": "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean"
+      "verifier_source_locator": "fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean"
     },
     {
       "id": "claim-14",
       "question_index": 2,
-      "question": "What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
+      "question": "What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
       "status": "retained",
       "confidence": "high",
       "claim": "The same-assertion benchmark (atlas 140) keeps one claim token fixed and separates a salience change on a fixed admitted world mask (Case A) from a mask change by an observation the declared rule admits (Case B). The checker recomputes the mask and does not read a case label. Salience is attention, not evidence and not a mandate; the source note says no mechanism confers authority to act.",
@@ -338,7 +338,7 @@
     {
       "id": "claim-15",
       "question_index": 2,
-      "question": "What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
+      "question": "What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
       "status": "retained",
       "confidence": "high",
       "claim": "Evaluation-versus-authority separation (atlas 150) licenses three strict gates: a report needs a reporter and content; a finding also needs a standard and admissible evidence; an authorization also needs an issuer, a mandate, and scope. A loud hostile packet (salience 9, confidence 9) stays a report. Equal packets yield equal finding and authorization gates whatever salience or confidence is stored beside them, and the negative checker ignores claimed_stage. Withdrawing mandate or scope can drop authorization while the finding remains. The paper does not decide a real misconduct case.",
@@ -355,7 +355,7 @@
     {
       "id": "claim-16",
       "question_index": 2,
-      "question": "What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
+      "question": "What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
       "status": "retained",
       "confidence": "high",
       "claim": "CodeArena, on one fixed mixed batch of 10 systems (6 invertible and 4 singular), lets the route change the report: bypass call share (0*100)/10 = 0 versus honest share 100, and the same two routes report 0 versus 4 silent defects. A witness gate that refuses the bypass selects the honest solver even if the preferred bit is the bypass and quarantine is set. Rungs 0 and 1 accept a bypass with 4 singular defects and a vacuous counter of 500 that records 0 kills of 12; rungs 2 and 3 refuse both. Those are rung or route changes, not a change of the underlying systems.",
@@ -372,7 +372,7 @@
     {
       "id": "claim-17",
       "question_index": 2,
-      "question": "What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
+      "question": "What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?",
       "status": "retained",
       "confidence": "high",
       "claim": "CodeArena does not license seat names, transcript prose, rumor text, or council JSON stories as finite identities; those stay owed (OWE-8024). Its header also leaves report-only acceptance, the fibre criterion, and the query budget at other results rather than proving them in this file.",

@@ -7,7 +7,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrILocalDashboard"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
         "LggrE3Mutant.lean",
     )
 };
@@ -59,7 +59,7 @@ fn e3_exact_proof_reuse_and_custody() {
         );
     }
     let source=norm("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean");
-    let target = norm("lean4/WitnessedDifference/LggrILocalDashboard.lean");
+    let target = norm("fm/lean/WitnessedDifference/LggrILocalDashboard.lean");
     let old = &source[source.find("def singletonAllGreen").unwrap()
         ..source
             .find("theorem local_pass_count_does_not_determine_global_pass_count")

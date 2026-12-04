@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/AutoP/AutoPHiddenChordCensus.lean",
+  "artifact": "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/AutoP/AutoPHiddenChordCensus.lean",
+      "path": "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean",
       "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e",
       "language": "Lean 4"
     },
@@ -17,7 +17,7 @@
       "main"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/AutoP/AutoPHiddenChordCensus.lean at sha256 8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean at sha256 8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -26,13 +26,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/AutoP/AutoPHiddenChordCensus.lean",
+        "path": "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean",
         "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e"
       }
     ]
   },
-  "current_contract": "2ddda4c1fa8d9f024bafa9c62aed7734a9666a4290ba4e6a844a045032c2c7ab",
-  "current_scoring": "3303e2ead59ce4a14ba630b802d5de49213d95d4892838706fa99ebe23d14a2c",
+  "current_contract": "bea19859979179870b2bf5f6db2629bb628eca7590fb875dd0ff7b88e1ee9b64",
+  "current_scoring": "4c5d98bb3d2655836bd596816442bde73145136f20c8bb32e1329d4ef59444fd",
   "contract_history": [
     {
       "sha256": "05691dda81d44f725cc2828cd7c58117c23824ebfb14aa0c524600c6c9392c55",
@@ -107,6 +107,43 @@
       "original_paths": [
         "lean4/AutoP/AutoPHiddenChordCensus.lean"
       ]
+    },
+    {
+      "bytes": 1154,
+      "original_paths": [
+        "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean\",\n    \"sha256\": \"8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AutoP:AutoPHiddenChordCensus\",\n  \"symbols\": [\n    \"edgeBits\",\n    \"outerBits\",\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean at sha256 8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean\",\n      \"sha256\": \"8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean",
+          "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AutoP:AutoPHiddenChordCensus",
+        "symbols": [
+          "edgeBits",
+          "outerBits",
+          "main"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean at sha256 8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean",
+            "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e"
+          }
+        ]
+      },
+      "sha256": "bea19859979179870b2bf5f6db2629bb628eca7590fb875dd0ff7b88e1ee9b64"
     }
   ],
   "scoring_history": [
@@ -211,6 +248,57 @@
       "original_paths": [
         "lean4/AutoP/AutoPHiddenChordCensus.lean"
       ]
+    },
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean\",\n    \"sha256\": \"8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 35,\n    \"size_bytes\": 1604,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 3\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean\",\n      \"sha256\": \"8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean",
+          "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 35,
+          "size_bytes": 1604,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 3
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean",
+            "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e"
+          }
+        ]
+      },
+      "sha256": "4c5d98bb3d2655836bd596816442bde73145136f20c8bb32e1329d4ef59444fd"
     }
   ]
 }

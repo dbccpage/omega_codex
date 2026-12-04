@@ -2,7 +2,7 @@
 //! (PGW-WDP-RETENTION-PACKET).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/WitnessedDifference/FiniteDistinction.lean`: `related_refl/symm/trans/mono`,
+//! * `fm/lean/FiniteDistinction.lean`: `related_refl/symm/trans/mono`,
 //!   `related_stable`, `sharp_m5_bound`, `word_kernel_agreement`,
 //!   `strict_refinement_count_lower_bound`, `stabilization_horizon_le_card_sub_b0`,
 //!   `runWord_sharpUpdate_replicate`, `sharp_chain_general_witness`,
@@ -12,7 +12,7 @@
 //!   `unfactored_report_splits_r0`, `rInfinity_iff_word_kernel`,
 //!   `rInfinity_coarsest_congruence`, `stabilized_polyRelated_iff_rInfinity`,
 //!   `minimal_runWord`, `minimal_deterministic_quotient_factorization`.
-//! * `lean4/WitnessedDifference/BehavioralQuotient.lean`: `behavioral_eq_observation`,
+//! * `fm/lean/BehavioralQuotient.lean`: `behavioral_eq_observation`,
 //!   `behavioral_eq_action`, `greatest_invariant_relation`, `bounded_zero_iff_observation`,
 //!   `bounded_succ_iff`, `behavioral_eq_implies_bounded`,
 //!   `stabilized_bounded_relation_iff_behavioral`, `quotient_run`,

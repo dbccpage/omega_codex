@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/ExternalHosts/FixedInterpreter.lean",
+  "artifact": "fm/lean/ExternalHosts/FixedInterpreter.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/ExternalHosts/FixedInterpreter.lean",
+      "path": "fm/lean/ExternalHosts/FixedInterpreter.lean",
       "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
       "language": "Lean 4"
     },
@@ -39,7 +39,7 @@
       "no_mathlib_decider"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/ExternalHosts/FixedInterpreter.lean at sha256 65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34.",
+      "Source identity and static declaration census bound to fm/lean/ExternalHosts/FixedInterpreter.lean at sha256 65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -48,13 +48,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/ExternalHosts/FixedInterpreter.lean",
+        "path": "fm/lean/ExternalHosts/FixedInterpreter.lean",
         "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34"
       }
     ]
   },
-  "current_contract": "4950e2d9753c31b19426512e6c237f1dafb442c64ded55ccaaf1555457b002c6",
-  "current_scoring": "43e01235fca41e5acc7eefcfb04163b89f304d8fd29d968880f477263f90b833",
+  "current_contract": "2ff5e245006d17d778de02a7ae874a02ce2cd71fda4a8c332b827c468bd675d5",
+  "current_scoring": "93c733bfcf0ea151c25cb1b4e83020dcfa6d3327e8e3e984fae2690b2f50acb9",
   "contract_history": [
     {
       "sha256": "4950e2d9753c31b19426512e6c237f1dafb442c64ded55ccaaf1555457b002c6",
@@ -114,6 +114,65 @@
       "original_paths": [
         "lean4/ExternalHosts/FixedInterpreter.lean"
       ]
+    },
+    {
+      "bytes": 1496,
+      "original_paths": [
+        "fm/lean/ExternalHosts/FixedInterpreter.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ExternalHosts/FixedInterpreter.lean\",\n    \"sha256\": \"65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ExternalHosts:FixedInterpreter\",\n  \"symbols\": [\n    \"State\",\n    \"Mark\",\n    \"inst\",\n    \"machine\",\n    \"forget\",\n    \"machine_none\",\n    \"machine_some\",\n    \"step_agrees\",\n    \"halts_agrees\",\n    \"entry\",\n    \"symbol\",\n    \"mainTrack\",\n    \"bottom\",\n    \"digit\",\n    \"pos_bits\",\n    \"nat_bits\",\n    \"canonical_eq\",\n    \"machine_law\",\n    \"markEquiv\",\n    \"radix\",\n    \"tag\",\n    \"faithful_names\",\n    \"fixed_bundle\",\n    \"undecidable\",\n    \"no_mathlib_decider\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ExternalHosts/FixedInterpreter.lean at sha256 65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ExternalHosts/FixedInterpreter.lean\",\n      \"sha256\": \"65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ExternalHosts/FixedInterpreter.lean",
+          "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ExternalHosts:FixedInterpreter",
+        "symbols": [
+          "State",
+          "Mark",
+          "inst",
+          "machine",
+          "forget",
+          "machine_none",
+          "machine_some",
+          "step_agrees",
+          "halts_agrees",
+          "entry",
+          "symbol",
+          "mainTrack",
+          "bottom",
+          "digit",
+          "pos_bits",
+          "nat_bits",
+          "canonical_eq",
+          "machine_law",
+          "markEquiv",
+          "radix",
+          "tag",
+          "faithful_names",
+          "fixed_bundle",
+          "undecidable",
+          "no_mathlib_decider"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ExternalHosts/FixedInterpreter.lean at sha256 65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ExternalHosts/FixedInterpreter.lean",
+            "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34"
+          }
+        ]
+      },
+      "sha256": "2ff5e245006d17d778de02a7ae874a02ce2cd71fda4a8c332b827c468bd675d5"
     }
   ],
   "scoring_history": [
@@ -167,6 +226,57 @@
       "original_paths": [
         "lean4/ExternalHosts/FixedInterpreter.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/ExternalHosts/FixedInterpreter.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ExternalHosts/FixedInterpreter.lean\",\n    \"sha256\": \"65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 180,\n    \"size_bytes\": 7538,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ExternalHosts/FixedInterpreter.lean\",\n      \"sha256\": \"65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ExternalHosts/FixedInterpreter.lean",
+          "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 180,
+          "size_bytes": 7538,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ExternalHosts/FixedInterpreter.lean",
+            "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34"
+          }
+        ]
+      },
+      "sha256": "93c733bfcf0ea151c25cb1b4e83020dcfa6d3327e8e3e984fae2690b2f50acb9"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeFlavorPhaseObstructions.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeFlavorPhaseObstructions.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean",
       "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
       "language": "Lean 4"
     },
@@ -51,7 +51,7 @@
       "pairedReflection_fixed_point_tangent_witness"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeFlavorPhaseObstructions.lean at sha256 e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean at sha256 e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -60,7 +60,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeFlavorPhaseObstructions.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean",
         "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc"
       }
     ]
@@ -349,10 +349,81 @@
       "original_paths": [
         "lean4/Tfqm/GaugeFlavorPhaseObstructions.lean"
       ]
+    },
+    {
+      "bytes": 2372,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean\",\n    \"sha256\": \"e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeFlavorPhaseObstructions\",\n  \"symbols\": [\n    \"contact_normalization\",\n    \"contact_normalization_ne_printed\",\n    \"four_form_on_three_dimensions\",\n    \"invariant_derivative\",\n    \"commuting_operator_preserves_weight\",\n    \"commuting_diagonal_has_no_distinct_weight_entry\",\n    \"realPath\",\n    \"complexPath\",\n    \"phaseDiagonal\",\n    \"complex_phase_unit_modulus\",\n    \"realPath_isHermitian\",\n    \"phaseDiagonal_unitary\",\n    \"shared_phase_removal\",\n    \"shared_left_unitary_cancels\",\n    \"real_mixing_matrix\",\n    \"real_matrix_quartet_zero\",\n    \"realPath_orthogonal_diagonalization\",\n    \"real_sandwich_complexification\",\n    \"phase_lift_diagonalizes\",\n    \"shared_phase_mixing_quartet_zero\",\n    \"phase_lift_unitary\",\n    \"shared_phase_pair_has_real_mixing\",\n    \"realPath_determinant\",\n    \"geometric_mean_couplings_change_determinant\",\n    \"trefoil_orbifold_euler\",\n    \"omitted_cabibbo_term_exceeds_fifty_errors\",\n    \"printed_alpha_pull\",\n    \"volumeRatioFourth\",\n    \"volume_ratio_scale_power\",\n    \"TenCoordinates\",\n    \"pairedReflectionSigns\",\n    \"pairedReflection\",\n    \"pairedReflection_orthogonal\",\n    \"pairedReflection_determinant\",\n    \"pairedReflection_in_SO10\",\n    \"pairedReflection_does_not_preserve_standard_J\",\n    \"pairedReflection_fixed_point_tangent_witness\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean at sha256 e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean\",\n      \"sha256\": \"e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean",
+          "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeFlavorPhaseObstructions",
+        "symbols": [
+          "contact_normalization",
+          "contact_normalization_ne_printed",
+          "four_form_on_three_dimensions",
+          "invariant_derivative",
+          "commuting_operator_preserves_weight",
+          "commuting_diagonal_has_no_distinct_weight_entry",
+          "realPath",
+          "complexPath",
+          "phaseDiagonal",
+          "complex_phase_unit_modulus",
+          "realPath_isHermitian",
+          "phaseDiagonal_unitary",
+          "shared_phase_removal",
+          "shared_left_unitary_cancels",
+          "real_mixing_matrix",
+          "real_matrix_quartet_zero",
+          "realPath_orthogonal_diagonalization",
+          "real_sandwich_complexification",
+          "phase_lift_diagonalizes",
+          "shared_phase_mixing_quartet_zero",
+          "phase_lift_unitary",
+          "shared_phase_pair_has_real_mixing",
+          "realPath_determinant",
+          "geometric_mean_couplings_change_determinant",
+          "trefoil_orbifold_euler",
+          "omitted_cabibbo_term_exceeds_fifty_errors",
+          "printed_alpha_pull",
+          "volumeRatioFourth",
+          "volume_ratio_scale_power",
+          "TenCoordinates",
+          "pairedReflectionSigns",
+          "pairedReflection",
+          "pairedReflection_orthogonal",
+          "pairedReflection_determinant",
+          "pairedReflection_in_SO10",
+          "pairedReflection_does_not_preserve_standard_J",
+          "pairedReflection_fixed_point_tangent_witness"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean at sha256 e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean",
+            "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc"
+          }
+        ]
+      },
+      "sha256": "c4a96c7c7add8a19c2bafc595d7217079e1e8a8600b7fd69140f768da543a231"
     }
   ],
-  "current_contract": "fdaf376ada90e4995acd17b58daa3052ac3ee7e0194c648c2f6b605ae24d54e7",
-  "current_scoring": "a7981c2a175197784cc61cd3b2f0514a3e957371391575bf982486e6dd4b479a",
+  "current_contract": "c4a96c7c7add8a19c2bafc595d7217079e1e8a8600b7fd69140f768da543a231",
+  "current_scoring": "57c9edd2a6a2ae5f3f7a06f342d65e19dd2b4944e97ae74a10a1c7080b50bca6",
   "history_order": "Append order; earlier records preserved.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -574,6 +645,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeFlavorPhaseObstructions.lean"
       ]
+    },
+    {
+      "bytes": 1201,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean\",\n    \"sha256\": \"e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 320,\n    \"size_bytes\": 15068,\n    \"theorem_count\": 30,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean\",\n      \"sha256\": \"e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean",
+          "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 320,
+          "size_bytes": 15068,
+          "theorem_count": 30,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeFlavorPhaseObstructions.lean",
+            "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc"
+          }
+        ]
+      },
+      "sha256": "57c9edd2a6a2ae5f3f7a06f342d65e19dd2b4944e97ae74a10a1c7080b50bca6"
     }
   ]
 }

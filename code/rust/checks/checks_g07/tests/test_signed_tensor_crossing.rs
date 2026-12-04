@@ -1606,7 +1606,7 @@ fn test_fi16_live_axiom_and_bypass_census_on_m2_lean_modules() {
             "fm/lean/Math/Computation/SignedTensorCrossing.lean",
             "fm/lean/Math/Computation/SignedSumCount.lean",
             "fm/lean/Math/Computation/CountDerivLowerBounds.lean",
-            "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+            "fm/lean/ConstructiveRationalHost.lean",
         ],
     );
 

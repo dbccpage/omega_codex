@@ -5,12 +5,41 @@ import csv
 import hashlib
 import io
 import json
+import subprocess
 import tempfile
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
 
 from audit import REPO, git, pinned, pinned_blobs, tree
 from source_taxonomy import COHORT, COLUMNS, MAP, REGISTER, current_owner, lean_tree
+
+PLACED_DISPOSITIONS = {
+    "moved",
+    "already_at_destination",
+    "companion_moved",
+    "already_relocated_before_this_move",
+}
+
+
+def placement_homes(revision):
+    """Map a source moved by this placement to its recorded home.
+
+    Revisions from before the ledger omit it. The cohort blob stays in
+    ``source_blob``; the witness body is the file now at the recorded home.
+    """
+    try:
+        text = pinned(revision, "dag/lean4_fm_placement.tsv")
+    except subprocess.CalledProcessError:
+        return {}
+    homes = {}
+    for line in text.splitlines()[1:]:
+        parts = line.split("\t")
+        if len(parts) < 4:
+            continue
+        source, dest, _blob, disposition = parts[:4]
+        if disposition in PLACED_DISPOSITIONS and source != dest:
+            homes[source] = dest
+    return homes
 
 
 def verified_edition(revision):
@@ -22,6 +51,7 @@ def verified_edition(revision):
     if any(p.startswith("lean4/") and p not in sources for p in current):
         raise ValueError("New lean4 source outside the reviewed cohort")
     aliases = json.loads(pinned(revision, MAP))
+    placed = placement_homes(revision)
     peers = defaultdict(set)
     for path, blob in current.items():
         peers[blob].add(path)
@@ -36,7 +66,11 @@ def verified_edition(revision):
         source = row["source"]
         if source in entries or row["source_blob"] != sources.get(source):
             raise ValueError(f"Duplicate source or wrong original Git blob: {source}")
-        home = current_owner(source, sources[source], current, aliases)
+        witness = sources[source]
+        recorded_home = aliases.get(source, source)
+        if source in placed and recorded_home != source and recorded_home in current:
+            witness = current[recorded_home]
+        home = current_owner(source, witness, current, aliases)
         if home != row["current_home"] or current[home] != row["current_blob"]:
             raise ValueError(f"Incorrect canonical source: {source} -> {home}")
         listed = "|".join(sorted(peers[current[home]] - {home}))

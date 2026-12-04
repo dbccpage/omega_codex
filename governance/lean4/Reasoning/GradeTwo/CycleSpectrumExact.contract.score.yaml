@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeTwo/CycleSpectrumExact.lean",
+  "artifact": "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeTwo/CycleSpectrumExact.lean",
+      "path": "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean",
       "sha256": "8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/CycleSpectrumExact.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeTwo/CycleSpectrumExact.lean",
+        "path": "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean",
         "sha256": "8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeTwo/CycleSpectrumExact.lean (24 lines, 901 bytes): 3 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean (24 lines, 901 bytes): 3 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -68,10 +68,47 @@
         ]
       },
       "sha256": "1ae2ea3a657c23f724ea18d23120ff7e236a1fa9da086c276a68e196e4830345"
+    },
+    {
+      "bytes": 1162,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean\",\n    \"sha256\": \"8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/CycleSpectrumExact.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean\",\n      \"sha256\": \"8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean (24 lines, 901 bytes): 3 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rootFive\",\n    \"root_five_square\",\n    \"root_five_positive\",\n    \"concentrated_ground_exact\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean",
+          "sha256": "8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/CycleSpectrumExact.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean",
+            "sha256": "8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean (24 lines, 901 bytes): 3 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rootFive",
+          "root_five_square",
+          "root_five_positive",
+          "concentrated_ground_exact"
+        ]
+      },
+      "sha256": "61a397cd5adac28d05370d55a7b3db3358d797f378f7faa8c81aacb41b6da067"
     }
   ],
-  "current_contract": "1ae2ea3a657c23f724ea18d23120ff7e236a1fa9da086c276a68e196e4830345",
-  "current_scoring": "4e33754d379430d64121337a99b486d1961345a0282d88d7f2bd86d6524f381f",
+  "current_contract": "61a397cd5adac28d05370d55a7b3db3358d797f378f7faa8c81aacb41b6da067",
+  "current_scoring": "25c64df20ae081c6f4b21fc9307d1e4493a60646772bf359aa7c06b2fecb4345",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -125,6 +162,56 @@
         "score_token": null
       },
       "sha256": "4e33754d379430d64121337a99b486d1961345a0282d88d7f2bd86d6524f381f"
+    },
+    {
+      "bytes": 1045,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean\",\n    \"sha256\": \"8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean\",\n      \"sha256\": \"8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 1,\n    \"line_count\": 24,\n    \"size_bytes\": 901,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean",
+          "sha256": "8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeTwo/CycleSpectrumExact.lean",
+            "sha256": "8719fee647904d8fd64e49afb7178da3ef40e0e73e5ad666a45073ef1fda04ab"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 1,
+          "line_count": 24,
+          "size_bytes": 901,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "25c64df20ae081c6f4b21fc9307d1e4493a60646772bf359aa7c06b2fecb4345"
     }
   ]
 }

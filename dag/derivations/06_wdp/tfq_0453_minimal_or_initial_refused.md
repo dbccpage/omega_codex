@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `677ff5ab-6652-5c00-bbf4-9c8d2c9479d7`  
 > **Parent Derivation(s)**: TFQ-0451  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`lean4/WitnessedDifference/WdpBatch7.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`fm/lean/WitnessedDifference/WdpBatch7.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/rejection_and_compression.py` (`verify_stuttered_process_not_state_minimal`)  
 
 ---
@@ -60,8 +60,8 @@ Establish non-existence of homomorphisms from self-loops to clocks and refute st
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch7`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch7.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch7Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch7.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch7.no_hom_from_self_loop_to_strict_clock`

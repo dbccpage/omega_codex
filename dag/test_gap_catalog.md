@@ -50,15 +50,15 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-03: Missing Response Matrix Calculator in Trotter Characteristic Polynomials (DER-49)
 
 - **Severity**: `CRITICAL`
-- **Affected Files**: `lean4/WitnessedDifference/TrotterCharPoly.lean, dag/derivation_dag.json`
-- **Description**: The header of lean4/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: 'This file does not build the response matrix and does not derive a characteristic polynomial. The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.' However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ directory is completely absent. All 33 theorems in TrotterCharPoly.lean only evaluate constant fraction identities of the form a * num - b * den = 0 via rfl (e.g., evalCleared 21 10 m1_root_pos1 = 0 checks 21*10 - 10*21 = 0).
+- **Affected Files**: `fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean, dag/derivation_dag.json`
+- **Description**: The header of fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: 'This file does not build the response matrix and does not derive a characteristic polynomial. The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.' However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ directory is completely absent. All 33 theorems in TrotterCharPoly.lean only evaluate constant fraction identities of the form a * num - b * den = 0 via rfl (e.g., evalCleared 21 10 m1_root_pos1 = 0 checks 21*10 - 10*21 = 0).
 - **Epistemic Impact**: DER-49 is cataloged as PERFECTED, but its declared computational calculator was never integrated into omega_codex.
 - **Remediation**: Port code/trotter_characteristic_polynomials.py from reference Repository B into scripts/ or a dedicated package, and bind dedicated unit tests in tests/.
 
 ### VULN-04: Integer Linear Arithmetic Substitutions in Discrete Gauss-Bonnet (DER-53) and Cohomology (DER-55)
 
 - **Severity**: `HIGH`
-- **Affected Files**: `lean4/WitnessedDifference/DiscreteGaussBonnet.lean, lean4/WitnessedDifference/HigherSimplicialCohomology.lean`
+- **Affected Files**: `fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean, fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean`
 - **Description**: In DiscreteGaussBonnet.lean:201-206, discrete_gauss_bonnet_triangulated_surface is a 4-variable integer linear identity 6*V - sumK = 6*(V - E + F) discharged in one step by the integer linear arithmetic tactic omega from hypotheses 2*E = 3*F and sumK = 2*E. There is no triangulated geometric surface, curvature form, or boundary operator. In HigherSimplicialCohomology.lean, Euler characteristics are proven by 'by decide' on static integer arithmetic expressions ((4:Int) - 6 + 4 = 2, (6:Int) - 12 + 8 = 2, (5:Int) - 10 + 10 - 5 = 0) on single Platonic simplices.
 - **Epistemic Impact**: Mathematical prose discusses continuum Regge calculus and General Relativity, whereas formal proofs operate strictly on static integer arithmetic expressions over single small graphs.
 - **Remediation**: Implement generic simplicial mesh data structures and boundary operators in Python and Lean to verify deficit angle sums on non-equilateral and multi-cell meshes.
@@ -66,8 +66,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-05: Memoryless Refusal Register in Primitive Difference (DER-01)
 
 - **Severity**: `MEDIUM`
-- **Affected Files**: `lean4/PrimitiveDifference.lean`
-- **Description**: In lean4/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.
+- **Affected Files**: `fm/lean/PrimitiveDifference.lean`
+- **Description**: In fm/lean/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.
 - **Epistemic Impact**: Downstream prose describes cumulative refusal tracking, whereas the formalized code implements a stateless check.
 - **Remediation**: Formalize stateful refusal registers accumulating historical candidate maps over input sequences, with tests verifying persistence across sequential updates.
 
@@ -90,7 +90,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-08: Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)
 
 - **Severity**: `MEDIUM`
-- **Affected Files**: `lean4/AdmissionReplay.lean, lean4/WitnessedDifference/GuardedHistoryCoherence.lean, dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`
+- **Affected Files**: `fm/lean/Studies/AdmissionReplay.lean, fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean, dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`
 - **Description**: Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.
 - **Epistemic Impact**: Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.
 - **Remediation**: Author property-based simulation suites sweeping across non-zero cost vectors and multi-locus configurations.
@@ -29511,7 +29511,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-11021 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634.
-- *Boundaries & Assumptions*: Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Boundaries & Assumptions*: Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (fm/lean/Math/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.

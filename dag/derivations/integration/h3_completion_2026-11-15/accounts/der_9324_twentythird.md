@@ -2,7 +2,7 @@
 
 Finite home for the twenty-third gap on one triple. The cost is `n` plus the least shift sum on that triple. Equality with Phi_1 is not stated. That clause stays open as OWE-37.
 
-Lean module: `lean4/WitnessedDifference/H3DischargeTwentythird.lean`, namespace `WitnessedDifference.H3DischargeTwentythird`.
+Lean module: `fm/lean/WitnessedDifference/H3DischargeTwentythird.lean`, namespace `WitnessedDifference.H3DischargeTwentythird`.
 Rust checks: `code/rust/checks/checks_g10/src/h3_discharge_twentythird.rs` and `code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs`.
 Library path for the check: `checks_g10::h3_discharge_twentythird`.
 

@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
    },
    "verdict": "DUPLICATE",
    "reason": "Instance of equal report / opposite decision gives no decoder; Omega proves it generally (TFQ-0626)."
@@ -68,7 +68,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; fm/lean/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as registry L57-textbook-02/map-factors-fiberconstant; Omega has it choice-free (DER-11, TFQ-0626)."
@@ -85,7 +85,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction (analogous, different object)"
+    "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction (analogous, different object)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Helly-2 failure for action intersection is not in Omega; DER-52 has the parity-section analogue only. Decidable fixture."
@@ -156,7 +156,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already separates evaluation from authorization (also registry L57-research-00/authorization-not-correctness)."
@@ -173,7 +173,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Post-processing of an equal report cannot restore a decision: exactly Omega's lemma."
@@ -190,7 +190,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
    },
    "verdict": "REFERENCE",
    "reason": "Concrete instance of an existing Omega lemma; only its fixture value would be new."
@@ -207,7 +207,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:concrete_binary_decoder,blind_observer_collision"
+    "ref": "fm/lean/LocalCompatibility.lean:concrete_binary_decoder,blind_observer_collision"
    },
    "verdict": "REFERENCE",
    "reason": "Same family as registry L57-textbook-02/inst-exceeds-example and inst-correspondence-matters (already queued); do not integrate twice."
@@ -436,7 +436,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "DER-53 (lean4/WitnessedDifference/DiscreteGaussBonnet.lean)"
+    "ref": "DER-53 (fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean)"
    },
    "verdict": "REFERENCE",
    "reason": "Classical exposition; Omega already has the combinatorial Gauss-Bonnet / Regge deficit split."
@@ -549,7 +549,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ActionSufficiency.lean",
+    "fm/lean/Math/WitnessedDifference/ActionSufficiency.lean",
     "docs/wdp_action_sufficiency_verification.json",
     "dag node NEW-A01 (DERIVED)",
     "dag/derivations/06_wdp/<new>_action_sufficiency.md"
@@ -575,7 +575,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ActionSufficiency.lean (fixture section) or lean4/WitnessedDifference/ActionAcquisitionFixture.lean",
+    "fm/lean/Math/WitnessedDifference/ActionSufficiency.lean (fixture section) or lean4/WitnessedDifference/ActionAcquisitionFixture.lean",
     "dag node NEW-A02"
    ],
    "dag_attach": [

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/CognitiveWarfare/Source/FiberMinimax.lean",
+  "artifact": "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/CognitiveWarfare/Source/FiberMinimax.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean",
       "sha256": "d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b",
       "language": "Lean 4"
     },
@@ -18,7 +18,7 @@
       "attained_minimax"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/FiberMinimax.lean at sha256 d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b.",
+      "Source identity and static declaration census bound to fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean at sha256 d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -27,13 +27,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/CognitiveWarfare/Source/FiberMinimax.lean",
+        "path": "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean",
         "sha256": "d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b"
       }
     ]
   },
-  "current_contract": "cf647ba641280bc9f2df2f6217901d2c0ae70f2f19064298d5f0d74fc030d0ad",
-  "current_scoring": "69e4248de936e118251e243cde03cc3e1b92ed776bf1f4cc15ec0d62016a4075",
+  "current_contract": "60aa257c1a6a2ac515d76ed8e63b4d93c19fda6842b6a7508cb77298cde4a4af",
+  "current_scoring": "12bad175012078574920aafafe769c26eec23ae8d7fcfeff991f2b1bb4ab606b",
   "contract_history": [
     {
       "sha256": "cf647ba641280bc9f2df2f6217901d2c0ae70f2f19064298d5f0d74fc030d0ad",
@@ -72,6 +72,44 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Source/FiberMinimax.lean"
       ]
+    },
+    {
+      "bytes": 1211,
+      "original_paths": [
+        "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean\",\n    \"sha256\": \"d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:FiberMinimax\",\n  \"symbols\": [\n    \"Within\",\n    \"midpoint_within\",\n    \"endpoints_force_radius\",\n    \"attained_minimax\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean at sha256 d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean\",\n      \"sha256\": \"d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean",
+          "sha256": "d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:FiberMinimax",
+        "symbols": [
+          "Within",
+          "midpoint_within",
+          "endpoints_force_radius",
+          "attained_minimax"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean at sha256 d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean",
+            "sha256": "d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b"
+          }
+        ]
+      },
+      "sha256": "60aa257c1a6a2ac515d76ed8e63b4d93c19fda6842b6a7508cb77298cde4a4af"
     }
   ],
   "scoring_history": [
@@ -125,6 +163,57 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Source/FiberMinimax.lean"
       ]
+    },
+    {
+      "bytes": 1189,
+      "original_paths": [
+        "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean\",\n    \"sha256\": \"d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 43,\n    \"size_bytes\": 1723,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 4\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean\",\n      \"sha256\": \"d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean",
+          "sha256": "d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 43,
+          "size_bytes": 1723,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 4
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean",
+            "sha256": "d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b"
+          }
+        ]
+      },
+      "sha256": "12bad175012078574920aafafe769c26eec23ae8d7fcfeff991f2b1bb4ab606b"
     }
   ]
 }

@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16394. Recovered claim (medium value): checker_sound: an accepted AutoP core expression has a derivation in the declared typing relation Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Core.lean:checker_sound) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "2722eb35d3aaf042a3eac6e35420c0bb76eb91104cfa4b2aef14a280548f1d7a",
+  "statement": "Discharged by DER-16394. Recovered claim (medium value): checker_sound: an accepted AutoP core expression has a derivation in the declared typing relation Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (fm/lean/AutoP/AutoPFinite/Core.lean:checker_sound) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "23793594c457362806d46c09595084882db0dbd0cf2270855d83e20377259bbf",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

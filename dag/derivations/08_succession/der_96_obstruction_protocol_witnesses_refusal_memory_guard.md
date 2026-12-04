@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.ObstructionProtocolWitnesses"
-lean_file: "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean"
+lean_file: "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json"
 parents:
   - "OWE-01"
@@ -104,7 +104,7 @@ the result is DER-88's `pairState`, which is overlapping. `overlap_reached_from_
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ObstructionProtocolWitnesses` in `lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json`: 28 theorems, axiom tally Quot.sound, propext: 15; none: 5; propext: 8. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.ObstructionProtocolWitnesses` in `fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json`: 28 theorems, axiom tally Quot.sound, propext: 15; none: 5; propext: 8. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 28 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

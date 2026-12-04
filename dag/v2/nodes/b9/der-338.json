@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+      "file": "fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.HiddenChordSquare",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/HiddenChordSquare.verification.json",

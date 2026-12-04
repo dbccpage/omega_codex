@@ -27,7 +27,7 @@
       {
         "module": "FermionSignImaginaryMuRealDet",
         "dag_node": "FSP-IMAGINARY-MU-REAL-DET",
-        "source": "lean4/FermionSignImaginaryMuRealDet.lean",
+        "source": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
         "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c",
         "exit_code": 0,
         "anchors": [

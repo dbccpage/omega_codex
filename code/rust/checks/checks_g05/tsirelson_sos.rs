@@ -24,7 +24,7 @@
 //! p = A0 A1 B0 B1 and q = A0 A1 B1 B0, the identity
 //! 8I - S^2 = (I + p)^dagger (I + p) + (I - q)^dagger (I - q) holds (it uses neither i nor
 //! 1/2); it is checked here on every operator instance, and the Lean module
-//! lean4/WitnessedDifference/TsirelsonOperatorSOS.lean carries it in any ring with a star
+//! fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean carries it in any ring with a star
 //! map (additive, product-reversing, unital).
 //!
 //! Conductor. For each n in 1..N_MAX the check returns a certificate, re-checked exactly:

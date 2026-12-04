@@ -28,9 +28,9 @@ Case analysis over Bool; prints propext.
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible`
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize`
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity`
 
 ### Rust Certifiers
 - *none*
@@ -52,6 +52,6 @@ Case analysis over Bool; prints propext.
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/Terminal.lean:155-155`
-  - `lean4/AuthIncompleteness/Terminal.lean:160-162`
-  - `lean4/AuthIncompleteness/Terminal.lean:187-195`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:155-155`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:160-162`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:187-195`

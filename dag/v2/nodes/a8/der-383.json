@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/EffectAckCrash.lean",
+      "file": "fm/lean/WitnessedDifference/EffectAckCrash.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EffectAckCrash",
       "receipt_path": "dag/derivations/06_wdp/effect_ack_crash/evidence/lean_receipts/effect_ack_crash.json",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "file": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ResidueRefinement",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.compat-4.33.json",
@@ -79,8 +79,8 @@
   ],
   "revision": 5,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c exploratory operational slice, claim_version v1; imports Reasoning.ReportClosure and Reasoning.ReportDescent; dependencies within propext and Quot.sound): isolates a strictly finite operational report-descent question with zero interpretive or experiential claims, leaving OWE-11004 completely open. Given transmitted : Fin n -> K and allowed : Fin n -> (Fin k -> Bool), defines ContinuationEquiv, ContinuationDescends, and RecoversContinuation; establishes constructive descent equivalence via bounded lookup findContinuation (findContinuation_spec, continuation_descends_iff_fibre_constant) and joint supplementary recovery equivalence (recoversContinuation_iff_joint_fibre_constant); establishes the exact pigeonhole cardinality lower bound j <= m for any supplementary channel supp : Fin n -> Fin m separating j distinct continuation profiles inside one transmitted fibre (continuation_channel_lower_bound); and exhibits concrete minimal-cardinality witnesses at n = 2 (m_min = 2) and n = 3 (m_min = 3) (twoState_continuation_recovery_exact_min, threeState_continuation_recovery_exact_min). Replayed in exact Rust with exhaustive falsification of all 2^3 = 8 binary channels at n = 3 and killed Lean mutation M06.",
-  "statement_sha256": "511d03723f2c0074defaf8d16336730090f0c9c625ec6c27778748f0c93ba504",
+  "statement": "In fm/lean/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c exploratory operational slice, claim_version v1; imports Reasoning.ReportClosure and Reasoning.ReportDescent; dependencies within propext and Quot.sound): isolates a strictly finite operational report-descent question with zero interpretive or experiential claims, leaving OWE-11004 completely open. Given transmitted : Fin n -> K and allowed : Fin n -> (Fin k -> Bool), defines ContinuationEquiv, ContinuationDescends, and RecoversContinuation; establishes constructive descent equivalence via bounded lookup findContinuation (findContinuation_spec, continuation_descends_iff_fibre_constant) and joint supplementary recovery equivalence (recoversContinuation_iff_joint_fibre_constant); establishes the exact pigeonhole cardinality lower bound j <= m for any supplementary channel supp : Fin n -> Fin m separating j distinct continuation profiles inside one transmitted fibre (continuation_channel_lower_bound); and exhibits concrete minimal-cardinality witnesses at n = 2 (m_min = 2) and n = 3 (m_min = 3) (twoState_continuation_recovery_exact_min, threeState_continuation_recovery_exact_min). Replayed in exact Rust with exhaustive falsification of all 2^3 = 8 binary channels at n = 3 and killed Lean mutation M06.",
+  "statement_sha256": "16a949380c613ccf0e9f5838c7642a2a2738b441fc25430a5a5a4278060fd2b2",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

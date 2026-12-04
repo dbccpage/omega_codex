@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeTwoAgentSix.lean",
+  "source": "fm/lean/Reasoning/GradeTwoAgentSix.lean",
   "source_sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8",
   "direct_imports": {
-    "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
+    "fm/lean/Math/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
   },
   "import_closure": {
-    "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
+    "fm/lean/Math/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

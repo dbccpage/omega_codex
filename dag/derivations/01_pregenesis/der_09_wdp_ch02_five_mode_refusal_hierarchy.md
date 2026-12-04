@@ -56,7 +56,7 @@ On duplicate inputs, silent refusal and external meta-markers leave data state u
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `RetentionAndRefusal`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `RetentionAndRefusal` (`lean4/RetentionAndRefusal.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/sameness_and_refinement.py`.
+Establish and check the invariant declarations in `RetentionAndRefusal` (`fm/lean/RetentionAndRefusal.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/sameness_and_refinement.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `RetentionAndRefusal` (`5` checked declaration(s)) and the executable checks in `code/python/src/wdp/sameness_and_refinement.py` within the declared finite discrete model.
@@ -70,7 +70,7 @@ Establish and check the invariant declarations in `RetentionAndRefusal` (`lean4/
 
 ### 2.1 Lean 4 Module
 - **Module**: `RetentionAndRefusal`
-- **Source File**: `lean4/RetentionAndRefusal.lean`
+- **Source File**: `fm/lean/RetentionAndRefusal.lean`
 - **Verification Receipt**: `dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

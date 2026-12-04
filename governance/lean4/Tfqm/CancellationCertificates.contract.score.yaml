@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CancellationCertificates.lean",
+  "artifact": "fm/lean/Math/Tfqm/CancellationCertificates.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CancellationCertificates.lean",
+      "path": "fm/lean/Math/Tfqm/CancellationCertificates.lean",
       "sha256": "fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60",
       "language": "Lean 4"
     },
@@ -41,7 +41,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CancellationCertificates.lean at sha256 fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CancellationCertificates.lean at sha256 fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -50,7 +50,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CancellationCertificates.lean",
+        "path": "fm/lean/Math/Tfqm/CancellationCertificates.lean",
         "sha256": "fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60"
       }
     ]
@@ -259,10 +259,71 @@
       "original_paths": [
         "lean4/Tfqm/CancellationCertificates.lean"
       ]
+    },
+    {
+      "bytes": 1942,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CancellationCertificates.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CancellationCertificates.lean\",\n    \"sha256\": \"fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CancellationCertificates\",\n  \"symbols\": [\n    \"two_power_minimal_cancellation_length\",\n    \"two_power_minimal_length_is_two\",\n    \"is_pairable_length\",\n    \"two_power_length_is_pairable\",\n    \"conductor_3_minimal_cancellation_length\",\n    \"conductor_3_minimal_length_is_three\",\n    \"length_3_not_pairable\",\n    \"conductor_5_minimal_cancellation_length\",\n    \"conductor_5_minimal_length_is_five\",\n    \"length_5_not_pairable\",\n    \"foundational_targets_count\",\n    \"unpairable_targets_count\",\n    \"recorded_unpairable_count_is_three\",\n    \"unpairable_count_in_bounds\",\n    \"first_unpairable_length\",\n    \"first_unpairable_length_is_three\",\n    \"intensity\",\n    \"quadratic_sorkin_identity\",\n    \"sorkin_does_not_require_amplitude_cancellation\",\n    \"Eisenstein\",\n    \"eadd\",\n    \"emul\",\n    \"eone\",\n    \"omega3\",\n    \"regular_triangle_sum\",\n    \"triangle_model_nontrivial\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CancellationCertificates.lean at sha256 fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CancellationCertificates.lean\",\n      \"sha256\": \"fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CancellationCertificates.lean",
+          "sha256": "fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CancellationCertificates",
+        "symbols": [
+          "two_power_minimal_cancellation_length",
+          "two_power_minimal_length_is_two",
+          "is_pairable_length",
+          "two_power_length_is_pairable",
+          "conductor_3_minimal_cancellation_length",
+          "conductor_3_minimal_length_is_three",
+          "length_3_not_pairable",
+          "conductor_5_minimal_cancellation_length",
+          "conductor_5_minimal_length_is_five",
+          "length_5_not_pairable",
+          "foundational_targets_count",
+          "unpairable_targets_count",
+          "recorded_unpairable_count_is_three",
+          "unpairable_count_in_bounds",
+          "first_unpairable_length",
+          "first_unpairable_length_is_three",
+          "intensity",
+          "quadratic_sorkin_identity",
+          "sorkin_does_not_require_amplitude_cancellation",
+          "Eisenstein",
+          "eadd",
+          "emul",
+          "eone",
+          "omega3",
+          "regular_triangle_sum",
+          "triangle_model_nontrivial",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CancellationCertificates.lean at sha256 fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CancellationCertificates.lean",
+            "sha256": "fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60"
+          }
+        ]
+      },
+      "sha256": "db13f6c41e2cc68ea8b4627b01ccb8b1b751e93d8e7b330dc886b38451456968"
     }
   ],
-  "current_contract": "065cc7346b93018075a2717ff4811a1219992013da8f47ac090ee75014feb665",
-  "current_scoring": "2ef4b21af9d272a6a7081be80f4bf7cb4c49292992eccacea5984be09b426505",
+  "current_contract": "db13f6c41e2cc68ea8b4627b01ccb8b1b751e93d8e7b330dc886b38451456968",
+  "current_scoring": "d573b4863ae0a354a5811cfdaf9ff16c5f28a26a4e87c56bdc301e076ecb8551",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -478,6 +539,57 @@
       "original_paths": [
         "lean4/Tfqm/CancellationCertificates.lean"
       ]
+    },
+    {
+      "bytes": 1178,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CancellationCertificates.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CancellationCertificates.lean\",\n    \"sha256\": \"fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 104,\n    \"size_bytes\": 3341,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 27\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CancellationCertificates.lean\",\n      \"sha256\": \"fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CancellationCertificates.lean",
+          "sha256": "fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 104,
+          "size_bytes": 3341,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 27
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CancellationCertificates.lean",
+            "sha256": "fe37140a4073ffd0dd959f64d7eabae758f6cea059a313b95bf4d2bdd510bf60"
+          }
+        ]
+      },
+      "sha256": "d573b4863ae0a354a5811cfdaf9ff16c5f28a26a4e87c56bdc301e076ecb8551"
     }
   ]
 }

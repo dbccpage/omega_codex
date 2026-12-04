@@ -227,7 +227,7 @@ fn fixed_lift_minima() {
 
 #[test]
 fn definitions_agree_with_the_lean_source() {
-    let path = codex_check_common::repo_path("lean4/WitnessedDifference/RelativeHolonomyBridge.lean");
+    let path = codex_check_common::repo_path("fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean");
     let src = std::fs::read_to_string(&path).unwrap().replace("\r\n", "\n");
     for line in [
         "  max (max (min d1 d2) (max d1 d2 - min d1 d2)) (N - max d1 d2)\n",

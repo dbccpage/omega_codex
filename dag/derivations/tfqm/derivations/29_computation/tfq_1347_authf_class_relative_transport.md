@@ -33,12 +33,12 @@ Pure logic over predicates and Bool functions; no Mathlib import. If the allowed
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides`
-- `lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider`
-- `lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction`
-- `lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction`
-- `lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider`
-- `lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer`
+- `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides`
+- `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider`
+- `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction`
+- `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction`
+- `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider`
+- `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer`
 
 ### Rust Certifiers
 - *none*
@@ -61,9 +61,9 @@ Pure logic over predicates and Bool functions; no Mathlib import. If the allowed
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/GlobalLift.lean:35-37`
-  - `lean4/AuthIncompleteness/GlobalLift.lean:41-43`
-  - `lean4/AuthIncompleteness/GlobalLift.lean:47-50`
-  - `lean4/AuthIncompleteness/GlobalLift.lean:54-60`
-  - `lean4/AuthIncompleteness/GlobalLift.lean:64-81`
-  - `lean4/AuthIncompleteness/GlobalLift.lean:86-97`
+  - `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:35-37`
+  - `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:41-43`
+  - `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:47-50`
+  - `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:54-60`
+  - `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:64-81`
+  - `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:86-97`

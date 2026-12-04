@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/SnfRetirement/BqnfSlice.lean",
+  "source": "fm/lean/Math/SnfRetirement/BqnfSlice.lean",
   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
   "direct_imports": {},
   "import_closure": {},

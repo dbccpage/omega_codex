@@ -169,7 +169,7 @@ fn check_global(w: &World) {
     assert!(matches!(rec.g("verified"), &J::Bool(true)));
     assert_eq!(rec.g("toolchain").as_str(), Some("leanprover/lean4:v4.33.0"));
     assert_eq!(strings(rec.g("dependencies").g("nonzero_circulation_rules_out_potential")), vec!["propext".to_string(), "Quot.sound".to_string()]);
-    let lean = read("lean4/SnfRetirement/BqnfSlice.lean");
+    let lean = read("fm/lean/Math/SnfRetirement/BqnfSlice.lean");
     assert!(lean.lines().any(|l| l == "theorem nonzero_circulation_rules_out_potential"));
     // The DAG on main had no DER-10050.
     let base = J::parse(&String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:dag/derivation_dag.json")])).unwrap()).expect("base dag");

@@ -50,7 +50,7 @@ From these, the relation is the least one containing the pair, and the asserted 
 | The pointing is not recoverable from paper, arrows and no-loops (path of three dots) | COUNTERMODEL, `k2_padoa` | [WirPrimitiveChecks.lean](../../../../fm/lean/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean), a research check file, not a registered node |
 | No-loops is not recovered from edge, "not the same" and one-way (loop card) | COUNTERMODEL, `k5_padoa` | same research file |
 | The least relation containing the pair is irreflexive iff the two dots differ | PROVED in the research check file, `edge_irrefl_iff` | same research file |
-| The oriented two-dot card is initial among pointed relations | PROVED, `d2_initial` (DER-102) | `lean4/WitnessedDifference/PointedInitiality.lean` |
+| The oriented two-dot card is initial among pointed relations | PROVED, `d2_initial` (DER-102) | `fm/lean/PointedInitiality.lean` |
 | Only the identity preserves the oriented pair and the swap is not a pointed morphism of the symmetric one | PROVED, `pointed_rigid`, `swap_not_hom_s2` (DER-102) | same file |
 | The paper as a sort with identity | ADMITTED (price: the host) | OWE-01 in `dag/derivation_dag.json` |
 | No formulation of no-loops avoids a readout that tells related dots apart | ARGUED, not proved | [the verdict](../../../../dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), in prose |

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Regime4Renaming.lean",
+  "artifact": "fm/lean/Studies/Regime4Renaming.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Regime4Renaming.lean",
+      "path": "fm/lean/Studies/Regime4Renaming.lean",
       "sha256": "97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702",
       "language": "Lean 4"
     },
@@ -108,7 +108,7 @@
       "collapsed4_iso4_bound_needed"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Regime4Renaming.lean at sha256 97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702.",
+      "Source identity and static declaration census bound to fm/lean/Studies/Regime4Renaming.lean at sha256 97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -117,13 +117,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Regime4Renaming.lean",
+        "path": "fm/lean/Studies/Regime4Renaming.lean",
         "sha256": "97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702"
       }
     ]
   },
-  "current_contract": "0450ac27ddafcb3c0f127eeec50b15c8737ee9f554c9e8b9d70507295553a4d7",
-  "current_scoring": "7fe09917876e28f1aa07d17715d6ccc359bf43ed66380f81f679395b8bd49daf",
+  "current_contract": "3561e8b185e804f5247c10495e0ab42af1bdf0342f2b2e734ac94474b2c3534e",
+  "current_scoring": "9a22c23ea6c9cadcf8731a3623a742ac231e07fb062e201fe90cd3f07fd4d928",
   "contract_history": [
     {
       "sha256": "0450ac27ddafcb3c0f127eeec50b15c8737ee9f554c9e8b9d70507295553a4d7",
@@ -252,6 +252,134 @@
       "original_paths": [
         "lean4/Regime4Renaming.lean"
       ]
+    },
+    {
+      "bytes": 3271,
+      "original_paths": [
+        "fm/lean/Studies/Regime4Renaming.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/Regime4Renaming.lean\",\n    \"sha256\": \"97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Regime4Renaming\",\n  \"symbols\": [\n    \"and\",\n    \"sortPair4_ordered\",\n    \"sortPair4_swap\",\n    \"sortPair4_comp\",\n    \"sortPair4_of_le\",\n    \"iso4Symm\",\n    \"iso4Trans\",\n    \"iso4Cmap\",\n    \"plug4_iso4Cmap\",\n    \"wfCtx4_iso4Cmap\",\n    \"plug4_args_lt\",\n    \"derivable4_iso4Imap\",\n    \"collapsed4_iso4Fwd\",\n    \"separable4_iff_not_collapsed4\",\n    \"collapsed4_symm\",\n    \"separable4_symm\",\n    \"collapsed4_iso4\",\n    \"separable4_iso4\",\n    \"Ren4\",\n    \"Ren4.f_inj\",\n    \"mapInst4\",\n    \"mapCtx4\",\n    \"mapReq4\",\n    \"mapData4\",\n    \"list_map_inj4\",\n    \"mapInst4_inj\",\n    \"plug4_mapCtx4\",\n    \"derivable4_mapData\",\n    \"wfCtx4_mapData\",\n    \"mapCtx4_f_g\",\n    \"collapsed4_mapData\",\n    \"separable4_mapData\",\n    \"collapsedCount4_mapData\",\n    \"permForms4\",\n    \"permForms4_length\",\n    \"permForms4_getD\",\n    \"mapInstForm4\",\n    \"mapCtxForm4\",\n    \"renameForms4\",\n    \"mapInstForm4_inj\",\n    \"derivable4_renameForms\",\n    \"wfCtx4_renameForms\",\n    \"mapCtxForm4_f_g\",\n    \"collapsed4_renameForms\",\n    \"separable4_renameForms\",\n    \"relabel4\",\n    \"collapsed4_relabel4\",\n    \"separable4_relabel4\",\n    \"relabel4Iso\",\n    \"padF4\",\n    \"padF4_lt\",\n    \"padF4_ge\",\n    \"Ren4.pad\",\n    \"padF4_lt_iff\",\n    \"mapItem4\",\n    \"mapItem4_inv\",\n    \"insertNew4_map\",\n    \"applyItem4_mapData\",\n    \"applyItem4_data_le\",\n    \"applyDelta4_cons\",\n    \"applyDelta4_data_le\",\n    \"applyDelta4_mapData\",\n    \"respondStep4\",\n    \"respondStep4_validResponse4\",\n    \"separable4_sortPair4\",\n    \"respondStep4_rename_fwd\",\n    \"respondStep4_image_total\",\n    \"mapData4_pad_eq\",\n    \"respondStep4_rename_fwd_wf\",\n    \"ren4Id\",\n    \"iso4_reqs_fwd_ordered\",\n    \"iso4_reqs_bwd_ordered\",\n    \"unorderedReqs4\",\n    \"unordered_reqs_no_self_iso4\",\n    \"relabel4Iso_needs_ordered\",\n    \"collapse_transport_without_ordered_reqs\",\n    \"markedDatum4\",\n    \"non_injective_does_not_transport\",\n    \"regime4Least\",\n    \"swap02_13\",\n    \"ren4Swap02_13\",\n    \"pairsLt4\",\n    \"leastCollapsedPair4\",\n    \"least_pair_selection_not_congruent\",\n    \"iso4_transport_example\",\n    \"iso4_symm_trans_example\",\n    \"respondStep4_example\",\n    \"ren4Swap01\",\n    \"respondStep4_rename_example\",\n    \"childUnordered4\",\n    \"image_total_iff_fails\",\n    \"oddDmap4\",\n    \"iso4Odd\",\n    \"collapsed4_iso4_bound_needed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Studies/Regime4Renaming.lean at sha256 97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/Regime4Renaming.lean\",\n      \"sha256\": \"97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/Regime4Renaming.lean",
+          "sha256": "97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Regime4Renaming",
+        "symbols": [
+          "and",
+          "sortPair4_ordered",
+          "sortPair4_swap",
+          "sortPair4_comp",
+          "sortPair4_of_le",
+          "iso4Symm",
+          "iso4Trans",
+          "iso4Cmap",
+          "plug4_iso4Cmap",
+          "wfCtx4_iso4Cmap",
+          "plug4_args_lt",
+          "derivable4_iso4Imap",
+          "collapsed4_iso4Fwd",
+          "separable4_iff_not_collapsed4",
+          "collapsed4_symm",
+          "separable4_symm",
+          "collapsed4_iso4",
+          "separable4_iso4",
+          "Ren4",
+          "Ren4.f_inj",
+          "mapInst4",
+          "mapCtx4",
+          "mapReq4",
+          "mapData4",
+          "list_map_inj4",
+          "mapInst4_inj",
+          "plug4_mapCtx4",
+          "derivable4_mapData",
+          "wfCtx4_mapData",
+          "mapCtx4_f_g",
+          "collapsed4_mapData",
+          "separable4_mapData",
+          "collapsedCount4_mapData",
+          "permForms4",
+          "permForms4_length",
+          "permForms4_getD",
+          "mapInstForm4",
+          "mapCtxForm4",
+          "renameForms4",
+          "mapInstForm4_inj",
+          "derivable4_renameForms",
+          "wfCtx4_renameForms",
+          "mapCtxForm4_f_g",
+          "collapsed4_renameForms",
+          "separable4_renameForms",
+          "relabel4",
+          "collapsed4_relabel4",
+          "separable4_relabel4",
+          "relabel4Iso",
+          "padF4",
+          "padF4_lt",
+          "padF4_ge",
+          "Ren4.pad",
+          "padF4_lt_iff",
+          "mapItem4",
+          "mapItem4_inv",
+          "insertNew4_map",
+          "applyItem4_mapData",
+          "applyItem4_data_le",
+          "applyDelta4_cons",
+          "applyDelta4_data_le",
+          "applyDelta4_mapData",
+          "respondStep4",
+          "respondStep4_validResponse4",
+          "separable4_sortPair4",
+          "respondStep4_rename_fwd",
+          "respondStep4_image_total",
+          "mapData4_pad_eq",
+          "respondStep4_rename_fwd_wf",
+          "ren4Id",
+          "iso4_reqs_fwd_ordered",
+          "iso4_reqs_bwd_ordered",
+          "unorderedReqs4",
+          "unordered_reqs_no_self_iso4",
+          "relabel4Iso_needs_ordered",
+          "collapse_transport_without_ordered_reqs",
+          "markedDatum4",
+          "non_injective_does_not_transport",
+          "regime4Least",
+          "swap02_13",
+          "ren4Swap02_13",
+          "pairsLt4",
+          "leastCollapsedPair4",
+          "least_pair_selection_not_congruent",
+          "iso4_transport_example",
+          "iso4_symm_trans_example",
+          "respondStep4_example",
+          "ren4Swap01",
+          "respondStep4_rename_example",
+          "childUnordered4",
+          "image_total_iff_fails",
+          "oddDmap4",
+          "iso4Odd",
+          "collapsed4_iso4_bound_needed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Studies/Regime4Renaming.lean at sha256 97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/Regime4Renaming.lean",
+            "sha256": "97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702"
+          }
+        ]
+      },
+      "sha256": "3561e8b185e804f5247c10495e0ab42af1bdf0342f2b2e734ac94474b2c3534e"
     }
   ],
   "scoring_history": [
@@ -305,6 +433,57 @@
       "original_paths": [
         "lean4/Regime4Renaming.lean"
       ]
+    },
+    {
+      "bytes": 1158,
+      "original_paths": [
+        "fm/lean/Studies/Regime4Renaming.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/Regime4Renaming.lean\",\n    \"sha256\": \"97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1139,\n    \"size_bytes\": 55320,\n    \"theorem_count\": 63,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 94\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/Regime4Renaming.lean\",\n      \"sha256\": \"97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/Regime4Renaming.lean",
+          "sha256": "97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1139,
+          "size_bytes": 55320,
+          "theorem_count": 63,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 94
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/Regime4Renaming.lean",
+            "sha256": "97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702"
+          }
+        ]
+      },
+      "sha256": "9a22c23ea6c9cadcf8731a3623a742ac231e07fb062e201fe90cd3f07fd4d928"
     }
   ]
 }

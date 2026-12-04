@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+  "source": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean",
   "source_sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff",
   "direct_imports": {},
   "import_closure": {},

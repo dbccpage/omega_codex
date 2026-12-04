@@ -22,7 +22,7 @@
     },
     "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
     "source_bindings": {
-      "lean4/GenesisCompTM.lean": {
+      "fm/lean/Studies/GenesisCompTM.lean": {
         "source_id": "SRC-1168468b3c4c07c8",
         "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
         "lines": [

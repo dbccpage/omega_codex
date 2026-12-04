@@ -23,9 +23,9 @@ PATCH = "lean4/Computation/ParsimoniousPatchAlgebra.lean"
 
 
 RECEIPTS = {
-    "lean4/MirrorNonIdentification.lean": "01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
-    "lean4/TorsorAndOperations.lean": "01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
-    "lean4/ZeroEquivalence.lean": "01_pregenesis/lean_receipts/zero_equivalence_verification.json",
+    "fm/lean/MirrorNonIdentification.lean": "01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
+    "fm/lean/TorsorAndOperations.lean": "01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
+    "fm/lean/Studies/ZeroEquivalence.lean": "01_pregenesis/lean_receipts/zero_equivalence_verification.json",
     "lean4/Computation/LocalReplacementObstructions.lean": "29_computation/evidence/lean_receipts/computation_local_replacement_obstructions_verification.json",
     PATCH: "29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json",
 }

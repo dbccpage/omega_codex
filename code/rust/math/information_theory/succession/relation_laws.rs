@@ -1,6 +1,6 @@
 //! TFQ-0697 (WDP-STANDALONE-RELATION-LAWS).
 //!
-//! Lean module mirrored on finite instances: `lean4/WitnessedDifference/RelationLaws.lean`
+//! Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/RelationLaws.lean`
 //! (`original_coordinate_retained`, `update_twice`, `decoded_original_and_current`,
 //! `decoder_unique_on_nonempty_relation`, `same_current_set_need_not_decode_original`).
 //!

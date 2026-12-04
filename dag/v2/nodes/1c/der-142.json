@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LawfulDiagonal.lean",
+      "file": "fm/lean/WitnessedDifference/LawfulDiagonal.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LawfulDiagonal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_lawful_diagonal_verification.json",
@@ -76,8 +76,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/LawfulDiagonal.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean; layer structural obstruction): the diagonal event of tower_persists agrees in supp with step at (genesis, note 0), a statement about step only (diagEvent_supp_agrees_with_step); for every code list there is a world function, opDiag, differing in supp from every coded evaluator (opDiag_escapes, tower_persists_operational), unlike the notes-only witness of tower_persists; opDiag is not Lawful for any code list (opDiag_not_lawful); a support-lawful function escapes a catalogue iff no code in it agrees with step in supp (lawful_escape_iff), and one lawful code closes escape (lawful_no_escape). Negative fixtures: lawful_escape_needs_unlawful_catalogue, unlawful_code_can_be_escaped, opDiag_escapes_step_catalogue. Admissions without a catalog key, named in the module: chosen readout supp in Lawful, chosen carrier indexWorld, supplied evaluators, chosen datum 0. Differences from the source: opDiag_not_lawful holds for every code list; the duplicate self-interpreter results are cited, not carried. OPEN/OWED: the open denotational bridge; IMG-10 only in text.",
-  "statement_sha256": "a0cff511ae86efd7abe69601b66f111f4840b93491f3c123ad3d90a3c409744c",
+  "statement": "In fm/lean/WitnessedDifference/LawfulDiagonal.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean; layer structural obstruction): the diagonal event of tower_persists agrees in supp with step at (genesis, note 0), a statement about step only (diagEvent_supp_agrees_with_step); for every code list there is a world function, opDiag, differing in supp from every coded evaluator (opDiag_escapes, tower_persists_operational), unlike the notes-only witness of tower_persists; opDiag is not Lawful for any code list (opDiag_not_lawful); a support-lawful function escapes a catalogue iff no code in it agrees with step in supp (lawful_escape_iff), and one lawful code closes escape (lawful_no_escape). Negative fixtures: lawful_escape_needs_unlawful_catalogue, unlawful_code_can_be_escaped, opDiag_escapes_step_catalogue. Admissions without a catalog key, named in the module: chosen readout supp in Lawful, chosen carrier indexWorld, supplied evaluators, chosen datum 0. Differences from the source: opDiag_not_lawful holds for every code list; the duplicate self-interpreter results are cited, not carried. OPEN/OWED: the open denotational bridge; IMG-10 only in text.",
+  "statement_sha256": "3db1faf2ab50e02dd475a6977f7cbd7d65e6e8c727f8f58a0a05ea5f6c0c93d1",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

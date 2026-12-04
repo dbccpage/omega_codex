@@ -36,8 +36,8 @@
     "lean4/FullCensus.lean": "45da7cdeec12b2abda17cd2987cac5c368489c547d966b4baff07783576632de",
     "lean4/lakefile.lean": "5c37e72882867fcfc4f15909bc022aa154c9405b3ef85f243b45e2f737fa7198",
     "lean4/lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
-    "lean4/MeronCharacter.lean": "c6c2de139c224e174fe57dd2ac9729d88921e77dcadbafbac0390f5ff2218de6",
-    "lean4/MeronClusterInvolution.lean": "e1caf5e3e68dbf7cec73ddde7c2b293113006f08edf177efdf1492df228a4d53",
+    "fm/lean/Math/FermionSign/MeronCharacter.lean": "c6c2de139c224e174fe57dd2ac9729d88921e77dcadbafbac0390f5ff2218de6",
+    "fm/lean/Math/FermionSign/MeronClusterInvolution.lean": "e1caf5e3e68dbf7cec73ddde7c2b293113006f08edf177efdf1492df228a4d53",
     "tools/replay_full_axiom_census.py": "514b82e8776ae675389a58d5813c629f5f142ca35bb674c41f9161fb20765e09",
     "tools/replay_lean_axiom_census.py": "c73bf94a0b15a3c7017578f4983a9044f3896609325bda2a7e7ddfba6c44f00d"
   },
@@ -46,8 +46,8 @@
     "lean4/FullCensus.lean": "45da7cdeec12b2abda17cd2987cac5c368489c547d966b4baff07783576632de",
     "lean4/lakefile.lean": "5c37e72882867fcfc4f15909bc022aa154c9405b3ef85f243b45e2f737fa7198",
     "lean4/lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
-    "lean4/MeronCharacter.lean": "c6c2de139c224e174fe57dd2ac9729d88921e77dcadbafbac0390f5ff2218de6",
-    "lean4/MeronClusterInvolution.lean": "e1caf5e3e68dbf7cec73ddde7c2b293113006f08edf177efdf1492df228a4d53",
+    "fm/lean/Math/FermionSign/MeronCharacter.lean": "c6c2de139c224e174fe57dd2ac9729d88921e77dcadbafbac0390f5ff2218de6",
+    "fm/lean/Math/FermionSign/MeronClusterInvolution.lean": "e1caf5e3e68dbf7cec73ddde7c2b293113006f08edf177efdf1492df228a4d53",
     "tools/replay_full_axiom_census.py": "514b82e8776ae675389a58d5813c629f5f142ca35bb674c41f9161fb20765e09",
     "tools/replay_lean_axiom_census.py": "c73bf94a0b15a3c7017578f4983a9044f3896609325bda2a7e7ddfba6c44f00d"
   },

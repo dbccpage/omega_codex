@@ -36,11 +36,11 @@ dom_chain composes tr_eval_dom along the TM1 to TM0 and TM2 to TM1 relations wit
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompUniv.lean::dom_chain`
-- `lean4/GenesisCompUniv.lean::halts_iff_dom`
-- `lean4/GenesisCompUniv.lean::halts_iff_eval_dom`
-- `lean4/GenesisCompUniv.lean::trCfg_init_gen`
-- `lean4/GenesisCompUniv.lean::initCfg0`
+- `fm/lean/Studies/GenesisCompUniv.lean::dom_chain`
+- `fm/lean/Studies/GenesisCompUniv.lean::halts_iff_dom`
+- `fm/lean/Studies/GenesisCompUniv.lean::halts_iff_eval_dom`
+- `fm/lean/Studies/GenesisCompUniv.lean::trCfg_init_gen`
+- `fm/lean/Studies/GenesisCompUniv.lean::initCfg0`
 
 ### Rust Certifiers
 - *none*
@@ -65,4 +65,4 @@ dom_chain composes tr_eval_dom along the TM1 to TM0 and TM2 to TM1 relations wit
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:114-127`
-  - `lean4/GenesisCompUniv.lean:157-187`
+  - `fm/lean/Studies/GenesisCompUniv.lean:157-187`

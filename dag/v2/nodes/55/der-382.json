@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/EngineEvidence.lean",
+      "file": "fm/lean/WitnessedDifference/EngineEvidence.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EngineEvidence",
       "receipt_path": "dag/derivations/06_wdp/engine_evidence/evidence/lean_receipts/engine_evidence.json",

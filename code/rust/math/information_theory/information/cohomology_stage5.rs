@@ -9,13 +9,13 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.GraphTallyCohomology`
-//!   (`lean4/WitnessedDifference/GraphTallyCohomology.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean`)
 //! - `WitnessedDifference.CechContextCohomology`
-//!   (`lean4/WitnessedDifference/CechContextCohomology.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/CechContextCohomology.lean`)
 //! - `WitnessedDifference.LocalGlobalObstructionSchema`
-//!   (`lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean`)
+//!   (`fm/lean/WitnessedDifference/LocalGlobalObstructionSchema.lean`)
 //! - `WitnessedDifference.SimplicialCochainComplexSlice`
-//!   (`lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean`)
 //!
 //! Legacy source: none. Integers only; zero floats; 100% checked arithmetic,
 //! bounds-checked slice indexing, and `try_from` conversions returning [`Refused`].

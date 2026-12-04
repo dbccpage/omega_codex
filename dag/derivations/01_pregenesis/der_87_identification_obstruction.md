@@ -19,7 +19,7 @@ ledger_rows:
   - "N04"
   - "N08"
 lean_module: "WitnessedDifference.IdentificationObstruction"
-lean_file: "lean4/WitnessedDifference/IdentificationObstruction.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean"
 receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json"
 lean_theorems:
   - "image_loop_iff"
@@ -63,7 +63,7 @@ Node `DER-87` (`H3V-IDENTIFICATION-OBSTRUCTION-CRITERION`), bucket `DERIVED`, st
 
 The statement field of the node in `dag/derivation_dag.json`, verbatim:
 
-> In lean4/WitnessedDifference/IdentificationObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/H3V7N5QF/Basic.lean; formal distinction only): the image of a relation under a replacement q has a loop iff q merges the two ends of an asserted pair (image_loop_iff, legal_image_iff); for a legal (irreflexive) relation, merging v into u creates a loop iff R u v or R v u, and stays legal iff neither holds (identification_obstructed_iff, identification_legal_iff, with DecidableEq T admitted for merge); a loop survives every replacement and every addition (loop_survives_replacement, loop_survives_additions); from a loop witness a legal target misses an assertion of the source, while from not-Legal alone only the double negation of that is carried (only_removal_restores, only_removal_restores_not_not). Negative fixtures on Fin 3 Bool tables are decided (fixtureA, fixtureB).
+> In fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/H3V7N5QF/Basic.lean; formal distinction only): the image of a relation under a replacement q has a loop iff q merges the two ends of an asserted pair (image_loop_iff, legal_image_iff); for a legal (irreflexive) relation, merging v into u creates a loop iff R u v or R v u, and stays legal iff neither holds (identification_obstructed_iff, identification_legal_iff, with DecidableEq T admitted for merge); a loop survives every replacement and every addition (loop_survives_replacement, loop_survives_additions); from a loop witness a legal target misses an assertion of the source, while from not-Legal alone only the double negation of that is carried (only_removal_restores, only_removal_restores_not_not). Negative fixtures on Fin 3 Bool tables are decided (fixtureA, fixtureB).
 
 ### 1.3 What is supplied
 
@@ -111,7 +111,7 @@ For types `T`, `U` and a relation `R : T → T → Prop`:
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.IdentificationObstruction`, file `lean4/WitnessedDifference/IdentificationObstruction.lean`.
+- **Module**: `WitnessedDifference.IdentificationObstruction`, file `fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
 - **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13` (equal to the SHA-256 of the file when this paper was written).

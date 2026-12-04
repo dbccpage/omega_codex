@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/OmegaOneHandoff.lean",
+  "artifact": "fm/lean/WitnessedDifference/OmegaOneHandoff.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/WitnessedDifference/OmegaOneHandoff.lean",
+      "path": "fm/lean/WitnessedDifference/OmegaOneHandoff.lean",
       "sha256": "f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c",
       "language": "Lean 4"
     },
@@ -59,7 +59,7 @@
       "checked_pair"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/WitnessedDifference/OmegaOneHandoff.lean at sha256 f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c.",
+      "Source identity and static declaration census bound to fm/lean/WitnessedDifference/OmegaOneHandoff.lean at sha256 f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -68,7 +68,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/OmegaOneHandoff.lean",
+        "path": "fm/lean/WitnessedDifference/OmegaOneHandoff.lean",
         "sha256": "f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c"
       }
     ]
@@ -230,10 +230,89 @@
       "original_paths": [
         "lean4/WitnessedDifference/OmegaOneHandoff.lean"
       ]
+    },
+    {
+      "bytes": 1981,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OmegaOneHandoff.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/WitnessedDifference/OmegaOneHandoff.lean\",\n    \"sha256\": \"f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference:OmegaOneHandoff\",\n  \"symbols\": [\n    \"Sheet\",\n    \"Claim\",\n    \"Matches\",\n    \"ExactRoster\",\n    \"MarkTerms\",\n    \"edgesOK\",\n    \"rosterOK\",\n    \"accepts\",\n    \"mark_iff\",\n    \"edge_iff\",\n    \"whole_iff\",\n    \"matches_symm\",\n    \"mark_swap\",\n    \"edges_swap\",\n    \"sheets_swap\",\n    \"reverseEdge\",\n    \"roster_reverse\",\n    \"matches_reverse\",\n    \"reversed_edges\",\n    \"reversed_roster\",\n    \"endpoint_swap\",\n    \"Name\",\n    \"Interpretation\",\n    \"Names\",\n    \"Presents\",\n    \"BindingsAgree\",\n    \"shared_name_sound\",\n    \"rosterLabel\",\n    \"presents_label\",\n    \"whole_sound\",\n    \"whole_supports_ends\",\n    \"hidden_extension\",\n    \"collapsed_names\",\n    \"sample\",\n    \"swapped_sample\",\n    \"coverage_unrecoverable\",\n    \"length_cannot_recognize_mark\",\n    \"Occ\",\n    \"swapEdge\",\n    \"swapEdge_symmetric\",\n    \"of_u0\",\n    \"graph_occ_iff_moved\",\n    \"oneEdge\",\n    \"three_point_obstruction\",\n    \"checked_pair\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/WitnessedDifference/OmegaOneHandoff.lean at sha256 f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OmegaOneHandoff.lean\",\n      \"sha256\": \"f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/WitnessedDifference/OmegaOneHandoff.lean",
+          "sha256": "f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference:OmegaOneHandoff",
+        "symbols": [
+          "Sheet",
+          "Claim",
+          "Matches",
+          "ExactRoster",
+          "MarkTerms",
+          "edgesOK",
+          "rosterOK",
+          "accepts",
+          "mark_iff",
+          "edge_iff",
+          "whole_iff",
+          "matches_symm",
+          "mark_swap",
+          "edges_swap",
+          "sheets_swap",
+          "reverseEdge",
+          "roster_reverse",
+          "matches_reverse",
+          "reversed_edges",
+          "reversed_roster",
+          "endpoint_swap",
+          "Name",
+          "Interpretation",
+          "Names",
+          "Presents",
+          "BindingsAgree",
+          "shared_name_sound",
+          "rosterLabel",
+          "presents_label",
+          "whole_sound",
+          "whole_supports_ends",
+          "hidden_extension",
+          "collapsed_names",
+          "sample",
+          "swapped_sample",
+          "coverage_unrecoverable",
+          "length_cannot_recognize_mark",
+          "Occ",
+          "swapEdge",
+          "swapEdge_symmetric",
+          "of_u0",
+          "graph_occ_iff_moved",
+          "oneEdge",
+          "three_point_obstruction",
+          "checked_pair"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/WitnessedDifference/OmegaOneHandoff.lean at sha256 f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OmegaOneHandoff.lean",
+            "sha256": "f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c"
+          }
+        ]
+      },
+      "sha256": "3848c541adb88649df5e9ce06132bbb11a28cd8f220dc615ef8fdddbb601a8e6"
     }
   ],
-  "current_contract": "e1f97db478e46feba45f0f0d7fb4be76c80ab61f3952b24f21ebd98543b9327b",
-  "current_scoring": "a5a657a29ca902cee89d9a241f936c75472a18a9dbade567cb33a31a910b7993",
+  "current_contract": "3848c541adb88649df5e9ce06132bbb11a28cd8f220dc615ef8fdddbb601a8e6",
+  "current_scoring": "70b9995b88c5ef55526a12ea6572d0afc11289c84a9c5eff102d2de27558184f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -338,6 +417,57 @@
       "original_paths": [
         "lean4/WitnessedDifference/OmegaOneHandoff.lean"
       ]
+    },
+    {
+      "bytes": 1181,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OmegaOneHandoff.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/WitnessedDifference/OmegaOneHandoff.lean\",\n    \"sha256\": \"f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 300,\n    \"size_bytes\": 13421,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OmegaOneHandoff.lean\",\n      \"sha256\": \"f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/WitnessedDifference/OmegaOneHandoff.lean",
+          "sha256": "f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 300,
+          "size_bytes": 13421,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OmegaOneHandoff.lean",
+            "sha256": "f8695dbaed15270917cc021365ef1d1f70797b0d40519cb88dc0bfb55a04c04c"
+          }
+        ]
+      },
+      "sha256": "70b9995b88c5ef55526a12ea6572d0afc11289c84a9c5eff102d2de27558184f"
     }
   ]
 }

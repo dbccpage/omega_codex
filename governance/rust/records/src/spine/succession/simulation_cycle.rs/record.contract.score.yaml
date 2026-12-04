@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-127 (L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`, `mu_r...",
+    "purpose": "DER-127 (L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`, `mu_r...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Machine",
@@ -83,9 +83,54 @@
         ]
       },
       "sha256": "634783feacb905a319b2bb6e5fd013c8ca21fe5774bcdeb44defe96c24eff0a5"
+    },
+    {
+      "bytes": 1513,
+      "original_paths": [
+        "code/rust/src/spine/succession/simulation_cycle.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/simulation_cycle.rs\",\n    \"sha256\": \"057481140817f4c3c7f8cf25472a11060409c4f55d9161ab581a3407c74c4fa1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-simulation_cycle.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-127 (L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`, `mu_r...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Machine\",\n    \"run\",\n    \"reach\",\n    \"is_monotone_host\",\n    \"Sim\",\n    \"toggle\",\n    \"rot\",\n    \"commutes\",\n    \"tr_hist\",\n    \"hosts\",\n    \"cycles_of_a_monotone_host_share_a_core\",\n    \"every_simulation_of_the_toggle_collapses_the_core\",\n    \"toggle_fixtures_show_each_hypothesis_is_needed\",\n    \"register_host_encodes_injectively_outside_the_core\",\n    \"occurrence_host_counter_is_acyclic\",\n    \"rot_has_exact_period_four\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/simulation_cycle.rs",
+          "sha256": "057481140817f4c3c7f8cf25472a11060409c4f55d9161ab581a3407c74c4fa1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-simulation_cycle.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-127 (L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`, `mu_r...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Machine",
+          "run",
+          "reach",
+          "is_monotone_host",
+          "Sim",
+          "toggle",
+          "rot",
+          "commutes",
+          "tr_hist",
+          "hosts",
+          "cycles_of_a_monotone_host_share_a_core",
+          "every_simulation_of_the_toggle_collapses_the_core",
+          "toggle_fixtures_show_each_hypothesis_is_needed",
+          "register_host_encodes_injectively_outside_the_core",
+          "occurrence_host_counter_is_acyclic",
+          "rot_has_exact_period_four"
+        ]
+      },
+      "sha256": "7b0e51512093c40084bf72b25b343db5a04568982473d78bf78d813b0ded53a7"
     }
   ],
-  "current_contract": "634783feacb905a319b2bb6e5fd013c8ca21fe5774bcdeb44defe96c24eff0a5",
+  "current_contract": "7b0e51512093c40084bf72b25b343db5a04568982473d78bf78d813b0ded53a7",
   "current_scoring": "0779af52333f9158d8c36864d2969fb55c4bcf10779e54b0e3bdd10fc2a24189",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

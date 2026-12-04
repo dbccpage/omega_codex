@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+      "path": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
       "sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AtMostNProbeCount.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+        "path": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
         "sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/AtMostNProbeCount.lean (3122 lines, 153072 bytes): 63 theorems/lemmas, 26 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean (3122 lines, 153072 bytes): 63 theorems/lemmas, 26 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "173fa5fa6251dfd60d9b0566e06b72f03e252086896eb82887b9809fd99bcf81"
+    },
+    {
+      "bytes": 2707,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean\",\n    \"sha256\": \"b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/AtMostNProbeCount.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean\",\n      \"sha256\": \"b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean (3122 lines, 153072 bytes): 63 theorems/lemmas, 26 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"atMostNBound\",\n    \"atMostNBound_eq_promisedCount\",\n    \"AtMostClasses\",\n    \"ExactlyClasses\",\n    \"atMostClasses_iff_information_le\",\n    \"atMostClasses_of_exactlyClasses\",\n    \"findIdxNat\",\n    \"findIdxNat_lt_of_mem\",\n    \"findIdxNat_inj\",\n    \"exists_bounded_coloring_of_atMostClasses\",\n    \"atMostClasses_of_bounded\",\n    \"getD_mem_of_lt\",\n    \"getD_append_left\",\n    \"getD_append_singleton_eq\",\n    \"nodup_map_range\",\n    \"two_mul_choose2\",\n    \"choose2_succ\",\n    \"subBound_mono_le\",\n    \"ProbeState\",\n    \"initProbeState\",\n    \"probeLimit\",\n    \"stepProbeState\",\n    \"runState\",\n    \"promiseCompleteTrAux\",\n    \"promiseCompleteTr\",\n    \"cappedProbeProto\",\n    \"cappedEval\",\n    \"runState_append\",\n    \"promiseCompleteTrAux_append\",\n    \"promiseCompleteTrAux_fst_gen\",\n    \"promiseCompleteTrAux_fst\",\n    \"probePotential\",\n    \"probePotential_le_bound\",\n    \"ValidProbeRun\",\n    \"validProbeRun_zero\",\n    \"validProbeRun_step\",\n    \"validProbeRun_all\",\n    \"getD_findIdxNat\",\n    \"rep_inj_of_distinct\",\n    \"at_most_n_upper_bound\",\n    \"exactly_n_upper_bound\",\n    \"foldl_add_init\",\n    \"foldl_add_split\",\n    \"foldl_add_one\",\n    \"foldl_add_lt_implies_exists\",\n    \"foldl_add_le_of_le\",\n    \"foldl_add_sub_one\",\n    \"foldl_range_indicator\",\n    \"allBoundedLists\",\n    \"mem_foldr_append_nat\",\n    \"mem_allBoundedLists_iff\",\n    \"getD_map_range\",\n    \"validColoringBool\",\n    \"canSeparateBool\",\n    \"canSeparateBool_iff\",\n    \"advRun\",\n    \"extActor\",\n    \"consistent_runP_of_advRun\",\n    \"advRun_spec\",\n    \"SurjOn\",\n    \"surjOn_to_exactlyClasses\",\n    \"missingColors\",\n    \"missingColors_nil_iff\",\n    \"exists_surj_coloring\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
+          "sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AtMostNProbeCount.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
+            "sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean (3122 lines, 153072 bytes): 63 theorems/lemmas, 26 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "atMostNBound",
+          "atMostNBound_eq_promisedCount",
+          "AtMostClasses",
+          "ExactlyClasses",
+          "atMostClasses_iff_information_le",
+          "atMostClasses_of_exactlyClasses",
+          "findIdxNat",
+          "findIdxNat_lt_of_mem",
+          "findIdxNat_inj",
+          "exists_bounded_coloring_of_atMostClasses",
+          "atMostClasses_of_bounded",
+          "getD_mem_of_lt",
+          "getD_append_left",
+          "getD_append_singleton_eq",
+          "nodup_map_range",
+          "two_mul_choose2",
+          "choose2_succ",
+          "subBound_mono_le",
+          "ProbeState",
+          "initProbeState",
+          "probeLimit",
+          "stepProbeState",
+          "runState",
+          "promiseCompleteTrAux",
+          "promiseCompleteTr",
+          "cappedProbeProto",
+          "cappedEval",
+          "runState_append",
+          "promiseCompleteTrAux_append",
+          "promiseCompleteTrAux_fst_gen",
+          "promiseCompleteTrAux_fst",
+          "probePotential",
+          "probePotential_le_bound",
+          "ValidProbeRun",
+          "validProbeRun_zero",
+          "validProbeRun_step",
+          "validProbeRun_all",
+          "getD_findIdxNat",
+          "rep_inj_of_distinct",
+          "at_most_n_upper_bound",
+          "exactly_n_upper_bound",
+          "foldl_add_init",
+          "foldl_add_split",
+          "foldl_add_one",
+          "foldl_add_lt_implies_exists",
+          "foldl_add_le_of_le",
+          "foldl_add_sub_one",
+          "foldl_range_indicator",
+          "allBoundedLists",
+          "mem_foldr_append_nat",
+          "mem_allBoundedLists_iff",
+          "getD_map_range",
+          "validColoringBool",
+          "canSeparateBool",
+          "canSeparateBool_iff",
+          "advRun",
+          "extActor",
+          "consistent_runP_of_advRun",
+          "advRun_spec",
+          "SurjOn",
+          "surjOn_to_exactlyClasses",
+          "missingColors",
+          "missingColors_nil_iff",
+          "exists_surj_coloring"
+        ]
+      },
+      "sha256": "c08762e360242d6d18d91931d617663bd5c428bb2b1551bf924f0e2abf3d8c88"
     }
   ],
-  "current_contract": "173fa5fa6251dfd60d9b0566e06b72f03e252086896eb82887b9809fd99bcf81",
-  "current_scoring": "4a6bef7708d5b60d8db10cc1e96b29859eabdc95869d37c2a80595a33ce6b673",
+  "current_contract": "c08762e360242d6d18d91931d617663bd5c428bb2b1551bf924f0e2abf3d8c88",
+  "current_scoring": "74d9c1cf731fd6eb8ef7491fbbd9b52c0ceb034caee9afb81cd335177ca1235e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "4a6bef7708d5b60d8db10cc1e96b29859eabdc95869d37c2a80595a33ce6b673"
+    },
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean\",\n    \"sha256\": \"b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean\",\n      \"sha256\": \"b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 26,\n    \"line_count\": 3122,\n    \"size_bytes\": 153072,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 63\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
+          "sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
+            "sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 26,
+          "line_count": 3122,
+          "size_bytes": 153072,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 63
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "74d9c1cf731fd6eb8ef7491fbbd9b52c0ceb034caee9afb81cd335177ca1235e"
     }
   ]
 }

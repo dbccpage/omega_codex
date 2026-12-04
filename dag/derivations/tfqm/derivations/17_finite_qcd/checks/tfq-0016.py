@@ -273,8 +273,8 @@ def check_color_generators_dimension_mismatch() -> None:
 
 def check_repo_twin_audit() -> None:
     print("[5/5] Searching FiniteQM.lean for the substrings qm213, two_stage, and borel...")
-    # Read lean4/FiniteQM.lean directly without importing repo Python code
-    with open("lean4/FiniteQM.lean", "r", encoding="utf-8") as f:
+    # Read fm/lean/FiniteQM.lean directly without importing repo Python code
+    with open("fm/lean/FiniteQM.lean", "r", encoding="utf-8") as f:
         content = f.read()
     assert "qm213" not in content.lower(), "Unexpected qm213 twin located in FiniteQM.lean"
     assert "two_stage" not in content.lower(), "Unexpected two_stage twin located in FiniteQM.lean"

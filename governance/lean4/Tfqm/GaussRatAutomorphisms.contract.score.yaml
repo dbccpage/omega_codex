@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaussRatAutomorphisms.lean",
+  "artifact": "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaussRatAutomorphisms.lean",
+      "path": "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean",
       "sha256": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "star_ne_id"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaussRatAutomorphisms.lean at sha256 9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean at sha256 9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,13 +31,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaussRatAutomorphisms.lean",
+        "path": "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean",
         "sha256": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c"
       }
     ]
   },
-  "current_contract": "589b4a5d758a069ddc13fd357499444bc599d37e592471270397523179395eb0",
-  "current_scoring": "e12556dda94a5f37dc31dfdc39506ca824cb61b6d91c6536df91d1555b6c9afe",
+  "current_contract": "6a906f89e925a923137dd770a1e5ac561682297d9c3c72f5b2c20c3b7e20ba54",
+  "current_scoring": "206da7d521eeee5a69752a5cf6744a7e1ae9b53f18e82b056e6fdb9c804b4f83",
   "contract_history": [
     {
       "sha256": "ae799ec7440e79e7849fc1f8f05816b6d0cf005f582a7919fbf5af6eefaeeddd",
@@ -186,6 +186,48 @@
       "original_paths": [
         "lean4/Tfqm/GaussRatAutomorphisms.lean"
       ]
+    },
+    {
+      "bytes": 1284,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean\",\n    \"sha256\": \"9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaussRatAutomorphisms\",\n  \"symbols\": [\n    \"mul_self_eq_neg_one_iff\",\n    \"ringHom_apply_I\",\n    \"ringHom_apply\",\n    \"ringHom_eq_id_or_star\",\n    \"id_ringHom_apply\",\n    \"star_ringHom_apply\",\n    \"id_and_star_are_ringHoms\",\n    \"star_ne_id\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean at sha256 9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean\",\n      \"sha256\": \"9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean",
+          "sha256": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaussRatAutomorphisms",
+        "symbols": [
+          "mul_self_eq_neg_one_iff",
+          "ringHom_apply_I",
+          "ringHom_apply",
+          "ringHom_eq_id_or_star",
+          "id_ringHom_apply",
+          "star_ringHom_apply",
+          "id_and_star_are_ringHoms",
+          "star_ne_id"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean at sha256 9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean",
+            "sha256": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c"
+          }
+        ]
+      },
+      "sha256": "6a906f89e925a923137dd770a1e5ac561682297d9c3c72f5b2c20c3b7e20ba54"
     }
   ],
   "scoring_history": [
@@ -382,6 +424,57 @@
       "original_paths": [
         "lean4/Tfqm/GaussRatAutomorphisms.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean\",\n    \"sha256\": \"9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 100,\n    \"size_bytes\": 3844,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean\",\n      \"sha256\": \"9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean",
+          "sha256": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 100,
+          "size_bytes": 3844,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/GaussRatAutomorphisms.lean",
+            "sha256": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c"
+          }
+        ]
+      },
+      "sha256": "206da7d521eeee5a69752a5cf6744a7e1ae9b53f18e82b056e6fdb9c804b4f83"
     }
   ],
   "legacy_paths": {

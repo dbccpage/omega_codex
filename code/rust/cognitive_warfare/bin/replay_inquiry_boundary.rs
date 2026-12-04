@@ -14,8 +14,8 @@ use std::{
 };
 
 const TOOLCHAIN: &str = "+leanprover/lean4:v4.33.0";
-const PROOF: &str = "lean4/CognitiveWarfare/Source/InquiryBoundary.lean";
-const CORE: &str = "lean4/CognitiveWarfare/Source/InstitutionsCore.lean";
+const PROOF: &str = "fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean";
+const CORE: &str = "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean";
 const MANIFEST: &str = "code/rust/cognitive_warfare/Cargo.toml";
 const SOURCES: [&str; 8] = [
     PROOF,

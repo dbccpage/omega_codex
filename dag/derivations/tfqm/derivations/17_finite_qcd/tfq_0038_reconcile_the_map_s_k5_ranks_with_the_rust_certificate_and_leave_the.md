@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
   - `ConfK5TorsionReadings.python_comment_order_two_claim_exceeds_certificate_fence`
   - `ConfK5TorsionReadings.k5_rank_mismatch_recorded_beside_certificate_fence`
   - `ConfK5TorsionReadings.tfq0038_k5_torsion_and_exchange_loop_scope_ledger_fence`
-- `lean4/FiniteQM.lean`:
+- `fm/lean/FiniteQM.lean`:
   - `FiniteQM.graph_conf2_exchange_betti_and_character_collapse`
 
 ### Independent Python Verification
@@ -56,6 +56,6 @@ In accordance with strict constructive principles:
 
 - **Atlas Lineage**: `F001.S000`
 - **Primary Source Paths**:
-  - `lean4/FiniteQM.lean`
+  - `fm/lean/FiniteQM.lean`
   - `lean4/ConfK5TorsionReadings.lean`
   - `dag/derivations/17_finite_qcd/checks/tfq-0038.py`

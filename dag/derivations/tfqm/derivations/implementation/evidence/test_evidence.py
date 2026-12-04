@@ -193,7 +193,7 @@ def test_declaration_names_match_in_one_direction_and_ambiguity_is_recorded():
 
 def test_scratch_commands_use_the_unique_current_receipt_namespace():
     builder = be.Builder()
-    prefix = "lean4/CarrierAdmissionGate.lean::"
+    prefix = "fm/lean/Studies/CarrierAdmissionGate.lean::"
     bare = builder.make_item(prefix + "directCeilings", "test", True)
     qualified = builder.make_item(prefix + "CarrierAdmissionGate.directCeilings", "test", True)
     assert bare["canonical_symbol"] == qualified["canonical_symbol"] == "CarrierAdmissionGate.directCeilings"
@@ -308,7 +308,7 @@ def test_scoped_root_discovery_ignores_comments_and_unsafe_config_names(tmp_path
 def test_majorana_citations_are_qualified_unique_and_reproduce_the_scoped_build():
     """TFQ-1186 must not double-count bare aliases of the audited declarations."""
     row = rows()["FSP-MAJORANA-CLIFFORD-PARITY"]
-    entries = [i for i in row["items"] if i["path"] == "lean4/MajoranaCliffordParity.lean"
+    entries = [i for i in row["items"] if i["path"] == "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean"
                and i["symbol"] is not None]
     names = receipt_names("campaign_fsp-majorana-clifford-parity_lean_replay.json")
     assert len(entries) == len(set(names)) == 32

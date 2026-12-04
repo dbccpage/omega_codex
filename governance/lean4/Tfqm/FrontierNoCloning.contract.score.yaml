@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FrontierNoCloning.lean",
+  "artifact": "fm/lean/Math/Tfqm/FrontierNoCloning.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FrontierNoCloning.lean",
+      "path": "fm/lean/Math/Tfqm/FrontierNoCloning.lean",
       "sha256": "90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1",
       "language": "Lean 4"
     },
@@ -68,7 +68,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FrontierNoCloning.lean at sha256 90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierNoCloning.lean at sha256 90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -77,7 +77,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FrontierNoCloning.lean",
+        "path": "fm/lean/Math/Tfqm/FrontierNoCloning.lean",
         "sha256": "90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1"
       }
     ]
@@ -298,10 +298,98 @@
       "original_paths": [
         "lean4/Tfqm/FrontierNoCloning.lean"
       ]
+    },
+    {
+      "bytes": 2126,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrontierNoCloning.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrontierNoCloning.lean\",\n    \"sha256\": \"90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FrontierNoCloning\",\n  \"symbols\": [\n    \"Frac\",\n    \"mkNorm\",\n    \"zero\",\n    \"one\",\n    \"half\",\n    \"nhalf\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"neg\",\n    \"GaussRat\",\n    \"ihalf\",\n    \"nihalf\",\n    \"conj\",\n    \"normSq\",\n    \"Mat2\",\n    \"add2\",\n    \"mul2\",\n    \"trace2\",\n    \"Mat4\",\n    \"mat4EqBool\",\n    \"add4\",\n    \"sub4\",\n    \"trace4\",\n    \"entry2\",\n    \"splitIdx\",\n    \"tensor2\",\n    \"rho_z0\",\n    \"rho_z1\",\n    \"rho_xp\",\n    \"rho_xm\",\n    \"rho_yp\",\n    \"rho_ym\",\n    \"pauliState\",\n    \"cloneZ\",\n    \"cloneX\",\n    \"cloneY\",\n    \"cloneZ_trace_preserving\",\n    \"cloneZ_clones_Z_attribute\",\n    \"cloneX_clones_X_attribute\",\n    \"cloneY_clones_Y_attribute\",\n    \"pauli_Z_X_completeness_identity\",\n    \"cloningDefectZX\",\n    \"cloning_defect_ZX_off_diagonal_half\",\n    \"no_additive_cloner_for_Z_union_X\",\n    \"overlapSq\",\n    \"isAntipodalPair\",\n    \"fidelity_monotonicity_forces_zero_or_one\",\n    \"pauli_overlap_idempotent_iff_equal_or_antipodal\",\n    \"inSubset\",\n    \"isCloneableSubset\",\n    \"isMaximalCloneableSubset\",\n    \"exhaustive_64_subsets_clonability_classification\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierNoCloning.lean at sha256 90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrontierNoCloning.lean\",\n      \"sha256\": \"90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrontierNoCloning.lean",
+          "sha256": "90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FrontierNoCloning",
+        "symbols": [
+          "Frac",
+          "mkNorm",
+          "zero",
+          "one",
+          "half",
+          "nhalf",
+          "add",
+          "sub",
+          "mul",
+          "neg",
+          "GaussRat",
+          "ihalf",
+          "nihalf",
+          "conj",
+          "normSq",
+          "Mat2",
+          "add2",
+          "mul2",
+          "trace2",
+          "Mat4",
+          "mat4EqBool",
+          "add4",
+          "sub4",
+          "trace4",
+          "entry2",
+          "splitIdx",
+          "tensor2",
+          "rho_z0",
+          "rho_z1",
+          "rho_xp",
+          "rho_xm",
+          "rho_yp",
+          "rho_ym",
+          "pauliState",
+          "cloneZ",
+          "cloneX",
+          "cloneY",
+          "cloneZ_trace_preserving",
+          "cloneZ_clones_Z_attribute",
+          "cloneX_clones_X_attribute",
+          "cloneY_clones_Y_attribute",
+          "pauli_Z_X_completeness_identity",
+          "cloningDefectZX",
+          "cloning_defect_ZX_off_diagonal_half",
+          "no_additive_cloner_for_Z_union_X",
+          "overlapSq",
+          "isAntipodalPair",
+          "fidelity_monotonicity_forces_zero_or_one",
+          "pauli_overlap_idempotent_iff_equal_or_antipodal",
+          "inSubset",
+          "isCloneableSubset",
+          "isMaximalCloneableSubset",
+          "exhaustive_64_subsets_clonability_classification",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierNoCloning.lean at sha256 90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrontierNoCloning.lean",
+            "sha256": "90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1"
+          }
+        ]
+      },
+      "sha256": "e7d1cc939d7a4bb6f2a76ed5e6ec363a9066971a0d91f512a6a84803ac91873f"
     }
   ],
-  "current_contract": "53670f3302f065ecb4d59f200046fe02ae1a2f8013bd8b3778b3908453852e69",
-  "current_scoring": "5b6f2a6f3c1063afa5b4b1be9c5ba8b0aa47dcb1c4afb095e7872e44c9496c5b",
+  "current_contract": "e7d1cc939d7a4bb6f2a76ed5e6ec363a9066971a0d91f512a6a84803ac91873f",
+  "current_scoring": "9c3b74617cd2b40eb20548a4230f1deea1d373b7fbbb666e1257fc18642a00e4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -458,6 +546,57 @@
       "original_paths": [
         "lean4/Tfqm/FrontierNoCloning.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrontierNoCloning.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrontierNoCloning.lean\",\n    \"sha256\": \"90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 320,\n    \"size_bytes\": 12504,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 54\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrontierNoCloning.lean\",\n      \"sha256\": \"90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrontierNoCloning.lean",
+          "sha256": "90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 320,
+          "size_bytes": 12504,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 54
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrontierNoCloning.lean",
+            "sha256": "90b5c936198509b785c55fd1483f2e329bc1bee48185b8a3176fba383cff80d1"
+          }
+        ]
+      },
+      "sha256": "9c3b74617cd2b40eb20548a4230f1deea1d373b7fbbb666e1257fc18642a00e4"
     }
   ]
 }

@@ -238,7 +238,7 @@ K(x, y) = ζ^(x σ(y)), c(x, d) = x σ(x + d) mod 5. K is a column-permuted Four
 so K K† = 5·I. Every member of the family above has W(x, y) = c(x, y − x) of the form
 P(x) + Q(y) − 2axy, whose mixed difference is the constant −2a; this W has mixed
 differences (2, 4, 2, 1, 1) along y, and second differences in d at d = 0 of
-(0, 3, 3, 0, 4), varying with the site. Lean `lean4/PhaseKernels/PlaceCostP5.lean`
+(0, 3, 3, 0, 4), varying with the site. Lean `fm/lean/Math/PhaseKernels/PlaceCostP5.lean`
 (`rows_flat`, `rep_mixed`, `not_rep`; core-only, axioms within propext and Quot.sound)
 and Rust `checks_g07/tests/test_place_cost_p5.rs` (original suite: 8 tests; review regressions below; DER-11505).
 

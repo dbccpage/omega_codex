@@ -1,7 +1,7 @@
 //! DER-35 (WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY) and
 //! TFQ-0668 (PGW-WDP-SC21-RELATIONAL-RETENTION).
 //!
-//! Lean module mirrored on finite instances: `lean4/WitnessedDifference/RelationalRetention.lean`
+//! Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/RelationalRetention.lean`
 //! (`identity_bisimulation`, `converse_bisimulation`, `composite_bisimulation`,
 //! `bisimilar_refl/symm/trans`, `greatest_bisimulation`,
 //! `quotient_successor_representative_independence`, `quotient_step_from_representative`,

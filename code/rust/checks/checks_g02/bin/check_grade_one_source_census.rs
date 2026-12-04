@@ -15,7 +15,7 @@ use std::{
 
 const PIN: &str = "8050c66900899771766f33e8f5fdd200b7dd9120";
 const INFRA: &str = "pfp/infrastructure";
-const DATA: &str = "lean4/Reasoning/GradeOne/Remaining/ArchiveData.lean";
+const DATA: &str = "fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/ArchiveData.lean";
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
 struct Source<'a>(&'a Path);

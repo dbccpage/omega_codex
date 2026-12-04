@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/QuotientCensus.lean",
+  "source": "fm/lean/Math/Reasoning/QuotientCensus.lean",
   "source_sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868",
   "direct_imports": {},
   "import_closure": {},

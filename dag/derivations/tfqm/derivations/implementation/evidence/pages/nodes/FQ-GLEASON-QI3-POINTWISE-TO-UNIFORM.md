@@ -32,7 +32,7 @@ The five-way equivalence (tfq1057_signed_residual_five_way_equivalence) reduces 
 
 ## Source status
 
-Open regularity question on Q(i)^3. Across Sections 1-12 of lean4/BornGaussianFiniteModel.lean and Stage 10 of lean4/ContinuumDerivationSpine.lean (audited in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json across 1078 declarations in 9 modules), Lean formalizes: the exact rational equivalence IsPointwiseRayContinuous \<-\> IsArchimedeanContinuousEverywhere; the five-way signed residual equivalence (tfq1057_signed_residual_five_way_equivalence) linking f = quadRay (tomographyForm f), IsUniformlyRayContinuous f, HasBoundedAnchorAmplificationOn nineAnchorsList, HasSublinearChainDriftFrom, and HasBoundedUncanceledChainDriftFrom; the k(delta) -\> infinity step-count scaling no-go for delta-collar meridian-Kelvin chains (no_uniform_step_bound_for_delta_collar_meridian_chains, witness111_no_uniform_step_meridian_chain_from_nineAnchors, witness123_no_uniform_step_meridian_chain_from_fifteenAnchorBisector); moving-pole reachability vs. moving-frame equatorial dispersion \>= 1 (moving_pole_meridian_step_reaches_any_ray, moving_frame_equatorial_dispersion_ge_one); Baire collar-oscillation pieces (InCollarOscillationPiece, meridian_step_drift_le_of_inCollarOscillationPiece); continuity-free vanishing of one-sided zero-weight residuals (quadRay_eq_of_one_sided_residual_nonneg); and four constructive partial-frame counterexample families (linearDriftChain, dedekindRayCut, quarticRayProfile, signedCubicProfile) plus s3_leadAll.
+Open regularity question on Q(i)^3. Across Sections 1-12 of fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean and Stage 10 of fm/lean/Studies/ContinuumDerivationSpine.lean (audited in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json across 1078 declarations in 9 modules), Lean formalizes: the exact rational equivalence IsPointwiseRayContinuous \<-\> IsArchimedeanContinuousEverywhere; the five-way signed residual equivalence (tfq1057_signed_residual_five_way_equivalence) linking f = quadRay (tomographyForm f), IsUniformlyRayContinuous f, HasBoundedAnchorAmplificationOn nineAnchorsList, HasSublinearChainDriftFrom, and HasBoundedUncanceledChainDriftFrom; the k(delta) -\> infinity step-count scaling no-go for delta-collar meridian-Kelvin chains (no_uniform_step_bound_for_delta_collar_meridian_chains, witness111_no_uniform_step_meridian_chain_from_nineAnchors, witness123_no_uniform_step_meridian_chain_from_fifteenAnchorBisector); moving-pole reachability vs. moving-frame equatorial dispersion \>= 1 (moving_pole_meridian_step_reaches_any_ray, moving_frame_equatorial_dispersion_ge_one); Baire collar-oscillation pieces (InCollarOscillationPiece, meridian_step_drift_le_of_inCollarOscillationPiece); continuity-free vanishing of one-sided zero-weight residuals (quadRay_eq_of_one_sided_residual_nonneg); and four constructive partial-frame counterexample families (linearDriftChain, dedekindRayCut, quarticRayProfile, signedCubicProfile) plus s3_leadAll.
 
 ## Review
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BornGaussianFiniteModel.lean`
+### Lean: `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
 
-- file: [lean4/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
+- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
 - sha256 (`bytes`): `da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055`
 - cited in: node.lean, node.source, record TFQ-1057
 - replay: `none`
@@ -84,9 +84,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/BornGaussianTomographyReduction.lean`
+### Lean: `fm/lean/BornGaussianTomographyReduction.lean`
 
-- file: [lean4/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
+- file: [fm/lean/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
 - sha256 (`bytes`): `745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a`
 - cited in: node.lean, node.source, record TFQ-1057
 - replay: `verified`
@@ -100,9 +100,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/ContinuumDerivationSpine.lean`
+### Lean: `fm/lean/Studies/ContinuumDerivationSpine.lean`
 
-- file: [lean4/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
+- file: [fm/lean/Studies/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
 - sha256 (`bytes`): `f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068`
 - cited in: node.lean, node.source, record TFQ-1057
 - replay: `none`
@@ -114,9 +114,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/GleasonGaussianBridge.lean`
+### Lean: `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean`
 
-- file: [lean4/GleasonGaussianBridge.lean](../../../../../../lean4/GleasonGaussianBridge.lean)
+- file: [fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean](../../../../../../lean4/GleasonGaussianBridge.lean)
 - sha256 (`bytes`): `14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f`
 - cited in: node.lean, node.source, record TFQ-1057
 - replay: `verified`

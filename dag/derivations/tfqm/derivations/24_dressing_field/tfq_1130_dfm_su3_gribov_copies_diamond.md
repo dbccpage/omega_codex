@@ -39,7 +39,7 @@ su3_diagonal_klein_four_landau_gribov_copies is rational arithmetic on diagonal 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::su3_diagonal_klein_four_landau_gribov_copies`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::su3_diagonal_klein_four_landau_gribov_copies`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_su3_spanning_tree_vs_landau_gribov_control`
@@ -65,5 +65,5 @@ su3_diagonal_klein_four_landau_gribov_copies is rational arithmetic on diagonal 
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:222-230`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:244-265`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:244-265`
   - `code/rust/src/ravera_dfm/lib.rs`

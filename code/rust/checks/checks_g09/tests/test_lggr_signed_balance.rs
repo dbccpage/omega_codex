@@ -7,7 +7,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrISignedBalance"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrISignedBalance.lean",
+        "fm/lean/WitnessedDifference/LggrISignedBalance.lean",
         "LggrE8Mutant.lean",
     )
 };
@@ -63,7 +63,7 @@ fn e8_exact_proof_reuse_and_custody() {
             p["sha256"].as_str().unwrap()
         );
     }
-    let target = norm("lean4/WitnessedDifference/LggrISignedBalance.lean");
+    let target = norm("fm/lean/WitnessedDifference/LggrISignedBalance.lean");
     for b in m["reused_source_blocks"].as_array().unwrap() {
         let text = b["text_lf"].as_str().unwrap();
         assert_eq!(

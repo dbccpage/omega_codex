@@ -1,6 +1,6 @@
 //! Floor dependency ledger and ten-rule former-closure grammar (`DER-12101`, `DER-12102`).
 //!
-//! Mirrors `lean4/WitnessedDifference/FloorDependencyLedger.lean` and checks the
+//! Mirrors `fm/lean/WitnessedDifference/FloorDependencyLedger.lean` and checks the
 //! elaborated-expression dependency census over `DER-401` and `DER-800..804`.
 //! All arithmetic is exact integer counting; zero floating point is used.
 

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ComplexFieldSelection.lean",
+  "artifact": "fm/lean/Math/Tfqm/ComplexFieldSelection.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ComplexFieldSelection.lean",
+      "path": "fm/lean/Math/Tfqm/ComplexFieldSelection.lean",
       "sha256": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535",
       "language": "Lean 4"
     },
@@ -56,7 +56,7 @@
       "gaussian_product_span"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ComplexFieldSelection.lean at sha256 9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ComplexFieldSelection.lean at sha256 9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -65,13 +65,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ComplexFieldSelection.lean",
+        "path": "fm/lean/Math/Tfqm/ComplexFieldSelection.lean",
         "sha256": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535"
       }
     ]
   },
-  "current_contract": "945b980a70c5c68729cbd03750b437539580469583eae87e0f1897b980012dcd",
-  "current_scoring": "ac2e4824559ca481740686be155af277a9b86b38b806b73de5406001a308b4e2",
+  "current_contract": "8331fc27684a09afd8a8e50acb5642460e0615fdc524411566499469448c8869",
+  "current_scoring": "180f2620aadb8f72b3303ccb69dc9e86440fbfc7b71f9d53666712f465624f6c",
   "contract_history": [
     {
       "sha256": "f169d3380e88f37a47e53d00cd13384102aea10840d55064e3e2441ffee0f9d9",
@@ -272,6 +272,82 @@
       "original_paths": [
         "lean4/Tfqm/ComplexFieldSelection.lean"
       ]
+    },
+    {
+      "bytes": 1980,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ComplexFieldSelection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ComplexFieldSelection.lean\",\n    \"sha256\": \"9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ComplexFieldSelection\",\n  \"symbols\": [\n    \"K\",\n    \"dimension_formula\",\n    \"Multiplicative\",\n    \"complex_dimension\",\n    \"complex_multiplicative\",\n    \"zero_multiplicative\",\n    \"two_pair_selects\",\n    \"dimension_selection\",\n    \"unrestricted_selection\",\n    \"failing_pair_refutes\",\n    \"real_count\",\n    \"quaternion_count\",\n    \"real_refuted\",\n    \"quaternion_refuted\",\n    \"trivial_factor_passes\",\n    \"Carrier\",\n    \"scalarDimension\",\n    \"conditional_discharge\",\n    \"R2\",\n    \"R4\",\n    \"Y\",\n    \"delta\",\n    \"Symmetric\",\n    \"delta_symmetric\",\n    \"delta_nonzero\",\n    \"skew_trace_zero\",\n    \"real_product_orthogonality\",\n    \"rhoPlus\",\n    \"rhoMinus\",\n    \"quadratic\",\n    \"RationalState\",\n    \"rho_quadratic\",\n    \"rho_states\",\n    \"rho_distinct\",\n    \"rho_same_product_statistics\",\n    \"GMat\",\n    \"symPart\",\n    \"imagPart\",\n    \"symPart_hermitian\",\n    \"imagPart_hermitian\",\n    \"symPart_product\",\n    \"gaussian_product_span\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ComplexFieldSelection.lean at sha256 9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ComplexFieldSelection.lean\",\n      \"sha256\": \"9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ComplexFieldSelection.lean",
+          "sha256": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ComplexFieldSelection",
+        "symbols": [
+          "K",
+          "dimension_formula",
+          "Multiplicative",
+          "complex_dimension",
+          "complex_multiplicative",
+          "zero_multiplicative",
+          "two_pair_selects",
+          "dimension_selection",
+          "unrestricted_selection",
+          "failing_pair_refutes",
+          "real_count",
+          "quaternion_count",
+          "real_refuted",
+          "quaternion_refuted",
+          "trivial_factor_passes",
+          "Carrier",
+          "scalarDimension",
+          "conditional_discharge",
+          "R2",
+          "R4",
+          "Y",
+          "delta",
+          "Symmetric",
+          "delta_symmetric",
+          "delta_nonzero",
+          "skew_trace_zero",
+          "real_product_orthogonality",
+          "rhoPlus",
+          "rhoMinus",
+          "quadratic",
+          "RationalState",
+          "rho_quadratic",
+          "rho_states",
+          "rho_distinct",
+          "rho_same_product_statistics",
+          "GMat",
+          "symPart",
+          "imagPart",
+          "symPart_hermitian",
+          "imagPart_hermitian",
+          "symPart_product",
+          "gaussian_product_span"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ComplexFieldSelection.lean at sha256 9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ComplexFieldSelection.lean",
+            "sha256": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535"
+          }
+        ]
+      },
+      "sha256": "8331fc27684a09afd8a8e50acb5642460e0615fdc524411566499469448c8869"
     }
   ],
   "scoring_history": [
@@ -412,6 +488,57 @@
       "original_paths": [
         "lean4/Tfqm/ComplexFieldSelection.lean"
       ]
+    },
+    {
+      "bytes": 1172,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ComplexFieldSelection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ComplexFieldSelection.lean\",\n    \"sha256\": \"9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 243,\n    \"size_bytes\": 8975,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 42\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ComplexFieldSelection.lean\",\n      \"sha256\": \"9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ComplexFieldSelection.lean",
+          "sha256": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 243,
+          "size_bytes": 8975,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 42
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ComplexFieldSelection.lean",
+            "sha256": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535"
+          }
+        ]
+      },
+      "sha256": "180f2620aadb8f72b3303ccb69dc9e86440fbfc7b71f9d53666712f465624f6c"
     }
   ],
   "legacy_paths": {

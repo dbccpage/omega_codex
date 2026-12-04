@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HyperGramianObstruction.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HyperGramianObstruction.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean",
       "sha256": "cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e",
       "language": "Lean 4"
     },
@@ -48,7 +48,7 @@
       "no_complete_mub6_of_hyper_gramian_6_certificate"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HyperGramianObstruction.lean at sha256 cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean at sha256 cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -57,7 +57,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HyperGramianObstruction.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean",
         "sha256": "cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e"
       }
     ]
@@ -236,10 +236,78 @@
       "original_paths": [
         "lean4/Tfqm/HyperGramianObstruction.lean"
       ]
+    },
+    {
+      "bytes": 2062,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean\",\n    \"sha256\": \"cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HyperGramianObstruction\",\n  \"symbols\": [\n    \"Matrix5\",\n    \"TraceInner5\",\n    \"InPSDCone5\",\n    \"PSD5\",\n    \"Matrix6\",\n    \"TraceInner6\",\n    \"InPSDCone6\",\n    \"PSD6\",\n    \"hyper_gramian_5_incompatibility\",\n    \"hyper_gramian_6_incompatibility\",\n    \"MUBPentuple\",\n    \"MUBSextuple\",\n    \"hyper_gramian_5\",\n    \"hyper_gramian_6\",\n    \"GenuinePentupleGramianPSDProperty\",\n    \"GenuineSextupleGramianPSDProperty\",\n    \"hyper_gramian_5_no_mub_pentuple\",\n    \"no_mub_pentuple_of_sdp_certificate\",\n    \"hyper_gramian_6_no_mub_sextuple\",\n    \"no_mub_sextuple_of_sdp_certificate\",\n    \"embed57\",\n    \"embed57_injective\",\n    \"restrict57\",\n    \"pairwise_mu_restrict57\",\n    \"mub_pentuple_of_complete\",\n    \"no_complete_mub6_of_no_pentuple\",\n    \"no_complete_mub6_of_hyper_gramian_5_certificate\",\n    \"embed67\",\n    \"embed67_injective\",\n    \"restrict67\",\n    \"pairwise_mu_restrict67\",\n    \"mub_sextuple_of_complete\",\n    \"no_complete_mub6_of_no_sextuple\",\n    \"no_complete_mub6_of_hyper_gramian_6_certificate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean at sha256 cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean\",\n      \"sha256\": \"cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean",
+          "sha256": "cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HyperGramianObstruction",
+        "symbols": [
+          "Matrix5",
+          "TraceInner5",
+          "InPSDCone5",
+          "PSD5",
+          "Matrix6",
+          "TraceInner6",
+          "InPSDCone6",
+          "PSD6",
+          "hyper_gramian_5_incompatibility",
+          "hyper_gramian_6_incompatibility",
+          "MUBPentuple",
+          "MUBSextuple",
+          "hyper_gramian_5",
+          "hyper_gramian_6",
+          "GenuinePentupleGramianPSDProperty",
+          "GenuineSextupleGramianPSDProperty",
+          "hyper_gramian_5_no_mub_pentuple",
+          "no_mub_pentuple_of_sdp_certificate",
+          "hyper_gramian_6_no_mub_sextuple",
+          "no_mub_sextuple_of_sdp_certificate",
+          "embed57",
+          "embed57_injective",
+          "restrict57",
+          "pairwise_mu_restrict57",
+          "mub_pentuple_of_complete",
+          "no_complete_mub6_of_no_pentuple",
+          "no_complete_mub6_of_hyper_gramian_5_certificate",
+          "embed67",
+          "embed67_injective",
+          "restrict67",
+          "pairwise_mu_restrict67",
+          "mub_sextuple_of_complete",
+          "no_complete_mub6_of_no_sextuple",
+          "no_complete_mub6_of_hyper_gramian_6_certificate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean at sha256 cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean",
+            "sha256": "cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e"
+          }
+        ]
+      },
+      "sha256": "1e28064d71a8736275e1347c321f9516a8b7bef835941050cbb01b90152790e8"
     }
   ],
-  "current_contract": "b3e558066e7fce4e843334b3e4843e7b2df5b5722c2f602dbec91743c6546cb8",
-  "current_scoring": "b9bfcdc60da530ad0589b5715ecab239599be5edc789de80ba9dfa01c305635c",
+  "current_contract": "1e28064d71a8736275e1347c321f9516a8b7bef835941050cbb01b90152790e8",
+  "current_scoring": "dbec2a2b8769ba712bf8de973b6adcf145aa8b2252e8da5ffe71e34fb1d09b98",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -396,6 +464,57 @@
       "original_paths": [
         "lean4/Tfqm/HyperGramianObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1184,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean\",\n    \"sha256\": \"cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 199,\n    \"size_bytes\": 6979,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 34\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean\",\n      \"sha256\": \"cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean",
+          "sha256": "cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 199,
+          "size_bytes": 6979,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 34
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/HyperGramianObstruction.lean",
+            "sha256": "cf0439469b789d8737a3ae4d5e114dbee8d79986d92514eace0321b08338730e"
+          }
+        ]
+      },
+      "sha256": "dbec2a2b8769ba712bf8de973b6adcf145aa8b2252e8da5ffe71e34fb1d09b98"
     }
   ]
 }

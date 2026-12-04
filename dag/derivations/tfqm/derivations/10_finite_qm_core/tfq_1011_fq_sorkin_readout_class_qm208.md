@@ -31,9 +31,9 @@ QM-208 table row: exact finite invariant; residual "add-then-square composition 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FiniteQM.lean::FiniteQM.sorkin_i3_phase_blind_polynomial_identity`
-- `lean4/FiniteQM.lean::qzeta12_rational_readout_cone_and_galois_selection`
-- `lean4/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
+- `fm/lean/FiniteQM.lean::FiniteQM.sorkin_i3_phase_blind_polynomial_identity`
+- `fm/lean/FiniteQM.lean::qzeta12_rational_readout_cone_and_galois_selection`
+- `fm/lean/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/quadratic_readout.rs::verify`

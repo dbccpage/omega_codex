@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/OperatorProposals.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/OperatorProposals.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.OperatorProposals",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/OperatorProposals.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/Proposal.lean",
       "role": "document_reference"
     }
   ],

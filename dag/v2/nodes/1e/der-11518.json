@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean",
+      "file": "fm/lean/Math/PhaseKernels/CyclotomicQuadraticSqrt.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.CyclotomicQuadraticSqrt",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/evidence/lean.json",
@@ -122,8 +122,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510): establishes exactOrder_subroot, fourth- and eighth-root radicals (fourth_root_sq_eq_neg_one, eighth_root_sqrt_two, eighth_root_sqrt_neg_two), computable quadConductor, and constructive cyclotomic square-root existence whenever quadConductor d divides n (cyclotomic_sqrt_of_conductor_dvd, cyclotomic_sqrt_exists_of_conductor_dvd, cyclotomic_sqrt_scaled); includes d in {-3, 5, 2, -2, -1} fixtures, necessity countermodel sqrt3_not_in_q_omega and sqrt3_not_in_q_omega_rat in Q(zeta_6) = Q(omega), and first_missing_quadratic_prime_120_eq_7, paired with the 14 x 120 = 1680 sqrt_of_integer census in checks_g07, discharging OWE-3850.",
-  "statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+  "statement": "In fm/lean/Math/PhaseKernels/CyclotomicQuadraticSqrt.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510): establishes exactOrder_subroot, fourth- and eighth-root radicals (fourth_root_sq_eq_neg_one, eighth_root_sqrt_two, eighth_root_sqrt_neg_two), computable quadConductor, and constructive cyclotomic square-root existence whenever quadConductor d divides n (cyclotomic_sqrt_of_conductor_dvd, cyclotomic_sqrt_exists_of_conductor_dvd, cyclotomic_sqrt_scaled); includes d in {-3, 5, 2, -2, -1} fixtures, necessity countermodel sqrt3_not_in_q_omega and sqrt3_not_in_q_omega_rat in Q(zeta_6) = Q(omega), and first_missing_quadratic_prime_120_eq_7, paired with the 14 x 120 = 1680 sqrt_of_integer census in checks_g07, discharging OWE-3850.",
+  "statement_sha256": "28f87da8c7160026cd1202fb34753c2438cd59dd09fe63555b86993fbea13745",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

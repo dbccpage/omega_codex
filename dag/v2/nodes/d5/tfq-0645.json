@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/RefinementFactorization.lean",
+      "file": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RefinementFactorization",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_refinement_factorization_verification.json",

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SharedCarrierGluing.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SharedCarrierGluing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean",
       "sha256": "c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SharedCarrierGluing.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SharedCarrierGluing.lean",
+        "path": "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean",
         "sha256": "c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SharedCarrierGluing.lean (228 lines, 9605 bytes): 7 theorems/lemmas, 11 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean (228 lines, 9605 bytes): 7 theorems/lemmas, 11 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -98,10 +98,62 @@
         ]
       },
       "sha256": "164e18440fb982fd23a8b80c64983e0fedb4e470ea941b6988d2fa0e733ad38b"
+    },
+    {
+      "bytes": 1512,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean\",\n    \"sha256\": \"c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SharedCarrierGluing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean\",\n      \"sha256\": \"c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean (228 lines, 9605 bytes): 7 theorems/lemmas, 11 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Meets\",\n    \"common_interval_witness\",\n    \"finite_interval_helly\",\n    \"arc\",\n    \"Vertex\",\n    \"startVertex\",\n    \"finishVertex\",\n    \"position\",\n    \"startValue\",\n    \"finishValue\",\n    \"assemble\",\n    \"assembled_at_position\",\n    \"carrierCost\",\n    \"assembled_cost\",\n    \"carrier_minimum_implies_contains\",\n    \"shared_carrier_joint_attainment\",\n    \"zeroTriangle\",\n    \"shiftedTriangle\",\n    \"third_shared_vertex_positive_gap\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean",
+          "sha256": "c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SharedCarrierGluing.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean",
+            "sha256": "c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean (228 lines, 9605 bytes): 7 theorems/lemmas, 11 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Meets",
+          "common_interval_witness",
+          "finite_interval_helly",
+          "arc",
+          "Vertex",
+          "startVertex",
+          "finishVertex",
+          "position",
+          "startValue",
+          "finishValue",
+          "assemble",
+          "assembled_at_position",
+          "carrierCost",
+          "assembled_cost",
+          "carrier_minimum_implies_contains",
+          "shared_carrier_joint_attainment",
+          "zeroTriangle",
+          "shiftedTriangle",
+          "third_shared_vertex_positive_gap"
+        ]
+      },
+      "sha256": "b1789e85c5edd971dbbc97a6a8509efa3c8cb5296414f3341790e56cfb339df9"
     }
   ],
-  "current_contract": "164e18440fb982fd23a8b80c64983e0fedb4e470ea941b6988d2fa0e733ad38b",
-  "current_scoring": "c1dbb22fed02b8c3c00d75851e28d6ddcfa63320632c148df160012b1b7ab823",
+  "current_contract": "b1789e85c5edd971dbbc97a6a8509efa3c8cb5296414f3341790e56cfb339df9",
+  "current_scoring": "1968ca30e0ce520dfef041a4a8ff0c456947c1970d31d64a18c144a1a3f093f4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -155,6 +207,56 @@
         "score_token": null
       },
       "sha256": "c1dbb22fed02b8c3c00d75851e28d6ddcfa63320632c148df160012b1b7ab823"
+    },
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean\",\n    \"sha256\": \"c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean\",\n      \"sha256\": \"c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 228,\n    \"size_bytes\": 9605,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean",
+          "sha256": "c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SharedCarrierGluing.lean",
+            "sha256": "c343907406c16fb234b3216210bb0013b9b6196bc066bfca4e0e2284c41ac86f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 228,
+          "size_bytes": 9605,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "1968ca30e0ce520dfef041a4a8ff0c456947c1970d31d64a18c144a1a3f093f4"
     }
   ]
 }

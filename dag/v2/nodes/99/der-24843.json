@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/FiniteGraphs.lean",
+      "file": "fm/lean/Math/Reasoning/GradeOne/FiniteGraphs.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.FiniteGraphs",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.replay-2026-11-24.json",

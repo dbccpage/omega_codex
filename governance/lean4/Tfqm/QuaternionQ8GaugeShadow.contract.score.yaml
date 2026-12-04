@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/QuaternionQ8GaugeShadow.lean",
+  "artifact": "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/QuaternionQ8GaugeShadow.lean",
+      "path": "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean",
       "sha256": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a",
       "language": "Lean 4"
     },
@@ -47,7 +47,7 @@
       "q8_wilson_plaquette_character_discrete_spectrum_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/QuaternionQ8GaugeShadow.lean at sha256 abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean at sha256 abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -56,7 +56,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/QuaternionQ8GaugeShadow.lean",
+        "path": "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean",
         "sha256": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a"
       }
     ]
@@ -285,10 +285,77 @@
       "original_paths": [
         "lean4/Tfqm/QuaternionQ8GaugeShadow.lean"
       ]
+    },
+    {
+      "bytes": 1982,
+      "original_paths": [
+        "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean\",\n    \"sha256\": \"abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:QuaternionQ8GaugeShadow\",\n  \"symbols\": [\n    \"Q8Elem\",\n    \"q8Neg\",\n    \"q8Mul\",\n    \"q8Inv\",\n    \"q8_group_associativity_unit_and_inverses\",\n    \"q8_nonabelian_hamilton_relations_and_class_equation\",\n    \"GaussInt\",\n    \"giZero\",\n    \"giOne\",\n    \"giNegOne\",\n    \"giI\",\n    \"giNegI\",\n    \"giAdd\",\n    \"giSub\",\n    \"giMul\",\n    \"Mat2GI\",\n    \"mat2GIMul\",\n    \"mat2GIDet\",\n    \"mat2GITraceRe\",\n    \"q8ToMat2GI\",\n    \"q8_mat2gi_embedding_homomorphism\",\n    \"q8_mat2gi_embedding_injective_and_unit_det\",\n    \"q8Conj\",\n    \"q8_plaquette_holonomy_conjugation_and_trace_invariance\",\n    \"suLieDim\",\n    \"q8_su2_vs_su3_color_dimension_and_center_fence\",\n    \"q8_irrep_max_degree_two_no_color_triplet_fence\",\n    \"diagSquare\",\n    \"group_like_coproduct_vs_hopf_linearity_fence\",\n    \"FiniteQcdScopeLedger\",\n    \"tfq0012RepoLedger\",\n    \"f001_s000_carrier_coordination_not_color_connection_fence\",\n    \"q8_wilson_plaquette_character_discrete_spectrum_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean at sha256 abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean\",\n      \"sha256\": \"abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean",
+          "sha256": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:QuaternionQ8GaugeShadow",
+        "symbols": [
+          "Q8Elem",
+          "q8Neg",
+          "q8Mul",
+          "q8Inv",
+          "q8_group_associativity_unit_and_inverses",
+          "q8_nonabelian_hamilton_relations_and_class_equation",
+          "GaussInt",
+          "giZero",
+          "giOne",
+          "giNegOne",
+          "giI",
+          "giNegI",
+          "giAdd",
+          "giSub",
+          "giMul",
+          "Mat2GI",
+          "mat2GIMul",
+          "mat2GIDet",
+          "mat2GITraceRe",
+          "q8ToMat2GI",
+          "q8_mat2gi_embedding_homomorphism",
+          "q8_mat2gi_embedding_injective_and_unit_det",
+          "q8Conj",
+          "q8_plaquette_holonomy_conjugation_and_trace_invariance",
+          "suLieDim",
+          "q8_su2_vs_su3_color_dimension_and_center_fence",
+          "q8_irrep_max_degree_two_no_color_triplet_fence",
+          "diagSquare",
+          "group_like_coproduct_vs_hopf_linearity_fence",
+          "FiniteQcdScopeLedger",
+          "tfq0012RepoLedger",
+          "f001_s000_carrier_coordination_not_color_connection_fence",
+          "q8_wilson_plaquette_character_discrete_spectrum_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean at sha256 abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean",
+            "sha256": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a"
+          }
+        ]
+      },
+      "sha256": "481581a2a887b020220fa7c35ed709e5824f4946de1f9cdcde414e4737170cf3"
     }
   ],
-  "current_contract": "86bd719d14e43a2ad21bbb4f5115364d6279660c59a1cb475aeeec05c4ce2a4c",
-  "current_scoring": "d3d797e75f2fddbc8a1dd168f93553af9575ae2e70db31444254ecf0ff3730ba",
+  "current_contract": "481581a2a887b020220fa7c35ed709e5824f4946de1f9cdcde414e4737170cf3",
+  "current_scoring": "0ccf0b648beda5a806af53d8a78445e4038a4c91c9ac353d448c1c623103a1b2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0012-registration": "fa12ff3062e972ab6a6e817d46f5e536ab6a188e4dee73e02e643e7058e10ffb",
@@ -543,6 +610,57 @@
       "original_paths": [
         "lean4/Tfqm/QuaternionQ8GaugeShadow.lean"
       ]
+    },
+    {
+      "bytes": 1167,
+      "original_paths": [
+        "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean\",\n    \"sha256\": \"abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 336,\n    \"size_bytes\": 13712,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean\",\n      \"sha256\": \"abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean",
+          "sha256": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 336,
+          "size_bytes": 13712,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/QuaternionQ8GaugeShadow.lean",
+            "sha256": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a"
+          }
+        ]
+      },
+      "sha256": "0ccf0b648beda5a806af53d8a78445e4038a4c91c9ac353d448c1c623103a1b2"
     }
   ]
 }

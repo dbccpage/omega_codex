@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HilbertWalkEnvelope.lean",
+  "artifact": "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HilbertWalkEnvelope.lean",
+      "path": "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean",
       "sha256": "9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HilbertWalkEnvelope.lean at sha256 9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean at sha256 9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HilbertWalkEnvelope.lean",
+        "path": "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean",
         "sha256": "9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc"
       }
     ]
@@ -205,10 +205,53 @@
       "original_paths": [
         "lean4/Tfqm/HilbertWalkEnvelope.lean"
       ]
+    },
+    {
+      "bytes": 1314,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean\",\n    \"sha256\": \"9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertWalkEnvelope\",\n  \"symbols\": [\n    \"idRev\",\n    \"bool_reversible_id_or_toggle\",\n    \"permU_id\",\n    \"permU_toggle\",\n    \"toggle_toggle\",\n    \"permutation_lift_id_or_swap\",\n    \"id_and_toggle_lifts_unequal\",\n    \"two_permutation_lifts_envelope_strict\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean at sha256 9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean\",\n      \"sha256\": \"9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean",
+          "sha256": "9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertWalkEnvelope",
+        "symbols": [
+          "idRev",
+          "bool_reversible_id_or_toggle",
+          "permU_id",
+          "permU_toggle",
+          "toggle_toggle",
+          "permutation_lift_id_or_swap",
+          "id_and_toggle_lifts_unequal",
+          "two_permutation_lifts_envelope_strict",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean at sha256 9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean",
+            "sha256": "9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc"
+          }
+        ]
+      },
+      "sha256": "3bca235e99678fd07aacaabdb31e7f0955071aae1025aa4b94344fecdab9672c"
     }
   ],
-  "current_contract": "5a2f43d1c1aafc5a6beb82248825b36bde92d42f8de0da593bafb255152e4ac4",
-  "current_scoring": "782a44e0ea91fdefda6f2ad92e5865a00d622e1ada49d4fb3103c381b023e1a4",
+  "current_contract": "3bca235e99678fd07aacaabdb31e7f0955071aae1025aa4b94344fecdab9672c",
+  "current_scoring": "f8e82bded17aac965112300e73db1d0ec42f0c8a67a5abf9c0e248e5f084c4d1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -424,6 +467,57 @@
       "original_paths": [
         "lean4/Tfqm/HilbertWalkEnvelope.lean"
       ]
+    },
+    {
+      "bytes": 1166,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean\",\n    \"sha256\": \"9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 112,\n    \"size_bytes\": 3514,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean\",\n      \"sha256\": \"9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean",
+          "sha256": "9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 112,
+          "size_bytes": 3514,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HilbertWalkEnvelope.lean",
+            "sha256": "9ed5b22977aebb6af290dacd8f118649c06c5ba7bc8b3bbf9cf0174f3e5abafc"
+          }
+        ]
+      },
+      "sha256": "f8e82bded17aac965112300e73db1d0ec42f0c8a67a5abf9c0e248e5f084c4d1"
     }
   ]
 }

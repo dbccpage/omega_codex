@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+      "file": "fm/lean/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
       "receipt_path": "dag/derivations/test_civ/evidence/lean_receipts/witness_independence_verification.json",

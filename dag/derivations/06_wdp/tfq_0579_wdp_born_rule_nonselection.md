@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `9f65d95a-13bb-573b-af27-6e985d56a639`  
 > **Parent Derivation(s)**: TFQ-0575  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`lean4/WitnessedDifference/WdpBatch3.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`fm/lean/WitnessedDifference/WdpBatch3.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_foundations.py` (`born_affine_readout`)  
 
 ---
@@ -61,8 +61,8 @@ Construct normalized 1-parameter probability family and exhibit non-selection of
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch3`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch3.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch3Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch3.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch3Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch3.deformed_probability_normalized`

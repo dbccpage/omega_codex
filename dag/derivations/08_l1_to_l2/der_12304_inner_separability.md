@@ -4,7 +4,7 @@ Milestone 3 (L1 to L2), after [DER-12301](der_12301_mixing_classification.md). O
 and OWE-10305. Source: an external model run (ChatGPT GPT-6 Astra Pro, 2026-11-18) whose Lean was
 axioms only; the proofs here are new.
 
-- Lean: [`lean4/WitnessedDifference/InnerSeparability.lean`](../../../lean4/WitnessedDifference/InnerSeparability.lean), 10 theorems, core only, imports `WitnessedDifference.MixingClassification`, axioms within `propext` and `Quot.sound`.
+- Lean: [`fm/lean/Math/WitnessedDifference/InnerSeparability.lean`](../../../lean4/WitnessedDifference/InnerSeparability.lean), 10 theorems, core only, imports `WitnessedDifference.MixingClassification`, axioms within `propext` and `Quot.sound`.
 - Receipt: [`lean_receipts/wdp_inner_separability_verification.json`](evidence/lean_receipts/wdp_inner_separability_verification.json).
 - Rust: [`mixing_classification.rs`](../../../code/rust/src/spine/information/mixing_classification.rs); checks in [`test_mixing_classification.rs`](../../../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) (module `inner_separability`) and 6 statement mutations in [`test_inner_separability_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_inner_separability_mutations.rs).
 

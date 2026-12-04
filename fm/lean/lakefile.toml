@@ -582,7 +582,7 @@ roots = [
 
 [[lean_lib]]
 name = "SourceWalkShared"
-srcDir = "../../lean4"
+srcDir = "."
 roots = [
   "OmegaCodex.Core",
   "OmegaCodex.HistogramDescent",
@@ -592,7 +592,7 @@ roots = [
 
 [[lean_lib]]
 name = "FiniteReportMeasures"
-srcDir = "../../lean4"
+srcDir = "Math"
 roots = ["Tfqm.LggrFiniteResults"]
 
 [[lean_lib]]

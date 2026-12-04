@@ -19,7 +19,7 @@
       {
         "module": "FiniteGroupPachner",
         "dag_node": "FSP-PACHNER-INVARIANCE-CLAIM",
-        "source": "lean4/FiniteGroupPachner.lean",
+        "source": "fm/lean/Math/Algebra/FiniteGroupPachner.lean",
         "sha256": "2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e",
         "sha256_after_build": "2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e",
         "source_unchanged_during_build": true,
@@ -611,7 +611,7 @@
       "lakefile": "import Lake\nopen Lake DSL\nrequire mathlib from \"/workspace/review-round2/mathlib-replay/.lake/packages/mathlib\"\npackage CampaignReplay\nlean_lib FiniteGroupPachner where\n  roots := #[`FiniteGroupPachner]\n",
       "lean_toolchain": "leanprover/lean4:v4.35.0\n",
       "source_copy": {
-        "from": "lean4/FiniteGroupPachner.lean",
+        "from": "fm/lean/Math/Algebra/FiniteGroupPachner.lean",
         "to": "FiniteGroupPachner.lean",
         "sha256": "e8b2c28cf6e0a0536ba15941742f07d59dc2adcbae86bdfa7311678f6c00cdca"
       }

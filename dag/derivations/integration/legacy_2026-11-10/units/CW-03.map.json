@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:isGlobalSection_iff (4-weight CHSH normalisation only)"
+    "ref": "fm/lean/EmpiricalModel.lean:isGlobalSection_iff (4-weight CHSH normalisation only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the CHSH 4-weight normalisation; a core Int-scaled CHSH-instance (16 assignments, List mixtures) is a small reconstruction."
@@ -53,7 +53,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_deterministic_le, chsh_le_two_of_noncontextual; ProjectionObstruction/Presheaf/SheafContextuality.lean:bell_chsh_deterministic_bound"
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_deterministic_le, chsh_le_two_of_noncontextual; ProjectionObstruction/Presheaf/SheafContextuality.lean:bell_chsh_deterministic_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Deterministic bound is in Omega (TFQ-0690; registry L57-research-15/chsh-deterministic-bound); Omega's mixture lemma is two-component only."
@@ -71,7 +71,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToleranceAdapter.lean:l1_repair (Dist4 marginal repair, different object)"
+    "ref": "fm/lean/Math/WitnessedDifference/ToleranceAdapter.lean:l1_repair (Dist4 marginal repair, different object)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Quantitative Bell repair floor absent in Omega; integer-scaled form |S|-2 <= 8*TV is decidable/omega-provable over Int."
@@ -123,7 +123,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality, matching_certificate_optimal (weak duality + certificate only)"
+    "ref": "fm/lean/EmpiricalRepair.lean:weak_duality, matching_certificate_optimal (weak duality + certificate only)"
    },
    "verdict": "REFERENCE",
    "reason": "Strong duality needs analytic separation; Omega policy keeps weak duality plus matched certificates (cf. CW-02/contextual-strong-duality)."
@@ -175,7 +175,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:bs_quad_bell, deterministic_chsh; ReconstructionClassification.lean notes Tsirelson not mechanised"
+    "ref": "fm/lean/ComponentQuantum.lean:bs_quad_bell, deterministic_chsh; ReconstructionClassification.lean notes Tsirelson not mechanised"
    },
    "verdict": "REFERENCE",
    "reason": "Omega records Tsirelson as unmechanised and quantum MQ as IMG-04 IMAGINED; cite as external formal evidence, do not import."
@@ -248,7 +248,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower half only)"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower half only)"
    },
    "verdict": "REFERENCE",
    "reason": "Same statement as CW-02/fiber-minimax-radius; integrate once via that slice, citing this source as a second witness."
@@ -265,7 +265,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; ComponentReports.lean:decoder_exists_iff_fiber_constant"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; ComponentReports.lean:decoder_exists_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has it choice-free (also registry L57-textbook-02/map-factors-fiberconstant)."
@@ -283,7 +283,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision (qualitative form)"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision (qualitative form)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Quantitative floor for 'more computation, same evidence'; add two decls to the CW-02 FiberMinimax slice."
@@ -389,7 +389,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction (parity analogue)"
+    "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction (parity analogue)"
    },
    "verdict": "REFERENCE",
    "reason": "Parity-cycle mechanism parallels Omega's frustrated parity obstruction; cite in ledger."
@@ -509,7 +509,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; ComponentReports.lean:decoder_exists_iff_fiber_constant"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; ComponentReports.lean:decoder_exists_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as registry L57-textbook-02/map-factors-fiberconstant; Omega has the choice-free image form."
@@ -526,7 +526,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/OccurrenceLadder.lean:bit_cuts_incomparable"
+    "ref": "fm/lean/Studies/OccurrenceLadder.lean:bit_cuts_incomparable"
    },
    "verdict": "DUPLICATE",
    "reason": "Incomparable one-bit cuts already in Omega; joint injectivity is a decide one-liner if wanted."
@@ -595,7 +595,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision (same collision pattern)"
+    "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:report_collision (same collision pattern)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Recoverability is not identifiable from one side or from misaligned joint data; collision instance worth one theorem, renamed as non-identifiability."
@@ -629,7 +629,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision"
+    "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:report_collision"
    },
    "verdict": "DUPLICATE",
    "reason": "Report collision with the carrier as hidden state; no new content."
@@ -646,7 +646,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (analogous separation)"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (analogous separation)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Separates interpretation transport from acceptance transport and refutes the image criterion; small core module."
@@ -663,7 +663,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
    },
    "verdict": "DUPLICATE",
    "reason": "Specialisation of factorization iff fiber constancy."
@@ -697,7 +697,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:history_collision (abstract form)"
+    "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:history_collision (abstract form)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Concrete dynamics instance of the history-collision criterion; low-cost education/check replay."
@@ -776,7 +776,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/KernelJoin.lean",
+    "fm/lean/Math/WitnessedDifference/KernelJoin.lean",
     "docs/wdp_kernel_join_verification.json",
     "dag node NEW-A02 (DERIVED)"
    ],

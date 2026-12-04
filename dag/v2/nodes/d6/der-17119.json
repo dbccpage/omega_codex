@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/SourceReadouts.lean",
+      "file": "fm/lean/Reasoning/SourceReadouts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.SourceReadouts",
       "receipt_path": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
@@ -18,7 +18,7 @@
     {
       "content_sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "role": "secondary_lean_source"
     },
     {

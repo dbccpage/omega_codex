@@ -58,7 +58,7 @@ Closure of classical Markov transition kernels under identity, composition, and 
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ClassicalPackage`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ClassicalPackage` (`lean4/WitnessedDifference/ClassicalPackage.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch18_quantum_audit.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ClassicalPackage` (`fm/lean/Math/WitnessedDifference/ClassicalPackage.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch18_quantum_audit.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ClassicalPackage` (`21` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch18_quantum_audit.py` within the declared finite discrete model.
@@ -72,7 +72,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Classical
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ClassicalPackage`
-- **Source File**: `lean4/WitnessedDifference/ClassicalPackage.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ClassicalPackage.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_classical_package_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

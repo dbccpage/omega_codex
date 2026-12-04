@@ -6,7 +6,7 @@
 //!
 //! Lean module mirrored:
 //! - `WitnessedDifference.ResidueRefinement`
-//!   (`lean4/WitnessedDifference/ResidueRefinement.lean`)
+//!   (`fm/lean/WitnessedDifference/ResidueRefinement.lean`)
 //!
 //! Exact integers and arbitrary-precision rationals (`BigInt` / `BigRational`)
 //! only; zero floats; 100% checked arithmetic, `try_from` conversions, and

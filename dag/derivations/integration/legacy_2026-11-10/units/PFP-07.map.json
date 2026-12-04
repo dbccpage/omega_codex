@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "DER-64 (lean4/WitnessedDifference/MarkedGaugeTransport.lean); lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
+    "ref": "DER-64 (fm/lean/WitnessedDifference/MarkedGaugeTransport.lean); fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has tree gauge/holonomy invariance and a triangle vortex; a b1=2 diamond fixture with all-tree non-descent is a small decide extension."
@@ -85,7 +85,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:bell_state_nonfactorizable (analogous 2x2 determinant test)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:bell_state_nonfactorizable (analogous 2x2 determinant test)"
    },
    "verdict": "REFERENCE",
    "reason": "Follows from K^2=-3 on W0; nonfactorizability by minor already patterned in Omega; keep as reference."
@@ -334,7 +334,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:Q1, kappa, H1, kappa_exact_sequence"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:Q1, kappa, H1, kappa_exact_sequence"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega Lean has Q1=C1/im d0 and H1={q : kappa q = 0}; but DER-51 text misnames Q1 as H1 (see errors)."
@@ -350,7 +350,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq02_unsigned_int_complex_fails, oq02_signed_cyc_int_complex_holds; DER-91"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_unsigned_int_complex_fails, oq02_signed_cyc_int_complex_holds; DER-91"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves signed-vs-unsigned complex countermodels."
@@ -480,7 +480,7 @@
     "DER-47"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Obstruction.lean"
+    "fm/lean/Math/WitnessedDifference/Obstruction.lean"
    ],
    "est_decls": 0,
    "value": "high",
@@ -505,8 +505,8 @@
     "DER-91"
    ],
    "depends_on_omega": [
-    "lean4/LocalGlobalObstruction.lean",
-    "lean4/WitnessedDifference/MarkedGaugeTransport.lean"
+    "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
+    "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean"
    ],
    "est_decls": 10,
    "value": "medium",
@@ -566,7 +566,7 @@
     "DER-31"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/GenerativeHistoryCompression.lean"
+    "fm/lean/GenerativeHistoryCompression.lean"
    ],
    "est_decls": 8,
    "value": "low",

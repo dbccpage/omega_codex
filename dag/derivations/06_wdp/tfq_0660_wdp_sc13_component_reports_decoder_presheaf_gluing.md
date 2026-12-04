@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `968eaa5d-d669-5fcc-8313-61a44c7131ec`  
 > **Parent Derivation(s)**: TFQ-0659  
-> **Lean 4 Correspondence**: `WitnessedDifference.ComponentReports` (`lean4/WitnessedDifference/ComponentReports.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ComponentReports` (`fm/lean/Math/WitnessedDifference/ComponentReports.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/component_reports.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ComponentReports`
-- **Source File**: `lean4/WitnessedDifference/ComponentReports.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ComponentReports.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant`

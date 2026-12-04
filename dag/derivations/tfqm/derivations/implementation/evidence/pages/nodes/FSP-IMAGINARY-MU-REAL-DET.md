@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FermionSignImaginaryMuRealDet.lean`
+### Lean: `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean`
 
-- file: [lean4/FermionSignImaginaryMuRealDet.lean](../../../../../../lean4/FermionSignImaginaryMuRealDet.lean)
+- file: [fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean](../../../../../../lean4/FermionSignImaginaryMuRealDet.lean)
 - sha256 (`bytes`): `fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-imaginary-mu-real-det_lean_replay.json (FermionSignImaginaryMuRealDet), record TFQ-1203
 - replay: `verified`

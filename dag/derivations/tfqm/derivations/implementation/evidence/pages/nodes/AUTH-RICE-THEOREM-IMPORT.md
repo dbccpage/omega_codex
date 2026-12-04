@@ -43,9 +43,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ComputabilityRiceTheoremImport.lean`
+### Lean: `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean`
 
-- file: [lean4/ComputabilityRiceTheoremImport.lean](../../../../../../lean4/ComputabilityRiceTheoremImport.lean)
+- file: [fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean](../../../../../../lean4/ComputabilityRiceTheoremImport.lean)
 - sha256 (`bytes`): `1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json (ComputabilityRiceTheoremImport), record TFQ-1337
 - replay: `verified`

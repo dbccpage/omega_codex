@@ -16,7 +16,7 @@ Where do experiments/institutional_dark_age and experiments/institutional_knowle
 
 ### Question 3
 
-What do lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?
+What do fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean, the same-assertion benchmark (atlas 140), evaluation-versus-authority separation (atlas 150), and CodeArena.lean license if a source file and its tests are treated as presentations of one actor inside an institution, and which changes alter the report without changing the underlying case set?
 
 ### Question 4
 
@@ -25,7 +25,7 @@ Which operations analogous to repeated testimony, salience shifts, blocked corre
 ## Uncertainties
 
 - Question 1: Papers 010–030 and the named CognitiveWarfare files do not use the phrases “known-unknown” or “structurally unrecoverable defect” as a compiled short list. The split above is their own contrast between an insufficient search, an invisible truncation, or a missing observation, and a fiber collision or report-grounded finite-carrier exclusion.
-- Question 1: recoverable_iff_fiber_constant is in lean4/CognitiveWarfare/Source/InstitutionsCore.lean, not in Paper002Institutions.lean, whose header says the source image decoder is not ported.
+- Question 1: recoverable_iff_fiber_constant is in fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean, not in Paper002Institutions.lean, whose header says the source image decoder is not ported.
 - Question 1: OmegaRelationalRsi.rsi_impossible is in the paper 010 archive Lean, not in lean4/CognitiveWarfare/Paper000Relational.lean. RsiImpossible.lean declares a different rsi_impossible by descent under strict internal dominance.
 - Question 1: ReportFibers.lean and GuardedQuery.lean mostly check finite witnesses (fiber_collision, shifted_midpoint, decoder_census, mark_collision). Their headers say the decoder-minimax, report-floor, and large-search results are not restated as general theorems.
 - Question 2: Neither experiment directory names PHP disclosure, governments, or LLM alerting. The joint review says neither program establishes empirical institutional decline, human understanding, or general AI or human superiority, and the synthetic 21/3/0 and 5/2/0 wrong-decision counts do not measure that.
@@ -51,7 +51,7 @@ Researcher evidence:
 
 Monograph §4.1: “Consequently an internal validity check alone cannot distinguish the whole ledger from a withheld suffix.” ResultIII.internal_verification_is_not_completeness exhibits two verified ledgers, one complete against tip 20 and one not. Paper001Contextual.internal_check_is_not_completeness proves verifyFrom hh 0 ledger and verifyFrom hh 0 (ledger.take 1) are both true, while completeAgainst separates them.
 
-Researcher source: Contextual Prediction and Self-Certification, §4.1, with ResultIII.lean and lean4/CognitiveWarfare/Paper001Contextual.lean (primary) — `C:\Users\a343o\source\repos\omega_codex\atlas\archive\100_cognitive_warfare\020_contextual_prediction_and_self_certification\contextual_prediction_monograph.md`
+Researcher source: Contextual Prediction and Self-Certification, §4.1, with ResultIII.lean and fm/lean/CognitiveWarfare/Paper001Contextual.lean (primary) — `C:\Users\a343o\source\repos\omega_codex\atlas\archive\100_cognitive_warfare\020_contextual_prediction_and_self_certification\contextual_prediction_monograph.md`
 
 Verifier:
 
@@ -345,7 +345,7 @@ Verifier evidence:
 
 IdentityAcrossPresentations.lean reunion_terms_hold, false_account_refused, ageReunion, ageTally, and honest_account_accepted; DER-10604 states the same tally contrast.
 
-Verifier source: DER-10604 identity across presentations — `lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`
+Verifier source: DER-10604 identity across presentations — `fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`
 
 ### claim-14 (retained)
 

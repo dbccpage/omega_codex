@@ -11,7 +11,7 @@ use checks_g09::lean_mutation::{Harness, Mutation};
 const H_JUNCTION: Harness = Harness {
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+        "fm/lean/WitnessedDifference/ValidTimelikeJunction.lean",
         "ValidTimelikeJunctionMutant.lean",
     )
 };
@@ -19,7 +19,7 @@ const H_JUNCTION: Harness = Harness {
 const H_METRIC: Harness = Harness {
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+        "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
         "MetricInducedReggeHolonomyMutant.lean",
     )
 };
@@ -27,7 +27,7 @@ const H_METRIC: Harness = Harness {
 const H_CORE: Harness = Harness {
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/ChalmersCoreBridge.lean",
+        "fm/lean/WitnessedDifference/ChalmersCoreBridge.lean",
         "ChalmersCoreBridgeMutant.lean",
     )
 };
@@ -35,7 +35,7 @@ const H_CORE: Harness = Harness {
 const H_CECH: Harness = Harness {
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/CechToHolonomyBridge.lean",
+        "fm/lean/WitnessedDifference/CechToHolonomyBridge.lean",
         "CechToHolonomyBridgeMutant.lean",
     )
 };
@@ -43,7 +43,7 @@ const H_CECH: Harness = Harness {
 const H_DYADIC: Harness = Harness {
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+        "fm/lean/WitnessedDifference/DyadicEncounterHandover.lean",
         "DyadicEncounterHandoverMutant.lean",
     )
 };
@@ -51,7 +51,7 @@ const H_DYADIC: Harness = Harness {
 const H_RENORM: Harness = Harness {
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+        "fm/lean/WitnessedDifference/ReggeRenormalizationGate.lean",
         "ReggeRenormalizationGateMutant.lean",
     )
 };

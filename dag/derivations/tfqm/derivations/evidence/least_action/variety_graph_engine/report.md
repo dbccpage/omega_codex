@@ -50,7 +50,7 @@ An independent adversarial review ran twice. The final round accepted the packag
 ## Limits
 
 - Exact enumeration for N <= 7 only. Nothing is said about N = 8 or about large N.
-- The counts are computed, not proved in Lean. The Lean file `lean4/VarietyGraph.lean` proves the Leibnizian-iff-asymmetric equivalence for every N and decides N = 2, 3, 4.
+- The counts are computed, not proved in Lean. The Lean file `fm/lean/Math/Combinatorics/VarietyGraph.lean` proves the Leibnizian-iff-asymmetric equivalence for every N and decides N = 2, 3, 4.
 - At N = 6 the maximum V' = 6 is attained by one unlabelled graph. At N = 7 the maximum V' = 7, the trivial bound N, is attained by 25 unlabelled graphs, so at N = 7 maximal variety does not pick out one graph. Whether a unique maximizer recurs for larger N is not decided.
 - When the tests run with `WRITE_EVIDENCE` set, they regenerate `n6_output.txt` from the Rust output. The equality with the Python output therefore rests on the comparisons recorded above, and should be rechecked after any regeneration.
 

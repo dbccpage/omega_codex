@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/OperationalCensus.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/OperationalCensus.lean",
       "kind": "lean_decl",
       "module": "Reasoning.OperationalCensus",
       "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.replay-2026-11-24.json",

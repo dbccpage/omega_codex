@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/MirrorNonIdentification.lean",
+      "file": "fm/lean/MirrorNonIdentification.lean",
       "kind": "lean_decl",
       "module": "MirrorNonIdentification",
       "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
@@ -35,13 +35,13 @@
     {
       "content_sha256": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ReportCollision.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "role": "secondary_lean_source"
     },
     {

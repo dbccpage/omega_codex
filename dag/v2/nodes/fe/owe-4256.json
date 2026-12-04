@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24256. Recovered claim (low value): AtpuC5Circuit.faces_independent: face outputs are independent of the supplied vertex labels u Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), faces_independent. A check exists (lean4/Atpu/AtpuC5Circuit.lean:faces_independent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3770869dc4ddd43eb08ec66b5e7b1157d50fa6bf0512710ef8e4ebce1fcbb647",
+  "statement": "Discharged by DER-24256. Recovered claim (low value): AtpuC5Circuit.faces_independent: face outputs are independent of the supplied vertex labels u Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), faces_independent. A check exists (fm/lean/Atpu/AtpuC5Circuit.lean:faces_independent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1d5d4ccac992faaebf8bc4b51c19efdf187496c7b9da197b78c070f8025d785d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

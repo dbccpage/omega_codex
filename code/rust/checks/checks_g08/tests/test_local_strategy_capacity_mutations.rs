@@ -26,7 +26,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/LocalStrategyCapacity.lean";
+const SOURCE: &str = "fm/lean/LocalStrategyCapacity.lean";
 const STEM: &str = "LocalStrategyCapacity";
 
 /// (label, original text, mutated text)

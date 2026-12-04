@@ -59,7 +59,7 @@
     {
       "content_sha256": "6bedafb8fc64fd62de0496c9b83bb497daff681b48e84d4b0db13b286ef49ac8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrIP2SyntheticFigures/P2Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrIP2SyntheticFigures/P2Oracle.lean",
       "role": "document_reference"
     },
     {

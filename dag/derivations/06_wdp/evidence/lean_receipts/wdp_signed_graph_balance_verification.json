@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+  "source": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean",
   "source_sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
   "direct_imports": {},
   "import_closure": {},

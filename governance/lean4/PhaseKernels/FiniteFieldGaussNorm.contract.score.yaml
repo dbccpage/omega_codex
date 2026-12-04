@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
+  "artifact": "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
+      "path": "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
       "sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
       "language": "Lean 4"
     },
@@ -122,7 +122,7 @@
       "z9_degenerate_radical_norm_27"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/PhaseKernels/FiniteFieldGaussNorm.lean at sha256 aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7.",
+      "Source identity and static declaration census bound to fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean at sha256 aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -131,13 +131,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
+        "path": "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
         "sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7"
       }
     ]
   },
-  "current_contract": "d8c181b7daa66adb0ab16e50f773aa6139c754a67ff332cf9df41bb87b9b8a94",
-  "current_scoring": "7beab368af397cd2a3a44cb65040b658564194e8af5f3ee0bd4d249253175422",
+  "current_contract": "b6b1853666ac86de7696cc481f923f160e92bcff63154f0477d824adffe17753",
+  "current_scoring": "bcf0d9e589a76936e37a1563287ee1f64873cb8f6f0dff3abae9b55b330090bc",
   "contract_history": [
     {
       "sha256": "d8c181b7daa66adb0ab16e50f773aa6139c754a67ff332cf9df41bb87b9b8a94",
@@ -280,6 +280,148 @@
       "original_paths": [
         "lean4/PhaseKernels/FiniteFieldGaussNorm.lean"
       ]
+    },
+    {
+      "bytes": 3295,
+      "original_paths": [
+        "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean\",\n    \"sha256\": \"aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:PhaseKernels:FiniteFieldGaussNorm\",\n  \"symbols\": [\n    \"StarScalars\",\n    \"normSq\",\n    \"natMul\",\n    \"natMul_eq_sumTo\",\n    \"natMul_one\",\n    \"one_mul\",\n    \"zero_mul\",\n    \"neg_add\",\n    \"add_mul\",\n    \"sub_eq_zero_iff\",\n    \"mul_neg\",\n    \"natMul_add\",\n    \"mul_natMul_one\",\n    \"sumList\",\n    \"sumList_perm\",\n    \"sumList_map\",\n    \"sumList_congr\",\n    \"sumList_zero\",\n    \"sumList_add\",\n    \"mul_sumList\",\n    \"star_sumList\",\n    \"sumList_comm\",\n    \"sumList_const_one\",\n    \"sumList_filter_ite\",\n    \"perm_extract\",\n    \"perm_of_nodup_mem\",\n    \"nodup_map_of_inj\",\n    \"filter_eq_nil_of_not_mem\",\n    \"sumFin\",\n    \"sumFin_bijection\",\n    \"filter_eq_length_one\",\n    \"sumFin_single\",\n    \"FinAbGroup\",\n    \"FinAbGroup.zero_add\",\n    \"FinAbGroup.neg_add\",\n    \"sumFin_translate\",\n    \"char_sum_eq_zero\",\n    \"char_sum_trivial\",\n    \"gauss_abs_radical\",\n    \"gauss_abs_nondeg\",\n    \"FinField\",\n    \"sub\",\n    \"two\",\n    \"add_right_cancel\",\n    \"mul_zero\",\n    \"neg_unique\",\n    \"neg_mul\",\n    \"neg_add_distrib\",\n    \"add_add_add_comm\",\n    \"mul_ne_zero\",\n    \"sub_self\",\n    \"two_mul\",\n    \"quad_expand\",\n    \"quad_diff\",\n    \"StarAddChar\",\n    \"StarAddChar.mul_star\",\n    \"linear_char_sum_eq_zero\",\n    \"linear_char_sum_zero\",\n    \"quadGaussSum\",\n    \"quad_gauss_norm_sq\",\n    \"inner\",\n    \"stdBasis\",\n    \"chirpVec\",\n    \"std_inner\",\n    \"chirp_inner_same_basis\",\n    \"mub_std_chirp\",\n    \"mub_chirp_chirp\",\n    \"std_basis_expansion\",\n    \"std_basis_unique\",\n    \"chirp_scaled_expansion\",\n    \"inner_chirp_lincomb\",\n    \"chirp_linear_indep\",\n    \"chirp_basis_expansion\",\n    \"chirp_basis_unique\",\n    \"Eisenstein\",\n    \"eAdd\",\n    \"eNeg\",\n    \"eMul\",\n    \"eStar\",\n    \"eisensteinStar\",\n    \"eNorm\",\n    \"eNorm_mul\",\n    \"sq_nonneg_int\",\n    \"sq_eq_zero_int\",\n    \"eNorm_eq_zero_iff\",\n    \"eisenstein_nzd\",\n    \"gf9Add\",\n    \"gf9Neg\",\n    \"gf9Mul\",\n    \"gf9Inv\",\n    \"gf9Field\",\n    \"omegaPow\",\n    \"gf9Char\",\n    \"gf9_gauss_norm_example\",\n    \"gf9_mub_example\",\n    \"eMod3\",\n    \"sumListFin3\",\n    \"eMod3_add\",\n    \"eMod3_mul\",\n    \"eMod3_sumList\",\n    \"eMod3_omegaPow\",\n    \"gf9_chirp_entry_mod3\",\n    \"gf9_chirp_not_eisenstein_basis\",\n    \"z9Group\",\n    \"z9DegF\",\n    \"z9DegB\",\n    \"z9IsRad\",\n    \"z9_degenerate_radical_norm_27\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean at sha256 aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean\",\n      \"sha256\": \"aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
+          "sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:PhaseKernels:FiniteFieldGaussNorm",
+        "symbols": [
+          "StarScalars",
+          "normSq",
+          "natMul",
+          "natMul_eq_sumTo",
+          "natMul_one",
+          "one_mul",
+          "zero_mul",
+          "neg_add",
+          "add_mul",
+          "sub_eq_zero_iff",
+          "mul_neg",
+          "natMul_add",
+          "mul_natMul_one",
+          "sumList",
+          "sumList_perm",
+          "sumList_map",
+          "sumList_congr",
+          "sumList_zero",
+          "sumList_add",
+          "mul_sumList",
+          "star_sumList",
+          "sumList_comm",
+          "sumList_const_one",
+          "sumList_filter_ite",
+          "perm_extract",
+          "perm_of_nodup_mem",
+          "nodup_map_of_inj",
+          "filter_eq_nil_of_not_mem",
+          "sumFin",
+          "sumFin_bijection",
+          "filter_eq_length_one",
+          "sumFin_single",
+          "FinAbGroup",
+          "FinAbGroup.zero_add",
+          "FinAbGroup.neg_add",
+          "sumFin_translate",
+          "char_sum_eq_zero",
+          "char_sum_trivial",
+          "gauss_abs_radical",
+          "gauss_abs_nondeg",
+          "FinField",
+          "sub",
+          "two",
+          "add_right_cancel",
+          "mul_zero",
+          "neg_unique",
+          "neg_mul",
+          "neg_add_distrib",
+          "add_add_add_comm",
+          "mul_ne_zero",
+          "sub_self",
+          "two_mul",
+          "quad_expand",
+          "quad_diff",
+          "StarAddChar",
+          "StarAddChar.mul_star",
+          "linear_char_sum_eq_zero",
+          "linear_char_sum_zero",
+          "quadGaussSum",
+          "quad_gauss_norm_sq",
+          "inner",
+          "stdBasis",
+          "chirpVec",
+          "std_inner",
+          "chirp_inner_same_basis",
+          "mub_std_chirp",
+          "mub_chirp_chirp",
+          "std_basis_expansion",
+          "std_basis_unique",
+          "chirp_scaled_expansion",
+          "inner_chirp_lincomb",
+          "chirp_linear_indep",
+          "chirp_basis_expansion",
+          "chirp_basis_unique",
+          "Eisenstein",
+          "eAdd",
+          "eNeg",
+          "eMul",
+          "eStar",
+          "eisensteinStar",
+          "eNorm",
+          "eNorm_mul",
+          "sq_nonneg_int",
+          "sq_eq_zero_int",
+          "eNorm_eq_zero_iff",
+          "eisenstein_nzd",
+          "gf9Add",
+          "gf9Neg",
+          "gf9Mul",
+          "gf9Inv",
+          "gf9Field",
+          "omegaPow",
+          "gf9Char",
+          "gf9_gauss_norm_example",
+          "gf9_mub_example",
+          "eMod3",
+          "sumListFin3",
+          "eMod3_add",
+          "eMod3_mul",
+          "eMod3_sumList",
+          "eMod3_omegaPow",
+          "gf9_chirp_entry_mod3",
+          "gf9_chirp_not_eisenstein_basis",
+          "z9Group",
+          "z9DegF",
+          "z9DegB",
+          "z9IsRad",
+          "z9_degenerate_radical_norm_27"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean at sha256 aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
+            "sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7"
+          }
+        ]
+      },
+      "sha256": "b6b1853666ac86de7696cc481f923f160e92bcff63154f0477d824adffe17753"
     }
   ],
   "scoring_history": [
@@ -333,6 +475,57 @@
       "original_paths": [
         "lean4/PhaseKernels/FiniteFieldGaussNorm.lean"
       ]
+    },
+    {
+      "bytes": 1189,
+      "original_paths": [
+        "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean\",\n    \"sha256\": \"aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1317,\n    \"size_bytes\": 62051,\n    \"theorem_count\": 79,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 108\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean\",\n      \"sha256\": \"aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
+          "sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1317,
+          "size_bytes": 62051,
+          "theorem_count": 79,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 108
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
+            "sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7"
+          }
+        ]
+      },
+      "sha256": "bcf0d9e589a76936e37a1563287ee1f64873cb8f6f0dff3abae9b55b330090bc"
     }
   ]
 }

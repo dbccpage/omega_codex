@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+  "artifact": "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+      "path": "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean",
       "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "pole_x_on_sphere"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GleasonCyclotomicObstruction.lean at sha256 1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean at sha256 1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+        "path": "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean",
         "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
       }
     ]
@@ -362,10 +362,104 @@
       "original_paths": [
         "lean4/Tfqm/GleasonCyclotomicObstruction.lean"
       ]
+    },
+    {
+      "bytes": 2178,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GleasonCyclotomicObstruction\",\n  \"symbols\": [\n    \"Vec4\",\n    \"dot4\",\n    \"norm_sq4\",\n    \"v0\",\n    \"v1\",\n    \"v2\",\n    \"v3\",\n    \"v4\",\n    \"v5\",\n    \"v6\",\n    \"v7\",\n    \"v8\",\n    \"v9\",\n    \"v10\",\n    \"v11\",\n    \"v12\",\n    \"v13\",\n    \"v14\",\n    \"v15\",\n    \"v16\",\n    \"v17\",\n    \"cabello18\",\n    \"cabello_18_count\",\n    \"tetrad0\",\n    \"tetrad1\",\n    \"tetrad2\",\n    \"tetrad3\",\n    \"tetrad4\",\n    \"tetrad5\",\n    \"tetrad6\",\n    \"tetrad7\",\n    \"tetrad8\",\n    \"cabello_contexts\",\n    \"cabello_9_tetrad_count\",\n    \"is_pairwise_ortho4\",\n    \"cabello_tetrads_orthogonal\",\n    \"cabello_no_integer_frame_assignment\",\n    \"SymMat4\",\n    \"quad_form\",\n    \"M_bad\",\n    \"scaled_ratio_4\",\n    \"bad_mat_rays_nonneg\",\n    \"bad_mat_rays_bounded\",\n    \"tetrad_sum_scaled_4\",\n    \"bad_mat_tetrad_sums_8\",\n    \"w_witness\",\n    \"bad_mat_witness_negative\",\n    \"frame_additivity_not_force_psd\",\n    \"all_cabello_checks_do_not_certify_psd\",\n    \"Vec3\",\n    \"norm_sq3\",\n    \"on_sphere_25\",\n    \"in_U\",\n    \"in_V\",\n    \"no_int_2z2_eq_25\",\n    \"sphere_clopen_partition\",\n    \"U_disjoint_V\",\n    \"pole_x\",\n    \"pole_z\",\n    \"pole_x_on_sphere\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean at sha256 1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GleasonCyclotomicObstruction",
+        "symbols": [
+          "Vec4",
+          "dot4",
+          "norm_sq4",
+          "v0",
+          "v1",
+          "v2",
+          "v3",
+          "v4",
+          "v5",
+          "v6",
+          "v7",
+          "v8",
+          "v9",
+          "v10",
+          "v11",
+          "v12",
+          "v13",
+          "v14",
+          "v15",
+          "v16",
+          "v17",
+          "cabello18",
+          "cabello_18_count",
+          "tetrad0",
+          "tetrad1",
+          "tetrad2",
+          "tetrad3",
+          "tetrad4",
+          "tetrad5",
+          "tetrad6",
+          "tetrad7",
+          "tetrad8",
+          "cabello_contexts",
+          "cabello_9_tetrad_count",
+          "is_pairwise_ortho4",
+          "cabello_tetrads_orthogonal",
+          "cabello_no_integer_frame_assignment",
+          "SymMat4",
+          "quad_form",
+          "M_bad",
+          "scaled_ratio_4",
+          "bad_mat_rays_nonneg",
+          "bad_mat_rays_bounded",
+          "tetrad_sum_scaled_4",
+          "bad_mat_tetrad_sums_8",
+          "w_witness",
+          "bad_mat_witness_negative",
+          "frame_additivity_not_force_psd",
+          "all_cabello_checks_do_not_certify_psd",
+          "Vec3",
+          "norm_sq3",
+          "on_sphere_25",
+          "in_U",
+          "in_V",
+          "no_int_2z2_eq_25",
+          "sphere_clopen_partition",
+          "U_disjoint_V",
+          "pole_x",
+          "pole_z",
+          "pole_x_on_sphere"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean at sha256 1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean",
+            "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+          }
+        ]
+      },
+      "sha256": "cd41f1889d40171a1b940d9ea872156868be899ffcf705d854846679c620ae65"
     }
   ],
-  "current_contract": "c914f7393470ab2f664c3d36b736c01ab218c67becf70f253e650082d5064b51",
-  "current_scoring": "83bf8e9c3e0f95ecf7976794c3a50869f4da2b370994e2a500a16e2324f136e6",
+  "current_contract": "cd41f1889d40171a1b940d9ea872156868be899ffcf705d854846679c620ae65",
+  "current_scoring": "0fa8164be7e135fc5108a1a8bd8c3bf5ddd2e04d4dd27400c10a35b06f2b3e60",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -581,6 +675,57 @@
       "original_paths": [
         "lean4/Tfqm/GleasonCyclotomicObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 330,\n    \"size_bytes\": 10760,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 81\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 330,
+          "size_bytes": 10760,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 81
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean",
+            "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+          }
+        ]
+      },
+      "sha256": "0fa8164be7e135fc5108a1a8bd8c3bf5ddd2e04d4dd27400c10a35b06f2b3e60"
     }
   ]
 }

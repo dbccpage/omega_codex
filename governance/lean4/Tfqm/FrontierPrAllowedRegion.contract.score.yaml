@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FrontierPrAllowedRegion.lean",
+  "artifact": "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FrontierPrAllowedRegion.lean",
+      "path": "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean",
       "sha256": "9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FrontierPrAllowedRegion.lean at sha256 9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean at sha256 9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FrontierPrAllowedRegion.lean",
+        "path": "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean",
         "sha256": "9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446"
       }
     ]
@@ -161,10 +161,53 @@
       "original_paths": [
         "lean4/Tfqm/FrontierPrAllowedRegion.lean"
       ]
+    },
+    {
+      "bytes": 1364,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean\",\n    \"sha256\": \"9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FrontierPrAllowedRegion\",\n  \"symbols\": [\n    \"cayleyMengerScaled64\",\n    \"volumeSq288Rat\",\n    \"allAdmissibleLe8\",\n    \"countAllowedLe8\",\n    \"countForbiddenLe8\",\n    \"countFlatLe8\",\n    \"ponzano_regge_allowed_forbidden_classification_le8\",\n    \"allowed_and_forbidden_witnesses_with_6j_squares\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean at sha256 9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean\",\n      \"sha256\": \"9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean",
+          "sha256": "9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FrontierPrAllowedRegion",
+        "symbols": [
+          "cayleyMengerScaled64",
+          "volumeSq288Rat",
+          "allAdmissibleLe8",
+          "countAllowedLe8",
+          "countForbiddenLe8",
+          "countFlatLe8",
+          "ponzano_regge_allowed_forbidden_classification_le8",
+          "allowed_and_forbidden_witnesses_with_6j_squares",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean at sha256 9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean",
+            "sha256": "9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446"
+          }
+        ]
+      },
+      "sha256": "ba7cddddde34328c84b07fc94dd0823c70c5cc8105299efdca529736f6c1c6f5"
     }
   ],
-  "current_contract": "56a90f37a5ab823ce7f96c2ff87bee31afeacce2e42819c1871638bed7d5fb9f",
-  "current_scoring": "c3c8a4e3d936642fe2a82294494d548229b42f3dc98a012bc2d3d2753c5e9292",
+  "current_contract": "ba7cddddde34328c84b07fc94dd0823c70c5cc8105299efdca529736f6c1c6f5",
+  "current_scoring": "83d90cacb5c1641e5cf25899ba42e0a9c15664af23f4eca4ff11e51d0635267f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -321,6 +364,57 @@
       "original_paths": [
         "lean4/Tfqm/FrontierPrAllowedRegion.lean"
       ]
+    },
+    {
+      "bytes": 1174,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean\",\n    \"sha256\": \"9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 101,\n    \"size_bytes\": 4957,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean\",\n      \"sha256\": \"9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean",
+          "sha256": "9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 101,
+          "size_bytes": 4957,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrontierPrAllowedRegion.lean",
+            "sha256": "9005ac46571d0b3b728b37a7edc5ff2e45b201979e92861021251da371910446"
+          }
+        ]
+      },
+      "sha256": "83d90cacb5c1641e5cf25899ba42e0a9c15664af23f4eca4ff11e51d0635267f"
     }
   ]
 }

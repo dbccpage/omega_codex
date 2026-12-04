@@ -45,9 +45,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/TensorComposition.lean`
+### Lean: `fm/lean/TensorComposition.lean`
 
-- file: [lean4/TensorComposition.lean](../../../../../../lean4/TensorComposition.lean)
+- file: [fm/lean/TensorComposition.lean](../../../../../../lean4/TensorComposition.lean)
 - sha256 (`bytes`): `f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926`
 - cited in: node.lean, record TFQ-0410
 - replay: `verified`
@@ -62,9 +62,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/TensorCoordinates.lean`
+### Lean: `fm/lean/TensorCoordinates.lean`
 
-- file: [lean4/TensorCoordinates.lean](../../../../../../lean4/TensorCoordinates.lean)
+- file: [fm/lean/TensorCoordinates.lean](../../../../../../lean4/TensorCoordinates.lean)
 - sha256 (`bytes`): `9f218b9f0a2898ecf2e8307d63ea986089407afe9ac81944a254db1655b3bcba`
 - cited in: node.lean, record TFQ-0410
 - replay: `verified`

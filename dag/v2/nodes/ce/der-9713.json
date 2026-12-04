@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
       "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json",
@@ -60,8 +60,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (imports CfNegativeMassFixtures (DER-164)). One theorem, pvii_c14, names LGGR-PVII-C-14 by citing the certificates already computed in DER-164: CF(p*) = 19/64, 2 N_min(p*) = 25/128, CF(p*) exceeds twice N_min(p*), and both conjuncts of the ranking reversal against Q_{5/8}. It adds no new certificate; the legacy real-valued inequality and the 7 N_min remark are not stated.",
-  "statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+  "statement": "In fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (imports CfNegativeMassFixtures (DER-164)). One theorem, pvii_c14, names LGGR-PVII-C-14 by citing the certificates already computed in DER-164: CF(p*) = 19/64, 2 N_min(p*) = 25/128, CF(p*) exceeds twice N_min(p*), and both conjuncts of the ranking reversal against Q_{5/8}. It adds no new certificate; the legacy real-valued inequality and the 7 N_min remark are not stated.",
+  "statement_sha256": "05121f7ca246250e661da232ac8f27dc585bff89ef9a723a999110406a6475ee",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

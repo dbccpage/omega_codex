@@ -314,11 +314,11 @@ class PackageWallAtlasUseCase:
         files = {r["path"]: (r["git_mode"], r["git_blob"]) for r in csv.DictReader(io.StringIO(tsv_res.unwrap()), delimiter="\t")}
 
         readme = self.READ_ME
-        sources = {"lean-toolchain", "lean4/WitnessedDifference/FiniteHostPrinciples.lean"}
+        sources = {"lean-toolchain", "fm/lean/Math/WitnessedDifference/FiniteHostPrinciples.lean"}
         relocated = {path for path in files if path.startswith("lean4/")}
         sources.update(relocated)
         if "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json" in files:
-            sources.update(("lean4/WitnessedDifference/EdgeWithoutNodes.lean", "lean4/IncidenceIdentity.lean"))
+            sources.update(("fm/lean/EdgeWithoutNodes.lean", "fm/lean/IncidenceIdentity.lean"))
         queue = "dag/derivations/integration/grade_one_agent_1/queue.tsv"
         if queue in files:
             q_res = self._git.read_blob(edition, queue)

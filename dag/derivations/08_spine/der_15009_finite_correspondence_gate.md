@@ -7,7 +7,7 @@ Gate 0 (`H_correspondence`) of the Hypothesis H (`v4`) campaign on `S0_lean_core
 | Field | Value |
 |---|---|
 | Node | `DER-15009` (Wave 1, Gate 0 / `H_correspondence`) |
-| Lean 4.33.0 core module | [`lean4/WitnessedDifference/FiniteCorrespondenceGate.lean`](../../../lean4/WitnessedDifference/FiniteCorrespondenceGate.lean) (`WitnessedDifference.FiniteCorrespondenceGate`) |
+| Lean 4.33.0 core module | [`fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean`](../../../lean4/WitnessedDifference/FiniteCorrespondenceGate.lean) (`WitnessedDifference.FiniteCorrespondenceGate`) |
 | Checked theorems | `40` exported theorems (every `#print axioms` output strictly within `{propext, Quot.sound}`; zero Mathlib, `sorry`, `admit`, `native_decide`, or `Classical.choice`) |
 | Executable finite Rust replay | [`code/rust/src/spine/information/finite_correspondence_gate.rs`](../../../code/rust/src/spine/information/finite_correspondence_gate.rs) (exact `i128` / `CheckedRat`, zero `f32`/`f64`, 100% `checked_*`, `try_from`, and bounds-checked slice lookups returning typed `Refused`) |
 | Rust check suite | [`code/rust/checks/checks_g07/tests/test_finite_correspondence_gate.rs`](../../../code/rust/checks/checks_g07/tests/test_finite_correspondence_gate.rs) (`4/4` tests) |

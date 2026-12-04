@@ -750,13 +750,13 @@
         "path": "dag/derivations/integration/evidence/lean_receipts/computation_separated_words_state_bound_verification.json",
         "sha256": "b9bcf802c00381154df65ba51caf37e439f61ae8a97f3c92a3f7b1e29a90d664",
         "direct_imports": {
-          "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
-          "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+          "fm/lean/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+          "fm/lean/Math/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
         },
         "import_closure": {
-          "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
-          "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-          "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+          "fm/lean/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+          "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+          "fm/lean/Math/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
         },
         "archived_declarations": 38,
         "toolchain": "leanprover/lean4:v4.33.0"
@@ -790,9 +790,9 @@
     "core_prelude": "Init supplied by leanprover/lean4:v4.33.0",
     "rebuilt_modules": [
       "lean4/Computation/SeparatedWordsStateBound.lean",
-      "lean4/WitnessedDifference/BehavioralQuotient.lean",
-      "lean4/WitnessedDifference/Core.lean",
-      "lean4/WitnessedDifference/ObserverResolution.lean"
+      "fm/lean/BehavioralQuotient.lean",
+      "fm/lean/Core.lean",
+      "fm/lean/Math/WitnessedDifference/ObserverResolution.lean"
     ],
     "lean_axioms": {
       "ComputationReview.SuffixMemory.window": [

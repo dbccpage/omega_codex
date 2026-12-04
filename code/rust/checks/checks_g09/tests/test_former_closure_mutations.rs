@@ -75,7 +75,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/WitnessedDifference/FormerClosure.lean", "FormerClosureMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/WitnessedDifference/FormerClosure.lean", "FormerClosureMutant.lean") }
 }
 
 #[test]

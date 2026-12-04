@@ -11,7 +11,7 @@
 //! **Placement.** Below homology: `primitive_difference <- homological <- functional <-
 //! certifier/replay/runner`, never the reverse. This module imports nothing from those
 //! crates (pure `core`/`std`). Provisional home: `engine_homotopy_type_theory`; long-term a
-//! root primitive crate. Lean anchor: `lean4/PrimitiveDifference.lean`.
+//! root primitive crate. Lean anchor: `fm/lean/PrimitiveDifference.lean`.
 //!
 //! **Scope.** Every check is over the listed finite domain — evidence on that domain, not a
 //! global Lean theorem over arbitrary `Carrier`. The soundness bridge (finite checker ⇒ Lean

@@ -3,7 +3,7 @@
     {
       "content_sha256": "dd6ad3515976dd9f8a946f347a206b95e874c65e2183dff06cb9c0b1139022eb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointRank.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointRank.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16463. Recovered claim (medium value): The normalized table [[1/2,1/2],[1/2,-1/2]] has Schmidt rank 2 (entangled); the product state [[3/5,0],[4/5,0]] has rank 1. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointRank.lean (sha256 dd6ad3515976), pos_rank_exact, own_neg_rank_exact. A check exists (level_engine/JointRank.lean:pos_rank_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "09514301a14c48d880a38dd8f96f7365197e620f85a76dbc1ec761f63f9839e3",
+  "statement": "Discharged by DER-16463. Recovered claim (medium value): The normalized table [[1/2,1/2],[1/2,-1/2]] has Schmidt rank 2 (entangled); the product state [[3/5,0],[4/5,0]] has rank 1. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointRank.lean (sha256 dd6ad3515976), pos_rank_exact, own_neg_rank_exact. A check exists (level_engine/JointRank.lean:pos_rank_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9223669b7e410c954928cc579f360dc00f9af38b391717cc54b679278f8d0b15",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

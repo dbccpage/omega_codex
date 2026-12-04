@@ -28,7 +28,7 @@ None recorded.
 
 ## Bottleneck
 
-Full interacting 2D continuum/lattice super-Poincare restoration remains open; lean4/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), \[Gamma_F, H\] = 0, \[Q, H\] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.
+Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), \[Gamma_F, H\] = 0, \[Q, H\] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.
 
 ## Source status
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FermionSignLatticeWessZuminoSusy.lean`
+### Lean: `fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean`
 
-- file: [lean4/FermionSignLatticeWessZuminoSusy.lean](../../../../../../lean4/FermionSignLatticeWessZuminoSusy.lean)
+- file: [fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean](../../../../../../lean4/FermionSignLatticeWessZuminoSusy.lean)
 - sha256 (`bytes`): `b17aae3a3fe8abed680b6308d08b54ae9715045220c27438fd4c10c53ff18ac4`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-lattice-wess-zumino-susy_lean_replay.json (FermionSignLatticeWessZuminoSusy), record TFQ-1204
 - replay: `verified`

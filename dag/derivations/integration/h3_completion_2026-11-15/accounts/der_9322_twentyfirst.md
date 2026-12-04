@@ -6,7 +6,7 @@ Source pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6
 Sources: `paper/twentyfirst/paper.md`, `lean4/Twentyfirst/Refusal.lean`, and the seed functions `twentyfirst_identify`, `twentyfirst_add`, `twentyfirst_remove` in `code/rust/checks/checks_g10/src/h3_accounts.rs`.
 `Refusal.lean` had no home in this repository. This module is that home on a standalone carrier. It does not import `Reach17`.
 
-Lean: `lean4/WitnessedDifference/H3DischargeTwentyfirst.lean`, namespace `WitnessedDifference.H3DischargeTwentyfirst`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeTwentyfirst.lean`, namespace `WitnessedDifference.H3DischargeTwentyfirst`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_twentyfirst.rs`, called as `checks_g10::h3_discharge_twentyfirst`.
 
 Assumptions: a state is a term count, one assertion bit, and a legal bit. The given state is `(2, asserted, legal)`. The identification image is `(n - 1, not asserted, not legal)` at `n = 2`, which is `(1, false, false)`, matching `twentyfirst_identify`. Add increments `n` and keeps the other bits, matching `twentyfirst_add`. Remove clears the assertion bit and keeps the other bits, matching `twentyfirst_remove`. Refusal of that identification is the identity, as in the pin's `refusal_result`. A step may add, or remove when the assertion is present, or identify only when the image is legal. The image used here is never legal, so identification is not a step.

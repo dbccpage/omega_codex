@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeOne/Remaining/LabelledGraphs.lean",
+  "source": "fm/lean/Math/Reasoning/GradeOne/Remaining/LabelledGraphs.lean",
   "source_sha256": "28fc5b89630ba3a48b51b85f34a494de7fe3b79246e4ae64a647000ce70987d0",
   "direct_imports": {},
   "import_closure": {},

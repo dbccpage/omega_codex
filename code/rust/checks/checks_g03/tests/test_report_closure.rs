@@ -1,5 +1,5 @@
 //! Milestone 10.3 (DER-13004): closure under shared reports, replayed in exact
-//! integers against `lean4/Reasoning/ReportClosure.lean`, with the `n - |q(X)|`
+//! integers against `fm/lean/Math/Reasoning/ReportClosure.lean`, with the `n - |q(X)|`
 //! refinement bound checked exhaustively and its sharpness on indicators.
 
 use omega_codex_kernels::spine::information::report_closure::{

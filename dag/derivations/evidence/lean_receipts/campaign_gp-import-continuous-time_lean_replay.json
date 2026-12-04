@@ -13,7 +13,7 @@
       {
         "module": "ContinuousTimeImport",
         "dag_node": "GP-IMPORT-CONTINUOUS-TIME",
-        "source": "lean4/ContinuousTimeImport.lean",
+        "source": "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean",
         "sha256": "0e012ae91f849150a046474fd241229c1fa78fc5dec8d71bfc000944fe90b68d",
         "sha256_after_build": "0e012ae91f849150a046474fd241229c1fa78fc5dec8d71bfc000944fe90b68d",
         "source_unchanged_during_build": true,

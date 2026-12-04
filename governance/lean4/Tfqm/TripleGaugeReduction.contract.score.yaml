@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TripleGaugeReduction.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TripleGaugeReduction.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean",
       "sha256": "0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "no_four_mub6_of_psiVal_pos_normalized"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TripleGaugeReduction.lean at sha256 0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean at sha256 0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,7 +36,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TripleGaugeReduction.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean",
         "sha256": "0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39"
       }
     ]
@@ -173,10 +173,57 @@
       "original_paths": [
         "lean4/Tfqm/TripleGaugeReduction.lean"
       ]
+    },
+    {
+      "bytes": 1454,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean\",\n    \"sha256\": \"0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TripleGaugeReduction\",\n  \"symbols\": [\n    \"gram_as_mul\",\n    \"conjT_mul_left_cancel\",\n    \"pairwiseMU_gaugeSmul\",\n    \"gaugeSmul\",\n    \"toFlat_gaugeSmul\",\n    \"overlap_eq_mul\",\n    \"toFlat_gaugeSmul_mat\",\n    \"map_conj_transpose_eq\",\n    \"overlap_gaugeSmul\",\n    \"basisDeviation_gaugeSmul\",\n    \"psiVal_gaugeSmul\",\n    \"no_four_mub_of_psiVal_pos_normalized\",\n    \"no_four_mub6_of_psiVal_pos_normalized\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean at sha256 0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean\",\n      \"sha256\": \"0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean",
+          "sha256": "0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TripleGaugeReduction",
+        "symbols": [
+          "gram_as_mul",
+          "conjT_mul_left_cancel",
+          "pairwiseMU_gaugeSmul",
+          "gaugeSmul",
+          "toFlat_gaugeSmul",
+          "overlap_eq_mul",
+          "toFlat_gaugeSmul_mat",
+          "map_conj_transpose_eq",
+          "overlap_gaugeSmul",
+          "basisDeviation_gaugeSmul",
+          "psiVal_gaugeSmul",
+          "no_four_mub_of_psiVal_pos_normalized",
+          "no_four_mub6_of_psiVal_pos_normalized"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean at sha256 0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean",
+            "sha256": "0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39"
+          }
+        ]
+      },
+      "sha256": "bb4c1c599c72214f3f1cb7db01efae7c7cd537cafc466290b602d50c7327988d"
     }
   ],
-  "current_contract": "d4074d87f0b9b5d6daa3b98a7457f231c1d92e7c6839f76d01379fc10a74b38d",
-  "current_scoring": "927de00d6921d26510b542f925141d171d4cf66a9c777c2c8596e088a7536e8e",
+  "current_contract": "bb4c1c599c72214f3f1cb7db01efae7c7cd537cafc466290b602d50c7327988d",
+  "current_scoring": "e5ceb473e0841d8a1cac8215e00cc9d22532fa294ed6344bcc8c12c92926b999",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -333,6 +380,57 @@
       "original_paths": [
         "lean4/Tfqm/TripleGaugeReduction.lean"
       ]
+    },
+    {
+      "bytes": 1178,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean\",\n    \"sha256\": \"0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 181,\n    \"size_bytes\": 9132,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean\",\n      \"sha256\": \"0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean",
+          "sha256": "0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 181,
+          "size_bytes": 9132,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/TripleGaugeReduction.lean",
+            "sha256": "0bf0e9d0f68c4ab7c27288b4ffb8a64a0a8f0b32abc01d348a9623f5d0844d39"
+          }
+        ]
+      },
+      "sha256": "e5ceb473e0841d8a1cac8215e00cc9d22532fa294ed6344bcc8c12c92926b999"
     }
   ]
 }

@@ -47,9 +47,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/TensorComposition.lean`
+### Lean: `fm/lean/TensorComposition.lean`
 
-- file: [lean4/TensorComposition.lean](../../../../../../lean4/TensorComposition.lean)
+- file: [fm/lean/TensorComposition.lean](../../../../../../lean4/TensorComposition.lean)
 - sha256 (`bytes`): `f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926`
 - cited in: node.lean, record TFQ-0412
 - replay: `verified`
@@ -65,9 +65,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/TensorOperationalCone.lean`
+### Lean: `fm/lean/TensorOperationalCone.lean`
 
-- file: [lean4/TensorOperationalCone.lean](../../../../../../lean4/TensorOperationalCone.lean)
+- file: [fm/lean/TensorOperationalCone.lean](../../../../../../lean4/TensorOperationalCone.lean)
 - sha256 (`bytes`): `087b80fa37cb33daa2e357d59e4c1d076feabdd7b8cdc01f5e78686b10c1c7c0`
 - cited in: node.lean, record TFQ-0412
 - replay: `verified`
@@ -82,9 +82,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/TensorReachability.lean`
+### Lean: `fm/lean/TensorReachability.lean`
 
-- file: [lean4/TensorReachability.lean](../../../../../../lean4/TensorReachability.lean)
+- file: [fm/lean/TensorReachability.lean](../../../../../../lean4/TensorReachability.lean)
 - sha256 (`bytes`): `7c0eedbf908441983f51d2f431b01ca335087b44754b35a9db1ccea1f40bd38e`
 - cited in: node.lean, record TFQ-0412
 - replay: `verified`

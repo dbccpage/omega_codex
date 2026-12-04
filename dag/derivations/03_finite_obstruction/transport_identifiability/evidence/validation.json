@@ -70,7 +70,7 @@
     "No Bell preparation, probability law, detector law or physical phase selection is derived."
   ],
   "source_hashes": {
-    "lean4/WitnessedDifference/TransportIdentifiability.lean": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57",
+    "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57",
     "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs": "bca6b16e6ed72e6269afb1af2a1a7faa4169ef652f036e5c94d39d1d91a0b2dc",
     "dag/derivation_dag.json": "2bb07e1ee56ea4a6196a16e6b9b01b8065742002fc2d5e15941f2b1c0c272b8f",
     "atlas/atlas.md": "7c9a8fbfe50a3c43c4a04c903eb977974707dd6be8f9ca8b7f7cabe1727fb99c",

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-11040. Gauges that add up over disjoint supports. Lean module mirrored: `WitnessedDifference.DisjointAdditiveGauge` (`lean4/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`, `D...",
+    "purpose": "DER-11040. Gauges that add up over disjoint supports. Lean module mirrored: `WitnessedDifference.DisjointAdditiveGauge` (`fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`, `D...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Gauge",
@@ -77,9 +77,51 @@
         ]
       },
       "sha256": "e527ebfec6a9395c1e9f7d3ed745c4af5d7936c7cf8656c23f0fc5b246808802"
+    },
+    {
+      "bytes": 1341,
+      "original_paths": [
+        "code/rust/src/spine/information/disjoint_additive_gauge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/disjoint_additive_gauge.rs\",\n    \"sha256\": \"7ad670ffa47404d2a62e38645df1dd69e554213e050134338368648289380e0a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-disjoint_additive_gauge.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11040. Gauges that add up over disjoint supports. Lean module mirrored: `WitnessedDifference.DisjointAdditiveGauge` (`fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`, `D...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Gauge\",\n    \"box_vectors\",\n    \"disjoint\",\n    \"single\",\n    \"disjoint_additive_on_box\",\n    \"axis_homogeneous_on_box\",\n    \"axis_weights\",\n    \"weighted_l1\",\n    \"l1\",\n    \"weighted_125\",\n    \"l2_squared\",\n    \"max_abs\",\n    \"abs_of_sum\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/disjoint_additive_gauge.rs",
+          "sha256": "7ad670ffa47404d2a62e38645df1dd69e554213e050134338368648289380e0a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-disjoint_additive_gauge.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11040. Gauges that add up over disjoint supports. Lean module mirrored: `WitnessedDifference.DisjointAdditiveGauge` (`fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`, `D...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Gauge",
+          "box_vectors",
+          "disjoint",
+          "single",
+          "disjoint_additive_on_box",
+          "axis_homogeneous_on_box",
+          "axis_weights",
+          "weighted_l1",
+          "l1",
+          "weighted_125",
+          "l2_squared",
+          "max_abs",
+          "abs_of_sum"
+        ]
+      },
+      "sha256": "6718836d14a8024024d6350a6ae2137bb9960054c537ba7ccb184e667fe4e86b"
     }
   ],
-  "current_contract": "e527ebfec6a9395c1e9f7d3ed745c4af5d7936c7cf8656c23f0fc5b246808802",
+  "current_contract": "6718836d14a8024024d6350a6ae2137bb9960054c537ba7ccb184e667fe4e86b",
   "current_scoring": "6d9307199a52d2713500ec2d60fdd3023d413cea6423cee8ff7d76881bf47f47",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

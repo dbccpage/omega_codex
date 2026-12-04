@@ -3,139 +3,139 @@
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "driver_sha256": "6c1dd06b9a092ef200a9aadfe954c85599e765da0e7757ce1349f4fbfaadd5c6",
   "compiled_sources": {
-    "lean4/PrimitiveDifference.lean": {
+    "fm/lean/PrimitiveDifference.lean": {
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "olean_sha256": "8e0015b78cba1b20e69cc13b4d42915a92684ed98cf5928a4829dce3ee5a12b0",
       "imports": []
     },
-    "lean4/MirrorNonIdentification.lean": {
+    "fm/lean/MirrorNonIdentification.lean": {
       "source_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
       "olean_sha256": "578cc8fb8a235dc75940317ae122885777ff76531a26c7879fe2a7cb47298988",
       "imports": [
-        "lean4/PrimitiveDifference.lean"
+        "fm/lean/PrimitiveDifference.lean"
       ]
     },
-    "lean4/TorsorAndOperations.lean": {
+    "fm/lean/TorsorAndOperations.lean": {
       "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
       "olean_sha256": "3790163a0ce60267804a5acab55f3b5b8a3fa79c90727733745b252b4bb36f35",
       "imports": [
-        "lean4/PrimitiveDifference.lean",
-        "lean4/MirrorNonIdentification.lean"
+        "fm/lean/PrimitiveDifference.lean",
+        "fm/lean/MirrorNonIdentification.lean"
       ]
     },
-    "lean4/ZeroEquivalence.lean": {
+    "fm/lean/Studies/ZeroEquivalence.lean": {
       "source_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "olean_sha256": "3d11f2d36fc6cc741a4ac752ab1b85f6130d05effb3716a83cfa6f706ae15836",
       "imports": [
-        "lean4/PrimitiveDifference.lean"
+        "fm/lean/PrimitiveDifference.lean"
       ]
     },
-    "lean4/RetentionAndRefusal.lean": {
+    "fm/lean/RetentionAndRefusal.lean": {
       "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
       "olean_sha256": "e9ee99a1db19e5cc0096ba7dd243298be6151e4d1984c0652ba1365993493137",
       "imports": [
-        "lean4/TorsorAndOperations.lean",
-        "lean4/ZeroEquivalence.lean"
+        "fm/lean/TorsorAndOperations.lean",
+        "fm/lean/Studies/ZeroEquivalence.lean"
       ]
     },
-    "lean4/WitnessedDifference/SequentialRetention.lean": {
+    "fm/lean/Math/WitnessedDifference/SequentialRetention.lean": {
       "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
       "olean_sha256": "ac414e7d28f7516fc9141fd78f0191c6af42f249d1639ccfe6ab3c7b10a94a75",
       "imports": []
     },
-    "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": {
+    "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean": {
       "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
       "olean_sha256": "6f2607a70e3d0205428f9c18481eabee50eeec5afa99d5680d48ea125fafc499",
       "imports": []
     },
-    "lean4/CognitiveWarfare/ObserverCompletion.lean": {
+    "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean": {
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
       "olean_sha256": "23deda04d93e444a494b7cffa3619e08e2919b53aafdff154f5feae520e7acd1",
       "imports": [
-        "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean"
+        "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean"
       ]
     },
-    "lean4/CognitiveWarfare/BenchmarkWarrant.lean": {
+    "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean": {
       "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
       "olean_sha256": "1795bf15ce6df0afaf66ad7766debe2ee2fa34504b7da43f79d23fe9877bc7e1",
       "imports": []
     },
-    "lean4/CognitiveWarfare/Source/InstitutionsCore.lean": {
+    "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean": {
       "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
       "olean_sha256": "bfc1e47bc6f90910d18fc31009d379f6a7ea0ed1c26e1e80562bfec6500be779",
       "imports": []
     },
-    "lean4/CognitiveWarfare/Source/CheckedArchive.lean": {
+    "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean": {
       "source_sha256": "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
       "olean_sha256": "df5b2827f7c93d85070b532dc2e22c280c4ed48a2333b02220be59b15c3c0a17",
       "imports": []
     },
-    "lean4/CognitiveWarfare/Papers009to014.lean": {
+    "fm/lean/CognitiveWarfare/Papers009to014.lean": {
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
       "olean_sha256": "b252e39b3495d3d0768319ba76055a94d5e88a4edb477e01ee045ef6d305a305",
       "imports": []
     },
-    "lean4/CognitiveWarfare/SuppressionCorrection.lean": {
+    "fm/lean/CognitiveWarfare/SuppressionCorrection.lean": {
       "source_sha256": "b6601b7ff47f926cf92f996608c334a17e85e40634d5a25ada984784e139940f",
       "olean_sha256": "16de34129cd5ec9ca83fd6801331740f166821b1eae6044c6e3ff35179618cbb",
       "imports": [
-        "lean4/CognitiveWarfare/Papers009to014.lean"
+        "fm/lean/CognitiveWarfare/Papers009to014.lean"
       ]
     },
-    "lean4/Reasoning/ReportDescent.lean": {
+    "fm/lean/ReportDescent.lean": {
       "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
       "olean_sha256": "3398b2e53a90ea51497097f2aaee05c8d63f68511739c7c9506cbc438d2f6bf5",
       "imports": []
     },
-    "lean4/ProfilePreorderAndGenerator.lean": {
+    "fm/lean/Studies/ProfilePreorderAndGenerator.lean": {
       "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
       "olean_sha256": "6456cca8b76ef971fe4a8053f0dc8c906506e9a75d4ad9c4f32e538c6006e91c",
       "imports": [
-        "lean4/TorsorAndOperations.lean",
-        "lean4/ZeroEquivalence.lean"
+        "fm/lean/TorsorAndOperations.lean",
+        "fm/lean/Studies/ZeroEquivalence.lean"
       ]
     },
     "lean4/Computation/BinaryCoding.lean": {
       "source_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
       "olean_sha256": "72a7707318d7e50646df704d8e9320ae65fcd93bc9da6af731a253853ae81fa2",
       "imports": [
-        "lean4/ProfilePreorderAndGenerator.lean"
+        "fm/lean/Studies/ProfilePreorderAndGenerator.lean"
       ]
     },
-    "lean4/SideRecordMinimum.lean": {
+    "fm/lean/Math/InformationTheory/SideRecordMinimum.lean": {
       "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
       "olean_sha256": "7d4d2aeddd545050e43b41f78edb15004dd59ec2bb19310c3ffe7d90298fc5e2",
       "imports": [
-        "lean4/ProfilePreorderAndGenerator.lean",
+        "fm/lean/Studies/ProfilePreorderAndGenerator.lean",
         "lean4/Computation/BinaryCoding.lean",
-        "lean4/RetentionAndRefusal.lean"
+        "fm/lean/RetentionAndRefusal.lean"
       ]
     },
-    "lean4/CognitiveWarfare/Source/MinimumRSI.lean": {
+    "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean": {
       "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
       "olean_sha256": "0c3a860f7775605ffee5bff43b28cd6527eebea0a3effaf232dbbd1570ee5e12",
       "imports": []
     },
-    "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean": {
+    "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean": {
       "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
       "olean_sha256": "f62f7a2b3ccd7c1f2b28b5cca3b99f19e487318c8089879959094bdb08b4cece",
       "imports": []
     },
-    "lean4/CognitiveWarfare/Paper003Bell.lean": {
+    "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean": {
       "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
       "olean_sha256": "4943152310c4eb3c522e6e05e2df969db8af528f38d9721c5943dbce27a3bbb1",
       "imports": []
     },
-    "lean4/Reasoning/WalkHolonomy.lean": {
+    "fm/lean/WalkHolonomy.lean": {
       "source_sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
       "olean_sha256": "0e2f473f4d11244e0b6f43caef7799904e5e41d7e0242aef23a581ba2f6ca10e",
       "imports": []
     },
-    "lean4/Reasoning/ReportClosure.lean": {
+    "fm/lean/Math/Reasoning/ReportClosure.lean": {
       "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
       "olean_sha256": "53b78810f78118ff179969e5c376057142e7713ae57f0436c4455ba6f2722314",
       "imports": [
-        "lean4/Reasoning/WalkHolonomy.lean"
+        "fm/lean/WalkHolonomy.lean"
       ]
     },
     "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean": {

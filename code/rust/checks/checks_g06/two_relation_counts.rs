@@ -47,7 +47,7 @@
 //! p + q > 3); that the closed form holds for every r; that the counts are the
 //! minimum of anything; any statement about the legacy code.
 //!
-//! Lean counterpart: lean4/WitnessedDifference/TwoRelationChangeCost.lean
+//! Lean counterpart: fm/lean/WitnessedDifference/TwoRelationChangeCost.lean
 //! (DER-99) with the carrier of PairExcessCost.lean (DER-88). Those modules
 //! state costs of change sequences, not counts of orbits; no theorem of the
 //! modules states a count that this census instantiates. Lean compares states

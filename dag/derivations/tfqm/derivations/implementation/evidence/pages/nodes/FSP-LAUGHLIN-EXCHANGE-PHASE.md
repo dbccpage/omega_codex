@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/LaughlinRootAmbiguity.lean`
+### Lean: `fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean`
 
-- file: [lean4/LaughlinRootAmbiguity.lean](../../../../../../lean4/LaughlinRootAmbiguity.lean)
+- file: [fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean](../../../../../../lean4/LaughlinRootAmbiguity.lean)
 - sha256 (`bytes`): `aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json (LaughlinRootAmbiguity), receipt dag/derivations/evidence/lean_receipts/pr_379_round2_replay.json (LaughlinRootAmbiguity), record TFQ-1208
 - replay: `verified`

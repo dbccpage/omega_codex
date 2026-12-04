@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisToHigherLangCore.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisToHigherLangCore.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean",
       "sha256": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa",
       "language": "Lean 4"
     },
@@ -24,7 +24,7 @@
       "reach_collapses"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisToHigherLangCore.lean at sha256 636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean at sha256 636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -33,7 +33,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisToHigherLangCore.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean",
         "sha256": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa"
       }
     ]
@@ -280,10 +280,54 @@
       "original_paths": [
         "lean4/Tfqm/GenesisToHigherLangCore.lean"
       ]
+    },
+    {
+      "bytes": 1291,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean\",\n    \"sha256\": \"636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisToHigherLangCore\",\n  \"symbols\": [\n    \"Regime\",\n    \"carrier\",\n    \"withRule\",\n    \"slotSum\",\n    \"reach\",\n    \"carrier_slots\",\n    \"carrier_sum\",\n    \"withRule_differs\",\n    \"withRule_slots\",\n    \"reach_collapses\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean at sha256 636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean\",\n      \"sha256\": \"636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean",
+          "sha256": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisToHigherLangCore",
+        "symbols": [
+          "Regime",
+          "carrier",
+          "withRule",
+          "slotSum",
+          "reach",
+          "carrier_slots",
+          "carrier_sum",
+          "withRule_differs",
+          "withRule_slots",
+          "reach_collapses"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean at sha256 636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean",
+            "sha256": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa"
+          }
+        ]
+      },
+      "sha256": "f45bb02186dc9f6ed40dc5b66f8ee7cc8f44d89e87d07431a7de7297fe7baf0e"
     }
   ],
-  "current_contract": "7b2d135d65743ddf469e2b8b2f668ebd8e460d33f3b1182962d52edc068b3383",
-  "current_scoring": "e7f245a81cf2c5f3b53880d912fbfee7b3762a199f4bd8e5a73701460d9dd82e",
+  "current_contract": "f45bb02186dc9f6ed40dc5b66f8ee7cc8f44d89e87d07431a7de7297fe7baf0e",
+  "current_scoring": "46c8a64b502f27b142f457606c78a4ce20b7512f3afd9788003118533f007f92",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -571,6 +615,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisToHigherLangCore.lean"
       ]
+    },
+    {
+      "bytes": 1188,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean\",\n    \"sha256\": \"636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 46,\n    \"size_bytes\": 1190,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 10\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean\",\n      \"sha256\": \"636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean",
+          "sha256": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 46,
+          "size_bytes": 1190,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 10
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GenesisToHigherLangCore.lean",
+            "sha256": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa"
+          }
+        ]
+      },
+      "sha256": "46c8a64b502f27b142f457606c78a4ce20b7512f3afd9788003118533f007f92"
     }
   ]
 }

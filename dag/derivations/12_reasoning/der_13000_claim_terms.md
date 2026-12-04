@@ -16,7 +16,7 @@ The engine checks a claim by splicing it into `dag/derivation_dag.json` with the
 |---|---|
 | `Terms`, `Receipt`, `Claim`, `fragment`, `splice`, `admit`, `local_terms_ok` | `code/rust/checks/checks_g03/src/claim_terms.rs` |
 | Tests against the canonical DAG (12) | `code/rust/checks/checks_g03/tests/test_claim_terms.rs` |
-| Lean statement of the terms rules and their locality (19 theorems) | `lean4/Reasoning/ClaimTerms.lean` |
+| Lean statement of the terms rules and their locality (19 theorems) | `fm/lean/Reasoning/ClaimTerms.lean` |
 | Statement mutations (7) | `code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs` |
 
 ## Lean

@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ActorReport.lean",
+      "file": "fm/lean/WitnessedDifference/ActorReport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ActorReport",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_actor_report_verification.json",

@@ -21,7 +21,7 @@
     "build_result": "Build completed successfully for all four non-default targets.",
     "modules": [
       {
-        "path": "lean4/BornGaussianParallelogramRigidity.lean",
+        "path": "fm/lean/BornGaussianParallelogramRigidity.lean",
         "sha256": "c384e1993ba8ecc2e9abbe75503b71b6e563c2ebd98f6a42d06310a23644733c",
         "namespace": "BornFinite.GaussianTomography",
         "sorry_count": 0,
@@ -133,7 +133,7 @@
         "axiom_audit_note": "Printed with #print axioms for the listed theorems; every declaration in the module is a theorem, lemma, def or structure with no axiom or sorry."
       },
       {
-        "path": "lean4/GleasonGaussianBridge.lean",
+        "path": "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
         "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
         "namespace": "BornFinite.GleasonBridge",
         "sorry_count": 0,

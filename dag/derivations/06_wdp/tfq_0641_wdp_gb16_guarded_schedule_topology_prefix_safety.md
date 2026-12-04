@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `29583c14-37be-5e35-8160-f64b3c38e0d2`  
 > **Parent Derivation(s)**: TFQ-0640  
-> **Lean 4 Correspondence**: `WitnessedDifference.GuardedScheduleTopology` (`lean4/WitnessedDifference/GuardedScheduleTopology.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.GuardedScheduleTopology` (`fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/schedule_topology.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GuardedScheduleTopology`
-- **Source File**: `lean4/WitnessedDifference/GuardedScheduleTopology.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.GuardedScheduleTopology.prefixSafe_start`

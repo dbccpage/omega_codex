@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-09/coboundary-cycle-sum-zero and PFP-14/triangle-cycle-sum-gauge; 4 package tests pass."
@@ -180,7 +180,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder, evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder, evaluation_does_not_determine_authorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Instance of Omega's equal-report/opposite-decision non-factorization (TFQ-0626)."
@@ -214,7 +214,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound (analogous budget exhaustion)"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound (analogous budget exhaustion)"
    },
    "verdict": "REFERENCE",
    "reason": "Nat.not_lt_zero on a declared field; archival copy in research/; Omega's reentry budget bound covers the idea."
@@ -312,7 +312,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
    },
    "verdict": "DUPLICATE",
    "reason": "Pointwise soundness is Omega's realized_repair_is_sound / Sound (DER-41); the scope limit is the countermodel below."
@@ -346,7 +346,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:Transport.comp, transported_sound, reentry_budget_bound"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:Transport.comp, transported_sound, reentry_budget_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves transport composition, transported soundness and the unit-cost re-entry budget bound (DER-41, TFQ-0655)."
@@ -362,7 +362,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact counterpart in Omega on Bool."
@@ -396,7 +396,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing, restrict_glue"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing, restrict_glue"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves gluing for arbitrary covered scopes (DER-66, TFQ-0656)."
@@ -413,7 +413,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+    "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Same frustrated 3-window parity countermodel; also FoundationalBridges.frustrated_spin_cycle_no_joint_assignment."
@@ -430,7 +430,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ExactProgressQuotient.lean:exact_quotient_exists_iff, exact_preserves_all_budgets"
+    "ref": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean:exact_quotient_exists_iff, exact_preserves_all_budgets"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the iff for nondeterministic games, a superset (TFQ-0654)."
@@ -447,7 +447,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ExactProgressQuotient.lean:coarsest_reported_refinement; BeliefGameQuotient.lean:coarsest_stable_relation"
+    "ref": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean:coarsest_reported_refinement; BeliefGameQuotient.lean:coarsest_stable_relation"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the refinement construction and coarsest-stable theorem."
@@ -481,7 +481,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
    },
    "verdict": "DUPLICATE",
    "reason": "Pointwise soundness; the measure-zero clause is immediate. Omega DER-41."
@@ -586,7 +586,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean (star-tree normalisation on complete tables only)"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean (star-tree normalisation on complete tables only)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Optimality is correct via dual z=sum sgn(r_m)w_g gamma_m; worth an exact-rational check on K4/K33 with random tree-dominant weights."
@@ -619,7 +619,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, finite_obstruction_certificate_complete"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, finite_obstruction_certificate_complete"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has the root-normalisation criterion on complete tables (DER-47); sparse-graph form is standard and covered by DER-64 framing."
@@ -670,7 +670,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
    },
    "verdict": "REFERENCE",
    "reason": "Status label vs certificate is Omega's report/decision separation; the 10/10 figure is an unreplayable empirical record."

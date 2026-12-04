@@ -265,7 +265,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "REFERENCE",
    "reason": "Governance slogan; Omega's formal analogue is the LGGR pair obstruction (finite_localGreenGlobalRed) and DER-89 kleene_locally_confluent/kleene_not_confluent."

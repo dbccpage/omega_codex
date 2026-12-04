@@ -14,16 +14,16 @@ In Lean core, a graph on N points is a symmetric irreflexive Boolean adjacency o
 
 ## Evidence
 
-lean4/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); leibnizian_iff_trivial_automorphisms, aut_of_indiff_all, automorphism_indiff, indiff_zero, k_ge_one and r_ge_one report only propext, Classical.choice and Quot.sound. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
+fm/lean/Math/Combinatorics/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); leibnizian_iff_trivial_automorphisms, aut_of_indiff_all, automorphism_indiff, indiff_zero, k_ge_one and r_ge_one report only propext, Classical.choice and Quot.sound. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
 
 Lean:
 
-- `lean4/VarietyGraph.lean::VarietyGraph.leibnizian_iff_trivial_automorphisms`
-- `lean4/VarietyGraph.lean::VarietyGraph.aut_of_indiff_all`
-- `lean4/VarietyGraph.lean::VarietyGraph.automorphism_indiff`
-- `lean4/VarietyGraph.lean::VarietyGraph.indiff_zero`
-- `lean4/VarietyGraph.lean::VarietyGraph.k_ge_one`
-- `lean4/VarietyGraph.lean::VarietyGraph.r_ge_one`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.leibnizian_iff_trivial_automorphisms`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.aut_of_indiff_all`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.automorphism_indiff`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.indiff_zero`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.k_ge_one`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.r_ge_one`
 
 Rust:
 
@@ -31,7 +31,7 @@ Rust:
 
 Files:
 
-- `lean4/VarietyGraph.lean` (theorems `leibnizian_iff_trivial_automorphisms`, `aut_of_indiff_all`, `automorphism_indiff`, `indiff_zero`, `k_ge_one`, `r_ge_one`)
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean` (theorems `leibnizian_iff_trivial_automorphisms`, `aut_of_indiff_all`, `automorphism_indiff`, `indiff_zero`, `k_ge_one`, `r_ge_one`)
 - claim table `dag/derivations/evidence/least_action/variety_graph_lean/claims.md`
 - replay receipt `dag/derivations/evidence/lean_receipts/least_action_lean_replay.json`
 - mutants `dag/derivations/evidence/least_action/variety_graph_lean/mutations/m1.lean` to `m7.lean`

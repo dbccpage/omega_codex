@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DyadicDirectLimitCircle.lean",
+  "artifact": "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DyadicDirectLimitCircle.lean",
+      "path": "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean",
       "sha256": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331",
       "language": "Lean 4"
     },
@@ -28,7 +28,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DyadicDirectLimitCircle.lean at sha256 16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean at sha256 16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -37,7 +37,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DyadicDirectLimitCircle.lean",
+        "path": "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean",
         "sha256": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331"
       }
     ]
@@ -230,10 +230,58 @@
       "original_paths": [
         "lean4/Tfqm/DyadicDirectLimitCircle.lean"
       ]
+    },
+    {
+      "bytes": 1583,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean\",\n    \"sha256\": \"16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DyadicDirectLimitCircle\",\n  \"symbols\": [\n    \"dyadicRatVal\",\n    \"dyadic_direct_limit_step_invariant\",\n    \"dyadic_direct_limit_multi_step_invariant\",\n    \"dyadic_haar_uniform_sum_one\",\n    \"two_pow_mod_three_nonzero\",\n    \"three_mul_ne_two_pow\",\n    \"one_third_not_dyadic_fraction\",\n    \"four_pow_sub_one_mod_three_zero\",\n    \"dyadicOneThirdApprox\",\n    \"dyadicOneThirdResidual\",\n    \"dyadic_cauchy_approx_one_third_residual\",\n    \"dyadic_cauchy_approx_strictly_below_one_third\",\n    \"dyadic_cauchy_approx_table\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean at sha256 16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean\",\n      \"sha256\": \"16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean",
+          "sha256": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DyadicDirectLimitCircle",
+        "symbols": [
+          "dyadicRatVal",
+          "dyadic_direct_limit_step_invariant",
+          "dyadic_direct_limit_multi_step_invariant",
+          "dyadic_haar_uniform_sum_one",
+          "two_pow_mod_three_nonzero",
+          "three_mul_ne_two_pow",
+          "one_third_not_dyadic_fraction",
+          "four_pow_sub_one_mod_three_zero",
+          "dyadicOneThirdApprox",
+          "dyadicOneThirdResidual",
+          "dyadic_cauchy_approx_one_third_residual",
+          "dyadic_cauchy_approx_strictly_below_one_third",
+          "dyadic_cauchy_approx_table",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean at sha256 16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean",
+            "sha256": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331"
+          }
+        ]
+      },
+      "sha256": "17b9d6426f36478e5e37db36ca7645cdf3ed66d71b38eb526aa803c5518a3375"
     }
   ],
-  "current_contract": "bdea58282874e4046b795bdb85fa6820010aff4e9057fcb4291448d9c338033c",
-  "current_scoring": "985645a53e3df1a4282659a2851e65e19b7f7c995760d476ad1c633ee5f602c5",
+  "current_contract": "17b9d6426f36478e5e37db36ca7645cdf3ed66d71b38eb526aa803c5518a3375",
+  "current_scoring": "6f2e3ee3687edebd402080a3c3555be3a0a69b87b73f4d23c4724fa2138c58dc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0119-registration": "cd7f60fdd0c2b3d743b55173cd0b80340883f4fb3a63777741174b587a75479f",
@@ -488,6 +536,57 @@
       "original_paths": [
         "lean4/Tfqm/DyadicDirectLimitCircle.lean"
       ]
+    },
+    {
+      "bytes": 1176,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean\",\n    \"sha256\": \"16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 203,\n    \"size_bytes\": 9668,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean\",\n      \"sha256\": \"16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean",
+          "sha256": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 203,
+          "size_bytes": 9668,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DyadicDirectLimitCircle.lean",
+            "sha256": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331"
+          }
+        ]
+      },
+      "sha256": "6f2e3ee3687edebd402080a3c3555be3a0a69b87b73f4d23c4724fa2138c58dc"
     }
   ]
 }

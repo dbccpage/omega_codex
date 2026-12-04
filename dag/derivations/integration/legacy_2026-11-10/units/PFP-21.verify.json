@@ -3,12 +3,12 @@
  "checked": 17,
  "corrections": [
   {"id": "PFP-21/phi2-hollow-tet-and-fused", "field": "omega_counterpart",
-   "old": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality",
-   "new": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality + hollow_tet_l1_strong_duality (hollow tet only; fused (5,9,7) Phi2=2 has no Omega counterpart)",
+   "old": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality",
+   "new": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality + hollow_tet_l1_strong_duality (hollow tet only; fused (5,9,7) Phi2=2 has no Omega counterpart)",
    "evidence": "Min=|bianchiCharge| needs both weak (lower bound) and strong (attained) lemmas. DUPLICATE holds for the hollow-tet half only; fused case stays a REFERENCE finite instance."},
   {"id": "PFP-21/phi3-hollow-4simplex-and-torsion", "field": "omega_counterpart",
    "old": "pentachoron_3cocycle_exact_iff (full Delta4 only)",
-   "new": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_3cocycle_exact_iff (2nd conjunct: G in im pent_d2 iff pent_d3 G=0, i.e. the boundary-of-Delta4 exactness criterion; L1 duality Phi3=1 absent)",
+   "new": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_3cocycle_exact_iff (2nd conjunct: G in im pent_d2 iff pent_d3 G=0, i.e. the boundary-of-Delta4 exactness criterion; L1 duality Phi3=1 absent)",
    "evidence": "pent_d2 maps C2 to the 5 tetrahedra, which are exactly the 3-cells of boundary Delta4; so the exactness half is already there, only the L1 min/dual part is missing."}
  ],
  "slice_notes": [

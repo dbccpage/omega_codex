@@ -69,7 +69,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.FiniteConstraintRepresentat
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.FiniteConstraintRepresentation`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.FiniteConstraintRepresentation` (`lean4/WitnessedDifference/FiniteConstraintRepresentation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/finite_constraint.py`.
+Establish and check the invariant declarations in `WitnessedDifference.FiniteConstraintRepresentation` (`fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/finite_constraint.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.FiniteConstraintRepresentation` (`26` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/finite_constraint.py` within the declared finite discrete model.
@@ -83,7 +83,7 @@ Establish and check the invariant declarations in `WitnessedDifference.FiniteCon
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteConstraintRepresentation`
-- **Source File**: `lean4/WitnessedDifference/FiniteConstraintRepresentation.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_constraint_representation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

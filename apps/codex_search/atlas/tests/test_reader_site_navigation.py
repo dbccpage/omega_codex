@@ -83,7 +83,7 @@ def test_pinned_source_urls_match_the_vercel_helper() -> None:
         "dag/derivation_layout.tsv",
         DER52_PROSE,
         "lean-toolchain",
-        "lean4/WitnessedDifference/FiniteHostPrinciples.lean",
+        "fm/lean/Math/WitnessedDifference/FiniteHostPrinciples.lean",
         "dag/a b.md",
         "dag/a(b).md",
         "dag/../secret",

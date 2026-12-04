@@ -7,7 +7,7 @@
   "preserved_files": [
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "destination": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
@@ -166,14 +166,14 @@
   ],
   "remote_source_matches": [
     {
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     }
   ],
   "bridge_source_matches": [
     {
-      "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+      "path": "fm/lean/WitnessedDifference/LggrILocalQuotient.lean",
       "sha256_lf": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
       "remote_commit": "ebe4d9d5aab1e299f72753921dfb80a0da710e3d"
     },
@@ -185,7 +185,7 @@
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+      "path": "fm/lean/WitnessedDifference/LggrICarrierKernel.lean",
       "sha256_lf": "a77fbd7ea70f1c2eecd96ff67e174ef49411581725ab350629c88ef13ef8da87"
     },
     {

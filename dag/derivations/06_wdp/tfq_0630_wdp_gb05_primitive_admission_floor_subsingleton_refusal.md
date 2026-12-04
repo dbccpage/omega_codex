@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `ce19cd5f-918a-5517-9ceb-cecd6c62179d`  
 > **Parent Derivation(s)**: TFQ-0629  
-> **Lean 4 Correspondence**: `WitnessedDifference.PrimitiveTermsFloor` (`lean4/WitnessedDifference/PrimitiveTermsFloor.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PrimitiveTermsFloor` (`fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/primitive_floor.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.PrimitiveTermsFloor`
-- **Source File**: `lean4/WitnessedDifference/PrimitiveTermsFloor.lean`
+- **Source File**: `fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.PrimitiveTermsFloor.endpoints_apart`

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
+  "artifact": "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
+      "path": "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
       "sha256": "36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c",
       "language": "Lean 4"
     },
@@ -33,7 +33,7 @@
       "onTrue"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/CoreSoundness/PublishedBooleans.lean at sha256 36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c.",
+      "Source identity and static declaration census bound to fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean at sha256 36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -42,13 +42,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
+        "path": "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
         "sha256": "36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c"
       }
     ]
   },
-  "current_contract": "7ca5f9c21c902e454fda13ca6dabc3bf680ca09285a80a2d4a8a1bbf01f0aaa7",
-  "current_scoring": "a08e258f2ae2c22363ffa2bc4708762e5541546569164639607514f5650fb994",
+  "current_contract": "8e1f2810c54b5b840e9f312314ed096f8b8ca3bfb148615c0d0848f621014bee",
+  "current_scoring": "cce3fa013ea8c8026ceaec10e3902eadacfc998ec9a332ba630ca219e9d5bbb8",
   "contract_history": [
     {
       "sha256": "4e1daa804a75c33674b6702b3fa2630cd9f2930a4b014272248be2f08446954f",
@@ -155,6 +155,59 @@
       "original_paths": [
         "lean4/Owe200/Review/CoreSoundness/PublishedBooleans.lean"
       ]
+    },
+    {
+      "bytes": 1490,
+      "original_paths": [
+        "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean\",\n    \"sha256\": \"36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:CoreSoundness:PublishedBooleans\",\n  \"symbols\": [\n    \"declared_head\",\n    \"original_has_no_recursor\",\n    \"bit\",\n    \"boolType\",\n    \"motive\",\n    \"bindBranches\",\n    \"header\",\n    \"computation\",\n    \"withHeader\",\n    \"repaired\",\n    \"repaired_ordered\",\n    \"constructor_conversion\",\n    \"repaired_meaning\",\n    \"discrete\",\n    \"fibre\",\n    \"eliminate\",\n    \"compute\",\n    \"onFalse\",\n    \"onTrue\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean at sha256 36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean\",\n      \"sha256\": \"36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
+          "sha256": "36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:CoreSoundness:PublishedBooleans",
+        "symbols": [
+          "declared_head",
+          "original_has_no_recursor",
+          "bit",
+          "boolType",
+          "motive",
+          "bindBranches",
+          "header",
+          "computation",
+          "withHeader",
+          "repaired",
+          "repaired_ordered",
+          "constructor_conversion",
+          "repaired_meaning",
+          "discrete",
+          "fibre",
+          "eliminate",
+          "compute",
+          "onFalse",
+          "onTrue"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean at sha256 36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
+            "sha256": "36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c"
+          }
+        ]
+      },
+      "sha256": "8e1f2810c54b5b840e9f312314ed096f8b8ca3bfb148615c0d0848f621014bee"
     }
   ],
   "scoring_history": [
@@ -259,6 +312,57 @@
       "original_paths": [
         "lean4/Owe200/Review/CoreSoundness/PublishedBooleans.lean"
       ]
+    },
+    {
+      "bytes": 1199,
+      "original_paths": [
+        "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean\",\n    \"sha256\": \"36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 157,\n    \"size_bytes\": 8070,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean\",\n      \"sha256\": \"36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
+          "sha256": "36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 157,
+          "size_bytes": 8070,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Owe200/Review/CoreSoundness/PublishedBooleans.lean",
+            "sha256": "36d53b3d0847ff7b3c77b4112173be3477324cdafa4e62e182c350e90c664f8c"
+          }
+        ]
+      },
+      "sha256": "cce3fa013ea8c8026ceaec10e3902eadacfc998ec9a332ba630ca219e9d5bbb8"
     }
   ]
 }

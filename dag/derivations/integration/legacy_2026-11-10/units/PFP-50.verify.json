@@ -6,7 +6,7 @@
    "evidence": "Source only uses it as an admitted proof code (exact_checker.py:154, independent_checker.py:40-44 one-line comment, TASK.md:66). No PFP test checks the lemma; I re-checked n=2..12 here: true."},
   {"id": "PFP-50/phi1-certificate-optimality", "field": "statement", "old": "If r = w - d0 a, sum w_e|r_e| = value, ...", "new": "If r = omega - d0 a, sum w_e|r_e| = value, d0^T y = 0, |y_e| <= w_e and y^T omega = value, then value = min over a of the weighted l1 norm of omega - d0 a.",
    "evidence": "c060 CHALLENGE.md:32 reads r = omega - d0 alpha; the map wrote w (weights) for omega."},
-  {"id": "PFP-50/phi1-executable-checker", "field": "omega_counterpart", "old": "lean_decl lean4/WitnessedDifference/ExecutableReasoning.lean:checkProof_sound", "new": "none (pattern only: ExecutableReasoning.checkProof_sound; duality in Obstruction.matching_certificate_is_optimal)",
+  {"id": "PFP-50/phi1-executable-checker", "field": "omega_counterpart", "old": "lean_decl fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean:checkProof_sound", "new": "none (pattern only: ExecutableReasoning.checkProof_sound; duality in Obstruction.matching_certificate_is_optimal)",
    "evidence": "checkProof_sound is Horn-derivation soundness, not an l1 certificate checker; grep of lean4/ finds no Bool checker for the weighted-l1 certificate. INTEGRATE_LEAN stands."}
  ],
  "slice_notes": [

@@ -5,7 +5,7 @@ use codex_check_common::{repo_root, sha256_hex};
 use std::time::Duration;
 const DIR: &str = "dag/derivations/09_information/der_9127/evidence/";
 const H: Harness=Harness {prebuild:Some("WitnessedDifference.SingleCrossing"),timeout:true,
-    ..Harness::new("lean4/WitnessedDifference/SingleCrossing.lean","SingleCrossingMutant.lean")};
+    ..Harness::new("fm/lean/Math/WitnessedDifference/SingleCrossing.lean","SingleCrossingMutant.lean")};
 const MUTATIONS: &[Mutation]=&[
  ("closed_witness","∃ c v, x < c ∧ c < y ∧","∃ c v, x ≤ c ∧ c < y ∧"),
  ("reversed_secant","∧ f y-f x = v*(y-x)","∧ f y-f x = v*(x-y)"),
@@ -155,7 +155,7 @@ fn run_table(text:&str)->(bool,String) {
  let root=repo_root();let p=root.join(".lake/f3-check-table.tsv");
  std::fs::write(&p,text).unwrap();
  let mut cmd=std::process::Command::new("lake");
- cmd.args(["env","lean","--run","lean4/DerivationSources/N09Information/Der9127/Evidence/CrossingOracle.lean"]).arg(&p).current_dir(&root);
+ cmd.args(["env","lean","--run","fm/lean/ProofChecks/DerivationSources/N09Information/Der9127/Evidence/CrossingOracle.lean"]).arg(&p).current_dir(&root);
  let r=run_captured(cmd,Some(Duration::from_secs(180)));(r.ok(),r.out)
 }
 #[test] fn actual_lean_comparison_and_corruptions() {

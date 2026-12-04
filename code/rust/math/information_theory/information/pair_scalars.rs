@@ -2,7 +2,7 @@
 //! conjugate rivals, the 625-pair grid), and the capacity fixtures of the bridge.
 //!
 //! Lean modules mirrored:
-//! * `OmegaCodex.Bridge` (`lean4/OmegaCodex/Bridge.lean`, DER-85): `Rt2`, `rt2mul`,
+//! * `OmegaCodex.Bridge` (`fm/lean/Math/OmegaCodex/Bridge.lean`, DER-85): `Rt2`, `rt2mul`,
 //!   `rt2conj`, `rt2pos`, `rt2lt`, `sqrt2_squares_to_two`, `conj_involutive`, `sqrt2_times`,
 //!   `rt2double_add`, `gQuad`, `gConj`, `gMid2`, `cmpPlus`, `cmpMinus`,
 //!   `quartic_rival_not_conserved`, `conjugate_state_divergence`,

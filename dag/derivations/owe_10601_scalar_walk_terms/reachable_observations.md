@@ -39,5 +39,5 @@ OWE-10601 remains open. The site-dependent phase operation would suffice if lice
 Source base `6b0eac9d41624dc0a56243e5530582d90eedd016`, Lean 4.33.0. All fourteen printed declarations report only `propext` and `Quot.sound`. Numerical identities are reduced by the kernel on the owner's rational arithmetic.
 
 ```sh
-lake env lean lean4/WitnessedDifference/WalkReachableObservations.lean
+lake env lean fm/lean/Math/WitnessedDifference/WalkReachableObservations.lean
 ```

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldGateVacuity.lean",
+  "artifact": "fm/lean/Tfqm/WorldGateVacuity.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldGateVacuity.lean",
+      "path": "fm/lean/Tfqm/WorldGateVacuity.lean",
       "sha256": "891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "fin3_all_functions_exact_class_counts"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldGateVacuity.lean at sha256 891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WorldGateVacuity.lean at sha256 891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldGateVacuity.lean",
+        "path": "fm/lean/Tfqm/WorldGateVacuity.lean",
         "sha256": "891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9"
       }
     ]
@@ -406,10 +406,104 @@
       "original_paths": [
         "lean4/Tfqm/WorldGateVacuity.lean"
       ]
+    },
+    {
+      "bytes": 2731,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldGateVacuity.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldGateVacuity.lean\",\n    \"sha256\": \"891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldGateVacuity\",\n  \"symbols\": [\n    \"GateClass\",\n    \"classifyOutcomes\",\n    \"EveryPass\",\n    \"EveryFail\",\n    \"HasBothOutcomes\",\n    \"OutcomeConstant\",\n    \"all_true_iff_false_not_mem\",\n    \"all_false_iff_true_not_mem\",\n    \"true_mem_of_nonempty_no_false\",\n    \"classify_empty_iff\",\n    \"classify_allPass_membership_iff\",\n    \"classify_allFail_membership_iff\",\n    \"classify_mixed_iff\",\n    \"classify_not_mixed_iff_constant\",\n    \"classify_allPass_iff\",\n    \"classify_allFail_iff\",\n    \"classifier_exhaustive\",\n    \"mixed_requires_two_outcomes\",\n    \"DeclaredGateFamily\",\n    \"observedOutcomes\",\n    \"scanGate\",\n    \"MixedCertificate\",\n    \"certificate_inputs_distinct\",\n    \"scan_mixed_iff_certificate\",\n    \"mixed_family_requires_two_inputs\",\n    \"finite_scan_exhaustion\",\n    \"GateVacuous\",\n    \"finite_gate_vacuous_iff_not_mixed\",\n    \"constantPassGate\",\n    \"failOnlyAt\",\n    \"queried_outcomes_agree_when_failure_is_omitted\",\n    \"omitted_input_can_hide_failure\",\n    \"outcomeDelta\",\n    \"gateOutcomePD\",\n    \"gate_outcome_zeroRel_iff\",\n    \"gate_outcome_delta_true_iff_ne\",\n    \"certificate_pair_is_mixed\",\n    \"certificate_difference_nonzero\",\n    \"TwoPoint\",\n    \"twoPointGate\",\n    \"twoPointFamily\",\n    \"twoPointCertificate\",\n    \"two_point_is_mixed\",\n    \"two_point_nonzero_pair\",\n    \"two_point_certificate_is_minimal\",\n    \"Fin3Point\",\n    \"Fin3GateCode\",\n    \"fin3Gate\",\n    \"fin3CodeOf\",\n    \"fin3Gate_fin3CodeOf\",\n    \"fin3CodeOf_fin3Gate\",\n    \"HasUniqueFin3Code\",\n    \"fin3_every_gate_has_unique_code\",\n    \"fin3Family\",\n    \"fin3Class\",\n    \"classIndicator\",\n    \"fin3ClassCount\",\n    \"fin3_each_gate_classified_exactly\",\n    \"fin3_exact_class_counts\",\n    \"fin3_all_functions_exact_class_counts\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WorldGateVacuity.lean at sha256 891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldGateVacuity.lean\",\n      \"sha256\": \"891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldGateVacuity.lean",
+          "sha256": "891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldGateVacuity",
+        "symbols": [
+          "GateClass",
+          "classifyOutcomes",
+          "EveryPass",
+          "EveryFail",
+          "HasBothOutcomes",
+          "OutcomeConstant",
+          "all_true_iff_false_not_mem",
+          "all_false_iff_true_not_mem",
+          "true_mem_of_nonempty_no_false",
+          "classify_empty_iff",
+          "classify_allPass_membership_iff",
+          "classify_allFail_membership_iff",
+          "classify_mixed_iff",
+          "classify_not_mixed_iff_constant",
+          "classify_allPass_iff",
+          "classify_allFail_iff",
+          "classifier_exhaustive",
+          "mixed_requires_two_outcomes",
+          "DeclaredGateFamily",
+          "observedOutcomes",
+          "scanGate",
+          "MixedCertificate",
+          "certificate_inputs_distinct",
+          "scan_mixed_iff_certificate",
+          "mixed_family_requires_two_inputs",
+          "finite_scan_exhaustion",
+          "GateVacuous",
+          "finite_gate_vacuous_iff_not_mixed",
+          "constantPassGate",
+          "failOnlyAt",
+          "queried_outcomes_agree_when_failure_is_omitted",
+          "omitted_input_can_hide_failure",
+          "outcomeDelta",
+          "gateOutcomePD",
+          "gate_outcome_zeroRel_iff",
+          "gate_outcome_delta_true_iff_ne",
+          "certificate_pair_is_mixed",
+          "certificate_difference_nonzero",
+          "TwoPoint",
+          "twoPointGate",
+          "twoPointFamily",
+          "twoPointCertificate",
+          "two_point_is_mixed",
+          "two_point_nonzero_pair",
+          "two_point_certificate_is_minimal",
+          "Fin3Point",
+          "Fin3GateCode",
+          "fin3Gate",
+          "fin3CodeOf",
+          "fin3Gate_fin3CodeOf",
+          "fin3CodeOf_fin3Gate",
+          "HasUniqueFin3Code",
+          "fin3_every_gate_has_unique_code",
+          "fin3Family",
+          "fin3Class",
+          "classIndicator",
+          "fin3ClassCount",
+          "fin3_each_gate_classified_exactly",
+          "fin3_exact_class_counts",
+          "fin3_all_functions_exact_class_counts"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WorldGateVacuity.lean at sha256 891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldGateVacuity.lean",
+            "sha256": "891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9"
+          }
+        ]
+      },
+      "sha256": "9fa8c6711af18556f689a0bde013a07c1f1c6cd84720058874f1acae542462c7"
     }
   ],
-  "current_contract": "db99b5e6bf9a475bf5867e812707ecc14b740f0adc78aa2800f56898ee1b9301",
-  "current_scoring": "d428b1b6facf90b5f3f30a3b498d27e935b8d5c0b340be3c3642e8b50d399eb3",
+  "current_contract": "9fa8c6711af18556f689a0bde013a07c1f1c6cd84720058874f1acae542462c7",
+  "current_scoring": "48d6d0d945594b4eb3bf5e16d9207335388b3e9c8110737d60bc1aa00039d3a3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -684,6 +778,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldGateVacuity.lean"
       ]
+    },
+    {
+      "bytes": 1153,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldGateVacuity.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldGateVacuity.lean\",\n    \"sha256\": \"891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 694,\n    \"size_bytes\": 24259,\n    \"theorem_count\": 32,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 64\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldGateVacuity.lean\",\n      \"sha256\": \"891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldGateVacuity.lean",
+          "sha256": "891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 694,
+          "size_bytes": 24259,
+          "theorem_count": 32,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 64
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldGateVacuity.lean",
+            "sha256": "891dab2674b0c28406eaf74e9fe61437e989798d6fddc42dcca6dd29e874d3c9"
+          }
+        ]
+      },
+      "sha256": "48d6d0d945594b4eb3bf5e16d9207335388b3e9c8110737d60bc1aa00039d3a3"
     }
   ]
 }

@@ -889,7 +889,7 @@
             "git_bytes_sha256": "9d2a0a810454c784618241176e2135e4285c1c59ce40b3d4c8e98f048974e477"
           },
           {
-            "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+            "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
             "git_blob": "1b987a50d1f2e1c39edeb5f88ef197d421843f40",
             "git_bytes_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
           }
@@ -918,7 +918,7 @@
             "git_bytes_sha256": "e4ae1986628802273cd4504e01ca050312eca183df5eb2fb111d1cedfe9ce29b"
           },
           {
-            "path": "lean4/WitnessedDifference/ClockComparison.lean",
+            "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
             "git_blob": "aec9631384dd44b9be18a00748debf31bc43babd",
             "git_bytes_sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
           }
@@ -976,12 +976,12 @@
             "git_bytes_sha256": "edca3aa2e5962922fd4cf69950f765e9175b52c790ed656b1ff3681885267d64"
           },
           {
-            "path": "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+            "path": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
             "git_blob": "a4653795363949e3e99c9f7680626732466bbd1c",
             "git_bytes_sha256": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8"
           },
           {
-            "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
             "git_blob": "decae9d67d4db16824b8000b06ee4d0c3b056ac0",
             "git_bytes_sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
           }
@@ -1008,12 +1008,12 @@
         "revision": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
         "sources": [
           {
-            "path": "lean4/WitnessedDifference/NoSignallingCore.lean",
+            "path": "fm/lean/NoSignallingCore.lean",
             "git_blob": "aeeb1b4d065a5ceaef9bcab01b22636d8bd60def",
             "git_bytes_sha256": "e9c5714fdd436b13a4a6df472b99a1af4c51ff151669f77e9b8a01f61a6b0e91"
           },
           {
-            "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
             "git_blob": "decae9d67d4db16824b8000b06ee4d0c3b056ac0",
             "git_bytes_sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
           },

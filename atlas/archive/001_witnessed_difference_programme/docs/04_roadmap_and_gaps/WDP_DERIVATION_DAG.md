@@ -67,7 +67,7 @@ flowchart TD
 
 ### 3.1 Tier A1: `WD2` Finite Distinction Carrier Lean 4 Proofs (All 6 Discharged in Batches 1–2)
 
-All 6 items have complete written prose proofs in `docs/01_substantiated/wd2_finite_distinction_carriers.md`, passing finite Python witnesses in `code/witnessed_difference/finite_distinction.py`, and mechanized Lean 4 proofs in `lean4/WitnessedDifference/FiniteDistinction.lean`:
+All 6 items have complete written prose proofs in `docs/01_substantiated/wd2_finite_distinction_carriers.md`, passing finite Python witnesses in `code/witnessed_difference/finite_distinction.py`, and mechanized Lean 4 proofs in `fm/lean/FiniteDistinction.lean`:
 
 | Node ID | TFQ Record | Current Status | Concrete In-Repo Completion Action |
 |---|---|---|---|
@@ -182,8 +182,8 @@ These 8 obligations involve infinite-volume/continuum limits ($L, M \to \infty$)
 | Node ID | TFQ Record | Stage | Lean 4 Witness(es) |
 |---|---|---|---|
 | `PG-ADMISSION-FLOOR` | `TFQ-0360`, `TFQ-0395` | `PREGENESIS` | `lean4/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::endpoints_apart`<br/>`lean4/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::no_cut_on_subsingleton` |
-| `PG-WDP-GROWTH-NO-REPAIR` | `TFQ-0346` | `WDP` | `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone`<br/>`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1` |
-| `PG-WDP-PROTECTED-QUESTIONS` | `TFQ-0339`, `TFQ-0340` | `WDP` | `lean4/Imported/WitnessedDifference/WitnessedDifference/Symmetry.lean::no_fully_invariant_point`<br/>`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed` |
+| `PG-WDP-GROWTH-NO-REPAIR` | `TFQ-0346` | `WDP` | `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone`<br/>`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1` |
+| `PG-WDP-PROTECTED-QUESTIONS` | `TFQ-0339`, `TFQ-0340` | `WDP` | `lean4/Imported/WitnessedDifference/WitnessedDifference/Symmetry.lean::no_fully_invariant_point`<br/>`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed` |
 | `PG-WDP-QUOTIENT-EXACT-SEQUENCE` | `TFQ-0345`, `TFQ-0348` | `WDP` | `lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_well_defined`<br/>`lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_exact_sequence` |
 | `PGW-SN-REPRESENTATION-QUOTIENT` | `TFQ-0521` | `MSSN_SN` | `lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_section`<br/>`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_kernel_iff` |
 | `PGW-WD2-WORD-KERNEL-AGREEMENT` | `TFQ-0559` | `WDP` | `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.word_kernel_agreement`<br/>`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.poly_word_kernel_agreement` |

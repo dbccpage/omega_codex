@@ -42,7 +42,7 @@ fn settings() -> Vec<der_400::Setting> {
 }
 
 // ---------------------------------------------------------------------------
-// DER-400  lean4/WitnessedDifference/LocatedCellPrices.lean
+// DER-400  fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean
 
 /// `located_of_boolComp`, `bl_iff_located_of_a` and the four cells
 /// `cell_a_bl_iff`, `cell_bs_bl_iff`, `cell_bc_bl_iff`, `cell_f_bl_iff` on
@@ -138,7 +138,7 @@ fn der_400_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-401  lean4/WitnessedDifference/TwonessSupply.lean
+// DER-401  fm/lean/Math/WitnessedDifference/TwonessSupply.lean
 
 /// `ne_iff_pred_separates`, `ne_iff_irrefl_related`, `ne_iff_readout`,
 /// `ne_iff_bool_embeds`: every pair of every carrier of at most 3 points.
@@ -283,7 +283,7 @@ fn der_401_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-402  lean4/WitnessedDifference/PointingExtraction.lean
+// DER-402  fm/lean/Math/WitnessedDifference/PointingExtraction.lean
 
 /// `singleEdge_irrefl`, `firstEdge_finds`, `firstEdge_is_pointing`: every
 /// relation on at most 3 points, every enumeration order of the carrier.
@@ -343,7 +343,7 @@ fn der_402_mutation_two_edges_depend_on_order() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-403  lean4/WitnessedDifference/HornAbovePointConverse.lean
+// DER-403  fm/lean/Math/WitnessedDifference/HornAbovePointConverse.lean
 
 /// Clause sets enumerated: every single clause and every unordered pair of
 /// distinct clauses of the 192-clause grammar (18,528 sets). Larger sets are

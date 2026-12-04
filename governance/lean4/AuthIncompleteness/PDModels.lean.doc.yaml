@@ -1,5 +1,5 @@
 schema_id: finite-qm.code-companion.v1
-subject: lean4/AuthIncompleteness/PDModels.lean
+subject: fm/lean/Authorization/AuthIncompleteness/PDModels.lean
 source_sha256: 6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d
 authority_effect: None
 purpose: Finite Bool model of two authorization extensions over one primitive-difference analogue.

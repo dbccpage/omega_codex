@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/AuthIncompleteness/PDBridge.lean`
+### Lean: `fm/lean/Authorization/AuthIncompleteness/PDBridge.lean`
 
-- file: [lean4/AuthIncompleteness/PDBridge.lean](../../../../../../lean4/AuthIncompleteness/PDBridge.lean)
+- file: [fm/lean/Authorization/AuthIncompleteness/PDBridge.lean](../../../../../../lean4/AuthIncompleteness/PDBridge.lean)
 - sha256 (`bytes`): `e37492d48fdbf1714b145d0c9face992934b84a7d0fbf1a799994f2450e1f8e7`
 - cited in: node.lean, node.source, record TFQ-1360
 - replay: `none`
-- check: `cd lean4 && lake build   # the library that contains lean4/AuthIncompleteness/PDBridge.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Authorization/AuthIncompleteness/PDBridge.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|

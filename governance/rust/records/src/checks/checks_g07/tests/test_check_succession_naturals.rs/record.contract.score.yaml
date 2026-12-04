@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Tests for the succession-naturals check (DER-500; Lean lean4/WitnessedDifference/SuccessionNaturals.lean). Ported from tests/test_check_succession_naturals.py, which tested scripts/check_succession_naturals.py at c4247148381623c7006717dd558",
+    "purpose": "Tests for the succession-naturals check (DER-500; Lean fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean). Ported from tests/test_check_succession_naturals.py, which tested scripts/check_succession_naturals.py at c4247148381623c7006717dd558",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -115,9 +115,70 @@
         ]
       },
       "sha256": "917637979273f48457ce3a09908074960c17e1d9bcfa467831e595b6081bf7d8"
+    },
+    {
+      "bytes": 2189,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs\",\n    \"sha256\": \"75819ce84ddbb501cb755f576cd861a482fe9c947c3b672d94af41c3a86d3a7b\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Tests for the succession-naturals check (DER-500; Lean fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean). Ported from tests/test_check_succession_naturals.py, which tested scripts/check_succession_naturals.py at c4247148381623c7006717dd558\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"res\",\n    \"int_of\",\n    \"int\",\n    \"verdict\",\n    \"has_failure\",\n    \"negative\",\n    \"by_size\",\n    \"plus_by_walking_steps\",\n    \"plus_by_walking\",\n    \"test_verdict\",\n    \"test_counts\",\n    \"test_counts_match_the_python_output\",\n    \"test_negative_cases_refused\",\n    \"test_plus_against_walking\",\n    \"test_iterate_beyond_the_table_of_powers\",\n    \"test_clauses_on_named_tables\",\n    \"test_minimal_against_reached_set\",\n    \"test_only_the_three_clauses_together_give_a_window\",\n    \"run_with\",\n    \"test_mutant_minimal_always_true\",\n    \"test_mutant_injective_always_true\",\n    \"test_mutant_fresh_always_true\",\n    \"test_mutant_fresh_as_origin_not_its_own_step\",\n    \"test_mutant_minimal_as_no_undefined_step\",\n    \"plus_one_step_too_many\",\n    \"test_mutant_plus_counts_one_step_too_many\",\n    \"test_mutant_fixture_boolrho_replaced_by_a_swap\",\n    \"joined\",\n    \"test_mutant_two_chain_joined\",\n    \"test_count_without_single_to_one_admits_other_maps\",\n    \"test_forced_law_on_a_cycle\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs",
+          "sha256": "75819ce84ddbb501cb755f576cd861a482fe9c947c3b672d94af41c3a86d3a7b"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Tests for the succession-naturals check (DER-500; Lean fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean). Ported from tests/test_check_succession_naturals.py, which tested scripts/check_succession_naturals.py at c4247148381623c7006717dd558",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "res",
+          "int_of",
+          "int",
+          "verdict",
+          "has_failure",
+          "negative",
+          "by_size",
+          "plus_by_walking_steps",
+          "plus_by_walking",
+          "test_verdict",
+          "test_counts",
+          "test_counts_match_the_python_output",
+          "test_negative_cases_refused",
+          "test_plus_against_walking",
+          "test_iterate_beyond_the_table_of_powers",
+          "test_clauses_on_named_tables",
+          "test_minimal_against_reached_set",
+          "test_only_the_three_clauses_together_give_a_window",
+          "run_with",
+          "test_mutant_minimal_always_true",
+          "test_mutant_injective_always_true",
+          "test_mutant_fresh_always_true",
+          "test_mutant_fresh_as_origin_not_its_own_step",
+          "test_mutant_minimal_as_no_undefined_step",
+          "plus_one_step_too_many",
+          "test_mutant_plus_counts_one_step_too_many",
+          "test_mutant_fixture_boolrho_replaced_by_a_swap",
+          "joined",
+          "test_mutant_two_chain_joined",
+          "test_count_without_single_to_one_admits_other_maps",
+          "test_forced_law_on_a_cycle"
+        ]
+      },
+      "sha256": "0a19c7f5a6a8e27968e846fe7e01fd71e2dd0e85a5f5ca3dea9c2392962f430e"
     }
   ],
-  "current_contract": "917637979273f48457ce3a09908074960c17e1d9bcfa467831e595b6081bf7d8",
+  "current_contract": "0a19c7f5a6a8e27968e846fe7e01fd71e2dd0e85a5f5ca3dea9c2392962f430e",
   "current_scoring": "f1bbcfa4be550bf33a28eeae7b1ae3fd02ee6406208ef6b3fcbcf4488ac68205",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

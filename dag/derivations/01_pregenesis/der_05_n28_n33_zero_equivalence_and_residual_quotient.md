@@ -140,7 +140,7 @@ The historical Python/Rust fixtures in §3–4 test particular carriers and comp
 
 ### 2.1 Lean 4 Module
 - **Module**: `ZeroEquivalence`
-- **Source File**: `lean4/ZeroEquivalence.lean`
+- **Source File**: `fm/lean/Studies/ZeroEquivalence.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

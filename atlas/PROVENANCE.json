@@ -32188,11 +32188,11 @@
         "in_repo_path": "atlas/archive/finite_quantum_mechanics/lean/DerivationDagQMClosure.lean",
         "edition_difference": {
           "same_named_in_repo_files": [
-            "lean4/DerivationDagQMClosure.lean"
+            "fm/lean/DerivationDagQMClosure.lean"
           ],
           "note": "the in-repo file differs from the atlas file; references keep pointing at the atlas copy",
           "diffs": {
-            "lean4/DerivationDagQMClosure.lean": {
+            "fm/lean/DerivationDagQMClosure.lean": {
               "lines_atlas": 3082,
               "lines_in_repo": 2078
             }
@@ -32209,11 +32209,11 @@
         "in_repo_path": "atlas/archive/finite_quantum_mechanics/lean/FiniteQM.lean",
         "edition_difference": {
           "same_named_in_repo_files": [
-            "lean4/FiniteQM.lean"
+            "fm/lean/FiniteQM.lean"
           ],
           "note": "the in-repo file differs from the atlas file; references keep pointing at the atlas copy",
           "diffs": {
-            "lean4/FiniteQM.lean": {
+            "fm/lean/FiniteQM.lean": {
               "lines_atlas": 1815,
               "lines_in_repo": 1586,
               "similarity": 0.7974

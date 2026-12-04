@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+      "file": "fm/lean/CognitiveWarfare/Paper002Institutions.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Paper002Institutions",
       "receipt_path": "dag/derivations/cw_migration/evidence/paper002_institutions_verification.json",

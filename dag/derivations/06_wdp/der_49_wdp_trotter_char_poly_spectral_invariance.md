@@ -70,14 +70,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-49` (`WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.
+In fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S3_endomorphism_composition`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.TrotterCharPoly`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.TrotterCharPoly` (`lean4/WitnessedDifference/TrotterCharPoly.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/quantum_supplements/trotter_poly.py`.
+Establish and check the invariant declarations in `WitnessedDifference.TrotterCharPoly` (`fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/quantum_supplements/trotter_poly.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.TrotterCharPoly` (`33` checked declaration(s)) and the executable checks in `code/python/src/wdp/quantum_supplements/trotter_poly.py` within the declared finite discrete model.
@@ -91,7 +91,7 @@ Establish and check the invariant declarations in `WitnessedDifference.TrotterCh
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.TrotterCharPoly`
-- **Source File**: `lean4/WitnessedDifference/TrotterCharPoly.lean`
+- **Source File**: `fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_char_poly_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_adaptive_query_budget_verification.json": "d5d1f348a204531c4158f17e7b2f8e97a8c088756450abbbc353295505f979d2",
-    "lean4/WitnessedDifference/AdaptiveQueryBudget.lean": "702bff4645863e9d99c92a0be71379497d96a2640cad1d40f96802d2990cedb4",
+    "fm/lean/Math/WitnessedDifference/AdaptiveQueryBudget.lean": "702bff4645863e9d99c92a0be71379497d96a2640cad1d40f96802d2990cedb4",
     "tests/test_adaptive_query_budget_mutations.py": "0fe3df72321be510d597e13febdbe55b0298c2dad020a3d192b9c4c9b325026c"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -23,10 +23,10 @@ RUST = "code/report_verdicts.rs"
 SOURCE = "lean4/Computation/AuthorizationBoundary.lean"
 
 
-IMPORT = "lean4/ZeroEquivalence.lean"
+IMPORT = "fm/lean/Studies/ZeroEquivalence.lean"
 
 
-PRIMITIVE = "lean4/PrimitiveDifference.lean"
+PRIMITIVE = "fm/lean/PrimitiveDifference.lean"
 
 
 QUOTIENT_THEOREMS = {"pd_quotient_total_decision_requires_zeroRel_constancy",

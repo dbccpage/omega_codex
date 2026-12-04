@@ -7,7 +7,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrITwoRateDashboard"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+        "fm/lean/ProofChecks/WitnessedDifference/LggrITwoRateDashboard.lean",
         "LggrE9Mutant.lean",
     )
 };
@@ -68,7 +68,7 @@ fn e9_exact_source_and_fixture_custody() {
             p["sha256"].as_str().unwrap()
         );
     }
-    let target = norm("lean4/WitnessedDifference/LggrITwoRateDashboard.lean");
+    let target = norm("fm/lean/ProofChecks/WitnessedDifference/LggrITwoRateDashboard.lean");
     for b in m["reused_source_blocks"].as_array().unwrap() {
         let s = b["text_lf"].as_str().unwrap();
         assert_eq!(sha256_hex(s.as_bytes()), b["sha256_lf"].as_str().unwrap());
