@@ -2,7 +2,7 @@
 import json
 
 from current_audit import PR589_FAILURES, current_report
-from editions import BASE, OUT, ROOT, accepts, failure_kind, resolve_at, sha
+from editions import ARCHIVE, BASE, LGGR_ARCHIVE, OUT, RECORDED_ARCHIVE, RECORDED_LGGR, ROOT, accepts, failure_kind, resolve_at, sha
 
 RECEIPT = "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json"
 
@@ -28,6 +28,16 @@ def main():
     print(f"relocated {RECEIPT} -> {moved['path']}")
     print(f"stale import {source}")
     manifest = json.loads((OUT / "source_manifest.json").read_text(encoding="utf-8"))
+    for archive, recorded in ((ARCHIVE, RECORDED_ARCHIVE), (LGGR_ARCHIVE, RECORDED_LGGR)):
+        archived = next(row for row in manifest["file_hashes"] if row["path"].startswith(f"{recorded}/"))
+        relative = archived["path"].removeprefix(f"{recorded}/")
+        current = (archive / relative).as_posix()
+        moved_archive = resolve_at("HEAD", archived["path"], archived["sha256"])
+        historical_archive = resolve_at(BASE, current, archived["sha256"])
+        if (moved_archive["status"], moved_archive["path"]) != ("relocated", current):
+            raise SystemExit("Current archive lookup lost its source binding")
+        if (historical_archive["status"], historical_archive["path"]) != ("relocated", archived["path"]):
+            raise SystemExit("Historical archive lookup lost its source binding")
     row = next(item for item in manifest["file_hashes"] if item["path"] == "AGENTS.md")
     at_head = resolve_at("HEAD", row["path"], row["sha256"])
     at_base = resolve_at(BASE, row["path"], row["sha256"])

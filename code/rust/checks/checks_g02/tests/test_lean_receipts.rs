@@ -51,7 +51,8 @@ fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
     let scratch = TempDir::new("omega-relocated-lean-").unwrap();
     let root = scratch.path();
     let recorded = "lean4/Computation/SignedSumCount.lean";
-    let canonical = root.join("fm/lean/math/Computation/SignedSumCount.lean");
+    let former = "fm/lean/math/Computation/SignedSumCount.lean";
+    let canonical = root.join("fm/lean/Math/Computation/SignedSumCount.lean");
     let retired = root.join(recorded);
     std::fs::create_dir_all(retired.parent().unwrap()).unwrap();
     std::fs::create_dir_all(canonical.parent().unwrap()).unwrap();
@@ -61,11 +62,14 @@ fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
 
     assert_eq!(recorded_path(root, &retired), canonical);
     assert_eq!(recorded_lean_path(root, &recorded.replace('/', "\\")), canonical);
+    assert_eq!(recorded_lean_path(root, former), canonical);
+    assert_eq!(recorded_path(root, former.replace('/', "\\")), canonical);
     let closure = import_closure(root, "ReceiptConsumer");
     assert_eq!(closure.get(recorded), Some(&sha256_hex(b"-- changed\n")));
 
     std::fs::remove_file(&canonical).unwrap();
     assert_eq!(recorded_path(root, recorded), canonical);
+    assert_eq!(recorded_lean_path(root, former), canonical);
     assert_eq!(recorded_lean_path(root, recorded), canonical);
     assert!(!import_closure(root, "ReceiptConsumer").contains_key(recorded));
 }
@@ -78,8 +82,8 @@ fn mub_import_closure_uses_the_public_pairing_source() {
     let pairing = "lean4/Tfqm/SzollosiLaurentPairing.lean";
     for (relative, source) in [
         (active, "import Tfqm.SzollosiLaurentPairing\n"),
-        (pairing, "import Std\n"),
-        ("fm/lean/MUB/SzollosiLaurentPairing.lean", "-- reference copy\n"),
+        (pairing, "-- retired copy\n"),
+        ("fm/lean/MUB/SzollosiLaurentPairing.lean", "import Std\n"),
         ("fm/lean/mub/Tfqm/SzollosiLaurentPairing.lean", "-- retired pairing\n"),
         ("lean4/MUB/TwoCirculant.lean", "import Tfqm.SzollosiLaurentPairing\n"),
     ] {
@@ -89,7 +93,7 @@ fn mub_import_closure_uses_the_public_pairing_source() {
     }
     assert_eq!(module_source_rel("MUB.TwoCirculant"), active);
     assert_eq!(module_source_rel("Tfqm.SzollosiLaurentPairing"), pairing);
-    assert_ne!(module_source_rel("MUB.SzollosiLaurentPairing"),
+    assert_eq!(module_source_rel("MUB.SzollosiLaurentPairing"),
                "fm/lean/MUB/SzollosiLaurentPairing.lean");
     assert_eq!(module_source_rel("DitaTorus"), "fm/lean/mub/DitaTorus.lean");
     assert_eq!(import_closure(root, "MUB.TwoCirculant"),
@@ -201,12 +205,28 @@ fn test_every_receipt_records_its_current_closure() {
 
 fn copy_lean_sources(root: &Path) {
     copy_tree(&repo_path("lean4"), &root.join("lean4")).unwrap();
-    for name in ["Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus"] {
-        let rel = format!("fm/lean/math/{name}");
+    for name in [
+        "Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus",
+        "ProjectionObstruction/CAQD",
+    ] {
+        let rel = format!("fm/lean/Math/{name}");
         copy_tree(&repo_path(&rel), &root.join(&rel)).unwrap();
     }
-    let entry = "fm/lean/math/DitaTorus.lean";
+    let entry = "fm/lean/Math/DitaTorus.lean";
     std::fs::copy(repo_path(entry), root.join(entry)).unwrap();
+}
+
+#[test]
+fn scratch_caqd_module_keeps_its_reviewed_import_closure() {
+    let scratch = TempDir::new("omega-caqd-closure-").unwrap();
+    copy_lean_sources(scratch.path());
+    let audit = "ProjectionObstruction/CAQD/AxiomAudit.lean";
+    let canonical = scratch.path().join("fm/lean/Math").join(audit);
+    assert!(canonical.is_file());
+    assert_eq!(recorded_lean_path(scratch.path(), &format!("lean4/{audit}")), canonical);
+    let module = "ProjectionObstruction.CAQD.ShortTimeRate";
+    let receipt = reviewed(&module_config(module).unwrap());
+    assert_eq!(closure_value(scratch.path(), module), receipt["import_closure"]);
 }
 
 /// A fixture root with a copy of lean4/ in which TorsorAndOperations (imported by

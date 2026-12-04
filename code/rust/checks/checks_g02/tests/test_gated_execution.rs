@@ -266,9 +266,9 @@ mod gated_execution {
         let mut fx = Fixture::new();
         let root = fx.root().to_owned();
         let old = "lean4/Computation/BinaryCoding.lean";
-        let new = "fm/lean/math/Computation/BinaryCoding.lean";
+        let new = "fm/lean/Math/Computation/BinaryCoding.lean";
         let old_dep = "lean4/Computation/SignedSumCount.lean";
-        let new_dep = "fm/lean/math/Computation/SignedSumCount.lean";
+        let new_dep = "fm/lean/Math/Computation/SignedSumCount.lean";
         let moves = [(old, new), (old_dep, new_dep)];
         std::fs::create_dir_all(root.join(old).parent().unwrap()).unwrap();
         fx.write(old, "import Computation.SignedSumCount\n");

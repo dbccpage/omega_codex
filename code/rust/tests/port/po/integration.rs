@@ -21,7 +21,7 @@ use omega_codex_kernels::gauge_selection::gs003_observer_geometries::{
 use omega_codex_kernels::po::core_types::{q, qr, qv, RationalMatrix};
 use omega_codex_kernels::po::dual_certifier::{solve_projection_obstruction, verify_dual_witness_certificate};
 use omega_codex_kernels::po::higher_cell::HigherCellOperatorSpace;
-use omega_codex_kernels::po::receipts::{compiled_artifact_failures, sha256_hex, verify_lean_receipt_file};
+use omega_codex_kernels::po::receipts::{compiled_artifact_failures, olean_path, sha256_hex, verify_lean_receipt_file};
 use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 use super::unit::repo_root;
@@ -185,6 +185,145 @@ fn olean_metadata_check_fixture() {
 
     set_mtime(&olean, s + Duration::from_secs(10));
     verify_lean_receipt_file(&rec, root, true).unwrap();
+}
+
+const LEAN_MOVES: &str = "dag/derivations/lean_receipt_relocations.json";
+
+#[test]
+fn relocated_receipt_keeps_the_original_hash_and_public_olean() {
+    let checkout = repo_root();
+    let tmp = TempDir::new("real_lean_move");
+    let root = &tmp.0;
+    let original = "lean4/Computation/BinaryCoding.lean";
+    let target = "fm/lean/Math/Computation/BinaryCoding.lean";
+    let receipt = "dag/derivations/29_computation/evidence/lean_receipts/computation_binary_coding_verification.json";
+    let body = fs::read(checkout.join(target)).unwrap();
+    let rec = root.join(receipt);
+    write(&rec, &fs::read(checkout.join(receipt)).unwrap());
+    write(&root.join(LEAN_MOVES), &fs::read(checkout.join(LEAN_MOVES)).unwrap());
+    write(&root.join(target), &body);
+
+    let verified = verify_lean_receipt_file(&rec, root, false).unwrap();
+    assert_eq!(verified.get("source").and_then(|s| s.as_str()), Some(original));
+    write(&root.join(".lake/build/lib/lean/fm/lean/Math/Computation/BinaryCoding.olean"), b"wrong module");
+    let missing_olean = verify_lean_receipt_file(&rec, root, true).unwrap_err();
+    assert_eq!(missing_olean.code.as_str(), "CERTIFICATE_MISMATCH");
+    assert!(missing_olean.message.contains("missing"));
+    let olean = root.join(".lake/build/lib/lean/Computation/BinaryCoding.olean");
+    write(&olean, b"public module");
+    let source_time = mtime(&root.join(target));
+    set_mtime(&olean, source_time - Duration::from_secs(10));
+    assert!(verify_lean_receipt_file(&rec, root, true).unwrap_err().message.contains("stale"));
+    set_mtime(&olean, source_time + Duration::from_secs(10));
+    verify_lean_receipt_file(&rec, root, true).unwrap();
+
+    write(&root.join(original), b"changed original");
+    assert_eq!(verify_lean_receipt_file(&rec, root, false).unwrap_err().code.as_str(), "CERTIFICATE_MISMATCH");
+    write(&root.join(original), &body);
+    write(&root.join(target), b"changed replacement");
+    verify_lean_receipt_file(&rec, root, false).unwrap();
+    fs::remove_file(root.join(original)).unwrap();
+    assert_eq!(verify_lean_receipt_file(&rec, root, false).unwrap_err().code.as_str(), "CERTIFICATE_MISMATCH");
+    fs::remove_file(root.join(target)).unwrap();
+    assert_eq!(verify_lean_receipt_file(&rec, root, false).unwrap_err().code.as_str(), "INVALID_INPUT");
+}
+
+#[test]
+fn relocated_receipt_accepts_the_registered_caqd_math_path() {
+    let checkout = repo_root();
+    let tmp = TempDir::new("caqd_math_move");
+    let root = &tmp.0;
+    let recorded = "fm/lean/math/projection_obstruction/caqd/Core.lean";
+    let current = "fm/lean/Math/ProjectionObstruction/CAQD/Core.lean";
+    let body = fs::read(checkout.join(current)).unwrap();
+    write(&root.join(current), &body);
+    write(&root.join(LEAN_MOVES), &fs::read(checkout.join(LEAN_MOVES)).unwrap());
+    let receipt = root.join("receipt.json");
+    write(&receipt, receipt_json(recorded, &sha256_hex(&body), "").as_bytes());
+    verify_lean_receipt_file(&receipt, root, false).unwrap();
+
+    // A physical source directory is not part of the public module name.
+    let retired_olean = root.join(".lake/build/lib/lean").join(Path::new(recorded).with_extension("olean"));
+    write(&retired_olean, b"retired layout");
+    let olean = root.join(".lake/build/lib/lean/ProjectionObstruction/CAQD/Core.olean");
+    let source_time = mtime(&root.join(current));
+    set_mtime(&retired_olean, source_time + Duration::from_secs(10));
+    assert!(verify_lean_receipt_file(&receipt, root, true).unwrap_err().message.contains("missing"));
+    write(&olean, b"public module");
+    set_mtime(&olean, source_time - Duration::from_secs(10));
+    assert!(verify_lean_receipt_file(&receipt, root, true).unwrap_err().message.contains("stale"));
+    set_mtime(&olean, source_time + Duration::from_secs(10));
+    verify_lean_receipt_file(&receipt, root, true).unwrap();
+
+    write(&receipt, receipt_json(current, &sha256_hex(&body), "").as_bytes());
+    verify_lean_receipt_file(&receipt, root, true).unwrap();
+}
+
+#[test]
+fn canonical_caqd_sources_verify_the_historical_receipts() {
+    let root = repo_root();
+    let require_olean = std::env::var("OMEGA_REQUIRE_LEAN_ARTIFACTS").as_deref() == Ok("1");
+    let audit = "ProjectionObstruction/CAQD/AxiomAudit.lean";
+    assert!(!root.join("lean4").join(audit).exists(), "duplicate CAQD audit fixture");
+    assert!(root.join("fm/lean/Math").join(audit).is_file());
+    if require_olean {
+        assert!(olean_path(&root, audit).0.is_file(), "missing compiled CAQD audit fixture");
+    }
+    let receipts = root.join("dag/derivations/03_finite_obstruction/evidence/lean_receipts");
+    for (module, receipt_name) in [
+        ("Core", "core"),
+        ("Duhamel", "duhamel"),
+        ("LocalDecomposition", "local_decomposition"),
+        ("ErrorBound", "error_bound"),
+        ("ShortTimeRate", "short_time_rate"),
+    ] {
+        let relative = format!("ProjectionObstruction/CAQD/{module}.lean");
+        assert!(!root.join("lean4").join(&relative).exists(), "{module} has two source owners");
+        assert!(root.join("fm/lean/Math").join(&relative).is_file(), "{module} has no source owner");
+        let receipt = receipts.join(format!("po_caqd_{receipt_name}_verification.json"));
+        verify_lean_receipt_file(&receipt, &root, require_olean)
+            .unwrap_or_else(|error| panic!("{module}: {error:?}"));
+    }
+}
+
+#[test]
+fn receipt_relocation_requires_a_registered_repository_lean_source() {
+    let tmp = TempDir::new("lean_move_scope");
+    let root = &tmp.0;
+    let body = b"theorem demo : True := True.intro\n";
+    let old = "lean4/Original.lean";
+    let target = "fm/lean/Math/Original.lean";
+    let rec = root.join("receipt.json");
+    write(&rec, receipt_json(old, &sha256_hex(body), "").as_bytes());
+    write(&root.join(target), body);
+    let registry = root.join(LEAN_MOVES);
+    write(&registry, br#"{"lean4/Different.lean":"fm/lean/Math/Original.lean"}"#);
+    assert_eq!(verify_lean_receipt_file(&rec, root, false).unwrap_err().code.as_str(), "INVALID_INPUT");
+    for destination in ["../escape.lean", r"..\\escape.lean", "/outside.lean", "C:/outside.lean", "tmp/file.json"] {
+        write(&registry, format!(r#"{{"{old}":"{destination}"}}"#).as_bytes());
+        assert_eq!(verify_lean_receipt_file(&rec, root, false).unwrap_err().code.as_str(), "SCOPE_VIOLATION", "{destination}");
+    }
+    write(&registry, format!(r#"{{"{old}":"{target}"}}"#).as_bytes());
+    write(&rec, receipt_json(r"lean4\\Original.lean", &sha256_hex(body), "").as_bytes());
+    verify_lean_receipt_file(&rec, root, false).unwrap();
+    for original in [r"lean4\\..\\outside.lean", "C:/outside.lean", "//server/share/source.lean"] {
+        write(&rec, receipt_json(original, &sha256_hex(body), "").as_bytes());
+        assert_eq!(verify_lean_receipt_file(&rec, root, false).unwrap_err().code.as_str(), "SCOPE_VIOLATION", "{original}");
+    }
+}
+
+#[cfg(unix)]
+#[test]
+fn receipt_relocation_rejects_a_symlink_outside_the_repository() {
+    let tmp = TempDir::new("lean_move_symlink");
+    let outside = TempDir::new("outside_source");
+    let body = b"theorem demo : True := True.intro\n";
+    write(&outside.0.join("Original.lean"), body);
+    let rec = tmp.0.join("receipt.json");
+    write(&rec, receipt_json("lean4/Original.lean", &sha256_hex(body), "").as_bytes());
+    write(&tmp.0.join(LEAN_MOVES), br#"{"lean4/Original.lean":"moved/Original.lean"}"#);
+    std::os::unix::fs::symlink(&outside.0, tmp.0.join("moved")).unwrap();
+    assert_eq!(verify_lean_receipt_file(&rec, &tmp.0, false).unwrap_err().code.as_str(), "SCOPE_VIOLATION");
 }
 
 fn fixture_receipt(root: &Path, module_rel: &str, body: &[u8]) -> (PathBuf, PathBuf) {

@@ -124,7 +124,7 @@ class MonographSupport(unittest.TestCase):
             self.assertEqual(rows[name]["path"], support.VERIFICATION)
             self.assertNotIn("computation_proofs.md", rows[name]["path"])
         self.assertEqual(rows["p_iff"]["path"], "experiments/computation/dag/derivations/tape_classes.md")
-        self.assertEqual(rows["telescope"]["path"], "experiments/computation/papers/paper.md")
+        self.assertEqual(rows["telescope"]["path"], "experiments/computation/papers/from_u0_to_computation_paper.md")
         wrong = "Lean: `lean4/QcRepairQueue.lean::backlog_bounded_iff`,"
         host = "lean4/Computation/FaultToleranceRecurrences.lean"
         module = "Computation.FaultToleranceRecurrences"

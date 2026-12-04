@@ -33,7 +33,7 @@
     {
       "content_sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Apartness.lean",
       "role": "document_reference"
     }
   ],

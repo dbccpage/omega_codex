@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Exhausting Pauli weight in increasing order and testing logical witnesses gives [[9,1,3]], [[4,2,2]], [[7,1,3]] and [[5,1,3]]. A distance-one code and a redundant-generator presentation also pass.",
   "statement_sha256": "1a71165fd93599e083ceae855cedf5e515393a1013b79a5aa145283d82a907bb",

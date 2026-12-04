@@ -1,1 +1,0 @@
-import analysis.diamond_distortion.IntrinsicTail

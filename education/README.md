@@ -20,28 +20,22 @@ in-repo copies under `atlas/`. That edit changed 379 files.
 identities, counts and inventory digest at import, and under `post_import_edits` the folder
 renames and each edited file with its original and current sha256.
 
-Pre-Genesis lives in [001_pregenesis](001_pregenesis/README.md). S(n) lives in
-[002_sn](002_sn/README.md). MSS-N lives in
-[003_mssn](003_mssn/README.md). The numbered
-homes [000_u0_eschaton](000_u0_eschaton/README.md) and
-[004_u1_genesis](004_u1_genesis/README.md)
-point at the U0 and U1 Lean homes. Those index homes were written here.
-The two Genesis folders numbered 6 and 7 moved here from `research/` on 2026-11-06.
-They were written in this repository. The counts below describe the imports.
+[U1 Genesis](004_u1_genesis/README.md) brings the introductory toys, primitives, ongoing readings, foundations and language into a single course. Its [source guide](004_u1_genesis/history_and_reconstruction.md) compares the historical editions with the reconstruction at the two grips. For the earlier sequence, read [Pre-Genesis](001_pregenesis/README.md), [S(n)](002_sn/README.md) and [MSS-N](003_mssn/README.md). The import counts below refer to the recorded editions.
 
 | Folder | Stage | Files |
 | --- | --- | ---: |
-| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 eschaton index | 1, written here |
+| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 first-person experience | 1 guide and 3 lessons, written here |
 | [001_pregenesis](001_pregenesis/README.md) | Pre-Genesis | 22 imported |
 | [002_sn](002_sn/README.md) | S(n) | 97 imported |
 | [003_mssn](003_mssn/README.md) | MSS-N | 346 imported |
-| [004_u1_genesis](004_u1_genesis/README.md) | U1 Genesis index | 1, written here |
-| [4_genesis_primitives](4_genesis_primitives/README.md) | Genesis | 158 imported |
-| [5_genesis_reading_notes](5_genesis_reading_notes/README.md) | Genesis | 77 imported |
-| [6_genesis_foundations](6_genesis_foundations/this_repo.md) | Genesis | 3, written here |
-| [7_genesis_language](7_genesis_language/SPEC.md) | Genesis | 1, written here |
+| [004_u1_genesis](004_u1_genesis/README.md) | U1 Genesis | 346 teaching files brought together here, plus the entrance and source guide |
+| ↳ [Start here](004_u1_genesis/start_here/README.md) | Toys and reading aids | 24 at consolidation |
+| ↳ [Primitives](004_u1_genesis/primitives/README.md) | Frozen derivation and Eschaton lessons | 158 at import, 241 at consolidation |
+| ↳ [Reading notes](004_u1_genesis/reading_notes/README.md) | Genesis Ongoing | 77 at consolidation |
+| ↳ [Foundations](004_u1_genesis/foundations/this_repo.md) | Research reviews | 3 at consolidation |
+| ↳ [Language](004_u1_genesis/language/SPEC.md) | Admit | 1 at consolidation |
 | [8_witnessed_difference_programme](8_witnessed_difference_programme/README.md) | WDP | 329 imported |
-| [9_omega_engine_documentation](9_omega_engine_documentation/README.md) | Omega Engine curriculum | 1,540 moved from anomalon |
+| [9_omega_engine_documentation](9_omega_engine_documentation/) | Omega Engine curriculum | 1,540 moved from anomalon |
 
 This destination import does not establish that the upstream files were deleted,
 that ownership transferred, or that all included mathematics or code is correct.
@@ -66,14 +60,7 @@ they are not fresh QM test results. The five included Lean toolchain files all
 declare Lean 4.35.0, which is not a claim that those packages were rebuilt here.
 
 Upstream reproduction commands still use the upstream folder layout.
-Several checkers retain the old directory-depth assumptions and depend on the
-shared PFP grammar owner,
-which was not imported. For example,
-[check_genesis.py](4_genesis_primitives/code/check_genesis.py) still searches the old grammar
-locations. The
-[Genesis Ongoing pin checker](5_genesis_reading_notes/code/check_h3_pin.py) still targets the
-old upstream atlas layout. Running these files from QM is not supported by
-this reference import.
+The [Genesis grammar checker](004_u1_genesis/primitives/code/check_genesis.py) uses the same in-repository recognizer as the Pre-Genesis strand. The [three Genesis Ongoing notebooks](004_u1_genesis/reading_notes/curriculum/README.md) read the selected XRY examples from the numbered archive. The [whole-edition checker](004_u1_genesis/reading_notes/code/check_h3_pin.py) compares the teaching mirror with the frozen H3 edition. For an exact match, point it at a clean checkout of the recorded H3 commit with `--root`.
 
 For historical replay, use a separate, complete upstream checkout at the exact
 source commit above, follow its

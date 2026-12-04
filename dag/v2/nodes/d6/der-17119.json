@@ -36,25 +36,25 @@
     {
       "content_sha256": "e2fd0328bc499897f8615e92e5e3c0acce581b04c62fb7386deae680d28a8552",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/GraphGenesis.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "16bea50a718824ee51b0d40e019d0586adb2e33e8fdbe286c2b65bafe50a7a12",
+      "content_sha256": "dbe5cb86aea29bac29f517ef8a90d02c84bf88c1a3f85b573331caf39d6097e1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/der_17119_passage_attachment.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "deec450c22ce8ea42da3ca1019e3226a4b1a054199e984fcd6f560483ca9bfad",
+      "content_sha256": "fe461d0057ec14c786ba83eadf05fc1474459a3f783a74cc67a91610a0e52af6",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Passage_Attachment.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Passage_Attachment.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json",
       "role": "document_reference"
     }
   ],
@@ -78,7 +78,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Internal response blocks preserve the graph stores and all control fields other than observation and budget. A supplied attachment grows them under the source validity and liveness hypotheses. A proposal on a halted state has no effect, and the blind-pair example resolves obstruction internally without growing the stores.",
   "statement_sha256": "e0200f95213fd2c59e8454ddc2badba1282e09596d1ea4a4664f53b16f9810f8",

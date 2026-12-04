@@ -1,6 +1,24 @@
 # U1 work queue
 
-The [fixed-cue choice test](#fixed-cue-choice-test) records the latest result. The [Genesis source map](#where-the-five-genesis-sources-live) locates the five historical modules and their maintained counterparts.
+Start with the [joined Genesis program](#joined-genesis-program). The [fixed-cue choice test](#fixed-cue-choice-test) gives the experiment behind its attribution counterexample. The [Genesis source map](#where-the-five-genesis-sources-live) locates the five historical modules and their maintained counterparts.
+
+## Joined Genesis program
+
+| Claim field | Result |
+| --- | --- |
+| Statement | For any finite `Derivation.Regime`, replaying `program` from `genesisP` produces a declared table. Two registered positions have the same reading exactly when every well-formed original context gives equivalent derivability judgments. A person with the reading can warrant precisely the claims true at every position sharing it. |
+| Holds on | The regime supplies the data count, form arities, explicit instances and rules. The original interpreter starts live and licensed. The program registers `0 … n−1`, declares an empty table, asserts, retains and protects every distinct ordered pair, and sets a budget of one before every proposed column. Position and reading must refer to the same roster. |
+| Discharges or extends | Joins the archive’s [definition of contextual collapse](DerivationBasic.lean), the [research enumerator](../Ignition.lean), the [passage interpreter](../PrimitivePassage.lean), [typed trace erasure](../TraceAlgebra.lean) and [quotient reader](../ReaderCorpusReuse.lean). `returned_context_sound` verifies the particular separating context returned to a reader. `compiled_fixed_reader` transports one supplied class-constant bit through the quotient for every claim and pointed history. |
+| Counterexample and excluded inference | The reachable singleton repair identifies a formal position. At a switched tab, both humans can move while a servo supplies the peer’s correction. Both complete grip records and a repaired reading agree with the manual run, while the force source differs. Any deterministic event encoding and subsequent readout of the pooled record inherits this collision. |
+| Lean and receipt | [Program and examples](ContextProgram.lean), [preparation](RosterPreparation.lean), [column installation](ColumnInstallation.lean), [singleton repair](PassageReadings.lean), [context search](ContextReadings.lean), and the [replayable receipt](program_verification.json). |
+
+**Where the two voices enter.** Give each person their own reading and encounter index. Supply a pairing rule and say what each act means. For either person to warrant the whole sentence, the index pair must match uniquely in both directions and both acts must hold at every history that looks the same to **either** speaker. Pooling considers only histories that look the same to **both**. With two closed contacts the pool distinguishes both-closed, while each honest own-contact indication also fits a one-contact history. `reciprocal_from_genesis_iff` states this for the two actual compiled regimes. With three positions, one form distinguishing position 0 and another distinguishing position 2, the pooled readings identify position 1 while neither local reading can. The receipt checks the two distinct rivals.
+
+**Independent review.** Swap the registration order of labels 7 and 11. Each instrument still warrants “this is index 0” on its own roster, while across the two rosters the reading cannot establish “this label is 7.” A separate control makes both acts true and changes the encounter pairing in a history Left cannot distinguish. Right can then warrant the aligned reading and Left cannot. Ten proofs replay from the [Cosmos 1 review](program_review.json).
+
+**Open at this point.** What available observation ties the returned correction to this particular person, responding to this choice on this occasion? The historical simulator takes the roster and relation-building events from its program. Their interpretation as a performed encounter and the origin of the regime remain open. The occurrence-license obligation keeps its original scope. [OWE-05 ledger](../../../dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md)
+
+## Current contact and exchange
 
 **Checked at the two grips.** At one supplied sample, each of us can establish that both contacts are closed if my grip reads my contact accurately and distinguishes “we are both closed” from “only my contact is closed.” One extra bit at each grip can do that. Whether either of us made a fresh movement, and whether it answered the other person, are further questions.
 
@@ -14,19 +32,44 @@ The [fixed-cue choice test](#fixed-cue-choice-test) records the latest result. T
 
 ## Where the five Genesis sources live
 
-The originals are in `19L57G1/lean4/Derivation`. Omega Codex keeps all five under `atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation` with their original filenames. Each of the five Git blobs in that mirror matched its linked original. The maintained modules sit one directory above this queue in `fm/lean`. [Original collection at f7bc4af9](https://github.com/dbccpage/19L57G1/tree/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation) · [Numbered Omega archive](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation)
+The originals are in `19L57G1/lean4/Derivation`. Omega Codex keeps all five under `atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation` with their original filenames. Each of the five Git blobs in that mirror matched its linked original. The maintained `PrimDiff`, `PrimitiveCore`, and `DerivationBasic` modules sit beside this queue, along with `DiffInterface`. The full `Apartness` and `ObsDescent` imports live in the parent `fm/lean` folder. The four declarations U1 uses from the latter live in [UnaryDescent](UnaryDescent.lean). [Original collection at f7bc4af9](https://github.com/dbccpage/19L57G1/tree/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation) · [Numbered Omega archive](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation)
 
 | Historical file | Maintained module | Idea to look for |
 | --- | --- | --- |
 | [Apartness.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/Apartness.lean) | [Apartness.lean](../Apartness.lean) | `indist_equivalence` proves that the negation of apartness is an equivalence under the three apartness laws. |
-| [Basic.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/Basic.lean) | [DerivationBasic.lean](../DerivationBasic.lean) | `separable` asks for a well-formed context in which the two derivability propositions fail to be equivalent. |
-| [PrimDiff.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/PrimDiff.lean) | [PrimDiff.lean](../PrimDiff.lean) | `irrefl_witness_ne` derives unequal endpoints from a witnessed edge and irreflexivity. |
-| [ObsDescent.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean) | [ObsDescent.lean](../ObsDescent.lean) | `descend_exists_iff` tells when a given readout can be recovered from the observable class. |
-| [PrimitiveCore.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/PrimitiveCore.lean) | [PrimitiveCore.lean](../PrimitiveCore.lean) | `Setting` supplies a carrier, relation and endpoints. `W` asserts the edge and `A` couples that edge to irreflexivity. |
+| [Basic.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/Basic.lean) | [DerivationBasic.lean](DerivationBasic.lean) | `separable` asks for a well-formed context in which the two derivability propositions fail to be equivalent. |
+| [PrimDiff.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/PrimDiff.lean) | [PrimDiff.lean](PrimDiff.lean) | `irrefl_witness_ne` derives unequal endpoints from a witnessed edge and irreflexivity. |
+| [ObsDescent.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean) | [UnaryDescent.lean](UnaryDescent.lean) · [full published import](../ObsDescent.lean) | `descend_exists_iff` tells when a given readout can be recovered from the observable class. |
+| [PrimitiveCore.lean](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/PrimitiveCore.lean) | [PrimitiveCore.lean](PrimitiveCore.lean) | `Setting` supplies a carrier, relation and endpoints. `W` asserts the edge and `A` couples that edge to irreflexivity. |
 
-The five filenames also exist in `C:\Users\a343o\source\repos\_genesis_lean\_genesis_lean_files\0_genesis_initial`. That working archive carries retirement notes in place of two `PrimDiff` proofs and one `ObsDescent` proof. The proofs live in the maintained modules linked above. The U1 entry point directly imports `PrimDiff`, `PrimitiveCore` and `DerivationBasic`. [U1 entry point](Eschaton.lean) · [Consumer of the descent proof](../ReaderCorpusReuse.lean)
+The five filenames also exist in `C:\Users\a343o\source\repos\_genesis_lean\_genesis_lean_files\0_genesis_initial`. That working archive carries retirement notes in place of two `PrimDiff` proofs and one `ObsDescent` proof. The proofs live in the maintained modules linked above. The U1 entry point directly imports `PrimDiff`, `PrimitiveCore`, `DerivationBasic` and `DiffInterface`. [U1 entry point](RelationFoundations.lean) · [Consumer of the descent proof](../ReaderCorpusReuse.lean)
 
-The U1 proofs, both checkpoint receipts and this queue live together in `fm/lean/u1`.
+The U1 proofs, verification receipts and this queue live together in `fm/lean/U1`.
+
+## Upstream review register
+
+The [YAML register](source_inventory.yaml) covers every tracked `.lean` file under the pinned [Derivation tree](https://github.com/dbccpage/19L57G1/tree/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation) and [research tree](https://github.com/dbccpage/19L57G1/tree/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/research), including nested inventories and fixtures. The first pass accounts for 75 derivation files and 483 research files. Ten have a dated source-use review, nine have a U1 landing, and 548 are queued. The five U0 Lean files have no verified landing from these trees in this pass.
+
+Each row identifies the upstream path and Git blob. The integer `reviewed` is 1 after a reviewer follows the source into U0/U1 or records why it has no use there. A 0 means this integration review is pending. The reviewer username and ISO date belong to that review. `codex` records the Codex reviewer of this pass. A `definition` landing gives the file that implements the source material. A `consumer` landing gives a U1 file, a proof in it, and a declaration reached through its type or proof. The provider can live elsewhere in the package. A `former_path` names the same consumer before the rename, at the register's `former_paths_at` commit. For a historical-only landing, add `at` with the commit containing that file. Empty landings record the absence of an established destination. From the repository root, `python fm/lean/U1/check_source_inventory.py --github` checks the live metadata and compares all paths and blobs to the upstream pin. The command uses PyYAML and the GitHub CLI.
+
+### Apartness and unary descent
+
+At the review base, a trace from 608 named theorem roots across all 19 U1 modules reached four declarations from the two source files. The trace followed constant and projection references in elaborated types and proof bodies, including private helpers and recursor rules. Starting from all declarations in the same modules produced the same four. This scope excludes a module imported only for its other declarations.
+
+| U1 proof | Historical declaration it uses | Terms and consequence |
+| --- | --- | --- |
+| `GenesisReadings.readout_descends_iff` in [ContextReadings](ContextReadings.lean) | `ObsDescent.descend_exists_iff` uses `ClassConstant` and `descend`. | A readout factors through the observer quotient exactly when it agrees on every pair the observer counts as zero. The supplied regime identifies these pairs with contextual collapse. |
+| `Genesis.compiled_fixed_reader` in [ContextProgram](ContextProgram.lean) | [ReaderCorpusReuse.quotient_reader](../ReaderCorpusReuse.lean) uses `descend_exists_iff` and `descend_unique`. | For a supplied compatible bit, two readers agreeing on all represented inputs agree on every quotient class. |
+| No U1 dependency on [Apartness](../Apartness.lean) | `Apartness.indist_equivalence` and its three-point control stay in the published module. | Irreflexivity, symmetry and cotransitivity of `r` make `¬ r` an equivalence. With just the symmetrized edge 0–1, point 2 is indistinguishable from each endpoint while the endpoints differ. |
+
+[UnaryDescent](UnaryDescent.lean) owns the two definitions and two theorems under their original `ObsDescent.*` names. The four declaration bodies match the pinned upstream text. `Basic` and `DiffInterface` are also exact file matches. The `PrimDiff` and `PrimitiveCore` landings carry local adaptations. The historical `descend_mk`, binary descent and counterexamples remain available through `import ObsDescent`. In the all-zero Boolean observer, the constant-true readout descends and the identity readout fails. The U1 replay checks both verdicts using the published imports. These facts concern what a supplied readout preserves. Binding it to a person's act on this occasion still requires the terms in the joined program.
+
+### Order of work
+
+1. **Start with the next existing caller.** Trace `GenesisReadings.collapsed_iff_zero` back through `Ignition.ctxList` and `Ignition.mem_ctxList` to the regime in `Derivation/Basic.lean`. Check that each returned context is well formed and every well-formed context needed by the theorem is represented. Reuse the unary-instance example, then remove its instance and compare both readings. Record the smallest declaration set required by this use. [ContextReadings](ContextReadings.lean) · [Research enumerator](../Ignition.lean)
+2. **Follow the passage to its recorded trace.** Start at `GenesisPassage.trace_reading` and `repair_identifies`. Compare `PrimitivePassage`, `TransitionAlphabet` and `TraceAlgebra` with those callers. Check an aligned event list and a list whose retained labels agree while the state alignment fails. Carry the hypotheses for alignment, reachability and budget into any extracted proof. [PassageReadings](PassageReadings.lean) · [ColumnInstallation](ColumnInstallation.lean)
+3. **Reopen apartness when a U1 claim needs it.** For a proposed identification of `ZeroRel` with `¬ r`, fix the observer and relation and state the bridge at the selected pair. Compare `ContactBridge.apartObs` and its zero-relation theorem with the three-point example above. Record which direction follows and which terms were supplied. Keep this branch parked until it has a consumer. [ContactBridge](../ContactBridge.lean) · [Apartness](../Apartness.lean)
+4. **Advance one source family per review.** Select the next derivation by a named U1 caller or a specific open question. Look up related research by its full path and run its proposed control on the same terms. A successful extraction must compile with both import paths, preserve the stated theorem type and axiom dependencies, and give the public source a single owner. For a counterexample, record which inference fails and return to the parent question. For missing terms, record the open question. In either case a completed review may have an empty landing list. Consider a U0 landing only when a U0 question calls for it.
 
 ## The extra bit
 
@@ -47,7 +90,7 @@ In the general theorem the additional reading must make the peer claim hold thro
 
 ## Sources and verification
 
-The local PostgreSQL packet for `OWE-05 DER-9143` used 2,810 of 3,000 estimated tokens at `e8330182365631e8a07b30cfba5463dbd46d8bcb`. OWE-05 records the open occurrence licence. DER-9143 starts with a supplied carrier and a covering partner orbit. The frozen Genesis proofs locate the earlier distinction: a relation can hold at the single point of `Unit`; a witnessed edge and refusal at its own starting endpoint suffice for unequal endpoints. The prototype supplies the latter rule. [OWE-05 ledger](../../../dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md) · [Genesis prototype](GenesisPrototype.lean)
+The local PostgreSQL packet for `OWE-05 DER-9143` used 2,810 of 3,000 estimated tokens at `e8330182365631e8a07b30cfba5463dbd46d8bcb`. OWE-05 records the open occurrence licence. DER-9143 starts with a supplied carrier and a covering partner orbit. The frozen Genesis proofs locate the earlier distinction: a relation can hold at the single point of `Unit`; a witnessed edge and refusal at its own starting endpoint suffice for unequal endpoints. The prototype supplies the latter rule. [OWE-05 ledger](../../../dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md) · [Genesis prototype](FourStartingPoints.lean)
 
 `WarrantsAt` gives the party-local same-view criterion. The first module also imports the existing partial-observation decoder theorem. Sources from the frozen archive and their declaration lines are recorded in the receipt. The historical backbone places `B_RECIPROCAL` before F2 on encounter alignment, act binding, each party’s verdict and exchange of voices. Both the occurrence licence and this interpretation remain open. [Warrant criterion](../EncounterPerformance.lean) · [Partial observation](PartialObservation.lean) · [Historical backbone](../../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json)
 
@@ -89,3 +132,23 @@ Two different, labeled returns rule out any single fixed response to this cue. A
 ## What remains open
 
 To credit **this person** with answering **this choice here**, each grip needs an observation that distinguishes the genuine history from the opposite-side servo history, together with terms linking that observation to the person, choice, and occasion. Both contact samples can establish an endpoint change. The tab switch shows how the delivered correction varies under the stated stable rule. The named person’s authorship and intentional answer remain open under these terms. [OWE-05 ledger](../../../dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md)
+
+## Can my grip tell that you answered this choice here?
+
+At my grip I feel the expected opposing correction and check a second contact on the bypass. If it stays slack, the correction had to use the selected strand. To credit you, we need terms for whose hand can load that strand, which selection releases it and when the stroke occurs.
+
+```text
+selected strand ──────────────┐
+                              ├── ordinary return at my grip
+bypass ── local load contact ─┘
+```
+
+| Claim field | Result |
+| --- | --- |
+| Statement | At the genuine switched sample, one extra Boolean reading at either grip suffices for a positive warrant that the named peer contributed the requested correction. The cost is the number of distinct extra values realized among histories sharing that grip’s original record. Two values are necessary and attained. |
+| Holds on | Either person may change tab. Each port has one identified selection in each labeled sample. Every matching correction has a contributing path. Any contribution on the bypass raises the local contact. Only the named peer’s stroke at this sample, released by this port’s selection at this sample, can contribute along the selected strand. |
+| Discharges or extends | Extends the two-sample [fixed-cue result](FixedCueResponse.lean) with one local reading. At any particular history the exact test is whether every allowed history with the same complete local view contains the peer’s answer. A raised contact allows a real contribution alongside a bypass load, as well as a servo acting alone. |
+| Counterexamples and excluded inference | A recording can repeat both the expected pressure and an earlier quiet reading. A motor connected to the selected strand gives the same pressure with a genuinely quiet bypass while both people move. The named person can also stroke now because of a public cue, or answer the previous selection when the same tab was chosen twice. Each history defeats attribution if allowed at the grip. |
+| Lean and receipt | [BypassContact.lean](BypassContact.lean) and the [verification receipt](bypass_contact_verification.json) give the exact claims, proof dependencies and checks. |
+
+The two-valued minimum prices the extra local observation at this successful stroke. How we establish the routing, the name binding and the identity of this selection between us remains open. Each direction concerns the contribution to that receiver’s choice.

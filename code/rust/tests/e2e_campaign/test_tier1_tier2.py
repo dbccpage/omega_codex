@@ -53,7 +53,7 @@ E2E_CAMPAIGN_REL = Path("tests") / "e2e_campaign"
 FOREIGN_WIP_PATHS = (
     "operations/vector_store/vector_store_workflow.py",
     "fugu",
-    "experiments/general_relativity",
+    "atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity",
     "atlas/constraint_closure/code",
 )
 BASELINE_IGNORE_SRC_BUDGET = 79

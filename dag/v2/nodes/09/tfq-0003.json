@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.DualWitness.ZeroGap",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json",

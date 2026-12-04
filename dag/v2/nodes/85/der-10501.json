@@ -39,7 +39,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "There is no Nat-valued budget that drops at every index, and there is no Nat-valued refinement count that drops at every index. The hypothesis of a total descent is contradictory; the checked statement is that negation, not a bound on one recorded execution.",
   "statement_sha256": "39b540b2414a40216ec3ced02abd64ac28b054fe79847bf793c7ed4236ee049c",

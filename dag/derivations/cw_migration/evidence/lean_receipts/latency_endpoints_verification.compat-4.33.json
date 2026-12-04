@@ -1,0 +1,244 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/LatencyEndpoints.lean",
+  "source_sha256": "4f12167c2655790936ad1c9c922b88843d41c673b295946129d36f590c4972c5",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 76,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "ite_eq_left": [],
+    "ite_eq_right": [],
+    "dite_eq_left": [],
+    "mem_split_out": [
+      "propext"
+    ],
+    "nodup_length_le_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "constant_window_agrees": [],
+    "full_windows_iff_periodic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clipped_windows_force_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "alternating_lag_two_agrees": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_probe_defect_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_probe_defect_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "endpoint_defect_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comparison_connectivity_iff": [],
+    "disconnected_ticks_can_differ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forced_agreement_iff_connected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "earlier_comparison_connects_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changing_lags_can_hide_changes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "copies_trace_to_seed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seed_product_bounds_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path_agrees_or_breaks": [],
+    "exists_differs_of_ne": [
+      "Quot.sound"
+    ],
+    "common_source_forces_repeat": [
+      "Quot.sound"
+    ],
+    "lag_three_admits_three_steps": [],
+    "erased_palette_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seed_palette_mem_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seed_palette_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "palette_tuple_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_in_palette_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_stream_seed_product_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_stream_seed_carrier_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_staleness_supplies_seed_copies": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probe_defect_live_partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "live_zero_transfer_iff_declared_covered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "declared_gluing_iff_no_issues": [
+      "propext"
+    ],
+    "declared_gluing_iff_live_and_omitted": [
+      "propext"
+    ],
+    "nonempty_live_can_hide_mismatch": [],
+    "older_view_can_restore_agreement": [],
+    "all_eligible_views_mismatch_iff_no_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_covered_change_detected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_covered_change_is_first_mismatch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_covered_change_blocks_admission": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_return_can_pass_joint_comparison": [],
+    "finite_stream_joint_collision": [
+      "propext",
+      "Quot.sound"
+    ],
+    "declared_comparisons_forced_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comparison_component_labels_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "redundant_comparisons_preserve_components": [],
+    "entailed_gluing_iff_delivered": [
+      "propext"
+    ],
+    "joint_endpoint_entailment_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comparison_evidence_satisfiable_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "covered_mismatch_sound": [],
+    "forced_agreement_with_mismatches_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "merged_path_cases": [],
+    "no_mismatch_witness_has_agreeing_model": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forced_mismatch_iff_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inferred_mismatch_makes_defect_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_model_iff_comparison_evidence": [],
+    "binary_walk_sound": [],
+    "binary_walk_exists": [],
+    "binary_walk_parity_unique": [],
+    "binary_walk_connected": [],
+    "leastUpTo_spec": [
+      "Quot.sound"
+    ],
+    "least_unique": [],
+    "binary_comparisons_consistent_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "disconnected_binary_pair_can_flip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_comparison_forced_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_binary_mismatches_force_agreement": [
+      "propext"
+    ],
+    "finite_comparison_model_iff_coloring": [
+      "Quot.sound"
+    ],
+    "finite_agreement_forcing_iff": [],
+    "finite_mismatch_forcing_iff": [],
+    "three_colors_force_diamond_agreement": [],
+    "four_colors_allow_diamond_mismatch": [
+      "propext"
+    ],
+    "retained_agreement_bounds_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "waive_exactly_mismatching_probes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_joint_defect_budget_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_joint_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairwise_zero_can_force_joint_defect": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

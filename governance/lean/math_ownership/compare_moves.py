@@ -96,5 +96,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoint", type=Path, required=True, help="Directory containing the saved audit")
     parser.add_argument("--target", required=True, help="Git commit or ref to compare against the checkpoint")
+    parser.add_argument("--summary", action="store_true", help="Omit individual path changes from the verified comparison")
     args = parser.parse_args()
-    print(json.dumps(compare(args.checkpoint, args.target), indent=2, sort_keys=True))
+    comparison = compare(args.checkpoint, args.target)
+    if args.summary:
+        del comparison["changes"]
+    print(json.dumps(comparison, indent=2, sort_keys=True))

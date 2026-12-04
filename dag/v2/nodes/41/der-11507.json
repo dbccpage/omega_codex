@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/CayleyStep.lean",
+      "file": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.CayleyStep",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/cayley_step/evidence/lean.json",
@@ -120,7 +120,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/CayleyStep.lean (new, milestone 5.6; standalone, core only, axioms within propext and Quot.sound). The coefficient host is a StarAlg: a ring with one, not assumed commutative, with an involution star that adds, reverses products and fixes one, and an element i that commutes with everything, with i i = -1 and star i = -i (all twenty-two laws are stated as terms). For self-adjoint h (star h = h): the Euler step U = 1 - i h has U* U = 1 + h h (euler_defect), so with h = tau H for a self-adjoint scalar tau commuting with H, U* U - 1 = tau^2 H^2, and U* U = 1 forces h h = 0 (euler_not_unitary). Given a stated two-sided inverse b^-1 of b = 1 + i h (a further term), the Cayley (implicit midpoint) step U = b^-1 (1 - i h) is unitary on both sides (cayley_unitary, from pair_unitary: star a = b, a b = b a and a two-sided inverse of b) and keeps h, U* h U = h (cayley_conserves), so with h = (tau/2) H every expectation of H is kept exactly. Given a stated inverse of 1 - i K for self-adjoint K, S = (1 + i K)(1 - i K)^-1 is unitary (smatrix_unitary); with S = 1 + D, D* D + D + D* = 0 (smatrix_defect); with S = 1 + 2i T and two cancelling (u + u = v + v gives u = v), T - T* = 2i T* T (smatrix_identity, smatrix_from_K). The terms can be met: every StarAlg law holds in F9 = (Z/3)[i] by decide (F9Model), where the Euler step at h = 1 has U* U = 2 and the Cayley step with (1 + i)^-1 = 2 + i keeps mass. Fixture GI2 (2 x 2 matrices over the Gaussian integers, by decide): for H = (3/2) Z + 2 X (H2 = 2H, H2 H2 = 25 I), the Cayley step at tau = 4/5 solves (5 I + i H2) V = 5 (5 I - i H2) with V = 5 U = -i H2, so U = -i(3Z + 4X)/5; V* V = V V* = 25 I, the flip weight is |V10|^2/25 = 16/25, V* H2 V = 25 H2; the spectral form sum_l (-i)^(2 l s) P_l at s = 1/5 (eigenvalues l = +-5/2, 2 l s = +-1) is the same U; the Euler step at the same tau has U* U = 5 I. The existence of the inverse for self-adjoint matrices over Q(i), and the matrix model itself in Lean, are owed (OWE-9504). Rust: on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 (625 matrices) and d = 1..4, exactly: W* W = d^2 I + H^2 for W = d I - i H; the Cayley numerator adj(b) a is unitary up to |det b|^2, keeps H and is undone by the step at -tau; the S-matrix is unitary and satisfies the identity; det(d I + i H) is never zero there; the fixture, the projectors and the refusal of s = 1/3. Seven statement mutations fail to compile.",
   "statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957",

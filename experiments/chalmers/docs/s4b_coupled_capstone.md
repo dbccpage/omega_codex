@@ -4,7 +4,7 @@ This slice follows the S4b question in the merged capstone contract and uses the
 
 ## Geometry, action and detector
 
-The oriented cyclic link of the timelike hinge `(lo a, lo b, hi b)` meets six cells. In the doubled Gram convention, the hinge determinant is `−16 − offset²`. Projecting the rim rays orthogonally onto the normal plane adds `2 offset² / (16 + offset²)` to each rim Gram entry. The executable derives the invariant from each cell's edge table and checks this formula. For an acute sector with cosine `c`, take the Weierstrass slope `sin θ / (1 + c)` when rational. The two fixtures require algebraic factors. The chosen short-arc lift has positive real part and negative imaginary part, with squared components `(1 + c)/2` and `(1 − c)/2`. Its square is the oriented vector rotation. The ordered product of the six lifts is `z`. [Intrinsic Lorentzian dihedral implementation](../../general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py) · [Prototype](../code/python/s4b_coupled_capstone.py)
+The oriented cyclic link of the timelike hinge `(lo a, lo b, hi b)` meets six cells. In the doubled Gram convention, the hinge determinant is `−16 − offset²`. Projecting the rim rays orthogonally onto the normal plane adds `2 offset² / (16 + offset²)` to each rim Gram entry. The executable derives the invariant from each cell's edge table and checks this formula. For an acute sector with cosine `c`, take the Weierstrass slope `sin θ / (1 + c)` when rational. The two fixtures require algebraic factors. The chosen short-arc lift has positive real part and negative imaginary part, with squared components `(1 + c)/2` and `(1 − c)/2`. Its square is the oriented vector rotation. The ordered product of the six lifts is `z`. [Intrinsic Lorentzian dihedral implementation](../../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py) · [Prototype](../code/python/s4b_coupled_capstone.py)
 
 Use the real signed Regge action on the regular branch, summing `A ε` over interior hinges and `A ψ` over exterior angles on the boundary. Timelike interior terms use `2π − ∑ θ`, with `π − ∑ θ` for the corresponding exterior angle. The spacelike terms use the negative of the signed rapidity sum, with zero real reference rapidity for the boundary term. The replay checks nonzero Gram determinants for triangles, tetrahedra, and cells in neighbourhoods of the fixtures. It checks the exact Schläfli angle-derivative cancellation over all ten hinges of every cell, including boundary contributions. With boundary areas fixed, the variation reduces to the eight interior areas touching the varied edge. The active spacelike stars have four light-cone crossings.
 
@@ -34,13 +34,13 @@ The review receipt binds the executed Python controls, Rust test, and Lean axiom
 From the repository root, use Lean 4.33.0 and the Python GR package dependencies. The source dependencies for the Lean audit can be built in scoped targets.
 
 ```sh
-(cd experiments/general_relativity/lean4 && lake build GR002.ConformalScaleDescent)
+(cd atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4 && lake build GR002.ConformalScaleDescent)
 lake build WitnessedDifference.JointLorentzianCausalSpinor
-LEAN_PATH=experiments/general_relativity/lean4/.lake/build/lib/lean:.lake/build/lib/lean \
+LEAN_PATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4/.lake/build/lib/lean:.lake/build/lib/lean \
   lean experiments/chalmers/lean4/review/S4bCoupledCapstone.lean
-PYTHONPATH=experiments/general_relativity/src python \
+PYTHONPATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src python \
   experiments/chalmers/code/python/s4b_coupled_capstone.py
-PYTHONPATH=experiments/general_relativity/src python -m unittest discover \
+PYTHONPATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src python -m unittest discover \
   -s experiments/chalmers/code/python -p 'test_s4b_coupled_capstone.py'
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml \
   -p checks_g07 --no-default-features --test test_chalmers_s4b_coupled_capstone

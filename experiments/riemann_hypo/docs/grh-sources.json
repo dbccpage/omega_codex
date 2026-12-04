@@ -1,0 +1,187 @@
+{
+  "community_snapshot": {
+    "manifest": "lean4/riemann-hypothesis/genesis-import.json",
+    "commit": "911eecbf3d94d59345d2fbe809df5cd652c37239",
+    "original_tree": "lean4/riemann-hypothesis",
+    "python_tree": "code/python/community",
+    "count": 856,
+    "manifest_sha256": "6270743c9a0e168090f4f686442538f72aa0f2361be91b13c45535a48ea5cf15"
+  },
+  "imports": [
+    {
+      "repository": "https://github.com/leanprover-community/riemann-hypothesis",
+      "commit": "53c45ffb80b566e9fa21e585ffb685ee893d0d82",
+      "files": [
+        {
+          "source": "scripts/CompareDecls.lean",
+          "local": "lean4/community-tools/CompareDecls.lean",
+          "bytes": 3315,
+          "git_blob": "81bfd46b55668e1bcdf0cd13cc21d9e44292de5e",
+          "sha256": "0885dadb38ecfb06263740eedbcfd92002cc8b3ad60e009a9ff8a07578d289e8",
+          "git_mode": "100644"
+        },
+        {
+          "source": "LICENSE",
+          "local": "lean4/riemann-hypothesis/LICENSE",
+          "bytes": 11357,
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "git_mode": "100644"
+        },
+        {
+          "source": "NOTICE",
+          "local": "lean4/riemann-hypothesis/NOTICE",
+          "bytes": 1200,
+          "git_blob": "cb3b006e6e0ffa63a987479f7fdd0ce5863608cb",
+          "sha256": "addbc1704aa68328c99cae493118f6f18d8f3b83af8facdb9f150dce81e1a65c",
+          "git_mode": "100644"
+        },
+        {
+          "source": "lean-toolchain",
+          "local": "lean4/community-tools/lean-toolchain",
+          "bytes": 29,
+          "git_blob": "0e037f58f9a1aa2d5139277bcc4be0061ebeeb05",
+          "sha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+          "git_mode": "100644"
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/AndrewVSutherland/schoenfeld-rh-lean",
+      "commit": "0e52d7b1a83fb548f6395546828a923a2e3d9627",
+      "files": [
+        {
+          "source": "SchoenfeldRH/Small.lean",
+          "local": "lean4/schoenfeld-finite/SchoenfeldRH/Small.lean",
+          "bytes": 1670,
+          "git_blob": "0224a776c06c1ff3e111bed42682e3791d3765af",
+          "sha256": "5b95db3a9d4eca677548fd3ef1a92dc71a2f2ab83ba71eba66685fcbaf6db054",
+          "git_mode": "100644"
+        },
+        {
+          "source": "SchoenfeldRH/Small/Check.lean",
+          "local": "lean4/schoenfeld-finite/SchoenfeldRH/Small/Check.lean",
+          "bytes": 15587,
+          "git_blob": "159527ece58b89f5e3fed98a010621f6b7da6d9e",
+          "sha256": "7650d5f3ca13bdeaab46faab775600c62f5c2cf91018d543390d4c0486d721c7",
+          "git_mode": "100644"
+        },
+        {
+          "source": "SchoenfeldRH/Small/Data.lean",
+          "local": "lean4/schoenfeld-finite/SchoenfeldRH/Small/Data.lean",
+          "bytes": 5319,
+          "git_blob": "245b0988e1ad76e8e670b08334b5679814486026",
+          "sha256": "7ff44b2333801f56eaa99c77a748e9a17d7996b79e51314ab8c4fc3b9c1b2ebe",
+          "git_mode": "100644"
+        },
+        {
+          "source": "scripts/small/gen.py",
+          "local": "code/python/schoenfeld/gen.py",
+          "bytes": 3070,
+          "git_blob": "5857b0a9001b4497685fbae6a80c10ff6b1637ef",
+          "sha256": "836149fc4023b0e8dfce46c2ca9b5452c18d5232c5fb60a1aa6eead6631285a2",
+          "git_mode": "100644"
+        },
+        {
+          "source": "LICENSE",
+          "local": "lean4/schoenfeld-finite/LICENSE",
+          "bytes": 11357,
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "git_mode": "100644"
+        },
+        {
+          "source": "NOTICE",
+          "local": "lean4/schoenfeld-finite/NOTICE",
+          "bytes": 812,
+          "git_blob": "f5f4fa4013028efdd80dd8656a0d5bfec379df75",
+          "sha256": "3973b1320cca5b23f304f16e0b53b34d53d183409194ce5ad76c5af352cba23d",
+          "git_mode": "100644"
+        },
+        {
+          "source": "THIRD_PARTY.md",
+          "local": "lean4/schoenfeld-finite/THIRD_PARTY.md",
+          "bytes": 1605,
+          "git_blob": "cd25b27d1c2bea0937012f6869b69f97e8e309ed",
+          "sha256": "5a40b9608864eb5a8e3b733a0e99a7230e53aaade2f82ed0e2a5e71a1680404d",
+          "git_mode": "100644"
+        },
+        {
+          "source": "lean-toolchain",
+          "local": "lean4/schoenfeld-finite/lean-toolchain",
+          "bytes": 25,
+          "git_blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
+          "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+          "git_mode": "100644"
+        },
+        {
+          "source": "lake-manifest.json",
+          "local": "lean4/schoenfeld-finite/lake-manifest.json",
+          "bytes": 3229,
+          "git_blob": "27c0b8d4d9aa9ceef48e32f065a2849267b53678",
+          "sha256": "1a43a3f9f1d3ff06103ed5868bd7c61280e0ae87ec4f44a7aeb0af6d954602f1",
+          "git_mode": "100644"
+        }
+      ]
+    }
+  ],
+  "published_checks": [
+    {
+      "page": "https://math.mit.edu/~drew/grh/",
+      "checksums_sha256": "af523dac0400b6fbb920d376b65d5959fba46c5949fd114bd9d16395bf476be6",
+      "artifacts": [
+        {
+          "file": "audit.log",
+          "bytes": 2062,
+          "sha256": "0a1473fce6eed840011f4a76b1c51558fc6f03edd1e6bd1ee542e6c738d87a62"
+        }
+      ]
+    },
+    {
+      "page": "https://math.mit.edu/~drew/shortgrh/",
+      "checksums_sha256": "245c3d994f61845f4d8e5f6d63ebf40158802018e5f16d6e161e6ff1eff06917",
+      "artifacts": [
+        {
+          "file": "compact-axioms.log",
+          "bytes": 1252,
+          "sha256": "b60d35c22c66934c0ad0b96ac7f33b08b06cd4012e119da75563c6c8d6bd1769"
+        },
+        {
+          "file": "readable-axioms.log",
+          "bytes": 1254,
+          "sha256": "78c2329a9d68ab0aa16fa381690525c18413a1c818536f54acbe7750bfa00d63"
+        },
+        {
+          "file": "schoenfeld-bound.tar.gz",
+          "bytes": 2727,
+          "sha256": "0c1fcdea71d15fa40abfadda964e654eddb1961596f095335314a14cb1d62ee6"
+        },
+        {
+          "file": "schoenfeld-source-files.sha256",
+          "bytes": 14120,
+          "sha256": "c3e3365330a420369b01417f37ec4bf32662b8a575e9b6ed9ef0e6efcbd363b1"
+        },
+        {
+          "file": "schoenfeld-lake-comparator-paranoid.log",
+          "bytes": 14874,
+          "sha256": "58b4891735ea2c9f8f006d27ddeb3d3d21e938ab5542bae7a34d309ddb6321c2"
+        },
+        {
+          "file": "schoenfeld-bound-lake-comparator-paranoid.log",
+          "bytes": 211094,
+          "sha256": "f8573d7941c454ce38bb57ad02dacd90a2f0e31c9136f556ece07c51fafb4378"
+        }
+      ]
+    }
+  ],
+  "short_proofs": {
+    "repository": "https://github.com/lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "editions": [
+      "grh",
+      "grh-compact"
+    ],
+    "lean": "v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  }
+}

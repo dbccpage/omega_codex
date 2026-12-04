@@ -3,7 +3,7 @@
     {
       "content_sha256": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/RuntimeLimits.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/RuntimeLimits.lean",
       "role": "document_reference"
     },
     {

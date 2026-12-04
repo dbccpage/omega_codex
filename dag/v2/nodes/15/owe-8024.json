@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "Seat names, transcript prose, rumor text, and the council JSON schema stories in the code arena are not finite Bool or Int identities in CognitiveWarfare.CodeArena. They stay owed. The routing numerals are DER-10541. The fixed-bit side bound stays at DER-209.",
   "statement_sha256": "edfad7fa9582b2fac5efbcbc4b89f8d04da4cc8969b8379722d547c3c07c2264",

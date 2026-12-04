@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "For all integers a, b, and c, (c - b) - (c - a) + (b - a) equals 0, and every integer x satisfies x - x = 0. On potentials 1, -7, 8, and 2, the oriented triples (3, 2, 1) and (0, 3, 1) have alternating face sum 0. The three rewired cells have face sums 0, 0, and 1. The retained cell changes by numerator -1 when face (0, 2) has weight 1 and the denominator 3 is nonzero. Live delivery on the triangle has numerator 0 and the one-held delivery has numerator -1, while the timestamps 0 and 1 on face (0, 1) differ and the denominator 5 is nonzero. The filled triangle of zero edges sums to 0 and the unfilled walk sums to 1. In sixths, the potential 0, 2, 11, 0 has differences -9, -2, 11, and 0, while 7 differs from 11 and 3 differs from 0. The empty carrier has length 0. These are finite identities in CognitiveWarfare.CochainBoundary. The three-window obstruction stays at DER-52.",
   "statement_sha256": "e8f3f734679daeea99e112518b9da76fbb5026f943c3f8cf9366c28ca6b5cfd0",

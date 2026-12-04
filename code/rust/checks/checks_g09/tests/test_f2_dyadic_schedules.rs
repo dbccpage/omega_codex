@@ -103,7 +103,7 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
-const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v5/f2_dyadic_schedules.json";
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v18/f2_dyadic_schedules.json";
 const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
@@ -194,7 +194,7 @@ fn source_custody_and_anchors() {
     }
     assert_eq!(m["cofinal_rat_schedule_constructed"], true);
     let mut expected: std::collections::BTreeSet<String> = [
-        "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "code/rust/checks/checks_g09/lean_mutation.rs",
         "code/rust/checks/checks_g09/textscan.rs",
         "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",

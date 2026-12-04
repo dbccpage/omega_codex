@@ -12,8 +12,8 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[3]
-PAPER = "experiments/computation/paper.md"
-LEDGER = "experiments/computation/paper_claim_ledger.md"
+PAPER = "experiments/computation/papers/paper.md"
+LEDGER = "experiments/computation/papers/paper_claim_ledger.md"
 ID_RE = re.compile(r"CMP-G\d+|CMP-\d+")
 LINK_RE = re.compile(r"\[[^]]*\]\(([^)]+)\)")
 OPEN_NODES = tuple(f"CMP-{index:03d}" for index in range(32))

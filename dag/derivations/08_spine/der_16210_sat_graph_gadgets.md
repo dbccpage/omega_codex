@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-53 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `output_size`, `block_cut`, `nae_to_colour`, `sat_to_three_colour`, `sat_to_maxcut`, or `machine_to_graphs`. It does not claim every CNF.
 - **Counterexamples / Excluded Scope** countermodel: a formula of three clauses. obstructs: reading the census as every CNF. countermodel: a clause of three literals. obstructs: reading every clause length as a row. countermodel: atom 2. obstructs: reading the carrier as every set of atoms. countermodel: a literal function that identifies a literal with its opposite. obstructs: reading the cut rows as every literal function in `block_cut`. countermodel: a proper 3-colouring that is not an edge count. obstructs: reading the edge count as the colouring bijection. countermodel: an arbitrary machine and clock in `machine_to_graphs`. obstructs: reading the census as the DER-16200 composition for every machine.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/math/Computation/SATGraphGadgets.lean) · [Rust census](../../../code/rust/src/spine/succession/sat_graph_gadgets.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/SATGraphGadgets.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/SATGraphGadgets.lean) · [Rust census](../../../code/rust/src/spine/succession/sat_graph_gadgets.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/SATGraphGadgets.json)
 
 ## Census
 

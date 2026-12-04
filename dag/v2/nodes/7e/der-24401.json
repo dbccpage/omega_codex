@@ -24,7 +24,7 @@
     {
       "content_sha256": "214e39ea3b9dfc3c7523ba40043e1f4dffd55d798ff493ff065dd9f8d2c2b1d2",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TriggerNotLicense.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TriggerNotLicense.lean",
       "role": "document_reference"
     }
   ],

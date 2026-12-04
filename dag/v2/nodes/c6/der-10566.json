@@ -35,7 +35,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "Over the 121 splits a + b = 100 with a from 0 through 120, the reserve b is nonnegative in 101 splits and negative in 20. Exactly one split has b = 20, at a = 80, and exactly one has b = -20, at a = 120. No split has both. The scan opens at a limit of 121 and not at 120. In each of the blocks 0 through 7, the methods at offsets 0, 1, and 2 are distinct, and blocks 0 and 1 start with methods 0 and 1. Over the six orders of three methods, each method stands at each position twice. The numerals 4 * 6 * 3 = 72, b = 100 at a = 0, b = 0 at a = 100, and b = -1 at a = 101 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Institutional reading stays at DER-209.",
   "statement_sha256": "1ef0d00906ec7cda76d9fcb5e70edb88c2c03b1cff5f59e5d70d6be9134627cf",

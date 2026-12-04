@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "CognitiveWarfare.Source.Institution builds in the CognitiveWarfareSource library, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by code/rust/src/cognitive_warfare/src/proof_obligations.rs, so the import is not dropped here. It has no receipt, and its 8 theorems are not in the Lean inventory. They stay owed. The proof-knowledge theorems are DER-10602.",
   "statement_sha256": "a84b35b258cb847e2b58a179ee578adf8c8a5f46993a9909c057a60e61a60dac",

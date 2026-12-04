@@ -3,7 +3,7 @@
     {
       "content_sha256": "e5c9cc2dddfe68f6eb51b1dab4c2bca52f74e3a135eff0d7bb690c26671f6f00",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/StepWeights.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/StepWeights.lean",
       "role": "document_reference"
     },
     {

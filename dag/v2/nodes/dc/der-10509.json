@@ -41,7 +41,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -68,7 +68,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "For a supplied digest, every prefix of a verified Nat ledger verifies, so an internal check accepts a truncation. Completeness against pin 20 accepts the ledger [(5, 6), (7, 20)] and refuses its first entry. Payload (8, 20) fails the internal check. A verdict fixed by a relabeling agrees on a carrier and its image; the first-token test on [0] disagrees with the swap of tokens 0 and 1. A constant digest 0 accepts both the empty ledger and [(7, 0)]. The statement is about supplied Nat lists in CognitiveWarfare.Paper001Contextual.",
   "statement_sha256": "e954b073d24b9b48bfb7a56fe1da87fd0db0647e58e6ebb51379aed745ea21f9",

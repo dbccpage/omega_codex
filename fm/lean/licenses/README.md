@@ -7,6 +7,7 @@ Use this directory to find the terms and credits for a particular Lean file or d
 | [OpenAI](oai/README.md) | The pinned OpenAI math package, its Apache license, and the provenance map for the flat checkpoint. |
 | [Google DeepMind](google/README.md) | The Formal Conjectures authors, their license and contributor list, and the separate AlphaProof collaboration credit. |
 | [Anthropic](anthropic/README.md) | The ThreeSumApsp notice and the pinned complexitylib dependency that names the adapted modules. |
+| [Invariant Systems](invariant-systems/README.md) | Noah Erlwein’s dimension-six rook and cyclic-line proofs adapted in the Weyl–Heisenberg module. |
 | [Local source notices](source_notices.tsv) | Provider folder, path relative to `fm/lean`, source line numbers, exact excerpts and recorded credits. Look up a file, person or project here. |
 | [Upstream license and notice texts](upstream_notices.tsv) | The upstream source, Git blob ID and local copy of each retained license, author list or notice. Identical texts share one file. |
 | [Upstream patch headers](patch_headers.tsv) | Pinned upstream files, line links, Git blob IDs and the scope of each recorded credit. |
@@ -26,7 +27,7 @@ For the register introduced at `dd26a6ffd783d9a2edf093575314c440c8d3ef66`, the 3
 
 The audit pins the three TSV files to preserve the reviewed associations among providers, paths, passages, credits and scope. Registers use SHA-256 with LF line endings. To revise a row, compare the affected passage or notice with its source, inspect the register diff and update its fingerprint in [the checker](../../audit_lean_licenses.py) in the same change.
 
-The first review searched the tracked Lean sources and patches under `fm/lean` for copyright, author, license, adaptation and proof-assistance notices. It also followed the [27 dependency patches](../math/patches/) to the revisions in the [Lake manifest](../math/lake-manifest.json). Files with no identifying notice can still have a third-party origin. The [Genesis intake record](../math/README.md) explains which revisions were missing when the sources arrived.
+The first review searched the tracked Lean sources and patches under `fm/lean` for copyright, author, license, adaptation and proof-assistance notices. It also followed the [27 dependency patches](../Math/Patches/) to the revisions in the [Lake manifest](../Math/lake-manifest.json). Files with no identifying notice can still have a third-party origin. The [Genesis intake record](../Math/README.md) explains which revisions were missing when the sources arrived.
 
 ## Adding a discovery
 

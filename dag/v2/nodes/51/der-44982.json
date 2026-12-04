@@ -58,15 +58,15 @@
       ]
     },
     {
-      "content_sha256": "86f509db0b24ebba91b490c50a4837d3206ce1d020606f673edd80228d810ffe",
+      "content_sha256": "7dae62ed89e0e8d09327a69135bc1374f22aea2969cd053b2adc04a2a363cc82",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
+      "content_sha256": "58efd6caa5d89c993dec9ae44bf9c83e0272e3d4046a15594df7aad6cbc25604",
       "kind": "local_disk",
-      "path": "experiments/computation/witnessed_difference_erasure/paper.md",
+      "path": "experiments/computation/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     }
   ],
@@ -96,7 +96,7 @@
     "N01",
     "N21"
   ],
-  "revision": 4,
+  "revision": 7,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ParsimoniousPatchAlgebra.lean (core-only Lean 4.33.0, 27 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): every decidable k-ary Boolean relation R is realized by an explicitly finite (allPorts Nodup and exhaustive, equivalently indexed over Fin (k + m) via LinearParsimoniousRealizedFin) strictly 3-uniform, strictly linear monotone witnessed-difference patch with exact x1 parsimonious interior extension iff R is invariant under global pole flip (arbitrary_arity_linear_parsimonious, linearParsimoniousRealized_iff_fin, arbitrary_arity_linear_parsimonious_fin), including the 27-vertex 16-mask ternary census and deterministic self-dual gate relOr3. Scope: characterizes expressible boundary signatures without claiming minimum patch size or settling OWE-51.",
   "statement_sha256": "6a08bc8e02b352bbfa1b246b6bf32855c4527e4b69bc085da37b93354bba041f",

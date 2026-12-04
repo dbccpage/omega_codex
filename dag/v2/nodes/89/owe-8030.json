@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "Archive lengths 3 through 5, the five-tick scan of size 32768, the three-state word search of size 5832, the 512-mask shared graph, rank traces beyond the six-state fixture, overflow at the largest machine word, fibres other than the one shifted fixture, and named error enumerations are not finite Bool or Int identities in CognitiveWarfare.ReportFibers. They stay owed. Archive numerals are DER-10559. Fibre numerals are DER-10560. Stop, memory, and word numerals are DER-10561. Ranking numerals are DER-10562. The unshifted width-31 midpoint stays at DER-219. Report-only acceptance stays at DER-153.",
   "statement_sha256": "6095aad8e7bba87b1b952b5f6d9cf820273bbc4d7da0d086a6b70f25b9725d94",

@@ -1,0 +1,24 @@
+import Mathlib
+import Combinatorics.KMedianRecovery.Recovery.EllipsoidForms
+import Combinatorics.KMedianRecovery.Recovery.Stack2
+import Combinatorics.KMedianRecovery.Recovery.Cf
+import Combinatorics.KMedianRecovery.Geometry.ExecutionClusterCostOne
+import Combinatorics.KMedianRecovery.Recovery.ToleranceReciprocalBound
+import Combinatorics.KMedianRecovery.Recovery.SingleRadiusRatio
+import Combinatorics.KMedianRecovery.Branching.SuccessfulCompletionCharge
+import Combinatorics.KMedianRecovery.Branching.ObservableSuccessfulCompletion
+import Combinatorics.KMedianRecovery.Branching.ObservableSuccessfulProbability
+import Combinatorics.KMedianRecovery.Branching.ZeroSuccessfulCompletion
+import Combinatorics.KMedianRecovery.Branching.FairZeroCompletion
+import Combinatorics.KMedianRecovery.Branching.BranchTapeSuccess
+import Combinatorics.KMedianRecovery.Algorithms.GlobalRawFairExperiment
+import Combinatorics.KMedianRecovery.Strictness.DualReindex
+import Combinatorics.KMedianRecovery.Algorithms.GlobalOuterProbability
+
+namespace OAI
+
+namespace MetricKMedianRecovery
+theorem global_application : globalApplicationClaim := BitMachine.BinaryGlobalOuter.algorithm_guarantee
+end MetricKMedianRecovery
+
+end OAI

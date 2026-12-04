@@ -1,5 +1,7 @@
 # Omega Codex Atlas
 
+The [Lean source ownership register](../fm/lean/SourceTaxonomy.md) links the Lean source editions to this Atlas, the native DAG and the imported TFQM stages.
+
 Open the [wall overview](reconstruction_wall.svg), the [interactive reconstruction](reconstruction_map.html), or the [searchable DAG files](derivation_files.html). The [file table](derivation_files.tsv) includes earlier paths and byte-identical copies.
 
 On the Floor, [DER-9167 · An edge without nodes](reconstruction_map.html#DER-9167) compares two disjoint strokes with two that share one end. The [derivation and Lean receipt](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) give the terms for each comparison.
@@ -10,7 +12,11 @@ Use `--revision COMMIT` to select another committed DAG edition. The build uses 
 
 The [Genesis archive](archive/000_genesis/README.md) holds the Genesis monograph with its Pre-Genesis and S(n) sources. The education strands are [Pre-Genesis](../education/001_pregenesis/README.md), [S(n)](../education/002_sn/README.md), and [MSS-N](../education/003_mssn/README.md).
 
-The [cognitive-warfare archive](archive/100_cognitive_warfare/README.md) holds the paper library and its source editions. The integrated [TFQM book](atlas.md#tfqm-edition), [ledger](atlas_claim_ledger.md#tfqm-edition), and [change log](atlas_change_log.md#tfqm-edition) keep the landed text. The archive copies under `archive/tfqm/` are removed.
+The [cognitive warfare and limits of knowing archive](archive/004_cognitive_warfare_and_limits_of_knowing/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](archive/005_local_green_global_red_lggr/) contains volumes I through VIII.
+
+The [quantum mechanics and gravity archive](archive/006_quantum_mechanics_and_gravity/README.md) holds general relativity, the records on quantum waves computed exactly from classical action, the Majorana problem, and the meron, Hubbard and fermion sign-problem records. The [computation and information archive](archive/007_computation_and_information/README.md) names the computation records that remain in their current folders.
+
+The integrated [TFQM book](atlas.md#tfqm-edition), [ledger](atlas_claim_ledger.md#tfqm-edition), and [change log](atlas_change_log.md#tfqm-edition) keep the landed text. The archive copies under `archive/tfqm/` are removed.
 
 Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.
 
@@ -56,7 +62,7 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## Classical action and quantum waves, 2026-11-12
 
-[`classical_action_waves`](archive/classical_action_waves) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](archive/classical_action_waves/classical_action_waves.md), a draft [note to the authors](archive/classical_action_waves/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](archive/classical_action_waves/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](archive/classical_action_waves/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
+[`classical_action_waves`](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/classical_action_waves.md), a draft [note to the authors](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
 
 ## Finite dynamics and action, 2026-11-16
 
@@ -68,7 +74,7 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## The fermion sign on finite graphs, 2026-11-17
 
-[`fermion_sign_on_finite_graphs`](archive/fermion_sign_on_finite_graphs) is not a copied source. It holds a draft paper written here, [the fermion sign on finite graphs](archive/fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs.md), covering the 41 records of the `FERMION_SIGN` stage: where the sign comes from, diagonal sign gauges, cancellation by pairing and meron clusters, protected Hubbard determinant sectors with negative witnesses outside them, and what does not follow. It draws on the archived `papers/core/000_meron_sign_problem`, `001_hubbard_sign_problem` and `fsp` folders. A [claim ledger](archive/fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs_claim_ledger.md), a [change log](archive/fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs_change_log.md) and a [companion page](archive/fermion_sign_on_finite_graphs/references.md) link every claim to its record, its Lean statement and its code, with an exact Rust replay and a core-Lean file of its own. The paper names no file. These pages are outside the import manifest and change no status.
+The [fermion sign on finite graphs](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md) covers the 41 records of the `FERMION_SIGN` stage, including diagonal sign gauges, cancellation by pairing, and Hubbard determinant sectors. The [meron benchmark](archive/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md), [Hubbard controls](archive/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md), and [fermion-sign claim ledger](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign_claim_ledger.md) are collected in archive band 006. The [companion references](archive/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/references.md) identify the Lean statements and Rust controls.
 
 ## QM and computation consolidation, 2026-11-05
 

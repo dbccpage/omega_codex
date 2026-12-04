@@ -3,7 +3,7 @@
     {
       "content_sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+      "path": "fm/lean/Archive/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
       "role": "document_reference"
     },
     {

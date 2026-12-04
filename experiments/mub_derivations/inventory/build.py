@@ -52,7 +52,10 @@ def save(directory, name, contents):
 def relocate_project_path(path):
     legacy_prefix = LEGACY_PROJECT.as_posix() + "/"
     if path.startswith(legacy_prefix):
-        return PROJECT.as_posix() + "/" + path[len(legacy_prefix):]
+        path = PROJECT.as_posix() + "/" + path[len(legacy_prefix):]
+    original = (PROJECT / PROGRAMS[0]).as_posix() + "/"
+    if path.startswith(original):
+        return (PROJECT / PROGRAMS[1]).as_posix() + "/" + path[len(original):]
     return path
 
 
@@ -95,8 +98,12 @@ def source_register(revision, archive_zip, lfs_objects):
     if not paths:
         project_in_rev = LEGACY_PROJECT
         paths = git_tree(revision, *((project_in_rev / p).as_posix() for p in PROGRAMS))
-    project_prefix = PROJECT.as_posix() + "/"
-    rev_prefix = project_in_rev.as_posix() + "/"
+    prefixes = (PROJECT.as_posix() + "/", LEGACY_PROJECT.as_posix() + "/")
+    def revision_path(path):
+        for prefix in prefixes:
+            if path.startswith(prefix):
+                return (project_in_rev / path[len(prefix):]).as_posix()
+        return path
     refs = collections.defaultdict(set)
     for doc in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md", "system_inventory.md"):
         source = ROOT / PROJECT / doc
@@ -111,8 +118,7 @@ def source_register(revision, archive_zip, lfs_objects):
                 path = (source.parent / link).resolve().relative_to(ROOT).as_posix()
             else:
                 continue
-            if path not in paths and path.startswith(project_prefix) and project_in_rev != PROJECT:
-                path = rev_prefix + path[len(project_prefix):]
+            path = revision_path(path)
             if path in paths:
                 refs[path].add(doc)
     kit = project_in_rev / PROGRAMS[2] / "One_equator_three_axes_verification"
@@ -128,14 +134,11 @@ def source_register(revision, archive_zip, lfs_objects):
     for path in kit_inputs:
         used[path].add(manifest_path)
     # These Rust sources include particular archive members by their literal repository paths.
-    prefixes = {project_prefix, rev_prefix}
     literal_path = re.compile("(?:" + "|".join(re.escape(p) for p in sorted(prefixes)) + r')[^"\s)]+')
     for path in working_rust():
         if path.startswith((PACKAGE, "code/rust/math/mub/")):
             for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
-                target = match[0]
-                if target not in paths and target.startswith(project_prefix) and project_in_rev != PROJECT:
-                    target = rev_prefix + target[len(project_prefix):]
+                target = revision_path(match[0])
                 if target in paths:
                     used[target].add(path)
     copies = collections.Counter(paths.values())
@@ -279,6 +282,7 @@ def lean_map(revision):
     rows = []
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
     signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
+    moves = json.loads((ROOT / "dag/derivations/lean_receipt_relocations.json").read_bytes())
     with (ROOT / "lean4/MUB/inventory.tsv").open(encoding="utf-8") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
             path = row["source_path"]
@@ -295,11 +299,11 @@ def lean_map(revision):
                 status = "inspect owning target, callers and MUB declaration"
             # Locate historical sources by their original module path, independently
             # of the generated TSV. Every relocated byte must match the survey pin.
-            current = relocate_project_path(path)
+            current = moves.get(path, relocate_project_path(path))
             original = ROOT / current
             if path in intake:
                 intake.remove(path)
-                destination = ROOT / "fm/lean/math" if path in signed else form
+                destination = ROOT / "fm/lean/Math" if path in signed else form
                 relative = Path(path).relative_to("lean4")
                 if relative.parts[0] == "Tfqm":
                     # Challenge and Solution use the same filenames in the historical package.
@@ -313,9 +317,11 @@ def lean_map(revision):
                 if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"Relocated MUB source missing or changed: {current}")
                 if path in signed:
-                    status = "registered under fm/lean/math; " + status
+                    status = "registered under fm/lean/Math; " + status
                 else:
-                    status = "historical package path retained; " + status
+                    status = ("edition retained by source digest; " if path in moves else "historical package path retained; ") + status
+            if path in moves and current != moves[path]:
+                raise ValueError(f"MUB intake disagrees with the registered owner: {path}")
             if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
                 raise ValueError(f"MUB source missing or changed: {current}")
             rows.append((path, current, digest, role, status))
@@ -331,6 +337,23 @@ def lean_map(revision):
         "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
         "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
     }
+    module_roles = {
+        "CenterGramBridge.lean": "center Gram margin from supplied conditioning and preimage bounds",
+        "CombinatorialGluing.lean": "polymorphic finite-family gluing combinatorics, two-element rigidity and supplied label-partition bounds",
+        "DimensionTenStabilizer.lean": "dimension-10 antiunitary Clifford stabilizer identities over Z[i, omega_5] and rational fixed-locus half-dimension",
+        "ExceptionalCorners.lean": "exceptional 800-corner R-invariant F6 vs Tao separation over Z[omega_6] and 225 oriented cross-ratios modulo 24 in the given order",
+        "FiniteCornerReduction.lean": "generalized 3x3 invertible-block forced-corner reduction over Z with concrete witness and control",
+        "IsolatedLocus.lean": "equality count from supplied rank, evaluation and orbit bounds",
+        "IsolatedWall.lean": "isolated wall, exact witness arithmetic and mixed-state control",
+        "OpenAIFiniteBridge.lean": "finite OpenAI Entry 266/179 bridges, constructive N(6)>=3 over Z[zeta_12] (F_2 tensor F_3 in Z[zeta_6]), Tao countermodel, and Terms wrappers",
+        "PrimePowerOddChar.lean": "q+1 MUB Weil-sum construction for a supplied odd finite field, unitary nontrivial character and nonzero cardinality in the star domain, with d=3, d=5 witnesses and Fin 2 char-2 conclusion countermodels",
+        "QuaternionicObstructions.lean": "circle incidence, Cayley identities and rational physical-trace bounds",
+        "SmallDimensionMUB.lean": "d=2 Z[i] 3-MUB, Clifton-Kent octahedral obstruction, d=3 inversion on the prescribed overlap table for normalized scaled integer rows and d=4 15-Pauli isotropic subspace partition",
+        "TaoLaurentRing.lean": "universal EisensteinStarRing Tao balanced-mask Laurent norm, bit-mask-free row norm and scalar Int parity identities",
+        "TensorComposition.lean": "bilinear Kronecker product uniqueness on Bool x Bool, tagged rival exclusion, local-unitary covariance failure and finite-dimensional Kronecker inner-product factorization",
+        "TwoCirculant.lean": "moved and extended with odd-dilation and Jaswal Appendix A.2 algebraic bridges",
+        "WeylHeisenbergD6.lean": "d=6 Weyl-Heisenberg algebra over Z[zeta_6] and Z_6^2 CRT full-line cap=3 with z2z3 certification (Apache-2.0 derivative crediting Noah Erlwein / Invariant Systems)",
+    }
     # Only the registered MUB library roots are active. Historical copies share the directory.
     libraries = tomllib.loads((ROOT / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
     library, = (lib for lib in libraries if lib["name"] == "MUB")
@@ -340,10 +363,10 @@ def lean_map(revision):
         current = file.relative_to(ROOT).as_posix()
         if file.name in relocated:
             rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
-                         "moved; original module name retained"))
+                         module_roles.get(file.name, "moved; original module name retained")))
         else:
             original = "fm/lean/mub/MUB/" + file.name if file.name in first_edition else current
-            note = first_edition.get(file.name, "new module; the Rust census supplies the checked counts")
+            note = first_edition.get(file.name) or module_roles.get(file.name, "registered MUB library module")
             rows.append((original, current, digest, "active Omega MUB library", note))
     oracle = form / "Tests" / "CubeFibersOracle.lean"
     current = oracle.relative_to(ROOT).as_posix()
@@ -360,7 +383,8 @@ def main():
                         help="additional hydrated Git LFS file for the offline export")
     args = parser.parse_args()
     revision = git("rev-parse", "--verify", args.revision + "^{commit}").decode().strip()
-    lean_map(revision)
+    # The Lean survey records historical paths at its own pinned revision.
+    lean_map(PIN)
     archived, distinct = source_register(revision, args.archive_zip, args.lfs_object)
     total, rust, direct, nodes, docs = rust_and_dag(revision)
     print(f"{archived} archived source paths, {distinct} distinct blobs; {rust} of {total} working Rust files "

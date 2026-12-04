@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "For a supplied Nat budget and a supplied step cost, if each step below a bound L drops the budget by at least that cost, then spent cost plus the remaining budget at every k at most L stays at most the budget at 0. Unit costs spend exactly k. A strict refinement count and a strict budget drop obey the same prefix bound, and Bool lift events inside the prefix are counted by the same inequality. The statement is about supplied Nat functions in CognitiveWarfare.Paper000Relational.",
   "statement_sha256": "b2d257964b5d44d644f9d6e7c5dc75425be83e37756de676b36a82f1d1dfc072",

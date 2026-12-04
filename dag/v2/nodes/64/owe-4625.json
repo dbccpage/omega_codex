@@ -3,7 +3,7 @@
     {
       "content_sha256": "bae0816fb203dc228c031a9f89ebf63e44adcfbaa84e9e4421c0872381462c8b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/FlatLossAndCurvature.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/FlatLossAndCurvature.lean",
       "role": "document_reference"
     },
     {

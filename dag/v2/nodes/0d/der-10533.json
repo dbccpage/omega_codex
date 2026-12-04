@@ -37,7 +37,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "A card is a list of tap and stop instructions. Running a stop returns the card with its first tap removed and costs 1. Running a tap adds one to the cost of the rest. The program of n taps followed by one stop returns that deleted card and costs n + 1. On its own card, two taps then stop costs 3 and returns one tap then stop; one tap then stop costs 2 and returns stop; stop costs 1 and returns stop. The output card of these three programs agrees on every input card, and each extra tap adds one to the cost. The number of cards of length at most 8 on this two-letter alphabet, counted by summing powers of two from 0 through 8, is 511. These are finite identities in CognitiveWarfare.ResearchDossiers. The query budget stays at DER-152. Measured rates and office narratives stay at OWE-8020.",
   "statement_sha256": "f8e66f807d2974e829588aae85f3d9e3f94bbe0d4f4f9ba6964c4d17ac9d0e1f",

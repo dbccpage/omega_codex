@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The change log section list, 111 headings, records host notes about later replays. Those notes are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The spine numerals are DER-10536 and DER-10537. The general cochain argument stays at DER-52.",
   "statement_sha256": "0013b29c6f0425955e262fc71838cf5ef7c58fad479ae0173b7709ff55f68fc7",

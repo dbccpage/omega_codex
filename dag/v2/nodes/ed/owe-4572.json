@@ -3,7 +3,7 @@
     {
       "content_sha256": "01a7caa0a7d623deebeb93aae79af13e863b642b6a73b4a7702329a7db752b77",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Kernel.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Kernel.lean",
       "role": "document_reference"
     },
     {

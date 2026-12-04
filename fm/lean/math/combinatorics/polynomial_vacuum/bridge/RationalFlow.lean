@@ -1,1 +1,0 @@
-import combinatorics.honeycomb_corridor.RationalPotential

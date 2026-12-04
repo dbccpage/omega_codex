@@ -41,7 +41,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "For each width and height from 1 through 6, the first width times height mixed-radix pairs do not stop, and the next pair repeats the first pair. The rectangle count is 6 * 6 = 36. The list with pairs (0, 0, false), (0, 0, false), (0, 0, true) stops as a repeat of the first pair, and a refusal reading of that list does not match the scan. A repeat whose first index is not strictly earlier fails. The empty list is clear. The pair that leaves the carrier 0, 1 is outside at the later tick. On the left carrier 0, the tied pair is a refusal, not a repeat. The reversed encode 0, 2, 1, 3 with reports false, false, true, true matches both the identity memory and the reversed memory. The first-bit encode 0, 0, 1, 1 with memory rows 0, 1 and 0, 1 mismatches at the second state. A short list fails the shape test, and the empty list passes. Across the 4^5 = 1024 two-state tables, the contract agrees with the four-step prefix. The later action separates states 0 and 1 on reports 0, 0, 0, 1, and the earlier action does not. The other update needs the word 1 then 0. Reports 0, 1 with no update separate on the empty word. Reports 0, 0 with the swap update stay unseparated. A row that leaves the state set is invalid, and a one-state row whose entry is 1 is invalid. Reports 0, 0, 1 with update 1, 2, 2 collide, and the empty domain does not. The search sizes 8 * 27 * 27 = 5832, 4^5 * 32 = 32768, 2^9 = 512, and 3^4 = 81 are recorded numerals. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.",
   "statement_sha256": "7591abbaca3049622a678b2302c6fb2f4755a46742c8c94697d70fd725fbdfea",

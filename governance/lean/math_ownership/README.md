@@ -1,5 +1,7 @@
 # Slice 2 lean4 ownership audit
 
+The [source ownership register](../../../fm/lean/SourceTaxonomy.md) joins the Slice 2 review to the DAG, Atlas, physical transfers and exact duplicate inventory.
+
 The input is the Git tree at `37ca8550acf142eed9ef6b0f68d6805dc4382019`.
 The audit reads every tracked Lean source under `lean4` and checks its
 checkout bytes against the Git blob before scanning. The catalogue includes
@@ -26,14 +28,37 @@ column records 967 matching historical passes, five standalone passes and
 | Retain as a verification fixture | 945 |
 | Preserve a historical source | 908 |
 
+The [Slice 2 closeout and three parallel work orders](PARALLEL_SLICES.md) reconcile these decisions with the current package layout and give the starting inputs for Slices 3–5.
+
+Use the [five-slice acceptance checklist](ROADMAP_CHECKLIST.md) to compare a candidate revision with the original roadmap, replay its Lean and Rust pilots, and identify the remaining ownership and translation work.
+
+## Mixed declarations in Slice 3
+
+The 214 `extract_math` files contain 10,276 named declarations recovered by the Slice 2 parser. The parser recorded diagnostics for 41 files and the original audit matched elaboration evidence for 105. Use the declaration report to select work from the original file reviews and see which decisions still apply at a candidate commit. Its JSON Lines output includes one record for every mixed file, including files with partial parses. Each selection binds the source digest, qualified name and original line span. The report also identifies its catalog digest, decision ledger digest and target Git revision. [Declaration decisions](mixed_declarations.tsv) · [Report](mixed_declarations.py)
+
+```sh
+python3 -B governance/lean/math_ownership/mixed_declarations.py \
+  --checkpoint ../omega-math-ownership-parallel-report --target HEAD --summary
+```
+
+Omit `--summary` for the per-file declarations, proposed owners and original review evidence. An unselected declaration is `unreviewed`. A changed or missing source makes an existing decision `needs_revalidation`. A registered whole-file move with the same blob preserves the decision. `propose_extraction` records a proposed math owner. A performed extraction still needs its new module, consumer checks and receipt.
+
+The first ledger covers all 11 named declarations in `AuthIncompleteness.Core` at source SHA-256 `28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce`. Four declarations concern arbitrary report functions and Boolean predicates. They define factorization and adequacy, prove that a total report-only decision requires adequacy, and prove that two proposals with the same report and different validity obstruct such a decision. The seven declarations about `Packet` and its example receipts stay with the caller. These decisions leave 10,265 declarations awaiting selection. [Reviewed source](https://github.com/dbccpage/omega_codex/blob/e285a72883d415cc73697094771537a181bfe739/lean4/AuthIncompleteness/Core.lean)
+
+Running `lean --json lean4/AuthIncompleteness/Core.lean` on the original source with Lean 4.33.0 (`d8b18978322d`) and 4.36.0 (`611c117bfaf7`) reproduced all four `#print axioms` results. The two general theorems and the two application theorems `self_receipt_blocks_authorization` and `complete_receipt_decides_toy_contract` all have empty axiom lists. The proposed extraction must preserve the qualified imports used by the standalone authorization packages. [Omega caller](../../../lean4/TfqmAuth/Omega/AuthorizationComparison.lean) · [Owning Lake route](../../../lean4/TfqmAuth/Omega/lakefile.toml)
+
 ## Run
 
 Run the audit from a checkout containing these tools and the pinned input
 bytes under `lean4` and `fm/lean`. If those sources have moved, copy this
 audit directory to the same path in a worktree at the input revision.
-The standalone `fm/lean/math` tree can stay outside the checkout. The audit
-uses Git tree metadata to match copies there. Python 3.11 or later and the
-Lean version pinned by the input revision are sufficient.
+The standalone math tree can stay outside the checkout. The audit uses Git
+tree metadata to match copies there. At the pinned input it reads
+`fm/lean/math`. In a revision containing `fm/lean/Math` it renders proposed
+destinations with the directory spellings from that revision. A proposed
+destination still needs a matching blob before it counts as a reusable source.
+Python 3.11 or later and the Lean version pinned by the input revision are
+sufficient. [Current math package](../../../fm/lean/Math/)
 
 ```sh
 python3 -B governance/lean/math_ownership/audit.py \

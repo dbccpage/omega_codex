@@ -3,7 +3,7 @@
     {
       "content_sha256": "d1bea0bf89d1fffccebe0218ddedf59a1a70576a5245b8b7edd96e869fd65915",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SignedCells.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SignedCells.lean",
       "role": "document_reference"
     },
     {

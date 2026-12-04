@@ -8,9 +8,9 @@
       "file": "lean4/WitnessedDifference/TseitinParity.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TseitinParity",
-      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "11ba825beedf118109cbbf9b871912adf6339e45521187335fb23193c45cea86",
+      "source_sha256": "bd62cd5b4c3cef15fa82884e0728c55dbd3b3bd7cf9e8ce6d8d0d16ab169b52b",
       "theorems": [
         "val_le",
         "sum_map_add",
@@ -85,7 +85,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/TseitinParity.lean (core-only reconstruction of the Tseitin cases c042_base_25 to c042_base_32 of PFP@8050c66:workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/judge_packet/cases, which the source checks by SAT with DRAT certificates; the source states the general claim in c042 CHALLENGE.md section 3 item 4 (connected graphs, degree at most 4, at most 60 vertices, odd charge unsatisfiable, even satisfiable) and participant_packet/TASK.md; layer structural obstruction, no physical reading): for an arbitrary edge list on vertices below n (multi-edges and self-loops allowed, all endpoints below n) every edge index has even degree in the incidence built from the list (incidence_allEven, using count_even and the handshake count head_count); with total_even of ContextParityCertificates this gives that for any Bool assignment to the edges the sum over vertices of the incident edge values is even (handshake_total_even) and the xor of the vertex parities is false (handshake_xor); hence if the total charge is odd no edge assignment meets every vertex constraint (tseitin_odd_unsat). Decided instances: explicit satisfying assignments for the even-charge cases on C3, C4, K4, C5 (tseitin_c3_even_sat, tseitin_c4_even_sat, tseitin_k4_even_sat, tseitin_c5_even_sat) and unsatisfiability of the odd-charge cases from the general theorem, not by enumeration (tseitin_c3_odd_unsat, tseitin_c4_odd_unsat, tseitin_k4_odd_unsat, tseitin_c5_odd_unsat). Negative fixtures: an edge with an endpoint outside the vertex range makes an odd charge satisfiable (out_of_range_edge_sat); two disjoint triangles with even total charge are unsatisfiable, so the converse needs connectivity (disconnected_even_unsat); a self-loop and a doubled edge are covered (self_loop_odd_unsat, multi_edge_odd_unsat). Differences from the source: only the direction odd charge implies unsatisfiable is a theorem, the legacy claim is UNSAT iff odd charge on connected graphs and its converse (connected graph with even charge is satisfiable) is not derived and connectivity is not encoded; no DRAT certificates; the legacy limits (connected, degree at most 4, at most 60 vertices) are not needed for the forward direction; well-formedness of endpoints is an explicit hypothesis; vertices are Nat, edges pairs of Nat, assignments Nat to Bool. Admissions: Lean core host, chosen carrier, F2 charges as Bool, the readout of a vertex constraint as the parity of the sum of incident 0/1 edge values, DecidableEq on Nat. No minimum is claimed. OPEN/OWED: the converse on connected graphs, connectivity, DRAT certificate reproduction.",
   "statement_sha256": "4443f9e1022060d6434c547c5f3d0df798150220c2f18dc6c8932f5c066cc55b",

@@ -17,6 +17,18 @@ PACKAGE = Path(__file__).resolve().parent / "lean"
 IMPORT = re.compile(r"^\s*(?:(?:public|private|protected|meta|all)\s+)*import\s+(.+)$")
 STAMP = re.compile(r"^(?:import |namespace |section$|end(?: |$)|open |#)")
 WINDOW = 8
+CHECKPOINT_IMPORT_MOVES = {
+    "WitnessedDifference.F2.DyadicSchedules": "WitnessedDifference.DyadicSchedules",
+}
+
+
+def lean_source(module: str) -> str:
+    return module.replace(".", "/") + ".lean"
+
+
+CHECKPOINT_SOURCE_MOVES = {lean_source(old): lean_source(new) for old, new in CHECKPOINT_IMPORT_MOVES.items()}
+CHECKPOINT_FORWARDER_MOVES = {"ImportAliases/" + path: "Compatibility/" + path for path in CHECKPOINT_SOURCE_MOVES}
+QUANTUM_SOURCE_ROOT = "sciences/physics/quantum"
 
 
 def without_comments(source: str) -> str:
@@ -76,9 +88,28 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
             for k, v in matches.items()}
 
 
+def current_checkpoint_path(recorded: str) -> str:
+    """Resolve source roots recorded by earlier FM checkpoint layouts."""
+    prefix = "fm/lean/" if recorded.startswith("fm/lean/") else ""
+    relative = recorded.removeprefix(prefix)
+    if relative in CHECKPOINT_SOURCE_MOVES:
+        return prefix + CHECKPOINT_SOURCE_MOVES[relative]
+    if relative in CHECKPOINT_FORWARDER_MOVES:
+        return prefix + CHECKPOINT_FORWARDER_MOVES[relative]
+    if relative == "GleasonRationalPlane.lean":
+        return prefix + QUANTUM_SOURCE_ROOT + "/" + relative
+    for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
+        if relative.startswith(old):
+            return prefix + new + relative.removeprefix(old)
+    return recorded
+
+
 def module_name(file: str) -> str:
-    """Lean module corresponding to a checkpoint file in its registered flat, math or U1 source root."""
-    return ".".join(Path(file.removeprefix("math/").removeprefix("U1/")).with_suffix("").parts)
+    """Lean module name relative to its registered checkpoint source root."""
+    relative = current_checkpoint_path(file)
+    for source_root in ("Math/", "U1/", QUANTUM_SOURCE_ROOT + "/"):
+        relative = relative.removeprefix(source_root)
+    return ".".join(Path(relative).with_suffix("").parts)
 
 
 def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
@@ -118,10 +149,22 @@ def scoped_sources(package: Path, targets: list[str]) -> set[str]:
     """Follow the selected libraries and their actual imports through every local source root."""
     repository = package.parents[1].resolve()
     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
-    by_name = {lib["name"]: lib.get("roots", [lib["name"]]) for lib in libs}
+    by_name = {lib["name"]: lib for lib in libs}
     owners = lake_sources(package, libs)
-    todo = [owners[name] for target in targets
-            for name in ([target[1:]] if target.startswith("+") else by_name[target])]
+    pending = list(targets)
+    visited = set()
+    todo = []
+    while pending:
+        target = pending.pop()
+        if target in visited:
+            continue
+        visited.add(target)
+        if target.startswith("+"):
+            todo.append(owners[target[1:]])
+        else:
+            lib = by_name[target]
+            todo.extend(owners[name] for name in lib.get("roots", [target]))
+            pending.extend(lib.get("needs", []))
     paths = set()
     while todo:
         source = todo.pop().resolve(strict=True)
@@ -148,11 +191,23 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
     if len(replays) != 6 or len(set(replays)) != 6 or set(replays) != cited:
         raise ValueError("Expected six distinct bridge replays matching the bridge records")
     required = {"CosmosCheckpoint": [roots["checkpoint"]], "SpineReplays": replays}
-    u1_targets = {"GenesisFoundations", "GenesisPrototype", "U1ContactChecks"}
+    u1_targets = {"U1Foundations", "U1ContactChecks"}
     u1_files = {"U1/" + name + ".lean" for lib in lake["lean_lib"] if lib["name"] in u1_targets
                 and lib.get("srcDir") == "U1" for name in lib.get("roots", [lib["name"]])}
     if u1_files != set(roots["u1"]) or not u1_targets.issubset(lake["defaultTargets"]):
         raise ValueError("U1 package roots differ from the registered sources")
+    aliases = manifest["u1_import_aliases"]
+    owners = lake_sources(package, lake["lean_lib"])
+    for name in ("PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface"):
+        if owners.get(name) != package / "U1" / (name + ".lean"):
+            raise ValueError(f"U1 foundation registered outside U1: {name}")
+    for old, new in aliases.items():
+        if (owners.get(old) != package / "U1" / (old + ".lean")
+                or "U1/" + new + ".lean" not in u1_files):
+            raise ValueError(f"Invalid U1 import alias: {old} -> {new}")
+    required["GenesisFoundations"] = [name for name in aliases if name != "GenesisPrototype"]
+    required["GenesisPrototype"] = ["GenesisPrototype"]
+    required["LegacyU1Imports"] = []
     for lib in lake["lean_lib"]:
         if lib["name"] in u1_targets:
             required[lib["name"]] = lib.get("roots", [lib["name"]])
@@ -164,6 +219,11 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
         facets = lib.get("defaultFacets", ["leanArts"])
         if isinstance(facets, str):
             facets = [facets]
+        if target == "LegacyU1Imports":
+            if (lib.get("roots") != [] or "extraDep" not in facets
+                    or set(lib.get("needs", [])) != {"GenesisFoundations", "GenesisPrototype"}):
+                raise ValueError("LegacyU1Imports must build both published libraries")
+            continue
         if "leanArts" not in facets:
             raise ValueError(f"{target} defaultFacets must include leanArts")
         needed = {Path(name).stem for name in filenames}
@@ -266,8 +326,8 @@ def check_source_walk(package: Path, manifest: dict) -> dict[str, list[str]]:
     result = {}
     for name, row in sources.items():
         file = row["file"]
-        if (registered.get(module_name(file)) != package / file
-                or not (package / file).is_file()):
+        source = package / current_checkpoint_path(file)
+        if registered.get(module_name(file)) != source or not source.is_file():
             raise ValueError(f"Unresolved flat module: {name} -> {file}")
         if not re.fullmatch(r"[a-f0-9]{64}", row["source_sha256"]):
             raise ValueError(f"Invalid upstream digest: {name}")
@@ -279,14 +339,14 @@ def check_source_walk(package: Path, manifest: dict) -> dict[str, list[str]]:
         raw = (package.parent.parent / rel).read_bytes()
         if hashlib.sha256(raw).hexdigest() != row["source_sha256"]:
             raise ValueError(f"Shared source hash mismatch: {name}")
-        if (package / file).read_text(encoding="utf-8").strip() != "import " + name:
+        if source.read_text(encoding="utf-8").strip() != "import " + name:
             raise ValueError(f"Shared wrapper must import precisely {name}")
         deps = []
         for line in without_comments(raw.decode("utf-8-sig")).splitlines():
             m = IMPORT.match(line)
             if m:
                 deps.extend(m[1].split())
-        if any(not (package / (n + ".lean")).is_file() for n in deps):
+        if any(n not in registered or not registered[n].is_file() for n in deps):
             raise ValueError(f"Cannot resolve a shared module dependency: {name}")
         result[name] = deps
     return result
@@ -323,7 +383,7 @@ def verify_upstream(package: Path, manifest: dict) -> int:
         if row["disposition"] == "shared implementation":
             local = (package.parent.parent / row["path"]).read_text(encoding="utf-8-sig")
         else:
-            local = (package / row["file"]).read_text(encoding="utf-8-sig")
+            local = (package / current_checkpoint_path(row["file"])).read_text(encoding="utf-8-sig")
         adapted_imports = ([walk["root_import_mapping"][dep] for dep in imports(original)] if name in roots
                            else [translations.get(dep, dep) for dep in imports(original)])
         if adapted_imports != imports(local):
@@ -480,6 +540,28 @@ def check_research_spine(package: Path, manifest: dict) -> None:
         visit(n)
 
 
+def checkpoint_inputs_header(aliases: list[str], source_root: str = "Compatibility") -> bytes:
+    """Render the exact Lake header that the scoped receipt binds for these public imports."""
+    header = 'name = "CheckpointMathInputs"\n'
+    if aliases:
+        header += (f'srcDir = "{source_root}"\nroots = {json.dumps(aliases)}\n'
+                   'needs = ["CheckpointMathSources"]\n\n[[lean_lib]]\nname = "CheckpointMathSources"\n')
+    return header.encode()
+
+
+def before_quantum_placement(config: bytes) -> bytes:
+    """Restore the former SpineReferences block for its byte-pinned scoped build."""
+    quantum = f'name = "QuantumPhysics"\nsrcDir = "{QUANTUM_SOURCE_ROOT}"\n'.encode()
+    header = (quantum + b'roots = ["GleasonRationalPlane"]\n\n[[lean_lib]]\n'
+              b'name = "SpineReferences"\nroots = []\nneeds = ["SpineReferenceModules", "+GleasonRationalPlane"]\n'
+              b'defaultFacets = ["extraDep"]\n\n[[lean_lib]]\nname = "SpineReferenceModules"\n')
+    following = b'  "GleasonRealSphere",\n'
+    if config.count(header) != 1 or config.count(following) != 1:
+        raise ValueError("The quantum library or the SpineReferences targets differ from the recorded transfer")
+    config = config.replace(header, b'name = "SpineReferences"\n', 1)
+    return config.replace(following, b'  "GleasonRationalPlane",\n' + following, 1)
+
+
 def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     """Bind the last successful scoped run to the project sources that it built."""
     import gzip
@@ -502,9 +584,47 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     if any(line.startswith(("error:", "✖ ", "Some required targets logged failures:", "Build failed",
                             "Build completed successfully (")) for line in lines[1:-1]):
         raise ValueError("Scoped build transcript contains a failed or additional build")
-    for filename, field in [("lakefile.toml", "lakefile_sha256"), ("lake-manifest.json", "lake_manifest_sha256")]:
-        if hashlib.sha256((package / filename).read_bytes()).hexdigest() != run[field]:
-            raise ValueError(f"Build configuration changed: {filename}")
+    # Reconstruct just the source roots used by this receipt. All other Lake bytes remain bound.
+    config = (package / "lakefile.toml").read_bytes()
+    recorded = run["scoped_source_paths"]
+    if b'name = "QuantumPhysics"' in config and hashlib.sha256(config).hexdigest() != run["lakefile_sha256"]:
+        config = before_quantum_placement(config)
+    historical_imports = []
+    for old, new in CHECKPOINT_IMPORT_MOVES.items():
+        forwarder = package / "Compatibility" / lean_source(old)
+        if not forwarder.is_file() or forwarder.read_bytes() != f"import {new}\n".encode():
+            raise ValueError(f"{old} compatibility import differs")
+        if "fm/lean/" + lean_source(old) in recorded:
+            historical_imports.append(old)
+    recorded_forwarders = {"fm/lean/" + new: "fm/lean/" + old
+                           for old, new in CHECKPOINT_FORWARDER_MOVES.items() if "fm/lean/" + old in recorded}
+    if historical_imports or recorded_forwarders:
+        live_header = checkpoint_inputs_header(list(CHECKPOINT_IMPORT_MOVES))
+        if config.count(live_header) != 1:
+            raise ValueError("Build configuration changed: lakefile.toml")
+        prior_aliases = [name for name in CHECKPOINT_IMPORT_MOVES if name not in historical_imports]
+        prior_root = "ImportAliases" if recorded_forwarders else "Compatibility"
+        config = config.replace(live_header, checkpoint_inputs_header(prior_aliases, prior_root), 1)
+        for old in historical_imports:
+            current_entry = f'  "{CHECKPOINT_IMPORT_MOVES[old]}",\n'.encode()
+            if config.count(current_entry) != 1:
+                raise ValueError("Build configuration changed: lakefile.toml")
+            config = config.replace(current_entry, f'  "{old}",\n'.encode(), 1)
+    historical_aliases = any(path.startswith("fm/lean/LegacyImports/") for path in recorded)
+    if historical_aliases:
+        for library in ("GenesisFoundations", "GenesisPrototype"):
+            header = f'name = "{library}"\nsrcDir = '.encode()
+            if config.count(header + b'"U1"') != 1:
+                raise ValueError("Build configuration changed: lakefile.toml")
+            config = config.replace(header + b'"U1"', header + b'"LegacyImports"', 1)
+    current_root = b'name = "CheckpointMath"\nsrcDir = "Math"'
+    recorded_root = b'name = "CheckpointMath"\nsrcDir = "math"'
+    historical_math = hashlib.sha256(config).hexdigest() != run["lakefile_sha256"]
+    if historical_math and (config.count(current_root) != 1
+            or hashlib.sha256(config.replace(current_root, recorded_root, 1)).hexdigest() != run["lakefile_sha256"]):
+        raise ValueError("Build configuration changed: lakefile.toml")
+    if hashlib.sha256((package / "lake-manifest.json").read_bytes()).hexdigest() != run["lake_manifest_sha256"]:
+        raise ValueError("Build configuration changed: lake-manifest.json")
     if (package / "lean-toolchain").read_text().strip() != run["toolchain"]:
         raise ValueError("Build toolchain changed")
     walk = manifest["source_walk"]
@@ -517,16 +637,31 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
     math = next(lib for lib in libs if lib["name"] == "CheckpointMath")
     required.update("+" + name for name in math["roots"])
-    required.update({"GenesisFoundations", "GenesisPrototype", "U1ContactChecks"})
+    required.update({"GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports"})
     if missing := required.difference(cmd[2:]):
         raise ValueError(f"Scoped run omitted required targets: {sorted(missing)}")
     paths = scoped_sources(package, cmd[2:])
-    if sorted(paths) != run["scoped_source_paths"]:
+    # Earlier builds reached these proofs directly via their former module names.
+    for old in historical_imports:
+        old_source = lean_source(old)
+        live_paths = {"fm/lean/" + CHECKPOINT_SOURCE_MOVES[old_source], "fm/lean/Compatibility/" + old_source}
+        if not live_paths <= paths:
+            raise ValueError("Scoped source closure differs from the recorded build")
+        paths.difference_update(live_paths)
+        paths.add("fm/lean/" + old_source)
+    paths = {recorded_forwarders.get(path, path) for path in paths}
+    if historical_aliases:
+        former = {f"fm/lean/U1/{name}.lean": f"fm/lean/LegacyImports/{name}.lean"
+                  for name in manifest["u1_import_aliases"]}
+        paths = {former.get(path, path) for path in paths}
+    if historical_math:
+        paths = {p.replace("fm/lean/Math/", "fm/lean/math/", 1) for p in paths}
+    if recorded != sorted(paths):
         raise ValueError("Scoped source closure differs from the recorded build")
     root = package.parent.parent
     digest = hashlib.sha256()
-    for path in sorted(paths):
-        source_hash = hashlib.sha256((root / path).read_bytes()).hexdigest()
+    for path in recorded:
+        source_hash = hashlib.sha256((root / current_checkpoint_path(path)).read_bytes()).hexdigest()
         digest.update(f"{path}\t{source_hash}\n".encode())
     if digest.hexdigest() != run["source_list_sha256"]:
         raise ValueError("Scoped build source digest differs")
@@ -600,7 +735,8 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
     kernel = manifest["kernel_spine"]
     # The selected kernel modules, bridge and application modules supplement the source walk.
     extras = set(kernel["modules"]) | {"PrimitiveDifference", "FiniteQM", "DerivationDagQMClosure", "WitnessedComparison"}
-    sources = {owner: package / f"{owner}.lean" for owner in extras}
+    registered = lake_sources(package, tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"])
+    sources = {owner: registered[owner] for owner in extras}
     shims = set()
     for owner in walk["roots"]:
         entry = walk["sources"][owner]
@@ -678,6 +814,26 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
             raise ValueError(f"Research declaration absent from elaborated index: {row['declaration']}")
 
 
+def consolidated_mub_pair(first: dict, second: dict, root: Path) -> bool:
+    """Two historical editions of the same export may share a byte-identical destination."""
+    current = Path(first["current_path"])
+    canonical = Path("experiments/mub_derivations/1_mub_omega_extension/public-export/lean")
+    if not current.is_relative_to(canonical):
+        return False
+    suffix = Path("public-export/lean") / current.relative_to(canonical)
+    archive = Path("experiments/noah_invariant_systems_mub")
+    originals = {(archive / edition / suffix).as_posix()
+                 for edition in ("0_mub_invariant_systems", "1_mub_omega_extension")}
+    if {first["original_path"], second["original_path"]} != originals:
+        return False
+    if (first["current_path"] != second["current_path"]
+            or first["sha256"] != second["sha256"]
+            or any(row["role"] != "historical or evidence" for row in (first, second))):
+        return False
+    source = root / current
+    return source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest() == first["sha256"]
+
+
 def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[Path]]:
     """Verify map identities and the MUB sources shared with the math package."""
     root = package.parents[1]
@@ -691,32 +847,35 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
     moves = json.loads((root / "dag/derivations/lean_receipt_relocations.json").read_bytes())
     expected_dita = {}
     for original, digest in signed.items():
-        current = (Path("fm/lean/math") / Path(original).relative_to("lean4")).as_posix()
+        current = (Path("fm/lean/Math") / Path(original).relative_to("lean4")).as_posix()
         if moves.get(original) != current:
             raise ValueError(f"Shared Dita relocation differs for {original}: expected {current}")
         expected_dita[original] = (current, digest)
 
-    identities = {"original_path": set(), "current_path": set()}
+    original_paths = set()
+    current_rows = {}
     registered = set()
     active = set()
     with mapping.open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
-            for field, seen in identities.items():
+            for field in ("original_path", "current_path"):
                 value = row[field]
                 path = Path(value or "")
                 if (not value or path.is_absolute() or ".." in path.parts or ":" in value
                         or "\\" in value or path.as_posix() != value or path.suffix != ".lean"):
                     raise ValueError(f"Invalid MUB {field}: {value}")
-                key = value.casefold() if field == "current_path" else value
-                if key in seen:
-                    raise ValueError(f"Duplicate MUB {field}: {value}")
-                seen.add(key)
             original, current, digest = row["original_path"], row["current_path"], row["sha256"]
+            if original in original_paths:
+                raise ValueError(f"Duplicate MUB original_path: {original}")
+            original_paths.add(original)
+            prior = current_rows.setdefault(current.casefold(), row)
+            if prior is not row and not consolidated_mub_pair(prior, row, root):
+                raise ValueError(f"Duplicate MUB current_path: {current}")
             path = Path(current)
             if row["role"] == "active Omega MUB library":
                 active.add(root / path)
-            shared = (path == Path("fm/lean/math/DitaTorus.lean")
-                      or path.is_relative_to("fm/lean/math/DitaTorus"))
+            shared = (path == Path("fm/lean/Math/DitaTorus.lean")
+                      or path.is_relative_to("fm/lean/Math/DitaTorus"))
             if original in expected_dita:
                 if (current, digest) != expected_dita.pop(original):
                     raise ValueError(f"Shared Dita source registration differs for {original}: {current}")
@@ -724,6 +883,8 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
                 raise ValueError(f"Unexpected shared Dita source registration: {original} -> {current}")
             if current.casefold().startswith("fm/lean/mub/") and not current.startswith("fm/lean/MUB/"):
                 raise ValueError(f"Unexpected case for current MUB source: {current}")
+            if current.casefold().startswith("fm/lean/math/") and not current.startswith("fm/lean/Math/"):
+                raise ValueError(f"Unexpected case for current Math source: {current}")
             if shared or path.is_relative_to("fm/lean/MUB"):
                 source = root / path
                 if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
@@ -735,20 +896,76 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
     return registered, active
 
 
+def registered_study_sources(package: Path) -> set[Path]:
+    """Bind study, replay and source-edition homes to their recorded bytes."""
+    inventory = package / "SourceTaxonomy.tsv"
+    if not inventory.exists():
+        return set()
+    root = package.parents[1]
+    moves = json.loads((root / "dag/derivations/lean_receipt_relocations.json").read_bytes())
+    areas = tuple(Path(p) for p in ("Archive", "U1/Archive", "ProofChecks", "Handoffs", "LGGR"))
+    owners = {}
+    with inventory.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            home = Path(row["current_home"])
+            if not home.is_relative_to("fm/lean"):
+                continue
+            relative = home.relative_to("fm/lean")
+            if not any(relative.is_relative_to(area) for area in areas):
+                continue
+            if ".." in relative.parts or moves.get(row["source"]) != home.as_posix():
+                raise ValueError(f"Incorrect study source home: {home}")
+            digest = row["source_sha256"]
+            if relative in owners:
+                if owners[relative] != digest:
+                    raise ValueError(f"Conflicting study source editions: {home}")
+                continue
+            source = package / relative
+            if not source.is_file() or source.is_symlink() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
+                raise ValueError(f"Study source missing or changed: {home}")
+            owners[relative] = digest
+    # Where the DAG predates the lean4 import, its frozen manifest binds the older bytes.
+    layout = root / "dag/derivation_layout.tsv"
+    if layout.is_file():
+        with layout.open(encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                home = Path(row["current_path"])
+                if not home.is_relative_to("fm/lean/Archive/DagEditions"):
+                    continue
+                source = root / home
+                if (".." in home.parts or row["kind"] != "lean-source"
+                        or source.is_symlink() or not source.is_file()):
+                    raise ValueError(f"Invalid historical DAG source: {home}")
+                data = source.read_bytes()
+                blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+                if blob != row["previous_git_blob"]:
+                    raise ValueError(f"Historical DAG source bytes changed: {home}")
+                owners[home.relative_to("fm/lean")] = hashlib.sha256(data).hexdigest()
+    return set(owners)
+
+
 def check_nested_sources(package: Path) -> None:
-    """Check the roots and source-bound intake of the separate MUB package."""
+    """Check nested study roots and the source-bound MUB intake."""
     registered = set()
     repository_lake = package.parents[1] / "lakefile.toml"
     config = tomllib.loads(repository_lake.read_text(encoding="utf-8")) if repository_lake.is_file() else {}
     root_src_dir = repository_lake.parent / config.get("srcDir", ".")
     libs = config.get("lean_lib", [])
+    core_libraries = [((root_src_dir / lib.get("srcDir", ".")).resolve(), lib) for lib in libs]
+    u0_libs = [lib for lib in libs if lib["name"] == "U0Studies"]
     mub_libs = [lib for lib in libs if lib["name"] == "MUB"]
     pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
-    for declarations in (mub_libs, pairing_libs):
+    for declarations in (u0_libs, mub_libs, pairing_libs):
         if len(declarations) > 1:
             raise ValueError(f"Multiple Lake libraries named {declarations[0]['name']}")
+    u0_sources = lake_sources(root_src_dir, u0_libs)
+    public_owners = dict.fromkeys(u0_sources, "U0Studies")
+    for module, source in u0_sources.items():
+        if source != package / "U0" / Path(*module.split(".")).with_suffix(".lean"):
+            raise ValueError(f"Lake U0 source outside its module path: {source}")
+        registered.add(source.relative_to(package))
     mub_sources = lake_sources(root_src_dir, mub_libs)
-    public_owners = dict.fromkeys(mub_sources, "MUB")
+    public_owners.update(dict.fromkeys(mub_sources, "MUB"))
     for name, source in mub_sources.items():
         if not source.is_relative_to(package / "MUB"):
             raise ValueError(f"Lake MUB source outside its package: {source}")
@@ -760,10 +977,17 @@ def check_nested_sources(package: Path) -> None:
     flat = package / "MUB/SzollosiLaurentPairing.lean"
     if pairing_libs or flat.is_file():
         pairing = "Tfqm.SzollosiLaurentPairing"
-        source = repository_lake.parent / "lean4/Tfqm/SzollosiLaurentPairing.lean"
+        source = package / "Compatibility/Tfqm/SzollosiLaurentPairing.lean"
+        implementation = "MUB.SzollosiLaurentPairing"
+        implementations = [lib for lib in libs if lib["name"] == "MUBPairingImplementation"]
         if (lake_sources(root_src_dir, pairing_libs) != {pairing: source}
-                or not source.is_file() or not flat.is_file() or source.read_bytes() != flat.read_bytes()):
+                or lake_sources(root_src_dir, implementations) != {implementation: flat}
+                or not source.is_file() or not flat.is_file()
+                or source.read_text(encoding="utf-8") != f"import {implementation}\n"):
             raise ValueError(f"Published pairing import differs from the flat MUB source: {pairing}")
+        registered.add(source.relative_to(package))
+        registered.add(flat.relative_to(package))
+        public_owners[implementation] = "MUBPairingImplementation"
         public_owners[pairing] = "MUBPairingSource"
     for module, expected_owner in public_owners.items():
         owners = [lib["name"] for lib in libs if lake_builds_module(lib, module)]
@@ -773,12 +997,40 @@ def check_nested_sources(package: Path) -> None:
             raise ValueError(f"Multiple Lake registrations for {module}: {', '.join(owners)}")
     config_file = package / "lakefile.toml"
     if config_file.is_file():
-        libs = tomllib.loads(config_file.read_text())["lean_lib"]
-        for path in lake_sources(package, libs).values():
+        fm_config = tomllib.loads(config_file.read_text())
+        libs = fm_config["lean_lib"]
+        fm_src_dir = package / fm_config.get("srcDir", ".")
+        core_libraries.extend(((fm_src_dir / lib.get("srcDir", ".")).resolve(), lib) for lib in libs)
+        for path in lake_sources(fm_src_dir, libs).values():
             if path.resolve().is_relative_to(package.resolve()):
                 rel = path.resolve().relative_to(package.resolve())
-                if len(rel.parts) > 1 and rel.parts[0] != "math":
+                if len(rel.parts) > 1 and rel.parts[0] != "Math":
                     registered.add(rel)
+    registered.update(registered_study_sources(package))
+    mub = package / "MUB"
+    manifest = mub / "lakefile.toml"
+    if manifest.is_file():
+        isolated_config = tomllib.loads(manifest.read_text(encoding="utf-8"))
+        libs = isolated_config["lean_lib"]
+        sources = lake_sources(mub / isolated_config.get("srcDir", "."), libs)
+        for lib in libs:
+            for module in lib.get("roots", [lib["name"]]):
+                if not lake_builds_module(lib, module):
+                    raise ValueError(f"MUB: {lib['name']} cannot build its declared root {module}")
+        for module, path in sources.items():
+            source = path.resolve()
+            if module in mub_sources:
+                if source != mub_sources[module].resolve():
+                    raise ValueError(f"MUB must reuse the registered source for {module}")
+                continue
+            if source.parent != mub.resolve() or not source.is_file():
+                raise ValueError(f"Missing or misplaced Mathlib MUB source: {source}")
+            registered.add(source.relative_to(package.resolve()))
+            for directory, lib in core_libraries:
+                if source.is_relative_to(directory):
+                    alias = module_name(source.relative_to(directory).as_posix())
+                    if lake_builds_module(lib, alias):
+                        raise ValueError(f"Core library {lib['name']} claims isolated source {path} as {alias}")
     mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)
@@ -787,7 +1039,7 @@ def check_nested_sources(package: Path) -> None:
             raise ValueError(f"Active MUB sources differ from their Lake roots: {sorted(active ^ mub_roots)}")
         registered.update(mapped)
     # The Genesis math collection is a separate Lake package with its own intake map.
-    math = package / "math"
+    math = package / "Math"
     separate_math = (math / "lakefile.lean").is_file() and (math / "directory_moves.tsv").is_file()
     nested = set()
 
@@ -798,12 +1050,29 @@ def check_nested_sources(package: Path) -> None:
         path = Path(directory)
         subdirs[:] = [name for name in subdirs if name != ".lake"]
         if path == package:
-            if separate_math and "math" in subdirs:
-                subdirs.remove("math")
+            if separate_math and "Math" in subdirs:
+                subdirs.remove("Math")
             continue
         nested.update((path / name).relative_to(package) for name in filenames if name.endswith(".lean"))
     if nested != registered:
         raise ValueError(f"Unexpected nested source inventory: {sorted(nested ^ registered)}")
+
+
+def checkpoint_sources(package: Path, recorded_names: dict[str, str]) -> dict[str, Path]:
+    """Resolve the flat checkpoint's names to the unique physical files Lake owns."""
+    sources = {recorded_names.get(p.name, p.name): p for p in sorted(package.glob("*.lean"))}
+    forwarders = set(CHECKPOINT_FORWARDER_MOVES.values())
+    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+    for path in lake_sources(package, libs).values():
+        path = path.resolve()
+        if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
+            relative = path.relative_to(package.resolve()).as_posix()
+            if relative not in forwarders:
+                recorded_name = recorded_names.get(relative, relative)
+                if recorded_name in sources and sources[recorded_name].resolve() != path:
+                    raise ValueError(f"Multiple FM sources for {recorded_name}: {sources[recorded_name]} and {path}")
+                sources[recorded_name] = path
+    return sources
 
 
 def inspect(package: Path, transcript: Path | None = None) -> dict:
@@ -821,14 +1090,13 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     if len(expected) != len(manifest["files"]) or expected.keys() & manifest["added"].keys():
         raise ValueError("More than one manifest entry identifies the same current module")
     expected.update({name: row["flat_sha256"] for name, row in manifest["added"].items()})
+    recorded_names = {current_checkpoint_path(name): name for name in expected}
     check_nested_sources(package)
-    sources = {p.name: p for p in sorted(package.glob("*.lean"))}
-    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
-    for path in lake_sources(package, libs).values():
-        path = path.resolve()
-        if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
-            sources[path.relative_to(package.resolve()).as_posix()] = path
+    sources = checkpoint_sources(package, recorded_names)
     modules = {module_name(file): file for file in sources}
+    # The historical import graph refers to each proof by its original path.
+    for old, new in CHECKPOINT_IMPORT_MOVES.items():
+        modules[old] = modules[new]
     if expected.keys() != sources.keys():
         raise ValueError(f"Unexpected source inventory: {expected.keys() ^ sources.keys()}")
     imports, lines, hashes, token_hashes = {}, {}, defaultdict(list), defaultdict(list)
@@ -850,7 +1118,7 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
                     if term in {"all", "private", "public", "meta"}:
                         continue
                     if term in shared:
-                        local.update(n + ".lean" for n in shared[term])
+                        local.update(modules[n] for n in shared[term])
                     elif term in modules:
                         local.add(modules[term])
                     else:
@@ -898,6 +1166,11 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
             raise ValueError(f"Missing kernel review source for {file}")
         roots.add(file)
     roots.update(manifest["roots"]["u1"])
+    for old, new in manifest["u1_import_aliases"].items():
+        alias = recorded_names[f"U1/{old}.lean"]
+        if sources[alias].read_text(encoding="utf-8").strip() != f"import {new}":
+            raise ValueError(f"Published import {old} must forward to {new}")
+        roots.add(alias)
     for root in roots:
         visit(root)
     if seen != sources.keys():

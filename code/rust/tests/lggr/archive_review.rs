@@ -1,6 +1,6 @@
 //! Source preservation and coverage, not a replay of the archived mathematical claims.
 
-use lggr_derivations::repo::{omega_root, PEA_ARCHIVE};
+use lggr_derivations::repo::{omega_root, LGGR_ARCHIVE, PEA_ARCHIVE};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet};
@@ -103,16 +103,8 @@ fn every_archived_file_retains_its_bytes_and_path() {
         RETIRED_MANIFEST_FILES.len(),
         "expected all retired entries in manifest"
     );
-    assert!(
-        !lggr_derivations::repo::omega_root()
-            .join("atlas/archive/100_lggr/source")
-            .exists()
-    );
-    assert!(
-        !lggr_derivations::repo::omega_root()
-            .join("atlas/archive/100_lggr/_support")
-            .exists()
-    );
+    assert!(!omega_root().join(LGGR_ARCHIVE).join("source").exists());
+    assert!(!omega_root().join(LGGR_ARCHIVE).join("_support").exists());
     for &(p, expected_bytes, expected_sha256) in COMBINED_CHORD_SQUARE_FILES {
         assert!(
             recorded.insert(p.to_string()),

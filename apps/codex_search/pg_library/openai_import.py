@@ -1,4 +1,4 @@
-"""Resumable, SHA-deduplicated OpenAI Vector Store exporter into PostgreSQL `omega_library`."""
+"""Resumable, SHA-deduplicated OpenAI Vector Store exporter into PostgreSQL `omega_library_old`."""
 
 from __future__ import annotations
 
@@ -203,7 +203,7 @@ def _flush_openai_import_batch(
             with conn.cursor() as cur:
                 cur.executemany(
                     """
-                    INSERT INTO omega_library.openai_file_imports (
+                    INSERT INTO omega_library_old.openai_file_imports (
                         vector_store_id, openai_file_id, vector_store_name, filename, openai_bytes,
                         doc_sha256, import_status, error_detail, page_count
                     ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
@@ -268,7 +268,7 @@ def import_openai_vector_stores(
     ledger_path: Path | None = None,
     apply_schema_first: bool = True,
 ) -> dict[str, Any]:
-    """Export files from OpenAI Vector Stores into PostgreSQL `omega_library`, deduplicated and resumable."""
+    """Export files from OpenAI Vector Stores into PostgreSQL `omega_library_old`, deduplicated and resumable."""
     key = api_key.strip()
     if not key:
         raise ValueError("OPENAI_API_KEY is required for OpenAI vector store import")
@@ -286,7 +286,7 @@ def import_openai_vector_stores(
         completed_pairs = {
             (str(r[0]), str(r[1]))
             for r in conn.execute(
-                "SELECT vector_store_id, openai_file_id FROM omega_library.openai_file_imports WHERE import_status <> 'failed'"
+                "SELECT vector_store_id, openai_file_id FROM omega_library_old.openai_file_imports WHERE import_status <> 'failed'"
             ).fetchall()
         }
         known_file_sha = {
@@ -294,14 +294,14 @@ def import_openai_vector_stores(
             for r in conn.execute(
                 """
                 SELECT openai_file_id, doc_sha256
-                  FROM omega_library.openai_file_imports
+                  FROM omega_library_old.openai_file_imports
                  WHERE doc_sha256 IS NOT NULL AND import_status IN ('imported', 'dedup_existing_sha')
                 """
             ).fetchall()
         }
         existing_indexed_shas = {
             str(r[0])
-            for r in conn.execute("SELECT doc_sha256 FROM omega_library.documents WHERE status = 'indexed'").fetchall()
+            for r in conn.execute("SELECT doc_sha256 FROM omega_library_old.documents WHERE status = 'indexed'").fetchall()
         }
 
         per_store: list[dict[str, Any]] = []

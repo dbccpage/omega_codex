@@ -1,6 +1,6 @@
 name = "Eschaton"
 version = "0.1.0"
-defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks"]
+defaultTargets = ["CosmosCheckpoint", "SpineReplays", "U1Foundations", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports"]
 
 [[lean_lib]]
 name = "CosmosCheckpoint"
@@ -11,8 +11,6 @@ roots = [
   "Compression",
   "CorrectionCensus",
   "CorrectionOrigins",
-  "DerivationBasic",
-  "DiffInterface",
   "EncounterAttestation",
   "EncounterPerformance",
   "FixedReader",
@@ -20,8 +18,6 @@ roots = [
   "OccasionNameBinding",
   "PartnerNameWarrant",
   "PartnerOrbitCoverage",
-  "PrimDiff",
-  "PrimitiveCore",
   "DifferenceVocabulary",
   "PrimitiveVocabulary",
   "ReaderCorpusReuse",
@@ -45,26 +41,43 @@ roots = [
 ]
 
 [[lean_lib]]
+name = "U1Foundations"
+srcDir = "U1"
+roots = [
+  "PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface", "RelationFoundations",
+  "ComputationDescent", "EncounterAlignment", "EncounterCollision", "PartialObservation", "ReciprocalHandoff",
+  "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram",
+  "FourStartingPoints", "UnaryDescent",
+]
+
+[[lean_lib]]
 name = "GenesisFoundations"
 srcDir = "U1"
-roots = ["ComputationDescent", "EncounterAlignment", "EncounterCollision", "Eschaton", "PartialObservation", "ReciprocalHandoff"]
+roots = ["Eschaton", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
 srcDir = "U1"
+roots = ["GenesisPrototype"]
 
 [[lean_lib]]
 name = "U1ContactChecks"
 srcDir = "U1"
-roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse"]
+roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse", "BypassContact"]
+
+[[lean_lib]]
+# Each historical library builds its public import modules. This target builds both.
+name = "LegacyU1Imports"
+roots = []
+needs = ["GenesisFoundations", "GenesisPrototype"]
+defaultFacets = ["extraDep"]
 
 [[lean_lib]]
 name = "SpineReplays"
 roots = [
   "AdditiveTensorCompletion",
-  "CayleyStep",
   "DaggerObserverPairing",
-  "FiniteHermitianization",
+  "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
   "HappyMincut",
   "MatrixAdapter",
@@ -77,7 +90,18 @@ roots = [
 ]
 
 [[lean_lib]]
+name = "QuantumPhysics"
+srcDir = "sciences/physics/quantum"
+roots = ["GleasonRationalPlane"]
+
+[[lean_lib]]
 name = "SpineReferences"
+roots = []
+needs = ["SpineReferenceModules", "+GleasonRationalPlane"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "SpineReferenceModules"
 roots = [
   "ActivationScore",
   "AdmissionReplay",
@@ -257,7 +281,6 @@ roots = [
   "GleasonContinuumDevelopment",
   "GleasonContinuumShadow",
   "GleasonGaussianBridge",
-  "GleasonRationalPlane",
   "GleasonRealSphere",
   "GraphGenesis",
   "GraphTallyCohomology",
@@ -594,7 +617,7 @@ roots = ["Tfqm.LggrFiniteResults"]
 
 [[lean_lib]]
 name = "CheckpointMath"
-srcDir = "math"
+srcDir = "Math"
 roots = [
   "BornObserver.DiagonalRetraction",
   "Computation.BinaryCoding",
@@ -607,13 +630,20 @@ roots = [
   "Computation.SourceCoding",
   "Computation.TuringRewriting",
   "FiniteToContinuum.DyadicDualThreads",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.QiMatrixCayley",
 ]
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
+srcDir = "Compatibility"
+roots = ["WitnessedDifference.F2.DyadicSchedules"]
+needs = ["CheckpointMathSources"]
+
+[[lean_lib]]
+name = "CheckpointMathSources"
 roots = [
-  "PhaseKernels.QiMatrixCayley",
   "WitnessedDifference.DyadicPresentation",
-  "WitnessedDifference.F2.DyadicSchedules",
+  "WitnessedDifference.DyadicSchedules",
   "WitnessedDifference.ShadowPhaseBlindDescent",
 ]

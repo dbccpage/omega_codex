@@ -9,6 +9,9 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import tomllib
+
+from audit_lean_sources import lake_sources
 
 
 FM = Path(__file__).resolve().parent / "lean"
@@ -112,7 +115,8 @@ def main():
     parser.add_argument("--output", type=Path, default=FM / "spine_declarations.json.gz")
     args = parser.parse_args()
     walk = json.loads((FM / "flat_sources.json").read_bytes())["source_walk"]
-    sources = {module: FM / (module + ".lean") for module in REPAIR_MODULES | APPLICATION_MODULES}
+    registered = lake_sources(FM, tomllib.loads((FM / "lakefile.toml").read_text())["lean_lib"])
+    sources = {module: registered[module] for module in REPAIR_MODULES | APPLICATION_MODULES}
     for upstream in walk["roots"]:
         row = walk["sources"][upstream]
         local = Path(row["file"]).stem

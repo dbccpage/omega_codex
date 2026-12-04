@@ -1,7 +1,7 @@
 # Design Specification: Zero-Float Certified Cover for Complex MUB(6) (`mub_n6_cover` + `MUBN6Full`)
 
 **Branch:** `codex/mub-wave-b-zero-float-n6-cover` (base `origin/codex/mub-derivations-monograph` @ `3e315d2c061d42d55333759564ad58db2520adf6`)  
-**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub_n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 reflection kernel (`fm/lean/MUBN6Full/`).
+**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub_n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 smoke test (`fm/lean/MUB/`).
 
 ---
 
@@ -14,15 +14,15 @@ Three independent computer-assisted approaches to complex $N(6) = 3$ and MUB(6) 
 | **Parameterization dimension** | 4D seed phases $\theta \in \Omega = \{R(\theta)>0\} \subset \mathbb{T}^4$ + $F_6$ 4D chart | 4D seed phases $\theta \in \Omega$ + single $F_6$ phase ball $\|Q - Q(F_6)\|_F \le 7/40$ + 5D ray cover | 30/36D dephased horizontal matrix phases | 9D horizontal cover (`binary64`, 249,878 centers) + two-basis stage; `DitaTorus` checks 6 discrete triples |
 | **Cover / cell count** | 2,775 seed ellipsoids + 117,391 boundary caps + 383,829 Fourier-shell cells (3.29 GB external trees) | 2,775 seed ellipsoids + 117,391 boundary caps + 1 ball at $F_6$ (no 383,829-cell shell) | 8,630 records ($r=0.016$ cycles) $\to$ 1,565 survivors ($978$ two-circulant + $30$ $D$-sinks + $483$ $k_5$ + $74$ $k_6$) | `DitaTorus`: 6 discrete seeds (`f0_8`, `f8_0`, `f16_16`, `f0_16`, `f8_8`, `f16_0`), $\pm 1/1000$ entrywise boxes |
 | **Arithmetic / trust basis** | Arb ball arithmetic / Julia + Lean formalization | Arb / Julia + Lean cover at $F_6$ | Floating-point + interval / Krawczyk + directed graph | OpenAI: `binary64` + Lean `v4.34.1` (`Attainable n → n ≤ 5`); `omega_mub_math`: zero-float `I256` ($S=10^{55}$) |
-| **Local repo payload** | Summary ledgers only (`balls.tsv`, `seed-summary.json`, `fourier-shell.json`) | Dissected formulas in `cardenes_wuttig_tindall/3_paper.md` | ID lists only (`jaswal-assembly-lists.zip`) | Full source in `fm/lean/math/`, `fm/lean/MUB/`, `code/rust/math/mub/` |
+| **Local repo payload** | Summary ledgers only (`balls.tsv`, `seed-summary.json`, `fourier-shell.json`) | Dissected formulas in `cardenes_wuttig_tindall/3_paper.md` | ID lists only (`jaswal-assembly-lists.zip`) | Full source in `fm/lean/Math/`, `fm/lean/MUB/`, `code/rust/math/mub/` |
 
 ### Why Spine B Is Selected
 
-A single-run attempt to re-verify 3.29 GB of external 4D seed-tree tarballs or 8,630 30D horizontal records would either block on absent external binary archives or risk an all-or-nothing frontier. **Spine B** orders the work into three phased, independently verifiable Theorem Slices, each closing a genuine zero-float mathematical domain and emitting machine-checkable `ExactCoverTreeV1` certificates:
+A single-run attempt to re-verify 3.29 GB of external 4D seed-tree tarballs or 8,630 30D horizontal records would either block on absent external binary archives or risk an all-or-nothing frontier. **Spine B** orders the work into three phased, independently verifiable Theorem Slices, with the following proposed targets. B0+B1 implements arithmetic, partition and supplied-label checks. The full-domain exclusions below remain open:
 
 1. **Theorem Slice 1 — Full Fourier–Diţă 2-Torus $\Omega_{\mathrm{FT}}$ + Positive-Radius Tubular Collar (Direct Quartet Exclusion):**
    - Parameterizes the entire 2-parameter Fourier–Diţă family $F^T(\alpha, \beta)$ on the compact fundamental triangle $\Omega_{\mathrm{FT}} \subset \mathbb{T}^2$, transports across all of $\mathbb{T}^2$ under explicit `Terms` (Section 3), and encloses a positive-radius entrywise $L^\infty$ tubular collar $\mathcal{H}(B, \varepsilon)$ around the entire continuous 2D manifold.
-   - Certifies **direct quartet exclusion** (5D standard-flat ray cover + label clustering + 12-label bipartite 6-clique check), generalizing `fm/lean/math/DitaTorus.lean` from 6 discrete triple centers to the full continuous 2-torus pair family and its collar.
+   - Certifies **direct quartet exclusion** (5D standard-flat ray cover + label clustering + 12-label bipartite 6-clique check), generalizing `fm/lean/Math/DitaTorus.lean` from 6 discrete triple centers to the full continuous 2-torus pair family and its collar.
 2. **Theorem Slice 2 — $F_6$ $7/40$ Phase Ball, Tao $T_6$ Krawczyk Isolation, 3rd-Basis Exclusion, and 400-Corner $R$-Invariant:**
    - **Exact 400-corner $R$-invariant in $\mathbb{Z}[\omega]$:** Certifies that all $\binom{6}{3}^2 = 400$ $3\times 3$ submatrices of $F_6$ have $R = 0$, whereas Tao's matrix $T_6$ has $40$ corners with $R = 0$ and $360$ corners with $R = 243$, separating $[T_6]$ from $[F_6]$ and placing $T_6$ in the strict-corner locus.
    - **Tao $T_6$ Krawczyk isolation ($r_{\mathrm{iso}} > 0$):** Runs zero-float 256-bit Krawczyk contraction on the 25 dephased Hadamard phase equations $\Phi(q_0 + \delta) = 0$ around $T_6$, certifying a strict positive isolation radius in $U(6)$.
@@ -34,7 +34,7 @@ A single-run attempt to re-verify 3.29 GB of external 4D seed-tree tarballs or 8
 
 ### Standalone Rust Architecture & Windows Decoupling
 
-Inspecting `code/rust/math/mub/` (`omega_mub_math`) shows that `lib.rs` unconditionally compiles `pub(crate) mod archive_io;`, and `archive_io.rs:17` unconditionally imports `std::os::unix::fs::FileExt`. To compile natively on both Windows and Linux from Day 1 without touching `code/rust/Cargo.toml`, `code/rust/Cargo.lock`, or `code/rust/math/mub/*` (which belong to PR #848), `code/rust/math/mub_n6_cover/` is structured as an independent Cargo package outside the workspace, vendoring the pure-integer `U256`, `I256`, `I384`, `ScaleR` ($S = 10^{55}$), `ScaleZ`, Knuth Algorithm D `div_rem_limbs`, `isqrt_u512`, `BigR`/`BigZ`, and Machin $\pi$ + alternating Taylor `trigbox` primitives directly from `family_bounds/{fixed_int.rs, gram.rs, minimum.rs}`. Zero `f32`/`f64` tokens and zero `std::os::unix` imports are permitted anywhere in `mub_n6_cover`.
+At the design revision `3e315d2c061d42d55333759564ad58db2520adf6`, the sibling MUB crate used Unix-specific archive I/O. To isolate the cover arithmetic from that dependency, `code/rust/math/mub_n6_cover/` is structured as an independent Cargo package outside the workspace, vendoring the pure-integer `U256`, `I256`, `I384`, `ScaleR` ($S = 10^{55}$), `ScaleZ`, Knuth Algorithm D `div_rem_limbs`, `isqrt_u512`, `BigR`/`BigZ`, and Machin $\pi$ + alternating Taylor `trigbox` primitives directly from `family_bounds/{fixed_int.rs, gram.rs, minimum.rs}`. Zero `f32`/`f64` tokens and zero `std::os::unix` imports are permitted anywhere in `mub_n6_cover`.
 
 ---
 
@@ -46,8 +46,8 @@ A strict separation between pairs, triples, and quartets is essential so Slice 1
    - By Jaswal Proposition 2.6 and Theorem 2.8 (`jaswal/3_paper.md:645-760`), for **every** $(x, y) \in \mathbb{T}^2$, every common unbiased vector $v$ of $\{I_6, F^T(x, y)/\sqrt{6}\}$ generates a 3rd orthonormal MUB via the Kramers construction $\{Z^q v, Z^q J v : q \in \mathbb{Z}_3\}$, where $Z = \operatorname{diag}(1, \omega, \omega^2, 1, \omega, \omega^2)$ and $J(p; r) = (E\bar{r}; -E\bar{p})$.
    - Outside the 12 $F_6$-points $\Lambda / 2\pi\mathbb{Z}^2$, every 3rd MUB of $\{I_6, F^T(x, y)/\sqrt{6}\}$ is a Kramers basis; at the 12 $F_6$-points there are 48 common unbiased lines and 16 third bases (2 equivalent to the isolated triple $T_0$/$T_3$, 14 in the continuous family). Additionally, `code/rust/sciences/physics/quantum_physics/mub/native/mub6_f6_chart.rs` confirms $F_6(x, y)$ is internally non-MU, so a 3rd basis comes from outside the family.
    - Therefore, **3rd-basis exclusion fails on $\{I_6, F^T(\alpha, \beta)/\sqrt{6}\}$**, and Slice 1 **must not** attempt to exclude a single 3rd unbiased vector.
-2. **What `fm/lean/math/DitaTorus.lean` actually checks (6 discrete triples):**
-   - Inspection of `fm/lean/math/DitaTorus.lean:65-109`, `DitaTorus/Seeds.lean:8-48`, and `DitaTorus/Boxes.lean:44-53` confirms that `Seed` enumerates **6 discrete 3-basis triples** (`f0_8`, `f8_0`, `f16_16`, `f0_16`, `f8_8`, `f16_0`), each given as 12 matrix columns $(F_6, Y_2 \otimes Q_a)$ under $\pm 1/1000$ entrywise Cartesian perturbation (`Neighborhood s r w b`), excluding a single 4th vector (`¬ OverlapBand (dot (c j) v).normSq` with $|p - 1/6| \le 1/40000$).
+2. **What `fm/lean/Math/DitaTorus.lean` actually checks (6 discrete triples):**
+   - Inspection of `fm/lean/Math/DitaTorus.lean:65-109`, `DitaTorus/Seeds.lean:8-48`, and `DitaTorus/Boxes.lean:44-53` confirms that `Seed` enumerates **6 discrete 3-basis triples** (`f0_8`, `f8_0`, `f16_16`, `f0_16`, `f8_8`, `f16_0`), each given as 12 matrix columns $(F_6, Y_2 \otimes Q_a)$ under $\pm 1/1000$ entrywise Cartesian perturbation (`Neighborhood s r w b`), excluding a single 4th vector (`¬ OverlapBand (dot (c j) v).normSq` with $|p - 1/6| \le 1/40000$).
    - Thus `DitaTorus.lean` does **not** cover the continuous 2-torus of pairs $\{I_6, F^T(\alpha, \beta)/\sqrt{6}\}$.
 3. **Why Slice 1 uses Direct Quartet Exclusion (+ optional `family_bounds` linkage):**
    - For a pair $\{I_6, H/\sqrt{6}\}$ with $H \in \mathcal{H}(B, \varepsilon)$, a 4-MUB quartet $\{I_6, H/\sqrt{6}, B_3/\sqrt{6}, B_4/\sqrt{6}\}$ requires two complete orthonormal bases $B_3, B_4$ of standard-flat vectors ($v_j = e^{2\pi i \phi_j}/\sqrt{6}$, $\phi_1 = 0$) that are all unbiased to $H/\sqrt{6}$ and mutually unbiased between $B_3$ and $B_4$.
@@ -83,7 +83,7 @@ The conclusion "$\{I_6, F^T(\alpha, \beta)/\sqrt{6}\}$ admits no 4-MUB quartet f
 1. **Unitary equivalences preserve 4-MUB extendibility:** Left and right multiplication by permutation matrices and diagonal unitaries $H \mapsto P_L D_L H D_R P_R$ maps $\{I_6, H/\sqrt{6}, B_3/\sqrt{6}, B_4/\sqrt{6}\}$ to $\{I_6, (P_L D_L H D_R P_R)/\sqrt{6}, (P_L D_L B_3)/\sqrt{6}, (P_L D_L B_4)/\sqrt{6}\}$, preserving orthonormality and all pairwise modulus-squared overlaps $|\langle u, w\rangle|^2$. This covers all $\Lambda$-translations and the linear symmetries $(\alpha, \beta) \mapsto (\beta, \alpha)$ and $(-\alpha, \beta - \alpha)$.
 2. **Antiunitary conjugation preserves 4-MUB extendibility:** Entrywise complex conjugation $H \mapsto \bar{H}$ maps any quartet $\{I_6, H/\sqrt{6}, B_3/\sqrt{6}, B_4/\sqrt{6}\}$ to $\{I_6, \bar{H}/\sqrt{6}, \bar{B}_3/\sqrt{6}, \bar{B}_4/\sqrt{6}\}$ because $|\langle \bar{u}, \bar{w}\rangle|^2 = |\overline{\langle u, w\rangle}|^2 = |\langle u, w\rangle|^2$. This covers $(\alpha, \beta) \mapsto (-\alpha, -\beta)$ in Lemma B.5.
 3. **Transposition symmetry (when swapping basis roles, CWT SM Prop S.6):** Replacing $H \mapsto H^T$ corresponds to exchanging the pair $\{I_6, H/\sqrt{6}\}$ via left multiplication by $H^*/\sqrt{6}$ followed by complex conjugation on vectors (since $(H/\sqrt{6})^* I_6 = H^*/\sqrt{6} = \overline{H^T}/\sqrt{6}$). In particular, $W$-equivalence in Lemma B.5 requires only permutations, diagonal unitaries, and entrywise conjugation on $F^T(\alpha, \beta)$; general transposition is additionally recorded for Slice 3 symmetry reductions.
-4. **Collar symmetry `holds_on` requirement:** Because $W$-generators in Lemma B.5 permute rows/columns, multiply rows/columns by unit-modulus scalars, and conjugate entrywise, each generator acts isometrically on the entrywise $L^\infty$ perturbation radius when expressed in uniform phase or real/imaginary box norm (permutation and conjugation preserve $\max_{j,k} \max(|\Delta \operatorname{Re}_{jk}|, |\Delta \operatorname{Im}_{jk}|)$, whereas non-axis-aligned unit-modulus scalar multiplication rotates $(\operatorname{Re}, \operatorname{Im})$ by angle $\theta$ and stretches an axis-aligned $[-\varepsilon, \varepsilon]^2$ box by at most $\sqrt{2}$). Therefore, to transport a tubular collar of radius $\varepsilon_{\mathrm{target}}$ from $\Omega_{\mathrm{FT}}$ to all of $\mathbb{T}^2$, the certified box collar radius $\varepsilon_{\mathrm{cert}}$ on $\Omega_{\mathrm{FT}}$ must satisfy $\varepsilon_{\mathrm{cert}} \ge \sqrt{2}\,\varepsilon_{\mathrm{target}}$ (or be expressed directly as an $L^\infty$ phase-plus-modulus ball invariant under $U(1)$ rotation).
+4. **Collar symmetry `holds_on` requirement:** Because $W$-generators in Lemma B.5 permute rows/columns, multiply rows/columns by unit-modulus scalars, and conjugate entrywise, each generator preserves the uniform phase radius and the maximum entrywise complex modulus distance (permutation and conjugation preserve $\max_{j,k} \max(|\Delta \operatorname{Re}_{jk}|, |\Delta \operatorname{Im}_{jk}|)$, whereas non-axis-aligned unit-modulus scalar multiplication rotates $(\operatorname{Re}, \operatorname{Im})$ by angle $\theta$ and stretches an axis-aligned $[-\varepsilon, \varepsilon]^2$ box by at most $\sqrt{2}$). Therefore, to transport a tubular collar of radius $\varepsilon_{\mathrm{target}}$ from $\Omega_{\mathrm{FT}}$ to all of $\mathbb{T}^2$, the certified box collar radius $\varepsilon_{\mathrm{cert}}$ on $\Omega_{\mathrm{FT}}$ must satisfy $\varepsilon_{\mathrm{cert}} \ge \sqrt{2}\,\varepsilon_{\mathrm{target}}$ (or be expressed directly as an $L^\infty$ phase-plus-modulus ball invariant under $U(1)$ rotation).
 
 ---
 
@@ -98,7 +98,7 @@ Direct inspection of `experiments/product_paper_ripper/mub6_classification/evide
 | `fourier-shell.json` | 1,673 | Replay receipt (`plan7.json`, `nodes: 505713`, `OUTSIDE: 90005`, `CORE: 272`, `SHELL: 383829`, `original_radius_hex: "0x1.0a3d70a3d70a4p-3"`, `core_status: "CERTIFIED"`) | `shell_required == shell_tested == shell_closed == 383829`, zero unresolved/untested cells, SHA-256 digest | **No** cell coordinates or shell rows (`fourier-shell-rows.tar` lives in external release `tc-certificates-2026-11-03`) |
 | `jaswal-assembly-lists.zip` | 7,235 | 9 ASCII integer ID files (`L_g13.txt` 1,194; `L016.txt` 371; `final_2c.txt` 714; `new016_2c.txt` 264; `S1.txt` 3; `S2.txt` 26; `S3.txt` 1; `k5_records.txt` 483; `k6_records.txt` 74) | Exact disjoint partition of 1,565 survivor IDs in `0..8629`, index splits `< 5934 <=`, SHA-256 digest | **No** 30D matrix phase centers or radii (live in external Zenodo `23991125`) |
 
-**Design consequence:** `mub_n6_cover` generates all primary mathematical cover certificates **self-contained from exact algebraic and trigonometric equations** (Slices 1, 2, and 3) rather than depending on absent 3.29 GB external tarballs, while providing a deterministic Rust verifier for the four local `evidence/` SHA-256 digests and structural invariants.
+**Planned evidence replay.** The later slices will generate cover certificates from exact algebraic and trigonometric equations and check the SHA-256 digests and structural invariants of the four local evidence files.
 
 ---
 
@@ -106,61 +106,72 @@ Direct inspection of `experiments/product_paper_ripper/mub6_classification/evide
 
 ### 5.1 `ExactCoverTreeV1` JSON Schema
 
-All rational numbers are serialized as exact reduced integer pairs `{"num": "<int>", "den": "<pos_int>"}` (`den > 0`, `gcd(|num|, den) = 1`) so that Lean 4 parses/reflects exact `ℚ` values with zero decimal or binary floating-point conversion:
+Each rational uses a reduced numerator and a positive denominator, both encoded as canonical integer strings. An interval stores these pairs in its lower and upper endpoint fields.
+
+A single-leaf fixture exercises the partition and manifest checks. Its margin is supplied by the fixture.
 
 ```json
 {
   "schema": "ExactCoverTreeV1",
-  "dimension": 2,
+  "dimension": 1,
   "domain": [
-    { "lo_num": "-1", "lo_den": "12", "hi_num": "0", "hi_den": "1" },
-    { "lo_num": "0", "lo_den": "1", "hi_num": "1", "hi_den": "6" }
+    {
+      "lo_num": "0",
+      "lo_den": "1",
+      "hi_num": "1",
+      "hi_den": "1"
+    }
   ],
-  "min_margin": { "num": "1", "den": "1000000" },
+  "min_margin": {
+    "num": "1",
+    "den": "10"
+  },
   "tree": {
-    "Split": {
-      "dim": 0,
-      "cut_num": "-1",
-      "cut_den": "24",
-      "left": {
-        "Leaf": {
-          "box_bounds": [
-            { "lo_num": "-1", "lo_den": "12", "hi_num": "-1", "hi_den": "24" },
-            { "lo_num": "0", "lo_den": "1", "hi_num": "1", "hi_den": "6" }
-          ],
-          "tag": "QuartetBipartiteCliqueExclusion",
-          "margin": { "num": "1", "den": "500000" },
-          "witness": {
-            "kind": "Bipartite6Clique",
-            "label_count": 48,
-            "max_clique_pair_tested": true,
-            "ray_cover_leaf_count": 1240
-          }
+    "Leaf": {
+      "box_bounds": [
+        {
+          "lo_num": "0",
+          "lo_den": "1",
+          "hi_num": "1",
+          "hi_den": "1"
         }
+      ],
+      "tag": "OverlapGap",
+      "margin": {
+        "num": "1",
+        "den": "10"
       },
-      "right": { "..." : "..." }
+      "witness": {
+        "kind": "ResidualBound",
+        "summary": "Synthetic partition fixture"
+      }
     }
   },
-  "leaf_count": 2,
-  "sha256_manifest": "<64-char lowercase hex>"
+  "leaf_count": 1,
+  "sha256_manifest": "6d1cb3ea98b13b9012144ce18b4c4ba529d0b9ab1d34fd88a6f31e53a4baf83f"
 }
 ```
 
-#### Mandatory Cover Invariants (Fail-Closed in Rust and Lean)
+#### What the Rust receipt checks
+
+The `PartitionAndSuppliedWitnessData` receipt records an exact partition of the given domain. Its minimum is taken from the declared leaf margins. A residual summary supplies text. For a clique witness the checker recomputes pairwise interval overlap and searches the graph on the supplied labels. The ray-cover leaf count is a declaration. A parameter-box exclusion still requires a replay covering every candidate ray for that box and deriving the stated residual margin or the complete list of surviving labels.
+
 1. **Domain & dimension match:** `domain.len() == dimension > 0`, and every interval satisfies `lo < hi` (`lo_num * hi_den < hi_num * lo_den`, `den > 0`).
 2. **Exact split gluing (zero gaps, zero overlaps):** Every `Split { dim, cut, left, right }` satisfies `dim < dimension`, `lo[dim] < cut < hi[dim]` strictly, `left` has exact bounding box with `hi[dim] = cut`, and `right` has exact bounding box with `lo[dim] = cut`.
 3. **Volume conservation & pairwise interior disjointness:** Checked independently over the flattened leaf list (`sum(vol(leaf)) == vol(domain)` in exact `BigRational`, plus pairwise disjoint interiors).
 4. **Strict positive margin:** Every `Leaf` satisfies `margin > 0` (`num > 0`, `den > 0`) and `margin >= min_margin > 0`. Boundary equality (`margin == 0`) is rejected.
-5. **Typed witness completeness & custody:** Every `Leaf` carries a recognized witness tag (`OverlapGap`, `HadamardOrthogonalityDefect`, `QuartetBipartiteCliqueExclusion`, `NoThirdBasis6Clique`, `KrawczykContraction`, `StrictSeedNegativeR`, `TriangleExterior`), zero empty leaf lists are accepted, and `sha256_manifest` commits deterministically to the canonical header, domain, margins, and pre-order leaf sequence.
+5. **Witness format and manifest:** Every `Leaf` carries a recognized witness tag (`OverlapGap`, `HadamardOrthogonalityDefect`, `QuartetBipartiteCliqueExclusion`, `NoThirdBasis6Clique`, `KrawczykContraction`, `StrictSeedNegativeR`, `TriangleExterior`), zero empty leaf lists are accepted, and `sha256_manifest` commits deterministically to the canonical header, domain, margins, and pre-order leaf sequence.
 6. **Adversarial mutation suite:** Every certificate loader/verifier ships negative tests mutating a margin to `0`, dropping a leaf, shifting a split coordinate out of `(lo, hi)`, overflowing parent bounds, and altering a witness tag/column, asserting each mutation fails closed.
 
-### 5.2 Lean 4 Reflection Kernel Boundary (`fm/lean/MUBN6Full/`)
+### 5.2 Planned Lean 4 Reflection Kernel (`fm/lean/MUB/`)
 
-`fm/lean/MUBN6Full/` is an isolated Lake package on `leanprover/lean4:v4.34.1` pinning **only** `mathlib4` @ `d13f23b723b8a846827a245b89c10fc7d3f11612` (`autoImplicit = false`, zero edits to root `lakefile.toml`, `fm/lean/MUB/*`, or `fm/lean/math/*`):
+`fm/lean/MUB/` is an independent Lake package for the bridge and smoke targets. It pins Lean and Mathlib v4.36.0 with `autoImplicit = false`. The root workspace registers its core MUB modules separately:
 
-1. **`MUBN6Full/Model.lean`:** Defines `IsMUBFamily`, `Attainable`, `MatrixMUBFamily`, establishes `attainable_iff` (matching `MUB.OpenAIBridge`), and constructs **`attainable_three : Attainable 3`** ($N(6) \ge 3$) via the tensor product of qubit and qutrit MUB triples with zero `sorryAx`.
-2. **`MUBN6Full/IntervalSoundness.lean`:** Defines `RatInterval` (`lo ≤ hi : ℚ`) and `ComplexRatBox`, establishes soundness of interval arithmetic against `ℝ` and `ℂ`, establishes certified rational Taylor polynomial enclosures for $\cos(2\pi\theta)$ and $\sin(2\pi\theta)$ with explicit rational remainder bounds, and establishes strict box-exclusion soundness ($U < 1/6 \lor 1/6 < L \implies |\langle h_j, v\rangle|^2 \neq 1/6$).
-3. **`MUBN6Full/CoverTreeSoundness.lean`:** Defines inductive `CoverTree` matching `ExactCoverTreeV1`, establishes zero-gap topological gluing (`checkTree B tree = true → ∀ x ∈ B, ... → False`), and establishes soundness of the 12-label bipartite 6-clique quartet-exclusion check (and 6-clique 3rd-basis exclusion check).
-4. **`MUBN6Full/ReflectedSlices.lean`:** Uses **pure Lean kernel reduction (`decide` — NEVER `native_decide`)** to kernel-check emitted exact rational `ExactCoverTreeV1` certificate slices from `fm/lean/MUBN6Full/certs/`, paired with a `#print axioms` census confirming dependencies strictly within `{propext, Classical.choice, Quot.sound}` (zero `sorryAx`, zero `Lean.ofReduceBool`, zero custom axioms).
+At B0+B1, the smoke module proves `Complex.normSq (1 : ℂ) = 1` by simplification. The following modules and their theorems are planned.
 
-**Trust boundary statement:** Theorems reflected in `ReflectedSlices.lean` depend only on Lean's kernel (`{propext, Classical.choice, Quot.sound}`) and the mathematical statement proved in `Model.lean` / `IntervalSoundness.lean` / `CoverTreeSoundness.lean`. Certificate slices checked only by the Rust `mub_n6_cover` engine (before or beyond Lean kernel memory budgets) are recorded separately in `FRONTIER_LEDGER.md` as zero-float 256-bit Rust-verified certificates, never conflated with Lean-reflected theorems.
+1. **`fm/lean/MUB/Model.lean`:** Defines `IsMUBFamily`, `Attainable`, `MatrixMUBFamily`, establishes `attainable_iff` (matching `MUB.OpenAIBridge`), and constructs **`attainable_three : Attainable 3`** ($N(6) \ge 3$) via the tensor product of qubit and qutrit MUB triples with zero `sorryAx`.
+2. **`fm/lean/MUB/IntervalSoundness.lean`:** Defines `RatInterval` (`lo ≤ hi : ℚ`) and `ComplexRatBox`, establishes soundness of interval arithmetic against `ℝ` and `ℂ`, establishes certified rational Taylor polynomial enclosures for $\cos(2\pi\theta)$ and $\sin(2\pi\theta)$ with explicit rational remainder bounds, and establishes strict box-exclusion soundness ($U < 1/6 \lor 1/6 < L \implies |\langle h_j, v\rangle|^2 \neq 1/6$).
+3. **`fm/lean/MUB/CoverTreeSoundness.lean`:** Defines inductive `CoverTree` matching `ExactCoverTreeV1`, establishes zero-gap topological gluing (`checkTree B tree = true → ∀ x ∈ B, ... → False`), and establishes soundness of the 12-label bipartite 6-clique quartet-exclusion check (and 6-clique 3rd-basis exclusion check).
+4. **`fm/lean/MUB/ReflectedSlices.lean`:** Uses **pure Lean kernel reduction (`decide` — NEVER `native_decide`)** to kernel-check emitted exact rational `ExactCoverTreeV1` certificate slices from `fm/lean/MUB/`, paired with a `#print axioms` census confirming dependencies strictly within `{propext, Classical.choice, Quot.sound}` (zero `sorryAx`, zero `Lean.ofReduceBool`, zero custom axioms).
+
+**Planned reflection.** Each future reflected slice needs a kernel-checked theorem linking its data to the MUB statement and a printed axiom census. Rust partition receipts and local graph results alone leave this obligation open.

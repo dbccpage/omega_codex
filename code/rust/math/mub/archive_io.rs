@@ -2,7 +2,7 @@
 //!
 //! Designed strictly within `omega_mub_math`'s locked dependency closure (`flate2`, `sha2`,
 //! `num-bigint`, `num-rational`, `num-traits`) so `Cargo.lock` stays byte-identical.
-//! Supports both in-memory and streaming `FileExt::read_exact_at` Central-Directory ZIP
+//! Supports both in-memory and streaming cross-platform positioned-read Central-Directory ZIP
 //! reading, Git LFS pointer detection, NumPy `.npy` v1.0 `<i8` 2D decoding, and verbatim
 //! RFC 8259 JSON parsing with zero floating-point conversions.
 //!
@@ -13,8 +13,7 @@
 
 use std::collections::BTreeMap;
 use std::fs::File;
-use std::io::Read;
-use std::os::unix::fs::FileExt;
+use std::io::{self, Read};
 use std::path::Path;
 
 use flate2::read::{DeflateDecoder, GzDecoder};
@@ -82,15 +81,13 @@ pub(crate) fn sha256_hex(bytes: &[u8]) -> String {
 }
 
 /// Streaming lowercase hexadecimal SHA-256 digest of an on-disk file (64 KiB buffer).
-pub(crate) fn sha256_file(path: &Path) -> Result<String, String> {
-    let mut file = File::open(path)
-        .map_err(|err| format!("failed to open {}: {err}", path.display()))?;
+pub(crate) fn sha256_reader(mut file: impl Read) -> Result<String, String> {
     let mut hasher = Sha256::new();
     let mut buf = [0u8; 65_536];
     loop {
         let n = file
             .read(&mut buf)
-            .map_err(|err| format!("failed reading {}: {err}", path.display()))?;
+            .map_err(|err| format!("failed hashing archive: {err}"))?;
         if n == 0 {
             break;
         }
@@ -120,7 +117,7 @@ pub(crate) fn gunzip_bytes(bytes: &[u8]) -> Result<Vec<u8>, String> {
 }
 
 // ---------------------------------------------------------------------------
-// Central-Directory ZIP readers (in-memory & streaming pread)
+// Central-Directory ZIP readers (in-memory & streaming positioned reads)
 // ---------------------------------------------------------------------------
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -412,21 +409,120 @@ impl<'a> ZipBytesArchive<'a> {
     }
 }
 
-/// Streaming Central-Directory ZIP reader backed by `FileExt::read_exact_at`.
+/// Fill `buf` completely starting at `offset` using a positioned-read primitive
+/// `read_at(dst, off) -> io::Result<usize>` that may return short reads or `Interrupted`.
 ///
-/// Shares safely across `std::thread::scope` workers (`File` is `Sync` on Unix) and keeps
-/// peak memory low even on 184+ MiB archives such as `family-minimum.zip`.
+/// Advances `offset.checked_add(filled as u64)` explicitly on every iteration so
+/// concurrent workers sharing `&File` never rely on an implicit cursor.
+pub(crate) fn read_exact_at_loop<F>(
+    mut buf: &mut [u8],
+    offset: u64,
+    mut read_at: F,
+) -> io::Result<()>
+where
+    F: FnMut(&mut [u8], u64) -> io::Result<usize>,
+{
+    let mut filled: usize = 0;
+    while !buf.is_empty() {
+        let current_offset = offset.checked_add(filled as u64).ok_or_else(|| {
+            io::Error::new(
+                io::ErrorKind::InvalidInput,
+                "positioned read offset overflow",
+            )
+        })?;
+        match read_at(buf, current_offset) {
+            Ok(0) => {
+                return Err(io::Error::new(
+                    io::ErrorKind::UnexpectedEof,
+                    "failed to fill whole buffer during positioned read",
+                ));
+            }
+            Ok(n) => {
+                if n > buf.len() {
+                    return Err(io::Error::new(
+                        io::ErrorKind::InvalidData,
+                        "positioned read returned more bytes than buffer length",
+                    ));
+                }
+                filled = filled.checked_add(n).ok_or_else(|| {
+                    io::Error::new(
+                        io::ErrorKind::InvalidInput,
+                        "positioned read filled byte count overflow",
+                    )
+                })?;
+                buf = &mut buf[n..];
+            }
+            Err(err) if err.kind() == io::ErrorKind::Interrupted => continue,
+            Err(err) => return Err(err),
+        }
+    }
+    Ok(())
+}
+
+#[cfg(unix)]
+fn read_file_exact_at(file: &File, buf: &mut [u8], offset: u64) -> io::Result<()> {
+    use std::os::unix::fs::FileExt;
+    file.read_exact_at(buf, offset)
+}
+
+#[cfg(windows)]
+fn read_file_exact_at(file: &File, buf: &mut [u8], offset: u64) -> io::Result<()> {
+    use std::os::windows::fs::FileExt;
+    read_exact_at_loop(buf, offset, |dst, off| file.seek_read(dst, off))
+}
+
+#[cfg(not(any(unix, windows)))]
+fn read_file_exact_at(
+    file: &File,
+    io_lock: &std::sync::Mutex<()>,
+    buf: &mut [u8],
+    offset: u64,
+) -> io::Result<()> {
+    use std::io::{Seek, SeekFrom};
+    let _guard = io_lock
+        .lock()
+        .map_err(|_| io::Error::other("positioned-read fallback lock poisoned"))?;
+    read_exact_at_loop(buf, offset, |dst, off| {
+        let mut f = file;
+        f.seek(SeekFrom::Start(off))?;
+        f.read(dst)
+    })
+}
+
+/// Streaming Central-Directory ZIP reader backed by cross-platform positioned reads
+/// (`pread` on Unix, `seek_read` loop on Windows, mutex-serialized `Seek + Read` elsewhere).
+///
+/// Shares safely across `std::thread::scope` workers (`File` is `Sync` on Unix and Windows)
+/// and keeps peak memory low even on 184+ MiB archives such as `family-minimum.zip`.
 pub(crate) struct ZipFileArchive {
     file: File,
+    #[cfg(not(any(unix, windows)))]
+    io_lock: std::sync::Mutex<()>,
     file_len: u64,
     entries: Vec<ZipEntry>,
     index: BTreeMap<String, usize>,
 }
 
 impl ZipFileArchive {
+    #[cfg(any(unix, windows))]
+    fn read_at_exact(&self, buf: &mut [u8], offset: u64) -> io::Result<()> {
+        read_file_exact_at(&self.file, buf, offset)
+    }
+
+    #[cfg(not(any(unix, windows)))]
+    fn read_at_exact(&self, buf: &mut [u8], offset: u64) -> io::Result<()> {
+        read_file_exact_at(&self.file, &self.io_lock, buf, offset)
+    }
+
     pub(crate) fn open(path: &Path) -> Result<Self, String> {
         let file = File::open(path)
             .map_err(|err| format!("failed to open ZIP {}: {err}", path.display()))?;
+        Self::from_file(file, path)
+    }
+
+    pub(crate) fn from_file(file: File, path: &Path) -> Result<Self, String> {
+        #[cfg(not(any(unix, windows)))]
+        let io_lock = std::sync::Mutex::new(());
         let file_len = file
             .metadata()
             .map_err(|err| format!("failed to stat ZIP {}: {err}", path.display()))?
@@ -437,16 +533,26 @@ impl ZipFileArchive {
         let tail_len = file_len.min(65_557) as usize;
         let tail_off = file_len - tail_len as u64;
         let mut tail = vec![0u8; tail_len];
-        file.read_exact_at(&mut tail, tail_off)
-            .map_err(|err| format!("failed reading EOCD of {}: {err}", path.display()))?;
+        #[cfg(any(unix, windows))]
+        let tail_res = read_file_exact_at(&file, &mut tail, tail_off);
+        #[cfg(not(any(unix, windows)))]
+        let tail_res = read_file_exact_at(&file, &io_lock, &mut tail, tail_off);
+        tail_res.map_err(|err| format!("failed reading EOCD of {}: {err}", path.display()))?;
         let eocd = parse_eocd(&tail, file_len)?;
         let mut cd_bytes = vec![0u8; eocd.cd_size as usize];
-        file.read_exact_at(&mut cd_bytes, eocd.cd_offset)
-            .map_err(|err| format!("failed reading central directory of {}: {err}", path.display()))?;
+        #[cfg(any(unix, windows))]
+        let cd_res = read_file_exact_at(&file, &mut cd_bytes, eocd.cd_offset);
+        #[cfg(not(any(unix, windows)))]
+        let cd_res = read_file_exact_at(&file, &io_lock, &mut cd_bytes, eocd.cd_offset);
+        cd_res.map_err(|err| {
+            format!("failed reading central directory of {}: {err}", path.display())
+        })?;
         let (entries, index) =
             parse_central_directory(&cd_bytes, eocd.total_entries, file_len)?;
         Ok(Self {
             file,
+            #[cfg(not(any(unix, windows)))]
+            io_lock,
             file_len,
             entries,
             index,
@@ -463,8 +569,7 @@ impl ZipFileArchive {
 
     pub(crate) fn read_member_entry(&self, entry: &ZipEntry) -> Result<Vec<u8>, String> {
         let mut local_hdr = [0u8; 30];
-        self.file
-            .read_exact_at(&mut local_hdr, entry.local_header_offset)
+        self.read_at_exact(&mut local_hdr, entry.local_header_offset)
             .map_err(|err| format!("failed reading local header for {}: {err}", entry.name))?;
         if &local_hdr[0..4] != b"PK\x03\x04" {
             return Err(format!(
@@ -487,8 +592,7 @@ impl ZipFileArchive {
             return Err(format!("ZIP member {} payload extends past EOF", entry.name));
         }
         let mut comp = vec![0u8; entry.comp_size as usize];
-        self.file
-            .read_exact_at(&mut comp, data_start)
+        self.read_at_exact(&mut comp, data_start)
             .map_err(|err| format!("failed reading payload for {}: {err}", entry.name))?;
         decompress_entry_payload(entry, &comp)
     }
@@ -526,13 +630,7 @@ pub(crate) fn parse_npy_i64_2d(bytes: &[u8]) -> Result<(usize, usize, Vec<i64>),
     }
     let header = std::str::from_utf8(&bytes[10..payload_start])
         .map_err(|err| format!("NPY header is not valid ASCII/UTF-8: {err}"))?;
-    if !header.contains("'descr': '<i8'") && !header.contains("\"descr\": \"<i8\"") {
-        return Err(format!("NPY dtype is not '<i8': {header:?}"));
-    }
-    if !header.contains("'fortran_order': False") && !header.contains("\"fortran_order\": False") {
-        return Err(format!("NPY array must have fortran_order False: {header:?}"));
-    }
-    let (rows, cols) = parse_npy_shape_2d(header)?;
+    let (rows, cols) = parse_npy_header(header)?;
     let expected_count = rows
         .checked_mul(cols)
         .ok_or_else(|| "NPY shape element count overflow".to_string())?;
@@ -555,35 +653,48 @@ pub(crate) fn parse_npy_i64_2d(bytes: &[u8]) -> Result<(usize, usize, Vec<i64>),
     Ok((rows, cols, values))
 }
 
-fn parse_npy_shape_2d(header: &str) -> Result<(usize, usize), String> {
-    let key_pos = header
-        .find("'shape'")
-        .or_else(|| header.find("\"shape\""))
-        .ok_or_else(|| format!("NPY header missing 'shape': {header:?}"))?;
-    let rest = &header[key_pos..];
-    let open = rest
-        .find('(')
-        .ok_or_else(|| format!("NPY shape missing '(': {header:?}"))?;
-    let after_open = &rest[open + 1..];
-    let close = after_open
-        .find(')')
-        .ok_or_else(|| format!("NPY shape missing ')': {header:?}"))?;
-    let inner = &after_open[..close];
-    let parts: Vec<&str> = inner
-        .split(',')
-        .map(str::trim)
-        .filter(|part| !part.is_empty())
-        .collect();
-    if parts.len() != 2 {
-        return Err(format!("expected 2D NPY shape, got ({inner})"));
+/// The v1.0 header is a Python dictionary literal. Consume each key and value once
+/// so a repeated dtype, storage order, or shape cannot override its checked value.
+fn parse_npy_header(header: &str) -> Result<(usize, usize), String> {
+    let mut fields = header.trim().strip_prefix('{').and_then(|s| s.strip_suffix('}'))
+        .ok_or("expected an NPY header dictionary")?.trim();
+    let mut dtype_seen = false;
+    let mut order_seen = false;
+    let mut shape = None;
+    while !fields.is_empty() {
+        let (key, value) = fields.split_once(':').ok_or("expected an NPY key and value")?;
+        let value = value.trim_start();
+        let rest = match key.trim() {
+            "'descr'" | "\"descr\"" if !dtype_seen => {
+                dtype_seen = true;
+                value.strip_prefix("'<i8'").or_else(|| value.strip_prefix("\"<i8\""))
+                    .ok_or("expected NPY dtype <i8")?
+            }
+            "'fortran_order'" | "\"fortran_order\"" if !order_seen => {
+                order_seen = true;
+                value.strip_prefix("False").ok_or("expected row-major NPY array")?
+            }
+            "'shape'" | "\"shape\"" if shape.is_none() => {
+                let (dims, rest) = value.strip_prefix('(').and_then(|s| s.split_once(')'))
+                    .ok_or("expected a shape tuple")?;
+                let dims = dims.trim_end();
+                let (rows, cols) = dims.strip_suffix(',').unwrap_or(dims)
+                    .split_once(',').ok_or("expected a two-dimensional shape")?;
+                shape = Some((rows.trim().parse().map_err(|_| "invalid NPY row count")?,
+                              cols.trim().parse().map_err(|_| "invalid NPY column count")?));
+                rest
+            }
+            key => return Err(format!("unexpected or repeated NPY key {key}")),
+        };
+        let rest = rest.trim_start();
+        fields = if rest.is_empty() { rest } else {
+            rest.strip_prefix(',').ok_or("expected a comma after NPY value")?.trim_start()
+        };
     }
-    let rows = parts[0]
-        .parse::<usize>()
-        .map_err(|err| format!("invalid NPY row count {:?}: {err}", parts[0]))?;
-    let cols = parts[1]
-        .parse::<usize>()
-        .map_err(|err| format!("invalid NPY col count {:?}: {err}", parts[1]))?;
-    Ok((rows, cols))
+    if !dtype_seen || !order_seen {
+        return Err("NPY dtype or storage order missing".into());
+    }
+    shape.ok_or_else(|| "NPY shape missing".into())
 }
 
 // ---------------------------------------------------------------------------
@@ -1277,6 +1388,14 @@ mod tests {
         assert_eq!((r, c), (2, 3));
         assert_eq!(vals, vec![-5, 0, 7, 131_072, -999_999_999_999, 42]);
 
+        for bad in [
+            "{'descr': '<i8', 'descr': '>i8', 'shape': (2, 3), 'fortran_order': False}",
+            "{'descr': '<i8', 'shape': (2,,3), 'fortran_order': False}",
+            "{'descr': '<i8', 'shape': (2,3), 'fortran_order': Falsehood}",
+        ] {
+            assert!(parse_npy_header(bad).is_err(), "{bad}");
+        }
+
         let mut bad_magic = buf.clone();
         bad_magic[0] = 0;
         assert!(parse_npy_i64_2d(&bad_magic).is_err());
@@ -1286,14 +1405,14 @@ mod tests {
     }
 
     #[test]
-    fn streaming_zip_file_archive_matches_bytes_archive_and_sha256_file() {
+    fn streaming_zip_file_archive_matches_bytes_archive_and_digest() {
         let kit = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
             .ancestors()
             .nth(4)
             .expect("repo root")
             .join("experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip");
         assert!(detect_lfs_pointer_file(&kit).expect("stat ok").is_none());
-        let file_sha = sha256_file(&kit).expect("sha256_file");
+        let file_sha = sha256_reader(File::open(&kit).unwrap()).expect("sha256_reader");
         let raw = std::fs::read(&kit).expect("read");
         assert_eq!(file_sha, sha256_hex(&raw));
 
@@ -1391,5 +1510,161 @@ mod tests {
                 "error for {label} should mention ZIP64, got: {err}"
             );
         }
+    }
+
+    #[test]
+    fn read_exact_at_loop_handles_short_reads_and_interrupted_retries() {
+        let source: Vec<u8> = (0u8..40).collect();
+        let mut out = vec![0u8; 23];
+        let mut seen_offsets = Vec::new();
+        let mut call_idx = 0usize;
+        let plan: [Result<usize, io::ErrorKind>; 6] = [
+            Err(io::ErrorKind::Interrupted),
+            Ok(3),
+            Ok(5),
+            Err(io::ErrorKind::Interrupted),
+            Ok(2),
+            Ok(13),
+        ];
+
+        read_exact_at_loop(&mut out, 7, |dst, off| {
+            seen_offsets.push(off);
+            let step = plan[call_idx];
+            call_idx += 1;
+            match step {
+                Ok(n) => {
+                    let start = off as usize;
+                    dst[..n].copy_from_slice(&source[start..start + n]);
+                    Ok(n)
+                }
+                Err(kind) => Err(io::Error::new(kind, "simulated transient error")),
+            }
+        })
+        .expect("short-read and Interrupted loop should succeed");
+
+        assert_eq!(call_idx, 6);
+        assert_eq!(seen_offsets, vec![7, 7, 10, 15, 15, 17]);
+        assert_eq!(out, source[7..30]);
+    }
+
+    #[test]
+    fn read_exact_at_loop_returns_unexpected_eof_on_zero_byte_short_read() {
+        let mut out = vec![0u8; 10];
+        let mut calls = 0usize;
+        let err = read_exact_at_loop(&mut out, 5, |dst, off| {
+            calls += 1;
+            if calls == 1 {
+                assert_eq!(off, 5);
+                dst[..4].copy_from_slice(&[1, 2, 3, 4]);
+                Ok(4)
+            } else {
+                assert_eq!(off, 9);
+                Ok(0)
+            }
+        })
+        .expect_err("premature Ok(0) must return UnexpectedEof");
+        assert_eq!(err.kind(), io::ErrorKind::UnexpectedEof);
+        assert_eq!(calls, 2);
+    }
+
+    #[test]
+    fn read_exact_at_loop_propagates_non_interrupted_errors() {
+        let mut out = vec![0u8; 8];
+        let mut calls = 0usize;
+        let err = read_exact_at_loop(&mut out, 0, |_dst, _off| {
+            calls += 1;
+            Err(io::Error::new(
+                io::ErrorKind::PermissionDenied,
+                "access denied",
+            ))
+        })
+        .expect_err("non-Interrupted error must propagate immediately");
+        assert_eq!(err.kind(), io::ErrorKind::PermissionDenied);
+        assert_eq!(calls, 1);
+    }
+
+    #[test]
+    fn read_exact_at_loop_rejects_offset_overflow() {
+        let mut out = [0u8; 3];
+        let mut calls = 0usize;
+        let err = read_exact_at_loop(&mut out, u64::MAX - 1, |dst, off| {
+            calls += 1;
+            assert_eq!(off, u64::MAX - 1);
+            dst[..2].copy_from_slice(&[0xaa, 0xbb]);
+            Ok(2)
+        })
+        .expect_err("offset overflow past u64::MAX must fail with InvalidInput");
+        assert_eq!(err.kind(), io::ErrorKind::InvalidInput);
+        assert_eq!(calls, 1);
+
+        let mut out2 = [0u8; 2];
+        let err2 = read_exact_at_loop(&mut out2, u64::MAX, |dst, off| {
+            assert_eq!(off, u64::MAX);
+            dst[0] = 0xcc;
+            Ok(1)
+        })
+        .expect_err("offset u64::MAX + 1 must fail with InvalidInput");
+        assert_eq!(err2.kind(), io::ErrorKind::InvalidInput);
+    }
+
+    #[test]
+    fn read_exact_at_loop_rejects_oversized_return() {
+        let mut out = [0u8; 4];
+        let err = read_exact_at_loop(&mut out, 12, |dst, off| {
+            assert_eq!(off, 12);
+            Ok(dst.len() + 1)
+        })
+        .expect_err("oversized byte count must fail with InvalidData");
+        assert_eq!(err.kind(), io::ErrorKind::InvalidData);
+    }
+
+    #[test]
+    fn read_exact_at_loop_empty_buffer_succeeds_without_calls() {
+        let mut calls = 0usize;
+        read_exact_at_loop(&mut [], 12345, |_dst, _off| {
+            calls += 1;
+            Ok(0)
+        })
+        .expect("empty buffer should succeed with zero calls");
+        assert_eq!(calls, 0);
+    }
+
+    #[test]
+    fn zip_file_archive_concurrent_positioned_reads_under_thread_scope() {
+        let kit = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .nth(4)
+            .expect("repo root")
+            .join("experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip");
+        let raw = std::fs::read(&kit).expect("read kit bytes");
+        let in_mem = ZipBytesArchive::from_bytes(&raw).expect("open bytes zip");
+        let streamed = ZipFileArchive::open(&kit).expect("open file zip");
+        let entries = streamed.entries();
+        assert!(!entries.is_empty());
+
+        std::thread::scope(|scope| {
+            let mut handles = Vec::new();
+            for worker in 0..4usize {
+                let archive_ref = &streamed;
+                let mem_ref = &in_mem;
+                handles.push(scope.spawn(move || {
+                    for round in 0..4usize {
+                        for idx in 0..entries.len() {
+                            let target_idx = (idx + worker + round) % entries.len();
+                            let entry = &entries[target_idx];
+                            let got = archive_ref
+                                .read_member_entry(entry)
+                                .expect("concurrent positioned read");
+                            let expected =
+                                mem_ref.read_member(&entry.name).expect("reference read");
+                            assert_eq!(got, expected);
+                        }
+                    }
+                }));
+            }
+            for h in handles {
+                h.join().expect("worker panicked");
+            }
+        });
     }
 }

@@ -3,7 +3,7 @@
     {
       "content_sha256": "6d42bea3633227141cd1c6d17c1e2cc2edaf4e02d19cd6bbafc4c094c11db79f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/CycleWords.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/CycleWords.lean",
       "role": "document_reference"
     },
     {

@@ -1,0 +1,818 @@
+{
+  "accepted_without_mapping": [
+    {
+      "git_blob": "bd0e748369214d400eec18c2a95ca7538140ce4d",
+      "line": 132,
+      "name": "OmegaCodex.NumberTheory.FermatPrimes.fact",
+      "path": "fm/lean/Math/NumberTheory/FermatPrimes.lean",
+      "translation": {
+        "equation_probe": "accepted",
+        "reason": "equations accepted; no registered Rust mapping",
+        "status": "unreviewed"
+      }
+    }
+  ],
+  "by_subject": {
+    ".": {
+      "candidate_owner_files": 22,
+      "complete_files": 1,
+      "confirmed_owner_files": 1,
+      "declarations": 300,
+      "definitions": 81,
+      "files": 24,
+      "noncomputable_definitions": 33,
+      "other_declarations": 13,
+      "package_files": 1,
+      "partial_files": 23,
+      "pending_definitions": 48,
+      "proofs": 206,
+      "source_bytes": 458653,
+      "unresolved_owner_files": 1,
+      "zero_declaration_files": 6
+    },
+    "Algebra": {
+      "complete_files": 54,
+      "confirmed_owner_files": 26,
+      "declarations": 21999,
+      "definitions": 7413,
+      "files": 2130,
+      "noncomputable_definitions": 564,
+      "other_declarations": 2245,
+      "partial_files": 2076,
+      "pending_definitions": 6849,
+      "proofs": 12341,
+      "source_bytes": 13617742,
+      "unresolved_owner_files": 2104,
+      "zero_declaration_files": 64
+    },
+    "AlgebraicGeometry": {
+      "complete_files": 767,
+      "confirmed_owner_files": 18,
+      "declarations": 118617,
+      "definitions": 33146,
+      "files": 24373,
+      "noncomputable_definitions": 1410,
+      "other_declarations": 9989,
+      "partial_files": 23606,
+      "pending_definitions": 31736,
+      "proofs": 75482,
+      "source_bytes": 122041884,
+      "unresolved_owner_files": 24355,
+      "zero_declaration_files": 80
+    },
+    "AlgebraicTopology": {
+      "complete_files": 18,
+      "declarations": 8581,
+      "definitions": 2536,
+      "files": 625,
+      "noncomputable_definitions": 149,
+      "other_declarations": 565,
+      "partial_files": 607,
+      "pending_definitions": 2387,
+      "proofs": 5480,
+      "source_bytes": 6697701,
+      "unresolved_owner_files": 625,
+      "zero_declaration_files": 2
+    },
+    "Algorithms": {
+      "complete_files": 794,
+      "confirmed_owner_files": 2,
+      "declarations": 61086,
+      "definitions": 17656,
+      "files": 3978,
+      "noncomputable_definitions": 876,
+      "other_declarations": 6435,
+      "partial_files": 3184,
+      "pending_definitions": 16780,
+      "proofs": 36995,
+      "source_bytes": 36176819,
+      "unresolved_owner_files": 3976,
+      "zero_declaration_files": 6
+    },
+    "Analysis": {
+      "complete_files": 3363,
+      "confirmed_owner_files": 193,
+      "declarations": 1056221,
+      "definitions": 778966,
+      "files": 29465,
+      "noncomputable_definitions": 273620,
+      "other_declarations": 10232,
+      "partial_files": 26102,
+      "pending_definitions": 505346,
+      "proofs": 267023,
+      "source_bytes": 522963389,
+      "unresolved_owner_files": 29272,
+      "zero_declaration_files": 2566
+    },
+    "ArithmeticGeometry": {
+      "complete_files": 7,
+      "declarations": 2902,
+      "definitions": 752,
+      "files": 625,
+      "noncomputable_definitions": 60,
+      "other_declarations": 255,
+      "partial_files": 618,
+      "pending_definitions": 692,
+      "proofs": 1895,
+      "source_bytes": 3049419,
+      "unresolved_owner_files": 625,
+      "zero_declaration_files": 1
+    },
+    "BornObserver": {
+      "declarations": 45,
+      "definitions": 17,
+      "files": 1,
+      "other_declarations": 1,
+      "partial_files": 1,
+      "pending_definitions": 17,
+      "proofs": 27,
+      "source_bytes": 15229,
+      "unresolved_owner_files": 1
+    },
+    "CategoryTheory": {
+      "complete_files": 8,
+      "confirmed_owner_files": 4,
+      "declarations": 9189,
+      "definitions": 3596,
+      "files": 322,
+      "noncomputable_definitions": 1094,
+      "other_declarations": 856,
+      "partial_files": 314,
+      "pending_definitions": 2502,
+      "proofs": 4737,
+      "source_bytes": 8084177,
+      "unresolved_owner_files": 318,
+      "zero_declaration_files": 6
+    },
+    "Combinatorics": {
+      "complete_files": 1044,
+      "confirmed_owner_files": 150,
+      "declarations": 855264,
+      "definitions": 162535,
+      "files": 16720,
+      "noncomputable_definitions": 46048,
+      "other_declarations": 11695,
+      "partial_files": 15676,
+      "pending_definitions": 116487,
+      "proofs": 681034,
+      "source_bytes": 381634326,
+      "unresolved_owner_files": 16570,
+      "zero_declaration_files": 534
+    },
+    "Computability": {
+      "complete_files": 2616,
+      "confirmed_owner_files": 54,
+      "declarations": 225134,
+      "definitions": 75518,
+      "files": 16281,
+      "modifier_rejections": 30,
+      "noncomputable_definitions": 11072,
+      "other_declarations": 20414,
+      "partial_files": 13665,
+      "pending_definitions": 64416,
+      "proofs": 129202,
+      "source_bytes": 141563435,
+      "unresolved_owner_files": 16227,
+      "zero_declaration_files": 180
+    },
+    "Computation": {
+      "complete_files": 54,
+      "declarations": 3858,
+      "definitions": 1358,
+      "files": 69,
+      "other_declarations": 176,
+      "partial_files": 15,
+      "pending_definitions": 1358,
+      "proofs": 2324,
+      "source_bytes": 2363899,
+      "unresolved_owner_files": 69
+    },
+    "DitaTorus": {
+      "complete_files": 11,
+      "confirmed_owner_files": 1,
+      "declarations": 615,
+      "definitions": 175,
+      "files": 17,
+      "other_declarations": 364,
+      "partial_files": 6,
+      "pending_definitions": 175,
+      "proofs": 76,
+      "source_bytes": 369125,
+      "unresolved_owner_files": 16,
+      "zero_declaration_files": 1
+    },
+    "Dynamics": {
+      "complete_files": 22,
+      "confirmed_owner_files": 16,
+      "declarations": 4775,
+      "definitions": 2095,
+      "files": 672,
+      "noncomputable_definitions": 774,
+      "other_declarations": 353,
+      "partial_files": 650,
+      "pending_definitions": 1321,
+      "proofs": 2327,
+      "source_bytes": 9557779,
+      "unresolved_owner_files": 656,
+      "zero_declaration_files": 151
+    },
+    "FQCD": {
+      "declarations": 388,
+      "definitions": 270,
+      "files": 1,
+      "noncomputable_definitions": 9,
+      "other_declarations": 26,
+      "partial_files": 1,
+      "pending_definitions": 261,
+      "proofs": 92,
+      "source_bytes": 160379,
+      "unresolved_owner_files": 1
+    },
+    "FiniteToContinuum": {
+      "complete_files": 13,
+      "declarations": 392,
+      "definitions": 121,
+      "files": 15,
+      "other_declarations": 30,
+      "partial_files": 2,
+      "pending_definitions": 121,
+      "proofs": 241,
+      "source_bytes": 146739,
+      "unresolved_owner_files": 15
+    },
+    "GameTheory": {
+      "complete_files": 16,
+      "confirmed_owner_files": 4,
+      "declarations": 47675,
+      "definitions": 16188,
+      "files": 305,
+      "noncomputable_definitions": 5,
+      "other_declarations": 11,
+      "partial_files": 289,
+      "pending_definitions": 16183,
+      "proofs": 31476,
+      "source_bytes": 12626205,
+      "unresolved_owner_files": 301
+    },
+    "Geometry": {
+      "complete_files": 166,
+      "confirmed_owner_files": 89,
+      "declarations": 87304,
+      "definitions": 27622,
+      "files": 14646,
+      "noncomputable_definitions": 1179,
+      "other_declarations": 8625,
+      "partial_files": 14480,
+      "pending_definitions": 26443,
+      "proofs": 51057,
+      "source_bytes": 111747694,
+      "unresolved_owner_files": 14557,
+      "zero_declaration_files": 1851
+    },
+    "GroupTheory": {
+      "complete_files": 60,
+      "confirmed_owner_files": 20,
+      "declarations": 27404,
+      "definitions": 9369,
+      "files": 4203,
+      "noncomputable_definitions": 2067,
+      "other_declarations": 2291,
+      "partial_files": 4143,
+      "pending_definitions": 7302,
+      "proofs": 15744,
+      "source_bytes": 25100396,
+      "unresolved_owner_files": 4183,
+      "zero_declaration_files": 21
+    },
+    "Hierarchy": {
+      "complete_files": 1690,
+      "confirmed_owner_files": 2,
+      "declarations": 60830,
+      "definitions": 21586,
+      "files": 9820,
+      "modifier_rejections": 17,
+      "noncomputable_definitions": 167,
+      "other_declarations": 3910,
+      "partial_files": 8130,
+      "pending_definitions": 21402,
+      "proofs": 35334,
+      "source_bytes": 58454815,
+      "unresolved_owner_files": 9818,
+      "zero_declaration_files": 143
+    },
+    "HodgeConjectureCMAbelianVarieties": {
+      "complete_files": 6,
+      "declarations": 1803,
+      "definitions": 953,
+      "files": 260,
+      "noncomputable_definitions": 179,
+      "other_declarations": 288,
+      "partial_files": 254,
+      "pending_definitions": 774,
+      "proofs": 562,
+      "source_bytes": 2974199,
+      "unresolved_owner_files": 260,
+      "zero_declaration_files": 29
+    },
+    "HyperbolicObstruction": {
+      "declarations": 20,
+      "definitions": 2,
+      "files": 3,
+      "noncomputable_definitions": 1,
+      "other_declarations": 1,
+      "partial_files": 3,
+      "pending_definitions": 1,
+      "proofs": 17,
+      "source_bytes": 14989,
+      "unresolved_owner_files": 3
+    },
+    "InformationTheory": {
+      "complete_files": 5,
+      "confirmed_owner_files": 12,
+      "declarations": 4237,
+      "definitions": 1309,
+      "files": 345,
+      "noncomputable_definitions": 5,
+      "other_declarations": 192,
+      "partial_files": 340,
+      "pending_definitions": 1304,
+      "proofs": 2736,
+      "source_bytes": 3503030,
+      "unresolved_owner_files": 333,
+      "zero_declaration_files": 26
+    },
+    "Internal": {
+      "declarations": 2,
+      "definitions": 2,
+      "files": 1,
+      "modifier_rejections": 2,
+      "partial_files": 1,
+      "source_bytes": 1500,
+      "unresolved_owner_files": 1
+    },
+    "LieTheory": {
+      "declarations": 21,
+      "files": 6,
+      "other_declarations": 1,
+      "partial_files": 6,
+      "proofs": 20,
+      "source_bytes": 31003,
+      "unresolved_owner_files": 6
+    },
+    "LinearAlgebra": {
+      "complete_files": 89,
+      "confirmed_owner_files": 13,
+      "declarations": 68793,
+      "definitions": 35967,
+      "files": 2967,
+      "noncomputable_definitions": 429,
+      "other_declarations": 4565,
+      "partial_files": 2878,
+      "pending_definitions": 35538,
+      "proofs": 28261,
+      "source_bytes": 36057579,
+      "unresolved_owner_files": 2954,
+      "zero_declaration_files": 4
+    },
+    "MathematicalPhysics": {
+      "complete_files": 452,
+      "confirmed_owner_files": 25,
+      "declarations": 322265,
+      "definitions": 80644,
+      "files": 6749,
+      "noncomputable_definitions": 2264,
+      "other_declarations": 3357,
+      "partial_files": 6297,
+      "pending_definitions": 78380,
+      "proofs": 238264,
+      "source_bytes": 121413189,
+      "unresolved_owner_files": 6724,
+      "zero_declaration_files": 97
+    },
+    "MeasureTheory": {
+      "complete_files": 69,
+      "confirmed_owner_files": 11,
+      "declarations": 12145,
+      "definitions": 2340,
+      "files": 3005,
+      "noncomputable_definitions": 1839,
+      "other_declarations": 243,
+      "partial_files": 2936,
+      "pending_definitions": 501,
+      "proofs": 9562,
+      "source_bytes": 13954171,
+      "unresolved_owner_files": 2994,
+      "zero_declaration_files": 49
+    },
+    "ModelTheory": {
+      "complete_files": 1,
+      "confirmed_owner_files": 4,
+      "declarations": 1805,
+      "definitions": 699,
+      "files": 44,
+      "noncomputable_definitions": 24,
+      "other_declarations": 212,
+      "partial_files": 43,
+      "pending_definitions": 675,
+      "proofs": 894,
+      "source_bytes": 1061065,
+      "unresolved_owner_files": 40
+    },
+    "NumberTheory": {
+      "checked_mappings": 2,
+      "complete_files": 1111,
+      "confirmed_owner_files": 45,
+      "declarations": 151747,
+      "definitions": 44257,
+      "equations_without_mapping": 1,
+      "exporter_rejections": 13,
+      "files": 29338,
+      "noncomputable_definitions": 7163,
+      "other_declarations": 8658,
+      "partial_files": 28227,
+      "pending_definitions": 37078,
+      "proofs": 98832,
+      "source_bytes": 158864786,
+      "unresolved_owner_files": 29293,
+      "zero_declaration_files": 1210
+    },
+    "Optimization": {
+      "complete_files": 533,
+      "confirmed_owner_files": 4,
+      "declarations": 13028,
+      "definitions": 4877,
+      "files": 1530,
+      "noncomputable_definitions": 1106,
+      "other_declarations": 1071,
+      "partial_files": 997,
+      "pending_definitions": 3771,
+      "proofs": 7080,
+      "source_bytes": 8116373,
+      "unresolved_owner_files": 1526
+    },
+    "Order": {
+      "declarations": 151,
+      "definitions": 37,
+      "files": 2,
+      "noncomputable_definitions": 8,
+      "other_declarations": 7,
+      "partial_files": 2,
+      "pending_definitions": 29,
+      "proofs": 107,
+      "source_bytes": 49926,
+      "unresolved_owner_files": 2
+    },
+    "Physlib": {
+      "declarations": 14,
+      "definitions": 10,
+      "files": 1,
+      "noncomputable_definitions": 7,
+      "other_declarations": 4,
+      "partial_files": 1,
+      "pending_definitions": 3,
+      "source_bytes": 20864,
+      "unresolved_owner_files": 1
+    },
+    "PhyslibAlpha": {
+      "declarations": 11,
+      "definitions": 10,
+      "files": 3,
+      "noncomputable_definitions": 2,
+      "other_declarations": 1,
+      "partial_files": 3,
+      "pending_definitions": 8,
+      "source_bytes": 20972,
+      "unresolved_owner_files": 3
+    },
+    "Probability": {
+      "complete_files": 161,
+      "confirmed_owner_files": 120,
+      "declarations": 74939,
+      "definitions": 28013,
+      "files": 13032,
+      "noncomputable_definitions": 7047,
+      "other_declarations": 4746,
+      "partial_files": 12871,
+      "pending_definitions": 20966,
+      "proofs": 42180,
+      "source_bytes": 109789824,
+      "unresolved_owner_files": 12912,
+      "zero_declaration_files": 1837
+    },
+    "ProjectionObstruction": {
+      "complete_files": 39,
+      "declarations": 1057,
+      "definitions": 420,
+      "files": 42,
+      "other_declarations": 49,
+      "partial_files": 3,
+      "pending_definitions": 420,
+      "proofs": 588,
+      "source_bytes": 367110,
+      "unresolved_owner_files": 42,
+      "zero_declaration_files": 2
+    },
+    "QuantumInfo": {
+      "declarations": 6,
+      "definitions": 4,
+      "files": 1,
+      "noncomputable_definitions": 2,
+      "other_declarations": 1,
+      "partial_files": 1,
+      "pending_definitions": 2,
+      "proofs": 1,
+      "source_bytes": 8357,
+      "unresolved_owner_files": 1
+    },
+    "RepresentationTheory": {
+      "complete_files": 139,
+      "confirmed_owner_files": 16,
+      "declarations": 27378,
+      "definitions": 13313,
+      "files": 3330,
+      "noncomputable_definitions": 582,
+      "other_declarations": 1158,
+      "partial_files": 3191,
+      "pending_definitions": 12731,
+      "proofs": 12907,
+      "source_bytes": 32851635,
+      "unresolved_owner_files": 3314,
+      "zero_declaration_files": 284
+    },
+    "RingTheory": {
+      "complete_files": 8,
+      "confirmed_owner_files": 12,
+      "declarations": 4414,
+      "definitions": 2811,
+      "files": 542,
+      "noncomputable_definitions": 215,
+      "other_declarations": 1107,
+      "partial_files": 534,
+      "pending_definitions": 2596,
+      "proofs": 496,
+      "source_bytes": 5541427,
+      "unresolved_owner_files": 530,
+      "zero_declaration_files": 63
+    },
+    "SetTheory": {
+      "complete_files": 336,
+      "confirmed_owner_files": 4,
+      "declarations": 15142,
+      "definitions": 3870,
+      "files": 1020,
+      "noncomputable_definitions": 1640,
+      "other_declarations": 464,
+      "partial_files": 684,
+      "pending_definitions": 2230,
+      "proofs": 10808,
+      "source_bytes": 14629545,
+      "unresolved_owner_files": 1016,
+      "zero_declaration_files": 1
+    },
+    "Tensor": {
+      "complete_files": 2,
+      "declarations": 263,
+      "definitions": 72,
+      "files": 17,
+      "noncomputable_definitions": 1,
+      "other_declarations": 9,
+      "partial_files": 15,
+      "pending_definitions": 71,
+      "proofs": 182,
+      "source_bytes": 104433,
+      "unresolved_owner_files": 17
+    },
+    "ThreeFlat": {
+      "complete_files": 264,
+      "declarations": 15055,
+      "definitions": 5191,
+      "files": 1683,
+      "noncomputable_definitions": 314,
+      "other_declarations": 1327,
+      "partial_files": 1419,
+      "pending_definitions": 4877,
+      "proofs": 8537,
+      "source_bytes": 11123736,
+      "unresolved_owner_files": 1683,
+      "zero_declaration_files": 3
+    },
+    "Topology": {
+      "complete_files": 20,
+      "confirmed_owner_files": 8,
+      "declarations": 7803,
+      "definitions": 2591,
+      "files": 1292,
+      "noncomputable_definitions": 884,
+      "other_declarations": 491,
+      "partial_files": 1272,
+      "pending_definitions": 1707,
+      "proofs": 4721,
+      "source_bytes": 7511329,
+      "unresolved_owner_files": 1284,
+      "zero_declaration_files": 163
+    }
+  },
+  "catalog_sha256": "9af1a950734714f5be2f2a4772ed9b11964c937bf072128ef228ed1ac5775bd8",
+  "checked_mappings": [
+    {
+      "git_blob": "bd0e748369214d400eec18c2a95ca7538140ce4d",
+      "line": 24,
+      "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatNum",
+      "path": "fm/lean/Math/NumberTheory/FermatPrimes.lean",
+      "translation": {
+        "evidence": {
+          "input": "u32",
+          "receipts": [
+            {
+              "git_blob": "b99847137f94735deb00f6de37991112e0ecd740",
+              "path": "code/rust/math/number_theory/fermat_translation.json",
+              "source_revision": "e9c2d13e0dbc2af90c79b70667db83d781de8595"
+            },
+            {
+              "git_blob": "7bac1ee7f00337615f66eb6634824dd9fd94e22f",
+              "path": "code/rust/math/number_theory/fermat_translation_v2.json",
+              "source_revision": "6d10dccbd4dda72d6d9378e639bc92af2dcb141c"
+            }
+          ],
+          "resource_bound": "caller-supplied max_bits",
+          "result": "BigUint or NatLimitError",
+          "rust": {
+            "git_blob": "32223ecd2c91b3e9a6299543e222276de2e49511",
+            "path": "code/rust/math/number_theory/fermat.rs",
+            "sha256": "a120b535910cc8f7fecb9e9e41b447087cb2d79f829874cdd7417c7569ae5d94"
+          },
+          "samples": {
+            "check": "Lean.Kernel.isDefEq",
+            "count": 12,
+            "first": 0
+          },
+          "values": {
+            "git_blob": "4fbd92bddba2d08845ee487d27385d8713fd1bed",
+            "path": "code/rust/math/number_theory/fermat_values.tsv",
+            "sha256": "d590f1ade96dd4dcfdb4a51a2a63b79b8c6d42e8d01300cc121d434fc79da26b"
+          }
+        },
+        "export": {
+          "axioms": [],
+          "bodies": {
+            "body": {
+              "kind": "add",
+              "left": {
+                "kind": "pow",
+                "left": {
+                  "kind": "literal",
+                  "value": 2
+                },
+                "right": {
+                  "kind": "pow",
+                  "left": {
+                    "kind": "literal",
+                    "value": 2
+                  },
+                  "right": {
+                    "kind": "input"
+                  }
+                }
+              },
+              "right": {
+                "kind": "literal",
+                "value": 1
+              }
+            }
+          },
+          "equations": [
+            "OmegaCodex.NumberTheory.FermatPrimes.fermatNum.eq_1"
+          ],
+          "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatNum",
+          "rust_function": "fermat_num",
+          "type": "Nat → Nat"
+        },
+        "rust_function": "fermat_num",
+        "rust_symbol": "engine_number_theory::fermat::fermat_num",
+        "status": "supported"
+      }
+    },
+    {
+      "git_blob": "bd0e748369214d400eec18c2a95ca7538140ce4d",
+      "line": 26,
+      "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
+      "path": "fm/lean/Math/NumberTheory/FermatPrimes.lean",
+      "translation": {
+        "evidence": {
+          "input": "u32",
+          "receipts": [
+            {
+              "git_blob": "b99847137f94735deb00f6de37991112e0ecd740",
+              "path": "code/rust/math/number_theory/fermat_translation.json",
+              "source_revision": "e9c2d13e0dbc2af90c79b70667db83d781de8595"
+            },
+            {
+              "git_blob": "7bac1ee7f00337615f66eb6634824dd9fd94e22f",
+              "path": "code/rust/math/number_theory/fermat_translation_v2.json",
+              "source_revision": "6d10dccbd4dda72d6d9378e639bc92af2dcb141c"
+            }
+          ],
+          "resource_bound": "caller-supplied max_bits",
+          "result": "BigUint or NatLimitError",
+          "rust": {
+            "git_blob": "32223ecd2c91b3e9a6299543e222276de2e49511",
+            "path": "code/rust/math/number_theory/fermat.rs",
+            "sha256": "a120b535910cc8f7fecb9e9e41b447087cb2d79f829874cdd7417c7569ae5d94"
+          },
+          "samples": {
+            "check": "Lean.Kernel.isDefEq",
+            "count": 12,
+            "first": 0
+          },
+          "values": {
+            "git_blob": "4fbd92bddba2d08845ee487d27385d8713fd1bed",
+            "path": "code/rust/math/number_theory/fermat_values.tsv",
+            "sha256": "d590f1ade96dd4dcfdb4a51a2a63b79b8c6d42e8d01300cc121d434fc79da26b"
+          }
+        },
+        "export": {
+          "axioms": [],
+          "bodies": {
+            "base": {
+              "kind": "literal",
+              "value": 1
+            },
+            "step": {
+              "kind": "mul",
+              "left": {
+                "kind": "previous"
+              },
+              "right": {
+                "arg": {
+                  "kind": "input"
+                },
+                "kind": "call",
+                "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatNum"
+              }
+            }
+          },
+          "equations": [
+            "OmegaCodex.NumberTheory.FermatPrimes.fermatProd.eq_1",
+            "OmegaCodex.NumberTheory.FermatPrimes.fermatProd.eq_2"
+          ],
+          "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
+          "rust_function": "fermat_product",
+          "type": "Nat → Nat"
+        },
+        "rust_function": "fermat_product",
+        "rust_symbol": "engine_number_theory::fermat::fermat_product",
+        "status": "supported"
+      }
+    }
+  ],
+  "compiler": {
+    "git_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "pin": "leanprover/lean4:v4.33.0",
+    "toolchain_path": "lean-toolchain",
+    "version": "4.33.0"
+  },
+  "producer": {
+    "schema": "lean_math.directory_source.v1",
+    "source_sha256": {
+      "Export.lean": "ed25d4147bb62b126783e6b825d6aec743de162744eb3441cc111d6ed5f77d78",
+      "Probe.lean": "e5f13038dcb5171d809214a6307309b5f8e827e0f76c1ce38c9fb71c78281433",
+      "Scan.lean": "f2f8bdf09fea41bc3315ac5bcdc2654466d979d3da5bd361ee14c105c67c95b8",
+      "audit_math_placements.py": "25c5be11bc6f521ab4d1b80b1da51894034188780d35448040585037e12adf62",
+      "catalog.rs": "9029c29cfcbc1f2420164d4f3b1517ab3d4f228579eb45b16064b48588b67093",
+      "catalog_io.rs": "7d1496baee75d600383a3cf308204b43ab195e0b814434f20f6ed91eb1b022c9",
+      "catalog_report.rs": "1506dcdd63b575f2ae2c3af6c1e30065a0066121234942afd6d2d521f634ed09",
+      "generate.rs": "b83f9dfd11285e689dfcaddfcabb15082fd84c841081b3ca1f6d49fee6305a4f",
+      "lean_math.rs": "aee87e9d3dc958f1f031fcab856bd6b5ca12e4438278dcaa226b2f367480a649",
+      "scan.rs": "6335f7facbe9592b3a59f47c60d7f6fcc55ffb223215ad4628303cb43ca0bdf0"
+    }
+  },
+  "schema": "lean_math.directory_summary.v1",
+  "source": {
+    "git_tree": "94a76edd2c31fbbbeb169284a9aa577772afd02c",
+    "revision": "365a377bea69e144fc0ebacd21646d61a21b590b",
+    "root": "fm/lean/Math",
+    "tracked_lean_paths": 189505,
+    "unique_lean_blobs": 189471
+  },
+  "totals": {
+    "candidate_owner_files": 22,
+    "checked_mappings": 2,
+    "complete_files": 13939,
+    "confirmed_owner_files": 854,
+    "declarations": 3314678,
+    "definitions": 1388392,
+    "equations_without_mapping": 1,
+    "exporter_rejections": 13,
+    "files": 189505,
+    "modifier_rejections": 49,
+    "noncomputable_definitions": 362839,
+    "other_declarations": 106438,
+    "package_files": 1,
+    "partial_files": 175566,
+    "pending_definitions": 1025488,
+    "proofs": 1819848,
+    "source_bytes": 1984840847,
+    "unresolved_owner_files": 188629,
+    "zero_declaration_files": 9380
+  }
+}

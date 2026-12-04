@@ -43,37 +43,37 @@
     {
       "content_sha256": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Basic.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dd1ab9bedc889674db8932d6982b12606387b1aba20e1ce857aee032d2c854c8",
+      "content_sha256": "e27dd7eebc67efd1269af69b6112ef31f2a5d7f03b0287d1f32a63bf48433be7",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7d1af7a3e872520f6b58381731cb2d0703083cc710e8fcdbb9296b38fca38359",
+      "content_sha256": "ada9fe6cec7410c0cce2f6894e0bef5de5ddda9685aefd483326a05476dbf121",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Response_Prices.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Response_Prices.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "53743ce3603225443f5dc0a7aeb70241e9160029f67b5ee25e230759436a6cf4",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/response_prices.json",
       "role": "document_reference"
     },
     {
       "kind": "local_disk",
       "role": "document_reference",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
-      "content_sha256": "c404787921c512562385ee6ceff63dcd89e700e051eec932c998b4efff5ad163"
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Reading_F_Classes.md",
+      "content_sha256": "bdc89881e546d3367ee2ee21df0277d1bfc1945567cc5161f2a49cb6d7c0157c"
     },
     {
       "kind": "local_disk",
       "role": "document_reference",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/reading_f_classes.json",
       "content_sha256": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
     }
   ],
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Both concrete Challenge 3 regimes, R2L and R2F, satisfy the four clauses of Regime.wf.",
   "statement_sha256": "ed95324bf2b8e934dd9d782815ab52bf336c78cf231ca46e2d2ca038b936c433",

@@ -1,0 +1,53 @@
+{
+  "id": "EXP-C047-G-SIDE-TOPOLOGY-REVIEWED",
+  "historical_result": "experiments/exp_c047_g_side_topology_result.json",
+  "reviewed_status": "WEIGHTED_FOURIER_IDENTITY_ONLY",
+  "claim_type": "CONDITIONAL_IDENTITY",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-CONTINUUM-PRICE",
+  "g_side_norm_definition": "Q_s(g) = (integral_R (1+t^2)^s |g_hat(t)|^4 dt)^(1/4)",
+  "F_norm_definition": "||F||_Hs^2 = (1/(2*pi)) integral_R (1+t^2)^s |F_hat(t)|^2 dt",
+  "F_norm_relation": "||g*g||_Hs = Q_s(g)^2/sqrt(2*pi)",
+  "hypotheses": [
+    "g is real and even",
+    "the stated weighted integrals are finite"
+  ],
+  "lipschitz_bound": "||g1*g1-g2*g2||_Hs <= (Q_s(g1)+Q_s(g2))*Q_s(g1-g2)/sqrt(2*pi)",
+  "space_identification": "Only the displayed weighted Fourier space is asserted.",
+  "density_status": "OPEN",
+  "numerical_identity_checks": [
+    {
+      "s": 0.75,
+      "int_F_sq": 10.058908884687636,
+      "int_g_4": 10.058908884687636,
+      "abs_diff": 0.0
+    },
+    {
+      "s": 1.0,
+      "int_F_sq": 12.36971472559644,
+      "int_g_4": 12.369714725596438,
+      "abs_diff": 1.7763568394002505e-15
+    },
+    {
+      "s": 1.5,
+      "int_F_sq": 20.24892897897068,
+      "int_g_4": 20.24892897897068,
+      "abs_diff": 0.0
+    },
+    {
+      "s": 2.0,
+      "int_F_sq": 37.109144176789414,
+      "int_g_4": 37.10914417678941,
+      "abs_diff": 7.105427357601002e-15
+    }
+  ],
+  "numerical_scope": {
+    "a": 2.0,
+    "dt": 0.001,
+    "t_max": 12.0,
+    "compact_support": false,
+    "tail_enclosed": false
+  },
+  "limitation": "The Gaussian computation checks one algebraic identity on a finite integration window, not an embedding, compact-support approximation, or density statement."
+}

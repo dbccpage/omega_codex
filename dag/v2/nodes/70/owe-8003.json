@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "Real Lipschitz, Duhamel, and continuous integral envelopes, and the real or rational simplex and linear-program certificates in the paper 001 archive, stay unreconstructed because the source uses analysis or choice-bearing tactics. They are not finite theorems in CognitiveWarfare.Paper001Contextual. Integer contextuality certificates remain at DER-201. The Nat envelope is the separate checked statement at DER-10510.",
   "statement_sha256": "8fe730789e8b4c96cac64401707e68fc3faee20f78ef961bc39e2a670a724c82",

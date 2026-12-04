@@ -71,7 +71,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -95,7 +95,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "For the 2026-11-15 observer-context run, CognitiveWarfare.Source.ReplayDeceptionCorrection specifies the exact N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 manifest (90 files) and formalizes partial-mask separation, ordered checkpoint retention versus overwrite, fresh-receipt promotion, state-time obligations, rule-indexed validity, and storage without new mandate authority across 24 theorems. code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs reads the 90 copies, checks directory and leaf sets, byte lengths, SHA-256 digests, manuscript markers, JSON roles and mechanisms, and selected positive and negative witnesses. The edition binary replay_observer_context.rs has a separate target; this test neither runs it nor replaces DER-10525. The paper 009 to 014 warrant numerals stay at DER-10525.",
   "statement_sha256": "b694d2178287bbac32007851a4996a456cbe203d02c57e4923b7017054be64e8",

@@ -1,7 +1,0 @@
-import analysis.kadison_similarity.similarity.ArvesonDischarge
-import analysis.kadison_similarity.similarity.CompletelyBoundedImplementation
-import analysis.kadison_similarity.similarity.CyclicSimilarity
-import analysis.kadison_similarity.similarity.FiniteCyclicSimilarity
-import analysis.kadison_similarity.similarity.KirchbergEndgame
-import analysis.kadison_similarity.similarity.SimilarityRetract
-import analysis.kadison_similarity.similarity.SimilarityUniverseTransfer

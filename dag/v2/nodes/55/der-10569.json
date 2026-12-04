@@ -40,19 +40,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "203a3c9839eeb9c4faab9fa91f83910179d2b1f674b586727b7056daa54f1370",
+      "content_sha256": "c8d641bfd63d71c1fc391d17bdb1092eee13e78a43ea7ecc84c4d3289939f8c1",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "9484f5a5b81924b4978c3d7be34ccd335cb34aa37adec82908ba7d0665211435",
+      "content_sha256": "3a2fd1e9fa3f4083575696eb2e04b6aa79d2b01cd75a12f8fcc8b2e6125a1357",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/bin/replay_observer_context.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "31814847242dc1d81e069f0cfc999c6dda46cd9e1bd4896a41dafdc1a148b05f",
+      "content_sha256": "f0f3d12c735dba53d3a61d81577dffd2878606bf4a30306b94a402ecc82d5c3d",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/bin/replay_papers_009_011.rs",
       "role": "rust_implementation"
@@ -160,7 +160,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -184,7 +184,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 8,
   "schema_version": "2.0.0",
   "statement": "CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.",
   "statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",

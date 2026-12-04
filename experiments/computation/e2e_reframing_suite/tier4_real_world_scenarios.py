@@ -176,10 +176,10 @@ def _rw_03(ctx: E2EContext) -> dict[str, Any]:
 
     # Step 5: Verify conditional 2^{O(n/sqrt(log n))} prose + practical-SAT disclaimers
     eth_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "p_vs_np_and_eth_from_genesis.md"
+        "experiments", "computation", "papers", "p_vs_np_and_eth_from_genesis.md"
     ).read_text(encoding="utf-8")
     u0_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     ).read_text(encoding="utf-8")
     comb = eth_txt + "\n" + u0_txt
     require("10000" in comb.replace(",", "").replace("\\,", "") or "10^8" in comb, "Step 5 disclaimers")
@@ -189,7 +189,7 @@ def _rw_03(ctx: E2EContext) -> dict[str, Any]:
 def _rw_04(ctx: E2EContext) -> dict[str, Any]:
     """Sovereign Lean core axiom, anti-bypass & mutation-sensitivity audit (Track A vs external)."""
     # Step 1: Verify SignedSumCount.lean byte-exact SHA-256
-    ssc = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")
+    ssc = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedSumCount.lean")
     require_eq(sha256_file(ssc), PINNED_SIGNED_SUM_COUNT_SHA256, "Step 1 SignedSumCount pin")
 
     # Step 2: Build both Lean targets sequentially behind single-build lock
@@ -213,7 +213,7 @@ def _rw_04(ctx: E2EContext) -> dict[str, Any]:
     require_eq((b1.returncode, b2.returncode), (0, 0), "Step 2 both Lake builds")
 
     # Step 3: Lexical bypass + kernel Lean.collectAxioms audit
-    p1 = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    p1 = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     p2 = u0_lean_dir.joinpath("FromU0ToComputation", "SignedTensorReframing.lean")
     require(scan_lean_bypass_hazards(p1.read_text(encoding="utf-8"))["is_core_clean"], "Root bypass")
     require(scan_lean_bypass_hazards(p2.read_text(encoding="utf-8"))["is_core_clean"], "U0 bypass")
@@ -277,7 +277,7 @@ def _rw_05(ctx: E2EContext) -> dict[str, Any]:
 
     # Step 3: Inspect monograph VP != VNP section
     paper_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     ).read_text(encoding="utf-8")
     prose = markdown_prose_preserving_lines(paper_txt)
     low = prose.lower()
@@ -314,7 +314,7 @@ def _rw_06(ctx: E2EContext) -> dict[str, Any]:
     od = oracle_d_der193_summary()
     require_eq(od["pr602_triangle_erased"]["models"], 26, "PR #602 component deduction 26")
     u0_low = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     ).read_text(encoding="utf-8").lower()
     for word in ("discovery", "projection", "reconstruction"):
         require(word in u0_low, f"Triad stage {word!r}")
@@ -389,7 +389,7 @@ def _rw_08(ctx: E2EContext) -> dict[str, Any]:
 
     # Step 3: Verify polynomial grouping (t+1)^k beats ungrouped 2^(t*k)
     prose = markdown_prose_preserving_lines(
-        ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md").read_text(
+        ctx.repo_root.joinpath("experiments", "computation", "papers", "from_u0_to_computation_paper.md").read_text(
             encoding="utf-8"
         )
     )
@@ -407,7 +407,7 @@ def _rw_09(ctx: E2EContext) -> dict[str, Any]:
         replay_py = code_dir.joinpath("signed_tensor_reframing_replay.py")
         gate_py = code_dir.joinpath("check_computation_monograph.py")
         rec_path = code_dir.parent.joinpath("docs", "evidence", "signed_tensor_reframing_receipt.json")
-        paper_path = code_dir.parent.joinpath("papers", "paper.md")
+        paper_path = code_dir.parent.joinpath("papers", "from_u0_to_computation_paper.md")
         require(
             replay_py.is_file() and gate_py.is_file() and rec_path.is_file() and paper_path.is_file(),
             "All staged scripts, receipt, and paper.md must exist before tamper checks",
@@ -467,7 +467,7 @@ def _rw_10(ctx: E2EContext) -> dict[str, Any]:
             PINNED_SHA256_MANIFEST_DIGEST,
         ),
         "ssc": (
-            ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean"),
+            ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedSumCount.lean"),
             PINNED_SIGNED_SUM_COUNT_SHA256,
         ),
         "wde": (

@@ -10,7 +10,7 @@ The heading and candidate keys identify the protected relation. The contract sup
 
 A regime needs its own finite predicate checker. The source supplies a declaration and leaves that checker open.
 
-This operational contract has **draft** status. The source contract lists verification as **absent**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md)
+This operational contract has **draft** status. The source contract lists verification as **absent**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md)
 
 ## Terminal routes
 

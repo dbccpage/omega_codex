@@ -1,6 +1,7 @@
 //! Theorem Slice 1: Full Compact Fourier-Dita 2-Torus & Positive-Radius Tubular Collar.
 //!
-//! Certifies direct 4-MUB quartet exclusion (`QuartetBipartiteCliqueExclusion`) over the entire
+//! A successful global replay certifies direct 4-MUB quartet exclusion
+//! (`QuartetBipartiteCliqueExclusion`) over the entire
 //! compact fundamental triangle `Omega_FT subset [-1/12, 0] x [0, 1/6]` of `F^T(2*pi*a, 2*pi*b)`
 //! (and hence all of `T^2` via `W`-symmetry `Terms` in `DESIGN.md` Section 3.3) together with an
 //! explicit positive-radius entrywise `L^inf` tubular collar `eps_cert > sqrt(2) * eps_target`.
@@ -20,9 +21,7 @@ use crate::cover_tree::{
     verify_cover_tree, CertWitness, CoverError, CoverNode, CoverReceipt, ExactCoverTreeV1,
     ExactRat, RatBox, RatInterval, WitnessTag,
 };
-use crate::hadamard::{
-    flat_vector_from_5_cycles, normalized_overlap_sq, rat_i64, ComplexMatrix6,
-};
+use crate::hadamard::{flat_vector_from_5_cycles, normalized_overlap_sq, rat_i64, ComplexMatrix6};
 use crate::interval::{exp_2pi_i, ScaleR, ScaleZ, I256};
 
 /// Precomputed 1D dyadic circle table depth (`2^10 = 1024` intervals at finest level).
@@ -43,6 +42,10 @@ const VERIFY_MAX_TOTAL_DEPTH: u16 = 50;
 /// Maximum number of surviving 5D labels per 2D leaf before bisecting the 2D tile.
 const MAX_LABELS_PER_LEAF: usize = 448;
 
+/// Each former depth-eight box can have 32 depth-nine children in five dimensions.
+/// Preserve the per-tile coverage budget and subdivide when the bound is reached.
+const MAX_SURVIVING_RAY_BOXES: usize = 150_000 * 32;
+
 /// Maximum 2D bisection depth (safety guard against non-termination).
 const MAX_2D_DEPTH: usize = 20;
 
@@ -57,7 +60,10 @@ fn max_2d_width_for_clique() -> BigRational {
 
 /// Canonical full fundamental rectangle `[-1/12, 0] x [0, 1/6]` in cycles.
 pub fn full_dita_domain_bounds() -> [(BigRational, BigRational); 2] {
-    [(rat_i64(-1, 12), rat_i64(0, 1)), (rat_i64(0, 1), rat_i64(1, 6))]
+    [
+        (rat_i64(-1, 12), rat_i64(0, 1)),
+        (rat_i64(0, 1), rat_i64(1, 6)),
+    ]
 }
 
 /// Serialized `[-1/12, 0] x [0, 1/6]` domain intervals.
@@ -72,6 +78,11 @@ pub fn full_dita_domain() -> Vec<RatInterval> {
 /// Default certified tubular collar radius `eps_cert = 3/2000 > sqrt(2)/1000`.
 pub fn default_eps_cert() -> ExactRat {
     ExactRat::from_i64(3, 2000).expect("3/2000 canonical")
+}
+
+/// The previously published fallback radius is now the default.
+pub fn fallback_eps_cert() -> ExactRat {
+    default_eps_cert()
 }
 
 /// Wider certified collar radius `eps_cert = 1/500 > sqrt(2)/1000`.
@@ -108,6 +119,25 @@ pub fn check_collar_transport_terms(
         });
     }
     Ok(())
+}
+
+/// The search works with unit-modulus entries, whose real or imaginary
+/// coordinates differ by at most two. Reject larger search radii before
+/// converting to fixed point. A Diţă block product has components at most
+/// two before padding and four after padding. A six-term overlap then has
+/// components at most 48, safely inside the signed fixed-point kernels.
+fn active_collar_interval(eps_cert: &ExactRat) -> Result<ScaleR, CoverError> {
+    let eps = eps_cert.to_big_rational("eps_cert")?;
+    if eps > rat_i64(2, 1) {
+        return Err(CoverError::InvalidWitness {
+            tag: WitnessTag::QuartetBipartiteCliqueExclusion,
+            detail: "active search supports entrywise collar radii through 2".to_string(),
+        });
+    }
+    ScaleR::from_rational(&eps).map_err(|detail| CoverError::InvalidWitness {
+        tag: WitnessTag::QuartetBipartiteCliqueExclusion,
+        detail,
+    })
 }
 
 /// Summary statistics and custody digest for a verified Fourier-Dita 2-torus cover or slice.
@@ -289,7 +319,7 @@ impl<'a> Col3ProdTable<'a> {
     }
 
     #[inline]
-    fn unnormalized_overlap_z(&mut self, bx: &DyadicBox5, c_loc: usize) -> ScaleZ {
+    fn unnormalized_overlap_z(&self, bx: &DyadicBox5, c_loc: usize) -> ScaleZ {
         let mut acc = self.h_conj[c_loc][0];
         for k in 0..5 {
             acc = acc + self.prod_term(bx.depth[k], c_loc, k + 1, bx.idx[k]);
@@ -328,9 +358,17 @@ fn scale_r_to_fast_r(x: ScaleR) -> FastR {
     let num_lo = x.lo.to_bigint() << (FAST_SHIFT as usize);
     let num_hi = x.hi.to_bigint() << (FAST_SHIFT as usize);
     let (ql, rl) = num_integer::Integer::div_rem(&num_lo, s55);
-    let lo_bi = if rl.is_negative() { ql - BigInt::one() } else { ql };
+    let lo_bi = if rl.is_negative() {
+        ql - BigInt::one()
+    } else {
+        ql
+    };
     let (qh, rh) = num_integer::Integer::div_rem(&num_hi, s55);
-    let hi_bi = if rh.is_positive() { qh + BigInt::one() } else { qh };
+    let hi_bi = if rh.is_positive() {
+        qh + BigInt::one()
+    } else {
+        qh
+    };
     FastR {
         lo: i64::try_from(lo_bi).expect("FastR lo fits i64"),
         hi: i64::try_from(hi_bi).expect("FastR hi fits i64"),
@@ -580,10 +618,6 @@ fn build_global_t012(circle: &CircleTable, eps_sr: ScaleR) -> Result<GlobalT012,
     let seed_results: Vec<SeedBatch> = seeds
         .into_par_iter()
         .map(|seed| {
-            let mut local_prod = Col3ProdTable::new(circle, &mat0, 0);
-            for d in 0..=T012_PREFILTER_DEPTH {
-                local_prod.ensure_depth(d);
-            }
             let mut stack = vec![seed];
             let mut cands = Vec::new();
             let mut pruned = 0usize;
@@ -593,11 +627,11 @@ fn build_global_t012(circle: &CircleTable, eps_sr: ScaleR) -> Result<GlobalT012,
 
             while let Some(bx) = stack.pop() {
                 let td = bx.total_depth();
-                let should_test = td == 15 || td == 18 || td == 20 || td == 23 || td == 25;
+                let should_test = matches!(td, 15 | 18 | 20);
                 let mut excluded = false;
                 if should_test {
                     for c_loc in 0..3 {
-                        let z = local_prod.unnormalized_overlap_z(&bx, c_loc);
+                        let z = prod012.unnormalized_overlap_z(&bx, c_loc);
                         if z.re.max_abs() <= linf_b && z.im.max_abs() <= linf_b {
                             min_dist = Some(match min_dist {
                                 Some(cur) if linf_dist < cur => linf_dist,
@@ -657,12 +691,11 @@ fn build_global_t012(circle: &CircleTable, eps_sr: ScaleR) -> Result<GlobalT012,
         tag: WitnessTag::QuartetBipartiteCliqueExclusion,
         detail: "T012 prefilter unexpectedly pruned zero boxes".to_string(),
     })?;
-    let min_norm_margin = norm_margin_from_unnorm_dist(min_dist).ok_or_else(|| {
-        CoverError::InvalidWitness {
+    let min_norm_margin =
+        norm_margin_from_unnorm_dist(min_dist).ok_or_else(|| CoverError::InvalidWitness {
             tag: WitnessTag::QuartetBipartiteCliqueExclusion,
             detail: "T012 min margin underflowed".to_string(),
-        }
-    })?;
+        })?;
 
     Ok(GlobalT012 {
         candidates: all_cands,
@@ -713,11 +746,7 @@ fn check_triangle_exterior_margin(
     let m3 = a0.clone();
 
     let mut best: Option<(BigRational, &'static str)> = None;
-    for (m, desc) in [
-        (m1, "a1 + b1 < 0"),
-        (m2, "b0 - a1 > 1/6"),
-        (m3, "a0 > 0"),
-    ] {
+    for (m, desc) in [(m1, "a1 + b1 < 0"), (m2, "b0 - a1 > 1/6"), (m3, "a0 > 0")] {
         if m.is_positive() {
             match best {
                 Some((ref cur, _)) if m <= *cur => {}
@@ -908,7 +937,8 @@ fn cluster_surviving_boxes_width(
         }
     }
 
-    let mut clusters: Vec<RayCluster> = Vec::with_capacity(bucket_boxes.len() + fallback_boxes.len());
+    let mut clusters: Vec<RayCluster> =
+        Vec::with_capacity(bucket_boxes.len() + fallback_boxes.len());
     for (bxs, ilo, ihi) in bucket_boxes {
         let bounds = int_bounds_to_rat(ilo, ihi);
         if let Some((vec6, self_m)) = evaluate_cluster_self_exclusion(&bounds) {
@@ -930,12 +960,11 @@ fn cluster_surviving_boxes_width(
     for bx in fallback_boxes {
         let (slo, shi) = box_to_int_bounds(&bx);
         let sb = bx.to_rat_bounds();
-        let (vec6, self_m) = evaluate_cluster_self_exclusion(&sb).ok_or_else(|| {
-            CoverError::InvalidWitness {
+        let (vec6, self_m) =
+            evaluate_cluster_self_exclusion(&sb).ok_or_else(|| CoverError::InvalidWitness {
                 tag: WitnessTag::QuartetBipartiteCliqueExclusion,
                 detail: "single micro-box failed self-exclusion".to_string(),
-            }
-        })?;
+            })?;
         clusters.push(RayCluster {
             boxes: vec![bx],
             int_lo: slo,
@@ -1003,245 +1032,99 @@ fn cluster_surviving_boxes_width(
     Ok(clusters)
 }
 
-#[derive(Clone, Copy, Default)]
-struct BitMask512([u64; 8]);
-
-impl BitMask512 {
-    #[inline]
-    fn set(&mut self, idx: usize) {
-        self.0[idx >> 6] |= 1u64 << (idx & 63);
-    }
-
-    #[inline]
-    fn bitand(self, other: Self) -> Self {
-        Self(std::array::from_fn(|i| self.0[i] & other.0[i]))
-    }
-
-    #[inline]
-    fn and_not(self, other: Self) -> Self {
-        Self(std::array::from_fn(|i| self.0[i] & !other.0[i]))
-    }
-
-    #[inline]
-    fn count_ones(self) -> u32 {
-        self.0.iter().map(|w| w.count_ones()).sum()
-    }
-
-    #[inline]
-    fn first_set(&self, from: usize) -> Option<usize> {
-        let mut w = from >> 6;
-        if w >= 8 {
-            return None;
-        }
-        let mut bits = self.0[w] & (!0u64 << (from & 63));
-        loop {
-            if bits != 0 {
-                return Some((w << 6) + (bits.trailing_zeros() as usize));
-            }
-            w += 1;
-            if w >= 8 {
-                return None;
-            }
-            bits = self.0[w];
-        }
-    }
-}
-
-/// Zero-allocation streaming check for ANY 6-clique inside `cand_mask` under `adj_masks`.
-fn has_any_6_clique_in_mask(adj_masks: &[BitMask512], cand_mask: BitMask512) -> bool {
-    if cand_mask.count_ones() < 6 {
-        return false;
-    }
-    let mut v0 = 0usize;
-    while let Some(u0) = cand_mask.first_set(v0) {
-        v0 = u0 + 1;
-        let m1 = cand_mask.bitand(adj_masks[u0]);
-        if m1.count_ones() < 5 {
-            continue;
-        }
-        let mut v1 = u0 + 1;
-        while let Some(u1) = m1.first_set(v1) {
-            v1 = u1 + 1;
-            let m2 = m1.bitand(adj_masks[u1]);
-            if m2.count_ones() < 4 {
-                continue;
-            }
-            let mut v2 = u1 + 1;
-            while let Some(u2) = m2.first_set(v2) {
-                v2 = u2 + 1;
-                let m3 = m2.bitand(adj_masks[u2]);
-                if m3.count_ones() < 3 {
-                    continue;
-                }
-                let mut v3 = u2 + 1;
-                while let Some(u3) = m3.first_set(v3) {
-                    v3 = u3 + 1;
-                    let m4 = m3.bitand(adj_masks[u3]);
-                    if m4.count_ones() < 2 {
-                        continue;
-                    }
-                    let mut v4 = u3 + 1;
-                    while let Some(u4) = m4.first_set(v4) {
-                        v4 = u4 + 1;
-                        let m5 = m4.bitand(adj_masks[u4]);
-                        if m5.first_set(u4 + 1).is_some() {
-                            return true;
-                        }
-                    }
-                }
-            }
-        }
-    }
-    false
-}
-
-/// Streaming zero-allocation detection of bipartite (6,6)-cliques in `(ortho_adj, unb_adj)`.
-/// Returns `None` if zero bipartite 6-cliques exist; otherwise `Some(conflict_label_indices)`.
+/// Find one pair containing each still-unaccounted-for vertex. Either side of
+/// a disjoint pair can be chosen first. This recovers the entire set of labels
+/// to refine without materializing the potentially enormous list of six-cliques.
+/// If the search budget is exhausted, refine the entire eligible set. Only an
+/// exhaustive negative search may certify a tile.
 fn find_bipartite_6_clique_conflicts(
     m: usize,
-    ortho_adj: &[Vec<bool>],
-    unb_adj: &[Vec<bool>],
+    ortho: &[Vec<bool>],
+    unbiased: &[Vec<bool>],
 ) -> Option<BTreeSet<usize>> {
-    if m < 12 {
-        return None;
-    }
-    let active: Vec<bool> = (0..m)
-        .map(|u| {
-            ortho_adj[u].iter().filter(|&&e| e).count() >= 5
-                && unb_adj[u].iter().filter(|&&e| e).count() >= 6
+    let eligible: Vec<_> = (0..m)
+        .filter(|&u| {
+            ortho[u].iter().filter(|&&v| v).count() >= 5
+                && unbiased[u].iter().filter(|&&v| v).count() >= 6
         })
         .collect();
-    if active.iter().filter(|&&a| a).count() < 12 {
+    if eligible.len() < 12 {
         return None;
     }
-
-    if m <= 512 {
-        let mut ortho_masks = vec![BitMask512::default(); m];
-        let mut unb_masks = vec![BitMask512::default(); m];
-        let mut active_mask = BitMask512::default();
-        for i in 0..m {
-            if !active[i] {
-                continue;
-            }
-            active_mask.set(i);
-            for j in 0..m {
-                if active[j] && ortho_adj[i][j] && i != j {
-                    ortho_masks[i].set(j);
-                }
-                if unb_adj[i][j] && i != j {
-                    unb_masks[i].set(j);
-                }
-            }
+    // A found pair accounts for all twelve of its labels at once.
+    let mut conflicts = BTreeSet::new();
+    let mut budget = 100_000usize;
+    for &seed in &eligible {
+        if conflicts.contains(&seed) {
+            continue;
         }
-
-        let mut conflicts = BTreeSet::new();
-        let mut cliques_checked = 0usize;
-        const MAX_CLIQUES_SCAN: usize = 50_000;
-
-        let mut v0 = 0usize;
-        'outer: while let Some(u0) = active_mask.first_set(v0) {
-            v0 = u0 + 1;
-            let m1 = active_mask.bitand(ortho_masks[u0]);
-            if m1.count_ones() < 5 {
-                continue;
-            }
-            let ub1 = unb_masks[u0];
-            let mut v1 = u0 + 1;
-            while let Some(u1) = m1.first_set(v1) {
-                v1 = u1 + 1;
-                let m2 = m1.bitand(ortho_masks[u1]);
-                if m2.count_ones() < 4 {
-                    continue;
-                }
-                let ub2 = ub1.bitand(unb_masks[u1]);
-                if ub2.count_ones() < 6 {
-                    continue;
-                }
-                let mut v2 = u1 + 1;
-                while let Some(u2) = m2.first_set(v2) {
-                    v2 = u2 + 1;
-                    let m3 = m2.bitand(ortho_masks[u2]);
-                    if m3.count_ones() < 3 {
-                        continue;
-                    }
-                    let ub3 = ub2.bitand(unb_masks[u2]);
-                    if ub3.count_ones() < 6 {
-                        continue;
-                    }
-                    let mut v3 = u2 + 1;
-                    while let Some(u3) = m3.first_set(v3) {
-                        v3 = u3 + 1;
-                        let m4 = m3.bitand(ortho_masks[u3]);
-                        if m4.count_ones() < 2 {
-                            continue;
-                        }
-                        let ub4 = ub3.bitand(unb_masks[u3]);
-                        if ub4.count_ones() < 6 {
-                            continue;
-                        }
-                        let mut v4 = u3 + 1;
-                        while let Some(u4) = m4.first_set(v4) {
-                            v4 = u4 + 1;
-                            let m5 = m4.bitand(ortho_masks[u4]);
-                            let ub5 = ub4.bitand(unb_masks[u4]);
-                            if ub5.count_ones() < 6 {
-                                continue;
-                            }
-                            let mut v5 = u4 + 1;
-                            while let Some(u5) = m5.first_set(v5) {
-                                v5 = u5 + 1;
-                                cliques_checked += 1;
-                                if cliques_checked > MAX_CLIQUES_SCAN {
-                                    // Too many cliques to resolve via 5D refinement alone; flag active set.
-                                    for (idx, &is_act) in active.iter().enumerate().take(m) {
-                                        if is_act {
-                                            conflicts.insert(idx);
-                                        }
-                                    }
-                                    break 'outer;
-                                }
-                                let mut c_mask = BitMask512::default();
-                                for &u in &[u0, u1, u2, u3, u4, u5] {
-                                    c_mask.set(u);
-                                }
-                                let common_ub = ub5.bitand(unb_masks[u5]).and_not(c_mask);
-                                let cand_mask = common_ub.bitand(active_mask);
-                                if has_any_6_clique_in_mask(&ortho_masks, cand_mask) {
-                                    for &u in &[u0, u1, u2, u3, u4, u5] {
-                                        conflicts.insert(u);
-                                    }
-                                    // Also collect partner active nodes that have >=5 ortho neighbors in cand_mask
-                                    let mut pv = 0usize;
-                                    while let Some(pu) = cand_mask.first_set(pv) {
-                                        pv = pu + 1;
-                                        if cand_mask.bitand(ortho_masks[pu]).count_ones() >= 5 {
-                                            conflicts.insert(pu);
-                                        }
-                                    }
-                                    if conflicts.len() * 2 >= m {
-                                        break 'outer;
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
+        let left: Vec<_> = eligible
+            .iter()
+            .copied()
+            .filter(|&v| ortho[seed][v])
+            .collect();
+        let partners: Vec<_> = eligible
+            .iter()
+            .copied()
+            .filter(|&v| unbiased[seed][v])
+            .collect();
+        let mut chosen = vec![seed];
+        match complete_clique_pair(&left, &partners, &mut chosen, ortho, unbiased, &mut budget) {
+            Ok(Some(pair)) => conflicts.extend(pair),
+            Ok(None) => {}
+            Err(()) => return Some(eligible.into_iter().collect()),
         }
-        if conflicts.is_empty() {
-            None
-        } else {
-            Some(conflicts)
-        }
-    } else {
-        let mut conflicts = BTreeSet::new();
-        for (idx, &a) in active.iter().enumerate() {
-            if a {
-                conflicts.insert(idx);
-            }
-        }
-        Some(conflicts)
     }
+    (!conflicts.is_empty()).then_some(conflicts)
+}
+
+fn complete_clique_pair(
+    candidates: &[usize],
+    partners: &[usize],
+    chosen: &mut Vec<usize>,
+    ortho: &[Vec<bool>],
+    unbiased: &[Vec<bool>],
+    budget: &mut usize,
+) -> Result<Option<Vec<usize>>, ()> {
+    *budget = budget.checked_sub(1).ok_or(())?;
+    if chosen.len() == 12 {
+        return Ok(Some(chosen.clone()));
+    }
+    let first_side = chosen.len() < 6;
+    let needed = (if first_side { 6 } else { 12 }) - chosen.len();
+    if candidates.len() < needed || (first_side && partners.len() < 6) {
+        return Ok(None);
+    }
+    for (i, &u) in candidates
+        .iter()
+        .enumerate()
+        .take(candidates.len() - needed + 1)
+    {
+        let cross: Vec<_> = partners
+            .iter()
+            .copied()
+            .filter(|&v| unbiased[u][v])
+            .collect();
+        if first_side && cross.len() < 6 {
+            continue;
+        }
+        let next: Vec<_> = candidates[i + 1..]
+            .iter()
+            .copied()
+            .filter(|&v| ortho[u][v])
+            .collect();
+        chosen.push(u);
+        let found = if chosen.len() == 6 {
+            complete_clique_pair(&cross, &[], chosen, ortho, unbiased, budget)
+        } else {
+            complete_clique_pair(&next, &cross, chosen, ortho, unbiased, budget)
+        };
+        chosen.pop();
+        if let Some(pair) = found? {
+            return Ok(Some(pair));
+        }
+    }
+    Ok(None)
 }
 
 type LabelGraphs = (
@@ -1334,8 +1217,8 @@ fn try_targeted_conflict_refinement(
     clusters: &[RayCluster],
     conflicts: &BTreeSet<usize>,
     sub_width: u32,
-    pruned_count: &mut usize,
-    min_fast_dist: &mut Option<i128>,
+    mut pruned_count: usize,
+    mut min_fast_dist: Option<i128>,
 ) -> Result<Option<ActiveTileAttempt>, CoverError> {
     if conflicts.is_empty() || conflicts.len() >= clusters.len() {
         return Ok(None);
@@ -1361,12 +1244,12 @@ fn try_targeted_conflict_refinement(
                 if let Some(d_fast) =
                     exclude_box_fast64(&bx, prod345, Some(shared.fast_prod012))
                 {
-                    *min_fast_dist = Some(match *min_fast_dist {
+                    min_fast_dist = Some(match min_fast_dist {
                         Some(cur) if d_fast < cur => d_fast,
                         Some(cur) => cur,
                         None => d_fast,
                     });
-                    *pruned_count += 1;
+                    pruned_count += 1;
                     continue;
                 }
             }
@@ -1375,6 +1258,9 @@ fn try_targeted_conflict_refinement(
                 stack.push(r);
                 stack.push(l);
             } else {
+                if refined_survivors.len() == MAX_SURVIVING_RAY_BOXES {
+                    return Ok(None);
+                }
                 refined_survivors.push(bx);
             }
         }
@@ -1390,8 +1276,8 @@ fn try_targeted_conflict_refinement(
                 &kept_clusters,
                 ortho_edges,
                 unbiased_edges,
-                *pruned_count,
-                *min_fast_dist,
+                pruned_count,
+                min_fast_dist,
             )?));
         }
     }
@@ -1458,6 +1344,9 @@ fn try_certify_tile(
                 stack.push(r);
                 stack.push(l);
             } else {
+                if survivors.len() == MAX_SURVIVING_RAY_BOXES {
+                    return Ok(None);
+                }
                 survivors.push(bx);
             }
         }
@@ -1491,8 +1380,8 @@ fn try_certify_tile(
                         &clusters,
                         &conflicts,
                         sub_w,
-                        &mut pruned_count,
-                        &mut min_fast_dist,
+                        pruned_count,
+                        min_fast_dist,
                     )? {
                         return Ok(Some(attempt));
                     }
@@ -1603,96 +1492,32 @@ fn build_2d_cover_node(
         });
     }
 
-    let two = BigRational::from_integer(BigInt::from(2u32));
-    if wa >= wb {
-        let cut = (&a_lo + &a_hi) / &two;
-        let (left_res, right_res) = if depth_2d < 12 {
-            rayon::join(
-                || {
-                    build_2d_cover_node(
-                        shared,
-                        a_lo.clone(),
-                        cut.clone(),
-                        b_lo.clone(),
-                        b_hi.clone(),
-                        depth_2d + 1,
-                    )
-                },
-                || {
-                    build_2d_cover_node(
-                        shared,
-                        cut.clone(),
-                        a_hi.clone(),
-                        b_lo.clone(),
-                        b_hi.clone(),
-                        depth_2d + 1,
-                    )
-                },
-            )
+    let dim = if wa >= wb { 0 } else { 1 };
+    let bounds = [(a_lo, a_hi), (b_lo, b_hi)];
+    let cut = (&bounds[dim].0 + &bounds[dim].1) / rat_i64(2, 1);
+    let child = |upper| {
+        let mut halves = bounds.clone();
+        if upper {
+            halves[dim].0 = cut.clone();
         } else {
-            (
-                build_2d_cover_node(
-                    shared,
-                    a_lo.clone(),
-                    cut.clone(),
-                    b_lo.clone(),
-                    b_hi.clone(),
-                    depth_2d + 1,
-                ),
-                build_2d_cover_node(
-                    shared,
-                    cut.clone(),
-                    a_hi.clone(),
-                    b_lo,
-                    b_hi,
-                    depth_2d + 1,
-                ),
-            )
-        };
-        Ok(CoverNode::split(0, &cut, left_res?, right_res?))
+            halves[dim].1 = cut.clone();
+        }
+        let [(a0, a1), (b0, b1)] = halves;
+        build_2d_cover_node(shared, a0, a1, b0, b1, depth_2d + 1)
+    };
+    let (left, right) = if depth_2d < 9 {
+        let (l, r) = rayon::join(|| child(false), || child(true));
+        (l?, r?)
     } else {
-        let cut = (&b_lo + &b_hi) / &two;
-        let (left_res, right_res) = if depth_2d < 12 {
-            rayon::join(
-                || {
-                    build_2d_cover_node(
-                        shared,
-                        a_lo.clone(),
-                        a_hi.clone(),
-                        b_lo.clone(),
-                        cut.clone(),
-                        depth_2d + 1,
-                    )
-                },
-                || {
-                    build_2d_cover_node(
-                        shared,
-                        a_lo.clone(),
-                        a_hi.clone(),
-                        cut.clone(),
-                        b_hi.clone(),
-                        depth_2d + 1,
-                    )
-                },
-            )
-        } else {
-            (
-                build_2d_cover_node(
-                    shared,
-                    a_lo.clone(),
-                    a_hi.clone(),
-                    b_lo,
-                    cut.clone(),
-                    depth_2d + 1,
-                ),
-                build_2d_cover_node(shared, a_lo, a_hi, cut.clone(), b_hi, depth_2d + 1),
-            )
-        };
-        Ok(CoverNode::split(1, &cut, left_res?, right_res?))
-    }
+        (child(false)?, child(true)?)
+    };
+    Ok(CoverNode::split(dim, &cut, left, right))
 }
 
-fn collect_observed_min_margin(node: &CoverNode, min_m: &mut Option<BigRational>) -> Result<(), CoverError> {
+fn collect_observed_min_margin(
+    node: &CoverNode,
+    min_m: &mut Option<BigRational>,
+) -> Result<(), CoverError> {
     match node {
         CoverNode::Leaf { margin, .. } => {
             let m = margin.to_big_rational("leaf.margin")?;
@@ -1714,13 +1539,18 @@ fn collect_observed_min_margin(node: &CoverNode, min_m: &mut Option<BigRational>
 pub fn generate_dita_torus_global_cover(
     eps_cert: &ExactRat,
 ) -> Result<(ExactCoverTreeV1, DitaCoverSummary), CoverError> {
+    let cert = generate_dita_rectangle(full_dita_domain_bounds(), eps_cert)?;
+    let summary = verify_dita_torus_global_cover(&cert, eps_cert)?;
+    Ok((cert, summary))
+}
+
+fn generate_dita_rectangle(
+    bounds: [(BigRational, BigRational); 2],
+    eps_cert: &ExactRat,
+) -> Result<ExactCoverTreeV1, CoverError> {
     let eps_target = default_eps_target();
     check_collar_transport_terms(eps_cert, &eps_target)?;
-    let eps_rat = eps_cert.to_big_rational("eps_cert")?;
-    let eps_sr = ScaleR::from_rational(&eps_rat).map_err(|e| CoverError::InvalidWitness {
-        tag: WitnessTag::QuartetBipartiteCliqueExclusion,
-        detail: e,
-    })?;
+    let eps_sr = active_collar_interval(eps_cert)?;
 
     let circle = CircleTable::build(CIRCLE_TABLE_MAX_DEPTH);
     let fast_circle = FastCircleTable::from_circle(&circle);
@@ -1752,20 +1582,18 @@ pub fn generate_dita_torus_global_cover(
         exterior_tiles: AtomicUsize::new(0),
     };
 
-    let [(a0, a1), (b0, b1)] = full_dita_domain_bounds();
+    let domain = bounds
+        .iter()
+        .map(|(lo, hi)| RatInterval::from_big_rationals(lo, hi))
+        .collect();
+    let [(a0, a1), (b0, b1)] = bounds;
     let tree = build_2d_cover_node(&shared, a0, a1, b0, b1, 0)?;
 
     let mut min_m = None;
     collect_observed_min_margin(&tree, &mut min_m)?;
     let min_m = min_m.ok_or(CoverError::EmptyTree)?;
 
-    let cert = ExactCoverTreeV1::build(
-        full_dita_domain(),
-        ExactRat::from_big_rational(&min_m),
-        tree,
-    )?;
-    let summary = verify_dita_torus_global_cover(&cert, eps_cert)?;
-    Ok((cert, summary))
+    ExactCoverTreeV1::build(domain, ExactRat::from_big_rational(&min_m), tree)
 }
 
 // ---------------------------------------------------------------------------
@@ -1786,12 +1614,11 @@ impl ExactLabelBounds {
                 actual: b.len(),
             });
         }
-        let axes: [(BigRational, BigRational); 5] = b.try_into().map_err(|_| {
-            CoverError::DimensionMismatch {
+        let axes: [(BigRational, BigRational); 5] =
+            b.try_into().map_err(|_| CoverError::DimensionMismatch {
                 expected: 5,
                 actual: 0,
-            }
-        })?;
+            })?;
         let mut fast = [(0i128, 0i128, 0i128, 0i128); 5];
         let mut all_fit = true;
         for (k, (lo, hi)) in axes.iter().enumerate() {
@@ -1914,14 +1741,16 @@ fn verify_quartet_leaf_5d_cover(
     let (b_lo, b_hi) = leaf.box_bounds[1].to_big_rationals(1)?;
     let leaf_margin = leaf.margin.to_big_rational("leaf.margin")?;
 
-    let a_sr = ScaleR::from_rational_pair(&a_lo, &a_hi).map_err(|e| CoverError::InvalidWitness {
-        tag: leaf.tag,
-        detail: e,
-    })?;
-    let b_sr = ScaleR::from_rational_pair(&b_lo, &b_hi).map_err(|e| CoverError::InvalidWitness {
-        tag: leaf.tag,
-        detail: e,
-    })?;
+    let a_sr =
+        ScaleR::from_rational_pair(&a_lo, &a_hi).map_err(|e| CoverError::InvalidWitness {
+            tag: leaf.tag,
+            detail: e,
+        })?;
+    let b_sr =
+        ScaleR::from_rational_pair(&b_lo, &b_hi).map_err(|e| CoverError::InvalidWitness {
+            tag: leaf.tag,
+            detail: e,
+        })?;
     let mat = ComplexMatrix6::fourier_dita_with_collar(a_sr, b_sr, eps_sr).map_err(|e| {
         CoverError::InvalidWitness {
             tag: leaf.tag,
@@ -2095,15 +1924,7 @@ pub fn verify_dita_torus_tile_slice(
     eps_cert: &ExactRat,
 ) -> Result<DitaCoverSummary, CoverError> {
     let eps_target = default_eps_target();
-    let eps_rat = eps_cert.to_big_rational("eps_cert")?;
-    if !eps_rat.is_positive() {
-        return Err(CoverError::NonPositiveMinMargin(eps_rat.to_string()));
-    }
-    let eps_sr = ScaleR::from_rational(&eps_rat).map_err(|e| CoverError::InvalidWitness {
-        tag: WitnessTag::QuartetBipartiteCliqueExclusion,
-        detail: e,
-    })?;
-
+    check_collar_transport_terms(eps_cert, &eps_target)?;
     let receipt = verify_cover_tree(cert)?;
     if cert.dimension != 2 {
         return Err(CoverError::DimensionMismatch {
@@ -2154,10 +1975,11 @@ pub fn verify_dita_torus_tile_slice(
         }
     }
 
-    let circle = CircleTable::build(CIRCLE_TABLE_MAX_DEPTH);
-    let fast_circle = FastCircleTable::from_circle(&circle);
-    let t012 = build_global_t012(&circle, eps_sr)?;
     if let Some(ref max_qm) = max_quartet_margin {
+        let eps_sr = active_collar_interval(eps_cert)?;
+        let circle = CircleTable::build(CIRCLE_TABLE_MAX_DEPTH);
+        let fast_circle = FastCircleTable::from_circle(&circle);
+        let t012 = build_global_t012(&circle, eps_sr)?;
         let t012_m = t012.min_norm_margin.lo_rational();
         if &t012_m < max_qm {
             return Err(CoverError::InvalidWitness {
@@ -2167,33 +1989,39 @@ pub fn verify_dita_torus_tile_slice(
                 ),
             });
         }
-    }
 
-    let mat0 = ComplexMatrix6::fourier_dita_with_collar(ScaleR::ZERO, ScaleR::ZERO, eps_sr)
-        .map_err(|e| CoverError::InvalidWitness {
-            tag: WitnessTag::QuartetBipartiteCliqueExclusion,
-            detail: e,
-        })?;
-    let mut fast_prod012 = FastCol3ProdTable::new(&fast_circle, &mat0, 0);
-    for d in 0..=RAY_REFINED_PER_AXIS_DEPTH {
-        fast_prod012.ensure_depth(d);
-    }
+        let mat0 = ComplexMatrix6::fourier_dita_with_collar(ScaleR::ZERO, ScaleR::ZERO, eps_sr)
+            .map_err(|e| CoverError::InvalidWitness {
+                tag: WitnessTag::QuartetBipartiteCliqueExclusion,
+                detail: e,
+            })?;
+        let mut fast_prod012 = FastCol3ProdTable::new(&fast_circle, &mat0, 0);
+        for d in 0..=RAY_REFINED_PER_AXIS_DEPTH {
+            fast_prod012.ensure_depth(d);
+        }
 
-    let show_progress = progress_enabled();
-    let verified_count = AtomicUsize::new(0);
-    leaves
-        .par_iter()
-        .filter(|lf| lf.tag == WitnessTag::QuartetBipartiteCliqueExclusion)
-        .try_for_each(|lf| {
-            verify_quartet_leaf_5d_cover(lf, &fast_circle, &t012.candidates, &fast_prod012, eps_sr)?;
-            if show_progress {
-                let n = verified_count.fetch_add(1, Ordering::Relaxed) + 1;
-                if n.is_multiple_of(50) || n == quartet_clique_count {
-                    eprintln!("[progress] verified quartet leaves {n}/{quartet_clique_count}");
+        let show_progress = progress_enabled();
+        let verified_count = AtomicUsize::new(0);
+        leaves
+            .par_iter()
+            .filter(|lf| lf.tag == WitnessTag::QuartetBipartiteCliqueExclusion)
+            .try_for_each(|lf| {
+                verify_quartet_leaf_5d_cover(
+                    lf,
+                    &fast_circle,
+                    &t012.candidates,
+                    &fast_prod012,
+                    eps_sr,
+                )?;
+                if show_progress {
+                    let n = verified_count.fetch_add(1, Ordering::Relaxed) + 1;
+                    if n.is_multiple_of(50) || n == quartet_clique_count {
+                        eprintln!("[progress] verified quartet leaves {n}/{quartet_clique_count}");
+                    }
                 }
-            }
-            Ok(())
-        })?;
+                Ok::<(), CoverError>(())
+            })?;
+    }
 
     Ok(DitaCoverSummary {
         eps_cert: eps_cert.clone(),
@@ -2203,7 +2031,7 @@ pub fn verify_dita_torus_tile_slice(
         quartet_clique_count,
         max_labels_per_leaf,
         total_labels,
-        observed_min_margin: receipt.observed_min_margin.clone(),
+        observed_min_margin: receipt.minimum_declared_leaf_margin.clone(),
         sha256_manifest: receipt.sha256_manifest.clone(),
         cover_receipt: receipt,
     })
@@ -2318,6 +2146,7 @@ pub fn extract_lean_slice(cert: &ExactCoverTreeV1) -> Result<ExactCoverTreeV1, C
             actual: cert.domain.len(),
         });
     }
+    verify_cover_tree(cert)?;
     let bounds = [
         cert.domain[0].to_big_rationals(0)?,
         cert.domain[1].to_big_rationals(1)?,
@@ -2353,7 +2182,11 @@ pub fn extract_lean_slice(cert: &ExactCoverTreeV1) -> Result<ExactCoverTreeV1, C
         RatInterval::from_big_rationals(&chosen.bounds[0].0, &chosen.bounds[0].1),
         RatInterval::from_big_rationals(&chosen.bounds[1].0, &chosen.bounds[1].1),
     ];
-    ExactCoverTreeV1::build(domain, ExactRat::from_big_rational(&min_m), chosen.node.clone())
+    ExactCoverTreeV1::build(
+        domain,
+        ExactRat::from_big_rational(&min_m),
+        chosen.node.clone(),
+    )
 }
 
 // ---------------------------------------------------------------------------
@@ -2363,7 +2196,6 @@ pub fn extract_lean_slice(cert: &ExactCoverTreeV1) -> Result<ExactCoverTreeV1, C
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::cover_tree::enumerate_6_cliques;
 
     fn test_f6_point_has_at_least_16_third_basis_cliques() {
         let circle = CircleTable::build(7);
@@ -2373,7 +2205,8 @@ mod tests {
         let a_sr = ScaleR::from_rational_pair(&rat_i64(-1, 4096), &rat_i64(0, 1)).unwrap();
         let b_sr = ScaleR::from_rational_pair(&rat_i64(0, 1), &rat_i64(1, 4096)).unwrap();
         let mat = ComplexMatrix6::fourier_dita_with_collar(a_sr, b_sr, eps_sr).unwrap();
-        let mat0 = ComplexMatrix6::fourier_dita_with_collar(ScaleR::ZERO, ScaleR::ZERO, eps_sr).unwrap();
+        let mat0 =
+            ComplexMatrix6::fourier_dita_with_collar(ScaleR::ZERO, ScaleR::ZERO, eps_sr).unwrap();
 
         let mut fast_prod012 = FastCol3ProdTable::new(&fast_circle, &mat0, 0);
         let mut fast_prod345 = FastCol3ProdTable::new(&fast_circle, &mat, 3);
@@ -2408,11 +2241,14 @@ mod tests {
         }
         let clusters = cluster_surviving_boxes_width(survivors, CLUSTER_GRID_SCALE >> 4).unwrap();
         let (ortho_adj, _, _, _) = build_label_graphs(&clusters);
-        let cliques = enumerate_6_cliques(clusters.len(), &ortho_adj);
+        let vertices: Vec<_> = (0..clusters.len()).collect();
+        let mut count = 0;
         assert!(
-            cliques.len() >= 16,
-            "expected >= 16 third-basis 6-cliques at F_6 (0,0), found {}",
-            cliques.len()
+            crate::cover_tree::any_six_clique(&vertices, &ortho_adj, &mut Vec::new(), &mut |_| {
+                count += 1;
+                count == 16
+            }),
+            "found only {count} candidate third-basis six-cliques near F_6"
         );
     }
 
@@ -2426,49 +2262,71 @@ mod tests {
         assert!(check_collar_transport_terms(&default_eps_cert(), &default_eps_target()).is_ok());
         assert!(check_collar_transport_terms(&wide_eps_cert(), &default_eps_target()).is_ok());
         // 1/1000 does not strictly exceed sqrt(2)/1000
-        assert!(check_collar_transport_terms(&default_eps_target(), &default_eps_target()).is_err());
+        assert!(
+            check_collar_transport_terms(&default_eps_target(), &default_eps_target()).is_err()
+        );
     }
 
     #[test]
-    fn global_cover_or_slice_verifies_and_adversarial_mutations_fail_closed() {
+    #[ignore = "whole-domain research run; use the release profile"]
+    fn whole_domain_search_and_replay() {
         let eps = default_eps_cert();
         let cert_path = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../fm/lean/MUBN6Full/certs/dita_torus_global_cover.json");
-        let slice_path = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../fm/lean/MUBN6Full/certs/dita_torus_lean_slice.json");
+            .join("../../../../fm/lean/MUB/dita_torus_global_cover.json");
 
         // Verify the emitted certificate on disk if present; otherwise generate fresh.
-        let cert = if cert_path.exists() {
+        if cert_path.exists() {
             let raw = std::fs::read_to_string(&cert_path).expect("read global cert");
             let parsed = ExactCoverTreeV1::from_json(&raw).expect("parse global cert");
             verify_dita_torus_global_cover(&parsed, &eps).expect("verify global cert on disk");
-            parsed
         } else {
-            let (generated, summary) =
+            let (_, summary) =
                 generate_dita_torus_global_cover(&eps).expect("generate global cover");
             assert!(summary.leaf_count >= 2);
             assert!(summary.quartet_clique_count >= 1);
-            generated
-        };
-
-        // Also check lean slice on disk (if present) and extraction roundtrip
-        if slice_path.exists() {
-            let raw_slice = std::fs::read_to_string(&slice_path).expect("read lean slice");
-            let parsed_slice = ExactCoverTreeV1::from_json(&raw_slice).expect("parse lean slice");
-            let disk_slice_summary = verify_dita_torus_tile_slice(&parsed_slice, &eps)
-                .expect("verify lean slice on disk");
-            assert!(disk_slice_summary.quartet_clique_count >= 1);
         }
+    }
+
+    #[test]
+    fn generator_reproduces_the_deposited_lean_slice() {
+        let expected = ExactCoverTreeV1::from_json(include_str!(
+            "../../../../../fm/lean/MUB/dita_torus_lean_slice.json"
+        ))
+        .unwrap();
+        let bounds = [
+            (rat_i64(-7, 128), rat_i64(-5, 96)),
+            (rat_i64(11, 96), rat_i64(23, 192)),
+        ];
+        let generated = generate_dita_rectangle(bounds, &default_eps_cert()).unwrap();
+        assert_eq!(generated.sha256_manifest, expected.sha256_manifest);
+        assert_eq!(generated, expected);
+    }
+
+    #[test]
+    fn active_tile_replays_and_mutations_fail_closed() {
+        // The earlier 68-label Fourier fixture was deposited at the wider collar.
+        let eps = wide_eps_cert();
+        let cert =
+            ExactCoverTreeV1::from_json(include_str!("../tests/fixtures/dita_fourier_tile.json"))
+                .unwrap();
+        assert_eq!(
+            verify_dita_torus_global_cover(&cert, &eps),
+            Err(CoverError::BoxMismatch)
+        );
+
         let slice = extract_lean_slice(&cert).expect("extract lean slice");
-        let slice_summary =
-            verify_dita_torus_tile_slice(&slice, &eps).expect("verify lean slice");
-        assert!(slice_summary.quartet_clique_count >= 1);
+        let slice_summary = verify_dita_torus_tile_slice(&slice, &eps).expect("verify lean slice");
+        assert_eq!(slice_summary.quartet_clique_count, 1);
+        assert_eq!(slice_summary.total_labels, 68);
+        assert_eq!(
+            slice_summary.sha256_manifest,
+            "99f51a5f88ec006bfc7775b992c4e009a87e683c2116d2e8f66243f3cd22f227"
+        );
 
         // Adversarial Control 1: Margin shrunk to 0 fails closed
         let mut zero_margin_slice = slice.clone();
         zero_margin_slice.min_margin = ExactRat::from_i64(0, 1).unwrap();
-        zero_margin_slice.sha256_manifest =
-            zero_margin_slice.compute_manifest_sha256().unwrap();
+        zero_margin_slice.sha256_manifest = zero_margin_slice.compute_manifest_sha256().unwrap();
         assert!(matches!(
             verify_dita_torus_tile_slice(&zero_margin_slice, &eps),
             Err(CoverError::NonPositiveMinMargin(_))
@@ -2567,5 +2425,180 @@ mod tests {
                 ..
             })
         ));
+    }
+
+    #[test]
+    fn exterior_slice_replays_at_its_exact_margin() {
+        let domain = vec![
+            RatInterval::from_big_rationals(&rat_i64(-1, 12), &rat_i64(-1, 16)),
+            RatInterval::from_big_rationals(&rat_i64(0, 1), &rat_i64(1, 48)),
+        ];
+        let make = |den| {
+            let margin = ExactRat::from_i64(1, den).unwrap();
+            let leaf = CoverNode::leaf(
+                domain.clone(),
+                WitnessTag::TriangleExterior,
+                margin.clone(),
+                CertWitness::ResidualBound {
+                    summary: "a+b < 0".into(),
+                },
+            );
+            ExactCoverTreeV1::build(domain.clone(), margin, leaf).unwrap()
+        };
+        let cert = make(24);
+        let eps = default_eps_cert();
+        let receipt = verify_dita_torus_tile_slice(&cert, &eps).unwrap();
+        assert_eq!(
+            (
+                receipt.triangle_exterior_count,
+                receipt.quartet_clique_count
+            ),
+            (1, 0)
+        );
+        assert_eq!(
+            verify_dita_torus_global_cover(&cert, &eps),
+            Err(CoverError::BoxMismatch)
+        );
+        assert!(verify_dita_torus_tile_slice(&make(23), &eps).is_err());
+    }
+
+    #[test]
+    fn fast_overlaps_enclose_reference_at_nonzero_parameters() {
+        let circle = CircleTable::build(4);
+        let fast_circle = FastCircleTable::from_circle(&circle);
+        let bx = DyadicBox5 {
+            depth: [4; 5],
+            idx: [0, 3, 7, 11, 15],
+        };
+        for eps in [default_eps_cert(), ExactRat::from_i64(2, 1).unwrap()] {
+            let radius = active_collar_interval(&eps).unwrap();
+            let zero = ComplexMatrix6::fourier_dita_with_collar(ScaleR::ZERO, ScaleR::ZERO, radius)
+                .unwrap();
+            let mat = ComplexMatrix6::fourier_dita_with_collar(
+                ScaleR::from_ratio_i128(-1, 24).unwrap(),
+                ScaleR::from_ratio_i128(1, 12).unwrap(),
+                radius,
+            )
+            .unwrap();
+            for row in 0..6 {
+                assert_eq!(&mat.entries[row][..3], &zero.entries[row][..3]);
+            }
+            for start in [0, 3] {
+                let mut fast = FastCol3ProdTable::new(&fast_circle, &mat, start);
+                fast.ensure_depth(4);
+                let reference = Col3ProdTable::new(&circle, &mat, start);
+                for col in 0..3 {
+                    let z = fast.overlap_z(&bx, col);
+                    let expected = reference.unnormalized_overlap_z(&bx, col);
+                    for (enclosure, exact) in [(z.re, expected.re), (z.im, expected.im)] {
+                        assert!(rat_i64(enclosure.lo, FAST_SCALE_I64) <= exact.lo_rational());
+                        assert!(rat_i64(enclosure.hi, FAST_SCALE_I64) >= exact.hi_rational());
+                    }
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn active_search_refuses_unrepresentable_collars() {
+        let too_large = ExactRat::from_i64(i64::MAX, 1).unwrap();
+        assert!(generate_dita_torus_global_cover(&too_large).is_err());
+        let cert =
+            ExactCoverTreeV1::from_json(include_str!("../tests/fixtures/dita_fourier_tile.json"))
+                .unwrap();
+        assert!(verify_dita_torus_tile_slice(&cert, &too_large).is_err());
+        assert!(active_collar_interval(&ExactRat::from_i64(2, 1).unwrap()).is_ok());
+    }
+
+    #[test]
+    fn dense_clique_refinement_finds_all_participating_labels() {
+        // A dense component and an isolated vertex. Every one of the 48
+        // component vertices can be part of a pair of disjoint six-cliques.
+        let dense: Vec<Vec<_>> = (0..49)
+            .map(|u| (0..49).map(|v| u < 48 && v < 48 && u != v).collect())
+            .collect();
+        assert_eq!(
+            find_bipartite_6_clique_conflicts(49, &dense, &dense),
+            Some((0..48).collect())
+        );
+        // Both cliques exist, but deleting just one of 36 necessary cross edges
+        // rules out their pair.
+        let ortho: Vec<Vec<_>> = (0..12)
+            .map(|u| (0..12).map(|v| u != v && u / 6 == v / 6).collect())
+            .collect();
+        let mut cross: Vec<Vec<_>> = (0..12)
+            .map(|u| (0..12).map(|v| u / 6 != v / 6).collect())
+            .collect();
+        assert_eq!(
+            find_bipartite_6_clique_conflicts(12, &ortho, &cross),
+            Some((0..12).collect())
+        );
+        cross[0][6] = false;
+        cross[6][0] = false;
+        assert_eq!(find_bipartite_6_clique_conflicts(12, &ortho, &cross), None);
+    }
+
+    #[test]
+    #[ignore = "exploratory search at four collar tiles; use the release profile"]
+    fn diag_sample_tiles() {
+        let circle = CircleTable::build(10);
+        let fast_circle = FastCircleTable::from_circle(&circle);
+        let eps_rat = ExactRat::from_i64(3, 2000).unwrap();
+        let eps_sr = ScaleR::from_rational(&eps_rat.to_big_rational("eps").unwrap()).unwrap();
+        let t012 = build_global_t012(&circle, eps_sr).unwrap();
+        let mat0 =
+            ComplexMatrix6::fourier_dita_with_collar(ScaleR::ZERO, ScaleR::ZERO, eps_sr).unwrap();
+        let mut fast_prod012 = FastCol3ProdTable::new(&fast_circle, &mat0, 0);
+        for d in 0..=9 {
+            fast_prod012.ensure_depth(d);
+        }
+        let shared = TileShared {
+            fast_circle: &fast_circle,
+            fast_prod012: &fast_prod012,
+            t012: &t012,
+            eps_sr,
+            show_progress: false,
+            certified_tiles: AtomicUsize::new(0),
+            exterior_tiles: AtomicUsize::new(0),
+        };
+
+        for (name, a0, a1, b0, b1) in [
+            (
+                "D_1_768",
+                rat_i64(-1, 768),
+                rat_i64(0, 1),
+                rat_i64(127, 768),
+                rat_i64(1, 6),
+            ),
+            (
+                "D_1_1536",
+                rat_i64(-1, 1536),
+                rat_i64(0, 1),
+                rat_i64(255, 1536),
+                rat_i64(1, 6),
+            ),
+            (
+                "D_1_3072",
+                rat_i64(-1, 3072),
+                rat_i64(0, 1),
+                rat_i64(511, 3072),
+                rat_i64(1, 6),
+            ),
+            (
+                "L_1_384",
+                rat_i64(-1, 12),
+                rat_i64(-31, 384),
+                rat_i64(1, 12),
+                rat_i64(33, 384),
+            ),
+        ] {
+            let tt = std::time::Instant::now();
+            let res = try_certify_tile(&shared, &a0, &a1, &b0, &b1).unwrap();
+            eprintln!(
+                "{name}: {:?} labels in {} ms",
+                res.map(|v| v.labels.len()),
+                tt.elapsed().as_millis()
+            );
+        }
     }
 }

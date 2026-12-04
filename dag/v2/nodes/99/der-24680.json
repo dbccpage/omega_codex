@@ -24,7 +24,7 @@
     {
       "content_sha256": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean",
+      "path": "fm/lean/Archive/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean",
       "role": "document_reference"
     }
   ],

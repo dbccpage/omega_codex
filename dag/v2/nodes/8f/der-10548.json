@@ -46,7 +46,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "For integers c, d, q, r, and delta, the outer gap c*(2*q+delta) + d*((3+3)-(2*q+delta)) - (3+3)*r equals 2*(c*q + d*(3-q) - 3*r) + (c-d)*delta, and its absolute value is at most the sum of the absolute values of those two summands. A coefficient whose absolute value is at most 3 multiplies a delta by at most 3 times the absolute value of delta. Every pair of levels below 4 differs by at most 3. The checked leg budget is 5*2 = 10 and 10*3 = 30, with half-gaps 4 and 9, and 4*3 + 9*2 = 30, while 3 < 4 and 8 < 9. The rectangular image of mass 2 is 2, 8, and 2. Slacks of 2 and of 8 stay within scale 8, and 8+9 = 17 exceeds 16. (2^180)*(2^180) equals 2^360 and (2^180)*0 equals 0. The garble row sums are 1, 3, 2, 2, 3, and 1. The four positive parts sum to 72, the compared sum is 60, the gap is 12, and 12*20 = 80*3. The class identity (3-1)*3 = 3*2 and the pair identity (2-1)*2 = 2*1. Support 2 against 3 meets 2*3 = 6. Every split of 3 into three parts at most 3 satisfies that 2*3 is at most 3 times the maximum of 2x, 2y, and 2z. The point fibre repeats (2-1)*2 = 2*1. The tableau width 11+17+1 equals 29 and 12*29 equals 348. These are finite identities in CognitiveWarfare.DeficiencyLp. Report-only acceptance stays at DER-153.",
   "statement_sha256": "d98ab31db47dd4f8bd29c1a24b38e44e7e70001023104dfbb6c4fd5abf055f9f",

@@ -1,0 +1,48 @@
+{
+  "id": "EXP-C008-CPHI-ANALYTIC",
+  "cycle": 8,
+  "type": "numerical_replay_conditional_majorant",
+  "N": 5,
+  "M": 2,
+  "hypothesis": "Analytic C_phi from cubic B-spline sinc^4 FT replaces grid-max; residual budget still has lower bound >0",
+  "method": "Lemma: FT(B_3)=(sinc(w/2))^4; even psi bound 2h|sinc(th/2)|^4; C_phi <= ||b||_1^2 * 1024/(t0^4 h^6); arch tail integral",
+  "result": {
+    "h": 0.13411982603617503,
+    "L_g": 0.8047189562170501,
+    "t0": 40.0,
+    "T_arch": 400.0,
+    "sinc4_check": {
+      "max_abs_err": 1.3834419720915037e-15,
+      "mean_abs_err": 4.898500073302876e-16
+    },
+    "cphi_analytic_b1": 68.72299888480747,
+    "cphi_analytic_pol_b1_2": 274.89199553922987,
+    "cphi_sinc_envelope_sup_b1_sampled": 7.554470583557802,
+    "cphi_sinc_envelope_sup_b2_sampled": 30.21788233423121,
+    "formula": "C_phi <= ||b||_1^2 * 1024 / (t0^4 * h^6)",
+    "delta_grid": 3.889332001599799e-07,
+    "delta_T_analytic": 3.793889613601524e-06,
+    "delta_T_cycle7_grid_cphi": 4.987820703282145e-07,
+    "delta_rnd": 6.706397897764218e-15,
+    "delta_entry": 4.182822820467901e-06,
+    "eps_weyl": 1.2548468461403704e-05,
+    "lambda_min_h": 0.00014707951946021605,
+    "enclosure": [
+      0.00013453105099881234,
+      0.00015962798792161975
+    ],
+    "numerical_positivity_conditional_on_declared_m4_at_budget": true,
+    "verdict": "NUMERICAL_POSITIVITY_WITH_ANALYTIC_CPHI_CONDITIONAL",
+    "comparison_cycle7_eps": 2.6631458315837767e-06,
+    "comparison_cycle7_enclosure": [
+      0.00014441637362863226,
+      0.00014974266529179983
+    ]
+  },
+  "exactness": "analytic_cphi_plus_comparative_delta_grid_semi_rigorous",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Analytic C_phi closes grid-max gap for arch tail. delta_grid still comparative. Not RH. Not full Arb formal proof.",
+  "producer_sha256": "b214e380804808a0ca59d1df8292a61ee3538b1f1e2db9d4b1431dd78653ffd7"
+}

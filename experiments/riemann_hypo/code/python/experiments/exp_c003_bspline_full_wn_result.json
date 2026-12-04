@@ -1,0 +1,131 @@
+{
+  "id": "EXP-C003-W5-M2-BSPLINE",
+  "cycle": 3,
+  "type": "finite_W_N",
+  "N": 5,
+  "M": 2,
+  "basis": "even_cubic_B_spline_C2",
+  "hypothesis": "Full finite Weil matrix G=H+G^infty on C^2 cubic B-spline even positive-type model at N=5,M=2; sign(lambda_min) vs hat-model negativity",
+  "method": "even cubic B-spline basis with 2h margin; FFT convolution F=g*g; spectral W_infty Psi=Re digamma(1/4+it/2)-log(pi); polarization",
+  "result": {
+    "centers": [
+      0.5364793041447001,
+      0.8047189562170503,
+      1.0729586082894003
+    ],
+    "h": 0.26823965207235007,
+    "eigenvalues_H": [
+      -0.05433020440426937,
+      0.19566996148876464,
+      0.7438204027690537
+    ],
+    "min_eigenvalue_H": -0.05433020440426937,
+    "eigenvalues_G_infty": [
+      -0.9124027007594484,
+      -0.09903162130345387,
+      0.013432402661862715
+    ],
+    "min_eigenvalue_G_infty": -0.9124027007594484,
+    "W_infty_unit_vectors": [
+      -0.3852734429516811,
+      -0.32505544659877694,
+      -0.28767302985058135
+    ],
+    "R_unit_vectors": [
+      0.3834040721074117,
+      0.22037851464438746,
+      0.2813775731017495
+    ],
+    "eigenvalues_G": [
+      -0.17880535887698976,
+      -0.038039573287107796,
+      0.10400317261660677
+    ],
+    "min_eigenvalue_G": -0.17880535887698976,
+    "sign_G": "negative",
+    "phi_min_unit_vectors": [
+      -0.0006380912632937873,
+      -0.02348666127011964,
+      -0.0005932747088912488
+    ],
+    "hat_cycle2_min_G": -0.49037984812905205,
+    "verdict_vs_hat": "negativity_persists",
+    "H": [
+      [
+        0.3834040721074117,
+        0.3122811255055884,
+        0.12687195895840253
+      ],
+      [
+        0.3122811255055884,
+        0.22037851464438746,
+        0.21510066830572577
+      ],
+      [
+        0.12687195895840253,
+        0.21510066830572577,
+        0.2813775731017495
+      ]
+    ],
+    "G_infty": [
+      [
+        -0.3852734429516811,
+        -0.34625301825290977,
+        -0.23237276315421065
+      ],
+      [
+        -0.34625301825290977,
+        -0.32505544659877694,
+        -0.28092475068180156
+      ],
+      [
+        -0.23237276315421065,
+        -0.28092475068180156,
+        -0.28767302985058135
+      ]
+    ],
+    "G": [
+      [
+        -0.0018693708442694135,
+        -0.033971892747321375,
+        -0.10550080419580812
+      ],
+      [
+        -0.033971892747321375,
+        -0.10467693195438948,
+        -0.06582408237607579
+      ],
+      [
+        -0.10550080419580812,
+        -0.06582408237607579,
+        -0.0062954567488318625
+      ]
+    ],
+    "T_arch": 300.0,
+    "ngrid": 1201,
+    "mangoldt_terms": [
+      {
+        "n": 2,
+        "Lambda_over_sqrt": 0.49012907173427356
+      },
+      {
+        "n": 3,
+        "Lambda_over_sqrt": 0.634284100597564
+      },
+      {
+        "n": 4,
+        "Lambda_over_sqrt": 0.34657359027997264
+      },
+      {
+        "n": 5,
+        "Lambda_over_sqrt": 0.7197625155536004
+      }
+    ]
+  },
+  "exactness": "float64_plus_mpmath_spectral_W_infty_no_interval_cert",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "C^2 model upgrade for QA-04a. Finite obstruction only if negative; not continuum RH falsification. Hat DEAD_ROUTE only if verdict=negativity_vanishes.",
+  "producer_sha256": "d68545699ef339a81a9484ce1acb3c55f6983a92305b3779e77eb2baa5b23b7f"
+}

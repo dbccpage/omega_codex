@@ -87,7 +87,7 @@
         "Reasoning.AgentFour.Legacy.Chains",
         "ReviewCountermodels"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
       "scoped_project": true
     },
     {
@@ -2995,7 +2995,7 @@
       "imports": [
         "WitnessedDifference.ContextParityCertificates"
       ],
-      "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json"
+      "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json"
     },
     {
       "module": "WitnessedDifference.EvaluatorGluingDefect",
@@ -3145,7 +3145,7 @@
       "imports": [
         "Computation.Rewriting"
       ],
-      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json"
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.compat-4.33.json"
     },
     {
       "module": "Computation.TuringRewriting",
@@ -3408,7 +3408,7 @@
         "WitnessedDifference.TseitinParity",
         "WitnessedDifference.TorsionPairingCertificate"
       ],
-      "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.json"
+      "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.compat-4.33.json"
     },
     {
       "module": "WitnessedDifference.Z2Associator",
@@ -5851,7 +5851,7 @@
         "WitnessedDifference.IdentificationObstruction",
         "WitnessedDifference.ObstructionReadings"
       ],
-      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_base_second.json"
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_base_second.compat-4.33.json"
     },
     {
       "module": "WitnessedDifference.H3SeedFifth",
@@ -6023,7 +6023,7 @@
       "imports": [
         "WitnessedDifference.DropOneImports"
       ],
-      "receipt": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.compat-4.33.json"
     },
     {
       "module": "CheapPhases.QutritWigner",
@@ -6477,7 +6477,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/bounded_loss_verification.json"
+      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/bounded_loss_verification.compat-4.33.json"
     },
     {
       "module": "CognitiveWarfare.Source.CapBoundedElimination",
@@ -6513,7 +6513,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/checked_archive_verification.json"
+      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/checked_archive_verification.compat-4.33.json"
     },
     {
       "module": "CognitiveWarfare.Source.ContextGraphBoundary",
@@ -6629,7 +6629,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/intervention_planning_verification.json"
+      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/intervention_planning_verification.compat-4.33.json"
     },
     {
       "module": "CognitiveWarfare.Source.JointReportStopping",
@@ -6656,7 +6656,7 @@
         "Init.Data.List.Perm",
         "Init.Data.List.OfFn"
       ],
-      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/latency_endpoints_verification.json"
+      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/latency_endpoints_verification.compat-4.33.json"
     },
     {
       "module": "CognitiveWarfare.Source.MinimumRSI",
@@ -6799,7 +6799,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/report_fibers_verification.json"
+      "receipt": "dag/derivations/cw_migration/evidence/lean_receipts/report_fibers_verification.compat-4.33.json"
     },
     {
       "module": "CognitiveWarfare.Source.ReportGroundedRanking",
@@ -7728,7 +7728,7 @@
         "WitnessedDifference.CausalOrder",
         "WitnessedDifference.MyrheimMeyer"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.compat-4.33.json"
     },
     {
       "module": "WitnessedDifference.EngineReasoningGates",
@@ -7851,7 +7851,7 @@
         "Reasoning.SummarySufficiency",
         "WitnessedDifference.FiniteHermitianization"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.compat-4.33.json"
     },
     {
       "module": "BlackHoles.HappyThreeReadings",
@@ -7867,7 +7867,7 @@
         "WitnessedDifference.LocalGlobalObstructionSchema",
         "WitnessedDifference.FiniteHermitianization"
       ],
-      "receipt": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json"
+      "receipt": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.compat-4.33.json"
     },
     {
       "module": "WitnessedDifference.EngineObstructionGate",
@@ -8360,7 +8360,7 @@
         "Computation.PhiOneDichotomyFixtures",
         "Computation.TagColouring"
       ],
-      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.json"
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.compat-4.33.json"
     },
     {
       "module": "WitnessedDifference.ForestCutPotential",
@@ -9003,7 +9003,7 @@
       "imports": [
         "WitnessedDifference.ResidueRefinement"
       ],
-      "receipt": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.json"
+      "receipt": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.compat-4.33.json"
     },
     {
       "module": "Reasoning.TreeSubstitutionLaws",
@@ -10125,7 +10125,7 @@
         "WitnessedDifference.IdentificationUndo",
         "WitnessedDifference.CancellationCertificate"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/RegimeControls.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/RegimeControls.json",
       "scoped_project": true
     },
     {
@@ -10138,7 +10138,7 @@
       "imports": [
         "AtpuC5Circuit"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/OperationalCensus.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/OperationalCensus.json",
       "scoped_project": true
     },
     {
@@ -10219,7 +10219,7 @@
         "MinimaxRecovery",
         "Handoffs.LggrForest.ForestAcyclicity"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/ArchivedGradeOne.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/ArchivedGradeOne.json",
       "scoped_project": true
     },
     {
@@ -10484,7 +10484,7 @@
         "WitnessedDifference.ConstructiveRationalHost",
         "WitnessedDifference.LocalCalculus"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/ExactRationalReplays.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/ExactRationalReplays.json",
       "scoped_project": true
     },
     {
@@ -10497,7 +10497,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveOrderedField"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/OrderedPolynomialControls.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/OrderedPolynomialControls.json",
       "scoped_project": true
     },
     {
@@ -10510,7 +10510,7 @@
       "imports": [
         "WitnessedDifference.FiniteHermitianization"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/PhaseAndAmplitude.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/PhaseAndAmplitude.json",
       "scoped_project": true
     },
     {
@@ -10523,7 +10523,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveOrderedField"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/DiagonalResidualCounterexample.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/DiagonalResidualCounterexample.json",
       "scoped_project": true
     },
     {
@@ -11363,7 +11363,7 @@
         "WitnessedDifference.NoSignallingCore",
         "WitnessedDifference.ChalmersCoreBridge"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.compat-4.33.json"
     },
     {
       "module": "WitnessedDifference.ReggeRenormalizationGate",

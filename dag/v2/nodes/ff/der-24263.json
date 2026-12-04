@@ -34,21 +34,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fd203f15185a0037e2b2b9fcfa3237411a1b7f3cfa08ee88ac982e46ebdeba70",
+      "content_sha256": "c80d658392848dd29251ab68fe678cd205bd4709638eda7d1fc86c8b561e14b8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/der_24263_shared_window_capacity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b18c521540ed044e5be56f9d3521b6831b034a1fe29e19da5b97081e8752bf8e",
+      "content_sha256": "8d810a14c2247861e25bf8cd49f7166ebc128fddba5f676a52c1e2b286db5339",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Window_Capacity.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Window_Capacity.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "9277d490355d54f648e154c64d5694158de2d0560f39b89dfa6500c502008542",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/window_capacity.json",
       "role": "document_reference"
     }
   ],
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For every natural B, a function sending every index below B+1 to a value below B takes equal values at two distinct indices below B+1. The proof uses the finite list length bound and requires no choice axiom.",
   "statement_sha256": "6aa143356ef47377f9a2e30fa5eab31cc1cda7f68a23463cdb599232f77fd0c8",

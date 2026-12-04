@@ -46,7 +46,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The positive part of an integer is the integer when it is positive and zero otherwise. For any integers a and b, the sum of the absolute values of a, b, and -(a+b) equals twice the sum of those positive parts. For a scale s and losses x, y, z each from 0 through s, the gap a*x + b*y + (-(a+b))*z lies between -(v*s) and v*s, where v is that positive-part sum, and the full-scale choice on each positive coordinate attains v*s. The box of differences from -3 through 3 and losses from 0 through 3 has 7*7*4*4*4 = 3136 cells. The absolute values of 2^180, -(2^180), and 0 sum to 2*(2^180), and (2^180)*0 + (-(2^180))*(2^180) = -(2^360), while (2^180)*(2^180) = 2^360. The near gap 8 - 3*2 equals 2 and 2*(5-0) equals 10; the far gap 8 - 3*0 equals 8 and 8*5 equals 40. These are finite identities in CognitiveWarfare.DeficiencyLp. The fibre criterion stays at DER-117.",
   "statement_sha256": "e9c9565015128e62f95a074abbbc01b613694ea7906319896ddef93610de5d0f",

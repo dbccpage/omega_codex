@@ -111,10 +111,9 @@ pub fn module_source_rel(module: &str) -> String {
             return recorded;
         }
     }
-    // Only these flat MUB sources are public roots in the Lake library. The pairing
-    // import still resolves through its published Tfqm module under lean4.
+    // The Tfqm pairing import keeps its receipt identity and resolves to the shared MUB body.
     if matches!(module, "MUB.AgreementMargin" | "MUB.CenterLocus" | "MUB.CubeFibers"
-        | "MUB.FramePotential" | "MUB.QuaternionicMUB6" | "MUB.TwoCirculant") {
+        | "MUB.SzollosiLaurentPairing" | "MUB.FramePotential" | "MUB.QuaternionicMUB6" | "MUB.TwoCirculant") {
         return format!("fm/lean/{}.lean", module.replace('.', "/"));
     }
     codex_check_common::lean_module_source(module)

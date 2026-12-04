@@ -12,7 +12,7 @@ import json
 import re
 import subprocess
 from collections import defaultdict
-from collections.abc import Iterator
+from collections.abc import Callable, Collection, Iterator
 from contextlib import contextmanager
 from functools import lru_cache
 from pathlib import Path, PurePosixPath
@@ -52,6 +52,76 @@ def canonical_bytes(value: Any) -> bytes:
 
 def sha256(raw: bytes) -> str:
     return hashlib.sha256(raw).hexdigest()
+
+
+def locator_moves(entries: Collection[str], read: Callable[[str], bytes]) -> dict[str, str]:
+    """Resolve the explicit file moves used to publish native DAG locators."""
+    moves = json.loads(read("dag/derivations/lean_receipt_relocations.json"))
+    for path, old, new in [
+        ("code/rust/physics_inventory/relocation_map.jsonl", "from", "to"),
+        ("code/rust/physics_inventory/flattening_map.jsonl", "source", "target"),
+    ]:
+        if path in entries:
+            for line in read(path).splitlines():
+                if line:
+                    row = json.loads(line)
+                    if row[old] != row[new]:
+                        moves[row[old]] = row[new]
+    for path in list(moves):
+        target, seen = path, set()
+        while target in moves and moves[target] != target:
+            if target in seen:
+                raise ValueError("Relocation cycle")
+            seen.add(target)
+            target = moves[target]
+        moves[path] = target
+    return moves
+
+
+def locator_binding(artifact: dict, entries: Collection[str], current_path: Callable[[str], str]):
+    """Return the recorded path, resolved path, expected digest and published health."""
+    kind = artifact["kind"]
+    path = artifact.get("path") if kind == "local_disk" else artifact.get("file")
+    digest = artifact.get("content_sha256") or artifact.get("source_sha256")
+    if kind == "rust_check":
+        path = artifact.get("receipt_path")
+        digest = artifact.get("bound_sha256")
+    if not path:
+        return path, None, digest, "UNVERIFIED_EXTERNAL"
+    actual = current_path(path)
+    return path, actual, digest, "PRESENT" if actual in entries else "MISSING"
+
+
+def _f2_manifest_paths(declaration: str) -> dict[str, str]:
+    """Resolve the two match-arm forms used by committed Rust recorders."""
+    match = re.fullmatch(
+        r'\s*let\s+(family|\(edition,\s*family\))\s*=\s*match\s+check\s*\{(.*?)'
+        r'_\s*=>\s*return None,\s*\};\s*Some\(format!\("([^"\\]+)"\)\)\s*',
+        declaration, re.DOTALL,
+    )
+    if match is None:
+        raise ValueError("Unsupported F2 manifest declaration")
+    binding, arms, template = match.groups()
+    versioned = binding != "family"
+    path_format = r"dag/v2/receipts/f2_replay_sources/(?:v(?:[0-9]+|\{edition\})/)?\{family\}\.json"
+    if not re.fullmatch(path_format, template) or versioned != ("{edition}" in template):
+        raise ValueError("Unsupported F2 manifest path template")
+    family = r'"(?P<family>[a-z0-9_]+)"'
+    value = r'\(\s*(?P<edition>[0-9]+),\s*' + family + r'\s*\)' if versioned else family
+    arm = re.compile(r'\s*"(?P<check>[^"\\]+)"\s*=>\s*' + value + r',\s*')
+    paths = {}
+    arms = arms.strip()
+    position = 0
+    while position < len(arms):
+        row = arm.match(arms, position)
+        if row is None or row["check"] in paths:
+            raise ValueError("Unsupported or repeated F2 manifest match arm")
+        path = template.replace("{family}", row["family"])
+        if versioned:
+            path = path.replace("{edition}", row["edition"])
+        paths[row["check"]] = path
+        position = row.end()
+    return paths
 
 
 class GitDagProjection:
@@ -112,25 +182,7 @@ class GitDagProjection:
                     raise ValueError(f"Term links differ between v1/v2: {identifier}")
             if sha256(node["statement"].encode()) != node["statement_sha256"]:
                 raise ValueError(f"Stale statement hash: {identifier}")
-        self.moves = self.json("dag/derivations/lean_receipt_relocations.json")
-        for path, old, new in [
-            ("code/rust/physics_inventory/relocation_map.jsonl", "from", "to"),
-            ("code/rust/physics_inventory/flattening_map.jsonl", "source", "target"),
-        ]:
-            if path in entries:
-                for line in self.read(path).splitlines():
-                    if line:
-                        row = json.loads(line)
-                        if row[old] != row[new]:
-                            self.moves[row[old]] = row[new]
-        for path in list(self.moves):
-            target, seen = path, set()
-            while target in self.moves and self.moves[target] != target:
-                if target in seen:
-                    raise ValueError("Relocation cycle")
-                seen.add(target)
-                target = self.moves[target]
-            self.moves[path] = target
+        self.moves = locator_moves(entries, self.read)
         self.taxonomy = parse_subject_taxonomy(
             self.read("dag/taxonomy/dag_subjects.tsv").decode(),
             self.json("dag/taxonomy/vocabulary.json"),
@@ -336,19 +388,15 @@ class GitDagProjection:
                 if declaration is None:
                     self._f2_specs = ({}, set())
                 else:
-                    families = dict(re.findall(r'"([^"\\]+)"\s*=>\s*"([^"\\]+)"', declaration[1]))
-                    template = re.search(r'Some\(format!\("([^"\\]+)"\)\)', declaration[1])
+                    paths = _f2_manifest_paths(declaration[1])
                     body = re.search(r"pub fn bound_files\(.*?(?=pub fn expected_command)", source, re.DOTALL)
                     wiring = re.findall(r"for file in\s*\[(.*?)\]\s*\{", body[0], re.DOTALL) if body else []
-                    if not families or template is None or template[1].count("{family}") != 1 or len(wiring) != 1:
+                    if len(wiring) != 1:
                         raise ValueError("Cannot read the current F2 binding declaration from the recorder")
                     fixed_paths = set(re.findall(r'"([^"\\]+)"', wiring[0]))
                     if recorder not in fixed_paths:
                         raise ValueError("Current F2 recorder declaration does not bind itself")
-                    self._f2_specs = (
-                        {target: template[1].replace("{family}", family) for target, family in families.items()},
-                        fixed_paths,
-                    )
+                    self._f2_specs = (paths, fixed_paths)
         return self._f2_specs[0].get(check)
 
     @staticmethod

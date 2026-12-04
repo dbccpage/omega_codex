@@ -1,0 +1,309 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/WordRewriting.lean",
+  "source_sha256": "2e85e0f849a63cd34152732cb5fecb30cc8f1dc35866c68d82caef0044d26eea",
+  "direct_imports": {
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+  },
+  "import_closure": {
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 91,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "unarySep_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairwiseSeparated_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonicalRegime_forms_length": [
+      "propext"
+    ],
+    "canonicalRegime_insts_length": [
+      "propext"
+    ],
+    "getD_replicate_one": [
+      "propext"
+    ],
+    "mem_diag": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonicalRegime_pairwise": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonicalRegime_four_pairwise_decide": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed_of_no_forms": [
+      "propext"
+    ],
+    "two_data_without_forms_collapsed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separated_not_collapsed": [
+      "propext"
+    ],
+    "Step.map_step": [
+      "propext"
+    ],
+    "Reach.map_reach": [
+      "propext"
+    ],
+    "Step.exists_step_of_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach.exists_reach_of_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach.of_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "of_map_needs_injective": [],
+    "plug1_ofSplit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holes_map_some": [
+      "propext"
+    ],
+    "holes_ofSplit": [
+      "propext"
+    ],
+    "holes_cons_none": [
+      "propext"
+    ],
+    "holes_cons_some": [
+      "propext"
+    ],
+    "exists_allSome": [
+      "propext"
+    ],
+    "oneHole_iff_split": [
+      "propext"
+    ],
+    "ofSplit_injective": [
+      "propext"
+    ],
+    "plug1_ofSplit_context": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_le_of_mem_wordsLE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_wordsLE_of_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_wordsLE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "powSum_eq_sum": [
+      "propext"
+    ],
+    "one_add_mul_powSum": [
+      "propext"
+    ],
+    "sum_map_const": [
+      "propext"
+    ],
+    "length_wordsLE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_flatMap_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wordsLE_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wordsLE_dup_letter": [],
+    "mem_succList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachB.trans_bounded": [],
+    "ReachB.head_bounded": [],
+    "ReachB.reach": [],
+    "ReachB.mono_bound": [],
+    "ReachB.length_le": [],
+    "Reach.exists_bound": [
+      "propext"
+    ],
+    "stepB_iff_mem_succB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Walk.snoc": [],
+    "Walk.suffix": [
+      "propext"
+    ],
+    "Walk.nodup_shortcut": [
+      "propext"
+    ],
+    "Walk.length_pos": [],
+    "nodup_length_le_of_subset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_layer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachB_iff_walk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_nodes_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_of_long": [],
+    "reachB_of_mem_reachSet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_reachSet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decideReachB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachSet_subset_wordsLE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closedB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_of_all_false": [],
+    "closed_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_iff_reachB_of_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_reachable_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_unreachable_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_boundExceeded_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decideReachB_needs_complete": [
+      "propext"
+    ],
+    "verdict_unreachable_needs_complete": [
+      "propext"
+    ],
+    "closed_bounds_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_closed_of_unbounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_ne_unreachable_of_unbounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boolLetters_complete": [
+      "propext"
+    ],
+    "reach_replicate": [],
+    "growRules_unbounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "long_start_grow_verdict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "long_start_shrink_verdict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachSet_subset_needs_bound": [
+      "propext"
+    ],
+    "not_closed_needs_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replayE_cons": [
+      "propext"
+    ],
+    "replay_admitDatum_replicate": [
+      "propext"
+    ],
+    "genesis_unbounded_admission": [
+      "propext"
+    ],
+    "stepE_data_mono": [
+      "propext"
+    ],
+    "replayE_data_mono": [
+      "propext"
+    ],
+    "replayE_append": [
+      "propext"
+    ],
+    "replay_admitForm_replicate": [
+      "propext"
+    ],
+    "replay_diag": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonicalHistory_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonicalRegime_replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "supply_step_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "supply_step_needs_discharge_bound": [],
+    "supply_step_needs_births_cover": [],
+    "supply_growth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "supply_growth_needs_births": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

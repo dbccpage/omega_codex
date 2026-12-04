@@ -50,7 +50,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -73,7 +73,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -95,7 +95,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -117,7 +117,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -138,7 +138,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -159,7 +159,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -181,7 +181,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -203,7 +203,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -226,7 +226,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -248,7 +248,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -270,7 +270,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -293,7 +293,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -314,7 +314,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -335,7 +335,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -357,7 +357,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -378,7 +378,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -400,7 +400,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -421,7 +421,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -443,7 +443,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -466,7 +466,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -488,7 +488,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -510,7 +510,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -533,7 +533,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -554,7 +554,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -575,7 +575,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -597,7 +597,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -618,7 +618,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -640,7 +640,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -662,7 +662,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -685,7 +685,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -707,7 +707,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -728,7 +728,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -750,7 +750,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -772,7 +772,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -799,7 +799,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -820,7 +820,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -842,7 +842,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -864,7 +864,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/lggr/archive_review.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -887,7 +887,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -909,7 +909,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -932,7 +932,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -954,7 +954,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -975,7 +975,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -996,7 +996,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1019,7 +1019,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1042,7 +1042,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `see discharging node(s) `DER-16600`, `DER-16002``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16600`, `DER-16002`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`, `dag/derivations/integration/next_thousand/results.tsv`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`, `dag/derivations/integration/next_thousand/results.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16600`, `DER-16002`. Retrieve `DER-16600`, `DER-16002` for its exact statement, terms, and evidence.
 
@@ -1063,7 +1063,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1086,7 +1086,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1108,7 +1108,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1130,7 +1130,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Supplied agreement term boundary (`bucket: OWED`, `status_detail: SUPPLIED_HOST_TERMS`). Holds by explicit agreement between the parties on terms (`S0_lean_core_host`).
 
@@ -1152,7 +1152,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1174,7 +1174,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1196,7 +1196,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1218,7 +1218,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1240,7 +1240,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/050_lggr_v_local_green_global_red/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1262,7 +1262,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1284,7 +1284,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1306,7 +1306,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 

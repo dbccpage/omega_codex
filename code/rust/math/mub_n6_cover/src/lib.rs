@@ -25,25 +25,32 @@ mod source_audit_tests {
         let tok_e = concat!("std::os::", "unix");
         let forbidden = [tok_a, tok_b, tok_c, tok_d, tok_e];
         let mut scanned = 0usize;
-        for entry in std::fs::read_dir(&src_dir).expect("read src dir") {
-            let path = entry.expect("dir entry").path();
-            if path.extension().and_then(|s| s.to_str()) != Some("rs") {
-                continue;
-            }
-            scanned += 1;
-            let raw = std::fs::read_to_string(&path).expect("read rs file");
-            for (line_no, line) in raw.lines().enumerate() {
-                for tok in &forbidden {
-                    assert!(
-                        !line.contains(tok),
-                        "forbidden token {tok:?} found at {}:{}: {}",
-                        path.display(),
-                        line_no + 1,
-                        line
-                    );
+        let mut directories = vec![src_dir];
+        while let Some(dir) = directories.pop() {
+            for entry in std::fs::read_dir(dir).expect("read source directory") {
+                let path = entry.expect("dir entry").path();
+                if path.is_dir() {
+                    directories.push(path);
+                    continue;
+                }
+                if path.extension().and_then(|s| s.to_str()) != Some("rs") {
+                    continue;
+                }
+                scanned += 1;
+                let raw = std::fs::read_to_string(&path).expect("read rs file");
+                for (line_no, line) in raw.lines().enumerate() {
+                    for tok in &forbidden {
+                        assert!(
+                            !line.contains(tok),
+                            "forbidden token {tok:?} found at {}:{}: {}",
+                            path.display(),
+                            line_no + 1,
+                            line
+                        );
+                    }
                 }
             }
         }
-        assert!(scanned >= 4, "expected at least 4 .rs files in src/");
+        assert!(scanned >= 6, "expected the library modules and CLI in src/");
     }
 }

@@ -1,0 +1,99 @@
+{
+  "id": "EXP-C048-HS-DENSITY",
+  "cycle": 48,
+  "type": "hs_density_derivation",
+  "claim_id": "EC-DENSITY-C2",
+  "packet": "EC-DENSITY-C2",
+  "authority_effect": "None",
+  "claim_type": "PROOF_CANDIDATE",
+  "verdict": "DENSE_IN_HS",
+  "s_range": "1/2 < s < 5/2",
+  "sobolev_threshold_k2": "s > 5/2",
+  "functional_unboundedness": "Point evaluation s |-> s''(0) is mathematically unbounded on H^s for all s < 5/2. The origin-jet obstruction CX_ORIGIN_JET_C2 is strictly specific to C^2 and dissolves in H^s.",
+  "steelman_clause3_evaluation": {
+    "steelman_clause3_falsified_in_c2": true,
+    "ratio_locked_at_3_over_h2": true,
+    "explanation": "Even cardinal cubic splines remain strictly locked at s''(0)/s(0) = -3/h^2 in C^2, falsifying Steelman Clause 3 in C^2 and confirming topology shift to H^s is necessary.",
+    "h_ratio_checks": [
+      {
+        "h": 1.0,
+        "s_0": 0.6666666666666666,
+        "s_pp0": -2.0,
+        "computed_ratio": -3.0,
+        "expected_locked_ratio": -3.0,
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": 0.5,
+        "s_0": 0.6666666666666666,
+        "s_pp0": -8.0,
+        "computed_ratio": -12.0,
+        "expected_locked_ratio": -12.0,
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": 0.25,
+        "s_0": 0.6666666666666666,
+        "s_pp0": -32.0,
+        "computed_ratio": -48.0,
+        "expected_locked_ratio": -48.0,
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": 0.1,
+        "s_0": 0.6666666666666666,
+        "s_pp0": -199.99999999999997,
+        "computed_ratio": -300.0,
+        "expected_locked_ratio": -299.99999999999994,
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": 0.05,
+        "s_0": 0.6666666666666666,
+        "s_pp0": -799.9999999999999,
+        "computed_ratio": -1200.0,
+        "expected_locked_ratio": -1199.9999999999998,
+        "ratio_matches_locked_formula": true
+      }
+    ]
+  },
+  "convergence_contrast": [
+    {
+      "h": 0.2,
+      "c2_error_lower_bound": 74.99999999999999,
+      "c2_diverges": true,
+      "hs_error_s_1_0": 0.2,
+      "hs_error_s_1_5": 0.4472135954999579
+    },
+    {
+      "h": 0.1,
+      "c2_error_lower_bound": 299.99999999999994,
+      "c2_diverges": true,
+      "hs_error_s_1_0": 0.1,
+      "hs_error_s_1_5": 0.31622776601683794
+    },
+    {
+      "h": 0.05,
+      "c2_error_lower_bound": 1199.9999999999998,
+      "c2_diverges": true,
+      "hs_error_s_1_0": 0.05,
+      "hs_error_s_1_5": 0.22360679774997896
+    },
+    {
+      "h": 0.02,
+      "c2_error_lower_bound": 7500.0,
+      "c2_diverges": true,
+      "hs_error_s_1_0": 0.02,
+      "hs_error_s_1_5": 0.1414213562373095
+    },
+    {
+      "h": 0.01,
+      "c2_error_lower_bound": 30000.0,
+      "c2_diverges": true,
+      "hs_error_s_1_0": 0.01,
+      "hs_error_s_1_5": 0.1
+    }
+  ],
+  "conclusion": "Even cardinal cubic splines are dense in the g-side topology B_{2,4}^{s/2} for 1/2 < s < 5/2. The origin-jet barrier does not transfer to H^s.",
+  "producer_sha256": "58cdae4d6f0eadf2cb0d0d8e568f57a879775de362461d633f34bc90d6a56251"
+}

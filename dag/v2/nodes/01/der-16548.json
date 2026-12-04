@@ -30,7 +30,7 @@
     {
       "content_sha256": "ed8dc6b74af7f70a57899e1e9cfb6de7462ba6bcfba3f35fb3fdabeaeb568342",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ResidualClosure.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/ResidualClosure.lean",
       "role": "document_reference"
     }
   ],

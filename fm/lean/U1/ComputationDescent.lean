@@ -1,4 +1,4 @@
-import Eschaton
+import RelationFoundations
 
 /-! A computation can supply a report and ask a second question about the same input.
 These are additional terms on the local Genesis model. -/

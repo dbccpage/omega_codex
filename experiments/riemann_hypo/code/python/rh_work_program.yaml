@@ -1,0 +1,596 @@
+# RH continuum work program -- the executable ledger
+#
+# AuthorityEffect: None. This file plans work. It authorizes nothing: every step
+# names a packet, and the packet must be listed in omega_integrity/operator_authority.yaml
+# for the step to be runnable. Editing this file cannot grant authority.
+#
+# THE ONE PROPERTY THAT MATTERS
+# -----------------------------
+# There is no `status:` field. A step's status is COMPUTED from its acceptance
+# predicates against artifacts on disk, every time the runner is asked. You cannot
+# mark a step done. You can only make its acceptance predicates true.
+#
+# Delete a receipt and the step returns to READY. Change a receipt so a predicate
+# fails and the step reads FAILED_ACCEPTANCE, never DONE. This is deliberate: the
+# corpus this estate came from was full of green that stood for nothing, and a
+# plan with a hand-maintained `done` column is exactly that failure with a
+# schedule attached.
+#
+# ACCEPTANCE PREDICATE KINDS
+# --------------------------
+#   receipt_exists      path                       -- file present and parses as JSON
+#   receipt_field       path, pointer, op, value   -- dotted lookup, compared
+#   receipt_rows_all    path, rows, field, op, value -- every row satisfies
+#   file_contains       path, text                 -- for prose obligations (citations)
+#   test_guard          path, name                 -- a named test function must exist
+#   count_glob_field    glob, path, pointer        -- a recorded count matches reality
+#
+# `test_guard` checks the guard EXISTS. Whether it passes is the suite's job, and
+# the suite must be green to commit. Running pytest from inside the runner would
+# recurse (the runner is itself tested) and would let a slow check silently become
+# an unrun one.
+#
+# ops: eq ne lt lte gt gte contains one_of
+
+schema_version: 1
+program_id: RH-CONTINUUM-LEDGER-1
+authority_effect: None
+updated: "2026-09-05"
+source: RH_CONTINUUM_WORK_ORDER_20260905.md
+scope: >
+  The nine priced continuum rows and the four results they exist to unblock.
+  Not the whole tower, not finite_qm. Terminal state is RH-TERMINAL-VERDICT,
+  which has three admissible outcomes and expects the second.
+
+# ---------------------------------------------------------------------------
+
+steps:
+
+  - id: CP-01
+    title: Archimedean truncation tail
+    packet: RH-CONTINUUM-PRICE
+    needs: []
+    claim_type_on_discharge: FINITE COMPUTATION
+    unblocks: [CP-02, CP-03, RH-CERT-LADDER]
+    note: >
+      W_infty is an improper integral truncated to [0,T0]. Cycles 36-38 recorded no
+      tail term at all. Paid 2026-09-05 by computing it on [200, 2643].
+    acceptance:
+      - kind: receipt_exists
+        path: experiments/exp_c043_retail_36_38_at_T0_2643_result.json
+      - kind: receipt_field
+        path: experiments/exp_c043_retail_36_38_at_T0_2643_result.json
+        pointer: summary.rows_above_floor_at_T0_2643
+        op: eq
+        value: 16
+      - kind: receipt_field
+        path: experiments/exp_c043_retail_36_38_at_T0_2643_result.json
+        pointer: summary.rows_going_non_positive_with_tail
+        op: eq
+        value: 0
+      - kind: receipt_rows_all
+        path: experiments/exp_c043_retail_36_38_at_T0_2643_result.json
+        rows: rows
+        field: reproduction_abs_diff
+        op: lt
+        value: 1.0e-15
+        why: >
+          The control. Without bit-level reproduction of the low band, a delta
+          could be a re-implementation artifact rather than the tail.
+      - kind: receipt_rows_all
+        path: experiments/exp_c043_retail_36_38_at_T0_2643_result.json
+        rows: vectorised_phi_equivalence
+        field: max_abs_diff
+        op: eq
+        value: 0.0
+      - kind: test_guard
+        path: tests/test_continuum_price.py
+        name: test_c043_collapse_is_not_a_truncation_artifact
+
+  - id: CP-04a
+    title: T is continuous on V_L in H^s for every s > 1/2
+    packet: RH-CONTINUUM-PRICE
+    needs: []
+    claim_type_on_discharge: PROOF_CANDIDATE
+    unblocks: [CP-04b, CP-06]
+    note: >
+      SL-01's C^2 is required only by the archimedean term, and only to buy decay
+      of phi. Cauchy-Schwarz against the estate's own Lemma-3 majorant buys it more
+      cheaply. Claim CP-SL01-HS.
+    acceptance:
+      - kind: review_assessment
+        step: CP-04a
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c042_hs_continuity_constants_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c042_hs_continuity_constants_result.json
+        pointer: claim_type
+        op: eq
+        value: PROOF_CANDIDATE
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c042_hs_continuity_constants_result.json
+        pointer: claim_id
+        op: eq
+        value: CP-SL01-HS
+      - kind: file_contains
+        path: RH_CONTINUUM_WORK_ORDER_20260905.md
+        text: "REFUTED_AS_STATED_IN_C2"
+        why: >
+          CP-04 proposes a different topology, not a repair. If the work order ever
+          stops saying SL-02a is still refuted as stated, this step is not done --
+          it has been overclaimed.
+
+  # -------------------------------------------------------------------------
+  # OPEN. Ordered as RH_CONTINUUM_WORK_ORDER section 5 recommends.
+  # -------------------------------------------------------------------------
+
+  - id: CP-08
+    title: Give the Yoshida threshold L_0 a number and a citation
+    packet: RH-BARRIER-G1-G7
+    needs: []
+    claim_type_on_discharge: DECLARED
+    unblocks: [CP-09]
+    effort: hours
+    note: >
+      KR-A3 -- the estate's method kill -- is stated for log N > L_0, and A3-3
+      concludes N >= 5 sits outside the island. But proof/a3_analytic_wn_skeleton.md
+      says "Precise numerical L_0 depends on the reference" and never supplies one.
+      If some reference gives L_0 > log 5 = 1.6094, the N=5 scale claim fails.
+      Cheapest correctness risk in the estate.
+    acceptance:
+      - kind: review_assessment
+        step: CP-08
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c044_yoshida_threshold_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c044_yoshida_threshold_result.json
+        pointer: L0_numeric_value
+        op: lt
+        value: 1.6094379124341003
+        why: >
+          log 5. If the cited L_0 is NOT below this, do not force the predicate --
+          the step fails, and KR-A3's scale claim must be revised instead. A failing
+          acceptance here is a real result, not a blocked chore.
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c044_yoshida_threshold_result.json
+        pointer: citation
+        op: contains
+        value: " "
+      - kind: file_contains
+        path: proof/a3_analytic_wn_skeleton.md
+        text: "L_0 numeric"
+
+  - id: CP-02
+    title: Path-A-M4 -- a true enclosure of ||f^(4)||_inf
+    packet: RH-PATH-A-M4
+    needs: [CP-01]
+    claim_type_on_discharge: EXACT FINITE ALGEBRA
+    unblocks: [CP-03]
+    effort: days
+    note: >
+      f(t) = Psi(t) phi(t) with Psi = Re psi(1/4 + it/2) - log pi and
+      phi = hatg_cos^2, both closed form, so f^(4) is a finite closed-form
+      expression and psi^(n) has classical polygamma majorants. Careful work, not
+      research. QA-13b is the named sub-obligation.
+    acceptance:
+      - kind: review_assessment
+        step: CP-02
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c045_m4_enclosure_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c045_m4_enclosure_result.json
+        pointer: enclosure_method
+        op: contains
+        value: interval
+      - kind: receipt_rows_all
+        path: evidence/reviewed/exp_c045_m4_enclosure_result.json
+        rows: directions
+        field: enclosure_ge_sampled_max
+        op: eq
+        value: true
+        why: >
+          Necessary, nowhere near sufficient. A real enclosure must dominate the
+          sampled max, but dominating it is exactly what the discredited 1.25x
+          recipe also does. The enclosure_method field carries the actual weight.
+      - kind: test_guard
+        path: tests/test_m4_sampled_is_not_supremum.py
+        name: test_sampled_m4_underestimates_between_nodes
+        why: >
+          The fence outlives its discharge. Path A landing does not make the
+          sampled recipe a bound, and the kill test must still stand.
+
+  - id: CP-03
+    title: Path-A-arith -- validated arithmetic for the non-quadrature stages
+    packet: RH-PATH-A-ARITH
+    needs: [CP-02]
+    claim_type_on_discharge: EXACT FINITE ALGEBRA
+    unblocks: [RH-CERT-LADDER]
+    effort: days
+    note: >
+      Poles, F, arch, assembly, eigensign. F(log n) evaluates a piecewise cubic at
+      a transcendental point and needs an enclosure of log n, not a float. TW-01
+      already supplies the eigensign stage. Only with CP-02 and CP-03 in hand may
+      the total perturbation inequality be written.
+    acceptance:
+      - kind: review_assessment
+        step: CP-03
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c046_path_a_arith_result.json
+      - kind: receipt_rows_all
+        path: evidence/reviewed/exp_c046_path_a_arith_result.json
+        rows: stages
+        field: validated
+        op: eq
+        value: true
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c046_path_a_arith_result.json
+        pointer: stages_covered
+        op: eq
+        value: 5
+
+  - id: CP-04b
+    title: The g-side topology induced by an H^s requirement on F
+    packet: RH-CONTINUUM-PRICE
+    needs: [CP-04a]
+    claim_type_on_discharge: PROOF_CANDIDATE
+    unblocks: [CP-04c]
+    effort: days
+    note: >
+      F = g*g couples them nonlinearly (phi = |hat g|^2), so an H^s requirement on
+      F is not an H^s requirement on g. Until this is settled, "H^s density" has no
+      referent on the g side and CP-04c cannot even be stated.
+    acceptance:
+      - kind: review_assessment
+        step: CP-04b
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c047_g_side_topology_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c047_g_side_topology_result.json
+        pointer: reviewed_status
+        op: eq
+        value: WEIGHTED_FOURIER_IDENTITY_ONLY
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c047_g_side_topology_result.json
+        pointer: g_side_norm_definition
+        op: eq
+        value: "Q_s(g) = (integral_R (1+t^2)^s |g_hat(t)|^4 dt)^(1/4)"
+      - kind: file_contains
+        path: proof/t_continuity_modulus.md
+        text: "Generator topology: the identity actually proved (CP-04b)"
+
+  - id: CP-04c
+    title: H^s density -- or a topology-independent refutation
+    packet: EC-DENSITY-C2
+    needs: [CP-04b]
+    claim_type_on_discharge: PROOF_CANDIDATE
+    unblocks: [CP-06, RH-BRIDGE-THEOREM]
+    effort: weeks
+    decisive: true
+    note: >
+      Point evaluation of F'' is bounded on H^s only for s > 5/2, so on
+      1/2 < s < 5/2 the origin-jet lock CX_ORIGIN_JET_C2 is not a bounded functional
+      and its mechanism does not transfer. That is not a density proof. Density
+      in the precisely declared generator topology could transfer all-level
+      positivity to its square image by continuity. It would not establish B1
+      on the full slice: the independent real-even-square density route to that
+      slice is refuted. The full-cardinal C2 generator candidate also does not
+      repair the sparse-origin carrier or prove weighted-completion density.
+      Uses the EC-DENSITY-C2 packet because this is the designated replacement for
+      the refuted SL-02a. It is a NEW id, not a silent repair.
+    acceptance:
+      - kind: review_assessment
+        step: CP-04c
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c048_hs_density_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c048_hs_density_result.json
+        pointer: verdict
+        op: one_of
+        value: [DENSE_IN_HS, NOT_DENSE_IN_HS_TOPOLOGY_INDEPENDENT]
+        why: >
+          Deliberately permissive on the value: DENSE_IN_HS and
+          NOT_DENSE_IN_HS_TOPOLOGY_INDEPENDENT are both discharges. The step must
+          not reward one answer over the other.
+      - kind: file_contains
+        path: rh_claim_ledger.md
+        text: "SL-02a-origin"
+        why: The C^2 refutation row stays in the ledger whatever this returns.
+
+  - id: CP-05
+    title: Name the exact compact-support form of Weil's criterion
+    packet: RH-BRIDGE-THEOREM
+    needs: []
+    claim_type_on_discharge: DECLARED
+    unblocks: [RH-BRIDGE-THEOREM]
+    effort: hours
+    note: >
+      BDG-02 reduces the bridge to finite positivity "plus classical Weil". The form
+      actually used -- positivity on compactly supported admissible F being
+      equivalent to RH -- is not the form usually quoted. One citation.
+    acceptance:
+      - kind: file_contains
+        path: proof/weil_criterion_finite_wn.md
+        text: "Weil positivity criterion: corrected class and import (CP-05)"
+
+  - id: CP-07
+    title: Pin the admissibility hypotheses of the explicit formula
+    packet: RH-BRIDGE-THEOREM
+    needs: []
+    claim_type_on_discharge: DECLARED
+    unblocks: [RH-BRIDGE-THEOREM]
+    effort: hours
+    note: >
+      T(F) = sum_rho hatF(rho) is used as a rearrangement throughout. State the
+      conditions under which the contour shift and the zero-sum convergence are
+      legal for the class in use.
+    acceptance:
+      - kind: file_contains
+        path: proof/archimedean_w_infty.md
+        text: "Admissibility hypotheses: a sufficient class, not an H^s shortcut"
+
+  - id: CP-06
+    title: Square to slice -- import Krein / Boas-Kac, pay the regularity gap
+    packet: RH-SQUARE-TO-SLICE
+    needs: [CP-04a, CP-04c]
+    claim_type_on_discharge: DECLARED
+    unblocks: [RH-BRIDGE-THEOREM]
+    effort: weeks
+    decisive: true
+    note: >
+      The declared fixed-support real-even-square equality/density route to the
+      full positive-type slice is refuted by simple nonreal Fourier zeros.
+      Boas-Kac supplies a general autocorrelation factor, not necessarily a
+      real-even square factor; changing to that carrier is a separate model
+      change. SL-03b treats limits of squares, not all positive-type functions.
+      Regularity is therefore not the only missing hypothesis. An independent
+      positivity transfer to the full slice remains OPEN.
+    acceptance:
+      - kind: review_assessment
+        step: CP-06
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c049_boas_kac_bridge_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c049_boas_kac_bridge_result.json
+        pointer: hypotheses_checked_against_playpen_conventions
+        op: eq
+        value: true
+        why: >
+          A cited theorem whose hypotheses were never matched to the local
+          conventions is an assertion with a bibliography.
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c049_boas_kac_bridge_result.json
+        pointer: regularity_gap_stated
+        op: eq
+        value: true
+      - kind: file_contains
+        path: proof/a_n_controlling_definition.md
+        text: "Boas-Kac"
+
+  - id: CP-09
+    title: The infimum -- Paley-Wiener and the Beurling-Selberg extremal problem
+    packet: RH-ANALYTIC-WN
+    needs: [CP-08]
+    claim_type_on_discharge: CONDITIONAL
+    unblocks: [RH-BARRIER, RH-TERMINAL-VERDICT]
+    effort: months
+    decisive: true
+    note: >
+      supp g in [-L_g,L_g] makes hat g entire of exponential type L_g, so
+      phi = |hat g|^2 is entire of exponential type log N and non-negative on R,
+      and W_N(F) = sum_rho hatF(rho). "Is the infimum zero or strictly positive?"
+      is then an extremal problem for non-negative band-limited functions against
+      the zero set -- the Beurling-Selberg circle (Selberg majorants; Montgomery;
+      Carneiro-Chandee-Milinovich). The estate has been approximating that theory
+      with spline meshes for eleven cycles.
+      The nonnegative critical-line sampling interpretation requires RH; without
+      it the full zero sum cannot be replaced by nonnegative real samples.
+      The normalized infimum remains OPEN. If it were zero, that would exclude
+      a uniform positive normalized margin, not dimension-dependent certificates
+      with decaying margins or every all-level analytic positivity method.
+      Raw coefficient-matrix eigenvalues require a mass-matrix normalization
+      before comparison with that infimum. Neither proposed infimum value alone
+      settles G4/G5; A3-pivot remains a recommendation, not a method-exclusion
+      theorem.
+    acceptance:
+      - kind: review_assessment
+        step: CP-09
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c050_infimum_extremal_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c050_infimum_extremal_result.json
+        pointer: infimum_verdict
+        op: one_of
+        value: [STRICTLY_POSITIVE, ZERO]
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c050_infimum_extremal_result.json
+        pointer: g4_g5_status_after
+        op: one_of
+        value: [INSTRUMENT_PROBLEMS, CONSEQUENCES]
+      - kind: file_contains
+        path: proof/b1a_forall_m_obstruction.md
+        text: "Beurling-Selberg"
+
+  # -------------------------------------------------------------------------
+  # What the ledger exists to unblock.
+  # -------------------------------------------------------------------------
+
+  - id: RH-CERT-LADDER
+    title: Re-issue G16/G32/G64 as certificates rather than replays
+    packet: RH-CERT-LADDER
+    needs: [CP-01, CP-02, CP-03]
+    claim_type_on_discharge: FINITE COMPUTATION
+    unblocks: [RH-TERMINAL-VERDICT]
+    effort: days
+    note: >
+      With CP-02 and CP-03 in hand the existing ladder re-runs as genuine finite
+      PSD certificates. Expect the margins to shrink. Report the certified values
+      even if they are worse, and if a rung fails to certify, record it -- that is
+      a result, not a retuning cue.
+    acceptance:
+      - kind: review_assessment
+        step: RH-CERT-LADDER
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c051_cert_ladder_result.json
+      - kind: receipt_rows_all
+        path: evidence/reviewed/exp_c051_cert_ladder_result.json
+        rows: rungs
+        field: sampled_m4_used
+        op: eq
+        value: false
+        why: A certificate that still leans on a sampled majorant is a replay.
+      - kind: test_guard
+        path: tests/test_path_b_no_false_certificate_keys.py
+        name: test_no_certificate_key_under_sampled_m4
+
+  - id: RH-LEAN-ELEMENTARY
+    title: Mechanize the elementary tier in Lean 4
+    packet: RH-LEAN-ELEMENTARY
+    needs: []
+    claim_type_on_discharge: LEAN PROVED (RECEIPTED)
+    unblocks: [RH-TERMINAL-VERDICT]
+    effort: weeks
+    note: >
+      A3-1 (support => T = W_N), A3-poles (hatF(0)+hatF(1) = 2 hat g(0)^2 >= 0),
+      TW-01, SIMP-01, BDG-01. All elementary and classical. The ledger currently
+      records Lean: NOT_ATTEMPTED, so these would be the estate's first Lean
+      evidence of any kind. Cite at LEAN PROVED (RECEIPTED) only with a build
+      receipt and an axiom sweep -- the finite_qm app found 801 `theorem X : True
+      := by trivial` declarations in a corpus that also looked mechanized.
+    acceptance:
+      - kind: review_assessment
+        step: RH-LEAN-ELEMENTARY
+      - kind: receipt_exists
+        path: evidence/lean_replay_rh.json
+      - kind: receipt_field
+        path: evidence/lean_replay_rh.json
+        pointer: lake_build_exit_code
+        op: eq
+        value: 0
+      - kind: receipt_field
+        path: evidence/lean_replay_rh.json
+        pointer: sorry_count
+        op: eq
+        value: 0
+      - kind: receipt_field
+        path: evidence/lean_replay_rh.json
+        pointer: true_stub_count
+        op: eq
+        value: 0
+      - kind: receipt_rows_all
+        path: evidence/lean_replay_rh.json
+        rows: theorems
+        field: axioms_within_policy
+        op: eq
+        value: true
+
+  - id: RH-BRIDGE-THEOREM
+    title: State the finite-to-continuum bridge as one theorem with its imports named
+    packet: RH-BRIDGE-THEOREM
+    needs: [CP-04c, CP-05, CP-06, CP-07]
+    claim_type_on_discharge: CONDITIONAL
+    unblocks: [RH-TERMINAL-VERDICT]
+    effort: weeks
+    decisive: true
+    note: >
+      Today the bridge is a conjunction of obligations rather than a derivation.
+      Write it as one statement over one object -- carrier, class, topology, and
+      every imported classical input explicit.
+    acceptance:
+      - kind: file_contains
+        path: proof/bridge_b1_skeleton.md
+        text: "Bridge theorem, single statement"
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c052_bridge_statement_result.json
+      - kind: receipt_rows_all
+        path: evidence/reviewed/exp_c052_bridge_statement_result.json
+        rows: imports
+        field: named_and_cited
+        op: eq
+        value: true
+
+  - id: RH-TERMINAL-VERDICT
+    title: One of exactly three outcomes, written and defended
+    packet: RH-BRIDGE-THEOREM
+    needs: [CP-09, RH-CERT-LADDER, RH-BRIDGE-THEOREM]
+    claim_type_on_discharge: CONDITIONAL
+    unblocks: []
+    effort: months
+    decisive: true
+    note: >
+      (1) The bridge closes and RH follows from the finite programme plus named
+      classical imports. Extraordinary; expect to fail here, and audit hardest if
+      you do not.
+      (2) The bridge provably cannot close by this route, with the barrier
+      exhibited. KR-A3 and G1-G7 are already most of the way there. This is the
+      MOST LIKELY honest terminus and it is a publishable result.
+      (3) The bridge reduces to a precisely stated open problem strictly weaker
+      than RH.
+      A sharp negative is the expected and the valuable outcome.
+    acceptance:
+      - kind: review_assessment
+        step: RH-TERMINAL-VERDICT
+      - kind: receipt_exists
+        path: evidence/reviewed/exp_c053_terminal_verdict_result.json
+      - kind: receipt_field
+        path: evidence/reviewed/exp_c053_terminal_verdict_result.json
+        pointer: outcome
+        op: one_of
+        value:
+          - BRIDGE_CLOSES_WITH_NAMED_IMPORTS
+          - ROUTE_BARRIER_PROVED
+          - REDUCES_TO_STRICTLY_WEAKER_OPEN_PROBLEM
+      - kind: file_contains
+        path: rh_claim_ledger.md
+        text: "CLAIM-RH"
+        why: >
+          Whatever the verdict, CLAIM-RH keeps a row. If outcome (1) ever lands,
+          the row changes type under an operator packet and an external review --
+          never by this runner and never by an agent.
+
+  # -------------------------------------------------------------------------
+  # Integrity work that the program itself leans on.
+  # -------------------------------------------------------------------------
+
+  - id: OMEGA-0
+    title: Freeze the claim graph and close the inventory drift
+    packet: OMEGA-RESEARCH-INTEGRITY-1
+    needs: []
+    claim_type_on_discharge: DEFINITION
+    unblocks: [RH-TERMINAL-VERDICT]
+    effort: hours
+    note: >
+      claim_graph_current.yaml records experiment_inventory.scripts and warns in
+      its own comment that a previous value was "inventory drift". It is drifted
+      again: it says 35, the tree holds more. Reconcile the graph against
+      rh_claim_ledger.md and rh_counterexample_ledger.md, then keep the count
+      honest mechanically.
+    acceptance:
+      - kind: count_glob_field
+        glob: experiments/exp_*.py
+        path: omega_integrity/claim_graph_current.yaml
+        pointer: experiment_inventory.scripts
+      - kind: test_guard
+        path: tests/test_work_program.py
+        name: test_claim_graph_inventory_matches_the_tree
+
+  - id: OMEGA-3
+    title: Raise the enforcement ceiling off GATE_LIBRARY_IMPLEMENTED_PARTIAL
+    packet: OMEGA-RESEARCH-INTEGRITY-1
+    needs: []
+    claim_type_on_discharge: DEFINITION
+    unblocks: []
+    effort: days
+    note: >
+      rh_execute.py is fail-closed but bare `python experiments/exp_*.py` is
+      NOT_ENFORCED, and the ceiling says so honestly. Route the legacy entrypoints
+      through the gate and raise it -- or name which cannot be routed, and why, in
+      the ledger. Do not raise the string without changing the fact.
+    acceptance:
+      - kind: receipt_field
+        path: omega_integrity/claim_state_overlay.generated.json
+        pointer: enforcement_ceiling
+        op: ne
+        value: GATE_LIBRARY_IMPLEMENTED_PARTIAL
+      - kind: test_guard
+        path: tests/test_rh_execute_authority.py
+        name: test_actual_entrypoint_routes_before_any_body

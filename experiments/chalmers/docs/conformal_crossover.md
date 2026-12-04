@@ -12,7 +12,7 @@ The point of agreement is that loss of scale can leave distinctions available. T
 
 Each side has two tracks, with a data port and a calibration port on each. The signed squared intervals, in labels `calibration 0`, `calibration 1`, `data 0`, `data 1`, are `(4, -1, 3, 3, -1, 4)` in lexicographic edge order. Rescale the target table by `7/3`. The GR canonical representatives and causal signs agree. The terms preserve port roles and each track's calibration-to-data link, allowing precisely the identity and the simultaneous exchange of both tracks. The source record starts at `data 0`. The two permitted maps deliver it to `data 0` and `data 1` respectively.
 
-Add a matching observation for the calibration port on source track `1`. The observation picks out one of the two bijections. The source track, source calibration track, and received calibration track determine the delivery by XOR. Renaming the tracks independently carries the delivery along with the target renaming. Erasing the calibration observation restores the original two deliveries. The input is a separate port observation, and the output is the destination of the data record. [Shared fixture](../evidence/conformal_crossover_fixture.json) · [GR report descent](../../general_relativity/lean4/GR002/ConformalScaleDescent.lean)
+Add a matching observation for the calibration port on source track `1`. The observation picks out one of the two bijections. The source track, source calibration track, and received calibration track determine the delivery by XOR. Renaming the tracks independently carries the delivery along with the target renaming. Erasing the calibration observation restores the original two deliveries. The input is a separate port observation, and the output is the destination of the data record. [Shared fixture](../evidence/conformal_crossover_fixture.json) · [GR report descent](../../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4/GR002/ConformalScaleDescent.lean)
 
 Lean proves the collision, absence of a decoder through the fixed-local-report quotient, calibrated decoding, and coherent relabeling. Python and Rust check the conformal interval fixture and matching calculation. This finite comparison leaves physical crossover, survival of an actual record, and the continuum or point-dependent Weyl problem open. [Lean](../lean4/review/ConformalCrossover.lean) · [Python replay](../code/python/conformal_crossover.py) · [Rust replay](../../../code/rust/checks/checks_g07/tests/test_chalmers_conformal_crossover.rs)
 
@@ -21,10 +21,10 @@ Lean proves the collision, absence of a decoder through the fixed-local-report q
 From the repository root with the pinned Lean 4.33.0 toolchain and a GR002 build cache, use:
 
 ```sh
-(cd experiments/general_relativity/lean4 && lake build GR002.ConformalScaleDescent)
-LEAN_PATH=experiments/general_relativity/lean4/.lake/build/lib/lean \
+(cd atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4 && lake build GR002.ConformalScaleDescent)
+LEAN_PATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4/.lake/build/lib/lean \
   lean experiments/chalmers/lean4/review/ConformalCrossover.lean
-PYTHONPATH=experiments/general_relativity/src \
+PYTHONPATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src \
   python experiments/chalmers/code/python/conformal_crossover.py
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml \
   -p checks_g07 --no-default-features --test test_chalmers_conformal_crossover
