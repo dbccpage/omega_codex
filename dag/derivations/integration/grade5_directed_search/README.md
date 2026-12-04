@@ -12,6 +12,20 @@ Start with the six mathematical entries below. Each produces a small artifact an
 | [OWE-10601 · Scalar walk](../../owe_10601_scalar_walk_terms/README.md) | `10601-A` | Shared preparations, interventions and readings under which two representations can be compared. |
 | [OWE-10702 · Spin and area](../../owe_10702_spin_ladder_and_area/README.md) | `10702-A`, `10702-F` | The two routes to the top subset at n=2, and a separate pair of calibrated area readings that disagree at spin one. |
 
+## Ranked acceptance tests
+
+Each rank belongs to the OWE named in its original task. The five parent obligations remain open.
+
+| Parent obligation | Ranks |
+| --- | --- |
+| [OWE-05](../../owe_05_occurrence_license/grade5_targets.md) | [4](../../owe_05_occurrence_license/grade5_targets.md#rank-4), [8](../../owe_05_occurrence_license/grade5_targets.md#rank-8), [14](../../owe_05_occurrence_license/grade5_targets.md#rank-14), [19](../../owe_05_occurrence_license/grade5_targets.md#rank-19), [24](../../owe_05_occurrence_license/grade5_targets.md#rank-24) |
+| [OWE-10](../../owe_10_carriers_and_completion/grade5_targets.md) | [1](../../owe_10_carriers_and_completion/grade5_targets.md#rank-1), [6](../../owe_10_carriers_and_completion/grade5_targets.md#rank-6), [11](../../owe_10_carriers_and_completion/grade5_targets.md#rank-11), [12](../../owe_10_carriers_and_completion/grade5_targets.md#rank-12), [17](../../owe_10_carriers_and_completion/grade5_targets.md#rank-17), [22](../../owe_10_carriers_and_completion/grade5_targets.md#rank-22), [27](../../owe_10_carriers_and_completion/grade5_targets.md#rank-27) |
+| [OWE-350](../../owe_350_r7_presentation_paths/grade5_targets.md) | [3](../../owe_350_r7_presentation_paths/grade5_targets.md#rank-3), [7](../../owe_350_r7_presentation_paths/grade5_targets.md#rank-7), [13](../../owe_350_r7_presentation_paths/grade5_targets.md#rank-13), [15](../../owe_350_r7_presentation_paths/grade5_targets.md#rank-15), [20](../../owe_350_r7_presentation_paths/grade5_targets.md#rank-20), [25](../../owe_350_r7_presentation_paths/grade5_targets.md#rank-25) |
+| [OWE-10601](../../owe_10601_scalar_walk_terms/grade5_targets.md) | [5](../../owe_10601_scalar_walk_terms/grade5_targets.md#rank-5), [9](../../owe_10601_scalar_walk_terms/grade5_targets.md#rank-9), [16](../../owe_10601_scalar_walk_terms/grade5_targets.md#rank-16), [21](../../owe_10601_scalar_walk_terms/grade5_targets.md#rank-21), [26](../../owe_10601_scalar_walk_terms/grade5_targets.md#rank-26) |
+| [OWE-10702](../../owe_10702_spin_ladder_and_area/grade5_targets.md) | [2](../../owe_10702_spin_ladder_and_area/grade5_targets.md#rank-2), [10](../../owe_10702_spin_ladder_and_area/grade5_targets.md#rank-10), [18](../../owe_10702_spin_ladder_and_area/grade5_targets.md#rank-18), [23](../../owe_10702_spin_ladder_and_area/grade5_targets.md#rank-23), [28](../../owe_10702_spin_ladder_and_area/grade5_targets.md#rank-28) |
+
+The [first thirteen results](thirteen_targets.md) precede the [baseline for ranks 14–28](https://github.com/dbccpage/omega_codex/commit/05547b05045bb9df000909bf22699ced7629dc5c). The five rank 14–18 reports record 49 Lean declaration audits. OWE-05 records [rank 19](../../owe_05_occurrence_license/partner_orbit_coverage.md). The [review of ranks 20–28](final_targets.md) includes the nine verdicts and their checker. The [coordinator](coordinator/README.md) operates the shared job graph.
+
 ## Taking a task
 
 The [task graph](jobs.json) contains the 32 mathematical tasks and six PFP integration tasks. Each row gives a target, required predecessors, a deliverable, an independent check, a falsifier and a stopping point. Its source group supplies pinned GitHub files, Git blob IDs, terms and existing controls. Read the corresponding OWE's row in the pinned DAG for the full obligation. Task IDs and dependency edges in this packet organize research. Only the repository discharge procedure can change an OWE.
