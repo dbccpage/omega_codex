@@ -16,9 +16,10 @@ The signed Lean residual `s3` and Rust's `padic::s3` give −1 at (1+2i, 1+2i, 1
 
 For every nonzero 3 × 3 Gaussian-rational matrix B, Lean proves that `B B† / tr(B B†)` is a positive semidefinite trace-one state. Rust checks two factors on five vectors. Lean's Rayleigh error bound sums the complex moduli of the matrix-entry differences. The development receipt uses the rational upper bound `|Re z| + |Im z|` per entry. For 3+4i these contributions are 5 and 7, respectively. [Development theorems](GleasonContinuumDevelopment.lean) · [Rust checks](../../../../../code/rust/sciences/physics/quantum_physics/verification/gleason_checks/development.rs) · [Development receipt](../../../../../dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json)
 
-From the repository root, replay the Rust audit against the archived Lean 4.35.0 compiler output and the source digests recorded there. The audit checks 19 Lean sources, 1,078 declaration reports, and the original toolchain, Lake configuration and dependency manifest. [Historical compiler replay](../../../../../dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/replay.json)
+Build the two continuum modules with `lake build GleasonContinuum` from `lean4/TfqmBornReadout`, which selects Lean 4.35.0 and its pinned Mathlib. From the repository root, the first command below reproduces all four finite Rust receipts. The second checks the archived compiler output against the recorded source digests. The audit checks 19 Lean sources, 1,078 declaration reports, and the original toolchain, Lake configuration and dependency manifest. [Historical compiler replay](../../../../../dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/replay.json)
 
 ```sh
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_gleason_checks -- all --check
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_gleason_checks -- \
   lean-audit verify --root . --lean-output \
   dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt
