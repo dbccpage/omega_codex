@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `OPEN_OBLIGATION`  
 > **UUID**: `f37c8c13-16b2-5692-94eb-e7cc41619357`  
 > **Parent Derivation(s)**: TFQ-0542  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`lean4/WitnessedDifference/WdpBatch5.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`fm/lean/WitnessedDifference/WdpBatch5.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/discrete_gauge_and_topology.py` (`edge_sign_gauge_transport`)  
 
 ---
@@ -62,8 +62,8 @@ Establish intertwining relations for edge-sign transport and invariance of L1 qu
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch5`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch5.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch5Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch5.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch5Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch5.perm_intertwines_d0`

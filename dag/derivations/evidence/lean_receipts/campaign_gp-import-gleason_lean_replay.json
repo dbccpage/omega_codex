@@ -23,7 +23,7 @@
       {
         "module": "GleasonImport",
         "dag_node": "GP-IMPORT-GLEASON",
-        "source": "lean4/GleasonImport.lean",
+        "source": "fm/lean/ProofChecks/GleasonImport.lean",
         "sha256": "1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a",
         "sha256_after_build": "1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a",
         "source_unchanged_during_build": true,

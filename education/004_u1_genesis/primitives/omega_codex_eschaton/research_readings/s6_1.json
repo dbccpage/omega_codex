@@ -308,7 +308,7 @@
           "line": 123,
           "anchor": "eval_lt_capacity",
           "byte_identical_paths": [
-            "lean4/DerivationSources/Integration/Shortlist44/Observer/ObserverHierarchy.lean"
+            "fm/lean/Math/InformationTheory/ObserverHierarchy.lean"
           ]
         },
         {
@@ -318,7 +318,7 @@
           "line": 112,
           "anchor": "test_family_size_gt_capacity",
           "byte_identical_paths": [
-            "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean"
+            "fm/lean/Math/InformationTheory/SeparationCapacity.lean"
           ]
         }
       ]

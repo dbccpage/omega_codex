@@ -7,7 +7,7 @@
   "preserved_files": [
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "destination": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
@@ -190,20 +190,20 @@
   ],
   "remote_source_matches": [
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     }
   ],
   "bridge_source_matches": [
     {
-      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
       "remote_commit": "b2f00ca8bce665b0116305321fb3af04b53b2b38",
       "pr": "https://github.com/dbccpage/omega_codex/pull/145"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
       "remote_commit": "b2f00ca8bce665b0116305321fb3af04b53b2b38",
       "pr": "https://github.com/dbccpage/omega_codex/pull/145"
@@ -221,7 +221,7 @@
       "pr": "https://github.com/dbccpage/omega_codex/pull/145"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
       "sha256_lf": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
       "remote_commit": "b2f00ca8bce665b0116305321fb3af04b53b2b38",
       "pr": "https://github.com/dbccpage/omega_codex/pull/145"
@@ -233,7 +233,7 @@
       "pr": "https://github.com/dbccpage/omega_codex/pull/145"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIDecomposition.lean",
       "sha256_lf": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
       "remote_commit": "b2f00ca8bce665b0116305321fb3af04b53b2b38",
       "pr": "https://github.com/dbccpage/omega_codex/pull/145"
@@ -241,7 +241,7 @@
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "path": "fm/lean/WitnessedDifference/LggrISignedBalance.lean",
       "sha256_lf": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f"
     },
     {

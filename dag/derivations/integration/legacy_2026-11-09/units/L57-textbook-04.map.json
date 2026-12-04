@@ -31,7 +31,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:no_insts_no_separation4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:no_insts_no_separation4"
    },
    "verdict": "DUPLICATE",
    "reason": "Trivial instance of the empty-instance lemma already covered by Regime4 (collapsed4_of_no_insts/no_insts_no_separation4)."
@@ -47,7 +47,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_of_no_insts"
    },
    "verdict": "DUPLICATE",
    "reason": "Regime4 has no rule store; derivable4 with no insts is empty, already used by collapsed4_of_no_insts."
@@ -63,7 +63,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:supply_empty"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:supply_empty"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves supply inertness for presentedStep (supply_empty, presented_moves_replay); general form is rfl."
@@ -79,7 +79,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:static_kernel_does_not_determine_terminal"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:static_kernel_does_not_determine_terminal"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has NoSuccessor/static_kernel_does_not_determine_terminal recording the same non-forcing."
@@ -95,7 +95,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:reading_initializations"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:reading_initializations"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega AdmissionReplay reconstructs Reading L/F initializations and R2L4/R2F4."
@@ -112,7 +112,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker"
+    "ref": "fm/lean/RetentionAndRefusal.lean:silent_eq_metaMarker"
    },
    "verdict": "DUPLICATE",
    "reason": "Dedup admission semantics already reconstructed in RetentionAndRefusal and BridgeObligationReductions dedupSingleStep."
@@ -146,7 +146,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4"
    },
    "verdict": "DUPLICATE",
    "reason": "Reconstructed as Ctx4/plug4/wfCtx4/collapsed4/separable4 (DER-06)."
@@ -160,7 +160,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_not_collapsed4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_not_collapsed4"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact counterpart in MinimalSeparation."
@@ -176,7 +176,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_of_no_insts"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact counterpart in MinimalSeparation."
@@ -193,7 +193,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:untagged_length_allocation_acquires_witness_vs_dedup_obstruction"
+    "ref": "fm/lean/WitnessedDifference/BridgeObligationReductions.lean:untagged_length_allocation_acquires_witness_vs_dedup_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves dedup carrier stuck at cardinality 1 (iterStep id) and DER-45 non-empty token supply floor."
@@ -209,7 +209,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_datum_imp"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_fresh_datum_imp"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has collapsed4_fresh_datum_imp (DER-06); converse direction is cheap if needed."
@@ -259,7 +259,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PointedRelation.lean:distinct_not_implies_related"
+    "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:distinct_not_implies_related"
    },
    "verdict": "DUPLICATE",
    "reason": "Same countermodel (emptyTwo) in PointedRelation.pointed_relation_independence."
@@ -275,7 +275,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_of_no_insts"
    },
    "verdict": "DUPLICATE",
    "reason": "Instance of no-instance collapse already in Omega on R2L4/R2F4."
@@ -291,7 +291,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:reqOkB"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:reqOkB"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's represented kernel has the same requirement guard (reqOkB, probeRequire)."
@@ -308,7 +308,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact counterpart in MinimalSeparation."
@@ -361,7 +361,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mu2_unique_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mu2_unique_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega generalizes to strictly-increasing arity weights (mu2_unique_general, DER-07)."
@@ -377,7 +377,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PointedRelation.lean:self_loop_countermodel"
+    "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:self_loop_countermodel"
    },
    "verdict": "DUPLICATE",
    "reason": "Same countermodel in PointedRelation."
@@ -393,7 +393,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact counterpart (same name)."
@@ -409,7 +409,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:identified_witness_violates_irrefl"
+    "ref": "fm/lean/PrimitiveDifference.lean:identified_witness_violates_irrefl"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has Push and identified_witness_violates_irrefl / ZeroEquivalence.nonzero_collision_violates_irrefl."
@@ -425,7 +425,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:bridge_facts_not_law"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:bridge_facts_not_law"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega bridge_facts_not_law and local_pair_does_not_force_irrefl give the same fact-vs-law separation."
@@ -441,7 +441,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has fiber-constancy descent iff and ZeroEquivalence.unary_no_factor_of_witness."
@@ -458,7 +458,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega explicit_pair_round_bound proves 2*(q0+m) <= n*(n-1) (DER-08)."
@@ -491,7 +491,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_form_iff"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_fresh_form_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-06 'mention irrelevance' plus collapsed4_fresh_form_iff/fresh_datum_imp; R3 append form is implicit in genesis_mark_not_separable4."
@@ -525,7 +525,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mu2_unique_F_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mu2_unique_F_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has mu2_unique_F_general and genesis_mark_not_separable4."
@@ -541,7 +541,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separableWithRules_implies_separable4"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Omega prunes rules from Regime4 citing a rule-monotonicity bridge; record rule_item_never_minimal as the justification in DER-06/07 write-up."
@@ -557,7 +557,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega ExplicitQRun round bound (DER-08) is the same counting law on the declared run shape."
@@ -574,7 +574,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:stepFreshUnary4_strict_transition"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:stepFreshUnary4_strict_transition"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has fresh-unary class-count growth but no general response-existence theorem over validResponse4 with all prior demands preserved."
@@ -606,7 +606,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_perm_invariant"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega covers separable only; extending to applyDelta4/validResponse4 is a small, useful completion."
@@ -660,7 +660,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:min_witnessed_route_closes"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:min_witnessed_route_closes"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega reconstructs min_witnessed_route_closes and bridge_facts_not_law; 44-protocol census is bounded and declared."
@@ -678,7 +678,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:generation_never_dries"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:generation_never_dries"
    },
    "verdict": "DUPLICATE",
    "reason": "Same names reconstructed in ProfilePreorderAndGenerator (DER-23)."
@@ -694,7 +694,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:depth_d_obstruction"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:depth_d_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Same names in ProfilePreorderAndGenerator (DER-23/DER-26)."
@@ -712,7 +712,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:multi_round_memory_collision_of_lt_pow2"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:multi_round_memory_collision_of_lt_pow2"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has 2^k memory collision and radius threshold but not the general k^(2d+1) window-capacity pigeonhole over arbitrary local views."
@@ -728,7 +728,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has pigeonhole_inj_le and FiniteDistinction pigeonhole; axiom hygiene is checked by Omega receipts."
@@ -762,7 +762,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence"
    },
    "verdict": "DUPLICATE",
    "reason": "Observer zero-equivalence and obstruction conjunction already in ZeroEquivalence and InternalMetatheory obstructedB."
@@ -778,7 +778,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:support_determines"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:support_determines"
    },
    "verdict": "DUPLICATE",
    "reason": "InternalMetatheory reconstructs World/step/support_determines and guards (DER-16); represented_progress itself is not stated."
@@ -811,7 +811,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:effectual_outside_dichotomy"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:effectual_outside_dichotomy"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-17 exact counterpart (effectual_outside_dichotomy, panel_equiv)."
@@ -828,7 +828,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:interp_describe"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:interp_describe"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-16 reconstructs ConstitutionDesc, interpStep, interp_describe, allDescs_complete."
@@ -845,7 +845,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:d20_unique_compliant"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:d20_unique_compliant"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-16 d20_unique_compliant and guard_independence_six_countermodels."
@@ -880,7 +880,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PointedRelation.lean:pointed_relation_independence"
+    "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:pointed_relation_independence"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the W/A/D triangle; the full matrix separates witness, law, store and operation readings as AGENTS requires."
@@ -912,7 +912,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed"
+    "ref": "fm/lean/TorsorAndOperations.lean:D2_initial_pointed"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega D2_initial_pointed is existence-only, Bool targets, irreflexive; the general unique-map initiality is stronger and absent."
@@ -977,7 +977,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:indist_equivalence"
+    "ref": "fm/lean/TorsorAndOperations.lean:indist_equivalence"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega IsApart/indist_equivalence and cotrans_not_forced_by_irrefl_symm (DER-02)."
@@ -993,7 +993,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-17 interpreter diagonal non-exhaustion and tower_persists_at_every_stage."
@@ -1043,7 +1043,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_boundary_cancellation"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_boundary_cancellation"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves d^2=0 only per shape (tet, oct, pentachoron); a general all-dimension signed proof discharges part of IMG-01."
@@ -1074,7 +1074,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean"
+    "ref": "fm/lean/GenerativeHistoryCompression.lean"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega Descent/MirrorNonIdentification (decodes_iff_fiber_constant) and GenerativeHistoryCompression cover question-adequate compression."
@@ -1155,7 +1155,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteProcessComposition.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Machine-specific trace algebra; cite for DER-12/DER-28 commutation discussions."
@@ -1171,7 +1171,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "ZeroEquivalence unary_descends_iff/unary_no_factor_of_witness (DER-05/DER-43)."
@@ -1187,7 +1187,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:isolatedEdge_not_zero_complement"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:isolatedEdge_not_zero_complement"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega ZeroEquivalence isolatedEdge_not_zero_complement and nonzero_symm give the same symmetric-apartness obstruction."
@@ -1204,7 +1204,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:nonzero_implies_ne"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:nonzero_implies_ne"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega Kernel/Nonzero with nonzero_implies_ne and PointedRelation cover the common kernel."
@@ -1220,7 +1220,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-15 natural_section_exists_iff_fixed_pair and Symmetry.no_invariant_oriented_edge."
@@ -1236,7 +1236,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega RefinementFactorization and RetentionAndRefusal.commonRefinement cover recoverability and witnessing pairs."
@@ -1252,7 +1252,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact content in LocalGlobalObstruction (DER-15) faithful_network_descent_forces_trivial_loops."
@@ -1269,7 +1269,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:equivariant_fixed_point_preserved"
+    "ref": "fm/lean/TorsorAndOperations.lean:equivariant_fixed_point_preserved"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega equivariant_fixed_point_preserved, Symmetry.invariant_point_forces_all_equal and DER-15 cover it."
@@ -1285,7 +1285,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:Iso4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:Iso4"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Pairs with renaming-transport slice: Omega Iso4 lacks symm/trans/collapse transport lemmas."
@@ -1302,7 +1302,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/NineReadings.lean",
+    "fm/lean/WitnessedDifference/NineReadings.lean",
     "docs/NineReadings_verification.json",
     "dag node DER-86"
    ],
@@ -1311,8 +1311,8 @@
     "TFQ-0537"
    ],
    "depends_on_omega": [
-    "lean4/PrimitiveDifference.lean",
-    "lean4/WitnessedDifference/PointedRelation.lean"
+    "fm/lean/PrimitiveDifference.lean",
+    "fm/lean/Math/WitnessedDifference/PointedRelation.lean"
    ],
    "est_decls": 30,
    "value": "high",
@@ -1336,8 +1336,8 @@
     "DER-16"
    ],
    "depends_on_omega": [
-    "lean4/ZeroEquivalence.lean",
-    "lean4/InternalMetatheory.lean"
+    "fm/lean/Studies/ZeroEquivalence.lean",
+    "fm/lean/Studies/InternalMetatheory.lean"
    ],
    "est_decls": 18,
    "value": "high",
@@ -1360,7 +1360,7 @@
     "IMG-01"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+    "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean"
    ],
    "est_decls": 15,
    "value": "medium",
@@ -1383,8 +1383,8 @@
     "OWE-13"
    ],
    "depends_on_omega": [
-    "lean4/ProfilePreorderAndGenerator.lean",
-    "lean4/WitnessedDifference/FiniteDistinction.lean"
+    "fm/lean/Studies/ProfilePreorderAndGenerator.lean",
+    "fm/lean/FiniteDistinction.lean"
    ],
    "est_decls": 14,
    "value": "medium",
@@ -1398,13 +1398,13 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/PointedInitiality.lean"
+    "fm/lean/PointedInitiality.lean"
    ],
    "dag_attach": [
     "DER-02"
    ],
    "depends_on_omega": [
-    "lean4/TorsorAndOperations.lean"
+    "fm/lean/TorsorAndOperations.lean"
    ],
    "est_decls": 10,
    "value": "medium",
@@ -1427,7 +1427,7 @@
     "DER-15"
    ],
    "depends_on_omega": [
-    "lean4/MinimalSeparation.lean"
+    "fm/lean/Studies/MinimalSeparation.lean"
    ],
    "est_decls": 16,
    "value": "medium",
@@ -1449,7 +1449,7 @@
     "DER-08"
    ],
    "depends_on_omega": [
-    "lean4/MinimalSeparation.lean"
+    "fm/lean/Studies/MinimalSeparation.lean"
    ],
    "est_decls": 10,
    "value": "medium",

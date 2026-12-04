@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/CliqueSplit.lean",
+  "source": "fm/lean/Math/WitnessedDifference/CliqueSplit.lean",
   "source_sha256": "3b0839b47f9018e32652180fb999c9029a29ed1769fc2ed7333396e2c0d52ef7",
   "direct_imports": {
-    "lean4/WitnessedDifference/CarryingMapObstruction.lean": "5e38b71256f579693d7a1a0327e25ad52942913839c4f511037f0ef9436addbb",
+    "fm/lean/WitnessedDifference/CarryingMapObstruction.lean": "5e38b71256f579693d7a1a0327e25ad52942913839c4f511037f0ef9436addbb",
     "lean4/Computation/CircuitCounting.lean": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
   },
   "import_closure": {
     "lean4/Computation/CircuitCounting.lean": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
-    "lean4/WitnessedDifference/CarryingMapObstruction.lean": "5e38b71256f579693d7a1a0327e25ad52942913839c4f511037f0ef9436addbb",
-    "lean4/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13"
+    "fm/lean/WitnessedDifference/CarryingMapObstruction.lean": "5e38b71256f579693d7a1a0327e25ad52942913839c4f511037f0ef9436addbb",
+    "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

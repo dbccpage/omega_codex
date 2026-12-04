@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/BinaryVisibility.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/BinaryVisibility.lean",
+      "path": "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
       "sha256": "270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BinaryVisibility.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/BinaryVisibility.lean",
+        "path": "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
         "sha256": "270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/BinaryVisibility.lean (276 lines, 14534 bytes): 24 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/BinaryVisibility.lean (276 lines, 14534 bytes): 24 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -124,10 +124,75 @@
         ]
       },
       "sha256": "1db81a66214a45c3840e478f6f60620ce531db961e81be1ba622b4b50eda197b"
+    },
+    {
+      "bytes": 1808,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/BinaryVisibility.lean\",\n    \"sha256\": \"270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/BinaryVisibility.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/BinaryVisibility.lean\",\n      \"sha256\": \"270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/BinaryVisibility.lean (276 lines, 14534 bytes): 24 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Binary\",\n    \"binary_getD\",\n    \"slots_two_iff\",\n    \"wfCtx_binary\",\n    \"wfCtx_row\",\n    \"wfCtx_column\",\n    \"Visible\",\n    \"visible_of_ctx\",\n    \"visible_of_separable\",\n    \"separable_of_visible\",\n    \"separable_iff_visible\",\n    \"collapsed_iff_not_visible\",\n    \"iff_gap\",\n    \"rows_columns_of_self\",\n    \"visible_iff_rows_columns\",\n    \"A_separable\",\n    \"A_separable_rev\",\n    \"pairRegime\",\n    \"bothLinks\",\n    \"everyPair\",\n    \"noPair\",\n    \"pairRegime_binary\",\n    \"bothLinks_separable\",\n    \"everyPair_collapsed\",\n    \"noPair_collapsed\",\n    \"witness_alone_invisible\",\n    \"unaryForm\",\n    \"ternaryForm\",\n    \"unary_form_not_visible\",\n    \"ternary_form_not_visible\",\n    \"visible_needs_admitted\",\n    \"visible_needs_admitted_rev\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
+          "sha256": "270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BinaryVisibility.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
+            "sha256": "270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/BinaryVisibility.lean (276 lines, 14534 bytes): 24 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Binary",
+          "binary_getD",
+          "slots_two_iff",
+          "wfCtx_binary",
+          "wfCtx_row",
+          "wfCtx_column",
+          "Visible",
+          "visible_of_ctx",
+          "visible_of_separable",
+          "separable_of_visible",
+          "separable_iff_visible",
+          "collapsed_iff_not_visible",
+          "iff_gap",
+          "rows_columns_of_self",
+          "visible_iff_rows_columns",
+          "A_separable",
+          "A_separable_rev",
+          "pairRegime",
+          "bothLinks",
+          "everyPair",
+          "noPair",
+          "pairRegime_binary",
+          "bothLinks_separable",
+          "everyPair_collapsed",
+          "noPair_collapsed",
+          "witness_alone_invisible",
+          "unaryForm",
+          "ternaryForm",
+          "unary_form_not_visible",
+          "ternary_form_not_visible",
+          "visible_needs_admitted",
+          "visible_needs_admitted_rev"
+        ]
+      },
+      "sha256": "337d3eaa637b323e8a87e2beadd31c747158fb3022b36bec6605015382a4e52f"
     }
   ],
-  "current_contract": "1db81a66214a45c3840e478f6f60620ce531db961e81be1ba622b4b50eda197b",
-  "current_scoring": "49a045dbad5894c48daf727ac9e9ba5254a7de4286a47ec9de530ed4391465c6",
+  "current_contract": "337d3eaa637b323e8a87e2beadd31c747158fb3022b36bec6605015382a4e52f",
+  "current_scoring": "7a773d24c580c2e0973e5a24a2ab4726b8061f88784c9ed51bb225330d2713e7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -181,6 +246,56 @@
         "score_token": null
       },
       "sha256": "49a045dbad5894c48daf727ac9e9ba5254a7de4286a47ec9de530ed4391465c6"
+    },
+    {
+      "bytes": 1047,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/BinaryVisibility.lean\",\n    \"sha256\": \"270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/BinaryVisibility.lean\",\n      \"sha256\": \"270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 276,\n    \"size_bytes\": 14534,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 24\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
+          "sha256": "270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
+            "sha256": "270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 276,
+          "size_bytes": 14534,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 24
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7a773d24c580c2e0973e5a24a2ab4726b8061f88784c9ed51bb225330d2713e7"
     }
   ]
 }

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `f39dea0e-e068-5840-846a-9de7b7c858cf`  
 > **Parent Derivation(s)**: TFQ-0380  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`lean4/WitnessedDifference/WdpBatch8.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`fm/lean/WitnessedDifference/WdpBatch8.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_and_sn.py` (`first_separation_cost_floor`)  
 
 ---
@@ -61,8 +61,8 @@ Establish cost-two floor and enumerate the 6 $\mu_1$ ties and 2 $\mu_2$ unary mi
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch8`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch8.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch8Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch8.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch8Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch8.first_separation_cost_two_floor`

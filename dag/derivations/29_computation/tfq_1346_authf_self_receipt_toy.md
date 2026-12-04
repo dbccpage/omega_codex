@@ -28,9 +28,9 @@ Direct instance of total_authorization_requires_adequacy with witnesses false an
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity`
-- `lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization`
-- `lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract`
+- `fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity`
+- `fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization`
+- `fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract`
 
 ### Rust Certifiers
 - *none*
@@ -52,7 +52,7 @@ Direct instance of total_authorization_requires_adequacy with witnesses false an
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/Core.lean:78-82`
-  - `lean4/AuthIncompleteness/Core.lean:86-90`
-  - `lean4/AuthIncompleteness/Core.lean:97-100`
+  - `fm/lean/Authorization/AuthIncompleteness/Core.lean:78-82`
+  - `fm/lean/Authorization/AuthIncompleteness/Core.lean:86-90`
+  - `fm/lean/Authorization/AuthIncompleteness/Core.lean:97-100`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:78-78`

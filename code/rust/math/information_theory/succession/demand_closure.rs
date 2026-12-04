@@ -1,13 +1,13 @@
 //! TFQ-0451 (PGW-NO-ENDOGENOUS-DEMAND-GENERATOR) and TFQ-0449 (PGW-CLOSED-BASELINE-TERMINATES).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/WitnessedDifference/WdpBatch7.lean`: `closure_round_bound_allPairs`,
+//! * `fm/lean/WitnessedDifference/WdpBatch7.lean`: `closure_round_bound_allPairs`,
 //!   `closure_fixpoint_no_unresolved_demand`,
 //!   `collapsed_pair_needs_external_policy_or_supply`, `identity_is_index_not_profile_u0f`,
 //!   `distinct_indices_can_share_profile`, `no_hom_from_self_loop_to_strict_clock`,
 //!   `stuttered_adequate_process_not_state_minimal`, `sealed_terminal_clauses_a_to_f_bundle`,
 //!   `sn4_terminal_demand_empty_with_retained_history`, `complete_graph_cycle_rank_identity`.
-//! * `lean4/WitnessedDifference/WdpBatch8.lean`, Section 5 only:
+//! * `fm/lean/WitnessedDifference/WdpBatch8.lean`, Section 5 only:
 //!   `closed_baseline_reading_l_and_f_tree_census`,
 //!   `all_branches_terminate_iff_zero_cut_or_open`.
 //!

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/RelationCensus.lean",
+  "artifact": "fm/lean/Math/Reasoning/RelationCensus.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/RelationCensus.lean",
+      "path": "fm/lean/Math/Reasoning/RelationCensus.lean",
       "sha256": "48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/RelationCensus.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/RelationCensus.lean",
+        "path": "fm/lean/Math/Reasoning/RelationCensus.lean",
         "sha256": "48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/RelationCensus.lean (123 lines, 5107 bytes): 11 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/RelationCensus.lean (123 lines, 5107 bytes): 11 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -94,10 +94,60 @@
         ]
       },
       "sha256": "6468e14abf340bb1e0c0bbce9995d98fd13cdb8b1c9d0b7ffd48f15a3586d621"
+    },
+    {
+      "bytes": 1388,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/RelationCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/RelationCensus.lean\",\n    \"sha256\": \"48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/RelationCensus.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/RelationCensus.lean\",\n      \"sha256\": \"48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/RelationCensus.lean (123 lines, 5107 bytes): 11 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Edge\",\n    \"extend\",\n    \"off_diagonal_bijection\",\n    \"without\",\n    \"other_survives\",\n    \"without_length\",\n    \"sites\",\n    \"off_diagonal_sites\",\n    \"site_count\",\n    \"words\",\n    \"inhabited\",\n    \"word_membership\",\n    \"word_counts\",\n    \"labelled_relation_counts\",\n    \"prefixed_words_distinct\",\n    \"assignments_without_duplicates\",\n    \"listed_sites_distinct\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/RelationCensus.lean",
+          "sha256": "48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/RelationCensus.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/RelationCensus.lean",
+            "sha256": "48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/RelationCensus.lean (123 lines, 5107 bytes): 11 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Edge",
+          "extend",
+          "off_diagonal_bijection",
+          "without",
+          "other_survives",
+          "without_length",
+          "sites",
+          "off_diagonal_sites",
+          "site_count",
+          "words",
+          "inhabited",
+          "word_membership",
+          "word_counts",
+          "labelled_relation_counts",
+          "prefixed_words_distinct",
+          "assignments_without_duplicates",
+          "listed_sites_distinct"
+        ]
+      },
+      "sha256": "520a4ad7acda0c746361493d2aab8ea6245694470c754467cb05ce03bfba128f"
     }
   ],
-  "current_contract": "6468e14abf340bb1e0c0bbce9995d98fd13cdb8b1c9d0b7ffd48f15a3586d621",
-  "current_scoring": "6d69a7bc22d83971bdd9015f2a0e9a28062388ac37f0a443f96caf54031f7a5e",
+  "current_contract": "520a4ad7acda0c746361493d2aab8ea6245694470c754467cb05ce03bfba128f",
+  "current_scoring": "01b7c34f076ac391e77255eaa697b13e992ecd19f1767dba5e5257f680ece0d4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -151,6 +201,56 @@
         "score_token": null
       },
       "sha256": "6d69a7bc22d83971bdd9015f2a0e9a28062388ac37f0a443f96caf54031f7a5e"
+    },
+    {
+      "bytes": 1022,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/RelationCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/RelationCensus.lean\",\n    \"sha256\": \"48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/RelationCensus.lean\",\n      \"sha256\": \"48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 123,\n    \"size_bytes\": 5107,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 11\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/RelationCensus.lean",
+          "sha256": "48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/RelationCensus.lean",
+            "sha256": "48c354421d3f2000206fea29913fdd0dac4e5070104affd5c1e662b7c7fdb318"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 123,
+          "size_bytes": 5107,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 11
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "01b7c34f076ac391e77255eaa697b13e992ecd19f1767dba5e5257f680ece0d4"
     }
   ]
 }

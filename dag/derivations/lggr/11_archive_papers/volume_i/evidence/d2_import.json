@@ -195,7 +195,7 @@
         "status": "modified"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
         "sha": "6b425e0365d5303cba491cb774b2c8ec202727c5",
         "status": "added"
       },

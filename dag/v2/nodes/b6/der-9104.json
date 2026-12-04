@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrICancellation",
       "receipt_path": "dag/derivations/09_information/der_9104/evidence/lean.json",

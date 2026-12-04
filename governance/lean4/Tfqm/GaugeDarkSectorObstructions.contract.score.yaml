@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeDarkSectorObstructions.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeDarkSectorObstructions.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean",
       "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
       "language": "Lean 4"
     },
@@ -59,7 +59,7 @@
       "claimed_dimension_rounds_to_two_point_zero_six"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeDarkSectorObstructions.lean at sha256 9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean at sha256 9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -68,7 +68,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeDarkSectorObstructions.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean",
         "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f"
       }
     ]
@@ -373,10 +373,89 @@
       "original_paths": [
         "lean4/Tfqm/GaugeDarkSectorObstructions.lean"
       ]
+    },
+    {
+      "bytes": 2578,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean\",\n    \"sha256\": \"9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeDarkSectorObstructions\",\n  \"symbols\": [\n    \"continuous_discrete_invariant_constant\",\n    \"raychaudhuri_reduction_needs_constraint\",\n    \"raychaudhuri_with_flat_constraint\",\n    \"constant_H_balance\",\n    \"exponentialScale\",\n    \"exponentialScale_deriv\",\n    \"exponentialScale_second_deriv\",\n    \"positive_constant_H_accelerates\",\n    \"timeDeceleration\",\n    \"constant_H_deceleration\",\n    \"coasting_rate_deriv\",\n    \"reciprocal_bias_exact\",\n    \"integrated_linear_bias\",\n    \"average_linear_bias\",\n    \"average_bias_not_endpoint\",\n    \"inferredH\",\n    \"redshiftDeceleration\",\n    \"affine_distance_derivative\",\n    \"inverse_distance_derivative_is_inferredH\",\n    \"inferredH_deriv\",\n    \"inferred_deceleration_plus_sign\",\n    \"small_bias_positive_slope_not_negative_q\",\n    \"fixedRadiusVelocity\",\n    \"fixedRadiusVelocity_limit\",\n    \"fixedRadiusVelocity_square\",\n    \"fixedRadiusVelocity_halves\",\n    \"V\",\n    \"coordinateVector\",\n    \"secondComponent\",\n    \"divCurlExpansion\",\n    \"divCurl_coordinate_expansion_zero\",\n    \"hbar_c_over_G_radius_dimensions\",\n    \"printed_density_dimension_not_mass_density\",\n    \"printed_velocity_square_dimensions\",\n    \"printed_velocity_square_not_velocity_dimension\",\n    \"observedVelocity\",\n    \"proposedVelocity\",\n    \"printedError\",\n    \"percentError\",\n    \"velocity_table_errors_round_correctly\",\n    \"trefoilRatio\",\n    \"claimedDimension\",\n    \"trefoil_ratio_exact\",\n    \"claimed_dimension_rewrite\",\n    \"claimed_dimension_rounds_to_two_point_zero_six\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean at sha256 9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean\",\n      \"sha256\": \"9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean",
+          "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeDarkSectorObstructions",
+        "symbols": [
+          "continuous_discrete_invariant_constant",
+          "raychaudhuri_reduction_needs_constraint",
+          "raychaudhuri_with_flat_constraint",
+          "constant_H_balance",
+          "exponentialScale",
+          "exponentialScale_deriv",
+          "exponentialScale_second_deriv",
+          "positive_constant_H_accelerates",
+          "timeDeceleration",
+          "constant_H_deceleration",
+          "coasting_rate_deriv",
+          "reciprocal_bias_exact",
+          "integrated_linear_bias",
+          "average_linear_bias",
+          "average_bias_not_endpoint",
+          "inferredH",
+          "redshiftDeceleration",
+          "affine_distance_derivative",
+          "inverse_distance_derivative_is_inferredH",
+          "inferredH_deriv",
+          "inferred_deceleration_plus_sign",
+          "small_bias_positive_slope_not_negative_q",
+          "fixedRadiusVelocity",
+          "fixedRadiusVelocity_limit",
+          "fixedRadiusVelocity_square",
+          "fixedRadiusVelocity_halves",
+          "V",
+          "coordinateVector",
+          "secondComponent",
+          "divCurlExpansion",
+          "divCurl_coordinate_expansion_zero",
+          "hbar_c_over_G_radius_dimensions",
+          "printed_density_dimension_not_mass_density",
+          "printed_velocity_square_dimensions",
+          "printed_velocity_square_not_velocity_dimension",
+          "observedVelocity",
+          "proposedVelocity",
+          "printedError",
+          "percentError",
+          "velocity_table_errors_round_correctly",
+          "trefoilRatio",
+          "claimedDimension",
+          "trefoil_ratio_exact",
+          "claimed_dimension_rewrite",
+          "claimed_dimension_rounds_to_two_point_zero_six"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean at sha256 9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean",
+            "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f"
+          }
+        ]
+      },
+      "sha256": "6cb16b83ab6f93c179a4825ff5b6c95c266b34b2c20f68c7207cd38a938aee29"
     }
   ],
-  "current_contract": "ed931f25c88512c827e352102fbb4aeea5e83eb332067ad448e99d1468d96fb7",
-  "current_scoring": "b6b24cbba24a54c4087545e633c7bbfe5ff6cbcda7ecbc754c5de67f2cb147bb",
+  "current_contract": "6cb16b83ab6f93c179a4825ff5b6c95c266b34b2c20f68c7207cd38a938aee29",
+  "current_scoring": "953b0ce20a6bc62d527d741e0d204690f4c7ef68353b882395e19f14100c8d32",
   "history_order": "Append order; earlier records preserved.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -598,6 +677,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeDarkSectorObstructions.lean"
       ]
+    },
+    {
+      "bytes": 1199,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean\",\n    \"sha256\": \"9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 269,\n    \"size_bytes\": 12026,\n    \"theorem_count\": 30,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean\",\n      \"sha256\": \"9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean",
+          "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 269,
+          "size_bytes": 12026,
+          "theorem_count": 30,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeDarkSectorObstructions.lean",
+            "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f"
+          }
+        ]
+      },
+      "sha256": "953b0ce20a6bc62d527d741e0d204690f4c7ef68353b882395e19f14100c8d32"
     }
   ]
 }

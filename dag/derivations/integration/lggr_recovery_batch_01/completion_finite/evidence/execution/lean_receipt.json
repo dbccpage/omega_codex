@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
+  "source": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
   "source_sha256": "2fce251af74a31c72d2b3a4f086d6ceb2bcbd9bf1152c1770c8dc3922b6d45fe",
   "direct_imports": {},
   "import_closure": {},

@@ -1,7 +1,7 @@
 //! DER-126 (L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY) and DER-168
 //! (FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS).
 //!
-//! Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrefixThreads.lean`
+//! Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/PrefixThreads.lean`
 //! (`entry_stable`, `toSeq_ofSeq`, `eventual_agrees`, `eventual_not_compatible`,
 //! `restrictEven_eq`, `shift_not_local`, `shift_not_local_list`,
 //! `shift_local_on_three_prefix`, `bond_stepStage`, `toSeq_stepThread`, `stepThread_comp`,

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldCovariantWignerYanase.lean",
+  "artifact": "fm/lean/Tfqm/WorldCovariantWignerYanase.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldCovariantWignerYanase.lean",
+      "path": "fm/lean/Tfqm/WorldCovariantWignerYanase.lean",
       "sha256": "9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6",
       "language": "Lean 4"
     },
@@ -68,7 +68,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldCovariantWignerYanase.lean at sha256 9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WorldCovariantWignerYanase.lean at sha256 9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -77,7 +77,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldCovariantWignerYanase.lean",
+        "path": "fm/lean/Tfqm/WorldCovariantWignerYanase.lean",
         "sha256": "9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6"
       }
     ]
@@ -340,10 +340,98 @@
       "original_paths": [
         "lean4/Tfqm/WorldCovariantWignerYanase.lean"
       ]
+    },
+    {
+      "bytes": 2379,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldCovariantWignerYanase.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldCovariantWignerYanase.lean\",\n    \"sha256\": \"9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldCovariantWignerYanase\",\n  \"symbols\": [\n    \"Q10AuthorityEffect\",\n    \"Coord2\",\n    \"FactorCoord4\",\n    \"Matrix2\",\n    \"Factor4x2\",\n    \"matrixAdd\",\n    \"matrixSub\",\n    \"scaleMatrix\",\n    \"matrixTranspose\",\n    \"matrixMul\",\n    \"trace2\",\n    \"commutator\",\n    \"identity2\",\n    \"zObservable\",\n    \"pZero\",\n    \"pOne\",\n    \"dephaseZ\",\n    \"GeneratorIntertwining\",\n    \"dephaseZ_two_kraus_action\",\n    \"dephaseZ_kraus_completeness\",\n    \"dephaseZ_trace_preserving\",\n    \"dephaseZ_unital\",\n    \"dephaseZ_generator_intertwining\",\n    \"gram2\",\n    \"ScaledGramCertificate\",\n    \"RootedDensity\",\n    \"skewNumerator\",\n    \"skewDenominator\",\n    \"inputRho\",\n    \"outputRho\",\n    \"inputRoot\",\n    \"outputRoot\",\n    \"inputGramFactor\",\n    \"outputStateGramFactor\",\n    \"outputRootGramFactor\",\n    \"inputRhoGram\",\n    \"inputRootGram\",\n    \"outputRhoGram\",\n    \"outputRootGram\",\n    \"input_root_square\",\n    \"output_root_square\",\n    \"rootedInput\",\n    \"rootedOutput\",\n    \"dephaseZ_maps_fixture\",\n    \"fixture_is_moved\",\n    \"input_skew_numerator_exact\",\n    \"input_skew_denominator_exact\",\n    \"input_skew_is_576_over_625\",\n    \"output_skew_numerator_exact\",\n    \"output_skew_denominator_exact\",\n    \"fixture_strict_wigner_yanase_decrease\",\n    \"ScopedCovariantWignerYanaseWitness\",\n    \"scopedCovariantWignerYanaseWitness\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WorldCovariantWignerYanase.lean at sha256 9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldCovariantWignerYanase.lean\",\n      \"sha256\": \"9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldCovariantWignerYanase.lean",
+          "sha256": "9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldCovariantWignerYanase",
+        "symbols": [
+          "Q10AuthorityEffect",
+          "Coord2",
+          "FactorCoord4",
+          "Matrix2",
+          "Factor4x2",
+          "matrixAdd",
+          "matrixSub",
+          "scaleMatrix",
+          "matrixTranspose",
+          "matrixMul",
+          "trace2",
+          "commutator",
+          "identity2",
+          "zObservable",
+          "pZero",
+          "pOne",
+          "dephaseZ",
+          "GeneratorIntertwining",
+          "dephaseZ_two_kraus_action",
+          "dephaseZ_kraus_completeness",
+          "dephaseZ_trace_preserving",
+          "dephaseZ_unital",
+          "dephaseZ_generator_intertwining",
+          "gram2",
+          "ScaledGramCertificate",
+          "RootedDensity",
+          "skewNumerator",
+          "skewDenominator",
+          "inputRho",
+          "outputRho",
+          "inputRoot",
+          "outputRoot",
+          "inputGramFactor",
+          "outputStateGramFactor",
+          "outputRootGramFactor",
+          "inputRhoGram",
+          "inputRootGram",
+          "outputRhoGram",
+          "outputRootGram",
+          "input_root_square",
+          "output_root_square",
+          "rootedInput",
+          "rootedOutput",
+          "dephaseZ_maps_fixture",
+          "fixture_is_moved",
+          "input_skew_numerator_exact",
+          "input_skew_denominator_exact",
+          "input_skew_is_576_over_625",
+          "output_skew_numerator_exact",
+          "output_skew_denominator_exact",
+          "fixture_strict_wigner_yanase_decrease",
+          "ScopedCovariantWignerYanaseWitness",
+          "scopedCovariantWignerYanaseWitness",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WorldCovariantWignerYanase.lean at sha256 9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldCovariantWignerYanase.lean",
+            "sha256": "9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6"
+          }
+        ]
+      },
+      "sha256": "085475bb2a85809972c2fac0c939be2f5e807e339efd46a96fc88a9589d6f157"
     }
   ],
-  "current_contract": "e31cf0c555df09092277965d00f0a485271f918299b8e2449004a3e1650703f4",
-  "current_scoring": "e3b3e99f07b1bf0bc25fb82789336f1c1243536814aca422f0d2afd595258ddd",
+  "current_contract": "085475bb2a85809972c2fac0c939be2f5e807e339efd46a96fc88a9589d6f157",
+  "current_scoring": "28663fae240e7f547de1e6ab9ed3fde1db1281d63ee7d99b656f468c5ba10397",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -559,6 +647,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldCovariantWignerYanase.lean"
       ]
+    },
+    {
+      "bytes": 1172,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldCovariantWignerYanase.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldCovariantWignerYanase.lean\",\n    \"sha256\": \"9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 347,\n    \"size_bytes\": 9865,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 54\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldCovariantWignerYanase.lean\",\n      \"sha256\": \"9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldCovariantWignerYanase.lean",
+          "sha256": "9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 347,
+          "size_bytes": 9865,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 54
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldCovariantWignerYanase.lean",
+            "sha256": "9befdc67bf53cfd1396b62951e7ea35a8d1bab9ce15086a3e51aa6b0259db4d6"
+          }
+        ]
+      },
+      "sha256": "28663fae240e7f547de1e6ab9ed3fde1db1281d63ee7d99b656f468c5ba10397"
     }
   ]
 }

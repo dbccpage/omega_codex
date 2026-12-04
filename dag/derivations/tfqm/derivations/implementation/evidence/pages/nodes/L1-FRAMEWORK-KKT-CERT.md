@@ -28,7 +28,7 @@ None recorded.
 
 ## Bottleneck
 
-Stated over integer lists in lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger.
+Stated over integer lists in fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger.
 
 ## Source status
 
@@ -45,9 +45,9 @@ Thm 4.2 finite KKT certificate; Lean general_finite_certificate_optimality (inte
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -60,14 +60,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean`
+### Lean: `fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean`
 
-- file: [lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean](../../../../../../lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean)
+- file: [fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean](../../../../../../lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean)
 - sha256 (`bytes`): `f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7`
 - cited in: node.lean, node.source
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json) (module `Imported.L1ObstructionFramework.lp_general_certificate`): recorded sha256 `f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|

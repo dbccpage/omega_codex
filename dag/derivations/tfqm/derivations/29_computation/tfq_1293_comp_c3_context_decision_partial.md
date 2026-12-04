@@ -34,10 +34,10 @@ The original unary instances remain scoped to unary forms. The campaign module s
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::unarySep_iff`
-- `lean4/GenesisComputation.lean::pairwiseSeparated_iff`
-- `lean4/GenesisComputation.lean::two_marks_without_forms_collapsed`
-- `lean4/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct`
+- `fm/lean/Studies/GenesisComputation.lean::unarySep_iff`
+- `fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff`
+- `fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed`
+- `fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::unary_sep`
@@ -61,4 +61,4 @@ The original unary instances remain scoped to unary forms. The campaign module s
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:88-88`
-  - `lean4/GenesisComputation.lean:127-155`
+  - `fm/lean/Studies/GenesisComputation.lean:127-155`

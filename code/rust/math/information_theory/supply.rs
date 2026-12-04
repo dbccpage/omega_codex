@@ -21,7 +21,7 @@
 
 use super::floor::{is_injective, maps, Rel};
 
-/// DER-400, `lean4/WitnessedDifference/LocatedCellPrices.lean`.
+/// DER-400, `fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean`.
 ///
 /// Finite instances only. On a finite carrier the four cells A, Bs, Bc, F
 /// into Bl hold outright because every table is its own locating function
@@ -153,7 +153,7 @@ pub mod der_400 {
     }
 }
 
-/// DER-401, `lean4/WitnessedDifference/TwonessSupply.lean`.
+/// DER-401, `fm/lean/Math/WitnessedDifference/TwonessSupply.lean`.
 ///
 /// Finite instances only. Mirrored: the five forms of the supply at a pair
 /// (`ne_iff_pred_separates`, `ne_iff_irrefl_related`, `ne_iff_readout`,
@@ -289,7 +289,7 @@ pub mod der_401 {
     }
 }
 
-/// DER-402, `lean4/WitnessedDifference/PointingExtraction.lean`.
+/// DER-402, `fm/lean/Math/WitnessedDifference/PointingExtraction.lean`.
 ///
 /// Finite instances only. Mirrored: `SingleEdge`, `singleEdge_irrefl`,
 /// `firstEdge`, `firstEdge_finds`, `firstEdge_is_pointing`,
@@ -345,8 +345,8 @@ pub mod der_402 {
     }
 }
 
-/// DER-403, `lean4/WitnessedDifference/HornAbovePointConverse.lean`, over the
-/// grammar of `lean4/HornSoundnessTransfer.lean` (DER-112).
+/// DER-403, `fm/lean/Math/WitnessedDifference/HornAbovePointConverse.lean`, over the
+/// grammar of `fm/lean/Math/Logic/HornSoundnessTransfer.lean` (DER-112).
 ///
 /// Finite instances only. Mirrored: the grammar (five atoms, falsum, clauses,
 /// `Atom.eval`, `ClauseHolds`, `Holds`), the table search of `one_round` and

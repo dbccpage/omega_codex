@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/Z2Associator.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/Z2Associator.lean",
+      "path": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
       "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Z2Associator.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/Z2Associator.lean",
+        "path": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
         "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/Z2Associator.lean (297 lines, 15491 bytes): 27 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/Z2Associator.lean (297 lines, 15491 bytes): 27 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -140,10 +140,83 @@
         ]
       },
       "sha256": "b47db683b278b9d3a9852d6aa59b6db03df952a49fd9c4ff1c78a836da9bf6f9"
+    },
+    {
+      "bytes": 1898,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/Z2Associator.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/Z2Associator.lean\",\n    \"sha256\": \"a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/Z2Associator.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/Z2Associator.lean\",\n      \"sha256\": \"a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/Z2Associator.lean (297 lines, 15491 bytes): 27 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"T3\",\n    \"T2\",\n    \"CoherentAt\",\n    \"Coherent\",\n    \"cob\",\n    \"IsCoboundary\",\n    \"xyz\",\n    \"ofVals\",\n    \"ofVals3\",\n    \"inv\",\n    \"t2_eta\",\n    \"t3_eta\",\n    \"xyz_coherent\",\n    \"xyz_not_coboundary_exhaustive\",\n    \"xyz_not_coboundary\",\n    \"xyz_coherent_nontrivial\",\n    \"cob_coherent_vals\",\n    \"cob_coherent\",\n    \"cob_inv_vals\",\n    \"cob_inv\",\n    \"eq_of_pointwise\",\n    \"not_coboundary_of_inv\",\n    \"xor_five\",\n    \"coherent_add\",\n    \"inv_add\",\n    \"xyz_inv\",\n    \"coherent_inv_zero_vals\",\n    \"coherent_inv_zero_coboundary\",\n    \"coherent_class_dichotomy\",\n    \"xyz_shift_not_coboundary\",\n    \"ownNeg\",\n    \"zeroTable\",\n    \"mutTable\",\n    \"own_neg_not_coherent\",\n    \"mut_not_coherent\",\n    \"own_neg_not_coboundary\",\n    \"own_neg_dichotomy_fails\",\n    \"xor_five_needs_hyps\",\n    \"coherent_add_needs_hyps\",\n    \"zero_is_coboundary\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
+          "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Z2Associator.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
+            "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/Z2Associator.lean (297 lines, 15491 bytes): 27 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "T3",
+          "T2",
+          "CoherentAt",
+          "Coherent",
+          "cob",
+          "IsCoboundary",
+          "xyz",
+          "ofVals",
+          "ofVals3",
+          "inv",
+          "t2_eta",
+          "t3_eta",
+          "xyz_coherent",
+          "xyz_not_coboundary_exhaustive",
+          "xyz_not_coboundary",
+          "xyz_coherent_nontrivial",
+          "cob_coherent_vals",
+          "cob_coherent",
+          "cob_inv_vals",
+          "cob_inv",
+          "eq_of_pointwise",
+          "not_coboundary_of_inv",
+          "xor_five",
+          "coherent_add",
+          "inv_add",
+          "xyz_inv",
+          "coherent_inv_zero_vals",
+          "coherent_inv_zero_coboundary",
+          "coherent_class_dichotomy",
+          "xyz_shift_not_coboundary",
+          "ownNeg",
+          "zeroTable",
+          "mutTable",
+          "own_neg_not_coherent",
+          "mut_not_coherent",
+          "own_neg_not_coboundary",
+          "own_neg_dichotomy_fails",
+          "xor_five_needs_hyps",
+          "coherent_add_needs_hyps",
+          "zero_is_coboundary"
+        ]
+      },
+      "sha256": "1318023334a0511c7348cdb5206dd1d086ce1f9b3ea0424cdb4a6281b2982907"
     }
   ],
-  "current_contract": "b47db683b278b9d3a9852d6aa59b6db03df952a49fd9c4ff1c78a836da9bf6f9",
-  "current_scoring": "9a8cdc6ae8f47b18951c4b55cb534c1759280fbc03782a37227475a8277b5679",
+  "current_contract": "1318023334a0511c7348cdb5206dd1d086ce1f9b3ea0424cdb4a6281b2982907",
+  "current_scoring": "cfe8ccaecb76780ea30f46a1dd224f551d11d538a6bf283e462378ac50c9dcb9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -197,6 +270,56 @@
         "score_token": null
       },
       "sha256": "9a8cdc6ae8f47b18951c4b55cb534c1759280fbc03782a37227475a8277b5679"
+    },
+    {
+      "bytes": 1040,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/Z2Associator.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/Z2Associator.lean\",\n    \"sha256\": \"a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/Z2Associator.lean\",\n      \"sha256\": \"a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 297,\n    \"size_bytes\": 15491,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 27\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
+          "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
+            "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 297,
+          "size_bytes": 15491,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 27
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "cfe8ccaecb76780ea30f46a1dd224f551d11d538a6bf283e462378ac50c9dcb9"
     }
   ]
 }

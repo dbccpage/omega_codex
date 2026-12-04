@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_signed_graph_balance_verification.json": "a6bd06f10bfcb7d6c32a68f5cb6ee6e6afa219d6ac3ca7758d845659f205e9b2",
-    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
+    "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
     "tests/test_signed_graph_balance_mutations.py": "64221d1a873dfed5879ce242f07b93021830c2d603e3856fb5e222bd98e937b9"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

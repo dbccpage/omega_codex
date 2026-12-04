@@ -20,7 +20,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-LEAN_SOURCE = ROOT / "lean4/CHSHNormAdmission.lean"
+LEAN_SOURCE = ROOT / "fm/lean/CHSHNormAdmission.lean"
 THEOREMS = """unitEffect_iff_dual_bound correlator_bound dual_sum_difference_bound algebraic_bound
 chsh_sq_le_eight chsh_le_two_sqrt_two reconstructed_polarization
 inner_product_implies_parallelogram probability_nonnegative probability_normalized

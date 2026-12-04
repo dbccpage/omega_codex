@@ -54,7 +54,7 @@
           "DFM-TREE-CHORD-COORDINATES": "PROVED_LEAN",
           "DFM-WEINBERG-PROJECTORS-RHO": "PROVED_LEAN"
         },
-        "source": "lean4/RaveraDfmFiniteToContinuum.lean",
+        "source": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
         "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf",
         "sha256_after_build": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf",
         "source_unchanged_during_build": true,

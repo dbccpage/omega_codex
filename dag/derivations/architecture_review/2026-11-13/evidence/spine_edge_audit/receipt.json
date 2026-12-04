@@ -10,7 +10,7 @@
   "proof_bindings": {
     "POINTED_FLOOR→WITNESS_LICENCE": {
       "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
-      "file": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ExternalWitness.lean",
       "decl_line": 342,
       "application_line": 344,
       "applies": "WitnessedDifference.PointedInitiality.d2_initial",
@@ -18,12 +18,12 @@
         "Quot.sound"
       ],
       "narrow_scope": "Conjunction of directed initiality and impossibility of a licence in any irreflexive licensed relation on Bool.",
-      "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
-      "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:344"
+      "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:342",
+      "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:344"
     },
     "PRICED_OBSERVATION→HIDDEN_CHORD": {
       "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
-      "file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
       "decl_line": 207,
       "application_line": 212,
       "applies": "OmegaCodex.PricedObservation.adaptiveOpt_spec",
@@ -32,8 +32,8 @@
         "Quot.sound"
       ],
       "narrow_scope": "The generic optimizer returns the minimum read price in the two-state instance under the two feasibility hypotheses.",
-      "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
-      "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:212"
+      "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+      "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:212"
     }
   },
   "local_same_name_bindings": {
@@ -54,55 +54,55 @@
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/PricedObservation.lean",
+      "path": "fm/lean/Math/InformationTheory/PricedObservation.lean",
       "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "path": "fm/lean/FamilyClosureNaturality.lean",
       "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+      "path": "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean",
       "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean",
       "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/EditableChordSquare.lean",
+      "path": "fm/lean/Math/WitnessedDifference/EditableChordSquare.lean",
       "sha256": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+      "path": "fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean",
       "sha256": "9e77f974c33cab668767e136baa3383b212f268e435e30a50200c71b13d6a10e"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
       "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "path": "fm/lean/PointedInitiality.lean",
       "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
     },
     {
       "repo": "omega_codex",
       "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ExternalWitness.lean",
       "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
     }
   ],

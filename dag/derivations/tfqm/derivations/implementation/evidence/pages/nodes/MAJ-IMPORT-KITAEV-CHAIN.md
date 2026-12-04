@@ -59,9 +59,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/KitaevChainImport.lean`
+### Lean: `fm/lean/ProofChecks/KitaevChainImport.lean`
 
-- file: [lean4/KitaevChainImport.lean](../../../../../../lean4/KitaevChainImport.lean)
+- file: [fm/lean/ProofChecks/KitaevChainImport.lean](../../../../../../lean4/KitaevChainImport.lean)
 - sha256 (`bytes`): `1a3b19e68a5eabbcc2e289a60aaa9f0ca22d0bf5ce93d4800d69a5813998b36f`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_maj-import-kitaev-chain_lean_replay.json (KitaevChainImport), record TFQ-1167
 - replay: `verified`

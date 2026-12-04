@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `71607adc-0249-58cd-a839-1e56acec2155`  
 > **Parent Derivation(s)**: TFQ-0668  
-> **Lean 4 Correspondence**: `WitnessedDifference.RetentionChoices` (`lean4/WitnessedDifference/RetentionChoices.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.RetentionChoices` (`fm/lean/Math/WitnessedDifference/RetentionChoices.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/retention_choices.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RetentionChoices`
-- **Source File**: `lean4/WitnessedDifference/RetentionChoices.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/RetentionChoices.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.RetentionChoices.every_packet_reassembles`

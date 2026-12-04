@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/PacketQuotients.lean",
+      "file": "fm/lean/Math/Reasoning/PacketQuotients.lean",
       "kind": "lean_decl",
       "module": "Reasoning.PacketQuotients",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/PacketQuotients.json",

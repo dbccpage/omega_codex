@@ -1,6 +1,6 @@
 //! Count the same observation once (Milestone 10.2, DER-13001).
 //!
-//! Rust form of `lean4/Reasoning/ObservationIdentity.lean`. A report carries a
+//! Rust form of `fm/lean/ObservationIdentity.lean`. A report carries a
 //! tag (a name, digest or model session), a subject, a predicate, an evidence
 //! span and a lineage (relays, origin last). Its observation is the origin of
 //! its lineage. The count of witnesses for a subject and predicate is the number

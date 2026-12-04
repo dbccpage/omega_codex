@@ -1,6 +1,6 @@
 //! Engine-facing Claim/Terms/Receipt gate and local non-lying solver benchmark (`DER-13005`, `OWE-11000`).
 //!
-//! Mirrors `lean4/Reasoning/ClaimTerms.lean`, `SummarySufficiency.lean`, `ContextualInconsistency.lean`,
+//! Mirrors `fm/lean/Reasoning/ClaimTerms.lean`, `SummarySufficiency.lean`, `ContextualInconsistency.lean`,
 //! and `JointErrorLineage.lean`, and shares the exact contract ported into
 //! `anomalon/omega_engine/crates_rs/omega_solvers/src/cert_claim_terms_gate.rs`.
 //! Zero floating point; deterministic SHA-256 receipt checking and explicit refusal codes.

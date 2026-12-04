@@ -18,8 +18,8 @@ ClassicalActionWave.lean compiled with Lean 4.35.0 (Lean core only) on 2026-11-1
 
 Lean:
 
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.residual_identity`
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.residual_identity3`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.residual_identity`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.residual_identity3`
 
 Exact checks:
 

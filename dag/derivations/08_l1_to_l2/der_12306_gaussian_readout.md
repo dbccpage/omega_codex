@@ -2,7 +2,7 @@
 
 Milestone 3 (L1 to L2), sub-derivation 3.6 follow-up extending [`DER-12300`](der_12300_power_chart_selector.md) from two-sector integer power charts to general nonnegative constructive-rational readouts on $G^2 = \mathbb{Z}[i]^2$.
 
-- Lean: [`lean4/WitnessedDifference/GaussianReadout.lean`](../../../lean4/WitnessedDifference/GaussianReadout.lean), 179 theorems, core only, dependencies within `propext` and `Quot.sound`, imports `WitnessedDifference.ConstructiveRationalHost` (`DER-9124`).
+- Lean: [`fm/lean/Math/WitnessedDifference/GaussianReadout.lean`](../../../lean4/WitnessedDifference/GaussianReadout.lean), 179 theorems, core only, dependencies within `propext` and `Quot.sound`, imports `WitnessedDifference.ConstructiveRationalHost` (`DER-9124`).
 - Receipt: [`lean_receipts/wdp_gaussian_readout_verification.json`](evidence/lean_receipts/wdp_gaussian_readout_verification.json).
 - Rust: [`gaussian_readout.rs`](../../../code/rust/src/spine/information/gaussian_readout.rs); checks [`test_gaussian_readout.rs`](../../../code/rust/checks/checks_g07/tests/test_gaussian_readout.rs) and 8 statement mutations in [`test_gaussian_readout_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs).
 

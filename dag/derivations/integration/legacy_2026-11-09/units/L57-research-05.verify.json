@@ -8,15 +8,15 @@
    "evidence": "strict_measure_no_return gives only no-return for strictly increasing Nat measure; legacy adds the Int drop bound Phi(step^n s) <= Phi s - n and injectivity. Omega result is weaker; extra part is trivial."},
   {"id": "L57-research-05/budget-allocation-conservation", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "AdmissionCount.lean has no budget field or conservation theorem (Totals potential/mass, Run bounds only). Legacy identity is omega arithmetic on a record; cite only."},
-  {"id": "L57-research-05/budget-allocation-conservation", "field": "omega_counterpart", "old": "lean_decl lean4/WitnessedDifference/AdmissionCount.lean (DER-70)", "new": "none",
+  {"id": "L57-research-05/budget-allocation-conservation", "field": "omega_counterpart", "old": "lean_decl fm/lean/WitnessedDifference/AdmissionCount.lean (DER-70)", "new": "none",
    "evidence": "grep allocat|conservation|remaining_budget over lean4: no budget-conservation theorem; DER-70 prose claims one that the module does not contain."},
   {"id": "L57-research-05/endogenous-termination-bound", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "ExplicitQRun.nil assumes 2q <= n(n-1) as a hypothesis; legacy derives the cap from Nodup well-formed reqs via closedRun_round_bound. Omega's is weaker. Corollary of 19L57G1 Rounds.lean."},
-  {"id": "L57-research-05/endogenous-termination-bound", "field": "omega_counterpart", "old": "lean_decl lean4/MinimalSeparation.lean:explicit_pair_round_bound", "new": "atlas_path research/recovered_sources/external_sources/19L57G1/lean4/Derivation/Rounds.lean:closedRun_round_bound",
+  {"id": "L57-research-05/endogenous-termination-bound", "field": "omega_counterpart", "old": "lean_decl fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound", "new": "atlas_path research/recovered_sources/external_sources/19L57G1/lean4/Derivation/Rounds.lean:closedRun_round_bound",
    "evidence": "The theorem's proof is exactly closedRun_round_bound (recovered source copy, not an Omega core module); explicit_pair_round_bound only relates in form."},
   {"id": "L57-research-05/termination-permutation-sweep", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "Checks a bound Omega does not prove on a derived cap (see endogenous-termination-bound); bounded N<=6 sweep, cite only."},
-  {"id": "L57-research-05/dual-potential-path-bound", "field": "omega_counterpart", "old": "lean_decl lean4/WitnessedDifference/ComponentRepair.lean", "new": "lean_decl lean4/WitnessedDifference/CertifiedProgress.lean:optimal_lower_budget",
+  {"id": "L57-research-05/dual-potential-path-bound", "field": "omega_counterpart", "old": "lean_decl fm/lean/Math/WitnessedDifference/ComponentRepair.lean", "new": "lean_decl fm/lean/Math/WitnessedDifference/CertifiedProgress.lean:optimal_lower_budget",
    "evidence": "optimal_lower_budget: value x <= budget for any BudgetReach, from a value certificate with lower condition value x <= cost + value y. Game analogue, needs full OptimalCertificate; keep INTEGRATE_LEAN."}
  ],
  "slice_notes": [
@@ -34,7 +34,7 @@
    "note": "Update the duplicate list: DER-08, DER-18, DER-67, DER-70 are not true duplicates (see corrections); only TFQ-0551 telescoping holds. Record DER-70 prose overclaim."}
  ],
  "new_errors_or_overclaims": [
-  "Omega DER-70 statement claims 'budget conservation initial_budget = remaining_budget + spent_admissions' but lean4/WitnessedDifference/AdmissionCount.lean contains no budget field or such theorem.",
+  "Omega DER-70 statement claims 'budget conservation initial_budget = remaining_budget + spent_admissions' but fm/lean/WitnessedDifference/AdmissionCount.lean contains no budget field or such theorem.",
   "hierarchical_refusal_soundness is dual_refusal_soundness applied to y_coarse o pi under an assumed lifted admissibility; the 'hierarchical' content is entirely in the premise.",
   "Mapper's ledger slice lists DER-08/DER-18/DER-67/DER-70 as duplicates; each Omega counterpart is weaker or on a different carrier, so the ledger would misrecord them.",
   "raw-coarse-potential-inadmissible: the unit test uses coarse scale 2 and fine scale 4, not only scales {4,6,8}; cite the exact test and benchmark scales separately."

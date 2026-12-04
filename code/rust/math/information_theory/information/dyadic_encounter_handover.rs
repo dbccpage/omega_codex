@@ -1,5 +1,5 @@
 //! Exact integer and rational oracle for Path 4 (`DER-16577`),
-//! mirroring `lean4/WitnessedDifference/DyadicEncounterHandover.lean`.
+//! mirroring `fm/lean/WitnessedDifference/DyadicEncounterHandover.lean`.
 //!
 //! Models a 16-trial dyadic encounter handover between two booths (`A`, `B`)
 //! under shared `HandoverSheet` terms and `NoSignalling` 2x2x2x2 checks:

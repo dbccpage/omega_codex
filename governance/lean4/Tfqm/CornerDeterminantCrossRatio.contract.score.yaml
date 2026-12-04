@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CornerDeterminantCrossRatio.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CornerDeterminantCrossRatio.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean",
       "sha256": "a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9",
       "language": "Lean 4"
     },
@@ -55,7 +55,7 @@
       "col_orthogonality_iff_cross_ratio_neg_one"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CornerDeterminantCrossRatio.lean at sha256 a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean at sha256 a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -64,7 +64,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CornerDeterminantCrossRatio.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean",
         "sha256": "a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9"
       }
     ]
@@ -301,10 +301,85 @@
       "original_paths": [
         "lean4/Tfqm/CornerDeterminantCrossRatio.lean"
       ]
+    },
+    {
+      "bytes": 2266,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean\",\n    \"sha256\": \"a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CornerDeterminantCrossRatio\",\n  \"symbols\": [\n    \"Matrix2\",\n    \"idx0_2\",\n    \"idx1_2\",\n    \"det3\",\n    \"dephasedCorner3\",\n    \"cornerDeterminantPoly\",\n    \"dephasedCorner3_entry_00\",\n    \"dephasedCorner3_entry_01\",\n    \"dephasedCorner3_entry_02\",\n    \"dephasedCorner3_entry_10\",\n    \"dephasedCorner3_entry_11\",\n    \"dephasedCorner3_entry_12\",\n    \"dephasedCorner3_entry_20\",\n    \"dephasedCorner3_entry_21\",\n    \"dephasedCorner3_entry_22\",\n    \"det3_dephased_corner\",\n    \"corner3x3\",\n    \"det_leading_corner_dephased\",\n    \"crossRatio\",\n    \"crossRatio2\",\n    \"mul_swap_middle\",\n    \"mul_unit_cross\",\n    \"cross_ratio_col_phase_invariance\",\n    \"cross_ratio_row_phase_invariance\",\n    \"cross_ratio_gauge_invariance\",\n    \"phaseMatrix6\",\n    \"submatrix2\",\n    \"submatrix2_entry_00\",\n    \"submatrix2_entry_01\",\n    \"submatrix2_entry_10\",\n    \"submatrix2_entry_11\",\n    \"submatrix2_gauge_invariance\",\n    \"cross_ratio_eq_row_factors\",\n    \"cross_ratio_eq_col_factors\",\n    \"add_eq_zero_of_eq_neg\",\n    \"eq_neg_of_add_eq_zero\",\n    \"unit_cross_product_one\",\n    \"RowOrthogonal\",\n    \"ColOrthogonal\",\n    \"row_orthogonality_iff_cross_ratio_neg_one\",\n    \"col_orthogonality_iff_cross_ratio_neg_one\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean at sha256 a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean\",\n      \"sha256\": \"a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean",
+          "sha256": "a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CornerDeterminantCrossRatio",
+        "symbols": [
+          "Matrix2",
+          "idx0_2",
+          "idx1_2",
+          "det3",
+          "dephasedCorner3",
+          "cornerDeterminantPoly",
+          "dephasedCorner3_entry_00",
+          "dephasedCorner3_entry_01",
+          "dephasedCorner3_entry_02",
+          "dephasedCorner3_entry_10",
+          "dephasedCorner3_entry_11",
+          "dephasedCorner3_entry_12",
+          "dephasedCorner3_entry_20",
+          "dephasedCorner3_entry_21",
+          "dephasedCorner3_entry_22",
+          "det3_dephased_corner",
+          "corner3x3",
+          "det_leading_corner_dephased",
+          "crossRatio",
+          "crossRatio2",
+          "mul_swap_middle",
+          "mul_unit_cross",
+          "cross_ratio_col_phase_invariance",
+          "cross_ratio_row_phase_invariance",
+          "cross_ratio_gauge_invariance",
+          "phaseMatrix6",
+          "submatrix2",
+          "submatrix2_entry_00",
+          "submatrix2_entry_01",
+          "submatrix2_entry_10",
+          "submatrix2_entry_11",
+          "submatrix2_gauge_invariance",
+          "cross_ratio_eq_row_factors",
+          "cross_ratio_eq_col_factors",
+          "add_eq_zero_of_eq_neg",
+          "eq_neg_of_add_eq_zero",
+          "unit_cross_product_one",
+          "RowOrthogonal",
+          "ColOrthogonal",
+          "row_orthogonality_iff_cross_ratio_neg_one",
+          "col_orthogonality_iff_cross_ratio_neg_one"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean at sha256 a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean",
+            "sha256": "a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9"
+          }
+        ]
+      },
+      "sha256": "a64fca8664772391c4d828c740db8217bf5bf3d7bc14d0b18e78214be986792a"
     }
   ],
-  "current_contract": "346ab5b9fc7fa18a5ff55dea18754ee2a708f782008a9c1b5eeab9b37c5fbfdd",
-  "current_scoring": "579b6051b371cf2a8cc5fd26dc32c89e33ef1280452665277ce90844dbbf6d3a",
+  "current_contract": "a64fca8664772391c4d828c740db8217bf5bf3d7bc14d0b18e78214be986792a",
+  "current_scoring": "ca1daff2d2f3ef3d1da90b164856bbf28cbbfca77fba379413798c59ca7c3e7c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -520,6 +595,57 @@
       "original_paths": [
         "lean4/Tfqm/CornerDeterminantCrossRatio.lean"
       ]
+    },
+    {
+      "bytes": 1193,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean\",\n    \"sha256\": \"a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 403,\n    \"size_bytes\": 18153,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 41\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean\",\n      \"sha256\": \"a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean",
+          "sha256": "a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 403,
+          "size_bytes": 18153,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 41
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/CornerDeterminantCrossRatio.lean",
+            "sha256": "a23122853f349b809801bdcb5ff9bdb98e24f8a09bc86a09d90cddf6aeb4a9c9"
+          }
+        ]
+      },
+      "sha256": "ca1daff2d2f3ef3d1da90b164856bbf28cbbfca77fba379413798c59ca7c3e7c"
     }
   ]
 }

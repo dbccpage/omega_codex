@@ -90,7 +90,7 @@
     "DER-16103": {
       "title": "Clique lower bound and a strict five-cycle fixture",
       "statement": "On the carrying-map state every list of distinct mutually joined terms needs at least its length in colours. Thus the bound holds for every least split. The pentagon has maximum clique size two and least split three.",
-      "lean_file": "lean4/WitnessedDifference/CliqueSplit.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/CliqueSplit.lean",
       "lean_declarations": [
         "clique_bound",
         "least_split_clique_bound",
@@ -104,7 +104,7 @@
     "DER-16107": {
       "title": "Optimal retention against every admissible later report",
       "statement": "Across all jointly determining later reports a summary is adequate exactly when merging distinct records forces equality for every cross-fibre pair of queries. The optimal count is one per mixed fibre plus one per distinct pure query value. For a fixed report the minimum feasible palette is exactly its conflict-graph chromatic number. The Rust oracle enumerates all equality partitions on up to four states.",
-      "lean_file": "lean4/WitnessedDifference/UniversalRetention.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
       "lean_declarations": [
         "pair_report_admissible",
         "all_reports_iff",
@@ -116,7 +116,7 @@
     "DER-16111": {
       "title": "Uniquely decodable block counts and real source and channel coding",
       "statement": "Core Lean bounds the Kraft mass of every uniquely decodable n-symbol block code by nL+1 in unscaled units. On a declared real-analysis host the accompanying proof gives McMillan's inequality, entropy rates for finite memoryless real sources and the coding theorem with weak converse for finite discrete memoryless channels.",
-      "lean_file": "lean4/WitnessedDifference/McMillanBound.lean",
+      "lean_file": "fm/lean/McMillanBound.lean",
       "lean_declarations": [
         "layer_bound",
         "cut_zero",
@@ -136,7 +136,7 @@
     "DER-16117": {
       "title": "Two binary fields are the exact price of three readings",
       "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes.",
-      "lean_file": "lean4/WitnessedDifference/BinaryWindowCost.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/BinaryWindowCost.lean",
       "lean_declarations": [
         "minimum_two_fields",
         "invariant_alternating_face_zero"
@@ -147,7 +147,7 @@
     "DER-16119": {
       "title": "A symmetric repair preserves site collisions and full history needs exactly two to the k states",
       "statement": "Every deterministic equivariant repair of a symmetric initial state preserves its site-report collisions, including on a rotated triangle. Every bounded encoder of full k-bit histories has a colliding pair below 2^k states. Binary evaluation attains that bound.",
-      "lean_file": "lean4/WitnessedDifference/SymmetricRepairMemory.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean",
       "lean_declarations": [
         "history_collision",
         "faithful_memory_iff",

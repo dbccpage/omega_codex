@@ -42,19 +42,19 @@ These modules were opened. Each statement in `dag/derivation_dag.json` names the
 
 | Node | Live module | Legacy paths named in the module header |
 |---|---|---|
-| DER-87 | `lean4/WitnessedDifference/IdentificationObstruction.lean` | `lean4/H3V7N5QF/Basic.lean` |
-| DER-88 | `lean4/WitnessedDifference/PairExcessCost.lean` | `lean4_core/Twentysecond/` (`State`, `Plain`, `Same`, `Cost`, `Reach`) |
-| DER-95 | `lean4/WitnessedDifference/ObstructionReadings.lean` | `lean4/Seventeenth/`, `lean4/Twentieth/Order.lean`, and the base `Finite`, `Cost`, `Paths`, `Answers` used there |
-| DER-96 | `lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean` | `meta/next_ten/05-refusal-memory` and `02-relation-cross-guard` `Derivation.lean` |
-| DER-97 | `lean4/WitnessedDifference/GaugeCostDistance.lean` | `lean4_core/Twentythird/` and seed-22 exchange and rewriting |
-| DER-98 | `lean4/WitnessedDifference/TriangleBlindness.lean` | `lean4_core/Twentyfifth/Blind.lean`, `Balance.lean` |
-| DER-99 | `lean4/WitnessedDifference/TwoRelationChangeCost.lean` | `lean4/Ninth/`, with the additivity shape of `lean4/Eighth/` |
-| DER-144 | `lean4/WitnessedDifference/FeedbackRecordCost.lean` | `lean4/Sixteenth/` |
-| DER-145 | `lean4/WitnessedDifference/FeedbackRecordReach.lean` | `lean4/Sixteenth/Reach.lean`, `State.lean` |
-| DER-146 | `lean4/WitnessedDifference/IdentificationUndo.lean` | `lean4/Tenth/`, `paper/tenth` D8, `lean4/Twelfth/Step.lean` |
-| DER-147 | `lean4/WitnessedDifference/CarryingMapObstruction.lean` | `lean4/Second/Carry.lean`, `Step.lean`, `Answers.lean` |
-| DER-148 | `lean4/WitnessedDifference/FilledMarkCost.lean` | `lean4_core/Twentyfourth/`, `lean4_core/Twentyfifth/Fill.lean`, `Cost.lean`, `Reach.lean` |
-| DER-149 | `lean4/WitnessedDifference/AdditiveReachContainment.lean` | `lean4/Third/`, `lean4/Fourth/` |
+| DER-87 | `fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean` | `lean4/H3V7N5QF/Basic.lean` |
+| DER-88 | `fm/lean/WitnessedDifference/PairExcessCost.lean` | `lean4_core/Twentysecond/` (`State`, `Plain`, `Same`, `Cost`, `Reach`) |
+| DER-95 | `fm/lean/WitnessedDifference/ObstructionReadings.lean` | `lean4/Seventeenth/`, `lean4/Twentieth/Order.lean`, and the base `Finite`, `Cost`, `Paths`, `Answers` used there |
+| DER-96 | `fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean` | `meta/next_ten/05-refusal-memory` and `02-relation-cross-guard` `Derivation.lean` |
+| DER-97 | `fm/lean/WitnessedDifference/GaugeCostDistance.lean` | `lean4_core/Twentythird/` and seed-22 exchange and rewriting |
+| DER-98 | `fm/lean/Math/WitnessedDifference/TriangleBlindness.lean` | `lean4_core/Twentyfifth/Blind.lean`, `Balance.lean` |
+| DER-99 | `fm/lean/WitnessedDifference/TwoRelationChangeCost.lean` | `lean4/Ninth/`, with the additivity shape of `lean4/Eighth/` |
+| DER-144 | `fm/lean/WitnessedDifference/FeedbackRecordCost.lean` | `lean4/Sixteenth/` |
+| DER-145 | `fm/lean/WitnessedDifference/FeedbackRecordReach.lean` | `lean4/Sixteenth/Reach.lean`, `State.lean` |
+| DER-146 | `fm/lean/WitnessedDifference/IdentificationUndo.lean` | `lean4/Tenth/`, `paper/tenth` D8, `lean4/Twelfth/Step.lean` |
+| DER-147 | `fm/lean/WitnessedDifference/CarryingMapObstruction.lean` | `lean4/Second/Carry.lean`, `Step.lean`, `Answers.lean` |
+| DER-148 | `fm/lean/WitnessedDifference/FilledMarkCost.lean` | `lean4_core/Twentyfourth/`, `lean4_core/Twentyfifth/Fill.lean`, `Cost.lean`, `Reach.lean` |
+| DER-149 | `fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean` | `lean4/Third/`, `lean4/Fourth/` |
 
 Finite censuses already on the DAG: DER-165 (obstruction-readings census) and DER-172 (identification-undo census).
 

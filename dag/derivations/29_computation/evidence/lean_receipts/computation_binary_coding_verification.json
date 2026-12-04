@@ -3,14 +3,14 @@
   "source": "lean4/Computation/BinaryCoding.lean",
   "source_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
   "direct_imports": {
-    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
+    "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
   },
   "import_closure": {
-    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
-    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+    "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

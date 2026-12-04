@@ -52,9 +52,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build   # the library that contains dag/derivations/evidence/results/PG-GEN-SUPPLY-ERASURE/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_education/documentation/001_oegen/primitives/lean4/SupplyErasure.lean`
 - counts toward the grade: yes
 
-### Lean: `lean4/GenesisComputation.lean`
+### Lean: `fm/lean/Studies/GenesisComputation.lean`
 
-- file: [lean4/GenesisComputation.lean](../../../../../../lean4/GenesisComputation.lean)
+- file: [fm/lean/Studies/GenesisComputation.lean](../../../../../../lean4/GenesisComputation.lean)
 - sha256 (`bytes`): `f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994`
 - cited in: node.lean, record TFQ-1283
 - replay: `verified`

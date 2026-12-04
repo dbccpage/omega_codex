@@ -278,7 +278,7 @@ Executable modules are under `code/witnessed_difference/`; tests are under
 | `WDP-CH16-N02` | Nonclaim | P; C | none | `truncation.py` (`promote_truncation_zero`) | none |
 
 **What the Lean bindings are.** The two exact bindings are in
-`lean4/WitnessedDifference/Descent.lean`. `axiom_report.txt` records
+`fm/lean/Math/WitnessedDifference/Descent.lean`. `axiom_report.txt` records
 `function_descends_iff_fiber_constant` as depending on `Classical.choice` only
 (it picks a preimage for each presentation) and
 `presentation_descent_signature` as depending on `propext`, `Classical.choice`,

@@ -359,7 +359,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 478,
       "last_line": 484,
       "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
@@ -374,7 +374,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 485,
       "last_line": 491,
       "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
@@ -406,7 +406,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 507,
       "last_line": 515,
       "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
@@ -421,7 +421,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 527,
       "last_line": 538,
       "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
@@ -436,7 +436,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.key4_exact",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 547,
       "last_line": 552,
       "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
@@ -468,7 +468,7 @@
     },
     {
       "name": "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp",
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "line": 202,
       "last_line": 206,
       "source_sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
@@ -485,7 +485,7 @@
     },
     {
       "name": "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision",
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "line": 215,
       "last_line": 221,
       "source_sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
@@ -553,7 +553,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 622,
       "last_line": 630,
       "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
@@ -568,7 +568,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 641,
       "last_line": 658,
       "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
@@ -1150,7 +1150,7 @@
     },
     {
       "name": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin",
-      "path": "lean4/RetentionAndRefusal.lean",
+      "path": "fm/lean/RetentionAndRefusal.lean",
       "line": 263,
       "last_line": 270,
       "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
@@ -1168,7 +1168,7 @@
     },
     {
       "name": "OmegaCodex.PrimitiveDifference.irrefl_witness_ne",
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "line": 19,
       "last_line": 22,
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
@@ -1183,7 +1183,7 @@
     },
     {
       "name": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "line": 24,
       "last_line": 31,
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
@@ -1198,7 +1198,7 @@
     },
     {
       "name": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl",
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "line": 45,
       "last_line": 52,
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
@@ -1213,7 +1213,7 @@
     },
     {
       "name": "OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant",
-      "path": "lean4/Reasoning/ReportDescent.lean",
+      "path": "fm/lean/ReportDescent.lean",
       "line": 129,
       "last_line": 135,
       "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
@@ -1228,7 +1228,7 @@
     },
     {
       "name": "OmegaCodex.Reasoning.ReportDescent.two_records_one_report",
-      "path": "lean4/Reasoning/ReportDescent.lean",
+      "path": "fm/lean/ReportDescent.lean",
       "line": 137,
       "last_line": 141,
       "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
@@ -1243,7 +1243,7 @@
     },
     {
       "name": "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent",
-      "path": "lean4/Reasoning/ReportDescent.lean",
+      "path": "fm/lean/ReportDescent.lean",
       "line": 160,
       "last_line": 172,
       "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
@@ -1258,7 +1258,7 @@
     },
     {
       "name": "OmegaCodex.Reasoning.ReportDescent.memory_separates",
-      "path": "lean4/Reasoning/ReportDescent.lean",
+      "path": "fm/lean/ReportDescent.lean",
       "line": 174,
       "last_line": 179,
       "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
@@ -1273,7 +1273,7 @@
     },
     {
       "name": "OmegaCodex.Reasoning.ReportDescent.fibre_memory_bound",
-      "path": "lean4/Reasoning/ReportDescent.lean",
+      "path": "fm/lean/ReportDescent.lean",
       "line": 182,
       "last_line": 192,
       "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
@@ -1288,7 +1288,7 @@
     },
     {
       "name": "SideRecordMinimum.side_record_iff",
-      "path": "lean4/SideRecordMinimum.lean",
+      "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
       "line": 330,
       "last_line": 337,
       "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
@@ -1307,7 +1307,7 @@
     },
     {
       "name": "SideRecordMinimum.side_bits_iff",
-      "path": "lean4/SideRecordMinimum.lean",
+      "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
       "line": 344,
       "last_line": 364,
       "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
@@ -1326,7 +1326,7 @@
     },
     {
       "name": "SideRecordMinimum.side_record_min",
-      "path": "lean4/SideRecordMinimum.lean",
+      "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
       "line": 418,
       "last_line": 421,
       "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
@@ -1345,7 +1345,7 @@
     },
     {
       "name": "SideRecordMinimum.code_count_le_of_decoder",
-      "path": "lean4/SideRecordMinimum.lean",
+      "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
       "line": 446,
       "last_line": 456,
       "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
@@ -1364,7 +1364,7 @@
     },
     {
       "name": "SideRecordMinimum.code_count_minimum",
-      "path": "lean4/SideRecordMinimum.lean",
+      "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
       "line": 470,
       "last_line": 476,
       "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
@@ -1383,7 +1383,7 @@
     },
     {
       "name": "InstitutionalReasoning.recoverable_iff_fiber_constant",
-      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean",
       "line": 34,
       "last_line": 42,
       "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
@@ -1398,7 +1398,7 @@
     },
     {
       "name": "InstitutionalReasoning.profile_fiber_constant_iff",
-      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean",
       "line": 43,
       "last_line": 52,
       "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "InstitutionalReasoning.profile_recoverable_iff",
-      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean",
       "line": 53,
       "last_line": 57,
       "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
@@ -1428,7 +1428,7 @@
     },
     {
       "name": "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved",
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "line": 86,
       "last_line": 118,
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
@@ -1445,7 +1445,7 @@
     },
     {
       "name": "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned",
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "line": 156,
       "last_line": 174,
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
@@ -1462,7 +1462,7 @@
     },
     {
       "name": "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable",
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "line": 178,
       "last_line": 186,
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
@@ -1479,7 +1479,7 @@
     },
     {
       "name": "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel",
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "line": 191,
       "last_line": 197,
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
@@ -1496,7 +1496,7 @@
     },
     {
       "name": "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "line": 214,
       "last_line": 219,
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
@@ -1513,7 +1513,7 @@
     },
     {
       "name": "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "line": 220,
       "last_line": 233,
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
@@ -1530,7 +1530,7 @@
     },
     {
       "name": "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing",
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "line": 298,
       "last_line": 340,
       "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
@@ -1547,7 +1547,7 @@
     },
     {
       "name": "CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff",
-      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean",
       "line": 28,
       "last_line": 80,
       "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
@@ -1562,7 +1562,7 @@
     },
     {
       "name": "CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy",
-      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean",
       "line": 90,
       "last_line": 104,
       "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
@@ -1577,7 +1577,7 @@
     },
     {
       "name": "CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy",
-      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean",
       "line": 105,
       "last_line": 120,
       "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
@@ -1592,7 +1592,7 @@
     },
     {
       "name": "MinimumRSI.program_result_and_cost",
-      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean",
       "line": 26,
       "last_line": 34,
       "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
@@ -1607,7 +1607,7 @@
     },
     {
       "name": "MinimumRSI.all_programs_same_output",
-      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean",
       "line": 35,
       "last_line": 38,
       "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
@@ -1622,7 +1622,7 @@
     },
     {
       "name": "MinimumRSI.successor_removes_one_tap",
-      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean",
       "line": 39,
       "last_line": 42,
       "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
@@ -1637,7 +1637,7 @@
     },
     {
       "name": "MinimumRSI.strict_step_cost",
-      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean",
       "line": 43,
       "last_line": 47,
       "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
@@ -1652,7 +1652,7 @@
     },
     {
       "name": "MinimumRSI.delete_card_fixed",
-      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean",
       "line": 48,
       "last_line": 49,
       "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
@@ -1667,7 +1667,7 @@
     },
     {
       "name": "PairwiseGlobalObstruction.pairs_satisfiable",
-      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
       "line": 12,
       "last_line": 17,
       "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
@@ -1682,7 +1682,7 @@
     },
     {
       "name": "PairwiseGlobalObstruction.singleton_projections_full",
-      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
       "line": 18,
       "last_line": 27,
       "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
@@ -1697,7 +1697,7 @@
     },
     {
       "name": "PairwiseGlobalObstruction.no_global_assignment",
-      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
       "line": 28,
       "last_line": 31,
       "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
@@ -1712,7 +1712,7 @@
     },
     {
       "name": "Paper003Bell.quad_xor_clears",
-      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean",
       "line": 27,
       "last_line": 30,
       "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
@@ -1727,7 +1727,7 @@
     },
     {
       "name": "Paper003Bell.ghz_pattern_refused",
-      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean",
       "line": 31,
       "last_line": 41,
       "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
@@ -1742,7 +1742,7 @@
     },
     {
       "name": "Paper003Bell.ghz_hits_le_three",
-      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean",
       "line": 51,
       "last_line": 54,
       "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
@@ -1757,7 +1757,7 @@
     },
     {
       "name": "Paper003Bell.all_plus_hits_three",
-      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean",
       "line": 55,
       "last_line": 58,
       "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
@@ -1772,7 +1772,7 @@
     },
     {
       "name": "OmegaCodex.Reasoning.ReportClosure.closure_iff",
-      "path": "lean4/Reasoning/ReportClosure.lean",
+      "path": "fm/lean/Math/Reasoning/ReportClosure.lean",
       "line": 91,
       "last_line": 100,
       "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
@@ -1789,7 +1789,7 @@
     },
     {
       "name": "OmegaCodex.Reasoning.ReportClosure.combined_reports",
-      "path": "lean4/Reasoning/ReportClosure.lean",
+      "path": "fm/lean/Math/Reasoning/ReportClosure.lean",
       "line": 148,
       "last_line": 152,
       "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
@@ -1915,7 +1915,7 @@
     },
     {
       "name": "AdaptiveQueries.permitted_plan_equal_on_indistinguishable",
-      "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean",
       "line": 268,
       "last_line": 281,
       "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
@@ -1976,7 +1976,7 @@
     },
     {
       "name": "WitnessedDifference.SequentialRetention.adequate_iff_proper",
-      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
       "line": 99,
       "last_line": 123,
       "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
@@ -1991,7 +1991,7 @@
     },
     {
       "name": "WitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop",
-      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
       "line": 125,
       "last_line": 140,
       "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
@@ -2006,7 +2006,7 @@
     },
     {
       "name": "WitnessedDifference.SequentialRetention.lookup_decodes",
-      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
       "line": 171,
       "last_line": 187,
       "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
@@ -2021,7 +2021,7 @@
     },
     {
       "name": "WitnessedDifference.SequentialRetention.adequate_iff_decoder",
-      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
       "line": 200,
       "last_line": 206,
       "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
@@ -2051,7 +2051,7 @@
     },
     {
       "name": "Papers004to008.rule30_futures",
-      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
       "line": 55,
       "last_line": 59,
       "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
@@ -2111,7 +2111,7 @@
     },
     {
       "name": "Papers004to008.no_shared_reading",
-      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
       "line": 216,
       "last_line": 224,
       "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
@@ -2126,7 +2126,7 @@
     },
     {
       "name": "Papers009to014.postprocess_cannot_create_decoder",
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "line": 42,
       "last_line": 48,
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
@@ -2156,7 +2156,7 @@
     },
     {
       "name": "Papers009to014.rehearsal_misses_transfer",
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "line": 389,
       "last_line": 393,
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
@@ -2171,7 +2171,7 @@
     },
     {
       "name": "Papers009to014.three_copies_agree_and_miss",
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "line": 442,
       "last_line": 445,
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
@@ -2186,7 +2186,7 @@
     },
     {
       "name": "Papers009to014.shared_ancestry_same_kernel",
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "line": 415,
       "last_line": 428,
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
@@ -2201,7 +2201,7 @@
     },
     {
       "name": "Papers009to014.masks_differ_only_at_world_one",
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "line": 569,
       "last_line": 575,
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
@@ -2216,7 +2216,7 @@
     },
     {
       "name": "Papers009to014.reported_does_not_entail_finding",
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "line": 654,
       "last_line": 657,
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
@@ -2231,7 +2231,7 @@
     },
     {
       "name": "Papers009to014.finding_does_not_entail_authorization",
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "line": 658,
       "last_line": 661,
       "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
@@ -2777,87 +2777,87 @@
       "bytes": 25
     },
     {
-      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean",
       "sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
       "bytes": 5456
     },
     {
-      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
       "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
       "bytes": 15258
     },
     {
-      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean",
       "sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
       "bytes": 5109
     },
     {
-      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
       "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
       "bytes": 11204
     },
     {
-      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
       "bytes": 23329
     },
     {
-      "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean",
       "sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
       "bytes": 16220
     },
     {
-      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean",
       "sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
       "bytes": 3863
     },
     {
-      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean",
       "sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
       "bytes": 1817
     },
     {
-      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
       "sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
       "bytes": 1232
     },
     {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "bytes": 6978
     },
     {
-      "path": "lean4/Reasoning/ReportClosure.lean",
+      "path": "fm/lean/Math/Reasoning/ReportClosure.lean",
       "sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
       "bytes": 10463
     },
     {
-      "path": "lean4/Reasoning/ReportDescent.lean",
+      "path": "fm/lean/ReportDescent.lean",
       "sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
       "bytes": 9628
     },
     {
-      "path": "lean4/RetentionAndRefusal.lean",
+      "path": "fm/lean/RetentionAndRefusal.lean",
       "sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
       "bytes": 23548
     },
     {
-      "path": "lean4/SideRecordMinimum.lean",
+      "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
       "sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
       "bytes": 27313
     },
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
       "bytes": 32032
     },
     {
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
       "bytes": 29342
     },
     {
-      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean",
       "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
       "bytes": 15032
     }

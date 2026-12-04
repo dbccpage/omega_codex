@@ -1,6 +1,6 @@
 # WdpBatch2: correction of the RP^2 right-inverse docstring (LGGR / PFP / CW integration, wave B, slice B12)
 
-Date: 2026-11-10. Scope: one docstring and one new theorem in `lean4/WitnessedDifference/WdpBatch2.lean`, the regenerated receipt `docs/wdp_batch2_verification.json`, and the `statement` and theorem lists of node TFQ-0549 in `dag/derivation_dag.json`. No earlier theorem statement, status, bucket or edge was changed.
+Date: 2026-11-10. Scope: one docstring and one new theorem in `fm/lean/Math/WitnessedDifference/WdpBatch2.lean`, the regenerated receipt `docs/wdp_batch2_verification.json`, and the `statement` and theorem lists of node TFQ-0549 in `dag/derivation_dag.json`. No earlier theorem statement, status, bucket or edge was changed.
 
 Source of the finding: the wave A text review (`research/reviews/2026-11-10-legacy-lggr-pfp-cw-text-corrections.md`, section TFQ-0549), which recorded the false reading in the node text and deferred the Lean edit because it changes the receipt hash.
 

@@ -3,7 +3,7 @@
     {
       "content_sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/Proposal.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24665. Recovered claim (low value): A global step is not a descent step (fixture) Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean (sha256 cc3cef35e113), global_step_not_descent. A check exists (papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:global_step_not_descent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "54644861cf49c969d1c50acfe74ada1ed3041b7d0825c1572feab8bc55b7138c",
+  "statement": "Discharged by DER-24665. Recovered claim (low value): A global step is not a descent step (fixture) Read in fm/lean/Math/AlgebraicTopology/Proposal.lean (sha256 cc3cef35e113), global_step_not_descent. A check exists (papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:global_step_not_descent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1e02640d602eb1b7e16fe9727c4df8005d9e98a5002fce05dffdcba57fc45bc9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

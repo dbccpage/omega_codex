@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/InertDiamond.lean",
+  "artifact": "fm/lean/Tfqm/InertDiamond.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/InertDiamond.lean",
+      "path": "fm/lean/Tfqm/InertDiamond.lean",
       "sha256": "3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7",
       "language": "Lean 4"
     },
@@ -46,7 +46,7 @@
       "rival_supply_not_inert"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/InertDiamond.lean at sha256 3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/InertDiamond.lean at sha256 3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -55,13 +55,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/InertDiamond.lean",
+        "path": "fm/lean/Tfqm/InertDiamond.lean",
         "sha256": "3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7"
       }
     ]
   },
-  "current_contract": "28ba25697e0a289b615805c91396079f61497cfdaf43f60a562fbe3c957ff78f",
-  "current_scoring": "9f2bb9ea9d7a2bcec12eb467b9ff76cfaee4cf336ee19a5337beb6429d7ed9c8",
+  "current_contract": "f538baa7637ea38f9c1c89b3c770d16ab45034c6f407fb3a8bbeff3d7cdfa600",
+  "current_scoring": "90661010829cd8b969800b15f1aaff98caa42b80c6197393abb494a7b1e3cc47",
   "contract_history": [
     {
       "sha256": "bbf9eed23059ada7163b73e3cb49f538180051fe43087da2fd1f6bcee8860858",
@@ -245,6 +245,72 @@
       "original_paths": [
         "lean4/Tfqm/InertDiamond.lean"
       ]
+    },
+    {
+      "bytes": 1868,
+      "original_paths": [
+        "fm/lean/Tfqm/InertDiamond.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/InertDiamond.lean\",\n    \"sha256\": \"3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:InertDiamond\",\n  \"symbols\": [\n    \"Ev\",\n    \"St\",\n    \"init\",\n    \"step\",\n    \"replay\",\n    \"isAdmission\",\n    \"step_supply\",\n    \"replay_supply_cons\",\n    \"replay_filter_supply\",\n    \"replay_eq_of_same_admissions\",\n    \"mention_count_irrelevant\",\n    \"replay_all_supplies\",\n    \"step_changes_only_by_admission\",\n    \"admit_changes_state\",\n    \"supply_then_admit_root\",\n    \"replayRooted\",\n    \"rooted_refuses_without_root\",\n    \"rooted_root_supply_is_precondition\",\n    \"rooted_later_supply_inert\",\n    \"rooted_inscription_alone\",\n    \"Chan\",\n    \"HasCoproduct\",\n    \"no_coproduct_init\",\n    \"no_coproduct_of_single_token\",\n    \"root_only_no_coproduct\",\n    \"cls3\",\n    \"rooted_with_coproduct\",\n    \"coproduct_without_inscription\",\n    \"inscription_without_coproduct\",\n    \"inscription_does_not_determine_coproduct\",\n    \"stepAdmitting\",\n    \"rival_supply_not_inert\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/InertDiamond.lean at sha256 3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/InertDiamond.lean\",\n      \"sha256\": \"3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/InertDiamond.lean",
+          "sha256": "3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:InertDiamond",
+        "symbols": [
+          "Ev",
+          "St",
+          "init",
+          "step",
+          "replay",
+          "isAdmission",
+          "step_supply",
+          "replay_supply_cons",
+          "replay_filter_supply",
+          "replay_eq_of_same_admissions",
+          "mention_count_irrelevant",
+          "replay_all_supplies",
+          "step_changes_only_by_admission",
+          "admit_changes_state",
+          "supply_then_admit_root",
+          "replayRooted",
+          "rooted_refuses_without_root",
+          "rooted_root_supply_is_precondition",
+          "rooted_later_supply_inert",
+          "rooted_inscription_alone",
+          "Chan",
+          "HasCoproduct",
+          "no_coproduct_init",
+          "no_coproduct_of_single_token",
+          "root_only_no_coproduct",
+          "cls3",
+          "rooted_with_coproduct",
+          "coproduct_without_inscription",
+          "inscription_without_coproduct",
+          "inscription_does_not_determine_coproduct",
+          "stepAdmitting",
+          "rival_supply_not_inert"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/InertDiamond.lean at sha256 3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/InertDiamond.lean",
+            "sha256": "3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7"
+          }
+        ]
+      },
+      "sha256": "f538baa7637ea38f9c1c89b3c770d16ab45034c6f407fb3a8bbeff3d7cdfa600"
     }
   ],
   "scoring_history": [
@@ -396,6 +462,57 @@
       "original_paths": [
         "lean4/Tfqm/InertDiamond.lean"
       ]
+    },
+    {
+      "bytes": 1145,
+      "original_paths": [
+        "fm/lean/Tfqm/InertDiamond.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/InertDiamond.lean\",\n    \"sha256\": \"3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 343,\n    \"size_bytes\": 15926,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 32\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/InertDiamond.lean\",\n      \"sha256\": \"3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/InertDiamond.lean",
+          "sha256": "3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 343,
+          "size_bytes": 15926,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 32
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/InertDiamond.lean",
+            "sha256": "3981d4df4b464251865c5b3553c96467f64024927f11710f0769f1bef4880dd7"
+          }
+        ]
+      },
+      "sha256": "90661010829cd8b969800b15f1aaff98caa42b80c6197393abb494a7b1e3cc47"
     }
   ],
   "legacy_paths": {

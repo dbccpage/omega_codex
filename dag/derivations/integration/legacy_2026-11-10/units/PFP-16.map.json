@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
    },
    "verdict": "REFERENCE",
    "reason": "Refusal-is-noop already proved abstractly in Omega; the checker is a schema-specific teaching tool."
@@ -49,7 +49,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean:budget_mono"
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean:budget_mono"
    },
    "verdict": "REFERENCE",
    "reason": "Budget and relabelling facts are covered by Omega budget/transport lemmas; teaching-only."
@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "isPhi_zero_iff proves exactness for definite J; zero-weight countermodel already mapped as PFP-13/l1-zero-weight-countermodel."
@@ -83,7 +83,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
    },
    "verdict": "DUPLICATE",
    "reason": "isPhi_shift is the same substitution argument; the python test covers only the section-update case."
@@ -100,7 +100,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves both on a list of edges with Int weights (DER-51)."
@@ -118,7 +118,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same as PFP-02/weighted-3cycle-phi1 slice (general n-cycle); fold this paper's uniqueness and simplex-face facts into that slice."
@@ -201,7 +201,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:ite_pair_cancel (analogous single-pair cancel)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean:ite_pair_cancel (analogous single-pair cancel)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Only one orbit; the useful statement is the whole-sum version (see involution-cancellation-certificate). Involutive and fpf fields unused."
@@ -218,7 +218,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement in Bool form (pairwise unequal on 3 vertices impossible); also LocalGlobalObstruction.lean:triangle_f2_exact_iff."
@@ -234,7 +234,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
    },
    "verdict": "REFERENCE",
    "reason": "Vacuous by type design; ledger PFP001-10 admits it. Omega's authority separation is stronger."
@@ -354,7 +354,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean:budget_mono"
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean:budget_mono"
    },
    "verdict": "REFERENCE",
    "reason": "Protocol engineering; Omega budget/replay lemmas (ProposalAdmissionBridge:replay_append) cover the logic."
@@ -399,7 +399,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:ite_pair_cancel (single pair only)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean:ite_pair_cancel (single pair only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Whole-sum sign-reversing involution lemma plus the +2,-1,-1 countermodel is new to Omega and small in core Lean over List/Fin."
@@ -498,7 +498,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop; lean4/AdmissionReplay.lean:refusal_iff_no_history"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop; fm/lean/Studies/AdmissionReplay.lean:refusal_iff_no_history"
    },
    "verdict": "REFERENCE",
    "reason": "Refusal-as-noop is in Omega; fuel charging on refusal is an operational policy, not a theorem."
@@ -681,7 +681,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/SignedGraphBalance.lean",
+    "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean",
     "docs/wdp_signed_graph_balance_verification.json",
     "dag node addition (DER-next) extending DER-64 / DER-13"
    ],
@@ -725,7 +725,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/InvolutionCancellation.lean",
+    "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean",
     "docs/wdp_involution_cancellation_verification.json"
    ],
    "dag_attach": [

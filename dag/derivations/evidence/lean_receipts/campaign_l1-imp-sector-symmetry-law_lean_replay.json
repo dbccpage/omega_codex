@@ -23,7 +23,7 @@
       {
         "module": "L1SectorSymmetry",
         "dag_node": "L1-IMP-SECTOR-SYMMETRY-LAW",
-        "source": "lean4/L1SectorSymmetry.lean",
+        "source": "fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean",
         "sha256": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
         "sha256_after_build": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
         "source_unchanged_during_build": true,

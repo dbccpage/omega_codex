@@ -19,7 +19,7 @@
       {
         "module": "ConstraintKernelProjector",
         "dag_node": "FSP-DISCRETE-WDW-CONSTRAINT",
-        "source": "lean4/ConstraintKernelProjector.lean",
+        "source": "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean",
         "sha256": "daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f",
         "sha256_after_build": "daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f",
         "source_unchanged_during_build": true,
@@ -135,7 +135,7 @@
       "lakefile": "import Lake\nopen Lake DSL\nrequire mathlib from \"/workspace/review-round2/mathlib-replay/.lake/packages/mathlib\"\npackage CampaignReplay\nlean_lib ConstraintKernelProjector where\n  roots := #[`ConstraintKernelProjector]\n",
       "lean_toolchain": "leanprover/lean4:v4.35.0\n",
       "source_copy": {
-        "from": "lean4/ConstraintKernelProjector.lean",
+        "from": "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean",
         "to": "ConstraintKernelProjector.lean",
         "sha256": "4a01928ee24ba7b0f5432ede8b95a1c974f09ba942a596f849a6df520946b0d6"
       }

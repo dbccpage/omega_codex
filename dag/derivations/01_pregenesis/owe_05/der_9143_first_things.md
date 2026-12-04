@@ -26,7 +26,7 @@ The Rust program enumerates all 289 functions and 66,067 binary relations on ind
 
 ```powershell
 lake build +WitnessedDifference.FirstThings:olean
-lake env lean lean4/WitnessedDifference/FirstThings.lean
+lake env lean fm/lean/WitnessedDifference/FirstThings.lean
 cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_review/Cargo.toml --bin check_floor
 ```
 

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/OldImageInjective.lean",
+  "artifact": "fm/lean/Math/Tfqm/OldImageInjective.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/OldImageInjective.lean",
+      "path": "fm/lean/Math/Tfqm/OldImageInjective.lean",
       "sha256": "4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d",
       "language": "Lean 4"
     },
@@ -28,7 +28,7 @@
       "law_card"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/OldImageInjective.lean at sha256 4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/OldImageInjective.lean at sha256 4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -37,13 +37,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/OldImageInjective.lean",
+        "path": "fm/lean/Math/Tfqm/OldImageInjective.lean",
         "sha256": "4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d"
       }
     ]
   },
-  "current_contract": "b0fae5e844880743bb6187ac52740cfc09cb0f7adba8495177af8066f7ed06da",
-  "current_scoring": "b4099646f1170b5a4fb2c2daed7527033ae936eeb160e6bc7649d3dba1f51908",
+  "current_contract": "6c6f5e73d6d6ee83f84780cca98ca5f6a7a8e71eb9031815e1bc38b44387e0ae",
+  "current_scoring": "0a2efc225e509a200c8ebc54d641362c20a5e45847aa8d09ce016eb96067c7e0",
   "contract_history": [
     {
       "sha256": "6eff5d05a6e8d4b55f44af2f1ff4f483ab23fd860b0da9ac7a5141dba47ca78a",
@@ -176,6 +176,54 @@
       "original_paths": [
         "lean4/Tfqm/OldImageInjective.lean"
       ]
+    },
+    {
+      "bytes": 1487,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/OldImageInjective.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/OldImageInjective.lean\",\n    \"sha256\": \"4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:OldImageInjective\",\n  \"symbols\": [\n    \"OldImageLaw\",\n    \"old_image_injective\",\n    \"law_card_le\",\n    \"law_freedom_off_image\",\n    \"injective_iff_exists_law\",\n    \"off_image_not_implied_general\",\n    \"off_image_not_implied_instance\",\n    \"ObsPreserved\",\n    \"observation_not_implied_general\",\n    \"observation_preserved_possible\",\n    \"observation_not_implied_instance\",\n    \"repair_not_implied_general\",\n    \"repair_not_implied_instance\",\n    \"law_card\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/OldImageInjective.lean at sha256 4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/OldImageInjective.lean\",\n      \"sha256\": \"4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/OldImageInjective.lean",
+          "sha256": "4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:OldImageInjective",
+        "symbols": [
+          "OldImageLaw",
+          "old_image_injective",
+          "law_card_le",
+          "law_freedom_off_image",
+          "injective_iff_exists_law",
+          "off_image_not_implied_general",
+          "off_image_not_implied_instance",
+          "ObsPreserved",
+          "observation_not_implied_general",
+          "observation_preserved_possible",
+          "observation_not_implied_instance",
+          "repair_not_implied_general",
+          "repair_not_implied_instance",
+          "law_card"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/OldImageInjective.lean at sha256 4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/OldImageInjective.lean",
+            "sha256": "4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d"
+          }
+        ]
+      },
+      "sha256": "6c6f5e73d6d6ee83f84780cca98ca5f6a7a8e71eb9031815e1bc38b44387e0ae"
     }
   ],
   "scoring_history": [
@@ -327,6 +375,57 @@
       "original_paths": [
         "lean4/Tfqm/OldImageInjective.lean"
       ]
+    },
+    {
+      "bytes": 1164,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/OldImageInjective.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/OldImageInjective.lean\",\n    \"sha256\": \"4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 171,\n    \"size_bytes\": 9230,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/OldImageInjective.lean\",\n      \"sha256\": \"4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/OldImageInjective.lean",
+          "sha256": "4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 171,
+          "size_bytes": 9230,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/OldImageInjective.lean",
+            "sha256": "4f260c7c94cddf35ac4a372fabdfe8f07565dcd50672b382e6d2a3666ff8625d"
+          }
+        ]
+      },
+      "sha256": "0a2efc225e509a200c8ebc54d641362c20a5e45847aa8d09ce016eb96067c7e0"
     }
   ],
   "legacy_paths": {

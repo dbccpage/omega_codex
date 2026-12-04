@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ProjectionFiberPrimitiveDifference.lean",
+  "artifact": "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ProjectionFiberPrimitiveDifference.lean",
+      "path": "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean",
       "sha256": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "presentation_is_supplied"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ProjectionFiberPrimitiveDifference.lean at sha256 ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean at sha256 ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,7 +47,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ProjectionFiberPrimitiveDifference.lean",
+        "path": "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean",
         "sha256": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee"
       }
     ]
@@ -250,10 +250,68 @@
       "original_paths": [
         "lean4/Tfqm/ProjectionFiberPrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 1637,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean\",\n    \"sha256\": \"ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ProjectionFiberPrimitiveDifference\",\n  \"symbols\": [\n    \"fiberResidual\",\n    \"fiberRel\",\n    \"fiber_zeroRel_iff\",\n    \"fiber_realizes\",\n    \"fiber_refl\",\n    \"fiber_symm\",\n    \"fiber_trans\",\n    \"fiberPD\",\n    \"fiberPD_zeroRel_iff\",\n    \"fstBool\",\n    \"sndBool\",\n    \"ff\",\n    \"ft\",\n    \"tf\",\n    \"fst_relates_same_first\",\n    \"fst_separates_different_first\",\n    \"fst_witness\",\n    \"snd_not_ff_ft\",\n    \"snd_relates_ff_tf\",\n    \"different_p_different_classes\",\n    \"idBool\",\n    \"id_recovers_equality\",\n    \"fst_is_not_id\",\n    \"presentation_is_supplied\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean at sha256 ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean\",\n      \"sha256\": \"ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean",
+          "sha256": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ProjectionFiberPrimitiveDifference",
+        "symbols": [
+          "fiberResidual",
+          "fiberRel",
+          "fiber_zeroRel_iff",
+          "fiber_realizes",
+          "fiber_refl",
+          "fiber_symm",
+          "fiber_trans",
+          "fiberPD",
+          "fiberPD_zeroRel_iff",
+          "fstBool",
+          "sndBool",
+          "ff",
+          "ft",
+          "tf",
+          "fst_relates_same_first",
+          "fst_separates_different_first",
+          "fst_witness",
+          "snd_not_ff_ft",
+          "snd_relates_ff_tf",
+          "different_p_different_classes",
+          "idBool",
+          "id_recovers_equality",
+          "fst_is_not_id",
+          "presentation_is_supplied"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean at sha256 ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean",
+            "sha256": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee"
+          }
+        ]
+      },
+      "sha256": "aeeef1bc17bd3ec7729bb0a55af057e661057b572af515fa30daa4b8e92da7d9"
     }
   ],
-  "current_contract": "b786ed6413b35b06ce3136b411db55e3291db68ca814148287aada8db97a33be",
-  "current_scoring": "1f1928c740a36ad56a3b3c54a2d04c7f88bd37eb25a5d0185f7a563c274951f8",
+  "current_contract": "aeeef1bc17bd3ec7729bb0a55af057e661057b572af515fa30daa4b8e92da7d9",
+  "current_scoring": "6d590ca89e1436cbe87e8fc75d73da415b8be545b9f0c7c5fb4c58b0667444c2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -469,6 +527,57 @@
       "original_paths": [
         "lean4/Tfqm/ProjectionFiberPrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 1198,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean\",\n    \"sha256\": \"ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 173,\n    \"size_bytes\": 5266,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean\",\n      \"sha256\": \"ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean",
+          "sha256": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 173,
+          "size_bytes": 5266,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ProjectionFiberPrimitiveDifference.lean",
+            "sha256": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee"
+          }
+        ]
+      },
+      "sha256": "6d590ca89e1436cbe87e8fc75d73da415b8be545b9f0c7c5fb4c58b0667444c2"
     }
   ]
 }

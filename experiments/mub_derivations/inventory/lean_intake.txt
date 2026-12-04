@@ -102,7 +102,7 @@ lean4/Tfqm/KernelReflectionKarlssonVolume.lean
 lean4/Tfqm/KernelReflectionSzollosiDeltoid.lean
 lean4/Tfqm/KernelReflectionTaoHaagerup.lean
 lean4/Tfqm/MUB.lean
-lean4/Tfqm/Mub4GaloisFieldContextuality.lean
+fm/lean/MUB/Mub4GaloisFieldContextuality.lean
 lean4/Tfqm/Mub6FiniteCornerReduction.lean
 lean4/Tfqm/Mub6L1SnTower.lean
 lean4/Tfqm/Mub6WeylHeisenbergD6.lean

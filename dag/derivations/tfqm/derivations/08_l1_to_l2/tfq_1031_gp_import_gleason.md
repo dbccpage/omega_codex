@@ -35,12 +35,12 @@ imported (OracleNeeded firewall, GTOC-8)
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GleasonImport.lean::twoLabelsBelowThree`
-- `lean4/GleasonImport.lean::dimensionExtraFails`
-- `lean4/GleasonImport.lean::noThreeDistinctLabels`
-- `lean4/GleasonImport.lean::squaredWeights`
-- `lean4/GleasonImport.lean::unitPairingsAgree`
-- `lean4/GleasonImport.lean::falseIndicatorDisagrees`
+- `fm/lean/ProofChecks/GleasonImport.lean::twoLabelsBelowThree`
+- `fm/lean/ProofChecks/GleasonImport.lean::dimensionExtraFails`
+- `fm/lean/ProofChecks/GleasonImport.lean::noThreeDistinctLabels`
+- `fm/lean/ProofChecks/GleasonImport.lean::squaredWeights`
+- `fm/lean/ProofChecks/GleasonImport.lean::unitPairingsAgree`
+- `fm/lean/ProofChecks/GleasonImport.lean::falseIndicatorDisagrees`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`

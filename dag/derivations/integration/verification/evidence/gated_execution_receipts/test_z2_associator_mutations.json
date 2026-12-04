@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_z2_associator_verification.json": "cf2f71d318d2a25bc0a153385c324ec2c7500fd3c2ae89591db64a32ce4228a6",
-    "lean4/WitnessedDifference/Z2Associator.lean": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
+    "fm/lean/Math/WitnessedDifference/Z2Associator.lean": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
     "tests/test_z2_associator_mutations.py": "22092ef91ff3f6489a38d4c7bd4410acf538b151cef0c8a4de1c01e4375cefa9"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

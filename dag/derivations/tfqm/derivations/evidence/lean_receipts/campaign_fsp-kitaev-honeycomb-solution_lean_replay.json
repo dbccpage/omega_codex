@@ -20,7 +20,7 @@
       {
         "module": "KitaevSectorBlock",
         "dag_node": "FSP-KITAEV-HONEYCOMB-SOLUTION",
-        "source": "lean4/KitaevSectorBlock.lean",
+        "source": "fm/lean/Math/FermionSign/KitaevSectorBlock.lean",
         "sha256": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
         "sha256_after_build": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
         "source_unchanged_during_build": true,
@@ -74,7 +74,7 @@
   "standalone_lean": {
     "command": [
       "lean",
-      "lean4/KitaevSectorBlock.lean"
+      "fm/lean/Math/FermionSign/KitaevSectorBlock.lean"
     ],
     "exit_code": 0,
     "seconds": 0.34,
@@ -131,7 +131,7 @@
       "lakefile.toml": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"KitaevSectorBlock\"\n",
       "lean-toolchain": "leanprover/lean4:v4.35.0\n",
       "module_copy": {
-        "from": "lean4/KitaevSectorBlock.lean",
+        "from": "fm/lean/Math/FermionSign/KitaevSectorBlock.lean",
         "to": "KitaevSectorBlock.lean",
         "sha256": "d9bd9073f6b684cfddfae8bc545d3002950a50d7bf1165a8e30091ed89503329"
       }

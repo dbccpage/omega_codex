@@ -46,9 +46,9 @@ Lean states the two-qubit case: under an admitted tensor composition, a unitary 
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-0261
 - replay: `verified`
@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/Entanglement.lean`
+### Lean: `fm/lean/Math/QuantumInfo/Entanglement.lean`
 
-- file: [lean4/Entanglement.lean](../../../../../../lean4/Entanglement.lean)
+- file: [fm/lean/Math/QuantumInfo/Entanglement.lean](../../../../../../lean4/Entanglement.lean)
 - sha256 (`bytes`): `bccd871b9f8db03c35b564c1a3e41d10d51095a936f2ff4c8980a4bc1195f79d`
 - cited in: node.lean
 - replay: `verified`
@@ -76,9 +76,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/NoSignalling.lean`
+### Lean: `fm/lean/Math/QuantumInfo/NoSignalling.lean`
 
-- file: [lean4/NoSignalling.lean](../../../../../../lean4/NoSignalling.lean)
+- file: [fm/lean/Math/QuantumInfo/NoSignalling.lean](../../../../../../lean4/NoSignalling.lean)
 - sha256 (`bytes`): `8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2`
 - cited in: node.lean
 - replay: `verified`

@@ -2,7 +2,7 @@
 //! orbit count.
 //!
 //! Lean module mirrored: `WitnessedDifference.PhaseMultiplicity`
-//! (`lean4/WitnessedDifference/PhaseMultiplicity.lean`): `neg`, `rep`, `Invariant`,
+//! (`fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean`): `neg`, `rep`, `Invariant`,
 //! `Separates`, `Realizable`, `neg_neg`, `rep_le`, `rep_eq_iff`, `orbit_count`,
 //! `rep_invariant`, `readout_factors`, `multiplicity_bound`, `rep_separates`,
 //! `realizable_iff`, `signs_iff`, `three_needs_four`, `invariance_needed`,

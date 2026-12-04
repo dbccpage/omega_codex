@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "file": "fm/lean/ApartnessSchemaPrices.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ApartnessSchemaPrices",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json",
@@ -94,8 +94,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/ApartnessSchemaPrices.lean: states the logical price of observer-apartness schemas quantified over every observer DiffObs X R over every Type. Cotransitivity of every observer apartness is equivalent to WLEM (forall P, not P or not not P) (cotrans_schema_iff_wlem); stability of every observer zero relation is equivalent to DNE (stability_schema_iff_dne); locatedness of every observer apartness implies WLEM (located_schema_implies_wlem). WLEM and DNE are the price of the schema, never hypotheses. Pointwise decidability discharges the laws at a single observer (located_of_decidable, obsApart_cotrans_of_decidable); the concrete Bool fixture boolObs is cotransitive and located by decide, and an oriented one-edge relation on three points is not cotransitive (oriented_not_cotrans), so the cost lies in the unrestricted schema. OPEN: the converse of located_schema_implies_wlem (WLEM to the locatedness schema) is not carried; it would need a function-comprehension principle beyond WLEM, and no finite countermodel can settle it because every decidable relation is located. The four legacy Bl cells (A, Bs, Bc, F into Bl) therefore stay OPEN and must not be read as refuted or as independence results.",
-  "statement_sha256": "b9a3bc270fb97cc8d8e7796f030d80fc20e2c36064707835f56b24dc78cdccc0",
+  "statement": "In fm/lean/ApartnessSchemaPrices.lean: states the logical price of observer-apartness schemas quantified over every observer DiffObs X R over every Type. Cotransitivity of every observer apartness is equivalent to WLEM (forall P, not P or not not P) (cotrans_schema_iff_wlem); stability of every observer zero relation is equivalent to DNE (stability_schema_iff_dne); locatedness of every observer apartness implies WLEM (located_schema_implies_wlem). WLEM and DNE are the price of the schema, never hypotheses. Pointwise decidability discharges the laws at a single observer (located_of_decidable, obsApart_cotrans_of_decidable); the concrete Bool fixture boolObs is cotransitive and located by decide, and an oriented one-edge relation on three points is not cotransitive (oriented_not_cotrans), so the cost lies in the unrestricted schema. OPEN: the converse of located_schema_implies_wlem (WLEM to the locatedness schema) is not carried; it would need a function-comprehension principle beyond WLEM, and no finite countermodel can settle it because every decidable relation is located. The four legacy Bl cells (A, Bs, Bc, F into Bl) therefore stay OPEN and must not be read as refuted or as independence results.",
+  "statement_sha256": "63019bacd4527f074e114f2bd83be795d537f4cfec4bf666ee98199f626c986c",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

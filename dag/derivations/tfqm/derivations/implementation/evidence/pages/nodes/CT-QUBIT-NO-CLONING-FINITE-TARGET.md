@@ -44,9 +44,9 @@ Numeric and algebraic claims verified with exact Python fractions.Fraction arith
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/Entanglement.lean`
+### Lean: `fm/lean/Math/QuantumInfo/Entanglement.lean`
 
-- file: [lean4/Entanglement.lean](../../../../../../lean4/Entanglement.lean)
+- file: [fm/lean/Math/QuantumInfo/Entanglement.lean](../../../../../../lean4/Entanglement.lean)
 - sha256 (`bytes`): `bccd871b9f8db03c35b564c1a3e41d10d51095a936f2ff4c8980a4bc1195f79d`
 - cited in: node.source
 - replay: `verified`

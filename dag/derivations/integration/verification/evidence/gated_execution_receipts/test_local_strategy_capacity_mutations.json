@@ -28,12 +28,12 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/local_strategy_capacity_verification.json": "34d6e8cbfb54b9df774882909e964b947e1dfbda7a833bd5363a0facacee1a53",
-    "lean4/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
-    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
-    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "fm/lean/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+    "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+    "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "tests/test_local_strategy_capacity_mutations.py": "03e38ca55e1a63c833ef68f7751908c1da1bd22b90cb1c413e9ee14ac85d66bf"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -6,7 +6,7 @@
 //!     an adjacency-keeping bijection moving some vertex); whether every two distinct
 //!     vertices are told apart at some number of steps m <= n (search for a marked
 //!     isomorphism between the induced m-step neighbourhoods, as
-//!     lean4/WitnessedDifference/LeibnizianGraph.lean defines it). Counts of each, and the
+//!     fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean defines it). Counts of each, and the
 //!     number of graphs where "told apart" and "no symmetry" disagree.
 //!  2. For each connected graph with every pair told apart: the relative indifference K_ij
 //!     (first m with no marked isomorphism), the absolute indifference R_i = max_j K_ij,

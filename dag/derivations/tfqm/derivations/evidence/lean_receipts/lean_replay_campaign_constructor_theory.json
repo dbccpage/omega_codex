@@ -36,7 +36,7 @@
           "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS": "PROVED_LEAN",
           "DS-QM074-NO-SIGNALING-MARGINAL": "PROVED_LEAN"
         },
-        "source": "lean4/Entanglement.lean",
+        "source": "fm/lean/Math/QuantumInfo/Entanglement.lean",
         "sha256": "bccd871b9f8db03c35b564c1a3e41d10d51095a936f2ff4c8980a4bc1195f79d",
         "sha256_after_build": "bccd871b9f8db03c35b564c1a3e41d10d51095a936f2ff4c8980a4bc1195f79d",
         "source_unchanged_during_build": true,

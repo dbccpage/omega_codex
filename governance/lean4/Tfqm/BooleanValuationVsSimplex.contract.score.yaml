@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/BooleanValuationVsSimplex.lean",
+  "artifact": "fm/lean/Tfqm/BooleanValuationVsSimplex.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/BooleanValuationVsSimplex.lean",
+      "path": "fm/lean/Tfqm/BooleanValuationVsSimplex.lean",
       "sha256": "092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695",
       "language": "Lean 4"
     },
@@ -39,7 +39,7 @@
       "tfq0171_unnormalized_valuation_and_simplex_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/BooleanValuationVsSimplex.lean at sha256 092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/BooleanValuationVsSimplex.lean at sha256 092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -48,7 +48,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/BooleanValuationVsSimplex.lean",
+        "path": "fm/lean/Tfqm/BooleanValuationVsSimplex.lean",
         "sha256": "092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695"
       }
     ]
@@ -261,10 +261,69 @@
       "original_paths": [
         "lean4/Tfqm/BooleanValuationVsSimplex.lean"
       ]
+    },
+    {
+      "bytes": 2191,
+      "original_paths": [
+        "fm/lean/Tfqm/BooleanValuationVsSimplex.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/BooleanValuationVsSimplex.lean\",\n    \"sha256\": \"092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:BooleanValuationVsSimplex\",\n  \"symbols\": [\n    \"boolean_valuation_empty_carrier_and_unnormalized_mass\",\n    \"singletonExtFirst\",\n    \"singletonExtLast\",\n    \"boolean_valuation_disjoint_additivity_and_atom_reconstruction\",\n    \"scaled_integer_simplex_grid_vs_rational_simplex_separation\",\n    \"signed_valuation_negativity_and_expectation_bound\",\n    \"marginal_compatibility_and_local_deterministic_normalization\",\n    \"FiniteMassCarrierKind\",\n    \"canStandInForProbabilitySimplex\",\n    \"unnormalized_valuation_cannot_stand_in_for_probability_simplex_fence\",\n    \"admittedByBooleanValuation\",\n    \"admittedByFinNSimplex\",\n    \"empty_carrier_valuation_rejected_by_fin_n_and_simplex_fence\",\n    \"SimplexCarrierModel\",\n    \"isOrdinaryRationalSimplex\",\n    \"scaled_integer_grid_not_ordinary_rational_simplex_fence\",\n    \"SiblingModuleContract\",\n    \"finiteValuationContract\",\n    \"signedRepresentationContract\",\n    \"probabilitySimplexContract\",\n    \"marginalCompatibilityContract\",\n    \"sibling_modules_distinct_carrier_contracts_fence\",\n    \"Tfq0171ScopeLedger\",\n    \"tfq0171RepoLedger\",\n    \"tfq0171_unnormalized_valuation_and_simplex_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/BooleanValuationVsSimplex.lean at sha256 092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/BooleanValuationVsSimplex.lean\",\n      \"sha256\": \"092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/BooleanValuationVsSimplex.lean",
+          "sha256": "092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:BooleanValuationVsSimplex",
+        "symbols": [
+          "boolean_valuation_empty_carrier_and_unnormalized_mass",
+          "singletonExtFirst",
+          "singletonExtLast",
+          "boolean_valuation_disjoint_additivity_and_atom_reconstruction",
+          "scaled_integer_simplex_grid_vs_rational_simplex_separation",
+          "signed_valuation_negativity_and_expectation_bound",
+          "marginal_compatibility_and_local_deterministic_normalization",
+          "FiniteMassCarrierKind",
+          "canStandInForProbabilitySimplex",
+          "unnormalized_valuation_cannot_stand_in_for_probability_simplex_fence",
+          "admittedByBooleanValuation",
+          "admittedByFinNSimplex",
+          "empty_carrier_valuation_rejected_by_fin_n_and_simplex_fence",
+          "SimplexCarrierModel",
+          "isOrdinaryRationalSimplex",
+          "scaled_integer_grid_not_ordinary_rational_simplex_fence",
+          "SiblingModuleContract",
+          "finiteValuationContract",
+          "signedRepresentationContract",
+          "probabilitySimplexContract",
+          "marginalCompatibilityContract",
+          "sibling_modules_distinct_carrier_contracts_fence",
+          "Tfq0171ScopeLedger",
+          "tfq0171RepoLedger",
+          "tfq0171_unnormalized_valuation_and_simplex_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/BooleanValuationVsSimplex.lean at sha256 092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/BooleanValuationVsSimplex.lean",
+            "sha256": "092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695"
+          }
+        ]
+      },
+      "sha256": "062c96f99441a4dc5a1cf9942c916a9c3e59e6dd74666679d933b094339fe394"
     }
   ],
-  "current_contract": "33ece167394d3c2cab58e9d51413b4cfeb6f220f19a214f3c2c18290b19b31bb",
-  "current_scoring": "a255033dc4919b1360eddd9ede759c3e604f1977227de55ce39d2b0c4f85f511",
+  "current_contract": "062c96f99441a4dc5a1cf9942c916a9c3e59e6dd74666679d933b094339fe394",
+  "current_scoring": "66291ca38f984ce24a1bff822b79c0192f3c885c8d22384c2f1131538f9316e3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0171-registration": "cac60c3aa7de960aa10f74fceda842e560622dfa478098f2adee4ecd37750de6",
@@ -519,6 +578,57 @@
       "original_paths": [
         "lean4/Tfqm/BooleanValuationVsSimplex.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Tfqm/BooleanValuationVsSimplex.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/BooleanValuationVsSimplex.lean\",\n    \"sha256\": \"092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 240,\n    \"size_bytes\": 12847,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/BooleanValuationVsSimplex.lean\",\n      \"sha256\": \"092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/BooleanValuationVsSimplex.lean",
+          "sha256": "092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 240,
+          "size_bytes": 12847,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/BooleanValuationVsSimplex.lean",
+            "sha256": "092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695"
+          }
+        ]
+      },
+      "sha256": "66291ca38f984ce24a1bff822b79c0192f3c885c8d22384c2f1131538f9316e3"
     }
   ]
 }

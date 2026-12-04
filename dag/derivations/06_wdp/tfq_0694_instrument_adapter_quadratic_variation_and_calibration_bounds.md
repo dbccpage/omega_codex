@@ -53,7 +53,7 @@ Non-negative quadratic variation norms and subadditive error propagation across 
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.InstrumentAdapter`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.InstrumentAdapter` (`lean4/WitnessedDifference/InstrumentAdapter.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
+Establish and check the invariant declarations in `WitnessedDifference.InstrumentAdapter` (`fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.InstrumentAdapter` (`16` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py` within the declared finite discrete model.
@@ -67,7 +67,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Instrumen
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.InstrumentAdapter`
-- **Source File**: `lean4/WitnessedDifference/InstrumentAdapter.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_instrument_adapter_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

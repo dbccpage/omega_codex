@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CochainObstruction.lean",
+  "artifact": "fm/lean/Tfqm/CochainObstruction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CochainObstruction.lean",
+      "path": "fm/lean/Tfqm/CochainObstruction.lean",
       "sha256": "e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c",
       "language": "Lean 4"
     },
@@ -52,7 +52,7 @@
       "d10_gtfoc_terminal_f64_verdict_has_interval_attempt_but_no_exact_or_global_wall_certificate"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CochainObstruction.lean at sha256 e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/CochainObstruction.lean at sha256 e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -61,7 +61,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CochainObstruction.lean",
+        "path": "fm/lean/Tfqm/CochainObstruction.lean",
         "sha256": "e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c"
       }
     ]
@@ -248,10 +248,82 @@
       "original_paths": [
         "lean4/Tfqm/CochainObstruction.lean"
       ]
+    },
+    {
+      "bytes": 2813,
+      "original_paths": [
+        "fm/lean/Tfqm/CochainObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/CochainObstruction.lean\",\n    \"sha256\": \"e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CochainObstruction\",\n  \"symbols\": [\n    \"Target\",\n    \"RepairKind\",\n    \"PrimitiveDefectKind\",\n    \"ClosureFailureKind\",\n    \"MubCochainObstructionContract\",\n    \"zeroRel_validity\",\n    \"d1_d0_zero_or_support_defect\",\n    \"triangleD0\",\n    \"triangleD1\",\n    \"triangle_d1_comp_d0_zero\",\n    \"triangleWitnessContract\",\n    \"triangleWitnessContract_discharges_cochain_law\",\n    \"quotient_well_defined\",\n    \"phi_gamma_separation\",\n    \"phi1_irreducible\",\n    \"gamma2_closure_charge\",\n    \"atlas_transport_preservation\",\n    \"basis_gluing_validity\",\n    \"no_promotion_from_pinned_triple_to_full_mub6\",\n    \"mub6_support_realization_defect_requires_higher_coherence\",\n    \"mub6_no_full_authority_without_c3_atlas_coherence\",\n    \"mub6_classwise_obstruction_requires_basis_gluing\",\n    \"mub6_d2_c3_atlas_coherence_classifies_missing_cover\",\n    \"mub6_c3_defects_preserve_c2_source_kind\",\n    \"mub6_basis_gluing_blocked_until_c3_coherent\",\n    \"mub6_basis_gluing_requires_classwise_obstruction\",\n    \"mub6_triple_carrier_atlas_classification\",\n    \"mub6_atlas_transport_to_t0_or_own_certificate\",\n    \"mub6_classwise_certificate_before_basis_gluing\",\n    \"no_full_mub6_authority_from_pinned_wall_without_cover\",\n    \"D10GtfocCrossValidationContract\",\n    \"d10_gtfoc_canonical_transport_witnesses_match_named_antiunitary\",\n    \"d10_gtfoc_components_yield_cross_validation_match\",\n    \"d10_gtfoc_match_does_not_promote_to_mub10_authority\",\n    \"d10_gtfoc_f64_wall_diagnostic_does_not_promote_to_exact_or_global_wall_certificate\",\n    \"d10_gtfoc_diagnostic_interval_attempt_contains_targets_but_not_exact_or_global_certificate\",\n    \"d10_gtfoc_terminal_f64_verdict_is_cross_validation_not_mub10_authority\",\n    \"d10_gtfoc_terminal_f64_verdict_has_interval_attempt_but_no_exact_or_global_wall_certificate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/CochainObstruction.lean at sha256 e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/CochainObstruction.lean\",\n      \"sha256\": \"e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/CochainObstruction.lean",
+          "sha256": "e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CochainObstruction",
+        "symbols": [
+          "Target",
+          "RepairKind",
+          "PrimitiveDefectKind",
+          "ClosureFailureKind",
+          "MubCochainObstructionContract",
+          "zeroRel_validity",
+          "d1_d0_zero_or_support_defect",
+          "triangleD0",
+          "triangleD1",
+          "triangle_d1_comp_d0_zero",
+          "triangleWitnessContract",
+          "triangleWitnessContract_discharges_cochain_law",
+          "quotient_well_defined",
+          "phi_gamma_separation",
+          "phi1_irreducible",
+          "gamma2_closure_charge",
+          "atlas_transport_preservation",
+          "basis_gluing_validity",
+          "no_promotion_from_pinned_triple_to_full_mub6",
+          "mub6_support_realization_defect_requires_higher_coherence",
+          "mub6_no_full_authority_without_c3_atlas_coherence",
+          "mub6_classwise_obstruction_requires_basis_gluing",
+          "mub6_d2_c3_atlas_coherence_classifies_missing_cover",
+          "mub6_c3_defects_preserve_c2_source_kind",
+          "mub6_basis_gluing_blocked_until_c3_coherent",
+          "mub6_basis_gluing_requires_classwise_obstruction",
+          "mub6_triple_carrier_atlas_classification",
+          "mub6_atlas_transport_to_t0_or_own_certificate",
+          "mub6_classwise_certificate_before_basis_gluing",
+          "no_full_mub6_authority_from_pinned_wall_without_cover",
+          "D10GtfocCrossValidationContract",
+          "d10_gtfoc_canonical_transport_witnesses_match_named_antiunitary",
+          "d10_gtfoc_components_yield_cross_validation_match",
+          "d10_gtfoc_match_does_not_promote_to_mub10_authority",
+          "d10_gtfoc_f64_wall_diagnostic_does_not_promote_to_exact_or_global_wall_certificate",
+          "d10_gtfoc_diagnostic_interval_attempt_contains_targets_but_not_exact_or_global_certificate",
+          "d10_gtfoc_terminal_f64_verdict_is_cross_validation_not_mub10_authority",
+          "d10_gtfoc_terminal_f64_verdict_has_interval_attempt_but_no_exact_or_global_wall_certificate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/CochainObstruction.lean at sha256 e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/CochainObstruction.lean",
+            "sha256": "e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c"
+          }
+        ]
+      },
+      "sha256": "23d9aead4029f275426b35ba1e4538f8b83614db7763c2ef28ad450f218f5827"
     }
   ],
-  "current_contract": "7190493f0127a07ffb393340af4d884eff2801f7785980c38b102568b7dca357",
-  "current_scoring": "a8d9f8986b0b5e890a3d8aedfdea3327e8a15e6f281272f22e9a45ad9fcbb893",
+  "current_contract": "23d9aead4029f275426b35ba1e4538f8b83614db7763c2ef28ad450f218f5827",
+  "current_scoring": "a927dd07cb18dcd7da800c8e263ed4edd82d150b06d918681bb100545adf76b7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -408,6 +480,57 @@
       "original_paths": [
         "lean4/Tfqm/CochainObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1157,
+      "original_paths": [
+        "fm/lean/Tfqm/CochainObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/CochainObstruction.lean\",\n    \"sha256\": \"e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 453,\n    \"size_bytes\": 19853,\n    \"theorem_count\": 29,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 38\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/CochainObstruction.lean\",\n      \"sha256\": \"e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/CochainObstruction.lean",
+          "sha256": "e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 453,
+          "size_bytes": 19853,
+          "theorem_count": 29,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 38
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/CochainObstruction.lean",
+            "sha256": "e26d657810053bab570cbb9ca5ea8fdf569148272e40790a9e2a3444aa93f80c"
+          }
+        ]
+      },
+      "sha256": "a927dd07cb18dcd7da800c8e263ed4edd82d150b06d918681bb100545adf76b7"
     }
   ]
 }

@@ -38,16 +38,16 @@ tn is a sSup of |tr(UX)| over the unitary group, proved bounded, homogeneous for
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcEntropySink.lean::tn`
-- `lean4/QcEntropySink.lean::tn_smul`
-- `lean4/QcEntropySink.lean::tn_conj`
-- `lean4/QcEntropySink.lean::pairingSet_bddAbove`
-- `lean4/QcEntropySink.lean::depol_dist`
-- `lean4/QcEntropySink.lean::noisyStep_dist`
-- `lean4/QcEntropySink.lean::run_dist`
-- `lean4/QcEntropySink.lean::run_dist_le`
-- `lean4/QcEntropySink.lean::decay_le_inv`
-- `lean4/QcEntropySink.lean::decay_below`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_smul`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_conj`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::pairingSet_bddAbove`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::depol_dist`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::noisyStep_dist`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist_le`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_le_inv`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_below`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_le_inv_holds`

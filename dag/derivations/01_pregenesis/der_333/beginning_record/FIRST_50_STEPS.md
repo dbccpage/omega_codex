@@ -1,6 +1,6 @@
 # The beginning of the Cosmos and its first 50 steps
 
-Research note, 2026-11-11. Status: the Lean statements of sections 1 to 3 are registered as DER-333 (`lean4/WitnessedDifference/Beginning.lean`, page `docs/wdp_beginning.md`). The table of 50 steps is the reading order of this note. It adds no edge between existing DAG nodes, and its tags (ADMIT, FORCED, TIE, PRICED) are the note's, not DAG statuses.
+Research note, 2026-11-11. Status: the Lean statements of sections 1 to 3 are registered as DER-333 (`fm/lean/WitnessedDifference/Beginning.lean`, page `docs/wdp_beginning.md`). The table of 50 steps is the reading order of this note. It adds no edge between existing DAG nodes, and its tags (ADMIT, FORCED, TIE, PRICED) are the note's, not DAG statuses.
 Decision recorded 2026-11-11: the one-way pair comes first, and the both-ways pair is admitted at step 15, as the DAG orders it.
 Sources read for the note: omega_codex main `7e3b452` (DAG; audit `2026-11-05_minimal_chain`; `docs/`), Genesis 19L57G1 `217130a` (thinghood, oriented_boundary, s9_obligations, priced_admissions, and the atlas copy of `lean4/Derivation`), the WDP chapter nodes, and the repo catalog.
 Lean: the registered module (35 theorems, Lean 4.33 core; 27 with no axioms, 7 with `Quot.sound`, 1 with `propext` and `Quot.sound`). `CosmosBeginningChecks.lean` in this folder is the check file the note was first written against (30 theorems) and is kept as the source record.
@@ -284,7 +284,7 @@ Counts over steps 1 to 50: ADMIT 12, FORCED 33, TIE 3 (steps 14, 32, 43), PRICED
 
 ## 6. What is registered and what is cited
 
-Registered as DER-333, in `lean4/WitnessedDifference/Beginning.lean`:
+Registered as DER-333, in `fm/lean/WitnessedDifference/Beginning.lean`:
 
 | Claim | Theorems |
 |---|---|

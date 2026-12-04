@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+  "source": "fm/lean/BehavioralQuotient.lean",
   "source_sha256": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
   "direct_imports": {},
   "import_closure": {},

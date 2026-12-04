@@ -3,7 +3,7 @@
     {
       "content_sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+      "path": "fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16491. Recovered claim (medium value): Graft is rejected iff either part is, so occurrence rejection is an ideal; a failure of any of the 22 gates projects to bottom (graft_rejected_iff, occurrenceIdeal, any_gate_projects_to_bottom). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean (sha256 8710d95814ef), graft_rejected_iff, any_gate_projects_to_bottom. A check exists (woland/SymmetricGateQuotient.lean:any_gate_projects_to_bottom) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+  "statement": "Discharged by DER-16491. Recovered claim (medium value): Graft is rejected iff either part is, so occurrence rejection is an ideal; a failure of any of the 22 gates projects to bottom (graft_rejected_iff, occurrenceIdeal, any_gate_projects_to_bottom). Read in fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean (sha256 8710d95814ef), graft_rejected_iff, any_gate_projects_to_bottom. A check exists (woland/SymmetricGateQuotient.lean:any_gate_projects_to_bottom) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "10f6a4d8c6e79179048b10fdf15b682ccfd3fbc1f65a14de34bfcd2e951cd299",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

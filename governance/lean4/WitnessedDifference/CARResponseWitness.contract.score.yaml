@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CARResponseWitness.lean",
+  "artifact": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CARResponseWitness.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
       "sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CARResponseWitness.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CARResponseWitness.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
         "sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CARResponseWitness.lean (58 lines, 2552 bytes): 5 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean (58 lines, 2552 bytes): 5 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -80,10 +80,53 @@
         ]
       },
       "sha256": "dbe7210601a8f104bf1604a586c9d66d2440a4a449fffc617fc89320d6086142"
+    },
+    {
+      "bytes": 1327,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean\",\n    \"sha256\": \"d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CARResponseWitness.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean\",\n      \"sha256\": \"d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean (58 lines, 2552 bytes): 5 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"denominator\",\n    \"scaledMatrix\",\n    \"basis\",\n    \"scaledEigenvalues\",\n    \"dot\",\n    \"eigenvector_equations\",\n    \"full_orthogonal_basis\",\n    \"negative_energy\",\n    \"normalization_and_negative_value\",\n    \"actual_inertia_counts\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
+          "sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CARResponseWitness.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
+            "sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean (58 lines, 2552 bytes): 5 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "denominator",
+          "scaledMatrix",
+          "basis",
+          "scaledEigenvalues",
+          "dot",
+          "eigenvector_equations",
+          "full_orthogonal_basis",
+          "negative_energy",
+          "normalization_and_negative_value",
+          "actual_inertia_counts"
+        ]
+      },
+      "sha256": "5a3396c37d12b8847ba4663a5954dde3b973d2b356a6b64551ae3b7e0d9e540a"
     }
   ],
-  "current_contract": "dbe7210601a8f104bf1604a586c9d66d2440a4a449fffc617fc89320d6086142",
-  "current_scoring": "daee2af7f22c2b6b713dfa680e30310389c4efa087f95f5d84845b06accbba7d",
+  "current_contract": "5a3396c37d12b8847ba4663a5954dde3b973d2b356a6b64551ae3b7e0d9e540a",
+  "current_scoring": "88f0e8305f77612c21f942d88bba730fa42aad1369abcdd9c97399f9cb3fd5fb",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -137,6 +180,56 @@
         "score_token": null
       },
       "sha256": "daee2af7f22c2b6b713dfa680e30310389c4efa087f95f5d84845b06accbba7d"
+    },
+    {
+      "bytes": 1062,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean\",\n    \"sha256\": \"d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean\",\n      \"sha256\": \"d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 58,\n    \"size_bytes\": 2552,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
+          "sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
+            "sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 58,
+          "size_bytes": 2552,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "88f0e8305f77612c21f942d88bba730fa42aad1369abcdd9c97399f9cb3fd5fb"
     }
   ]
 }

@@ -1,7 +1,7 @@
 //! DER-147 (H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/CarryingMapObstruction.lean` (`Carries.id`, `Carries.comp`,
+//! `fm/lean/WitnessedDifference/CarryingMapObstruction.lean` (`Carries.id`, `Carries.comp`,
 //! `mem_identify_iff`, `Step3.carries`, `Reach.carries`, `no_return_to_legal`, `Step3.legal`,
 //! `Reach.legal_iff`, `obstruction_persists`, `identify_images_obstructed`,
 //! `Step3.ne_remove`, `names_stay_apart`, `removal_answer_unreachable`, `Carries.split`,
@@ -9,7 +9,7 @@
 //! `fixture_split_rises`, `fixture_removal_lowers_split`, `least_split_path`,
 //! `least_split_tri`, `fixture_least_split`, `fixture_instance`,
 //! `fixture_removal_reachable_without_pair`), with `merge`, `Legal`, `Image` of
-//! `lean4/WitnessedDifference/IdentificationObstruction.lean`.
+//! `fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean`.
 //!
 //! Legacy source: new, no legacy Rust source. The Lean module is a core-only reconstruction
 //! of H3V7N5QF@e38945d `lean4/Second/Carry.lean`, `Step.lean`, `Answers.lean`; that

@@ -1,6 +1,6 @@
 """Package seal for the Majorana certificate.
 
-Origin: lean4/FiniteQM.lean theorem car_clifford_nilpotency_and_occupation_projector.
+Origin: fm/lean/FiniteQM.lean theorem car_clifford_nilpotency_and_occupation_projector.
 Claim: urn:omega:fqm:majorana:package-car-seal:v1
 AuthorityEffect: None
 Mutation-Kills: 8 non-equivalent source mutants, executed by code/python/src/majorana/test_majorana_control.py.

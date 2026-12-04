@@ -34,19 +34,19 @@ OPEN gap GAP-F001-S000-002 (continuum interface)
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.closedTail`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.scaledTailIsOne`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.sumDiff`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.halves`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSquares`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSum`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowScaled`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.pow4Four`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowIsSum`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.squareDiffs`
-- `lean4/ContinuumHilbertImport.lean::ContinuumHilbertImport.noPositiveDoubleOfOne`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.closedTail`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.scaledTailIsOne`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.sumDiff`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.halves`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSquares`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowSum`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowScaled`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.pow4Four`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.windowIsSum`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.squareDiffs`
+- `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.noPositiveDoubleOfOne`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`

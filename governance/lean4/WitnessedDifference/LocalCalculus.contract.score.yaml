@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LocalCalculus.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
       "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LocalCalculus.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+        "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
         "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LocalCalculus.lean (342 lines, 16566 bytes): 44 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/LocalCalculus.lean (342 lines, 16566 bytes): 44 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -162,10 +162,94 @@
         ]
       },
       "sha256": "c7d00a3fc26e63b1d4ba9e7a5757158b40b80068a97671f8bc6fa3fdded1407c"
+    },
+    {
+      "bytes": 1974,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/LocalCalculus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/LocalCalculus.lean\",\n    \"sha256\": \"4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LocalCalculus.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/LocalCalculus.lean\",\n      \"sha256\": \"4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/LocalCalculus.lean (342 lines, 16566 bytes): 44 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"mag\",\n    \"meet\",\n    \"half\",\n    \"meet_pos\",\n    \"meet_le_left\",\n    \"meet_le_right\",\n    \"mag_nonneg\",\n    \"le_mag\",\n    \"neg_le_mag\",\n    \"mag_le\",\n    \"mag_zero\",\n    \"mag_of_nonneg\",\n    \"mag_neg\",\n    \"mag_add\",\n    \"mag_sub_swap\",\n    \"mag_sub_bound\",\n    \"mag_mul\",\n    \"mag_lt_iff\",\n    \"mag_pos\",\n    \"two_pos\",\n    \"half_pos\",\n    \"half_add\",\n    \"half_lt\",\n    \"positive_div\",\n    \"bounded_mul\",\n    \"Limit\",\n    \"HasDerivAt\",\n    \"limit_congr\",\n    \"limit_const\",\n    \"limit_id\",\n    \"limit_add\",\n    \"limit_neg\",\n    \"limit_sub\",\n    \"mag_plus_one_pos\",\n    \"mag_le_plus_one\",\n    \"limit_mul\",\n    \"limit_unique\",\n    \"deriv_unique\",\n    \"deriv_const\",\n    \"deriv_id\",\n    \"deriv_add\",\n    \"deriv_neg\",\n    \"deriv_sub\",\n    \"deriv_continuous\",\n    \"deriv_mul\",\n    \"LocalMax\",\n    \"UnitLocalMax\",\n    \"inv_neg_of_neg\",\n    \"local_max_deriv_zero\",\n    \"interior_local_max\",\n    \"interior_max_deriv_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
+          "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LocalCalculus.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
+            "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/LocalCalculus.lean (342 lines, 16566 bytes): 44 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "mag",
+          "meet",
+          "half",
+          "meet_pos",
+          "meet_le_left",
+          "meet_le_right",
+          "mag_nonneg",
+          "le_mag",
+          "neg_le_mag",
+          "mag_le",
+          "mag_zero",
+          "mag_of_nonneg",
+          "mag_neg",
+          "mag_add",
+          "mag_sub_swap",
+          "mag_sub_bound",
+          "mag_mul",
+          "mag_lt_iff",
+          "mag_pos",
+          "two_pos",
+          "half_pos",
+          "half_add",
+          "half_lt",
+          "positive_div",
+          "bounded_mul",
+          "Limit",
+          "HasDerivAt",
+          "limit_congr",
+          "limit_const",
+          "limit_id",
+          "limit_add",
+          "limit_neg",
+          "limit_sub",
+          "mag_plus_one_pos",
+          "mag_le_plus_one",
+          "limit_mul",
+          "limit_unique",
+          "deriv_unique",
+          "deriv_const",
+          "deriv_id",
+          "deriv_add",
+          "deriv_neg",
+          "deriv_sub",
+          "deriv_continuous",
+          "deriv_mul",
+          "LocalMax",
+          "UnitLocalMax",
+          "inv_neg_of_neg",
+          "local_max_deriv_zero",
+          "interior_local_max",
+          "interior_max_deriv_zero"
+        ]
+      },
+      "sha256": "c0c62587f40d2a92325ff67c5179e9fa7f73693fc442fad16016b40ddbf35c4b"
     }
   ],
-  "current_contract": "c7d00a3fc26e63b1d4ba9e7a5757158b40b80068a97671f8bc6fa3fdded1407c",
-  "current_scoring": "92fade55dff0b27251e2467966456d47e7f8db31c9c6d3277ad38fb069038e98",
+  "current_contract": "c0c62587f40d2a92325ff67c5179e9fa7f73693fc442fad16016b40ddbf35c4b",
+  "current_scoring": "40b51e16fd2c3593f69bf3035aa0fefcf080c8605052802ef5b2ecb84aa9fe19",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -219,6 +303,56 @@
         "score_token": null
       },
       "sha256": "92fade55dff0b27251e2467966456d47e7f8db31c9c6d3277ad38fb069038e98"
+    },
+    {
+      "bytes": 1041,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/LocalCalculus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/LocalCalculus.lean\",\n    \"sha256\": \"4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/LocalCalculus.lean\",\n      \"sha256\": \"4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 7,\n    \"line_count\": 342,\n    \"size_bytes\": 16566,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 44\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
+          "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
+            "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 7,
+          "line_count": 342,
+          "size_bytes": 16566,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 44
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "40b51e16fd2c3593f69bf3035aa0fefcf080c8605052802ef5b2ecb84aa9fe19"
     }
   ]
 }

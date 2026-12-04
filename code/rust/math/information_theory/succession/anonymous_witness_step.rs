@@ -1,6 +1,6 @@
 //! DER-16118 (`ANONYMOUS-WITNESS-STEP`).
 //!
-//! Finite census of `lean4/WitnessedDifference/AnonymousWitnessStep.lean`:
+//! Finite census of `fm/lean/Math/WitnessedDifference/AnonymousWitnessStep.lean`:
 //! `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and
 //! `bool_escape_ends`.
 //!

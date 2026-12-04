@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
    },
    "verdict": "REFERENCE",
    "reason": "Constructor disjointness of Sum; Omega already separates acceptance from authority (TFQ-0589/0592); no new mathematics."
@@ -110,7 +110,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:pair_descends_iff, localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:pair_descends_iff, localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Bool-computed form of the pair-descent iff already in ZeroEquivalence (cf. claim L57-textbook-02/map-pair-descends)."
@@ -173,7 +173,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0; lean4/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0; fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves the vortex non-exactness and triangle Betti numbers."
@@ -413,7 +413,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Instance of the existing pair-obstruction theorem."
@@ -461,7 +461,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff, unary_no_factor_of_witness"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff, unary_no_factor_of_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as Omega unary descent iff and witness obstruction; also RefinementFactorization.separated_fiber_refutes_factorization."
@@ -557,7 +557,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent"
    },
    "verdict": "DUPLICATE",
    "reason": "Vendored copy of Omega's ZeroEquivalence API."
@@ -669,7 +669,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_no_factor_of_witness"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_no_factor_of_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Restates LGGR-I E2 and Omega's descent obstruction."
@@ -701,7 +701,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Stagewise extension of the fiber-factorization iff with a decidable collision search; Omega has only single-map form."
@@ -748,7 +748,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PresentationCompletion.lean:imageQuery_agrees"
+    "ref": "fm/lean/Math/WitnessedDifference/PresentationCompletion.lean:imageQuery_agrees"
    },
    "verdict": "REFERENCE",
    "reason": "Definitional."
@@ -803,7 +803,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+    "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
     "docs/wdp_evaluator_gluing_defect_verification.json",
     "dag node DER-95 (new)"
    ],
@@ -851,7 +851,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/CompletionRelativeObstruction.lean",
+    "fm/lean/Math/WitnessedDifference/CompletionRelativeObstruction.lean",
     "dag node DER-97 (new)"
    ],
    "dag_attach": [

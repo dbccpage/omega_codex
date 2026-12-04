@@ -89,11 +89,11 @@
       "b98629dab87aefbd269d780831820b17e0224430b9977bbd6533339a8366efee"
     ],
     [
-      "lean4/WitnessedDifference/PathSum.lean",
+      "fm/lean/Math/WitnessedDifference/PathSum.lean",
       "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
     ],
     [
-      "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
       "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"
     ],
     [

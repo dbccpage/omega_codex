@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `809f7794-8c76-5e5e-b568-d21112d6d2a3`  
 > **Parent Derivation(s)**: TFQ-0663  
-> **Lean 4 Correspondence**: `WitnessedDifference.NativeFutureCompression` (`lean4/WitnessedDifference/NativeFutureCompression.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.NativeFutureCompression` (`fm/lean/Math/WitnessedDifference/NativeFutureCompression.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/future_compression.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.NativeFutureCompression`
-- **Source File**: `lean4/WitnessedDifference/NativeFutureCompression.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/NativeFutureCompression.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.NativeFutureCompression.sumOn_add`

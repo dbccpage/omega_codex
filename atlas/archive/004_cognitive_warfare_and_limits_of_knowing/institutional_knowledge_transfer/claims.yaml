@@ -815,12 +815,12 @@
       },
       {
         "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "line": 478
       },
       {
         "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "line": 485
       }
     ],
@@ -901,17 +901,17 @@
       },
       {
         "name": "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "line": 507
       },
       {
         "name": "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "line": 527
       },
       {
         "name": "WitnessedDifference.EvaluatorGluingDefect.key4_exact",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "line": 547
       }
     ],
@@ -993,12 +993,12 @@
       },
       {
         "name": "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp",
-        "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+        "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
         "line": 202
       },
       {
         "name": "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision",
-        "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+        "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
         "line": 215
       }
     ],
@@ -1282,12 +1282,12 @@
       },
       {
         "name": "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "line": 622
       },
       {
         "name": "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "line": 641
       }
     ],
@@ -3373,7 +3373,7 @@
     "lean_declarations": [
       {
         "name": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin",
-        "path": "lean4/RetentionAndRefusal.lean"
+        "path": "fm/lean/RetentionAndRefusal.lean"
       }
     ],
     "required_terms": [
@@ -3445,15 +3445,15 @@
     "lean_declarations": [
       {
         "name": "OmegaCodex.PrimitiveDifference.irrefl_witness_ne",
-        "path": "lean4/PrimitiveDifference.lean"
+        "path": "fm/lean/PrimitiveDifference.lean"
       },
       {
         "name": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
-        "path": "lean4/PrimitiveDifference.lean"
+        "path": "fm/lean/PrimitiveDifference.lean"
       },
       {
         "name": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl",
-        "path": "lean4/PrimitiveDifference.lean"
+        "path": "fm/lean/PrimitiveDifference.lean"
       }
     ],
     "required_terms": [
@@ -3527,11 +3527,11 @@
     "lean_declarations": [
       {
         "name": "OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant",
-        "path": "lean4/Reasoning/ReportDescent.lean"
+        "path": "fm/lean/ReportDescent.lean"
       },
       {
         "name": "OmegaCodex.Reasoning.ReportDescent.two_records_one_report",
-        "path": "lean4/Reasoning/ReportDescent.lean"
+        "path": "fm/lean/ReportDescent.lean"
       }
     ],
     "required_terms": [
@@ -3605,15 +3605,15 @@
     "lean_declarations": [
       {
         "name": "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent",
-        "path": "lean4/Reasoning/ReportDescent.lean"
+        "path": "fm/lean/ReportDescent.lean"
       },
       {
         "name": "OmegaCodex.Reasoning.ReportDescent.memory_separates",
-        "path": "lean4/Reasoning/ReportDescent.lean"
+        "path": "fm/lean/ReportDescent.lean"
       },
       {
         "name": "OmegaCodex.Reasoning.ReportDescent.fibre_memory_bound",
-        "path": "lean4/Reasoning/ReportDescent.lean"
+        "path": "fm/lean/ReportDescent.lean"
       }
     ],
     "required_terms": [
@@ -3688,15 +3688,15 @@
     "lean_declarations": [
       {
         "name": "SideRecordMinimum.side_record_iff",
-        "path": "lean4/SideRecordMinimum.lean"
+        "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean"
       },
       {
         "name": "SideRecordMinimum.side_bits_iff",
-        "path": "lean4/SideRecordMinimum.lean"
+        "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean"
       },
       {
         "name": "SideRecordMinimum.side_record_min",
-        "path": "lean4/SideRecordMinimum.lean"
+        "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean"
       }
     ],
     "required_terms": [
@@ -3771,11 +3771,11 @@
     "lean_declarations": [
       {
         "name": "SideRecordMinimum.code_count_le_of_decoder",
-        "path": "lean4/SideRecordMinimum.lean"
+        "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean"
       },
       {
         "name": "SideRecordMinimum.code_count_minimum",
-        "path": "lean4/SideRecordMinimum.lean"
+        "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean"
       }
     ],
     "required_terms": [
@@ -3853,7 +3853,7 @@
     "lean_declarations": [
       {
         "name": "InstitutionalReasoning.recoverable_iff_fiber_constant",
-        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean"
       }
     ],
     "required_terms": [
@@ -3923,11 +3923,11 @@
     "lean_declarations": [
       {
         "name": "InstitutionalReasoning.profile_fiber_constant_iff",
-        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean"
       },
       {
         "name": "InstitutionalReasoning.profile_recoverable_iff",
-        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean"
       }
     ],
     "required_terms": [
@@ -4006,7 +4006,7 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       }
     ],
     "required_terms": [
@@ -4082,11 +4082,11 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       },
       {
         "name": "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       }
     ],
     "required_terms": [
@@ -4159,7 +4159,7 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       }
     ],
     "required_terms": [
@@ -4236,15 +4236,15 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       },
       {
         "name": "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       },
       {
         "name": "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       }
     ],
     "required_terms": [
@@ -4322,7 +4322,7 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff",
-        "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean"
       }
     ],
     "required_terms": [
@@ -4399,11 +4399,11 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy",
-        "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean"
       },
       {
         "name": "CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy",
-        "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean"
       }
     ],
     "required_terms": [
@@ -4480,23 +4480,23 @@
     "lean_declarations": [
       {
         "name": "MinimumRSI.program_result_and_cost",
-        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+        "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean"
       },
       {
         "name": "MinimumRSI.all_programs_same_output",
-        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+        "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean"
       },
       {
         "name": "MinimumRSI.successor_removes_one_tap",
-        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+        "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean"
       },
       {
         "name": "MinimumRSI.strict_step_cost",
-        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+        "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean"
       },
       {
         "name": "MinimumRSI.delete_card_fixed",
-        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+        "path": "fm/lean/CognitiveWarfare/Source/MinimumRSI.lean"
       }
     ],
     "required_terms": [
@@ -4577,15 +4577,15 @@
     "lean_declarations": [
       {
         "name": "PairwiseGlobalObstruction.pairs_satisfiable",
-        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
       },
       {
         "name": "PairwiseGlobalObstruction.singleton_projections_full",
-        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
       },
       {
         "name": "PairwiseGlobalObstruction.no_global_assignment",
-        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
       }
     ],
     "required_terms": [
@@ -4661,19 +4661,19 @@
     "lean_declarations": [
       {
         "name": "Paper003Bell.quad_xor_clears",
-        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean"
       },
       {
         "name": "Paper003Bell.ghz_pattern_refused",
-        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean"
       },
       {
         "name": "Paper003Bell.ghz_hits_le_three",
-        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean"
       },
       {
         "name": "Paper003Bell.all_plus_hits_three",
-        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean"
       }
     ],
     "required_terms": [
@@ -4747,11 +4747,11 @@
     "lean_declarations": [
       {
         "name": "OmegaCodex.Reasoning.ReportClosure.closure_iff",
-        "path": "lean4/Reasoning/ReportClosure.lean"
+        "path": "fm/lean/Math/Reasoning/ReportClosure.lean"
       },
       {
         "name": "OmegaCodex.Reasoning.ReportClosure.combined_reports",
-        "path": "lean4/Reasoning/ReportClosure.lean"
+        "path": "fm/lean/Math/Reasoning/ReportClosure.lean"
       }
     ],
     "required_terms": [
@@ -5093,7 +5093,7 @@
     "paper": "Adaptive queries",
     "source_locations": [
       {
-        "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+        "path": "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean",
         "line": 268
       }
     ],
@@ -5112,7 +5112,7 @@
     "lean_declarations": [
       {
         "name": "AdaptiveQueries.permitted_plan_equal_on_indistinguishable",
-        "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean"
+        "path": "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean"
       }
     ],
     "required_terms": [
@@ -5326,19 +5326,19 @@
     "lean_declarations": [
       {
         "name": "WitnessedDifference.SequentialRetention.adequate_iff_proper",
-        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+        "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean"
       },
       {
         "name": "WitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop",
-        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+        "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean"
       },
       {
         "name": "WitnessedDifference.SequentialRetention.lookup_decodes",
-        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+        "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean"
       },
       {
         "name": "WitnessedDifference.SequentialRetention.adequate_iff_decoder",
-        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+        "path": "fm/lean/Math/WitnessedDifference/SequentialRetention.lean"
       }
     ],
     "required_terms": [
@@ -6541,12 +6541,12 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
         "line": 214
       },
       {
         "name": "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
         "line": 220
       }
     ],
@@ -6619,7 +6619,7 @@
     "lean_declarations": [
       {
         "name": "SideRecordMinimum.side_bits_iff",
-        "path": "lean4/SideRecordMinimum.lean",
+        "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
         "line": 344
       }
     ],
@@ -6886,7 +6886,7 @@
     "lean_declarations": [
       {
         "name": "Papers004to008.rule30_futures",
-        "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
         "line": 55
       }
     ],
@@ -7031,7 +7031,7 @@
       },
       {
         "name": "Papers004to008.no_shared_reading",
-        "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
         "line": 216
       }
     ],
@@ -7100,7 +7100,7 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.postprocess_cannot_create_decoder",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 42
       }
     ],
@@ -7172,7 +7172,7 @@
       },
       {
         "name": "Papers009to014.rehearsal_misses_transfer",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 389
       }
     ],
@@ -7241,12 +7241,12 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.three_copies_agree_and_miss",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 442
       },
       {
         "name": "Papers009to014.shared_ancestry_same_kernel",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 415
       }
     ],
@@ -7384,7 +7384,7 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.masks_differ_only_at_world_one",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 569
       }
     ],
@@ -7451,12 +7451,12 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.reported_does_not_entail_finding",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 654
       },
       {
         "name": "Papers009to014.finding_does_not_entail_authorization",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 658
       }
     ],

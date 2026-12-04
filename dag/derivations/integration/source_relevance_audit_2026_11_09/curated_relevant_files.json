@@ -496,8 +496,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/Obstruction.lean: repair quotient Q1, descended kappa and zero-charge H1; not a complete Hodge-split certificate.",
-        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: named finite simplex exactness and duality examples."
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: repair quotient Q1, descended kappa and zero-charge H1; not a complete Hodge-split certificate.",
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean: named finite simplex exactness and duality examples."
       ],
       "checks_required_before_adaptation": [
         "Bind actual d0,d1 and rational Gram matrices.",
@@ -585,7 +585,7 @@
       ],
       "current_omega_comparison": [
         "AGENTS.md and CONTRIBUTING.md: current scope, review and evidence rules.",
-        "lean4/WitnessedDifference/WitnessedReasoning.lean: supplied theories, derivation soundness and checked traces already formalize a separate logical task."
+        "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean: supplied theories, derivation soundness and checked traces already formalize a separate logical task."
       ],
       "checks_required_before_adaptation": [
         "Prefer semantic scope checks over an unqualified verb blacklist.",
@@ -672,8 +672,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/Obstruction.lean: current Q1/kappa/exact-sequence source supplies repair and closure distinctions.",
-        "lean4/WitnessedDifference/CochainTransport.lean: repair_transport requires additivity and a commuting square; retraction_reflects_repair requires explicit retraction."
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: current Q1/kappa/exact-sequence source supplies repair and closure distinctions.",
+        "fm/lean/Math/WitnessedDifference/CochainTransport.lean: repair_transport requires additivity and a commuting square; retraction_reflects_repair requires explicit retraction."
       ],
       "checks_required_before_adaptation": [
         "State the carrier and compute the concrete defect from actual evidence.",
@@ -792,7 +792,7 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: explicit tetrahedron, octahedron, hollow tetrahedron and pentachoron results already exist; do not present those as a new import."
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean: explicit tetrahedron, octahedron, hollow tetrahedron and pentachoron results already exist; do not present those as a new import."
       ],
       "checks_required_before_adaptation": [
         "Pin supported dimension and orientation convention.",
@@ -1077,8 +1077,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/RootGaugeNormalization.lean: current integer-table gauge normalization already proves idempotence and equality of normal forms iff gradient difference.",
-        "lean4/WitnessedDifference/Obstruction.lean: current repair quotient and closure map provide the appropriate comparison pattern; they are not the GF(2) matrix-gauge theorem."
+        "fm/lean/WitnessedDifference/RootGaugeNormalization.lean: current integer-table gauge normalization already proves idempotence and equality of normal forms iff gradient difference.",
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: current repair quotient and closure map provide the appropriate comparison pattern; they are not the GF(2) matrix-gauge theorem."
       ],
       "checks_required_before_adaptation": [
         "Specify a root/forest rule and connected-component gauge freedom.",
@@ -1177,7 +1177,7 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/WdpBatch6.lean contains source-located meron syndrome adapters, but those are not this general weighted involution cancellation gate.",
+        "fm/lean/WitnessedDifference/WdpBatch6.lean contains source-located meron syndrome adapters, but those are not this general weighted involution cancellation gate.",
         "Existing WDP finite-history and thermodynamic-limit source names do not certify this checker."
       ],
       "checks_required_before_adaptation": [
@@ -1250,7 +1250,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/WitnessedReasoning.lean already separates derivability under a supplied theory and soundness of checked traces; it is not an arithmetic evaluator."
+        "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean already separates derivability under a supplied theory and soundness of checked traces; it is not an arithmetic evaluator."
       ],
       "checks_required_before_adaptation": [
         "Specify finite domains or an explicitly partial arithmetic evaluator.",
@@ -1337,8 +1337,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/Obstruction.lean: current repair/closure structure is reusable.",
-        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: finite constructive exactness examples already exist.",
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: current repair/closure structure is reusable.",
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean: finite constructive exactness examples already exist.",
         "Current AdmissionReplay target and checked-trace machinery should be inspected before creating another replay pipeline."
       ],
       "checks_required_before_adaptation": [
@@ -1426,8 +1426,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/CochainTransport.lean: structural transport requires explicit commutation hypotheses.",
-        "lean4/WitnessedDifference/BehavioralQuotient.lean: a task-respecting quotient must preserve the declared readout and action, not merely field hashes."
+        "fm/lean/Math/WitnessedDifference/CochainTransport.lean: structural transport requires explicit commutation hypotheses.",
+        "fm/lean/BehavioralQuotient.lean: a task-respecting quotient must preserve the declared readout and action, not merely field hashes."
       ],
       "checks_required_before_adaptation": [
         "Declare protected readouts and actual source/target actions.",
@@ -1982,7 +1982,7 @@
           "relationship": "Already names meron involutive cancellation. Compare the exact finite carrier and four laws before proposing another contract."
         },
         {
-          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "extent": "Read lines1-180.",
           "relationship": "An existing additive integer gauge normalization is present; it must not be conflated with finite signed-table involution or general fermion positivity. No claim these are equivalent."
         }
@@ -2366,7 +2366,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "extent": "Lines1-180 read in round2.",
           "relationship": "Existing exact gauge identities are available; a nilpotency test on one finite potential does not replace or extend those generic statements."
         }
@@ -2509,7 +2509,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "extent": "Read lines 1-180, including normal_after_shift, normal_is_idempotent, equal_normal_iff_gradient_difference and finite obstruction criterion.",
           "relationship": "Omega already contains explicit canonicalizer idempotence/completeness for integer tables; neither that result nor this module supplies a generic Hodge decomposition or LP certificate by itself."
         }
@@ -2627,7 +2627,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "lean4/ZeroEquivalence.lean",
+          "file": "fm/lean/Studies/ZeroEquivalence.lean",
           "extent": "Targeted declaration-line search only: unary_descends_iff, unary_no_factor_of_witness, binary_descends_iff and nonzero_collision_violates_irrefl. Proof bodies not reviewed and no Lean build.",
           "relationship": "unary_descends_iff and unary_no_factor_of_witness already express map-fiber readout descent/obstruction without the legacy kernel's extra row and authority machinery."
         },
@@ -2778,7 +2778,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "lean4/ZeroEquivalence.lean",
+          "file": "fm/lean/Studies/ZeroEquivalence.lean",
           "extent": "Descent/obstruction declaration lines inspected in round2; proof bodies not reviewed.",
           "relationship": "Existing mathematical descent predicates could specify a future checker, but do not imply that these SQL wrappers preserve their semantics."
         }
@@ -2872,7 +2872,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "lean4/ZeroEquivalence.lean",
+          "file": "fm/lean/Studies/ZeroEquivalence.lean",
           "extent": "Descent/refinement declaration-line search in round2 only.",
           "relationship": "Omega already studies implication under explicit refinement and readout assumptions. A contract-ID reachability graph is not a substitute for those theorem statements."
         }
@@ -3639,7 +3639,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             272,
             324
@@ -3934,7 +3934,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             101,
             121
@@ -3942,7 +3942,7 @@
           "fact": "Existing generic collision/descent theorem can host the max example."
         },
         {
-          "path": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+          "path": "fm/lean/BehavioralQuotient.lean",
           "lines": [
             28,
             70
@@ -4330,7 +4330,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "lines": [
             16,
             30
@@ -4338,7 +4338,7 @@
           "fact": "Already proves irreflexivity implies distinct witnessed endpoints and its exact universal characterization."
         },
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             88,
             121
@@ -4346,7 +4346,7 @@
           "fact": "Already proves unary descent iff fiber congruence and no-factor collision obstruction."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             272,
             338
@@ -4354,7 +4354,7 @@
           "fact": "Already contains integer triangle d1*d0 cancellation and explicit dual/residual obstruction results."
         },
         {
-          "path": "lean4/WitnessedDifference/CochainTransport.lean",
+          "path": "fm/lean/Math/WitnessedDifference/CochainTransport.lean",
           "lines": [
             6,
             36
@@ -5269,7 +5269,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             88,
             121
@@ -5277,7 +5277,7 @@
           "fact": "Existing factorization iff congruence and collision obstruction supply the abstract descent criterion."
         },
         {
-          "path": "lean4/WitnessedDifference/ProtectedCharacterQuotient.lean",
+          "path": "fm/lean/Math/WitnessedDifference/ProtectedCharacterQuotient.lean",
           "lines": [
             17,
             46
@@ -5486,7 +5486,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             19,
             62
@@ -5494,7 +5494,7 @@
           "fact": "Already owns repair quotient and closure-charge descent under explicit chain-law hypotheses."
         },
         {
-          "path": "lean4/WitnessedDifference/CochainTransport.lean",
+          "path": "fm/lean/Math/WitnessedDifference/CochainTransport.lean",
           "lines": [
             6,
             49
@@ -5502,7 +5502,7 @@
           "fact": "Already proves repair transport/reflection and conditional homotopy agreement."
         },
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             71,
             104
@@ -5678,7 +5678,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+          "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
           "fact": "Existing repository discusses bounded torsion examples; no Smith implementation was found by the scoped filename/symbol searches in current lean4/scripts/code/python/src. This is not a full repository absence claim."
         }
       ],
@@ -5757,7 +5757,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             17,
             22
@@ -5765,7 +5765,7 @@
           "fact": "Same column-potential normal formula, over Int rather than BigRational."
         },
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             59,
             90
@@ -6948,7 +6948,7 @@
           "fact": "Existing L1 replay checks a different certificate; reuse its ownership pattern, not its norm semantics."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "fact": "Current formal quotient claims do not establish this complete Euclidean Hodge decomposition merely by analogy."
         },
         {
@@ -7366,7 +7366,7 @@
           "fact": "Already contains exact weighted-L1 quotient solving and independent primal/dual replay."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             225,
             258
@@ -7374,7 +7374,7 @@
           "fact": "Already gives generic weak-duality certificate lower bounds and matching-witness optimality."
         },
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             198,
             216
@@ -7533,7 +7533,7 @@
           "fact": "Existing solver minimizes weighted L1 quotient distance; Hodge L2 decomposition is a different declared task, not a replacement."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             225,
             258
@@ -8447,7 +8447,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             106,
             120

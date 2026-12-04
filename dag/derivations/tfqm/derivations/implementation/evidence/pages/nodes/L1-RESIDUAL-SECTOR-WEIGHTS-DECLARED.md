@@ -59,9 +59,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.lean
 - counts toward the grade: no
 
-### Lean: `lean4/BornRedundancy.lean`
+### Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean`
 
-- file: [lean4/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
+- file: [fm/lean/Math/QuantumInfo/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
 - sha256 (`bytes`): `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b`
 - cited in: node.lean
 - replay: `verified`
@@ -74,9 +74,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, node.source
 - replay: `verified`

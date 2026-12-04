@@ -103,7 +103,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality"
    },
    "verdict": "DUPLICATE",
    "reason": "Same triangle weak duality and zero-gap certificate already in WdpBatch4."
@@ -120,7 +120,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
    },
    "verdict": "DUPLICATE",
    "reason": "Unit-weight triangle bound and attainment exist; weighted w_min form is a trivial rescaling."
@@ -137,7 +137,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle"
    },
    "verdict": "DUPLICATE",
    "reason": "Special case of triangle weighted weak duality with capacity |c|; not the general Hoelder theorem (ledger LpC-T3 agrees)."
@@ -356,7 +356,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Instance of the existing general theorem; worth stating as the degree-separation consequence using Omega's lemma."
@@ -390,7 +390,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as LGGR-03/pd-context-fingerprint and pd-pair-lggr-obstruction."
@@ -525,7 +525,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:d2_zero_unrestricted (b^2=0 only, Int)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean:d2_zero_unrestricted (b^2=0 only, Int)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Cup/Leibniz/D^2=[K,-] are absent from Omega; heavy Mathlib port, best after the triple/quad slice."
@@ -576,7 +576,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Product-projection instance of the general pair obstruction."
@@ -590,7 +590,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as LGGR-03/pd-quotient-kernel."
@@ -606,7 +606,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope (commutative)"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope (commutative)"
    },
    "verdict": "REFERENCE",
    "reason": "Noncommutative telescoping; only useful with the DGA slice."

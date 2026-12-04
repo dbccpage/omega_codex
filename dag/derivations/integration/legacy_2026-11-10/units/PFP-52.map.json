@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin (DER-11)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:oq06_history_report_criterion_fin (DER-11)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "As an iff for query tasks (the seed asks x+y) it is false; Omega's fiber-constancy criterion is the correct form; a small Int countermodel is worth adding."
@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction; lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+    "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction; fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the 3-cycle obstruction and the necessity direction over Int; the general n-cycle iff (with constructed potential) is absent."
@@ -49,7 +49,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (TFQ-0627)"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (TFQ-0627)"
    },
    "verdict": "DUPLICATE",
    "reason": "Triangle frustration is already proved in Omega; negative-cycle duality is only named, not checked, here."
@@ -65,7 +65,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (DER-13)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (DER-13)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already constructs H1 = C1/im d0 with kappa exactness and a vortex non-exact witness."
@@ -130,7 +130,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound,matching_certificate_is_optimal (DER-51)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound,matching_certificate_is_optimal (DER-51)"
    },
    "verdict": "DUPLICATE",
    "reason": "The l1 weak-duality certificate is in Omega; Farkas soundness is already queued as L57-research-12/m114-farkas-soundness. Rest are textbook names."

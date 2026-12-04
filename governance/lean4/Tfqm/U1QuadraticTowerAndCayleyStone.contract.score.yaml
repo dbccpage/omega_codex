@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
+  "artifact": "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
+      "path": "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
       "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "mul_assoc"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean at sha256 e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean at sha256 e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
+        "path": "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
         "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
       }
     ]
@@ -475,10 +475,104 @@
       "original_paths": [
         "lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean"
       ]
+    },
+    {
+      "bytes": 2242,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean\",\n    \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:U1QuadraticTowerAndCayleyStone\",\n  \"symbols\": [\n    \"QuadExt\",\n    \"ofBase\",\n    \"radGen\",\n    \"conj\",\n    \"norm\",\n    \"instCommRing\",\n    \"radGen_sq\",\n    \"mul_conj_eq_norm\",\n    \"ofBase_add\",\n    \"ofBase_sub\",\n    \"ofBase_mul\",\n    \"ofBase_one\",\n    \"HalfAngleState\",\n    \"radicand\",\n    \"NextRing\",\n    \"nextC\",\n    \"nextS\",\n    \"nextW\",\n    \"nextV\",\n    \"nextHalf\",\n    \"next_on_circle\",\n    \"next_double_re\",\n    \"next_double_im\",\n    \"next_w_inv\",\n    \"next_v_inv\",\n    \"next_half_inv\",\n    \"step\",\n    \"next_radical_components\",\n    \"ringCircleMul\",\n    \"iterCircleSq\",\n    \"map_ringCircleMul\",\n    \"map_iterCircleSq\",\n    \"u345BaseState\",\n    \"TowerNode\",\n    \"TowerRing\",\n    \"instCommRingTowerRing\",\n    \"towerCirclePoint\",\n    \"embedRatTower\",\n    \"towerState_on_circle\",\n    \"towerCirclePoint_sq_eq_prev\",\n    \"towerState_pow_two_pow_eq_u345\",\n    \"tower_level_one_explicit\",\n    \"tower_level_two_radicand_and_sine\",\n    \"GaussRat\",\n    \"zero\",\n    \"one\",\n    \"iUnit\",\n    \"ofRat\",\n    \"normSq\",\n    \"Mat2Qi\",\n    \"idMat\",\n    \"negIdMat\",\n    \"dagger\",\n    \"mul\",\n    \"smulRat\",\n    \"tr\",\n    \"det\",\n    \"ofHermitian\",\n    \"ofHermitian_dagger\",\n    \"mul_assoc\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean at sha256 e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean\",\n      \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
+          "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:U1QuadraticTowerAndCayleyStone",
+        "symbols": [
+          "QuadExt",
+          "ofBase",
+          "radGen",
+          "conj",
+          "norm",
+          "instCommRing",
+          "radGen_sq",
+          "mul_conj_eq_norm",
+          "ofBase_add",
+          "ofBase_sub",
+          "ofBase_mul",
+          "ofBase_one",
+          "HalfAngleState",
+          "radicand",
+          "NextRing",
+          "nextC",
+          "nextS",
+          "nextW",
+          "nextV",
+          "nextHalf",
+          "next_on_circle",
+          "next_double_re",
+          "next_double_im",
+          "next_w_inv",
+          "next_v_inv",
+          "next_half_inv",
+          "step",
+          "next_radical_components",
+          "ringCircleMul",
+          "iterCircleSq",
+          "map_ringCircleMul",
+          "map_iterCircleSq",
+          "u345BaseState",
+          "TowerNode",
+          "TowerRing",
+          "instCommRingTowerRing",
+          "towerCirclePoint",
+          "embedRatTower",
+          "towerState_on_circle",
+          "towerCirclePoint_sq_eq_prev",
+          "towerState_pow_two_pow_eq_u345",
+          "tower_level_one_explicit",
+          "tower_level_two_radicand_and_sine",
+          "GaussRat",
+          "zero",
+          "one",
+          "iUnit",
+          "ofRat",
+          "normSq",
+          "Mat2Qi",
+          "idMat",
+          "negIdMat",
+          "dagger",
+          "mul",
+          "smulRat",
+          "tr",
+          "det",
+          "ofHermitian",
+          "ofHermitian_dagger",
+          "mul_assoc"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean at sha256 e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
+            "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+          }
+        ]
+      },
+      "sha256": "8498c11883ac5195ab8c0dce5f32146a003cf689960228792bacba06e7a8eaf2"
     }
   ],
-  "current_contract": "3792f5d5e665c8d7ed1b8c82771ffea9fd5b8331ff00ae3244c90ed50ab56d0e",
-  "current_scoring": "13dda79e192b1a0af0fe6f4e98d79b05eec1d44d149dc281a43de3568f4283e7",
+  "current_contract": "8498c11883ac5195ab8c0dce5f32146a003cf689960228792bacba06e7a8eaf2",
+  "current_scoring": "19203ade24490bfc04577a529de04f671cca2d0c5aa054f940629dd5e2ee2b70",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/U1QuadraticTowerAndCayleyStone.lean.contract.yaml": "72eec3ef750dee596cd778f8c603dbeb5cfec5507910708ea6467f4543488fc5",
@@ -746,6 +840,57 @@
       "original_paths": [
         "lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean"
       ]
+    },
+    {
+      "bytes": 1191,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean\",\n    \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 909,\n    \"size_bytes\": 41526,\n    \"theorem_count\": 45,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 96\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean\",\n      \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
+          "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 909,
+          "size_bytes": 41526,
+          "theorem_count": 45,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 96
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean",
+            "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+          }
+        ]
+      },
+      "sha256": "19203ade24490bfc04577a529de04f671cca2d0c5aa054f940629dd5e2ee2b70"
     }
   ]
 }

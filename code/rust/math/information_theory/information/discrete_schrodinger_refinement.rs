@@ -1,5 +1,5 @@
 //! Exact rational and cyclotomic-quotient oracle for Test 1a (`DER-15000`, `DER-15001`, `DER-15002`,
-//! `OWE-120`), mirroring `lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean`.
+//! `OWE-120`), mirroring `fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean`.
 //!
 //! Contents:
 //! - **`DER-15000`**: Constructive Gauss-Jordan resolvent `(I + i tau H_N / 2)^{-1}` and Cayley

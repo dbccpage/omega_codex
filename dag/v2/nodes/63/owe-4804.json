@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24804. Recovered claim (low value): Transpose map is not CP: exact Choi PSD test refuses it with a replayed negative vector Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row exact_channel.rs. The reader could not decide whether a node carries it (lean4/WitnessedDifference/LocalTomographyTensor.lean (partial-transpose countermodels in DER-259; not the same statement)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e75a545b16a508f14d4cfdc2e24c232a86dac39596e3d097a39d12c077dd72cf",
+  "statement": "Discharged by DER-24804. Recovered claim (low value): Transpose map is not CP: exact Choi PSD test refuses it with a replayed negative vector Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row exact_channel.rs. The reader could not decide whether a node carries it (fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean (partial-transpose countermodels in DER-259; not the same statement)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2bad8172d7dc5473a77aea1df40932f7ef151cffa98580a1117d0ce3fac43627",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

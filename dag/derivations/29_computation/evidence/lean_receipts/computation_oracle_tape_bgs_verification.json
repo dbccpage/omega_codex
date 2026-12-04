@@ -34,7 +34,7 @@
     "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
     "lean4/Computation/UnaryWitnessBudget.lean": "579e8cfd822747c4811da5172ccf4afc559ba7b21f9a08632bd5b8e7f08ed95e",
     "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
-    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+    "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

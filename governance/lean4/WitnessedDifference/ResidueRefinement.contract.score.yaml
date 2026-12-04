@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ResidueRefinement.lean",
+  "artifact": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "path": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
       "sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ResidueRefinement.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ResidueRefinement.lean",
+        "path": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
         "sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ResidueRefinement.lean (3474 lines, 163418 bytes): 134 theorems/lemmas, 60 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/ResidueRefinement.lean (3474 lines, 163418 bytes): 134 theorems/lemmas, 60 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "443dbf5505ada78737b9ef1efd301e7e6ca121701434b5000af70d5a8cb3b2a0"
+    },
+    {
+      "bytes": 2709,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ResidueRefinement.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ResidueRefinement.lean\",\n    \"sha256\": \"c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ResidueRefinement.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ResidueRefinement.lean\",\n      \"sha256\": \"c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/ResidueRefinement.lean (3474 lines, 163418 bytes): 134 theorems/lemmas, 60 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"perm_sum_map\",\n    \"sum_map_le_sum_map\",\n    \"sum_map_eq_sum_map\",\n    \"sum_map_add\",\n    \"sum_map_const\",\n    \"sum_map_mul_left\",\n    \"sum_map_eq_zero_iff\",\n    \"sum_map_strict_drop_one\",\n    \"sum_map_strict_drop_two\",\n    \"filter_length_le_of_imp\",\n    \"filter_length_lt_of_imp\",\n    \"filter_length_add_not\",\n    \"filter_eq_of_pred_eq\",\n    \"filter_length_eq_zero_iff\",\n    \"foldl_max_ge_init\",\n    \"foldl_max_ge_mem\",\n    \"foldl_max_le\",\n    \"nodup_get_inj\",\n    \"eraseFirst\",\n    \"perm_cons_eraseFirst\",\n    \"perm_of_nodup_mem_iff\",\n    \"nodup_length_le_of_subset\",\n    \"nodup_flatMap_of_disjoint\",\n    \"find\",\n    \"nat_le_two_pow\",\n    \"Fam\",\n    \"appendReport\",\n    \"same_appendReport_iff\",\n    \"sameBool\",\n    \"sameBool_eq_true_iff\",\n    \"same_refl\",\n    \"same_symm\",\n    \"same_trans\",\n    \"residueCount\",\n    \"fibreOf\",\n    \"mem_fibreOf_iff\",\n    \"fibreOf_eq_of_same\",\n    \"isClassRep\",\n    \"isClassRep_eq_true_iff\",\n    \"classReps\",\n    \"classCount\",\n    \"SeparatingStep\",\n    \"residueCount_eq_zero_iff_recoverable\",\n    \"boundary_cases_residue_and_class\",\n    \"residueCount_append_le\",\n    \"classCount_le_n\",\n    \"classCount_append_ge\",\n    \"findLeastFrom\",\n    \"findLeastFrom_spec\",\n    \"leastInPred\",\n    \"leastInPred_spec\",\n    \"separatingStep_progress\",\n    \"firstConflictPair\",\n    \"firstConflictPair_some_of_pos\",\n    \"firstConflictIndicator\",\n    \"firstConflictIndicator_separating\",\n    \"runPolicy\",\n    \"continuation_policy_terminates_le_n_sub_classCount\",\n    \"singletonPrefix\",\n    \"idReadout\",\n    \"singletonPrefix_same_iff\",\n    \"finRange_ge_count\",\n    \"singletonPrefix_residueCount\",\n    \"singletonPrefix_sharp_n_sub_one\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
+          "sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ResidueRefinement.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
+            "sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/ResidueRefinement.lean (3474 lines, 163418 bytes): 134 theorems/lemmas, 60 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "perm_sum_map",
+          "sum_map_le_sum_map",
+          "sum_map_eq_sum_map",
+          "sum_map_add",
+          "sum_map_const",
+          "sum_map_mul_left",
+          "sum_map_eq_zero_iff",
+          "sum_map_strict_drop_one",
+          "sum_map_strict_drop_two",
+          "filter_length_le_of_imp",
+          "filter_length_lt_of_imp",
+          "filter_length_add_not",
+          "filter_eq_of_pred_eq",
+          "filter_length_eq_zero_iff",
+          "foldl_max_ge_init",
+          "foldl_max_ge_mem",
+          "foldl_max_le",
+          "nodup_get_inj",
+          "eraseFirst",
+          "perm_cons_eraseFirst",
+          "perm_of_nodup_mem_iff",
+          "nodup_length_le_of_subset",
+          "nodup_flatMap_of_disjoint",
+          "find",
+          "nat_le_two_pow",
+          "Fam",
+          "appendReport",
+          "same_appendReport_iff",
+          "sameBool",
+          "sameBool_eq_true_iff",
+          "same_refl",
+          "same_symm",
+          "same_trans",
+          "residueCount",
+          "fibreOf",
+          "mem_fibreOf_iff",
+          "fibreOf_eq_of_same",
+          "isClassRep",
+          "isClassRep_eq_true_iff",
+          "classReps",
+          "classCount",
+          "SeparatingStep",
+          "residueCount_eq_zero_iff_recoverable",
+          "boundary_cases_residue_and_class",
+          "residueCount_append_le",
+          "classCount_le_n",
+          "classCount_append_ge",
+          "findLeastFrom",
+          "findLeastFrom_spec",
+          "leastInPred",
+          "leastInPred_spec",
+          "separatingStep_progress",
+          "firstConflictPair",
+          "firstConflictPair_some_of_pos",
+          "firstConflictIndicator",
+          "firstConflictIndicator_separating",
+          "runPolicy",
+          "continuation_policy_terminates_le_n_sub_classCount",
+          "singletonPrefix",
+          "idReadout",
+          "singletonPrefix_same_iff",
+          "finRange_ge_count",
+          "singletonPrefix_residueCount",
+          "singletonPrefix_sharp_n_sub_one"
+        ]
+      },
+      "sha256": "15e2af66d571637567568cd338956f9f935bbf440bf51246b8381a0c8dce3b42"
     }
   ],
-  "current_contract": "443dbf5505ada78737b9ef1efd301e7e6ca121701434b5000af70d5a8cb3b2a0",
-  "current_scoring": "93f16dc85f59f6b5e1c10fb22c77fffad25afaefb68b3fa4db49e3ca67185f61",
+  "current_contract": "15e2af66d571637567568cd338956f9f935bbf440bf51246b8381a0c8dce3b42",
+  "current_scoring": "51cafb2aa2e1fd2e6805f51383304a7fe066a1a09ef59b40292a1493c4f9b3ee",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "93f16dc85f59f6b5e1c10fb22c77fffad25afaefb68b3fa4db49e3ca67185f61"
+    },
+    {
+      "bytes": 1043,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ResidueRefinement.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ResidueRefinement.lean\",\n    \"sha256\": \"c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ResidueRefinement.lean\",\n      \"sha256\": \"c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 60,\n    \"line_count\": 3474,\n    \"size_bytes\": 163418,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 134\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
+          "sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
+            "sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 60,
+          "line_count": 3474,
+          "size_bytes": 163418,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 134
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "51cafb2aa2e1fd2e6805f51383304a7fe066a1a09ef59b40292a1493c4f9b3ee"
     }
   ]
 }

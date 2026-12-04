@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/NativeFutureCompression.lean",
+  "source": "fm/lean/Math/WitnessedDifference/NativeFutureCompression.lean",
   "source_sha256": "c58fab03c2f6e34b1eca0bbb97376276eeb5ac27c7b5e24072dbac4ac1963988",
   "direct_imports": {},
   "import_closure": {},

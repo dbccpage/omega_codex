@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
+  "artifact": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
+      "path": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
       "sha256": "e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/RationalEntropy.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
+        "path": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
         "sha256": "e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeTwo/RationalEntropy.lean (93 lines, 3902 bytes): 6 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean (93 lines, 3902 bytes): 6 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -76,10 +76,51 @@
         ]
       },
       "sha256": "40caa95f6c66f2bebad17f75c624befc9635f780afa3ebab795a26fe175a1097"
+    },
+    {
+      "bytes": 1259,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean\",\n    \"sha256\": \"e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/RationalEntropy.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean\",\n      \"sha256\": \"e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean (93 lines, 3902 bytes): 6 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"oddSeries\",\n    \"geometric_tail_enclosure\",\n    \"positive_denominator_bound\",\n    \"seriesState\",\n    \"split_truncation\",\n    \"series_state_positive\",\n    \"entropy_tail_at_cut\",\n    \"log_two_endpoints\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
+          "sha256": "e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/RationalEntropy.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
+            "sha256": "e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean (93 lines, 3902 bytes): 6 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "oddSeries",
+          "geometric_tail_enclosure",
+          "positive_denominator_bound",
+          "seriesState",
+          "split_truncation",
+          "series_state_positive",
+          "entropy_tail_at_cut",
+          "log_two_endpoints"
+        ]
+      },
+      "sha256": "bbeb53fe481cd29ec578a3916b2e1e155079b46ee33fd561b5f7088a3b4da22c"
     }
   ],
-  "current_contract": "40caa95f6c66f2bebad17f75c624befc9635f780afa3ebab795a26fe175a1097",
-  "current_scoring": "581e8279379271bb600de20365f28f8529222bdc9e3b17894553e39223d72ad9",
+  "current_contract": "bbeb53fe481cd29ec578a3916b2e1e155079b46ee33fd561b5f7088a3b4da22c",
+  "current_scoring": "64c7bb0f9dc5fac2455dd75c172db7b5bfe32296287d330a74390a2b3e5713f1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -133,6 +174,56 @@
         "score_token": null
       },
       "sha256": "581e8279379271bb600de20365f28f8529222bdc9e3b17894553e39223d72ad9"
+    },
+    {
+      "bytes": 1040,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean\",\n    \"sha256\": \"e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean\",\n      \"sha256\": \"e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 93,\n    \"size_bytes\": 3902,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 6\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
+          "sha256": "e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
+            "sha256": "e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 93,
+          "size_bytes": 3902,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 6
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "64c7bb0f9dc5fac2455dd75c172db7b5bfe32296287d330a74390a2b3e5713f1"
     }
   ]
 }

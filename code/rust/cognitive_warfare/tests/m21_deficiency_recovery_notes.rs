@@ -193,7 +193,7 @@ fn read_and_bind_m21() {
     assert_eq!(SUITES.iter().map(|&(_, _, old)| old).sum::<usize>(), 99);
 
     let root = root();
-    assert!(root.join("lean4/CognitiveWarfare/Source/BoundedLoss.lean").is_file());
+    assert!(root.join("fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean").is_file());
     assert!(!root.join("lean4/CognitiveWarfare/Source/WeightedProfileDefect.lean").exists());
     // Distinguish genuine absence from a dangling link or a metadata error.
     assert!(matches!(

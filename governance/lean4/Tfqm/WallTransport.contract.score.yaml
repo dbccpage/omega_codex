@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WallTransport.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/WallTransport.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WallTransport.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/WallTransport.lean",
       "sha256": "48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa",
       "language": "Lean 4"
     },
@@ -33,7 +33,7 @@
       "transport_invariance_of_universal_no_fourth_basis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WallTransport.lean at sha256 48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/WallTransport.lean at sha256 48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -42,7 +42,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WallTransport.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/WallTransport.lean",
         "sha256": "48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa"
       }
     ]
@@ -191,10 +191,63 @@
       "original_paths": [
         "lean4/Tfqm/WallTransport.lean"
       ]
+    },
+    {
+      "bytes": 1749,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/WallTransport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/WallTransport.lean\",\n    \"sha256\": \"48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WallTransport\",\n  \"symbols\": [\n    \"CurvatureCarrier\",\n    \"CurvatureSpace\",\n    \"HasCurvatureBound\",\n    \"no_fourth_basis_of_pos_curvature\",\n    \"WallStep\",\n    \"IsAdmissible\",\n    \"curvature_mass_non_collapse\",\n    \"no_fourth_basis_of_admissible_wall_transport\",\n    \"isometric_wall_transport_conserves_bound\",\n    \"WallPath\",\n    \"chained_wall_transport_non_collapse\",\n    \"no_fourth_basis_of_chained_admissible_wall_transport\",\n    \"CurvatureCollapse\",\n    \"curvature_collapse_iff_has_fourth_basis\",\n    \"no_fourth_basis_iff_no_curvature_collapse\",\n    \"no_collapse_of_pos_bound\",\n    \"curvature_transport_dichotomy\",\n    \"wall_certified_of_curvature_bound\",\n    \"transport_invariance_of_universal_no_fourth_basis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/WallTransport.lean at sha256 48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/WallTransport.lean\",\n      \"sha256\": \"48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/WallTransport.lean",
+          "sha256": "48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WallTransport",
+        "symbols": [
+          "CurvatureCarrier",
+          "CurvatureSpace",
+          "HasCurvatureBound",
+          "no_fourth_basis_of_pos_curvature",
+          "WallStep",
+          "IsAdmissible",
+          "curvature_mass_non_collapse",
+          "no_fourth_basis_of_admissible_wall_transport",
+          "isometric_wall_transport_conserves_bound",
+          "WallPath",
+          "chained_wall_transport_non_collapse",
+          "no_fourth_basis_of_chained_admissible_wall_transport",
+          "CurvatureCollapse",
+          "curvature_collapse_iff_has_fourth_basis",
+          "no_fourth_basis_iff_no_curvature_collapse",
+          "no_collapse_of_pos_bound",
+          "curvature_transport_dichotomy",
+          "wall_certified_of_curvature_bound",
+          "transport_invariance_of_universal_no_fourth_basis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/WallTransport.lean at sha256 48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/WallTransport.lean",
+            "sha256": "48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa"
+          }
+        ]
+      },
+      "sha256": "8be0ca56099080f81353642fdd1072d687a5706366f29c21a5a41ec79e2ef7a3"
     }
   ],
-  "current_contract": "06530a832f96e30d36562ded55b0e30cca6579672b70de26f1ee7ee73460c9f5",
-  "current_scoring": "2d8993d254c195a00f42fe2118d9db5259f0169ae7f765f128b8bdece04ff92d",
+  "current_contract": "8be0ca56099080f81353642fdd1072d687a5706366f29c21a5a41ec79e2ef7a3",
+  "current_scoring": "a1bbbcb500263155210948f44f975839bf0bc6bceedabf980ba09022df737477",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -351,6 +404,57 @@
       "original_paths": [
         "lean4/Tfqm/WallTransport.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/WallTransport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/WallTransport.lean\",\n    \"sha256\": \"48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 322,\n    \"size_bytes\": 14210,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/WallTransport.lean\",\n      \"sha256\": \"48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/WallTransport.lean",
+          "sha256": "48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 322,
+          "size_bytes": 14210,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/WallTransport.lean",
+            "sha256": "48c482beea9e0432abbfc7df6c538973721eea49b7f24a78f49dc9a6e10932aa"
+          }
+        ]
+      },
+      "sha256": "a1bbbcb500263155210948f44f975839bf0bc6bceedabf980ba09022df737477"
     }
   ]
 }

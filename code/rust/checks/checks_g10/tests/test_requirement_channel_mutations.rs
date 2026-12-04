@@ -10,7 +10,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/RequirementChannel.lean"],
+    sources: &["fm/lean/Studies/RequirementChannel.lean"],
     mutant_file: "RequirementChannelMutant.lean",
     lake_build: Some("InternalMetatheory"),
     timeout: Timeout::None,

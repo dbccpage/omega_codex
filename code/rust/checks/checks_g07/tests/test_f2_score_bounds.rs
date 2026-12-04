@@ -14,7 +14,7 @@ use std::{collections::BTreeSet, path::Path, process::Command, sync::OnceLock, t
 
 const DIR: &str = "dag/derivations/09_information/f2_score_bounds";
 const H: Harness = Harness::new(
-    "lean4/WitnessedDifference/F2/ScoreBounds.lean",
+    "fm/lean/Math/WitnessedDifference/F2/ScoreBounds.lean",
     "ScoreBoundsMutant.lean",
 );
 
@@ -112,7 +112,7 @@ const MUTANTS: &[Mutation] = &[
 ];
 
 const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v22/f2_score_bounds.json";
-const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean";
+const ORACLE_SOURCE: &str = "fm/lean/ProofChecks/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
     lggr_custody::read_verified_input(root, REPLAY_MANIFEST, ORACLE_SOURCE)
@@ -228,11 +228,11 @@ fn source_custody_and_anchors() {
         "code/rust/checks/common/lib.rs",
         "code/rust/math/information_theory/information/f2_score_bounds.rs",
         "code/rust/math/information_theory/information/ordered_field_calculus.rs",
-        "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
+        "fm/lean/Math/WitnessedDifference/F2/DyadicSchedules.lean",
         "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
-        "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
-        "lean4/WitnessedDifference/F2/IntervalDomain.lean",
-        "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+        "fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean",
+        "fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean",
+        "fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean",
         "dag/derivations/09_information/f2_minimum_polynomial/sources.json",
         "lakefile.toml",
         "lean-toolchain",
@@ -257,7 +257,7 @@ fn source_custody_and_anchors() {
     ] {
         expected.insert(format!("lean4/WitnessedDifference/{name}.lean"));
     }
-    expected.insert("lean4/WitnessedDifference/F2/ScoreBounds.lean".to_owned());
+    expected.insert("fm/lean/Math/WitnessedDifference/F2/ScoreBounds.lean".to_owned());
     for name in [
         "axioms.txt",
         "theorem_types.txt",

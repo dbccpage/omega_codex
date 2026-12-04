@@ -215,7 +215,7 @@ const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.ProductOfExperts"),
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
         "PoeMutant.lean",
     )
 };

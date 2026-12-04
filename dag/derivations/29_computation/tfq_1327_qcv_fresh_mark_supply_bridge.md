@@ -35,8 +35,8 @@ rounds_le_budget and budget_exhausted state only arithmetic about sums and bound
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcRepairQueue.lean::rounds_le_budget`
-- `lean4/QcRepairQueue.lean::budget_exhausted`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::rounds_le_budget`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::budget_exhausted`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::rounds_upper_bound`

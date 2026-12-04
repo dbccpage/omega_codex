@@ -1,6 +1,6 @@
 //! DER-11514 (`OWE-3012..3018`). Classical-branch residual and Madelung identity over `Q(i)[[x]]`.
 //!
-//! Mirrors `lean4/PhaseKernels/ClassicalBranchResidual.lean`:
+//! Mirrors `fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean`:
 //! - exact formal power series over `Q(i)` truncated at degree `cap`;
 //! - 1D stationary/time-dependent Madelung identity and stationary Gaussian-at-rest series
 //!   `a(x) = sum_{m>=0} (-1/(4 sigma^2))^m / m! * x^(2m)`, where `H = 0` and `C = 0` at `phi = 0, V = 0`,
@@ -130,7 +130,7 @@ pub fn gauss_series(sigma: &BigRational, len: usize) -> TruncSeriesQi {
 }
 
 /// Stationary 1D Schrodinger residual `+(hbar^2 / (2 m)) a''(x) - V(x) a(x)` at `phi = 0, dt = 0`
-/// (matching `schrodRes` in `lean4/PhaseKernels/ClassicalBranchResidual.lean`: `i hbar dt psi + (hbar^2/(2m)) dx^2 psi - V psi`).
+/// (matching `schrodRes` in `fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean`: `i hbar dt psi + (hbar^2/(2m)) dx^2 psi - V psi`).
 /// Output has `len - 2` exact coefficients.
 pub fn stationary_schrod_residual(
     mass: &BigRational,

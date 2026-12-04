@@ -4,7 +4,7 @@
   "checked_at": "2026-10-25",
   "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
   "result": "Narrowed to two integer readings. topo = (1, 0) and andreev = (1, 1) differ by (0, -1). The first coordinate sends that difference to 0 and both readings to 1. The second coordinate sends the difference to -1 and the readings to 0 and 1. The 2026-10-25 lake build of MajoranaOpenEvidenceAdequacy exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
-  "proof_boundary": "This receipt records that lean4/MajoranaOpenEvidenceAdequacy.lean type-checks with no Mathlib import. The proved arithmetic is the coordinate difference of two pairs and the two coordinate projections. No laboratory protocol, density operator, or physical measurement map is in the module. The node stays OPEN.",
+  "proof_boundary": "This receipt records that fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean type-checks with no Mathlib import. The proved arithmetic is the coordinate difference of two pairs and the two coordinate projections. No laboratory protocol, density operator, or physical measurement map is in the module. The node stays OPEN.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -25,7 +25,7 @@
       {
         "module": "MajoranaOpenEvidenceAdequacy",
         "dag_node": "MAJ-OPEN-EVIDENCE-ADEQUACY",
-        "source": "lean4/MajoranaOpenEvidenceAdequacy.lean",
+        "source": "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean",
         "sha256": "e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64",
         "sha256_after_build": "e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64",
         "source_unchanged_during_build": true,

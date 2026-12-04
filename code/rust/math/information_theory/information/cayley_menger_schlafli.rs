@@ -14,9 +14,9 @@
 //!
 //! Lean 4.33.0 core modules mirrored:
 //! - `WitnessedDifference.CayleyMengerSchlafli`
-//!   (`lean4/WitnessedDifference/CayleyMengerSchlafli.lean`, radian units)
+//!   (`fm/lean/CayleyMengerSchlafli.lean`, radian units)
 //! - `WitnessedDifference.CurvatureRefinement`
-//!   (`lean4/WitnessedDifference/CurvatureRefinement.lean`, full-turn units)
+//!   (`fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean`, full-turn units)
 //!
 //! Exact `BigInt` / `BigRational` / certified rational-interval arithmetic only; zero floats;
 //! 100% checked arithmetic, `try_from` conversions, and bounds-checked slice lookups returning

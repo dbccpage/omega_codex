@@ -20,7 +20,7 @@
       {
         "module": "ReportFiberDescent",
         "dag_node": "PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER",
-        "source": "lean4/ReportFiberDescent.lean",
+        "source": "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
         "sha256": "10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237",
         "sha256_after_build": "10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237",
         "source_unchanged_during_build": true,

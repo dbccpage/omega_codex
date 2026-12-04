@@ -12,7 +12,7 @@
   {
     "id": "F-RING",
     "statement": "sqrt(rho), 1/rho and exp(iS/hbar) enter only as ring elements with supplied laws a*a = rho, rho*rho_i = 1, D E = (i/hbar)(D S) E. The law a*ai = 1 means rho is nowhere zero (no nodes), so nodal states are not covered.",
-    "source": "lean4/ClassicalActionWave.lean setting; Smolin 2015, arXiv:1506.02938 v1, eqs. 50-54",
+    "source": "fm/lean/Math/Analysis/ClassicalActionWave.lean setting; Smolin 2015, arXiv:1506.02938 v1, eqs. 50-54",
     "coda_layer": "CS",
     "budget": null,
     "mark": "OPEN",

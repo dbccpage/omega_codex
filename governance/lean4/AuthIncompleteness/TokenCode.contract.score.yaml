@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/AuthIncompleteness/TokenCode.lean",
+  "artifact": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/AuthIncompleteness/TokenCode.lean",
+      "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
       "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
       "language": "Lean 4"
     },
@@ -31,7 +31,7 @@
       "invalid_move_tag_is_rejected"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/AuthIncompleteness/TokenCode.lean at sha256 462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a.",
+      "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/TokenCode.lean at sha256 462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -40,13 +40,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/AuthIncompleteness/TokenCode.lean",
+        "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
         "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a"
       }
     ]
   },
-  "current_contract": "9fe99bde7fd98d01d02c64af0bf4d36c89dfca774f0213bfdf7914022f447856",
-  "current_scoring": "b91793614e4efbda1edb180b6426740eb3c8032070070f5efebb7dd74b6bcec0",
+  "current_contract": "748ff9102b16f0ae942105b11c20024afaaa3ea68ed4dc342394fb5f0ca4e987",
+  "current_scoring": "8578ece1f87f9119012c6e80301cb045a225207c9ad12e81de4707f862993767",
   "contract_history": [
     {
       "sha256": "abf85377b64d29a47b7b10dd2ec316129e1b8e2c4f007c0874f936c4dbcc5fb0",
@@ -143,6 +143,57 @@
       "original_paths": [
         "lean4/AuthIncompleteness/TokenCode.lean"
       ]
+    },
+    {
+      "bytes": 1584,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/TokenCode.lean\",\n    \"sha256\": \"462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AuthIncompleteness:TokenCode\",\n  \"symbols\": [\n    \"encodeTapeSymbol\",\n    \"decodeTapeSymbol\",\n    \"encodeMove\",\n    \"decodeMove\",\n    \"encodeRule\",\n    \"encodeRules\",\n    \"decodeRules\",\n    \"encodeMachine\",\n    \"decodeMachine\",\n    \"decodeTapeSymbol_encodeTapeSymbol\",\n    \"decodeMove_encodeMove\",\n    \"decodeRules_encodeRules\",\n    \"decodeMachine_encodeMachine\",\n    \"empty_machine_code_is_rejected\",\n    \"truncated_rule_code_is_rejected\",\n    \"invalid_symbol_tag_is_rejected\",\n    \"invalid_move_tag_is_rejected\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/TokenCode.lean at sha256 462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/TokenCode.lean\",\n      \"sha256\": \"462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
+          "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:TokenCode",
+        "symbols": [
+          "encodeTapeSymbol",
+          "decodeTapeSymbol",
+          "encodeMove",
+          "decodeMove",
+          "encodeRule",
+          "encodeRules",
+          "decodeRules",
+          "encodeMachine",
+          "decodeMachine",
+          "decodeTapeSymbol_encodeTapeSymbol",
+          "decodeMove_encodeMove",
+          "decodeRules_encodeRules",
+          "decodeMachine_encodeMachine",
+          "empty_machine_code_is_rejected",
+          "truncated_rule_code_is_rejected",
+          "invalid_symbol_tag_is_rejected",
+          "invalid_move_tag_is_rejected"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/TokenCode.lean at sha256 462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
+            "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a"
+          }
+        ]
+      },
+      "sha256": "748ff9102b16f0ae942105b11c20024afaaa3ea68ed4dc342394fb5f0ca4e987"
     }
   ],
   "scoring_history": [
@@ -241,6 +292,57 @@
       "original_paths": [
         "lean4/AuthIncompleteness/TokenCode.lean"
       ]
+    },
+    {
+      "bytes": 1193,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/TokenCode.lean\",\n    \"sha256\": \"462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 174,\n    \"size_bytes\": 6460,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 17\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/TokenCode.lean\",\n      \"sha256\": \"462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
+          "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 174,
+          "size_bytes": 6460,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 17
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
+            "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a"
+          }
+        ]
+      },
+      "sha256": "8578ece1f87f9119012c6e80301cb045a225207c9ad12e81de4707f862993767"
     }
   ],
   "legacy_paths": {

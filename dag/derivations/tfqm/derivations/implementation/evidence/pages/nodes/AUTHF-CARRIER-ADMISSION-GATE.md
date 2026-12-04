@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/CarrierAdmissionGate.lean`
+### Lean: `fm/lean/Studies/CarrierAdmissionGate.lean`
 
-- file: [lean4/CarrierAdmissionGate.lean](../../../../../../lean4/CarrierAdmissionGate.lean)
+- file: [fm/lean/Studies/CarrierAdmissionGate.lean](../../../../../../lean4/CarrierAdmissionGate.lean)
 - sha256 (`bytes`): `b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_authf-carrier-admission-gate_lean_replay.json (CarrierAdmissionGate), receipt dag/derivations/evidence/lean_receipts/pr_372_review_replay.json (CarrierAdmissionGate), record TFQ-1362
 - replay: `verified`

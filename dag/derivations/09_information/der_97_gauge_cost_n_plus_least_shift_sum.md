@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.GaugeCostDistance"
-lean_file: "lean4/WitnessedDifference/GaugeCostDistance.lean"
+lean_file: "fm/lean/WitnessedDifference/GaugeCostDistance.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_gauge_cost_distance_verification.json"
 parents:
   - "OWE-01"
@@ -77,7 +77,7 @@ Step 10 (seed 22 against seed 23, bridges). `two_additions_undo3` (`G.n = 2`): t
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.GaugeCostDistance` in `lean4/WitnessedDifference/GaugeCostDistance.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_gauge_cost_distance_verification.json`: the receipt records 181 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 137; none: 25; propext: 19. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.GaugeCostDistance` in `fm/lean/WitnessedDifference/GaugeCostDistance.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_gauge_cost_distance_verification.json`: the receipt records 181 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 137; none: 25; propext: 19. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 181 theorems of the receipt are bound to this node.
 

@@ -97,11 +97,11 @@ const TABLE: &[(&str, Mutation)] = &[
 ];
 
 const SOURCES: [&str; 5] = [
-    "lean4/CheapPhases/CliffordFromBookedPhases.lean",
-    "lean4/CheapPhases/SymplecticPresentation.lean",
-    "lean4/CheapPhases/WeightsFromTable.lean",
-    "lean4/CheapPhases/EighthTurnBoundary.lean",
-    "lean4/CheapPhases/QutritWigner.lean",
+    "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
+    "fm/lean/Math/CheapPhases/SymplecticPresentation.lean",
+    "fm/lean/Math/CheapPhases/WeightsFromTable.lean",
+    "fm/lean/Math/CheapPhases/EighthTurnBoundary.lean",
+    "fm/lean/Math/CheapPhases/QutritWigner.lean",
 ];
 
 fn harness(i: usize) -> Harness {

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HigherDimConductorBounds.lean",
+  "artifact": "fm/lean/Tfqm/HigherDimConductorBounds.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HigherDimConductorBounds.lean",
+      "path": "fm/lean/Tfqm/HigherDimConductorBounds.lean",
       "sha256": "584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc",
       "language": "Lean 4"
     },
@@ -40,7 +40,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HigherDimConductorBounds.lean at sha256 584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/HigherDimConductorBounds.lean at sha256 584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -49,7 +49,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HigherDimConductorBounds.lean",
+        "path": "fm/lean/Tfqm/HigherDimConductorBounds.lean",
         "sha256": "584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc"
       }
     ]
@@ -256,10 +256,70 @@
       "original_paths": [
         "lean4/Tfqm/HigherDimConductorBounds.lean"
       ]
+    },
+    {
+      "bytes": 1863,
+      "original_paths": [
+        "fm/lean/Tfqm/HigherDimConductorBounds.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HigherDimConductorBounds.lean\",\n    \"sha256\": \"584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HigherDimConductorBounds\",\n  \"symbols\": [\n    \"targetLcm120\",\n    \"css_horodecki_conductor_1_div_120\",\n    \"qubit_stabilizer_conductor_4_div_120\",\n    \"qubit_hadamard_conductor_8_div_120\",\n    \"w_state_conductor_12_div_120\",\n    \"all_pauli_stabilizers_embed_in_120\",\n    \"prime_2_div_120\",\n    \"prime_3_div_120\",\n    \"prime_5_div_120\",\n    \"prime_7_not_dvd_120\",\n    \"prime_7_disc_not_dvd_120\",\n    \"escalation_lcm_7_120\",\n    \"prime_11_not_dvd_120\",\n    \"escalation_lcm_11_120\",\n    \"cglmp_3_div_120\",\n    \"cglmp_4_phase_not_dvd_120\",\n    \"escalation_cglmp_4_120\",\n    \"cglmp_5_div_120\",\n    \"cglmp_6_div_120\",\n    \"cglmp_7_not_dvd_120\",\n    \"cglmp_8_phase_not_dvd_120\",\n    \"escalation_cglmp_8_120\",\n    \"ConductorEscalationSummary\",\n    \"foundationalHierarchyReceipt\",\n    \"conductor_escalation_strict\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/HigherDimConductorBounds.lean at sha256 584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HigherDimConductorBounds.lean\",\n      \"sha256\": \"584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HigherDimConductorBounds.lean",
+          "sha256": "584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HigherDimConductorBounds",
+        "symbols": [
+          "targetLcm120",
+          "css_horodecki_conductor_1_div_120",
+          "qubit_stabilizer_conductor_4_div_120",
+          "qubit_hadamard_conductor_8_div_120",
+          "w_state_conductor_12_div_120",
+          "all_pauli_stabilizers_embed_in_120",
+          "prime_2_div_120",
+          "prime_3_div_120",
+          "prime_5_div_120",
+          "prime_7_not_dvd_120",
+          "prime_7_disc_not_dvd_120",
+          "escalation_lcm_7_120",
+          "prime_11_not_dvd_120",
+          "escalation_lcm_11_120",
+          "cglmp_3_div_120",
+          "cglmp_4_phase_not_dvd_120",
+          "escalation_cglmp_4_120",
+          "cglmp_5_div_120",
+          "cglmp_6_div_120",
+          "cglmp_7_not_dvd_120",
+          "cglmp_8_phase_not_dvd_120",
+          "escalation_cglmp_8_120",
+          "ConductorEscalationSummary",
+          "foundationalHierarchyReceipt",
+          "conductor_escalation_strict",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/HigherDimConductorBounds.lean at sha256 584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HigherDimConductorBounds.lean",
+            "sha256": "584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc"
+          }
+        ]
+      },
+      "sha256": "0b0fcaedcf694e70171a9a69c5be07ca3f667c8d483392564cef5399d973d886"
     }
   ],
-  "current_contract": "2eaacecaadec489194e95b7c142a03071d6ea9f2f003be64828e7b62909de8fd",
-  "current_scoring": "13d0a11542b72d937ddb5c4c3c03fbca81f1ad3c805c42551c49f49be045e378",
+  "current_contract": "0b0fcaedcf694e70171a9a69c5be07ca3f667c8d483392564cef5399d973d886",
+  "current_scoring": "2680640ac8745892f7ac56e2ac658f2e078c69f7dbee677ea37da9b06b3a2ba7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -475,6 +535,57 @@
       "original_paths": [
         "lean4/Tfqm/HigherDimConductorBounds.lean"
       ]
+    },
+    {
+      "bytes": 1168,
+      "original_paths": [
+        "fm/lean/Tfqm/HigherDimConductorBounds.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HigherDimConductorBounds.lean\",\n    \"sha256\": \"584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 103,\n    \"size_bytes\": 3872,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HigherDimConductorBounds.lean\",\n      \"sha256\": \"584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HigherDimConductorBounds.lean",
+          "sha256": "584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 103,
+          "size_bytes": 3872,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HigherDimConductorBounds.lean",
+            "sha256": "584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc"
+          }
+        ]
+      },
+      "sha256": "2680640ac8745892f7ac56e2ac658f2e078c69f7dbee677ea37da9b06b3a2ba7"
     }
   ]
 }

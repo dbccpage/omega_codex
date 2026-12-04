@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `cfad87c4-0d8a-550f-82cd-e5badc10ba2a`  
 > **Parent Derivation(s)**: TFQ-0596  
-> **Lean 4 Correspondence**: `WitnessedDifference.FaithfulRepresentation` (`lean4/WitnessedDifference/FaithfulRepresentation.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FaithfulRepresentation` (`fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch20_relative_completeness.py` (`evaluate_ch20`)  
 
 ---
@@ -60,7 +60,7 @@ Ensure decision exhaustiveness across declared query profiles without claiming g
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FaithfulRepresentation`
-- **Source File**: `lean4/WitnessedDifference/FaithfulRepresentation.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FaithfulRepresentation.transported_sound`

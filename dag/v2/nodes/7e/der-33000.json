@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "file": "fm/lean/Reasoning/GradeTwo/RouteBridges.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.RouteBridges",
       "receipt_path": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean",
+      "path": "fm/lean/CoupledRelationalProjectors.lean",
       "role": "document_reference"
     }
   ],

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/MajoranaMZM.lean",
+  "artifact": "fm/lean/Math/Tfqm/MajoranaMZM.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/MajoranaMZM.lean",
+      "path": "fm/lean/Math/Tfqm/MajoranaMZM.lean",
       "sha256": "674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "pfaffian_topological_sign"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/MajoranaMZM.lean at sha256 674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/MajoranaMZM.lean at sha256 674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/MajoranaMZM.lean",
+        "path": "fm/lean/Math/Tfqm/MajoranaMZM.lean",
         "sha256": "674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e"
       }
     ]
@@ -161,10 +161,53 @@
       "original_paths": [
         "lean4/Tfqm/MajoranaMZM.lean"
       ]
+    },
+    {
+      "bytes": 1299,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/MajoranaMZM.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/MajoranaMZM.lean\",\n    \"sha256\": \"674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:MajoranaMZM\",\n  \"symbols\": [\n    \"KitaevSweetSpotChain\",\n    \"mzm_boundary_decoupling\",\n    \"disjoint_majorana_pair_commute\",\n    \"IsingAnyon\",\n    \"ising_quantum_dim_sq\",\n    \"ising_quantum_dim_squared\",\n    \"ParityObservable\",\n    \"parity_eigenvalues\",\n    \"pfaffian_topological_sign\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/MajoranaMZM.lean at sha256 674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/MajoranaMZM.lean\",\n      \"sha256\": \"674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/MajoranaMZM.lean",
+          "sha256": "674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:MajoranaMZM",
+        "symbols": [
+          "KitaevSweetSpotChain",
+          "mzm_boundary_decoupling",
+          "disjoint_majorana_pair_commute",
+          "IsingAnyon",
+          "ising_quantum_dim_sq",
+          "ising_quantum_dim_squared",
+          "ParityObservable",
+          "parity_eigenvalues",
+          "pfaffian_topological_sign"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/MajoranaMZM.lean at sha256 674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/MajoranaMZM.lean",
+            "sha256": "674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e"
+          }
+        ]
+      },
+      "sha256": "d68ceff7182a988025c878f9b45216562cf5106b6612c6b07e83035178246825"
     }
   ],
-  "current_contract": "8579bb6f0d0eeb740709046856d8a0439fca7440a1c0133d0412073a0d51182c",
-  "current_scoring": "bc760efd1ee7cdb3eca2c9ccc3dc252d9997357599375cb1068b633269dc52e9",
+  "current_contract": "d68ceff7182a988025c878f9b45216562cf5106b6612c6b07e83035178246825",
+  "current_scoring": "55f06927d86511cc42770571004fa4f230843afab1f5442e822f88c15621b1a7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -321,6 +364,57 @@
       "original_paths": [
         "lean4/Tfqm/MajoranaMZM.lean"
       ]
+    },
+    {
+      "bytes": 1149,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/MajoranaMZM.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/MajoranaMZM.lean\",\n    \"sha256\": \"674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 55,\n    \"size_bytes\": 2031,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/MajoranaMZM.lean\",\n      \"sha256\": \"674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/MajoranaMZM.lean",
+          "sha256": "674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 55,
+          "size_bytes": 2031,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/MajoranaMZM.lean",
+            "sha256": "674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e"
+          }
+        ]
+      },
+      "sha256": "55f06927d86511cc42770571004fa4f230843afab1f5442e822f88c15621b1a7"
     }
   ]
 }

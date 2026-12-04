@@ -66,7 +66,7 @@ Equivalence between column-stochastic matrices and probability simplex preservat
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ClassicalCorner`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ClassicalCorner` (`lean4/WitnessedDifference/ClassicalCorner.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch18_quantum_audit.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ClassicalCorner` (`fm/lean/Math/WitnessedDifference/ClassicalCorner.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch18_quantum_audit.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ClassicalCorner` (`29` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch18_quantum_audit.py` within the declared finite discrete model.
@@ -80,7 +80,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Classical
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ClassicalCorner`
-- **Source File**: `lean4/WitnessedDifference/ClassicalCorner.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ClassicalCorner.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_classical_corner_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

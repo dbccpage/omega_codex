@@ -26,7 +26,7 @@
       {
         "module": "BornGaussianRationalNoColouring",
         "dag_node": "FQ-GLEASON-QI3-FRAME-FUNCTIONS",
-        "source": "lean4/BornGaussianRationalNoColouring.lean",
+        "source": "fm/lean/BornGaussianRationalNoColouring.lean",
         "sha256": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
         "sha256_after_build": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
         "source_unchanged_during_build": true,
@@ -80,7 +80,7 @@
       {
         "module": "BornGaussianTomographyReduction",
         "dag_node": "FQ-GLEASON-QI3-FRAME-FUNCTIONS",
-        "source": "lean4/BornGaussianTomographyReduction.lean",
+        "source": "fm/lean/BornGaussianTomographyReduction.lean",
         "sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
         "sha256_after_build": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
         "source_unchanged_during_build": true,

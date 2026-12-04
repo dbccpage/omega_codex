@@ -1,4 +1,4 @@
-> Moved: `ScoreBounds.lean` now lives at [lean4/WitnessedDifference/F2/ScoreBounds.lean](../../../../lean4/WitnessedDifference/F2/ScoreBounds.lean) (module `WitnessedDifference.F2.ScoreBounds`, a `WitnessedDifference` Lake root).
+> Moved: `ScoreBounds.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/ScoreBounds.lean](../../../../lean4/WitnessedDifference/F2/ScoreBounds.lean) (module `WitnessedDifference.F2.ScoreBounds`, a `WitnessedDifference` Lake root).
 
 # F2 Quantitative Score Controls and Horner Polynomial Bounds
 
@@ -41,11 +41,11 @@ real host or resolve `OWE-204`.
   `atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md`
   at upstream revision `5a132051a6ca5f44eed0d3e72c964d524b04208f`.
 - Reused Omega Codex formal modules (unmodified):
-  - `lean4/WitnessedDifference/F2/DyadicSchedules.lean`
-  - `lean4/WitnessedDifference/F2/MinimumPolynomial.lean` (`DER-9133`)
-  - `lean4/WitnessedDifference/F2/FundamentalCalculus.lean`
-  - `lean4/WitnessedDifference/F2/IntervalDomain.lean` (`DER-9127`)
-  - `lean4/WitnessedDifference/ActivationScore.lean` (`DER-9126`)
+  - `fm/lean/Math/WitnessedDifference/F2/DyadicSchedules.lean`
+  - `fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean` (`DER-9133`)
+  - `fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean`
+  - `fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean` (`DER-9127`)
+  - `fm/lean/Math/WitnessedDifference/ActivationScore.lean` (`DER-9126`)
 
 ## Key theorems (`F2ScoreBounds`)
 

@@ -3,7 +3,7 @@
     {
       "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16479. Recovered claim (medium value): Counterexample: a predicate on final output is not closed under postcomposition, so it is not an ideal (output_failure_not_postcomposition_closed). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), output_failure_not_postcomposition_closed. A check exists (woland/GateIdeal.lean:output_failure_not_postcomposition_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "8a7b54fcf2ee7dbc6d04012eefb47608f3477031b49689b01f01bb89f0ef0849",
+  "statement": "Discharged by DER-16479. Recovered claim (medium value): Counterexample: a predicate on final output is not closed under postcomposition, so it is not an ideal (output_failure_not_postcomposition_closed). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), output_failure_not_postcomposition_closed. A check exists (woland/GateIdeal.lean:output_failure_not_postcomposition_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "74df4526438a09b3bb71abd8d28036eb7a3c8803350a8708869b2b63da5453bd",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

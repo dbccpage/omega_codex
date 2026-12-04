@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/ActionPhaseRefinement.lean",
+  "source": "fm/lean/Math/WitnessedDifference/ActionPhaseRefinement.lean",
   "source_sha256": "5b66955b9b2518883e03ddd30d9acfdf9f2be37fd67ed0d50372ecdcedec2290",
   "direct_imports": {
-    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+    "fm/lean/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+    "fm/lean/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/AuthIncompleteness/PDModels.lean",
+  "artifact": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/AuthIncompleteness/PDModels.lean",
+      "path": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
       "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
       "language": "Lean 4"
     },
@@ -24,7 +24,7 @@
       "primitive_interface_has_distinct_authorization_extensions"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/AuthIncompleteness/PDModels.lean at sha256 6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d.",
+      "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/PDModels.lean at sha256 6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -33,13 +33,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/AuthIncompleteness/PDModels.lean",
+        "path": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
         "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d"
       }
     ]
   },
-  "current_contract": "2aaf351fbde646c53ed50c0579709e173facfe115ab5193d51033e17f74bf9cb",
-  "current_scoring": "f8d6eff68921b357eef0d90761e432d9387f8d4d0684eeee34b5bef956b9373d",
+  "current_contract": "737be0552aadb21ac7efa19d911333375953513c99c922e76e93eed5d234b1d4",
+  "current_scoring": "a73f21418d695ac128fd78fa8cd278ab5f5ff7adfc2b3bde41384d9cfdf865a7",
   "contract_history": [
     {
       "sha256": "2a4a6dd730b2c8531fc075fc76b6c297824e8dbc24bf6a022ed5f34da997d64a",
@@ -122,6 +122,50 @@
       "original_paths": [
         "lean4/AuthIncompleteness/PDModels.lean"
       ]
+    },
+    {
+      "bytes": 1473,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/PDModels.lean\",\n    \"sha256\": \"6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AuthIncompleteness:PDModels\",\n  \"symbols\": [\n    \"RawPrimitiveDifference\",\n    \"boolPrimitive\",\n    \"boolPrimitive_has_two_marks\",\n    \"boolPrimitive_marks_the_pair\",\n    \"AuthorizationExtension\",\n    \"identityExtension\",\n    \"rejectingExtension\",\n    \"same_primitive_extensions_split_validity\",\n    \"same_primitive_extensions_split_policy\",\n    \"primitive_interface_has_distinct_authorization_extensions\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/PDModels.lean at sha256 6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/PDModels.lean\",\n      \"sha256\": \"6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
+          "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:PDModels",
+        "symbols": [
+          "RawPrimitiveDifference",
+          "boolPrimitive",
+          "boolPrimitive_has_two_marks",
+          "boolPrimitive_marks_the_pair",
+          "AuthorizationExtension",
+          "identityExtension",
+          "rejectingExtension",
+          "same_primitive_extensions_split_validity",
+          "same_primitive_extensions_split_policy",
+          "primitive_interface_has_distinct_authorization_extensions"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/PDModels.lean at sha256 6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
+            "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d"
+          }
+        ]
+      },
+      "sha256": "737be0552aadb21ac7efa19d911333375953513c99c922e76e93eed5d234b1d4"
     }
   ],
   "scoring_history": [
@@ -220,6 +264,57 @@
       "original_paths": [
         "lean4/AuthIncompleteness/PDModels.lean"
       ]
+    },
+    {
+      "bytes": 1191,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/PDModels.lean\",\n    \"sha256\": \"6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 102,\n    \"size_bytes\": 4151,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 10\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/PDModels.lean\",\n      \"sha256\": \"6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
+          "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 102,
+          "size_bytes": 4151,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 10
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
+            "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d"
+          }
+        ]
+      },
+      "sha256": "a73f21418d695ac128fd78fa8cd278ab5f5ff7adfc2b3bde41384d9cfdf865a7"
     }
   ],
   "legacy_paths": {

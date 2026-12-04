@@ -2,7 +2,7 @@
 //! `Z[i]` and `Z[i]^2`.
 //!
 //! Lean module mirrored: `WitnessedDifference.InnerBookkeeping`
-//! (`lean4/WitnessedDifference/InnerBookkeeping.lean`): `single_M_classification`,
+//! (`fm/lean/Math/WitnessedDifference/InnerBookkeeping.lean`): `single_M_classification`,
 //! `single_Mprime_classification`, `quarter_turn_on_qForm`, `mprime_iff_both_iff_quarter_turn`,
 //! `rational_boundary_pos_def`, `qStar_nonsquare_certificate`, `operator_identities`,
 //! `integral_quarter_turn_walk`, `intrinsic_split_eigen_classification`,

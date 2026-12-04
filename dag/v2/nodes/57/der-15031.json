@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LorentzSprinklingObstruction",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.compat-4.33.json",
@@ -82,8 +82,8 @@
   ],
   "revision": 5,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; explicit (t, x) coordinates with (u, v) = (t - x, t + x) correspondence; dependencies within propext and Quot.sound): certifies forward L1 box escape |t_m| + |x_m| > R for all m >= floor(R / (|u(e)| * (k - 1))) + 1 whenever k > 1, R > 0, and u(e) != 0 (expanding_u_ray_box_escape), plus inverse-boost escape on v(e) != 0 (inverse_boost_v_ray_box_escape); exhibits the contracting null-ray countermodel e = (1, 1) (corresponding to (u, v) = (0, 2)) where iterBoost (5/4) (3/4) (1, 1) m = (1/2^m, 1/2^m) remains inside |t| + |x| <= 2 for every m while the inverse boost escapes (contracting_null_ray_countermodel); and certifies non-preservation of every lattice a Z x a Z (5a/4 notin a Z for a > 0: lattice_one_step_not_integer_multiple) together with exact reduced iterates iterBoost (5/4) (3/4) (1, 0) m = ((2^(2m) + 1)/2^(m+1), (1 - 2^(2m))/2^(m+1)) having odd coprime numerators (gcd = 1) and exact reduced denominator 2^(m+1) for every m >= 1 (threeFifths_iter_unit_timelike_exact). Replayed in exact CheckedRat Rust up to m = 12 with killed contracting-ray mutation.",
-  "statement_sha256": "aa5dcdcfd21fc6e88da8bd1d56e3ae17c4d4dd1df66b03c9f02b21ae4132b902",
+  "statement": "In fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; explicit (t, x) coordinates with (u, v) = (t - x, t + x) correspondence; dependencies within propext and Quot.sound): certifies forward L1 box escape |t_m| + |x_m| > R for all m >= floor(R / (|u(e)| * (k - 1))) + 1 whenever k > 1, R > 0, and u(e) != 0 (expanding_u_ray_box_escape), plus inverse-boost escape on v(e) != 0 (inverse_boost_v_ray_box_escape); exhibits the contracting null-ray countermodel e = (1, 1) (corresponding to (u, v) = (0, 2)) where iterBoost (5/4) (3/4) (1, 1) m = (1/2^m, 1/2^m) remains inside |t| + |x| <= 2 for every m while the inverse boost escapes (contracting_null_ray_countermodel); and certifies non-preservation of every lattice a Z x a Z (5a/4 notin a Z for a > 0: lattice_one_step_not_integer_multiple) together with exact reduced iterates iterBoost (5/4) (3/4) (1, 0) m = ((2^(2m) + 1)/2^(m+1), (1 - 2^(2m))/2^(m+1)) having odd coprime numerators (gcd = 1) and exact reduced denominator 2^(m+1) for every m >= 1 (threeFifths_iter_unit_timelike_exact). Replayed in exact CheckedRat Rust up to m = 12 with killed contracting-ray mutation.",
+  "statement_sha256": "6595a876ae5475dd66217e8a5a18caa84a7674b426f2b5fe56b3890d32b76cfc",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

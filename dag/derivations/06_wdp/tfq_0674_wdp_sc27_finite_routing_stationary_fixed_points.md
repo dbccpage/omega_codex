@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `189f5fa9-946d-5336-ac46-9cd789301881`  
 > **Parent Derivation(s)**: TFQ-0673  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteRouting` (`lean4/WitnessedDifference/FiniteRouting.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteRouting` (`fm/lean/Math/WitnessedDifference/FiniteRouting.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/finite_routing.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteRouting`
-- **Source File**: `lean4/WitnessedDifference/FiniteRouting.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FiniteRouting.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FiniteRouting.transports_closed`

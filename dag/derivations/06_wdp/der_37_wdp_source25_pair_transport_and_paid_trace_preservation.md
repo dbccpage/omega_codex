@@ -50,14 +50,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-37` (`WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/Source25PairTransport.lean, establishes finite-list summation laws (sum_congr, sum_zero, sum_add, sum_mul_right, sum_swap), pointwise and operator identity between matrix incidence pushforward P M P^T and endpoint fiber summation across arbitrary vertex maps q including non-injective identifications and empty fibers (incidence_entry, matrix_push_is_source_fiber_sum, matrix_operator_equals_fiber_operator), and exact preservation and reflection of all five declared edit steps (identify, remove, fill, addTerm, addAssertion), partial-run refusals, intermediate state sequences, and separate term/assertion addition prices (all_declared_steps_preserved_and_reflected, every_partial_run_and_paid_trace_preserved).
+In fm/lean/WitnessedDifference/Source25PairTransport.lean, establishes finite-list summation laws (sum_congr, sum_zero, sum_add, sum_mul_right, sum_swap), pointwise and operator identity between matrix incidence pushforward P M P^T and endpoint fiber summation across arbitrary vertex maps q including non-injective identifications and empty fibers (incidence_entry, matrix_push_is_source_fiber_sum, matrix_operator_equals_fiber_operator), and exact preservation and reflection of all five declared edit steps (identify, remove, fill, addTerm, addAssertion), partial-run refusals, intermediate state sequences, and separate term/assertion addition prices (all_declared_steps_preserved_and_reflected, every_partial_run_and_paid_trace_preserved).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.Source25PairTransport`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.Source25PairTransport` (`lean4/WitnessedDifference/Source25PairTransport.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/source25_transport.py`.
+Establish and check the invariant declarations in `WitnessedDifference.Source25PairTransport` (`fm/lean/WitnessedDifference/Source25PairTransport.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/source25_transport.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.Source25PairTransport` (`10` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/source25_transport.py` within the declared finite discrete model.
@@ -71,7 +71,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Source25P
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Source25PairTransport`
-- **Source File**: `lean4/WitnessedDifference/Source25PairTransport.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Source25PairTransport.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_source25_pair_transport_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

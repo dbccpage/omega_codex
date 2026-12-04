@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/WitnessRoleAdapter.lean",
+  "source": "fm/lean/WitnessedDifference/WitnessRoleAdapter.lean",
   "source_sha256": "986f83414c433102f076703c565d6281625aed75bec70ed0d4a0098aa4a40a87",
   "direct_imports": {},
   "import_closure": {},

@@ -195,7 +195,7 @@
         "status": "modified"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "sha": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
         "status": "added"
       },
@@ -217,7 +217,7 @@
     ],
     "preserved_source_and_bridge_hashes": [
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
         "expected": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
         "mode": "raw",
         "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
@@ -273,7 +273,7 @@
         "match": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "expected": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "mode": "lf",
         "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",

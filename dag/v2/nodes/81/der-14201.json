@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/WCodeSuccession.lean",
+      "file": "fm/lean/Math/WitnessedDifference/WCodeSuccession.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WCodeSuccession",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.replay-2026-11-24.json",
@@ -118,8 +118,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/WCodeSuccession.lean (formal distinction and structural obstruction; imports CodeUniverse and SuccessionNaturals; dependencies within Quot.sound): constructs SuccCode := U.wType U.floor succArity, NCode := El SuccCode, zeroC, succC, SuccCodeU0 over any decidable Ends floor, and coded occurrence histories OccHistCode / OccHist / appendH / countH in Sections 1 through 5 with zero mention of host Nat or host List, discharging OWE-250 over S0_lean_core_host while ungenerated step supply remains tracked in OWE-07. Defines computable Type-valued step recursion stepRec and iterRec on NCode (satisfying stepRec_zero, stepRec_succ, stepRec_unique, iterRec_initial, and ncodePointed_hasTypeStepElim), computable predC and eqbC (DecidableEq NCode), and functional addition addC satisfying commutative cancellative monoid laws (addC_zero_right, addC_succ_right, addC_zero_left, addC_succ_left, addC_assoc, addC_comm, addC_cancel_right, addC_cancel_left, addC_eq_zeroC) and countH_append / countH_unique, while z2_swap_injective_and_minimal, z2_swap_no_stepRec, z2_swap_no_hom_to_ncode, and boolRho_no_hom_to_ncode establish that Prop-valued Minimal plus StepInjective does not yield Type-valued step elimination without OriginFresh, addressing OWE-251 on concrete NCode while OWE-251's abstract (S, StepInjective, OriginFresh, Minimal) relation-to-function recursion obligation stays open. Separated Section 6 checks ncodePointed_isSuccession, CodeEquiv NCode Nat (ncodeToNat_left_inv, ncodeToNat_right_inv, ncodeToNat_addC), and addC_iff_plus.",
-  "statement_sha256": "64a287056b5a212e51cea965d24737ba7a2257d7e172a7a4c25912bad8d75789",
+  "statement": "In fm/lean/Math/WitnessedDifference/WCodeSuccession.lean (formal distinction and structural obstruction; imports CodeUniverse and SuccessionNaturals; dependencies within Quot.sound): constructs SuccCode := U.wType U.floor succArity, NCode := El SuccCode, zeroC, succC, SuccCodeU0 over any decidable Ends floor, and coded occurrence histories OccHistCode / OccHist / appendH / countH in Sections 1 through 5 with zero mention of host Nat or host List, discharging OWE-250 over S0_lean_core_host while ungenerated step supply remains tracked in OWE-07. Defines computable Type-valued step recursion stepRec and iterRec on NCode (satisfying stepRec_zero, stepRec_succ, stepRec_unique, iterRec_initial, and ncodePointed_hasTypeStepElim), computable predC and eqbC (DecidableEq NCode), and functional addition addC satisfying commutative cancellative monoid laws (addC_zero_right, addC_succ_right, addC_zero_left, addC_succ_left, addC_assoc, addC_comm, addC_cancel_right, addC_cancel_left, addC_eq_zeroC) and countH_append / countH_unique, while z2_swap_injective_and_minimal, z2_swap_no_stepRec, z2_swap_no_hom_to_ncode, and boolRho_no_hom_to_ncode establish that Prop-valued Minimal plus StepInjective does not yield Type-valued step elimination without OriginFresh, addressing OWE-251 on concrete NCode while OWE-251's abstract (S, StepInjective, OriginFresh, Minimal) relation-to-function recursion obligation stays open. Separated Section 6 checks ncodePointed_isSuccession, CodeEquiv NCode Nat (ncodeToNat_left_inv, ncodeToNat_right_inv, ncodeToNat_addC), and addC_iff_plus.",
+  "statement_sha256": "1e19d205d9a04d4afc87251dbd73f3f11a55ee4a220035a08c71c298df860f80",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

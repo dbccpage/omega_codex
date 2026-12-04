@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ColorTwinCoverage.lean",
+  "artifact": "fm/lean/Tfqm/ColorTwinCoverage.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ColorTwinCoverage.lean",
+      "path": "fm/lean/Tfqm/ColorTwinCoverage.lean",
       "sha256": "4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04",
       "language": "Lean 4"
     },
@@ -47,7 +47,7 @@
       "tfq0040_tri_language_audit_and_f002_s001_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ColorTwinCoverage.lean at sha256 4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/ColorTwinCoverage.lean at sha256 4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -56,7 +56,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ColorTwinCoverage.lean",
+        "path": "fm/lean/Tfqm/ColorTwinCoverage.lean",
         "sha256": "4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04"
       }
     ]
@@ -285,10 +285,77 @@
       "original_paths": [
         "lean4/Tfqm/ColorTwinCoverage.lean"
       ]
+    },
+    {
+      "bytes": 2228,
+      "original_paths": [
+        "fm/lean/Tfqm/ColorTwinCoverage.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ColorTwinCoverage.lean\",\n    \"sha256\": \"4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ColorTwinCoverage\",\n  \"symbols\": [\n    \"qm221_casimir_fierz_scalar_and_81_entry_dimension_identities\",\n    \"Borel2Rat\",\n    \"borelId\",\n    \"borelMul\",\n    \"borelTr\",\n    \"borelDet\",\n    \"qm213SubstantialCycle\",\n    \"qm213_borel_punctured_diamond_artificial_vs_substantial_holonomy\",\n    \"leviCivita3\",\n    \"levi_civita_three_quark_color_singlet_contraction\",\n    \"abj_and_gmo_color_octet_decuplet_identities\",\n    \"gribov_diamond_klein_four_and_lattice_dirac_doubling_controls\",\n    \"ControlTwinPresence\",\n    \"TriLanguageCoverageStatus\",\n    \"evaluateTwinCoverage\",\n    \"qm221ScalarControl\",\n    \"qm213InFiniteQMControl\",\n    \"latticeDiracControl\",\n    \"gribovDiamondControl\",\n    \"hopfAndSu3LevelControl\",\n    \"tri_language_coverage_gate_requires_all_three_twins_fence\",\n    \"AbsenceRecordStatus\",\n    \"repoAbsentModulesStatus\",\n    \"absent_hopf_su3_level_and_baryon_contraction_recorded_fence\",\n    \"F002S001BridgeStatus\",\n    \"f002S001Status\",\n    \"f002_s001_remains_open_bridge_fence\",\n    \"PrintKind\",\n    \"authorizesExactIdentity\",\n    \"float_print_cannot_authorize_exact_identity_fence\",\n    \"Tfq0040ScopeLedger\",\n    \"tfq0040RepoLedger\",\n    \"tfq0040_tri_language_audit_and_f002_s001_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/ColorTwinCoverage.lean at sha256 4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ColorTwinCoverage.lean\",\n      \"sha256\": \"4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ColorTwinCoverage.lean",
+          "sha256": "4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ColorTwinCoverage",
+        "symbols": [
+          "qm221_casimir_fierz_scalar_and_81_entry_dimension_identities",
+          "Borel2Rat",
+          "borelId",
+          "borelMul",
+          "borelTr",
+          "borelDet",
+          "qm213SubstantialCycle",
+          "qm213_borel_punctured_diamond_artificial_vs_substantial_holonomy",
+          "leviCivita3",
+          "levi_civita_three_quark_color_singlet_contraction",
+          "abj_and_gmo_color_octet_decuplet_identities",
+          "gribov_diamond_klein_four_and_lattice_dirac_doubling_controls",
+          "ControlTwinPresence",
+          "TriLanguageCoverageStatus",
+          "evaluateTwinCoverage",
+          "qm221ScalarControl",
+          "qm213InFiniteQMControl",
+          "latticeDiracControl",
+          "gribovDiamondControl",
+          "hopfAndSu3LevelControl",
+          "tri_language_coverage_gate_requires_all_three_twins_fence",
+          "AbsenceRecordStatus",
+          "repoAbsentModulesStatus",
+          "absent_hopf_su3_level_and_baryon_contraction_recorded_fence",
+          "F002S001BridgeStatus",
+          "f002S001Status",
+          "f002_s001_remains_open_bridge_fence",
+          "PrintKind",
+          "authorizesExactIdentity",
+          "float_print_cannot_authorize_exact_identity_fence",
+          "Tfq0040ScopeLedger",
+          "tfq0040RepoLedger",
+          "tfq0040_tri_language_audit_and_f002_s001_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/ColorTwinCoverage.lean at sha256 4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ColorTwinCoverage.lean",
+            "sha256": "4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04"
+          }
+        ]
+      },
+      "sha256": "4037a8ef4f6801fbe82293da0551094ba692c65f7eb24acd6b955c0653855e49"
     }
   ],
-  "current_contract": "cc5914fadedaba73ee8ca308718959fcfd4cc75d4ff1c856c4a80da56a6e4637",
-  "current_scoring": "625d0bca0701a8e6a71b93674a969a53a0af0450e03ef38e6bfaa16ddcb821b4",
+  "current_contract": "4037a8ef4f6801fbe82293da0551094ba692c65f7eb24acd6b955c0653855e49",
+  "current_scoring": "f9f3a7af078bbae9aca26fb7ff92efb97b170060c8f4c4925d5a8fcc981d164b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0040-registration": "6257aaf98f3aaab7f47f2cbc70177ec7de171dc6d3c537ba65f036899167d322",
@@ -543,6 +610,57 @@
       "original_paths": [
         "lean4/Tfqm/ColorTwinCoverage.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Tfqm/ColorTwinCoverage.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ColorTwinCoverage.lean\",\n    \"sha256\": \"4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 263,\n    \"size_bytes\": 12740,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ColorTwinCoverage.lean\",\n      \"sha256\": \"4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ColorTwinCoverage.lean",
+          "sha256": "4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 263,
+          "size_bytes": 12740,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ColorTwinCoverage.lean",
+            "sha256": "4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04"
+          }
+        ]
+      },
+      "sha256": "f9f3a7af078bbae9aca26fb7ff92efb97b170060c8f4c4925d5a8fcc981d164b"
     }
   ]
 }

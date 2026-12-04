@@ -183,7 +183,7 @@ def test_t2_f7_lake_dirs_excluded_from_3651_lean_count(
     repo_root: Path,
     lean_corpus: dict[str, Any],
 ) -> None:
-    assert len(lean_corpus["lean_files"]) == 3668
+    assert len(lean_corpus["lean_files"]) == 2042
     assert not any("/.lake/" in p for p in lean_corpus["lean_files"])
     assert (repo_root / "lean4/TfqmAuth").is_dir()
 
@@ -307,7 +307,8 @@ def test_t2_f7_zero_stem_collisions_or_collision_disambiguation_followed(
     collisions = [
         p
         for p in lean_corpus["lean_files"]
-        if canonical_lean_record_path(p, git_all.__contains__)
+        if p.startswith("lean4/")
+        and canonical_lean_record_path(p, git_all.__contains__)
         != f"governance/lean4/{p[len('lean4/'): -len('.lean')]}.contract.score.yaml"
     ]
     assert collisions == [], f"Unexpected Lean/Rust/Py stem collisions in lean4/: {collisions}"

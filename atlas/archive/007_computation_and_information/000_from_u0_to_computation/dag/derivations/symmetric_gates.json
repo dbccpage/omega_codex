@@ -4,7 +4,7 @@
     "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
     "credit": "Omega Codex, pinned project sources and their verification records",
     "modules": {
-      "lean4/MirrorNonIdentification.lean": {
+      "fm/lean/MirrorNonIdentification.lean": {
         "source_id": "SRC-663a2f1211d87604",
         "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
         "lines": [
@@ -26,10 +26,10 @@
         "archive": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
         "archive_sha256": "f9f400db8164b479d1e0974837d341c7287c98e381f81a8874ffb55109500b23",
         "direct_imports": {
-          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+          "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
         },
         "import_closure": {
-          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+          "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
         },
         "dependencies": {
           "one_referent_assignment": [],
@@ -64,7 +64,7 @@
         },
         "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
       },
-      "lean4/TorsorAndOperations.lean": {
+      "fm/lean/TorsorAndOperations.lean": {
         "source_id": "SRC-b273085e674b5758",
         "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
         "lines": [
@@ -96,12 +96,12 @@
         "archive": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
         "archive_sha256": "68efb97370c29b4b4bac01e0e3e229253c4fb3aacfe34e3e966ccb869df90a85",
         "direct_imports": {
-          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-          "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
+          "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+          "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
         },
         "import_closure": {
-          "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+          "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+          "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
         },
         "dependencies": {
           "offdiag_nonempty_iff": [
@@ -163,7 +163,7 @@
         },
         "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
       },
-      "lean4/ZeroEquivalence.lean": {
+      "fm/lean/Studies/ZeroEquivalence.lean": {
         "source_id": "SRC-980787bca54f811d",
         "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
         "lines": [
@@ -193,10 +193,10 @@
         "archive": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
         "archive_sha256": "7b0dc668f6eac1a01669598344d7e8befe723ffccbd462bb431c77c37e527cdb",
         "direct_imports": {
-          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+          "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
         },
         "import_closure": {
-          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+          "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
         },
         "dependencies": {
           "zeroRel_equivalence": [],
@@ -414,7 +414,7 @@
           "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
           "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
           "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
-          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+          "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
         },
         "dependencies": {
           "k5Check_false": [],
@@ -541,7 +541,7 @@
           "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
           "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
           "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
-          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+          "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
         },
         "dependencies": {
           "shareAtMostOne_of_subset_singleton": [

@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general"
    },
    "verdict": "REFERENCE",
    "reason": "Subsumed by F_5 plus Omega's cost1_insufficient_general; no separate port needed."
@@ -82,7 +82,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:genesis_mark_not_separable4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:genesis_mark_not_separable4"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves genesis_mark_not_separable4 (registry L57-textbook-04/mu2-unique-F)."
@@ -98,7 +98,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mu2_unique_F_general"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mu2_unique_F_general"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's mu2_unique_F_general (DER-07) is the general-phi form."
@@ -132,7 +132,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:readingFMu1Classes (bare constant 5)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:readingFMu1Classes (bare constant 5)"
    },
    "verdict": "REFERENCE",
    "reason": "Same as L57-research-06/fcd-engine-count (REFERENCE); Omega's 5 is a declared constant, not a census."
@@ -149,7 +149,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AxiomReport.lean; tests/test_wdp_earlier_layers_suites.py:ALLOWED_S0_AXIOMS"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean; tests/test_wdp_earlier_layers_suites.py:ALLOWED_S0_AXIOMS"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Omega allowlists are safe, but its denylist names Lean.ofReduceBool; add a native_decide mutation control. Same as PFP-18/g01-judge-pin-and-mutations."
@@ -282,7 +282,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung3_first_demand_index_uniqueness_and_countermodels"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:rung3_first_demand_index_uniqueness_and_countermodels"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves firstDemandIndexOpt allApart = some 2 vs some 3 for [D,D] and [supply 0,D,D]."
@@ -299,7 +299,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:firstDemandIndexOpt (Stake := Nat -> Nat -> StakeLabel)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:firstDemandIndexOpt (Stake := Nat -> Nat -> StakeLabel)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Shows the Uniform hypothesis in L57-research-19/iso-matched-first-count is needed; expressible by decide on Omega's rung regime."
@@ -334,7 +334,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:Iso4, iso4Refl (Type-valued; no symm/trans)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:Iso4, iso4Refl (Type-valued; no symm/trans)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Omega's Iso4 is Type-valued too; its axiom receipts should cover defs, not only theorems. Same as PFP-18/g12-type-valued-iso-audit-gap."
@@ -350,7 +350,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AxiomReport.lean"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Concerns the 19L57G1 estate; registry L57-lean4-code/parked-audit already REFERENCE."
@@ -480,7 +480,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic, pentachoron_d3_comp_d2_zero (DER-55)"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic, pentachoron_d3_comp_d2_zero (DER-55)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's DER-55 covers the hollow tetrahedron and pentachoron; others are routine simplex boundaries."
@@ -497,7 +497,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "TFQ-0549 (lean4/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
+    "ref": "TFQ-0549 (fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Second explicit 2-torsion carrier beside Omega's RP2; add to the dossier check with a Smith certificate replay."
@@ -587,7 +587,7 @@
     "DER-07"
    ],
    "depends_on_omega": [
-    "lean4/MinimalSeparation.lean"
+    "fm/lean/Studies/MinimalSeparation.lean"
    ],
    "est_decls": 25,
    "value": "high",
@@ -609,8 +609,8 @@
     "DER-72"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/WdpBatch10.lean",
-    "lean4/WitnessedDifference/WdpBatch9.lean"
+    "fm/lean/WitnessedDifference/WdpBatch10.lean",
+    "fm/lean/WitnessedDifference/WdpBatch9.lean"
    ],
    "est_decls": 6,
    "value": "medium",
@@ -693,8 +693,8 @@
     "DER-07"
    ],
    "depends_on_omega": [
-    "lean4/MinimalSeparation.lean",
-    "lean4/WitnessedDifference/AxiomReport.lean"
+    "fm/lean/Studies/MinimalSeparation.lean",
+    "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean"
    ],
    "est_decls": 6,
    "value": "low",

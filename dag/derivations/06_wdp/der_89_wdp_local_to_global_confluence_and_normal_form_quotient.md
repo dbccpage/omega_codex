@@ -55,7 +55,7 @@ This derivation manuscript records the formal statement, the Lean 4.33.0 corresp
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
 
-> In lean4/WitnessedDifference/LocalToGlobalConfluence.lean, over an arbitrary declared step relation: states that termination (every state Acc under the converse step) and local confluence give confluence by Acc induction (local_to_global_confluence), that confluence gives unique reachable normal forms (normal_form_terminal, normal_form_unique, normal_form_unique_of_terminating), that for confluent steps the equivalence closure coincides with joinability (eqv_of_reflTransStep, eqv_of_joinable, joinable_of_eqv, eqv_iff_joinable) and two states are equivalent exactly when their reachable normal forms coincide (canonical_minimizer_elimination), with external_minimizer_subsumption carried only as an immediate corollary of the selector fields. A Kleene-style fixture on Fin 4 (0<->1, 0->2, 1->3) is locally confluent, not confluent and not terminating, so the termination hypothesis cannot be dropped (kleene_locally_confluent, kleene_not_confluent, kleene_not_terminating, termination_hypothesis_needed). Termination, local confluence and confluence are supplied hypotheses, not derived.
+> In fm/lean/LocalToGlobalConfluence.lean, over an arbitrary declared step relation: states that termination (every state Acc under the converse step) and local confluence give confluence by Acc induction (local_to_global_confluence), that confluence gives unique reachable normal forms (normal_form_terminal, normal_form_unique, normal_form_unique_of_terminating), that for confluent steps the equivalence closure coincides with joinability (eqv_of_reflTransStep, eqv_of_joinable, joinable_of_eqv, eqv_iff_joinable) and two states are equivalent exactly when their reachable normal forms coincide (canonical_minimizer_elimination), with external_minimizer_subsumption carried only as an immediate corollary of the selector fields. A Kleene-style fixture on Fin 4 (0<->1, 0->2, 1->3) is locally confluent, not confluent and not terminating, so the termination hypothesis cannot be dropped (kleene_locally_confluent, kleene_not_confluent, kleene_not_terminating, termination_hypothesis_needed). Termination, local confluence and confluence are supplied hypotheses, not derived.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M3_step_history_dynamics`
@@ -63,7 +63,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary type `C : Type u` with an arbitrary relation `Step`; the negative fixture lives on `Fin 4` with the decidable relation `kleeneStep` (0 ↔ 1, 0 → 2, 1 → 3).
 
 ### 1.4 Governing Obligation
-Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`lean4/WitnessedDifference/LocalToGlobalConfluence.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json`, with every axiom dependency inside the receipt's allowed set (`propext`), no `sorry` and no `Classical.choice`.
+Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`fm/lean/LocalToGlobalConfluence.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json`, with every axiom dependency inside the receipt's allowed set (`propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Formal distinction, as named in the Lean header. It is not a structural obstruction beyond the Fin 4 countermodel, not an operational specification of any rewriting procedure, and not a performed witnessing.
@@ -79,13 +79,13 @@ Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`lean4/Wi
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.LocalToGlobalConfluence`
-- **Source File**: `lean4/WitnessedDifference/LocalToGlobalConfluence.lean`
+- **Source File**: `fm/lean/LocalToGlobalConfluence.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: 19L57G1 at revision 217130a, `research/endogenous_continuum/lean/InternalQuotienting.lean`. Per the Lean header this module is a smallest-piece reconstruction, not a copy: the generic definitions are kept, the proofs of `canonical_minimizer_elimination` and of the fixture are new, and the source's restatements of the `Eqv` constructors are dropped.
 
 ### 2.2 Primary Declarations & Theorems
-Main statements, quoted from `lean4/WitnessedDifference/LocalToGlobalConfluence.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
+Main statements, quoted from `fm/lean/LocalToGlobalConfluence.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
 
 ```lean
 theorem local_to_global_confluence {C : Type u} (Step : C → C → Prop) (h_term : IsTerminating Step) (h_lc : IsLocallyConfluent Step) : IsConfluent Step
@@ -141,7 +141,7 @@ No numeric computation occurs. There is no refusal path: a step relation that is
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `lean4/WitnessedDifference/LocalToGlobalConfluence.lean`, by an axiom outside the allowed set appearing in the census, or by one of the mutations of §4.2 compiling.
+The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `fm/lean/LocalToGlobalConfluence.lean`, by an axiom outside the allowed set appearing in the census, or by one of the mutations of §4.2 compiling.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 - Lean negative fixture: `termination_hypothesis_needed` states `IsLocallyConfluent kleeneStep ∧ ¬ IsConfluent kleeneStep ∧ ¬ IsTerminating kleeneStep`, with its parts `kleene_locally_confluent`, `kleene_not_confluent`, `kleene_not_terminating`.

@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ComputabilityDtm2InputRequestPlanned.lean`
+### Lean: `fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean`
 
-- file: [lean4/ComputabilityDtm2InputRequestPlanned.lean](../../../../../../lean4/ComputabilityDtm2InputRequestPlanned.lean)
+- file: [fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean](../../../../../../lean4/ComputabilityDtm2InputRequestPlanned.lean)
 - sha256 (`bytes`): `ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json (ComputabilityDtm2InputRequestPlanned), receipt dag/derivations/evidence/lean_receipts/pr_371_review_replay.json (ComputabilityDtm2InputRequestPlanned), record TFQ-1333
 - replay: `verified`

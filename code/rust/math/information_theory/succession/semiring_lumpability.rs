@@ -1,7 +1,7 @@
 //! TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/SemiringCoarseGraining.lean` (`powers_intertwine`,
+//! `fm/lean/Math/WitnessedDifference/SemiringCoarseGraining.lean` (`powers_intertwine`,
 //! `length_one_necessary`, `all_lengths_iff_length_one`): in a monoid, `a^n h = h b^n` for
 //! every `n` exactly when `a h = h b`.
 //!

@@ -43,9 +43,9 @@ backlog and drift are recursive definitions over the rationals; pairCount a = a*
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcRepairQueue.lean::backlog`
-- `lean4/QcRepairQueue.lean::drift`
-- `lean4/QcConcatenation.lean::pairCount`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::backlog`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::drift`
+- `fm/lean/Math/Computation/QcConcatenation.lean::pairCount`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog`

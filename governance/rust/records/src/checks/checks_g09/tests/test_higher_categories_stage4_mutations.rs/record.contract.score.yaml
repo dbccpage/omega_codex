@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Statement mutations across the three Stage 4 Lean modules (`DER-14400`, `DER-14401`, `DER-14402`) that must fail to compile: - `lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean` - `lean4/WitnessedDifference/RelatedFamily2Groupoi",
+    "purpose": "Statement mutations across the three Stage 4 Lean modules (`DER-14400`, `DER-14401`, `DER-14402`) that must fail to compile: - `fm/lean/Math/WitnessedDifference/CoherentPresentation2Groupoid.lean` - `lean4/WitnessedDifference/RelatedFamily2Groupoi",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -57,9 +57,41 @@
         ]
       },
       "sha256": "bcbe739b319797a4af4c5f4de2fdfe530192aa39f7f8d61fcf95c2c7ed843d49"
+    },
+    {
+      "bytes": 1313,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs\",\n    \"sha256\": \"066d97d133e566c0e4cf1f1ec078781e483911e15a84807a624e2f35d98efd8f\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Statement mutations across the three Stage 4 Lean modules (`DER-14400`, `DER-14401`, `DER-14402`) that must fail to compile: - `fm/lean/Math/WitnessedDifference/CoherentPresentation2Groupoid.lean` - `lean4/WitnessedDifference/RelatedFamily2Groupoi\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"mutation_anchors_occur_exactly_once\",\n    \"originals_compile_and_mutations_fail_to_compile\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs",
+          "sha256": "066d97d133e566c0e4cf1f1ec078781e483911e15a84807a624e2f35d98efd8f"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Statement mutations across the three Stage 4 Lean modules (`DER-14400`, `DER-14401`, `DER-14402`) that must fail to compile: - `fm/lean/Math/WitnessedDifference/CoherentPresentation2Groupoid.lean` - `lean4/WitnessedDifference/RelatedFamily2Groupoi",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "mutation_anchors_occur_exactly_once",
+          "originals_compile_and_mutations_fail_to_compile"
+        ]
+      },
+      "sha256": "897d28b7fa4bea00c9d1477fc826ffafd82e5ebaa82255f74e5f8e1e6ba66938"
     }
   ],
-  "current_contract": "bcbe739b319797a4af4c5f4de2fdfe530192aa39f7f8d61fcf95c2c7ed843d49",
+  "current_contract": "897d28b7fa4bea00c9d1477fc826ffafd82e5ebaa82255f74e5f8e1e6ba66938",
   "current_scoring": "3a967334c2beb79581bab86dddc06d282f367f20c6c12400e40989ad2d2c6f49",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

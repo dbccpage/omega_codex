@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:rung0_inheritance_replay_and_unbounded_supply_datum_inertia"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:rung0_inheritance_replay_and_unbounded_supply_datum_inertia"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves unbounded supply inertia and all-free datum growth collapse on RungRegime; byte replay is custody only."
@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungEvent, DeclaredRemainingInput"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:RungEvent, DeclaredRemainingInput"
    },
    "verdict": "DUPLICATE",
    "reason": "RungEvent (six kinds) and DeclaredRemainingInput {stake, stream} already in WdpBatch9."
@@ -65,7 +65,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:first_demand_unique"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:first_demand_unique"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the same uniqueness for an abstract predicate P on prefix lengths."
@@ -81,7 +81,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
    },
    "verdict": "DUPLICATE",
    "reason": "Abstract form already in Omega; source's concrete InertEvent characterization is the only extra."
@@ -98,7 +98,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:index_is_not_a_function_of_the_reached_regime, demand_can_cease"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:index_is_not_a_function_of_the_reached_regime, demand_can_cease"
    },
    "verdict": "DUPLICATE",
    "reason": "Same two countermodels by decide in WdpBatch10."
@@ -130,7 +130,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replayRung_elems_le (element count only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:replayRung_elems_le (element count only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has element-count monotonicity but not data monotonicity or the index floor of two."
@@ -146,7 +146,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:firstDemandIndexOpt (computation, no correctness theorem)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:firstDemandIndexOpt (computation, no correctness theorem)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Gives the existence half Omega lacks; links firstDemandIndexOpt to IsFirstDemandIndex. No Classical.choice."
@@ -195,7 +195,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:Iso4 (Regime4 without rules); lean4/WitnessedDifference/WdpBatch9.lean:profile_equality_renaming_invariant (bijection supplied as hypothesis)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:Iso4 (Regime4 without rules); fm/lean/WitnessedDifference/WdpBatch9.lean:profile_equality_renaming_invariant (bijection supplied as hypothesis)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has Iso4 on a 4-field regime and a hypothesis-supplied renaming; no Iso on RungRegime with separability transport."
@@ -212,7 +212,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:uniform_stake_transports_demand_pair"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:uniform_stake_transports_demand_pair"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega version assumes pi preserves unarySeparatedBool rather than deriving it from an isomorphism; source result is strictly stronger."
@@ -242,7 +242,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op (all-supply lists only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op (all-supply lists only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Small general lemma; Omega covers only pure supply sequences."
@@ -259,7 +259,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung4_uniform_transport_and_nonuniform_escape"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:rung4_uniform_transport_and_nonuniform_escape"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's escape uses an index-reader stake and exhibits no Iso object; source gives inhabited Iso plus sound checks."
@@ -292,7 +292,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool, honoursLabelBool"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool, honoursLabelBool"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Justifies Omega's unary-separation proxy on unary regimes; currently the proxy is unconnected to context separability."
@@ -337,7 +337,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (partial Y-3)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (partial Y-3)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Y-3 partly covered by Omega rung 5; Y-2/Y-4 are small named obligations for the DAG."
@@ -354,7 +354,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:EngineDecl (data record only, no dynamics)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch12.lean:EngineDecl (data record only, no dynamics)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Operational specification of an engine missing in Omega, which only enumerates declarations; keeps spec separate from performed runs."
@@ -372,7 +372,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial, engineCapCount1_bounds"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial, engineCapCount1_bounds"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has 144/108 and bounds 6..10, but its ruleObsCount gives E8,E9 two observables (source: one), so the 16/32/16 tie counts are absent and would fail."
@@ -404,7 +404,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:engine_not_subset_opposite_measure"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch12.lean:engine_not_subset_opposite_measure"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves non-inclusion only into the measure-flipped partner under its own order; source statement is the actual initiality refusal."
@@ -437,7 +437,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:readsPairOrbit, checkedInvariantOnRectangle"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:readsPairOrbit, checkedInvariantOnRectangle"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Discharges Omega's recorded OPEN transport replay for E3 and E4 (E6 stays OPEN); high value."
@@ -453,7 +453,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial (allApartStake at baseR2L proxy)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial (allApartStake at baseR2L proxy)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega cites minima_differ_at_genL but proves a stake proxy at a different regime (baseR2L has req (0,1))."
@@ -470,7 +470,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:forcedOverLive64Engines (64 LIVE as constant)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:forcedOverLive64Engines (64 LIVE as constant)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Omega uses 64 LIVE as an unchecked constant; a port would ground it. Shallow probe, weak evidence beyond level one."
@@ -516,7 +516,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/GenesisIsoTransport.lean",
+    "fm/lean/WitnessedDifference/GenesisIsoTransport.lean",
     "docs/wdp_genesis_iso_transport_verification.json"
    ],
    "dag_attach": [

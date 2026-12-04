@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CoupledRelationalProjectors.lean",
+  "artifact": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CoupledRelationalProjectors.lean",
+      "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
       "sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "stage7W000R3SplitPin"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CoupledRelationalProjectors.lean at sha256 22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean at sha256 22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CoupledRelationalProjectors.lean",
+        "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
         "sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60"
       }
     ]
@@ -318,10 +318,104 @@
       "original_paths": [
         "lean4/Tfqm/CoupledRelationalProjectors.lean"
       ]
+    },
+    {
+      "bytes": 2484,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean\",\n    \"sha256\": \"22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CoupledRelationalProjectors\",\n  \"symbols\": [\n    \"MatZ\",\n    \"matZero\",\n    \"matAdd\",\n    \"matSub\",\n    \"matScale\",\n    \"matIdent\",\n    \"sumBy\",\n    \"matMul\",\n    \"matKron\",\n    \"matTrace\",\n    \"matEqB\",\n    \"matZeroB\",\n    \"matDefect\",\n    \"matZeroDefect\",\n    \"pairwiseOrthoB\",\n    \"scaledProjectorFamilyDefect\",\n    \"pPlus2\",\n    \"pMinus2\",\n    \"sigma2\",\n    \"qPlus3\",\n    \"qW0_3\",\n    \"t01_3\",\n    \"t12_3\",\n    \"rCycle3\",\n    \"kComm3\",\n    \"stage1Summary\",\n    \"stage1_survivor_tower_and_retraction_eq\",\n    \"stage2Summary\",\n    \"stage2_d2_collision_tagging_and_swap_projectors_eq\",\n    \"stage3Summary\",\n    \"stage3_diamond_coboundary_vs_chord_holonomy_eq\",\n    \"stage4Summary\",\n    \"stage4_d3_swap_commutator_and_cyclotomic_w0_eq\",\n    \"stage5GraphAndHolonomyPin\",\n    \"stage5ProjectorAndCommutatorPin\",\n    \"stage5_graph_and_holonomy_eq\",\n    \"stage5_projector_and_commutator_eq\",\n    \"stage5Summary\",\n    \"stage5_d2_x_d3_four_sector_ranks_and_j23_cubic\",\n    \"tau9\",\n    \"stage6Summary\",\n    \"stage6_d3_x_d3_five_sector_ranks_and_rational_involution\",\n    \"pi30_27\",\n    \"pi21_27\",\n    \"pi12_27\",\n    \"pi000_27\",\n    \"pSym27_scale6\",\n    \"pAlt27_scale6\",\n    \"pMix27_scale6\",\n    \"kSq3\",\n    \"k3Sq_27\",\n    \"stage7BinomialRanks\",\n    \"pSym_pi000_diag\",\n    \"pAlt_pi000_diag\",\n    \"stage7SchurWeylRanks\",\n    \"r3PullbackIdx\",\n    \"t01PullbackIdx\",\n    \"epsVec27\",\n    \"stage7LeviCivitaPin\",\n    \"stage7W000R3SplitPin\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean at sha256 22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean\",\n      \"sha256\": \"22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
+          "sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CoupledRelationalProjectors",
+        "symbols": [
+          "MatZ",
+          "matZero",
+          "matAdd",
+          "matSub",
+          "matScale",
+          "matIdent",
+          "sumBy",
+          "matMul",
+          "matKron",
+          "matTrace",
+          "matEqB",
+          "matZeroB",
+          "matDefect",
+          "matZeroDefect",
+          "pairwiseOrthoB",
+          "scaledProjectorFamilyDefect",
+          "pPlus2",
+          "pMinus2",
+          "sigma2",
+          "qPlus3",
+          "qW0_3",
+          "t01_3",
+          "t12_3",
+          "rCycle3",
+          "kComm3",
+          "stage1Summary",
+          "stage1_survivor_tower_and_retraction_eq",
+          "stage2Summary",
+          "stage2_d2_collision_tagging_and_swap_projectors_eq",
+          "stage3Summary",
+          "stage3_diamond_coboundary_vs_chord_holonomy_eq",
+          "stage4Summary",
+          "stage4_d3_swap_commutator_and_cyclotomic_w0_eq",
+          "stage5GraphAndHolonomyPin",
+          "stage5ProjectorAndCommutatorPin",
+          "stage5_graph_and_holonomy_eq",
+          "stage5_projector_and_commutator_eq",
+          "stage5Summary",
+          "stage5_d2_x_d3_four_sector_ranks_and_j23_cubic",
+          "tau9",
+          "stage6Summary",
+          "stage6_d3_x_d3_five_sector_ranks_and_rational_involution",
+          "pi30_27",
+          "pi21_27",
+          "pi12_27",
+          "pi000_27",
+          "pSym27_scale6",
+          "pAlt27_scale6",
+          "pMix27_scale6",
+          "kSq3",
+          "k3Sq_27",
+          "stage7BinomialRanks",
+          "pSym_pi000_diag",
+          "pAlt_pi000_diag",
+          "stage7SchurWeylRanks",
+          "r3PullbackIdx",
+          "t01PullbackIdx",
+          "epsVec27",
+          "stage7LeviCivitaPin",
+          "stage7W000R3SplitPin"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean at sha256 22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
+            "sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60"
+          }
+        ]
+      },
+      "sha256": "8116daa9c53b708b187dcd481197b41023cb2e33286aca75587ff55bf845b6be"
     }
   ],
-  "current_contract": "7fa1ffa0ee28e526cf539d4719bce918bbb2f7821cf050de629af9a8e1dedb75",
-  "current_scoring": "e655a230f1fab442325858ad2b6ab2271a051fbb445f7dbe57b8fd6d2826e3bc",
+  "current_contract": "8116daa9c53b708b187dcd481197b41023cb2e33286aca75587ff55bf845b6be",
+  "current_scoring": "bcfedfdcf87e9b038af702771e9f24bef0de060b443b4a2eb0847d532e1bd5cb",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -478,6 +572,57 @@
       "original_paths": [
         "lean4/Tfqm/CoupledRelationalProjectors.lean"
       ]
+    },
+    {
+      "bytes": 1185,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean\",\n    \"sha256\": \"22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 505,\n    \"size_bytes\": 18249,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 70\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean\",\n      \"sha256\": \"22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
+          "sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 505,
+          "size_bytes": 18249,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 70
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
+            "sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60"
+          }
+        ]
+      },
+      "sha256": "bcfedfdcf87e9b038af702771e9f24bef0de060b443b4a2eb0847d532e1bd5cb"
     }
   ]
 }

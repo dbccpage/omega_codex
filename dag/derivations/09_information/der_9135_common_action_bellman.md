@@ -43,7 +43,7 @@ All comparisons agreed. The reference verifier rejected eight changes to the nam
 Run from the Codex root with the environment variable pointing at the exact Anomalon source file.
 
 ```text
-lake env lean lean4/WitnessedDifference/CommonActionBellman.lean
+lake env lean fm/lean/Math/WitnessedDifference/CommonActionBellman.lean
 cargo test --offline --locked --manifest-path code/rust/src/tools/der117_bridge/Cargo.toml
 cargo run --offline --locked --manifest-path code/rust/src/tools/der117_bridge/Cargo.toml
 ```

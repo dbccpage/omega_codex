@@ -301,7 +301,7 @@
         "o05_sim_needed": []
       },
       "import_closure": {
-        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
         "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
       }
     },
@@ -367,7 +367,7 @@
       },
       "import_closure": {
         "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
-        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
         "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab"
       }
     },
@@ -452,7 +452,7 @@
       "import_closure": {
         "lean4/Computation/KleeneDeciders.lean": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
         "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
-        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
         "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
       }
     },
@@ -530,7 +530,7 @@
         "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
         "lean4/Computation/KleeneArithmetic.lean": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
         "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
-        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
         "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab"
       }
     },
@@ -567,7 +567,7 @@
     "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
     "tfqm_commit": "fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d",
     "modules": {
-      "lean4/ExternalHosts/FixedInterpreter.lean": {
+      "fm/lean/ExternalHosts/FixedInterpreter.lean": {
         "source_id": "SRC-0f50880e86cfda6c",
         "source_sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
         "axioms_by_declaration": {
@@ -631,7 +631,7 @@
           ]
         }
       },
-      "lean4/ExternalHosts/KleeneEvaluation.lean": {
+      "fm/lean/Math/ExternalHosts/KleeneEvaluation.lean": {
         "source_id": "SRC-e2bb2be974f135d9",
         "source_sha256": "c9eb4126d3d4ea795c81e88b16248842860e87d64d3d58be57d34fd5635d1c1c",
         "axioms_by_declaration": {
@@ -661,14 +661,14 @@
       }
     },
     "tfqm_file_sha256": {
-      "lean4/GenesisCompTM.lean": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
-      "lean4/GenesisCompUniv.lean": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
-      "lean4/GenesisComputation.lean": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
+      "fm/lean/Studies/GenesisCompTM.lean": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
+      "fm/lean/Studies/GenesisCompUniv.lean": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
+      "fm/lean/Studies/GenesisComputation.lean": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
     },
     "omega_copies_matching_tfqm_census": {
-      "lean4/GenesisCompTM.lean": "SRC-1168468b3c4c07c8",
-      "lean4/GenesisCompUniv.lean": "SRC-3036a7f5223b8ea7",
-      "lean4/GenesisComputation.lean": "SRC-5aa668d5ddb904b3"
+      "fm/lean/Studies/GenesisCompTM.lean": "SRC-1168468b3c4c07c8",
+      "fm/lean/Studies/GenesisCompUniv.lean": "SRC-3036a7f5223b8ea7",
+      "fm/lean/Studies/GenesisComputation.lean": "SRC-5aa668d5ddb904b3"
     }
   },
   "source_declarations": {
@@ -706,13 +706,13 @@
       "decode_terminal": 51,
       "encodable": 59
     },
-    "lean4/ExternalHosts/FixedInterpreter.lean": {
+    "fm/lean/ExternalHosts/FixedInterpreter.lean": {
       "machine_law": 128,
       "faithful_names": 152,
       "fixed_bundle": 158,
       "no_mathlib_decider": 172
     },
-    "lean4/ExternalHosts/KleeneEvaluation.lean": {
+    "fm/lean/Math/ExternalHosts/KleeneEvaluation.lean": {
       "eval_agrees": 52,
       "translate_onto": 127,
       "computes_iff_mathlib": 138
@@ -819,7 +819,7 @@
     },
     {
       "source_id": "SRC-0f50880e86cfda6c",
-      "path": "lean4/ExternalHosts/FixedInterpreter.lean",
+      "path": "fm/lean/ExternalHosts/FixedInterpreter.lean",
       "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
       "lines": [
         1,
@@ -828,7 +828,7 @@
     },
     {
       "source_id": "SRC-e2bb2be974f135d9",
-      "path": "lean4/ExternalHosts/KleeneEvaluation.lean",
+      "path": "fm/lean/Math/ExternalHosts/KleeneEvaluation.lean",
       "sha256": "c9eb4126d3d4ea795c81e88b16248842860e87d64d3d58be57d34fd5635d1c1c",
       "lines": [
         1,
@@ -1026,7 +1026,7 @@
     },
     {
       "source_id": "SRC-3036a7f5223b8ea7",
-      "path": "lean4/GenesisCompUniv.lean",
+      "path": "fm/lean/Studies/GenesisCompUniv.lean",
       "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
       "lines": [
         1,
@@ -1035,7 +1035,7 @@
     },
     {
       "source_id": "SRC-acc2a2ea3b4ce2bb",
-      "path": "lean4/WitnessedDifference/DiagonalFlip.lean",
+      "path": "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean",
       "sha256": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
       "lines": [
         1,

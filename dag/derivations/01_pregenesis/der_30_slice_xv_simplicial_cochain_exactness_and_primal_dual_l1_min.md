@@ -58,7 +58,7 @@ Establishes exactness of the simplicial cochain complexes on the 2-simplex Delta
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `LocalGlobalObstruction`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `LocalGlobalObstruction` (`lean4/LocalGlobalObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/obstruction.py`.
+Establish and check the invariant declarations in `LocalGlobalObstruction` (`fm/lean/Math/Algebra/LocalGlobalObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/obstruction.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `LocalGlobalObstruction` (`6` checked declaration(s)) and the executable checks in `code/python/src/wdp/obstruction.py` within the declared finite discrete model.
@@ -72,7 +72,7 @@ Establish and check the invariant declarations in `LocalGlobalObstruction` (`lea
 
 ### 2.1 Lean 4 Module
 - **Module**: `LocalGlobalObstruction`
-- **Source File**: `lean4/LocalGlobalObstruction.lean`
+- **Source File**: `fm/lean/Math/Algebra/LocalGlobalObstruction.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

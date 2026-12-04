@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:BehavioralEq, behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
+    "ref": "fm/lean/BehavioralQuotient.lean:BehavioralEq, behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement as DER-39; Omega's greatest_invariant_relation also takes an arbitrary relation and adds the quotient and comparison maps."
@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word"
+    "ref": "fm/lean/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word"
    },
    "verdict": "REFERENCE",
    "reason": "A concrete instance of the general distinguishing-word theorem. It adds no new structure, so cite it in the DER-39 write-up at most."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant; lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant; lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has triangle and general-cycle gauge invariance."
@@ -66,7 +66,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi"
    },
    "verdict": "REFERENCE",
    "reason": "The genuine Gamma<=||D||Phi bound is already in Omega (TFQ-0545). This row only records that the PFP sentence is definitional."
@@ -83,7 +83,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained; fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the triangle duality and a general certificate lower bound. Unlike PFP-12's validator, the PFP checker here does check B^T z=0."
@@ -117,7 +117,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:presentation_blind_spot"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:presentation_blind_spot"
    },
    "verdict": "REFERENCE",
    "reason": "True only because the predicate never reads the label. The paper itself says this is no state compression under continuations (the translation example)."
@@ -134,7 +134,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
    },
    "verdict": "REFERENCE",
    "reason": "Fiber constancy of a decision through its argument tuple, which TFQ-0626 already covers."
@@ -151,7 +151,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_ratio_signature (exact ratio only; no tolerance-branch countermodel)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:closure_ratio_signature (exact ratio only; no tolerance-branch countermodel)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A small cleared-denominator decide countermodel separating the policy ratio from the exact closure ratio fits beside TFQ-0545."
@@ -167,7 +167,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already has the local-solvable, global-obstructed triangle."
@@ -183,7 +183,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
    },
    "verdict": "REFERENCE",
    "reason": "Decide-level facts about three integers; follows from cycle-sum invariance."
@@ -218,7 +218,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi, closure_ratio_bound_of_infimum"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi, closure_ratio_bound_of_infimum"
    },
    "verdict": "DUPLICATE",
    "reason": "TFQ-0545 already has the cleared-denominator infimum form. 007's Lean does not prove it (stated in its sec 5)."
@@ -235,7 +235,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_ratio_signature"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:closure_ratio_signature"
    },
    "verdict": "REFERENCE",
    "reason": "These are unfoldings of a policy definition. Omega's choice-free cleared-denominator ratio already states the ceiling."
@@ -252,7 +252,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:whole_space_repair_does_not_solve (nearest; not the same)"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:whole_space_repair_does_not_solve (nearest; not the same)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Worth a carrier-level Lean countermodel: residual-only guards cannot see a carrier change without an explicit carrier-preservation premise."
@@ -336,7 +336,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FunctionalClassification.lean:BlindSpot, linked_blind_spot (single observer only)"
+    "ref": "fm/lean/Math/WitnessedDifference/FunctionalClassification.lean:BlindSpot, linked_blind_spot (single observer only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A multi-observer coverage countermodel. Omega's BlindSpot is single-report. This goes in the same slice as the coordinate bound."
@@ -401,7 +401,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient; fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the root-gauge exactness decision and the dual certificate. The Python checks dual feasibility correctly."
@@ -417,7 +417,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FunctionalClassification.lean:linked_blind_spot; lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
+    "ref": "fm/lean/Math/WitnessedDifference/FunctionalClassification.lean:linked_blind_spot; fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
    },
    "verdict": "REFERENCE",
    "reason": "The collapse countermodel is the constant-report instance of Omega's blind-spot results. The adequacy obligation itself has no route."
@@ -433,7 +433,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:kappa_descends_iff (DER-54 countermodels when d1 o d0 != 0)"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:kappa_descends_iff (DER-54 countermodels when d1 o d0 != 0)"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already prices the d1 d0=0 premise (DER-54)."
@@ -450,7 +450,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Constructor disjointness, the same content as Omega's AuthorityEffect.None vs External injection."
@@ -483,7 +483,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound (certified nonexactness)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound (certified nonexactness)"
    },
    "verdict": "REFERENCE",
    "reason": "Modus tollens on an assumed guard-truth premise. Omega certifies nonexactness by an actual dual witness."
@@ -585,7 +585,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; lean4/ZeroEquivalence.lean:unary_descends_iff, unary_no_factor_of_witness"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff, unary_no_factor_of_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Fiber-constancy factorization and witness non-factorization already exist in Omega."
@@ -602,7 +602,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:FiberConstant (function descent only; no predicate right adjoint)"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:FiberConstant (function descent only; no predicate right adjoint)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has function descent but not the largest sound predicate on the presentation (one-sided guard descent). About 8 core-only declarations."
@@ -618,7 +618,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
    },
    "verdict": "REFERENCE",
    "reason": "Constructor disjointness. Omega's acceptance/authority separation is the substantive version."
@@ -635,7 +635,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega derives the trichotomy from cochain data (DER-54). PFP's Lean takes the two bits as inputs."
@@ -683,7 +683,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "REFERENCE",
    "reason": "Omega's local-green global-red obstruction is the structural version. These rows count stipulated booleans."
@@ -699,7 +699,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization; lean4/WitnessedDifference/RefinementFactorization.lean:collapsed_bool_identity_does_not_factor"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization; fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:collapsed_bool_identity_does_not_factor"
    },
    "verdict": "DUPLICATE",
    "reason": "The same Bool-through-Unit non-factorization already exists in Omega."
@@ -750,7 +750,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality; lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality; fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves triangle primal-dual optimality in Lean."
@@ -783,7 +783,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the setoid form, witness pair to no joint descent. PFP gives the decidable converse over a bounded index, which Omega's form makes routine."
@@ -816,7 +816,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
    },
    "verdict": "REFERENCE",
    "reason": "A routing table only. The ledger already withdraws gate sufficiency (FA-D3C) and leaves gate minimality OPEN (FA-D4)."
@@ -832,7 +832,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/RepresentativeCalibration.lean",
+    "fm/lean/Math/WitnessedDifference/RepresentativeCalibration.lean",
     "docs/representative_calibration_verification.json",
     "dag node DER-95 (new) + dag/derivations entry"
    ],
@@ -878,7 +878,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObserverCoverage.lean"
+    "fm/lean/Math/WitnessedDifference/ObserverCoverage.lean"
    ],
    "dag_attach": [
     "DER-69"
@@ -899,7 +899,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/Obstruction.lean (append) or lean4/WitnessedDifference/GuardScope.lean"
+    "fm/lean/Math/WitnessedDifference/Obstruction.lean (append) or lean4/WitnessedDifference/GuardScope.lean"
    ],
    "dag_attach": [
     "TFQ-0545"

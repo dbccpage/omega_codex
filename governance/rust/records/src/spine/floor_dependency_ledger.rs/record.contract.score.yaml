@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Floor dependency ledger and ten-rule former-closure grammar (`DER-12101`, `DER-12102`). Mirrors `lean4/WitnessedDifference/FloorDependencyLedger.lean` and checks the elaborated-expression depe...",
+    "purpose": "Floor dependency ledger and ten-rule former-closure grammar (`DER-12101`, `DER-12102`). Mirrors `fm/lean/WitnessedDifference/FloorDependencyLedger.lean` and checks the elaborated-expression depe...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "ClosedFormer",
@@ -69,9 +69,47 @@
         ]
       },
       "sha256": "563598add4f388464b83afe8f2b639ec337b3b16449f411a9c561082ba2f9765"
+    },
+    {
+      "bytes": 1318,
+      "original_paths": [
+        "code/rust/src/spine/floor_dependency_ledger.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/floor_dependency_ledger.rs\",\n    \"sha256\": \"f39c6ca3520a00c1a68d5ce681a38c088f1bda071397f521b82805e5880bd00a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-floor_dependency_ledger.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Floor dependency ledger and ten-rule former-closure grammar (`DER-12101`, `DER-12102`). Mirrors `fm/lean/WitnessedDifference/FloorDependencyLedger.lean` and checks the elaborated-expression depe...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ClosedFormer\",\n    \"check_at_most_one_closure\",\n    \"all_fin3_maps\",\n    \"is_free_involution_fin3\",\n    \"FIN3_AUTS\",\n    \"is_equivariant_partner_selector_fin3\",\n    \"ModuleDependencyRow\",\n    \"row_within_constructive_ceiling\",\n    \"cardinality\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/floor_dependency_ledger.rs",
+          "sha256": "f39c6ca3520a00c1a68d5ce681a38c088f1bda071397f521b82805e5880bd00a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-floor_dependency_ledger.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Floor dependency ledger and ten-rule former-closure grammar (`DER-12101`, `DER-12102`). Mirrors `fm/lean/WitnessedDifference/FloorDependencyLedger.lean` and checks the elaborated-expression depe...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClosedFormer",
+          "check_at_most_one_closure",
+          "all_fin3_maps",
+          "is_free_involution_fin3",
+          "FIN3_AUTS",
+          "is_equivariant_partner_selector_fin3",
+          "ModuleDependencyRow",
+          "row_within_constructive_ceiling",
+          "cardinality"
+        ]
+      },
+      "sha256": "a06bb0f0c3e4bb8836324452a20fc65a3f3e68f6902e69a7376ccceabd6fe494"
     }
   ],
-  "current_contract": "563598add4f388464b83afe8f2b639ec337b3b16449f411a9c561082ba2f9765",
+  "current_contract": "a06bb0f0c3e4bb8836324452a20fc65a3f3e68f6902e69a7376ccceabd6fe494",
   "current_scoring": "02f89e272f2f0d3ab72b537b6ca58b91d52864a84763fb6d63c6e74e26cd07b7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.TreeOperations",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/PlanarTree.lean",
+      "path": "fm/lean/Math/CategoryTheory/PlanarTree.lean",
       "role": "document_reference"
     }
   ],

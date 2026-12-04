@@ -66,7 +66,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.FoundationalBridges (18 the
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.FoundationalBridges`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.FoundationalBridges` (`lean4/WitnessedDifference/FoundationalBridges.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/foundational_bridges.py`.
+Establish and check the invariant declarations in `WitnessedDifference.FoundationalBridges` (`fm/lean/WitnessedDifference/FoundationalBridges.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/foundational_bridges.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.FoundationalBridges` (`18` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/foundational_bridges.py` within the declared finite discrete model.
@@ -80,7 +80,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Foundatio
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FoundationalBridges`
-- **Source File**: `lean4/WitnessedDifference/FoundationalBridges.lean`
+- **Source File**: `fm/lean/WitnessedDifference/FoundationalBridges.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_foundational_bridges_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

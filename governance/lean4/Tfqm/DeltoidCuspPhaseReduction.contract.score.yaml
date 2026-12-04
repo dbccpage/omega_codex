@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DeltoidCuspPhaseReduction.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DeltoidCuspPhaseReduction.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean",
       "sha256": "75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490",
       "language": "Lean 4"
     },
@@ -26,7 +26,7 @@
       "scaleBySqrtSix_overlaps"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DeltoidCuspPhaseReduction.lean at sha256 75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean at sha256 75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -35,7 +35,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DeltoidCuspPhaseReduction.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean",
         "sha256": "75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490"
       }
     ]
@@ -170,10 +170,56 @@
       "original_paths": [
         "lean4/Tfqm/DeltoidCuspPhaseReduction.lean"
       ]
+    },
+    {
+      "bytes": 1410,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean\",\n    \"sha256\": \"75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DeltoidCuspPhaseReduction\",\n  \"symbols\": [\n    \"rowAmplitude\",\n    \"rowAmplitude_scale\",\n    \"dephase\",\n    \"dephase_zero\",\n    \"dephase_normSq\",\n    \"dephase_unit\",\n    \"dephase_rowAmplitude_normSq\",\n    \"scaleBySqrtSix\",\n    \"sqrtSix_normSq\",\n    \"scaleBySqrtSix_unit\",\n    \"scaleBySqrtSix_rowAmplitude_normSq\",\n    \"scaleBySqrtSix_overlaps\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean at sha256 75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean\",\n      \"sha256\": \"75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean",
+          "sha256": "75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DeltoidCuspPhaseReduction",
+        "symbols": [
+          "rowAmplitude",
+          "rowAmplitude_scale",
+          "dephase",
+          "dephase_zero",
+          "dephase_normSq",
+          "dephase_unit",
+          "dephase_rowAmplitude_normSq",
+          "scaleBySqrtSix",
+          "sqrtSix_normSq",
+          "scaleBySqrtSix_unit",
+          "scaleBySqrtSix_rowAmplitude_normSq",
+          "scaleBySqrtSix_overlaps"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean at sha256 75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean",
+            "sha256": "75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490"
+          }
+        ]
+      },
+      "sha256": "bf3e5e601e81dd5d0501ee70bbffccad9b0d8757bf936f8efc0501c455ed6680"
     }
   ],
-  "current_contract": "4907156e03c53b8ed19560142b0c6eae448dfa1c7864fd45df89d0f36946d964",
-  "current_scoring": "05eaf54dd03198d7083768e5a31a74170f89ffdc0733796058d9c01bd3199641",
+  "current_contract": "bf3e5e601e81dd5d0501ee70bbffccad9b0d8757bf936f8efc0501c455ed6680",
+  "current_scoring": "fcc7a63ea0839c9e43e7cf4908cb431c67191c2a4173035fcbb8700fb1b6c241",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -330,6 +376,57 @@
       "original_paths": [
         "lean4/Tfqm/DeltoidCuspPhaseReduction.lean"
       ]
+    },
+    {
+      "bytes": 1186,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean\",\n    \"sha256\": \"75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 97,\n    \"size_bytes\": 3411,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 12\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean\",\n      \"sha256\": \"75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean",
+          "sha256": "75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 97,
+          "size_bytes": 3411,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 12
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/DeltoidCuspPhaseReduction.lean",
+            "sha256": "75b83693768c9ec97482c6a8755c7a80296d4ec3f3d22fcf5e2452a81f50a490"
+          }
+        ]
+      },
+      "sha256": "fcc7a63ea0839c9e43e7cf4908cb431c67191c2a4173035fcbb8700fb1b6c241"
     }
   ]
 }

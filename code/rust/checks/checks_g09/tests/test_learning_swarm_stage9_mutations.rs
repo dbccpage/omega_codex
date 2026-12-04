@@ -35,17 +35,17 @@ impl LeanBuildLockGuard {
 }
 
 const AMNP_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+    "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
     "AtMostNProbeCountMutant.lean",
 );
 
 const RDCC_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+    "fm/lean/WitnessedDifference/RungDemandAndClassCount.lean",
     "RungDemandAndClassCountMutant.lean",
 );
 
 const SCLC_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+    "fm/lean/WitnessedDifference/SwarmClaimLedgerContract.lean",
     "SwarmClaimLedgerContractMutant.lean",
 );
 

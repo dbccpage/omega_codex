@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+      "file": "fm/lean/CayleyMengerSchlafli.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CayleyMengerSchlafli",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
@@ -176,8 +176,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/CayleyMengerSchlafli.lean (Wave 1 Test 1b, claim_version v1; imports WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): constructs rational irrationality descents for sqrt 2, sqrt 3, and sqrt 6 over Q (not_rat_sq_eq_two, not_rat_sq_eq_three, not_rat_sq_eq_six); equips single-radicand quadratic rings QuadExt D with multiplicative norm qnorm (a, b) = a^2 - D b^2 and norm-checked partial inversion quadInv refusing split zero divisors at D = 1 (QuadExt.qnorm_mul, QuadExt.quadInv_error_iff, QuadExt.quadInv_mul_cancel, QuadExt.quadInv_split_zero_divisor_refused); certifies that no single QuadExt D contains both sqrt 2 and sqrt 3 (QuadExt.no_single_quadExt_contains_sqrt2_and_sqrt3), witnessed on both the corner tetrahedron (0, e_1, e_2, e_3) and the unit regular tetrahedron (cornerTet_gram_cm_and_mixed_radicals, regularUnitTet_gram_cm_and_mixed_radicals); and derives the general-dimension constructive determinant multiplicativity and Cayley-Menger / Gram identity det(cmMat T) = (-1)^(d+1) 2^d det(gramMat T) specialized to d = 2, 3, 4 and Heron 16 A^2 (det_mul, det_cmMat_eq, cayley_menger_d2, cayley_menger_d3, cayley_menger_d4, heron_16_area_sq, regularUnit4Simplex_gram_cm). Exact BigRational Rust replay cross-checks Gauss vs Leibniz determinants, QuadExt refusals across D in -20..=20, and Sylvester/singularity refusals.",
-  "statement_sha256": "11cbf6c280d2873c315d674063920d9199db6460b44d7d9f35fdb92891a1d5a8",
+  "statement": "In fm/lean/CayleyMengerSchlafli.lean (Wave 1 Test 1b, claim_version v1; imports WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): constructs rational irrationality descents for sqrt 2, sqrt 3, and sqrt 6 over Q (not_rat_sq_eq_two, not_rat_sq_eq_three, not_rat_sq_eq_six); equips single-radicand quadratic rings QuadExt D with multiplicative norm qnorm (a, b) = a^2 - D b^2 and norm-checked partial inversion quadInv refusing split zero divisors at D = 1 (QuadExt.qnorm_mul, QuadExt.quadInv_error_iff, QuadExt.quadInv_mul_cancel, QuadExt.quadInv_split_zero_divisor_refused); certifies that no single QuadExt D contains both sqrt 2 and sqrt 3 (QuadExt.no_single_quadExt_contains_sqrt2_and_sqrt3), witnessed on both the corner tetrahedron (0, e_1, e_2, e_3) and the unit regular tetrahedron (cornerTet_gram_cm_and_mixed_radicals, regularUnitTet_gram_cm_and_mixed_radicals); and derives the general-dimension constructive determinant multiplicativity and Cayley-Menger / Gram identity det(cmMat T) = (-1)^(d+1) 2^d det(gramMat T) specialized to d = 2, 3, 4 and Heron 16 A^2 (det_mul, det_cmMat_eq, cayley_menger_d2, cayley_menger_d3, cayley_menger_d4, heron_16_area_sq, regularUnit4Simplex_gram_cm). Exact BigRational Rust replay cross-checks Gauss vs Leibniz determinants, QuadExt refusals across D in -20..=20, and Sylvester/singularity refusals.",
+  "statement_sha256": "8c1265f7f0e4abe0dceef1b0978e9a075ebc48a08f324106260f85c46672e260",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

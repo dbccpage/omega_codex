@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-24/triangle-potential-subtraction-keeps-cycle-sum."
@@ -65,7 +65,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound (analogous)"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound (analogous)"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-24/zero-budget-trigger-countermodel."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality, weighted_l1_weak_duality_triangle"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality, weighted_l1_weak_duality_triangle"
    },
    "verdict": "DUPLICATE",
    "reason": "Weighted triangle duality is in WdpBatch4; unbalanced-flow rejection is PFP-17/flow-cert-zero-gap-unbalanced."
@@ -132,7 +132,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (unique case only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (unique case only)"
    },
    "verdict": "REFERENCE",
    "reason": "Same content as PFP-16/sparse-optimum-support and PFP-16/strict-descent-no-termination."
@@ -297,7 +297,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Also L57-textbook-02/map-factors-fiberconstant and DER-11."
@@ -314,7 +314,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:fixture_factorable, refinement_converse_fails, constant_report_collides"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:fixture_factorable, refinement_converse_fails, constant_report_collides"
    },
    "verdict": "DUPLICATE",
    "reason": "Same (0,0,1) fixture and query-addition collision as Omega's DP-1 fixtures."
@@ -331,7 +331,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:classCount4_le (partial, Regime4 carrier only)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:classCount4_le (partial, Regime4 carrier only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A stated minimum with task, class and cost; Omega has fiber constancy and class counts but not image-size >= |Q(X)| with attainment."
@@ -347,7 +347,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:stabilization_horizon_le_card_sub_b0"
+    "ref": "fm/lean/FiniteDistinction.lean:stabilization_horizon_le_card_sub_b0"
    },
    "verdict": "DUPLICATE",
    "reason": "Also L57-research-11/refinement-chain-bound (MinimalSeparation.quotient_refinement_from_one)."
@@ -364,7 +364,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:Transport.comp, transported_sound"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:Transport.comp, transported_sound"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-24/reentry-composition-and-budget composition step (DER-41)."
@@ -380,7 +380,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-24/task-bound-scope-theorem."

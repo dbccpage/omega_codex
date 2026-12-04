@@ -34,7 +34,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/PhaseKernels/RootOrderForced.lean", "RootOrderForcedMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/PhaseKernels/RootOrderForced.lean", "RootOrderForcedMutant.lean") }
 }
 
 #[test]

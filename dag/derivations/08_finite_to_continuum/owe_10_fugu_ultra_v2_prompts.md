@@ -8,7 +8,7 @@ Send the source card once, followed by one numbered message at a time in the sam
 We are testing the continuum branch of OWE-10 in Omega Codex at revision 447152ae177badf34cf890346231051eee4df7b0. For each reply give a precise claim, a proof or countermodel, and the terms it uses. Distinguish an original term, a derived consequence, and a new choice. Carry forward only what survives the tests. If a source is unavailable, mark its contents unverified and use the statements below.
 
 Source checkout: https://github.com/dbccpage/omega_codex/tree/447152ae177badf34cf890346231051eee4df7b0
-Start at lean4/WitnessedDifference/DyadicPresentation.lean or dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md. The original CODA write-ups are under atlas/archive/070_witnessed_difference_programme/docs/.
+Start at fm/lean/WitnessedDifference/DyadicPresentation.lean or dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md. The original CODA write-ups are under atlas/archive/070_witnessed_difference_programme/docs/.
 
 W. The primitive rule gives a ≠ b from r(a,b) and irreflexivity of r.
 CS. A coarse presentation is forget ∘ fine. CSQ-T2 assumes a decoder g with distance(q(x),g(p(x))) ≤ e for every x, and concludes that answers sharing p differ by at most 2e.

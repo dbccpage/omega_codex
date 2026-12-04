@@ -4,7 +4,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H:Harness=Harness {
     prebuild:Some("WitnessedDifference.ConstructiveOrderedField"),
     suffix:"#print axioms WitnessedDifference.ConstructiveOrderedField.decidableEq\n#print axioms WitnessedDifference.ConstructiveOrderedField.decidableLT\n#print axioms WitnessedDifference.ConstructiveOrderedField.addAssociative\n#print axioms WitnessedDifference.ConstructiveOrderedField.addCommutative\n#print axioms WitnessedDifference.ConstructiveOrderedField.mulAssociative\n#print axioms WitnessedDifference.ConstructiveOrderedField.mulCommutative\n",
-    ..Harness::new("lean4/WitnessedDifference/ConstructiveOrderedField.lean","OrderedFieldBasisMutant.lean")
+    ..Harness::new("fm/lean/ConstructiveOrderedField.lean","OrderedFieldBasisMutant.lean")
 };
 const MUTATIONS: &[Mutation] = &[
     ("le_of_not_le", "theorem le_of_not_le {a b : R} (h : ¬ a ≤ b) : b ≤ a :=\n  (le_total (a:=a) (b:=b)).resolve_left h", "theorem le_of_not_le {a b : R} (h : ¬ a ≤ b) : a ≤ b :=\n  (le_total (a:=a) (b:=b)).resolve_left h"),

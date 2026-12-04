@@ -86,7 +86,7 @@ The canonical 3-clock control `ClockComparison.triangle : Graph (Fin 3)` (`Clock
 
 PR #197 (`77f58231f430068a7d3674ed1e7051a71e8b7aef`, merged at `75febc8e5a9997f1c16413f587fcf29f426e295d`) added three files without modifying `lakefile.toml`, `docs/lean_receipt_modules.json`, `dag/derivation_dag.json`, or `atlas/`:
 
-1. [`lean4/WitnessedDifference/RationalLorentzBoost.lean`](../lean4/WitnessedDifference/RationalLorentzBoost.lean) (`45` newline-terminated LF lines via `wc -l` / `str::lines().count()`, `1,735` bytes, SHA-256 `e9f5a0d7fac5cb42d046a2c1c58ad736b3ad173e8daf7aed27ab437c204a5521`):
+1. [`fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean`](../lean4/WitnessedDifference/RationalLorentzBoost.lean) (`45` newline-terminated LF lines via `wc -l` / `str::lines().count()`, `1,735` bytes, SHA-256 `e9f5a0d7fac5cb42d046a2c1c58ad736b3ad173e8daf7aed27ab437c204a5521`):
    - Defines `squaredInterval (t x : Q) : Q := t * t - x * x`, `boost (a b t x : Q) : Q × Q := (a * t - b * x, a * x - b * t)`, and `threeFifthsBoost (t x : Q) : Q × Q := ((5 * t - 3 * x) / 4, (5 * x - 3 * t) / 4)`.
    - Establishes `boost_preserves_interval` (under hypothesis `a * a - b * b = 1`) and `three_fifths_boost_preserves_interval` (instantiating `a = 5 / 4`, `b = 3 / 4`), both with axiom footprint `[propext, Quot.sound]`.
    - Contains **no** velocity-parameterized boost (`paramBoost`), **no** proper-time leg structure (`ProperLeg`), **no** worldline additivity theorem, and **no** reverse-triangle inequality (`reverse_triangle`).
@@ -109,7 +109,7 @@ PR #197 (`77f58231f430068a7d3674ed1e7051a71e8b7aef`, merged at `75febc8e5a9997f1
 
 Milestone 2 imports `WitnessedDifference.ClockComparison` and `WitnessedDifference.RationalLorentzBoost` directly without duplicating or modifying either file. Below is the complete public surface at `9a6199e628c06f77fca7aa9ed64929b2484f94d7`.
 
-#### A. [`lean4/WitnessedDifference/ClockComparison.lean`](../lean4/WitnessedDifference/ClockComparison.lean) (`namespace WitnessedDifference.ClockComparison`)
+#### A. [`fm/lean/WitnessedDifference/ClockComparison.lean`](../lean4/WitnessedDifference/ClockComparison.lean) (`namespace WitnessedDifference.ClockComparison`)
 
 Imports `WitnessedDifference.FiniteHermitianization` (`Q`), `WitnessedDifference.Observer` (`ObserverPacket`), and `WitnessedDifference.Succession` (`FinitePath`). Note that the `AddCommGroup Q` instance at line `84` and `triangleWeight` at line `268` are `private`, so downstream modules summing `Q`-valued `FinitePath` durations outside `Graph.sum` should supply their own local `AddMonoid Q` / `AddCommGroup Q` instance. All `18` public theorems below have verified axiom footprint `[propext, Quot.sound]`:
 
@@ -232,7 +232,7 @@ theorem each_pair_satisfiable {a b : Fin 3} (e : triangle.edge a b) :
 theorem triangle_inconsistent : ¬ ∃ p, triangle.Potential p
 ```
 
-#### B. [`lean4/WitnessedDifference/RationalLorentzBoost.lean`](../lean4/WitnessedDifference/RationalLorentzBoost.lean) (`namespace WitnessedDifference.RationalLorentzBoost`)
+#### B. [`fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean`](../lean4/WitnessedDifference/RationalLorentzBoost.lean) (`namespace WitnessedDifference.RationalLorentzBoost`)
 
 Imports `WitnessedDifference.FiniteHermitianization` (`Q`, `rat_ring`). Because this file is outside `lakefile.toml`'s default `roots` and includes top-level `#print axioms` commands at lines `42–43`, Milestone 2 modules importing `WitnessedDifference.RationalLorentzBoost` under `lake env lean` should ensure its `.olean` artifact is built into `.lake/build/lib/lean/WitnessedDifference/RationalLorentzBoost.olean` (or pass `-L` / `LEAN_PATH` appropriately). Both public theorems have verified axiom footprint `[propext, Quot.sound]`:
 
@@ -300,7 +300,7 @@ Every minimum or extremality claim referenced in this audit states its **task**,
 | **`IMG-02`** | `IMAGINED` · `PLANNED_STAGE` | Lines `7754–7778`; incoming `extends_to` from `DER-12`, `DER-57`, `DER-59`, `DER-61`; defines `causal_poset_window_admission` (`N32`, `N33`). | [`#img-02`](../atlas/atlas_claim_ledger.md#img-02) | Zero Lean files, zero Rust checks. Planned observer-window causal-diamond functor and state-update proper-time derivation. |
 | **`IMG-08`** | `IMAGINED` · `PLANNED_STAGE` | Lines `7904–7928`; incoming `extends_to` from `IMG-01`, `DER-53`, `DER-65`, `DER-74`; defines `simplicial_metric_edge_admission` (`N28`, `N30`). | [`#img-08`](../atlas/atlas_claim_ledger.md#img-08) | Zero Lean files, zero Rust checks. Planned 3D/4D metric edge-length coupling and discrete Regge-Barbero-Immirzi action. |
 
-*Unregistered checked files*: `lean4/IncidenceIdentity.lean` is built by `lakefile.toml` and verified in `docs/lean_receipt_modules.json` without a `DER-*` node ID; `lean4/WitnessedDifference/RationalLorentzBoost.lean` is a standalone PR #197 slice not yet listed in `lakefile.toml`, `docs/lean_receipt_modules.json`, `dag/derivation_dag.json`, or `atlas/`.
+*Unregistered checked files*: `fm/lean/IncidenceIdentity.lean` is built by `lakefile.toml` and verified in `docs/lean_receipt_modules.json` without a `DER-*` node ID; `fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean` is a standalone PR #197 slice not yet listed in `lakefile.toml`, `docs/lean_receipt_modules.json`, `dag/derivation_dag.json`, or `atlas/`.
 
 ---
 
@@ -330,7 +330,7 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_code
 
 # 2. Replay merged PR #197 (RationalLorentzBoost) Lean proof and Rust checks
 lake build WitnessedDifference.FiniteHermitianization
-lake env lean lean4/WitnessedDifference/RationalLorentzBoost.lean
+lake env lean fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test rational_lorentz_boost
 
 # 3. Run the M1 starting-point audit suite (fast ungated checks + live Lean 4.33.0 axiom audit)

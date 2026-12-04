@@ -16,7 +16,7 @@
   "family": "reports",
   "files": {
     "lean": {
-      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
+      "path": "fm/lean/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
       "sha256": "a0488e04f893e6b19199f68e3033eda81613f85d763051e8a87cfcc71ea1a853"
     },
     "rust": {

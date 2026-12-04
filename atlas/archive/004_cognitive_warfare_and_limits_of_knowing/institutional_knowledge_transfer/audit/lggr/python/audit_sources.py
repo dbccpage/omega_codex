@@ -730,10 +730,10 @@ def main():
             ["git", "-c", "core.autocrlf=false", "archive", "--format=tar", PIN,
              str(RECORDED_ARCHIVE), "dag/derivations/lggr", "dag/derivation_dag.json",
              "lean4/LGGR",
-             "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
-             "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-             "lean4/WitnessedDifference/PathSum.lean",
-             "lean4/ZeroEquivalence.lean"], cwd=repo)
+             "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
+             "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
+             "fm/lean/Math/WitnessedDifference/PathSum.lean",
+             "fm/lean/Studies/ZeroEquivalence.lean"], cwd=repo)
         hold = tempfile.TemporaryDirectory(prefix="lggr-published-")
         with tarfile.open(fileobj=io.BytesIO(raw), mode="r:") as tar:
             tar.extractall(hold.name, filter="data")

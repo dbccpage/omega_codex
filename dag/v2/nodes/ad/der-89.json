@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+      "file": "fm/lean/LocalToGlobalConfluence.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LocalToGlobalConfluence",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json",
@@ -92,8 +92,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/LocalToGlobalConfluence.lean, over an arbitrary declared step relation: states that termination (every state Acc under the converse step) and local confluence give confluence by Acc induction (local_to_global_confluence), that confluence gives unique reachable normal forms (normal_form_terminal, normal_form_unique, normal_form_unique_of_terminating), that for confluent steps the equivalence closure coincides with joinability (eqv_of_reflTransStep, eqv_of_joinable, joinable_of_eqv, eqv_iff_joinable) and two states are equivalent exactly when their reachable normal forms coincide (canonical_minimizer_elimination), with external_minimizer_subsumption carried only as an immediate corollary of the selector fields. A Kleene-style fixture on Fin 4 (0<->1, 0->2, 1->3) is locally confluent, not confluent and not terminating, so the termination hypothesis cannot be dropped (kleene_locally_confluent, kleene_not_confluent, kleene_not_terminating, termination_hypothesis_needed). Termination, local confluence and confluence are supplied hypotheses, not derived.",
-  "statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+  "statement": "In fm/lean/LocalToGlobalConfluence.lean, over an arbitrary declared step relation: states that termination (every state Acc under the converse step) and local confluence give confluence by Acc induction (local_to_global_confluence), that confluence gives unique reachable normal forms (normal_form_terminal, normal_form_unique, normal_form_unique_of_terminating), that for confluent steps the equivalence closure coincides with joinability (eqv_of_reflTransStep, eqv_of_joinable, joinable_of_eqv, eqv_iff_joinable) and two states are equivalent exactly when their reachable normal forms coincide (canonical_minimizer_elimination), with external_minimizer_subsumption carried only as an immediate corollary of the selector fields. A Kleene-style fixture on Fin 4 (0<->1, 0->2, 1->3) is locally confluent, not confluent and not terminating, so the termination hypothesis cannot be dropped (kleene_locally_confluent, kleene_not_confluent, kleene_not_terminating, termination_hypothesis_needed). Termination, local confluence and confluence are supplied hypotheses, not derived.",
+  "statement_sha256": "03ee1087896b2b6a1b1a7a04dcd5e55fafc4375b1bc5bb549bce1e52f0f9474a",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

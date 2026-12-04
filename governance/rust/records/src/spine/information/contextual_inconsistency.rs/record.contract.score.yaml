@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Local consistency vs global inconsistency across claim contexts (`DER-13003`, Milestone 10.4). Mirrors `lean4/Reasoning/ContextualInconsistency.lean`: - a `ClaimContext` constrains a subset of...",
+    "purpose": "Local consistency vs global inconsistency across claim contexts (`DER-13003`, Milestone 10.4). Mirrors `fm/lean/Math/Reasoning/ContextualInconsistency.lean`: - a `ClaimContext` constrains a subset of...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "ClaimContext",
@@ -67,9 +67,46 @@
         ]
       },
       "sha256": "036ed909e008bb873e6bc7cc2f3a37ffb0b8f3892ad035967270312511efd906"
+    },
+    {
+      "bytes": 1286,
+      "original_paths": [
+        "code/rust/src/spine/information/contextual_inconsistency.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/contextual_inconsistency.rs\",\n    \"sha256\": \"38eba321e9192fe8757dd9a610399af1c201c7046ee3bbac3a888a0bfe75edf8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-contextual_inconsistency.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Local consistency vs global inconsistency across claim contexts (`DER-13003`, Milestone 10.4). Mirrors `fm/lean/Math/Reasoning/ContextualInconsistency.lean`: - a `ClaimContext` constrains a subset of...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ClaimContext\",\n    \"BookDecision\",\n    \"universe_mask\",\n    \"is_locally_consistent\",\n    \"is_pairwise_consistent\",\n    \"decide_claim_book\",\n    \"three_context_xor_cycle\",\n    \"code\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/contextual_inconsistency.rs",
+          "sha256": "38eba321e9192fe8757dd9a610399af1c201c7046ee3bbac3a888a0bfe75edf8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-contextual_inconsistency.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Local consistency vs global inconsistency across claim contexts (`DER-13003`, Milestone 10.4). Mirrors `fm/lean/Math/Reasoning/ContextualInconsistency.lean`: - a `ClaimContext` constrains a subset of...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClaimContext",
+          "BookDecision",
+          "universe_mask",
+          "is_locally_consistent",
+          "is_pairwise_consistent",
+          "decide_claim_book",
+          "three_context_xor_cycle",
+          "code"
+        ]
+      },
+      "sha256": "9f0af8dfcf2a3fe4e53481259b5dfc89cd30af4aef0f7238e88529e5a361d1d2"
     }
   ],
-  "current_contract": "036ed909e008bb873e6bc7cc2f3a37ffb0b8f3892ad035967270312511efd906",
+  "current_contract": "9f0af8dfcf2a3fe4e53481259b5dfc89cd30af4aef0f7238e88529e5a361d1d2",
   "current_scoring": "dd53c58d28fd26abde03ffce3797e8d646cb5ccada7ed6e975ad4c63a4a4a878",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

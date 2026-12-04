@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`lean4/BlackHoles/HappyMincut.lean`, moved from TFQM `lean4/FrontierHappyMincut...",
+    "purpose": "DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`fm/lean/HappyMincut.lean`, moved from TFQM `lean4/FrontierHappyMincut...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "P",
@@ -81,9 +81,53 @@
         ]
       },
       "sha256": "93c9a411b67d163ce56777c3571355f32d31cdadc661196e7986964874a6b380"
+    },
+    {
+      "bytes": 1353,
+      "original_paths": [
+        "code/rust/src/spine/information/happy_mincut.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/happy_mincut.rs\",\n    \"sha256\": \"d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-happy_mincut.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`fm/lean/HappyMincut.lean`, moved from TFQM `lean4/FrontierHappyMincut...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"P\",\n    \"word\",\n    \"mul\",\n    \"commute\",\n    \"rank_on\",\n    \"pentagon_group\",\n    \"local_block\",\n    \"push_x\",\n    \"push_z\",\n    \"central_gens\",\n    \"boundary_gens\",\n    \"in_interval\",\n    \"entropies\",\n    \"mincut_by_search\",\n    \"single_qubit_is_maximally_mixed_and_whole_patch_is_pure\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/happy_mincut.rs",
+          "sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-happy_mincut.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`fm/lean/HappyMincut.lean`, moved from TFQM `lean4/FrontierHappyMincut...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "P",
+          "word",
+          "mul",
+          "commute",
+          "rank_on",
+          "pentagon_group",
+          "local_block",
+          "push_x",
+          "push_z",
+          "central_gens",
+          "boundary_gens",
+          "in_interval",
+          "entropies",
+          "mincut_by_search",
+          "single_qubit_is_maximally_mixed_and_whole_patch_is_pure"
+        ]
+      },
+      "sha256": "35d170468920e96f9ffc3d625e149bfd64230efd1f4daac9eb57b8d2bb1dfec9"
     }
   ],
-  "current_contract": "93c9a411b67d163ce56777c3571355f32d31cdadc661196e7986964874a6b380",
+  "current_contract": "35d170468920e96f9ffc3d625e149bfd64230efd1f4daac9eb57b8d2bb1dfec9",
   "current_scoring": "b169afa8b8ef558c12045d0bae228c335d21c6bb0723c34060026d65b74691eb",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

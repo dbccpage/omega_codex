@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CofiberBanachQuotient.lean",
+  "artifact": "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CofiberBanachQuotient.lean",
+      "path": "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean",
       "sha256": "5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb",
       "language": "Lean 4"
     },
@@ -21,7 +21,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CofiberBanachQuotient.lean at sha256 5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CofiberBanachQuotient.lean at sha256 5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -30,7 +30,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CofiberBanachQuotient.lean",
+        "path": "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean",
         "sha256": "5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb"
       }
     ]
@@ -155,10 +155,51 @@
       "original_paths": [
         "lean4/Tfqm/CofiberBanachQuotient.lean"
       ]
+    },
+    {
+      "bytes": 1325,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CofiberBanachQuotient.lean\",\n    \"sha256\": \"5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CofiberBanachQuotient\",\n  \"symbols\": [\n    \"repairFunctional\",\n    \"repair_infDist_closure\",\n    \"phi1_eq_quotient_norm\",\n    \"phi1_eq_submodule_quotient_norm\",\n    \"quotient_norm_eq_zero_iff_exact_repair\",\n    \"submodule_quotient_norm_eq_zero_iff_exact_repair\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CofiberBanachQuotient.lean at sha256 5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CofiberBanachQuotient.lean\",\n      \"sha256\": \"5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean",
+          "sha256": "5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CofiberBanachQuotient",
+        "symbols": [
+          "repairFunctional",
+          "repair_infDist_closure",
+          "phi1_eq_quotient_norm",
+          "phi1_eq_submodule_quotient_norm",
+          "quotient_norm_eq_zero_iff_exact_repair",
+          "submodule_quotient_norm_eq_zero_iff_exact_repair",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CofiberBanachQuotient.lean at sha256 5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean",
+            "sha256": "5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb"
+          }
+        ]
+      },
+      "sha256": "bcb3942070e275b85d78dae65dd91455a14c1ac66a857effb6d85391a4be483c"
     }
   ],
-  "current_contract": "187c45c4529bf7089261cc099a6ed941b2775908fd86a3659c6820780fae4081",
-  "current_scoring": "3d1bc136ee1e8b16cd76ee5c84490bc5508591595fff7c427a8a553a9ababcd1",
+  "current_contract": "bcb3942070e275b85d78dae65dd91455a14c1ac66a857effb6d85391a4be483c",
+  "current_scoring": "14faa356957d3b0ffd4040df58dffd02be4cce8d495685a528567ae11e3857fc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -315,6 +356,57 @@
       "original_paths": [
         "lean4/Tfqm/CofiberBanachQuotient.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CofiberBanachQuotient.lean\",\n    \"sha256\": \"5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 63,\n    \"size_bytes\": 2672,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CofiberBanachQuotient.lean\",\n      \"sha256\": \"5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean",
+          "sha256": "5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 63,
+          "size_bytes": 2672,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CofiberBanachQuotient.lean",
+            "sha256": "5aaf184f75041dd125588062c1a44d051224ef9529842692f164d2d3abd05ebb"
+          }
+        ]
+      },
+      "sha256": "14faa356957d3b0ffd4040df58dffd02be4cce8d495685a528567ae11e3857fc"
     }
   ]
 }

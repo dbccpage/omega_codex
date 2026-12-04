@@ -125,13 +125,13 @@ class MonographSupport(unittest.TestCase):
             self.assertNotIn("computation_proofs.md", rows[name]["path"])
         self.assertEqual(rows["p_iff"]["path"], "atlas/archive/007_computation_and_information/000_from_u0_to_computation/dag/derivations/tape_classes.md")
         self.assertEqual(rows["telescope"]["path"], "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md")
-        wrong = "Lean: `lean4/QcRepairQueue.lean::backlog_bounded_iff`,"
+        wrong = "Lean: `fm/lean/Math/Computation/QcRepairQueue.lean::backlog_bounded_iff`,"
         host = "lean4/Computation/FaultToleranceRecurrences.lean"
         module = "Computation.FaultToleranceRecurrences"
         self.assertFalse(support.line_identifies(wrong, module, "backlog_bounded_iff", host))
         self.assertFalse(
             support.line_identifies(
-                "`lean4/QcConcatenation.lean::threshold_trichotomy`",
+                "`fm/lean/Math/Computation/QcConcatenation.lean::threshold_trichotomy`",
                 module,
                 "threshold_trichotomy",
                 host,

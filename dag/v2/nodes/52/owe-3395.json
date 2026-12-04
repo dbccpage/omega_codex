@@ -3,7 +3,7 @@
     {
       "content_sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16473. Recovered claim (medium value): Permutations act on explicit trees: act_identity, act_composition, act_inverse, keeping the tree and boundary (action_boundary). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean (sha256 195a6938d621), act_identity, act_composition, act_inverse. A check exists (woland/ExplicitInputAction.lean:act_composition) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e23919c00a70dba972727f6f5c4cec89fa1b4d76bb431111c1914bcbb3b234a5",
+  "statement": "Discharged by DER-16473. Recovered claim (medium value): Permutations act on explicit trees: act_identity, act_composition, act_inverse, keeping the tree and boundary (action_boundary). Read in fm/lean/Math/CategoryTheory/ExplicitInputAction.lean (sha256 195a6938d621), act_identity, act_composition, act_inverse. A check exists (woland/ExplicitInputAction.lean:act_composition) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "964c40a7e83dae6b899fde04c2c5c37e2b8d7d21f5f545fd3622202a1011694c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

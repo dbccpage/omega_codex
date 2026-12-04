@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ReachCheckerAsReach.lean",
+      "file": "fm/lean/WitnessedDifference/ReachCheckerAsReach.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ReachCheckerAsReach",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_reach_checker_as_reach_verification.json",
@@ -228,8 +228,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/ReachCheckerAsReach.lean (operational specification on R7 motivating IMG-10; imports Computation.Rewriting and Computation.ReachCertificate; dependencies within propext and Quot.sound): constructs a fixed 57-mark alphabet (15 passive, 19 right-active, 23 left-active) and 278-rule single-active-mark deterministic 2-mark LHS rewrite system checkerRules with prefix-free unary tape encoding encodeCheckerWord and distinct irreducible terminal words [acceptMark] and [refuseMark], establishing step_preserves_active_le_one, step_deterministic_of_active_le_one, reach_unique_nf, checker_accept_of_check_true, checker_refuse_of_check_false, reach_accept_implies_check_true, reach_accept_implies_reach, reachChecker_iff_check, and exists_reachChecker_iff_reach, plus kernel-decided detRun fixtures (swapRules [1, 2, 2] -> [2, 2, 1], isolated wrong rule index, wrong offset, wrong target, truncated mid-move, truncated rule index, and appendEmptyLhsRules clamping) and exhaustive Rust parity across 178,850 1-rule and 2,916 2-rule tuples in code/rust/src/spine/own_language_stage10.rs.",
-  "statement_sha256": "e586325369c34839d9943e8fd9a6178995e91d223ad3e1a6bb9a2ade0da41b38",
+  "statement": "In fm/lean/WitnessedDifference/ReachCheckerAsReach.lean (operational specification on R7 motivating IMG-10; imports Computation.Rewriting and Computation.ReachCertificate; dependencies within propext and Quot.sound): constructs a fixed 57-mark alphabet (15 passive, 19 right-active, 23 left-active) and 278-rule single-active-mark deterministic 2-mark LHS rewrite system checkerRules with prefix-free unary tape encoding encodeCheckerWord and distinct irreducible terminal words [acceptMark] and [refuseMark], establishing step_preserves_active_le_one, step_deterministic_of_active_le_one, reach_unique_nf, checker_accept_of_check_true, checker_refuse_of_check_false, reach_accept_implies_check_true, reach_accept_implies_reach, reachChecker_iff_check, and exists_reachChecker_iff_reach, plus kernel-decided detRun fixtures (swapRules [1, 2, 2] -> [2, 2, 1], isolated wrong rule index, wrong offset, wrong target, truncated mid-move, truncated rule index, and appendEmptyLhsRules clamping) and exhaustive Rust parity across 178,850 1-rule and 2,916 2-rule tuples in code/rust/src/spine/own_language_stage10.rs.",
+  "statement_sha256": "8b5daedbf518f344cfff394ba6d3a5a32cfb71f1ab909e1c0194c7e64f7b9686",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

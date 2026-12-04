@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `lean4/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`....",
+    "purpose": "DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `fm/lean/Math/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`....",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "CENSUS_SITES_MAX",
@@ -93,9 +93,59 @@
         ]
       },
       "sha256": "8e901e7be020ecd7c99f8c1a3a9293a568d71b5450544816ab6808b22f094aa3"
+    },
+    {
+      "bytes": 1711,
+      "original_paths": [
+        "code/rust/src/spine/succession/anonymous_witness_step.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/anonymous_witness_step.rs\",\n    \"sha256\": \"1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-anonymous_witness_step.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `fm/lean/Math/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`....\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CENSUS_SITES_MAX\",\n    \"RUN_STEPS_MAX\",\n    \"OBSERVATION_LABELS\",\n    \"swap\",\n    \"swap_twice_holds\",\n    \"has_third_site\",\n    \"identity\",\n    \"transposition\",\n    \"commutes_with_every_transposition\",\n    \"fixes_every_site\",\n    \"each_step\",\n    \"each_binary_observation\",\n    \"commuting_steps_fix_sites\",\n    \"run\",\n    \"observation_unchanged\",\n    \"observations_stay\",\n    \"bool_escape_ends\",\n    \"swap_twice_returns_the_point\",\n    \"commuting_step_with_a_third_site_fixes_every_site\",\n    \"observations_along_the_run_stay_at_the_initial_value\",\n    \"bool_second_iterate_equals_the_start_or_the_first_iterate\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/anonymous_witness_step.rs",
+          "sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-anonymous_witness_step.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `fm/lean/Math/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`....",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CENSUS_SITES_MAX",
+          "RUN_STEPS_MAX",
+          "OBSERVATION_LABELS",
+          "swap",
+          "swap_twice_holds",
+          "has_third_site",
+          "identity",
+          "transposition",
+          "commutes_with_every_transposition",
+          "fixes_every_site",
+          "each_step",
+          "each_binary_observation",
+          "commuting_steps_fix_sites",
+          "run",
+          "observation_unchanged",
+          "observations_stay",
+          "bool_escape_ends",
+          "swap_twice_returns_the_point",
+          "commuting_step_with_a_third_site_fixes_every_site",
+          "observations_along_the_run_stay_at_the_initial_value",
+          "bool_second_iterate_equals_the_start_or_the_first_iterate"
+        ]
+      },
+      "sha256": "ff5ddbeb0d330d701a934a66cbbef76cdee8d254d1ee83e4d494da3be8e809ed"
     }
   ],
-  "current_contract": "8e901e7be020ecd7c99f8c1a3a9293a568d71b5450544816ab6808b22f094aa3",
+  "current_contract": "ff5ddbeb0d330d701a934a66cbbef76cdee8d254d1ee83e4d494da3be8e809ed",
   "current_scoring": "96638b3d56d31ddb8276730f4c53128d843f5c57942844003ca0b7d69c0a13b3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

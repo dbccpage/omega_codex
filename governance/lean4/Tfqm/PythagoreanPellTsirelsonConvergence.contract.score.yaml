@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
+  "artifact": "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
+      "path": "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
       "sha256": "0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f",
       "language": "Lean 4"
     },
@@ -32,7 +32,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PythagoreanPellTsirelsonConvergence.lean at sha256 0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean at sha256 0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -41,7 +41,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
+        "path": "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
         "sha256": "0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f"
       }
     ]
@@ -232,10 +232,62 @@
       "original_paths": [
         "lean4/Tfqm/PythagoreanPellTsirelsonConvergence.lean"
       ]
+    },
+    {
+      "bytes": 1485,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean\",\n    \"sha256\": \"0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PythagoreanPellTsirelsonConvergence\",\n  \"symbols\": [\n    \"Vec2\",\n    \"dot\",\n    \"normSq\",\n    \"iabs\",\n    \"pellX\",\n    \"pellY\",\n    \"pellZ\",\n    \"bob1\",\n    \"bob2\",\n    \"bellSum\",\n    \"classicalBound\",\n    \"tsirelsonSq\",\n    \"pell_triple_pythagorean\",\n    \"pell_basis_orthonormal\",\n    \"pell_bell_sum_eval\",\n    \"pell_bell_violates_classical\",\n    \"pell_strictly_below_tsirelson\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean at sha256 0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean\",\n      \"sha256\": \"0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
+          "sha256": "0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PythagoreanPellTsirelsonConvergence",
+        "symbols": [
+          "Vec2",
+          "dot",
+          "normSq",
+          "iabs",
+          "pellX",
+          "pellY",
+          "pellZ",
+          "bob1",
+          "bob2",
+          "bellSum",
+          "classicalBound",
+          "tsirelsonSq",
+          "pell_triple_pythagorean",
+          "pell_basis_orthonormal",
+          "pell_bell_sum_eval",
+          "pell_bell_violates_classical",
+          "pell_strictly_below_tsirelson",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean at sha256 0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
+            "sha256": "0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f"
+          }
+        ]
+      },
+      "sha256": "b6d46f73987eac37cfd39882e5f2f1bced344d7a9dc0b66d5eda5e557bf44667"
     }
   ],
-  "current_contract": "3aa96121aeddbc484e128363ecec2b7ae589273e807b3822867b3f89f78127f0",
-  "current_scoring": "0bdceb5f1534e3a06b57393b481895234c48fd91b1f5c19c64e2503af5671202",
+  "current_contract": "b6d46f73987eac37cfd39882e5f2f1bced344d7a9dc0b66d5eda5e557bf44667",
+  "current_scoring": "2a3b3e6406dc87b1c61f2a23553e65e94db65faf55ce90d57e50abb3bc19e907",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -451,6 +503,57 @@
       "original_paths": [
         "lean4/Tfqm/PythagoreanPellTsirelsonConvergence.lean"
       ]
+    },
+    {
+      "bytes": 1198,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean\",\n    \"sha256\": \"0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 58,\n    \"size_bytes\": 1815,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 18\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean\",\n      \"sha256\": \"0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
+          "sha256": "0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 58,
+          "size_bytes": 1815,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 18
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/PythagoreanPellTsirelsonConvergence.lean",
+            "sha256": "0d77f6dadf74a45e53c88b4962609be38496851f18d860d6a0d773a181dea89f"
+          }
+        ]
+      },
+      "sha256": "2a3b3e6406dc87b1c61f2a23553e65e94db65faf55ce90d57e50abb3bc19e907"
     }
   ]
 }

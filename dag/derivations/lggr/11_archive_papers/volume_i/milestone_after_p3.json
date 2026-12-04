@@ -889,7 +889,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+            "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
             "original_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
             "current_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
             "unchanged": true
@@ -901,7 +901,7 @@
             "unchanged": true
           },
           {
-            "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+            "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
             "original_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
             "current_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
             "unchanged": true
@@ -918,7 +918,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+            "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
             "original_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
             "current_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
             "unchanged": true
@@ -941,7 +941,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+            "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
             "original_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
             "current_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
             "unchanged": true
@@ -964,7 +964,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
             "original_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
             "current_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
             "unchanged": true
@@ -987,7 +987,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIFullResidual.lean",
             "original_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
             "current_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
             "unchanged": true
@@ -1010,7 +1010,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+            "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
             "original_blob": "d222e335015f748652d1496ec2df502393f381e2",
             "current_blob": "d222e335015f748652d1496ec2df502393f381e2",
             "unchanged": true
@@ -1033,7 +1033,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
             "original_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
             "current_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
             "unchanged": true
@@ -1056,7 +1056,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+            "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
             "original_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
             "current_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
             "unchanged": true
@@ -1079,7 +1079,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+            "path": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
             "original_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
             "current_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
             "unchanged": true
@@ -1102,7 +1102,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+            "path": "fm/lean/WitnessedDifference/LggrILocalQuotient.lean",
             "original_blob": "1d88ac1955643f4a584c5ae0c7d6edc53aee90e6",
             "current_blob": "1d88ac1955643f4a584c5ae0c7d6edc53aee90e6",
             "unchanged": true
@@ -1125,7 +1125,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrINormalForms.lean",
+            "path": "fm/lean/WitnessedDifference/LggrINormalForms.lean",
             "original_blob": "1d69dc3fcc8726cdac120c54b476e2dbbd00eae4",
             "current_blob": "1d69dc3fcc8726cdac120c54b476e2dbbd00eae4",
             "unchanged": true
@@ -1148,7 +1148,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
             "original_blob": "111ad10e601c7db660dbfd0b167e8b2bd648c78d",
             "current_blob": "111ad10e601c7db660dbfd0b167e8b2bd648c78d",
             "unchanged": true
@@ -1171,7 +1171,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIDecomposition.lean",
             "original_blob": "4aa8bdb7f638560a8314bcb3d3d2f6b140160e85",
             "current_blob": "4aa8bdb7f638560a8314bcb3d3d2f6b140160e85",
             "unchanged": true
@@ -1194,7 +1194,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+            "path": "fm/lean/WitnessedDifference/LggrISignedBalance.lean",
             "original_blob": "9ca186316ffa2637f051bca100bacc7107e40121",
             "current_blob": "9ca186316ffa2637f051bca100bacc7107e40121",
             "unchanged": true
@@ -1217,7 +1217,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+            "path": "fm/lean/ProofChecks/WitnessedDifference/LggrITwoRateDashboard.lean",
             "original_blob": "6f143ddc369104bbae04a35252d6f63b0eef6d84",
             "current_blob": "6f143ddc369104bbae04a35252d6f63b0eef6d84",
             "unchanged": true
@@ -1240,7 +1240,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIDefectMoments.lean",
             "original_blob": "ee33b9c75e7f7ecb939617f2481856bb1b343bb5",
             "current_blob": "ee33b9c75e7f7ecb939617f2481856bb1b343bb5",
             "unchanged": true
@@ -1263,7 +1263,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+            "path": "fm/lean/WitnessedDifference/LggrINgdExposure.lean",
             "original_blob": "c9ae7b6ac172cd76aac70cca4e952bcbfa06ea3b",
             "current_blob": "c9ae7b6ac172cd76aac70cca4e952bcbfa06ea3b",
             "unchanged": true
@@ -1286,7 +1286,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIDiagnosticQuotient.lean",
             "original_blob": "e9b68132c2874561b7f8e3177346cd5289172741",
             "current_blob": "e9b68132c2874561b7f8e3177346cd5289172741",
             "unchanged": true
@@ -1309,7 +1309,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIPacketInsufficiency.lean",
             "original_blob": "d9a62f39d0384e09d2dc555d45741a4e96c318d5",
             "current_blob": "d9a62f39d0384e09d2dc555d45741a4e96c318d5",
             "unchanged": true
@@ -1332,7 +1332,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
             "original_blob": "02eb0267bcca29114a5056a249cae8cd4f7b857b",
             "current_blob": "02eb0267bcca29114a5056a249cae8cd4f7b857b",
             "unchanged": true
@@ -1355,7 +1355,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIDefectKindNormalForm.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIDefectKindNormalForm.lean",
             "original_blob": "394b0574ae0f00a6ecf696f0991a0c683068c04c",
             "current_blob": "394b0574ae0f00a6ecf696f0991a0c683068c04c",
             "unchanged": true
@@ -1378,7 +1378,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
             "original_blob": "6eb4638e3540479fc5989cf8b881d502ab32b8d7",
             "current_blob": "6eb4638e3540479fc5989cf8b881d502ab32b8d7",
             "unchanged": true
@@ -1401,7 +1401,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+            "path": "fm/lean/WitnessedDifference/LggrICarrierKernel.lean",
             "original_blob": "990406df4f248e53b423d7821d1c1c3ac799b988",
             "current_blob": "990406df4f248e53b423d7821d1c1c3ac799b988",
             "unchanged": true
@@ -1424,7 +1424,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+            "path": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
             "original_blob": "cb249e752d20308234ec5b3933b032ba22178073",
             "current_blob": "cb249e752d20308234ec5b3933b032ba22178073",
             "unchanged": true
@@ -1447,7 +1447,7 @@
         "source_heads_merged": true,
         "leaves": [
           {
-            "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+            "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
             "original_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
             "current_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
             "unchanged": true

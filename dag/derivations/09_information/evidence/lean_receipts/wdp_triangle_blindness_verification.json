@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/TriangleBlindness.lean",
+  "source": "fm/lean/Math/WitnessedDifference/TriangleBlindness.lean",
   "source_sha256": "7645f035c797e5bfd31e2457a03c1cb2d620d3278c50509e4f43a85ba202f33f",
   "direct_imports": {},
   "import_closure": {},

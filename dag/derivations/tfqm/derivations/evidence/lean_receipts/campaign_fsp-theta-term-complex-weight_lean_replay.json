@@ -4,7 +4,7 @@
   "checked_at": "2026-10-26",
   "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
   "result": "Narrowed to four Gaussian-integer quarter turns and charges 0 and 1. The 2026-10-26 lake build of FermionSignThetaTermComplexWeight exited 0 in 8.926 s, with the module job at 882 ms. mulNegI_eq_gMul uses propext and Quot.sound; the other printed axiom lists are empty. The node stays IMPORTED_ASSUMPTION.",
-  "proof_boundary": "This receipt records that lean4/FermionSignThetaTermComplexWeight.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the quarter-turn table (1, 0), (0, -1), (-1, 0), (0, 1), (1, 0), the product by (0, -1), and the charge-0 and charge-1 weights. An exponential, a real angle, a plaquette sum, and a Monte Carlo sampler stay outside this module. The node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "This receipt records that fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the quarter-turn table (1, 0), (0, -1), (-1, 0), (0, 1), (1, 0), the product by (0, -1), and the charge-0 and charge-1 weights. An exponential, a real angle, a plaquette sum, and a Monte Carlo sampler stay outside this module. The node stays IMPORTED_ASSUMPTION.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -23,7 +23,7 @@
       {
         "module": "FermionSignThetaTermComplexWeight",
         "dag_node": "FSP-THETA-TERM-COMPLEX-WEIGHT",
-        "source": "lean4/FermionSignThetaTermComplexWeight.lean",
+        "source": "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean",
         "sha256": "8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb",
         "sha256_after_build": "8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb",
         "source_unchanged_during_build": true,

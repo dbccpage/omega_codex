@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetA4Gramian.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetA4Gramian.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean",
       "sha256": "d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1",
       "language": "Lean 4"
     },
@@ -51,7 +51,7 @@
       "quad_realizes_gram_family_obstruction"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetA4Gramian.lean at sha256 d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean at sha256 d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -60,7 +60,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetA4Gramian.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean",
         "sha256": "d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1"
       }
     ]
@@ -245,10 +245,81 @@
       "original_paths": [
         "lean4/Tfqm/TargetA4Gramian.lean"
       ]
+    },
+    {
+      "bytes": 2078,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean\",\n    \"sha256\": \"d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetA4Gramian\",\n  \"symbols\": [\n    \"DIM_HILBERT\",\n    \"NUM_BASES\",\n    \"GRAMIAN_DIM\",\n    \"gramian_dim_eq\",\n    \"index24\",\n    \"basisOf\",\n    \"vectorOf\",\n    \"index24_basis_vector\",\n    \"basisOf_index24\",\n    \"vectorOf_index24\",\n    \"index24_inj\",\n    \"MUBQuadruple6\",\n    \"gramianBlockC\",\n    \"quadGramianC\",\n    \"quadGramianC_entry_eq_block\",\n    \"gramian_diagonal_block_eq_one\",\n    \"quad_gramian_diagonal_block\",\n    \"quad_gramian_b0_block\",\n    \"quad_gramian_diag\",\n    \"quad_gramian_off_diagonal_modulus\",\n    \"b0_transition_block\",\n    \"basis_is_complex_hadamard\",\n    \"QuadGramianStructure\",\n    \"mub_quad_gramian_satisfies_structure\",\n    \"QuadCandidateSystem\",\n    \"quadGramianRat\",\n    \"quad_gramian_rat_diagonal_block\",\n    \"quad_gramian_rat_diag\",\n    \"quad_gramian_rat_is_psd\",\n    \"QuadDualWitness\",\n    \"quadTraceInner\",\n    \"quad_dual_witness_trace_nonneg\",\n    \"QuadGramFamily\",\n    \"QuadVectorFamily\",\n    \"quad_regional_dual_obstruction\",\n    \"quad_non_extendibility_on_box\",\n    \"quad_realizes_gram_family_obstruction\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean at sha256 d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean\",\n      \"sha256\": \"d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean",
+          "sha256": "d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetA4Gramian",
+        "symbols": [
+          "DIM_HILBERT",
+          "NUM_BASES",
+          "GRAMIAN_DIM",
+          "gramian_dim_eq",
+          "index24",
+          "basisOf",
+          "vectorOf",
+          "index24_basis_vector",
+          "basisOf_index24",
+          "vectorOf_index24",
+          "index24_inj",
+          "MUBQuadruple6",
+          "gramianBlockC",
+          "quadGramianC",
+          "quadGramianC_entry_eq_block",
+          "gramian_diagonal_block_eq_one",
+          "quad_gramian_diagonal_block",
+          "quad_gramian_b0_block",
+          "quad_gramian_diag",
+          "quad_gramian_off_diagonal_modulus",
+          "b0_transition_block",
+          "basis_is_complex_hadamard",
+          "QuadGramianStructure",
+          "mub_quad_gramian_satisfies_structure",
+          "QuadCandidateSystem",
+          "quadGramianRat",
+          "quad_gramian_rat_diagonal_block",
+          "quad_gramian_rat_diag",
+          "quad_gramian_rat_is_psd",
+          "QuadDualWitness",
+          "quadTraceInner",
+          "quad_dual_witness_trace_nonneg",
+          "QuadGramFamily",
+          "QuadVectorFamily",
+          "quad_regional_dual_obstruction",
+          "quad_non_extendibility_on_box",
+          "quad_realizes_gram_family_obstruction"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean at sha256 d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean",
+            "sha256": "d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1"
+          }
+        ]
+      },
+      "sha256": "87db0dae93b8653ee694497ebdc3fe97ada1145b62bf7887bc30c668ffbbd1f6"
     }
   ],
-  "current_contract": "c2694506f4f5fb9ecd240a1ea94a98f2f5818f2637ba2f33aa1cb023b9aeba50",
-  "current_scoring": "d09f85a0830e1f74dd3c62e74312c72c800667fb74235dc7940f9254c701efa7",
+  "current_contract": "87db0dae93b8653ee694497ebdc3fe97ada1145b62bf7887bc30c668ffbbd1f6",
+  "current_scoring": "22946c0c81a01a4428b63347cce0060e2cb20346ab526f3bded00fa33e1c9213",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -405,6 +476,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetA4Gramian.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean\",\n    \"sha256\": \"d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 402,\n    \"size_bytes\": 18171,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean\",\n      \"sha256\": \"d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean",
+          "sha256": "d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 402,
+          "size_bytes": 18171,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/TargetA4Gramian.lean",
+            "sha256": "d44f912e21082c36ee8201caa811c88d6cc126f2d3244812dde6468d9c9b10f1"
+          }
+        ]
+      },
+      "sha256": "22946c0c81a01a4428b63347cce0060e2cb20346ab526f3bded00fa33e1c9213"
     }
   ]
 }

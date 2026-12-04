@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/AdmissionAcyclicity.lean"],
+    sources: &["fm/lean/Studies/AdmissionAcyclicity.lean"],
     mutant_file: "AdmissionAcyclicityMutant.lean",
     lake_build: Some("AdmissionAcyclicity"),
     timeout: Timeout::None,

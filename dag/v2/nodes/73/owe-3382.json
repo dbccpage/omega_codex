@@ -3,7 +3,7 @@
     {
       "content_sha256": "ad733a29633bea1867b4d56aa8d1fdb9427e8fbf4dd65cf166a93500570ccd1e",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OrderedSplits.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OrderedSplits.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16464. Recovered claim (medium value): On |0>, measuring Z then X gives weights [[1/2,1/2],[0,0]] while X then Z gives all 1/4: sequential measurement order matters; zero-weight conditionals are absent. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OrderedSplits.lean (sha256 ad733a29633b), pos_sequential_exact, pos_reverse_exact. A check exists (level_engine/OrderedSplits.lean:pos_reverse_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "74c3c65beaa7f314beff3facef7d1826b647e8a0b5f75e8b9467453be76d35e0",
+  "statement": "Discharged by DER-16464. Recovered claim (medium value): On |0>, measuring Z then X gives weights [[1/2,1/2],[0,0]] while X then Z gives all 1/4: sequential measurement order matters; zero-weight conditionals are absent. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OrderedSplits.lean (sha256 ad733a29633b), pos_sequential_exact, pos_reverse_exact. A check exists (level_engine/OrderedSplits.lean:pos_reverse_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "37db86f59c860ad65a8fc4f17f200b80606c530402776047197ce367b0f2ef65",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

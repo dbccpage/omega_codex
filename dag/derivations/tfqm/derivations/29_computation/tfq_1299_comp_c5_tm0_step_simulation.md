@@ -38,13 +38,13 @@ step_fwd splits on the transition and on whether the relevant tape side is empty
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompTM.lean::step_fwd`
-- `lean4/GenesisCompTM.lean::step_bwd`
-- `lean4/GenesisCompTM.lean::rep_exists`
-- `lean4/GenesisCompTM.lean::rep_unique`
-- `lean4/GenesisCompTM.lean::Rules`
-- `lean4/GenesisCompTM.lean::cfgWord`
-- `lean4/GenesisCompTM.lean::split_st`
+- `fm/lean/Studies/GenesisCompTM.lean::step_fwd`
+- `fm/lean/Studies/GenesisCompTM.lean::step_bwd`
+- `fm/lean/Studies/GenesisCompTM.lean::rep_exists`
+- `fm/lean/Studies/GenesisCompTM.lean::rep_unique`
+- `fm/lean/Studies/GenesisCompTM.lean::Rules`
+- `fm/lean/Studies/GenesisCompTM.lean::cfgWord`
+- `fm/lean/Studies/GenesisCompTM.lean::split_st`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::rules_of`
@@ -72,4 +72,4 @@ step_fwd splits on the transition and on whether the relevant tape side is empty
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:101-112`
-  - `lean4/GenesisCompTM.lean:213-373`
+  - `fm/lean/Studies/GenesisCompTM.lean:213-373`

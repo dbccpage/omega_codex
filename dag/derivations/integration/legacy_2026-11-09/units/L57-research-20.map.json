@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungRegime/RungEvent/stepRung/replayRung/collapsedRung_of_no_insts"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:RungRegime/RungEvent/stepRung/replayRung/collapsedRung_of_no_insts"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already reconstructs the same kernel in WdpBatch9; also atlas genesis Derivation/Basic.lean and education SupplyErasure.lean:supply_no_op."
@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:StakeLabel/Stake/honoursLabelBool/demandAtPairBool"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:StakeLabel/Stake/honoursLabelBool/demandAtPairBool"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has it, but over unary contexts (unarySeparatedBool) not all wf contexts, and Stake is a bare function without diag field."
@@ -52,7 +52,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:free_stake_carries_no_demand"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:free_stake_carries_no_demand"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement on Omega's Bool carrier."
@@ -87,7 +87,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:supply_preserves_demands"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:supply_preserves_demands"
    },
    "verdict": "DUPLICATE",
    "reason": "Single-step in WdpBatch10; replay form in education/4_genesis_primitives/primitives/lean4/SupplyErasure.lean."
@@ -122,7 +122,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungEvent"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:RungEvent"
    },
    "verdict": "REFERENCE",
    "reason": "Case exhaustion; name overclaims. Omega's RungEvent signature already shows six Nat-field kinds."
@@ -158,7 +158,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool_false_of_no_insts"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool_false_of_no_insts"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the unary-separation-false lemma; the iff characterisation over full wf contexts is new."
@@ -233,7 +233,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the abstract index lemma (P(k+1)->P k) but not its discharge over sealed inert runs; this supplies it."
@@ -251,7 +251,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:IsFirstDemandIndex/first_demand_unique/firstDemandIndexOpt"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:IsFirstDemandIndex/first_demand_unique/firstDemandIndexOpt"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already defines the first-demand index (PGW-RUNG3) with uniqueness; the legacy open item is partly closed there."
@@ -269,7 +269,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the insts=[] case for pair (0,data) on unary carrier; legacy allows any held e and also the 'not before' half."
@@ -406,7 +406,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:collapsedRung_equivalence"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:collapsedRung_equivalence"
    },
    "verdict": "DUPLICATE",
    "reason": "Same fact in WdpBatch11."
@@ -424,7 +424,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:holdsTwoBool"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:holdsTwoBool"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only Bool holdsTwo over unary contexts; Prop HoldsTwo with iso invariance and representative lists is new."
@@ -458,7 +458,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:stepRung_elems_le/replayRung_elems_le"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:stepRung_elems_le/replayRung_elems_le"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's elems bound counts all five fields; the parts-of-two-ness lemma is new and gives the floor below."
@@ -476,7 +476,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega checks only the one witness history's prefixes by decide; the universal lower bound over all histories is missing. Minimum fully stated."
@@ -493,7 +493,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the rule-loss witness via decide on unary carrier; the keep theorem and inst-loss over all contexts are new."
@@ -527,7 +527,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:exhausted_iff_not_distinguishes"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:exhausted_iff_not_distinguishes"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's version is Bool/unary and definitional; the Prop version over all contexts and the HoldsTwo link are new."
@@ -545,7 +545,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:uniform_rule_exhausts_form"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:uniform_rule_exhausts_form"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Only the rule case is in Omega; the no-inst, <=1-datum, fresh-form and iso cases are new."
@@ -563,7 +563,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega exhibits inst begin/end on one concrete regime; the universal keep theorems are new."
@@ -616,7 +616,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's rung10 theorem already witnesses the re-collapse by a second instance; the two-pairs-at-once exhibit could ride along in the response slice."
@@ -670,7 +670,7 @@
    ],
    "omega_counterpart": {
     "kind": "doc",
-    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (second_run row); lean4/WitnessedDifference/WdpBatch9.lean:PGW-FORCED-CENSUS-COLUMN"
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (second_run row); fm/lean/WitnessedDifference/WdpBatch9.lean:PGW-FORCED-CENSUS-COLUMN"
    },
    "verdict": "DUPLICATE",
    "reason": "Already recorded in atlas genesis coverage and the WdpBatch9/12 census theorems."
@@ -704,7 +704,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels/rung7_duration_under_changing_and_gap_countermodels"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels/rung7_duration_under_changing_and_gap_countermodels"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves analogous succession/duration countermodels in WdpBatch11."
@@ -724,7 +724,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/StakeDemandInertia.lean",
+    "fm/lean/WitnessedDifference/StakeDemandInertia.lean",
     "docs/wdp_stake_demand_inertia_verification.json",
     "dag node DER-xx (extends DER-72)"
    ],
@@ -750,7 +750,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/TwoNessFloor.lean",
+    "fm/lean/WitnessedDifference/TwoNessFloor.lean",
     "docs/wdp_twoness_floor_verification.json"
    ],
    "dag_attach": [
@@ -774,7 +774,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+    "fm/lean/WitnessedDifference/SeparationNeedsMention.lean",
     "docs/wdp_separation_needs_mention_verification.json"
    ],
    "dag_attach": [

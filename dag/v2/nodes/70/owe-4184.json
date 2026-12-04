@@ -3,7 +3,7 @@
     {
       "content_sha256": "a297b1be51a0d9ba1359d78f5c9170f79bf6bf69d4e118d13d439fc67da8e9ae",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31829 (midpoint, pair_bound). Recovered claim (low value): interval_midpoint_bound / rational_pair_bound: |t-(a+b)/2| <= (b-a)/2 on [a,b]; two errors <= e give gap <= 2e. Read in lean4/DerivationSources/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean (sha256 a297b1be51a0), L128-150. A check exists (lean4/DerivationSources/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean:LggrMinimaxRecovery.interval_midpoint_bound) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c90c39063b35dab71f345956573a713167c4a061c4e43c637f49954ae2cc476a",
+  "statement": "Resolved by DER-31829 (midpoint, pair_bound). Recovered claim (low value): interval_midpoint_bound / rational_pair_bound: |t-(a+b)/2| <= (b-a)/2 on [a,b]; two errors <= e give gap <= 2e. Read in fm/lean/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean (sha256 a297b1be51a0), L128-150. A check exists (fm/lean/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean:LggrMinimaxRecovery.interval_midpoint_bound) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "75bd4230a42fbaefad56d70c3675ad0effef28a13937448036585fbd834d5940",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

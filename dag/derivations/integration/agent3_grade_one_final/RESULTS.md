@@ -92,7 +92,7 @@ For the fifteen rational decisions, build the existing original-host replay, the
 
 ```sh
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_grade_one_original_hosts
-LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean
+LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean
 ```
 
 For the five acquisition-dependent rows, the original proofs replay in separate directories because some historical packages use the same module names. Set `LEGACY_CHECKOUT` to a Git checkout of 19L57G1, then run the following Bash commands from the repository root. Each source is listed in import order with its SHA-256. Each of the ten resulting kernel reports must equal its recorded line. OWE-07 remains priced in the DAG. Its acquisition and invocation terms are independent of these five results on already supplied carriers. [Source manifest](legacy-sources.tsv) · [Exact kernel output](legacy-results.tsv) · [19L57G1 revision](https://github.com/dbccpage/19L57G1/tree/217130a61a1c591d42f746f7508ffa27b6f7b03b)

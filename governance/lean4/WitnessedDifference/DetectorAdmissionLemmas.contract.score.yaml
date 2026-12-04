@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean",
+  "artifact": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean",
+      "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
       "sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DetectorAdmissionLemmas.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean",
+        "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
         "sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/DetectorAdmissionLemmas.lean (652 lines, 29216 bytes): 42 theorems/lemmas, 16 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean (652 lines, 29216 bytes): 42 theorems/lemmas, 16 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -182,10 +182,104 @@
         ]
       },
       "sha256": "1a8c73e1f7abc73cca1760d4cea86bc47d88e0f029102e14fb481d8d8b355cb7"
+    },
+    {
+      "bytes": 2650,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean\",\n    \"sha256\": \"ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DetectorAdmissionLemmas.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean\",\n      \"sha256\": \"ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean (652 lines, 29216 bytes): 42 theorems/lemmas, 16 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"admits\",\n    \"fires\",\n    \"soundOn\",\n    \"keepsHarmless\",\n    \"sound_all_iff\",\n    \"never_rejects_all_iff\",\n    \"both_all_iff\",\n    \"admitBool\",\n    \"falsePositives\",\n    \"admitBool_iff\",\n    \"self_panel_zero_false_positives\",\n    \"zero_false_positives_iff_admitted\",\n    \"self_panel_sound\",\n    \"Rec\",\n    \"screenByName\",\n    \"executedNoWitness\",\n    \"name_screen_admits\",\n    \"name_screen_fires_once\",\n    \"name_screen_not_sound\",\n    \"name_screen_violates_implication\",\n    \"Severity\",\n    \"Decision\",\n    \"isSevere\",\n    \"bothOutcome\",\n    \"gateBaseline\",\n    \"gateCurrent\",\n    \"tables_differ_iff\",\n    \"tables_agree_off_cell\",\n    \"tables_differ_example\",\n    \"derived\",\n    \"derived_decision_zero\",\n    \"derived_decision_pos\",\n    \"lemma_a_reach_baseline\",\n    \"lemma_a_reach_current\",\n    \"sameSeverity\",\n    \"lemma_a_two_outcomes_current\",\n    \"lemma_a_two_outcomes_baseline\",\n    \"hillFires\",\n    \"hill_iff_difference\",\n    \"hill_half_iff\",\n    \"hill_zero_threshold\",\n    \"hill_one_threshold_never\",\n    \"mem_le_sum\",\n    \"hill_monotone\",\n    \"hill_one_sensor_every_threshold\",\n    \"hill_one_sensor_suffices\",\n    \"posCount\",\n    \"sum_le_posCount_mul\",\n    \"sum_bounded_count\",\n    \"hill_half_bounded_count\",\n    \"hill_half_count_minimum\",\n    \"replicate_sum\",\n    \"replicate_posCount\",\n    \"hill_half_count_attained\",\n    \"hill_iff_needs_p_le_q\",\n    \"hill_half_needs_positive_exponent\",\n    \"bounded_count_needs_cap\",\n    \"bounded_count_one_fewer_fails\",\n    \"bounded_count_two_reach\",\n    \"zero_padding_separates_counts\",\n    \"hill_one_needs_positive_K\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
+          "sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DetectorAdmissionLemmas.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
+            "sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean (652 lines, 29216 bytes): 42 theorems/lemmas, 16 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "admits",
+          "fires",
+          "soundOn",
+          "keepsHarmless",
+          "sound_all_iff",
+          "never_rejects_all_iff",
+          "both_all_iff",
+          "admitBool",
+          "falsePositives",
+          "admitBool_iff",
+          "self_panel_zero_false_positives",
+          "zero_false_positives_iff_admitted",
+          "self_panel_sound",
+          "Rec",
+          "screenByName",
+          "executedNoWitness",
+          "name_screen_admits",
+          "name_screen_fires_once",
+          "name_screen_not_sound",
+          "name_screen_violates_implication",
+          "Severity",
+          "Decision",
+          "isSevere",
+          "bothOutcome",
+          "gateBaseline",
+          "gateCurrent",
+          "tables_differ_iff",
+          "tables_agree_off_cell",
+          "tables_differ_example",
+          "derived",
+          "derived_decision_zero",
+          "derived_decision_pos",
+          "lemma_a_reach_baseline",
+          "lemma_a_reach_current",
+          "sameSeverity",
+          "lemma_a_two_outcomes_current",
+          "lemma_a_two_outcomes_baseline",
+          "hillFires",
+          "hill_iff_difference",
+          "hill_half_iff",
+          "hill_zero_threshold",
+          "hill_one_threshold_never",
+          "mem_le_sum",
+          "hill_monotone",
+          "hill_one_sensor_every_threshold",
+          "hill_one_sensor_suffices",
+          "posCount",
+          "sum_le_posCount_mul",
+          "sum_bounded_count",
+          "hill_half_bounded_count",
+          "hill_half_count_minimum",
+          "replicate_sum",
+          "replicate_posCount",
+          "hill_half_count_attained",
+          "hill_iff_needs_p_le_q",
+          "hill_half_needs_positive_exponent",
+          "bounded_count_needs_cap",
+          "bounded_count_one_fewer_fails",
+          "bounded_count_two_reach",
+          "zero_padding_separates_counts",
+          "hill_one_needs_positive_K"
+        ]
+      },
+      "sha256": "822573fd2f0149e9ce2819036439b48a40b225f0bec8cdf6f3af4b250fb85025"
     }
   ],
-  "current_contract": "1a8c73e1f7abc73cca1760d4cea86bc47d88e0f029102e14fb481d8d8b355cb7",
-  "current_scoring": "f2cefa48531a7c98f711d5a274dc7e1637bca0416e956f201a6cad016baccf31",
+  "current_contract": "822573fd2f0149e9ce2819036439b48a40b225f0bec8cdf6f3af4b250fb85025",
+  "current_scoring": "6bc692a37afd00bc820d78a8c37358f48753df30a16052f14e1f496dc3e8f255",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -239,6 +333,56 @@
         "score_token": null
       },
       "sha256": "f2cefa48531a7c98f711d5a274dc7e1637bca0416e956f201a6cad016baccf31"
+    },
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean\",\n    \"sha256\": \"ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean\",\n      \"sha256\": \"ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 16,\n    \"line_count\": 652,\n    \"size_bytes\": 29216,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 42\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
+          "sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
+            "sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 16,
+          "line_count": 652,
+          "size_bytes": 29216,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 42
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "6bc692a37afd00bc820d78a8c37358f48753df30a16052f14e1f496dc3e8f255"
     }
   ]
 }

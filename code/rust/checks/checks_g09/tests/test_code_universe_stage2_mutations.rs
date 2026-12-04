@@ -1,8 +1,8 @@
 //! Statement mutations across the three Stage 2 Lean modules (`DER-14200`, `DER-14201`,
 //! `DER-14202`) that must fail to compile:
-//! - `lean4/WitnessedDifference/CodeUniverse.lean`
-//! - `lean4/WitnessedDifference/WCodeSuccession.lean`
-//! - `lean4/WitnessedDifference/SuccessionTranslationTotals.lean`
+//! - `fm/lean/Math/WitnessedDifference/CodeUniverse.lean`
+//! - `fm/lean/Math/WitnessedDifference/WCodeSuccession.lean`
+//! - `fm/lean/WitnessedDifference/SuccessionTranslationTotals.lean`
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false. All three unmutated modules are compiled first as controls,
@@ -13,17 +13,17 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const UNIVERSE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/CodeUniverse.lean",
+    "fm/lean/Math/WitnessedDifference/CodeUniverse.lean",
     "CodeUniverseMutant.lean",
 );
 
 const SUCCESSION_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/WCodeSuccession.lean",
+    "fm/lean/Math/WitnessedDifference/WCodeSuccession.lean",
     "WCodeSuccessionMutant.lean",
 );
 
 const TOTALS_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/SuccessionTranslationTotals.lean",
+    "fm/lean/WitnessedDifference/SuccessionTranslationTotals.lean",
     "SuccessionTranslationTotalsMutant.lean",
 );
 

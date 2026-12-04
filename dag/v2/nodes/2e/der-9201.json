@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/RelativePhasePairing.lean",
+      "file": "fm/lean/Math/WitnessedDifference/RelativePhasePairing.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RelativePhasePairing",
       "receipt_path": "dag/derivations/06_wdp/relative_phase_pairing/evidence/lean.json",

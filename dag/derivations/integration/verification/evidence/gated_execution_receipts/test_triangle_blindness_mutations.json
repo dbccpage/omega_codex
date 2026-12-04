@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_triangle_blindness_verification.json": "0a8b0c42a6cb91d3a309c9ccb57c66688ac0098ee47bf002f0344af16c1df175",
-    "lean4/WitnessedDifference/TriangleBlindness.lean": "7645f035c797e5bfd31e2457a03c1cb2d620d3278c50509e4f43a85ba202f33f",
+    "fm/lean/Math/WitnessedDifference/TriangleBlindness.lean": "7645f035c797e5bfd31e2457a03c1cb2d620d3278c50509e4f43a85ba202f33f",
     "tests/test_triangle_blindness_mutations.py": "b57bea7478b406ea965790c137f7649782cb82e70b13ca859a5ca5374f46ee4b"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

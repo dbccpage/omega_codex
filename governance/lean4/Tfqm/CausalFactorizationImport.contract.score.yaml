@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CausalFactorizationImport.lean",
+  "artifact": "fm/lean/Math/Tfqm/CausalFactorizationImport.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+      "path": "fm/lean/Math/Tfqm/CausalFactorizationImport.lean",
       "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
       "language": "Lean 4"
     },
@@ -39,7 +39,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CausalFactorizationImport.lean at sha256 2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CausalFactorizationImport.lean at sha256 2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -48,7 +48,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+        "path": "fm/lean/Math/Tfqm/CausalFactorizationImport.lean",
         "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
       }
     ]
@@ -263,10 +263,69 @@
       "original_paths": [
         "lean4/Tfqm/CausalFactorizationImport.lean"
       ]
+    },
+    {
+      "bytes": 1931,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CausalFactorizationImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CausalFactorizationImport\",\n  \"symbols\": [\n    \"bogoliubovV\",\n    \"bogoliubovV_zero\",\n    \"bogoliubovV_cocycle_telescoping\",\n    \"bogoliubovV_factorization_iff_background_shift_invariance\",\n    \"bogoliubovV_causal_factorization_at_zero_iff\",\n    \"noInCausalPast\",\n    \"allSpacelikeBetween\",\n    \"c2_epstein_glaser_separation_asymmetry\",\n    \"extN0\",\n    \"extN1\",\n    \"extN2\",\n    \"extN3\",\n    \"extN4\",\n    \"posetN_all_spacelike_pairs\",\n    \"posetN_exact_five_linear_extensions\",\n    \"posetN_all_five_extensions_swap_connected\",\n    \"posetN_all_five_ordered_products_eq\",\n    \"assignCommN\",\n    \"assignAnticommN\",\n    \"posetN_pauli_commuting_vs_anticommuting_witness\",\n    \"egCountertermDim4D\",\n    \"twoPointKernelWithCounterterm\",\n    \"coincident_diagonal_not_spacelike_and_counterterm_dim\",\n    \"diagonal_counterterm_preserves_off_diagonal_factorization\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CausalFactorizationImport.lean at sha256 2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CausalFactorizationImport.lean\",\n      \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CausalFactorizationImport",
+        "symbols": [
+          "bogoliubovV",
+          "bogoliubovV_zero",
+          "bogoliubovV_cocycle_telescoping",
+          "bogoliubovV_factorization_iff_background_shift_invariance",
+          "bogoliubovV_causal_factorization_at_zero_iff",
+          "noInCausalPast",
+          "allSpacelikeBetween",
+          "c2_epstein_glaser_separation_asymmetry",
+          "extN0",
+          "extN1",
+          "extN2",
+          "extN3",
+          "extN4",
+          "posetN_all_spacelike_pairs",
+          "posetN_exact_five_linear_extensions",
+          "posetN_all_five_extensions_swap_connected",
+          "posetN_all_five_ordered_products_eq",
+          "assignCommN",
+          "assignAnticommN",
+          "posetN_pauli_commuting_vs_anticommuting_witness",
+          "egCountertermDim4D",
+          "twoPointKernelWithCounterterm",
+          "coincident_diagonal_not_spacelike_and_counterterm_dim",
+          "diagonal_counterterm_preserves_off_diagonal_factorization",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CausalFactorizationImport.lean at sha256 2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CausalFactorizationImport.lean",
+            "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+          }
+        ]
+      },
+      "sha256": "830718f287528b73428395381bf28ef4c157a6db8d8e0606ffa9dcbeec502955"
     }
   ],
-  "current_contract": "1758a521ff335a618e93ca1703af2f637fca82398f8463339f6b260100de42bd",
-  "current_scoring": "2bede0d67f95266398615baaf7175a26e082fed747c439a6447cafc19ba68348",
+  "current_contract": "830718f287528b73428395381bf28ef4c157a6db8d8e0606ffa9dcbeec502955",
+  "current_scoring": "7525b584929260e6ddbfd23196e4c9911a9b91e7773b07c8b2b4e78c72dfa61e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-cqft-causal-factorization-registration": "81706fa4056c848c6f4da89617d6eb9491fb866450285d6ddd7a3202f1322efc",
@@ -521,6 +580,57 @@
       "original_paths": [
         "lean4/Tfqm/CausalFactorizationImport.lean"
       ]
+    },
+    {
+      "bytes": 1181,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CausalFactorizationImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 290,\n    \"size_bytes\": 16856,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CausalFactorizationImport.lean\",\n      \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 290,
+          "size_bytes": 16856,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CausalFactorizationImport.lean",
+            "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+          }
+        ]
+      },
+      "sha256": "7525b584929260e6ddbfd23196e4c9911a9b91e7773b07c8b2b4e78c72dfa61e"
     }
   ]
 }

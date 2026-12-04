@@ -663,17 +663,17 @@ dag_useful_data:
         title: Missing Response Matrix Calculator in Trotter Characteristic Polynomials (DER-49)
         severity: CRITICAL
         affected_files:
-        - lean4/WitnessedDifference/TrotterCharPoly.lean
+        - fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean
         - dag/derivation_dag.json
-        description: 'The header of lean4/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: ''This file does not build the response matrix and does not derive a characteristic polynomial. The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.'' However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ directory is completely absent. All 33 theorems in TrotterCharPoly.lean only evaluate constant fraction identities of the form a * num - b * den = 0 via rfl (e.g., evalCleared 21 10 m1_root_pos1 = 0 checks 21*10 - 10*21 = 0).'
+        description: 'The header of fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: ''This file does not build the response matrix and does not derive a characteristic polynomial. The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.'' However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ directory is completely absent. All 33 theorems in TrotterCharPoly.lean only evaluate constant fraction identities of the form a * num - b * den = 0 via rfl (e.g., evalCleared 21 10 m1_root_pos1 = 0 checks 21*10 - 10*21 = 0).'
         epistemic_impact: DER-49 is cataloged as PERFECTED, but its declared computational calculator was never integrated into omega_codex.
         remediation: Port code/trotter_characteristic_polynomials.py from reference Repository B into scripts/ or a dedicated package, and bind dedicated unit tests in tests/.
       - id: VULN-04
         title: Integer Linear Arithmetic Substitutions in Discrete Gauss-Bonnet (DER-53) and Cohomology (DER-55)
         severity: HIGH
         affected_files:
-        - lean4/WitnessedDifference/DiscreteGaussBonnet.lean
-        - lean4/WitnessedDifference/HigherSimplicialCohomology.lean
+        - fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean
+        - fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean
         description: In DiscreteGaussBonnet.lean:201-206, discrete_gauss_bonnet_triangulated_surface is a 4-variable integer linear identity 6*V - sumK = 6*(V - E + F) discharged in one step by the integer linear arithmetic tactic omega from hypotheses 2*E = 3*F and sumK = 2*E. There is no triangulated geometric surface, curvature form, or boundary operator. In HigherSimplicialCohomology.lean, Euler characteristics are proven by 'by decide' on static integer arithmetic expressions ((4:Int) - 6 + 4 = 2, (6:Int) - 12 + 8 = 2, (5:Int) - 10 + 10 - 5 = 0) on single Platonic simplices.
         epistemic_impact: Mathematical prose discusses continuum Regge calculus and General Relativity, whereas formal proofs operate strictly on static integer arithmetic expressions over single small graphs.
         remediation: Implement generic simplicial mesh data structures and boundary operators in Python and Lean to verify deficit angle sums on non-equilateral and multi-cell meshes.
@@ -681,8 +681,8 @@ dag_useful_data:
         title: Memoryless Refusal Register in Primitive Difference (DER-01)
         severity: MEDIUM
         affected_files:
-        - lean4/PrimitiveDifference.lean
-        description: 'In lean4/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.'
+        - fm/lean/PrimitiveDifference.lean
+        description: 'In fm/lean/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.'
         epistemic_impact: Downstream prose describes cumulative refusal tracking, whereas the formalized code implements a stateless check.
         remediation: Formalize stateful refusal registers accumulating historical candidate maps over input sequences, with tests verifying persistence across sequential updates.
       - id: VULN-06
@@ -706,8 +706,8 @@ dag_useful_data:
         title: Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)
         severity: MEDIUM
         affected_files:
-        - lean4/AdmissionReplay.lean
-        - lean4/WitnessedDifference/GuardedHistoryCoherence.lean
+        - fm/lean/Studies/AdmissionReplay.lean
+        - fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean
         - dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py
         description: Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.
         epistemic_impact: Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.
@@ -93493,7 +93493,7 @@ files:
   filename: shadow_phase_blind_descent_mutations.json
   extension: .json
   rel_path: rust/src/checks/checks_g03/data/shadow_phase_blind_descent_mutations.json
-  role_summary: 42 statement mutations and 31 refutations of lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean that must fail compilation.
+  role_summary: 42 statement mutations and 31 refutations of fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean that must fail compilation.
   tests:
     unit: 0
     integration: 0
@@ -94006,7 +94006,7 @@ files:
   filename: bqnf_slice.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g03/src/bqnf_slice.rs
-  role_summary: 'Boundary-quotient slice (DER-10000..DER-10012): the executable side of lean4/SnfRetirement/BqnfSlice.lean and lean4/SnfRetirement/ExternalBqnf.lean.'
+  role_summary: 'Boundary-quotient slice (DER-10000..DER-10012): the executable side of fm/lean/Math/SnfRetirement/BqnfSlice.lean and lean4/SnfRetirement/ExternalBqnf.lean.'
   tests:
     unit: 0
     integration: 13
@@ -104339,7 +104339,7 @@ files:
   filename: test_report_closure.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g03/tests/test_report_closure.rs
-  role_summary: 'Milestone 10.3 (DER-13004): closure under shared reports, replayed in exact integers against lean4/Reasoning/ReportClosure.lean, with the n - |q(X)| refinement bound checked exhaustively and its.'
+  role_summary: 'Milestone 10.3 (DER-13004): closure under shared reports, replayed in exact integers against fm/lean/Math/Reasoning/ReportClosure.lean, with the n - |q(X)| refinement bound checked exhaustively and its.'
   tests:
     unit: 0
     integration: 4
@@ -104429,7 +104429,7 @@ files:
   filename: test_report_descent.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g03/tests/test_report_descent.rs
-  role_summary: 'Milestone 10.3 (DER-13002, DER-13003): report descent, memory bounds and additive transport, replayed in exact integers against the Lean fixtures of lean4/Reasoning/ReportDescent.lean and.'
+  role_summary: 'Milestone 10.3 (DER-13002, DER-13003): report descent, memory bounds and additive transport, replayed in exact integers against the Lean fixtures of fm/lean/ReportDescent.lean and.'
   tests:
     unit: 0
     integration: 8
@@ -112460,7 +112460,7 @@ files:
   filename: local_tomography.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g04/src/local_tomography.rs
-  role_summary: Exact checks for local tomography and tensor composition (the census and count results that accompany lean4/WitnessedDifference/LocalTomographyTensor.lean).
+  role_summary: Exact checks for local tomography and tensor composition (the census and count results that accompany fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean).
   tests:
     unit: 0
     integration: 0
@@ -156748,7 +156748,7 @@ files:
   filename: test_born_normalization_laws.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g07/tests/test_born_normalization_laws.rs
-  role_summary: Exact mirror of lean4/WitnessedDifference/BornNormalizationLaws.lean (QM-020 Theorems 1, 2a, 7 and the 2026-10-20 supplement), checked exhaustively on small instances with negative controls.
+  role_summary: Exact mirror of fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean (QM-020 Theorems 1, 2a, 7 and the 2026-10-20 supplement), checked exhaustively on small instances with negative controls.
   tests:
     unit: 0
     integration: 8
@@ -161407,7 +161407,7 @@ files:
   filename: test_check_succession_naturals.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs
-  role_summary: Tests for the succession-naturals check (DER-500; Lean lean4/WitnessedDifference/SuccessionNaturals.lean).
+  role_summary: Tests for the succession-naturals check (DER-500; Lean fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean).
   tests:
     unit: 0
     integration: 19
@@ -164792,7 +164792,7 @@ files:
   filename: test_hilbert_lift_completion.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g07/tests/test_hilbert_lift_completion.rs
-  role_summary: 'Exact mirror of lean4/WitnessedDifference/HilbertLiftCompletion.lean: zero padding is an isometric directed system, finite Cauchy-Schwarz (with the Lagrange identity), Bessel-type truncation, the.'
+  role_summary: 'Exact mirror of fm/lean/Math/WitnessedDifference/HilbertLiftCompletion.lean: zero padding is an isometric directed system, finite Cauchy-Schwarz (with the Lagrange identity), Bessel-type truncation, the.'
   tests:
     unit: 0
     integration: 6
@@ -166855,7 +166855,7 @@ files:
   filename: test_operational_inner_splitting.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g07/tests/test_operational_inner_splitting.rs
-  role_summary: Exact verification tests for omega_codex_kernels::spine::information::operational_inner_splitting (DER-12308, mirroring lean4/WitnessedDifference/OperationalInnerSplitting.lean).
+  role_summary: Exact verification tests for omega_codex_kernels::spine::information::operational_inner_splitting (DER-12308, mirroring fm/lean/Math/WitnessedDifference/OperationalInnerSplitting.lean).
   tests:
     unit: 0
     integration: 5
@@ -192736,7 +192736,7 @@ files:
   filename: test_discrete_schrodinger_refinement_mutations.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs
-  role_summary: Statement mutations for lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean (DER-15000, DER-15001, DER-15002) that must fail to compile.
+  role_summary: Statement mutations for fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean (DER-15000, DER-15001, DER-15002) that must fail to compile.
   tests:
     unit: 0
     integration: 0
@@ -192977,7 +192977,7 @@ files:
   filename: test_engine_obstruction_gate_mutations.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs
-  role_summary: Statement mutations for lean4/WitnessedDifference/EngineObstructionGate.lean (DER-15050, Wave 2 Test 4) that must fail to compile.
+  role_summary: Statement mutations for fm/lean/WitnessedDifference/EngineObstructionGate.lean (DER-15050, Wave 2 Test 4) that must fail to compile.
   tests:
     unit: 0
     integration: 0
@@ -195373,7 +195373,7 @@ files:
   filename: test_finite_correspondence_gate_mutations.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g09/tests/test_finite_correspondence_gate_mutations.rs
-  role_summary: Statement mutations for lean4/WitnessedDifference/FiniteCorrespondenceGate.lean (DER-15009, Gate 0 / H_correspondence) that must fail to compile.
+  role_summary: Statement mutations for fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean (DER-15009, Gate 0 / H_correspondence) that must fail to compile.
   tests:
     unit: 0
     integration: 0
@@ -196809,7 +196809,7 @@ files:
   filename: test_happy_three_readings_mutations.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g09/tests/test_happy_three_readings_mutations.rs
-  role_summary: 'Statement mutations on lean4/BlackHoles/HappyThreeReadings.lean (DER-15040..15042) that must fail to compile under OMEGA_TEST_LEAN_MUTATIONS=1: - M01: dropping Y^T = -Y phase sign on Bell.'
+  role_summary: 'Statement mutations on fm/lean/BlackHoles/HappyThreeReadings.lean (DER-15040..15042) that must fail to compile under OMEGA_TEST_LEAN_MUTATIONS=1: - M01: dropping Y^T = -Y phase sign on Bell.'
   tests:
     unit: 0
     integration: 0
@@ -201109,7 +201109,7 @@ files:
   filename: test_lorentz_sprinkling_obstruction_mutations.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs
-  role_summary: Statement mutations on lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (DER-15030, DER-15031, DER-15032, DER-15033) that must fail to compile.
+  role_summary: Statement mutations on fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean (DER-15030, DER-15031, DER-15032, DER-15033) that must fail to compile.
   tests:
     unit: 0
     integration: 0
@@ -205542,7 +205542,7 @@ files:
   filename: test_residue_refinement_mutations.rs
   extension: .rs
   rel_path: rust/src/checks/checks_g09/tests/test_residue_refinement_mutations.rs
-  role_summary: Statement mutations for lean4/WitnessedDifference/ResidueRefinement.lean (DER-15020, DER-15021, DER-15022, Test 1c) that must fail to compile.
+  role_summary: Statement mutations for fm/lean/WitnessedDifference/ResidueRefinement.lean (DER-15020, DER-15021, DER-15022, Test 1c) that must fail to compile.
   tests:
     unit: 0
     integration: 0
@@ -426715,7 +426715,7 @@ files:
   filename: ks_no_colouring.rs
   extension: .rs
   rel_path: rust/src/gleason_checks/src/ks_no_colouring.rs
-  role_summary: The finite Kochen-Specker hypergraph of lean4/BornGaussianRationalNoColouring.lean, read back from the Lean source and replayed in exact arithmetic.
+  role_summary: The finite Kochen-Specker hypergraph of fm/lean/BornGaussianRationalNoColouring.lean, read back from the Lean source and replayed in exact arithmetic.
   tests:
     unit: 3
     integration: 0
@@ -429239,7 +429239,7 @@ files:
   filename: spine.rs
   extension: .rs
   rel_path: rust/src/gleason_checks/src/spine.rs
-  role_summary: 'Phase 5 receipt: the 8-stage continuum derivation spine of lean4/ContinuumDerivationSpine.lean, the TFQ-0307 bridge and the five-node synthesis.'
+  role_summary: 'Phase 5 receipt: the 8-stage continuum derivation spine of fm/lean/Studies/ContinuumDerivationSpine.lean, the TFQ-0307 bridge and the five-node synthesis.'
   tests:
     unit: 2
     integration: 0
@@ -611338,7 +611338,7 @@ files:
   filename: behavioral.rs
   extension: .rs
   rel_path: rust/src/presentation/observers/behavioral.rs
-  role_summary: DER-39 — `lean4/WitnessedDifference/BehavioralQuotient.lean`. Mirrors `run`, `BehavioralEq`, `BoundedBehavioralEq`, and the theorems `behavioral_eq_observation`, `behavioral_eq_action`...
+  role_summary: DER-39 — `fm/lean/BehavioralQuotient.lean`. Mirrors `run`, `BehavioralEq`, `BoundedBehavioralEq`, and the theorems `behavioral_eq_observation`, `behavioral_eq_action`...
   tests:
     unit: 0
     integration: 0
@@ -611565,7 +611565,7 @@ files:
   filename: faithful.rs
   extension: .rs
   rel_path: rust/src/presentation/observers/faithful.rs
-  role_summary: DER-41, TFQ-0597, TFQ-0655 — `lean4/WitnessedDifference/FaithfulRepresentation.lean`.
+  role_summary: DER-41, TFQ-0597, TFQ-0655 — `fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`.
   tests:
     unit: 0
     integration: 0
@@ -611923,7 +611923,7 @@ files:
   filename: genesis.rs
   extension: .rs
   rel_path: rust/src/presentation/observers/genesis.rs
-  role_summary: DER-44, TFQ-0635 — `lean4/WitnessedDifference/OriginalGenesisObserver.lean`.
+  role_summary: DER-44, TFQ-0635 — `fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`.
   tests:
     unit: 0
     integration: 0
@@ -613119,7 +613119,7 @@ files:
   filename: pair_transport.rs
   extension: .rs
   rel_path: rust/src/presentation/observers/pair_transport.rs
-  role_summary: DER-37, TFQ-0628 — `lean4/WitnessedDifference/Source25PairTransport.lean`.
+  role_summary: DER-37, TFQ-0628 — `fm/lean/WitnessedDifference/Source25PairTransport.lean`.
   tests:
     unit: 0
     integration: 0
@@ -613376,7 +613376,7 @@ files:
   filename: reflection.rs
   extension: .rs
   rel_path: rust/src/presentation/observers/reflection.rs
-  role_summary: DER-40, TFQ-0677 — `lean4/WitnessedDifference/ContextReflection.lean`. Mirrors `System`, `Hom`, `Congruent`, `identity`, `compose`, `Closure`, `reflection`, `unit`, `factor`, `reflectHom`, and the...
+  role_summary: DER-40, TFQ-0677 — `fm/lean/Math/WitnessedDifference/ContextReflection.lean`. Mirrors `System`, `Hom`, `Congruent`, `identity`, `compose`, `Closure`, `reflection`, `unit`, `factor`, `reflectHom`, and the...
   tests:
     unit: 0
     integration: 0
@@ -613610,7 +613610,7 @@ files:
   filename: rewriting.rs
   extension: .rs
   rel_path: rust/src/presentation/observers/rewriting.rs
-  role_summary: DER-89 — `lean4/WitnessedDifference/LocalToGlobalConfluence.lean`. Mirrors `ReflTransStep`, `Joinable`, `IsLocallyConfluent`, `IsConfluent`, `IsNormalForm`, `IsTerminating`, `Eqv`...
+  role_summary: DER-89 — `fm/lean/LocalToGlobalConfluence.lean`. Mirrors `ReflTransStep`, `Joinable`, `IsLocallyConfluent`, `IsConfluent`, `IsNormalForm`, `IsTerminating`, `Eqv`...
   tests:
     unit: 0
     integration: 0
@@ -881676,7 +881676,7 @@ files:
   filename: identity.rs
   extension: .rs
   rel_path: rust/src/spine/identity.rs
-  role_summary: 'Spine rung 6, identity of presentations: an exhaustive census over small finite presentations, matched to `lean4/WitnessedDifference/PresentationIdentity.lean` (DER-700, DER-701).'
+  role_summary: 'Spine rung 6, identity of presentations: an exhaustive census over small finite presentations, matched to `fm/lean/Math/WitnessedDifference/PresentationIdentity.lean` (DER-700, DER-701).'
   tests:
     unit: 10
     integration: 8
@@ -882066,7 +882066,7 @@ files:
   filename: accountability.rs
   extension: .rs
   rel_path: rust/src/spine/information/accountability.rs
-  role_summary: 'DER-349. Mirror of `lean4/WitnessedDifference/AccountabilityInstances.lean`: the verdict of one report class, the response a correct responder gives on it, the five states of an obligation, and the...'
+  role_summary: 'DER-349. Mirror of `fm/lean/WitnessedDifference/AccountabilityInstances.lean`: the verdict of one report class, the response a correct responder gives on it, the five states of an obligation, and the...'
   tests:
     unit: 9
     integration: 10
@@ -889085,7 +889085,7 @@ files:
   filename: discrete_schrodinger_refinement.rs
   extension: .rs
   rel_path: rust/src/spine/information/discrete_schrodinger_refinement.rs
-  role_summary: Exact rational and cyclotomic-quotient oracle for Test 1a (`DER-15000`, `DER-15001`, `DER-15002`, `OWE-120`), mirroring `lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean`.
+  role_summary: Exact rational and cyclotomic-quotient oracle for Test 1a (`DER-15000`, `DER-15001`, `DER-15002`, `OWE-120`), mirroring `fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean`.
   tests:
     unit: 1
     integration: 4
@@ -890740,7 +890740,7 @@ files:
   filename: disjoint_additive_gauge.rs
   extension: .rs
   rel_path: rust/src/spine/information/disjoint_additive_gauge.rs
-  role_summary: 'DER-11040. Gauges that add up over disjoint supports. Lean module mirrored: `WitnessedDifference.DisjointAdditiveGauge` (`lean4/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`...'
+  role_summary: 'DER-11040. Gauges that add up over disjoint supports. Lean module mirrored: `WitnessedDifference.DisjointAdditiveGauge` (`fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean`): `Disjoint`...'
   tests:
     unit: 0
     integration: 4
@@ -892867,7 +892867,7 @@ files:
   filename: finite_gravity_obstructions.rs
   extension: .rs
   rel_path: rust/src/spine/information/finite_gravity_obstructions.rs
-  role_summary: 'Finite gravity obstructions, Regge variation gap, discrete Bianchi contrast, and multi-plaquette holonomy (`DER-12710`). Mirrors `lean4/WitnessedDifference/FiniteGravityObstructions.lean`: 1.'
+  role_summary: 'Finite gravity obstructions, Regge variation gap, discrete Bianchi contrast, and multi-plaquette holonomy (`DER-12710`). Mirrors `fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean`: 1.'
   tests:
     unit: 0
     integration: 0
@@ -894052,7 +894052,7 @@ files:
   filename: happy_mincut.rs
   extension: .rs
   rel_path: rust/src/spine/information/happy_mincut.rs
-  role_summary: 'DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`lean4/BlackHoles/HappyMincut.lean`, moved from TFQM...'
+  role_summary: 'DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`fm/lean/HappyMincut.lean`, moved from TFQM...'
   tests:
     unit: 1
     integration: 7
@@ -904272,7 +904272,7 @@ files:
   filename: observation_identity.rs
   extension: .rs
   rel_path: rust/src/spine/information/observation_identity.rs
-  role_summary: Count the same observation once (Milestone 10.2, DER-13001). Rust form of `lean4/Reasoning/ObservationIdentity.lean`.
+  role_summary: Count the same observation once (Milestone 10.2, DER-13001). Rust form of `fm/lean/ObservationIdentity.lean`.
   tests:
     unit: 0
     integration: 2
@@ -908888,7 +908888,7 @@ files:
   filename: power_chart_selector.rs
   extension: .rs
   rel_path: rust/src/spine/information/power_chart_selector.rs
-  role_summary: 'DER-12300. Which power chart keeps weight under two-sector mixing. Lean module mirrored: `WitnessedDifference.PowerChartSelector` (`lean4/WitnessedDifference/PowerChartSelector.lean`): `absPow`...'
+  role_summary: 'DER-12300. Which power chart keeps weight under two-sector mixing. Lean module mirrored: `WitnessedDifference.PowerChartSelector` (`fm/lean/Math/WitnessedDifference/PowerChartSelector.lean`): `absPow`...'
   tests:
     unit: 0
     integration: 6
@@ -914311,7 +914311,7 @@ files:
   filename: repair_pieces.rs
   extension: .rs
   rel_path: rust/src/spine/information/repair_pieces.rs
-  role_summary: 'DER-11030. Linear pieces of the least L1 repair cost. Lean module mirrored: `WitnessedDifference.RepairPieces` (`lean4/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signOf`...'
+  role_summary: 'DER-11030. Linear pieces of the least L1 repair cost. Lean module mirrored: `WitnessedDifference.RepairPieces` (`fm/lean/Math/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signOf`...'
   tests:
     unit: 0
     integration: 8
@@ -914578,7 +914578,7 @@ files:
   filename: report_closure.rs
   extension: .rs
   rel_path: rust/src/spine/information/report_closure.rs
-  role_summary: Closure under shared reports (Milestone 10.3, DER-13004). Rust form of `lean4/Reasoning/ReportClosure.lean`.
+  role_summary: Closure under shared reports (Milestone 10.3, DER-13004). Rust form of `fm/lean/Math/Reasoning/ReportClosure.lean`.
   tests:
     unit: 0
     integration: 4
@@ -914679,7 +914679,7 @@ files:
   filename: report_descent.rs
   extension: .rs
   rel_path: rust/src/spine/information/report_descent.rs
-  role_summary: Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `lean4/Reasoning/ReportDescent.lean` and `lean4/Reasoning/WalkHolonomy.lean`.
+  role_summary: Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `fm/lean/ReportDescent.lean` and `fm/lean/WalkHolonomy.lean`.
   tests:
     unit: 0
     integration: 8
@@ -916958,7 +916958,7 @@ files:
   filename: triangle_blindness.rs
   extension: .rs
   rel_path: rust/src/spine/information/triangle_blindness.rs
-  role_summary: 'DER-98. Triangle blindness of integer tables and cone deciding sets. Lean module mirrored: `WitnessedDifference.TriangleBlindness` (`lean4/WitnessedDifference/TriangleBlindness.lean`): `twoWay`...'
+  role_summary: 'DER-98. Triangle blindness of integer tables and cone deciding sets. Lean module mirrored: `WitnessedDifference.TriangleBlindness` (`fm/lean/Math/WitnessedDifference/TriangleBlindness.lean`): `twoWay`...'
   tests:
     unit: 5
     integration: 0
@@ -919916,7 +919916,7 @@ files:
   filename: additive_reach_containment.rs
   extension: .rs
   rel_path: rust/src/spine/succession/additive_reach_containment.rs
-  role_summary: 'DER-149 (H3V-ADDITIVE-REACH-CONTAINMENT). Lean module mirrored on finite instances: `lean4/WitnessedDifference/AdditiveReachContainment.lean` (`step_size`, `reach_size`, `reach_length_unique`...'
+  role_summary: 'DER-149 (H3V-ADDITIVE-REACH-CONTAINMENT). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean` (`step_size`, `reach_size`, `reach_length_unique`...'
   tests:
     unit: 6
     integration: 0
@@ -920648,7 +920648,7 @@ files:
   filename: anonymous_witness_step.rs
   extension: .rs
   rel_path: rust/src/spine/succession/anonymous_witness_step.rs
-  role_summary: 'DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `lean4/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`.'
+  role_summary: 'DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `fm/lean/Math/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`.'
   tests:
     unit: 4
     integration: 0
@@ -921147,7 +921147,7 @@ files:
   filename: binary_window_cost.rs
   extension: .rs
   rel_path: rust/src/spine/succession/binary_window_cost.rs
-  role_summary: 'DER-16117 (`BINARY-WINDOW-COST`). Finite census of `lean4/WitnessedDifference/BinaryWindowCost.lean`: `minimum_two_fields` (`ThreeReadings n ↔ 2 ≤ n`) and `invariant_alternating_face_zero`.'
+  role_summary: 'DER-16117 (`BINARY-WINDOW-COST`). Finite census of `fm/lean/Math/WitnessedDifference/BinaryWindowCost.lean`: `minimum_two_fields` (`ThreeReadings n ↔ 2 ≤ n`) and `invariant_alternating_face_zero`.'
   tests:
     unit: 3
     integration: 0
@@ -921303,7 +921303,7 @@ files:
   filename: bloch_decay.rs
   extension: .rs
   rel_path: rust/src/spine/succession/bloch_decay.rs
-  role_summary: DER-16209 (`BLOCHDECAY`). Finite census of `lean4/WitnessedDifference/BlochDecay.lean`. The Lean file is not changed.
+  role_summary: DER-16209 (`BLOCHDECAY`). Finite census of `fm/lean/Math/WitnessedDifference/BlochDecay.lean`. The Lean file is not changed.
   tests:
     unit: 2
     integration: 0
@@ -921878,7 +921878,7 @@ files:
   filename: box_subdivision.rs
   extension: .rs
   rel_path: rust/src/spine/succession/box_subdivision.rs
-  role_summary: DER-16207 (`BOXSUBDIVISION`). Finite census of `lean4/WitnessedDifference/BoxSubdivision.lean`. The Lean file is not changed. `locate_child`, `child_locate`, and `volume_conservation` stay there.
+  role_summary: DER-16207 (`BOXSUBDIVISION`). Finite census of `fm/lean/BoxSubdivision.lean`. The Lean file is not changed. `locate_child`, `child_locate`, and `volume_conservation` stay there.
   tests:
     unit: 2
     integration: 0
@@ -922811,7 +922811,7 @@ files:
   filename: carrying_map.rs
   extension: .rs
   rel_path: rust/src/spine/succession/carrying_map.rs
-  role_summary: 'DER-147 (H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO). Lean module mirrored on finite instances: `lean4/WitnessedDifference/CarryingMapObstruction.lean` (`Carries.id`, `Carries.comp`...'
+  role_summary: 'DER-147 (H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO). Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/CarryingMapObstruction.lean` (`Carries.id`, `Carries.comp`...'
   tests:
     unit: 5
     integration: 0
@@ -923357,7 +923357,7 @@ files:
   filename: contract_correspondence.rs
   extension: .rs
   rel_path: rust/src/spine/succession/contract_correspondence.rs
-  role_summary: DER-16203 (`CONTRACTCORRESPONDENCE`). Finite census of `lean4/WitnessedDifference/ContractCorrespondence.lean`. The Lean file is not changed.
+  role_summary: DER-16203 (`CONTRACTCORRESPONDENCE`). Finite census of `fm/lean/ProofChecks/WitnessedDifference/ContractCorrespondence.lean`. The Lean file is not changed.
   tests:
     unit: 2
     integration: 0
@@ -924410,7 +924410,7 @@ files:
   filename: disjoint_matrix.rs
   extension: .rs
   rel_path: rust/src/spine/succession/disjoint_matrix.rs
-  role_summary: DER-16213 (`DISJOINTMATRIX`). Finite census of `lean4/WitnessedDifference/DisjointMatrix.lean`. The Lean file is not changed. `calibrated_scale` stays there.
+  role_summary: DER-16213 (`DISJOINTMATRIX`). Finite census of `fm/lean/Math/WitnessedDifference/DisjointMatrix.lean`. The Lean file is not changed. `calibrated_scale` stays there.
   tests:
     unit: 2
     integration: 0
@@ -925107,7 +925107,7 @@ files:
   filename: engine_prefix_simulation.rs
   extension: .rs
   rel_path: rust/src/spine/succession/engine_prefix_simulation.rs
-  role_summary: DER-16201 (`ENGINEPREFIXSIMULATION`). Finite census of `lean4/WitnessedDifference/EnginePrefixSimulation.lean`. The Lean file is not changed.
+  role_summary: DER-16201 (`ENGINEPREFIXSIMULATION`). Finite census of `fm/lean/WitnessedDifference/EnginePrefixSimulation.lean`. The Lean file is not changed.
   tests:
     unit: 3
     integration: 0
@@ -925432,7 +925432,7 @@ files:
   filename: fibre_radius.rs
   extension: .rs
   rel_path: rust/src/spine/succession/fibre_radius.rs
-  role_summary: DER-16205 (`FIBRERADIUS`). Finite census of `lean4/WitnessedDifference/FibreRadius.lean`. The Lean file is not changed.
+  role_summary: DER-16205 (`FIBRERADIUS`). Finite census of `fm/lean/Math/WitnessedDifference/FibreRadius.lean`. The Lean file is not changed.
   tests:
     unit: 2
     integration: 0
@@ -926059,7 +926059,7 @@ files:
   filename: finite_host_principles.rs
   extension: .rs
   rel_path: rust/src/spine/succession/finite_host_principles.rs
-  role_summary: DER-16120 (`FINITE-HOST-PRINCIPLES`). Finite census of `lean4/WitnessedDifference/FiniteHostPrinciples.lean`. The Lean file is not changed.
+  role_summary: DER-16120 (`FINITE-HOST-PRINCIPLES`). Finite census of `fm/lean/Math/WitnessedDifference/FiniteHostPrinciples.lean`. The Lean file is not changed.
   tests:
     unit: 3
     integration: 0
@@ -926325,7 +926325,7 @@ files:
   filename: finite_process_composition.rs
   extension: .rs
   rel_path: rust/src/spine/succession/finite_process_composition.rs
-  role_summary: 'TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`, `mdagger_mmul`, `mmul_assoc`...'
+  role_summary: 'TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`, `mdagger_mmul`, `mmul_assoc`...'
   tests:
     unit: 5
     integration: 0
@@ -926635,7 +926635,7 @@ files:
   filename: forest_cut_potential.rs
   extension: .rs
   rel_path: rust/src/spine/succession/forest_cut_potential.rs
-  role_summary: DER-16204 (`FORESTCUTPOTENTIAL`). Finite census of `lean4/WitnessedDifference/ForestCutPotential.lean`. The Lean file is not changed. `potential`, `integer_exact`, and `rational_exact` stay there.
+  role_summary: DER-16204 (`FORESTCUTPOTENTIAL`). Finite census of `fm/lean/Math/WitnessedDifference/ForestCutPotential.lean`. The Lean file is not changed. `potential`, `integer_exact`, and `rational_exact` stay there.
   tests:
     unit: 2
     integration: 0
@@ -927145,7 +927145,7 @@ files:
   filename: history_compression.rs
   extension: .rs
   rel_path: rust/src/spine/succession/history_compression.rs
-  role_summary: 'DER-31 (WDP-GENERATIVE-HISTORY-COMPRESSION). Lean module mirrored on finite instances: `lean4/WitnessedDifference/GenerativeHistoryCompression.lean` (`Path.nil_comp`, `Path.comp_nil`...'
+  role_summary: 'DER-31 (WDP-GENERATIVE-HISTORY-COMPRESSION). Lean module mirrored on finite instances: `fm/lean/GenerativeHistoryCompression.lean` (`Path.nil_comp`, `Path.comp_nil`...'
   tests:
     unit: 4
     integration: 0
@@ -928412,7 +928412,7 @@ files:
   filename: marked_graph_bounds.rs
   extension: .rs
   rel_path: rust/src/spine/succession/marked_graph_bounds.rs
-  role_summary: DER-16041 (`MARKED-GRAPH-BOUNDS`). Finite census of `lean4/WitnessedDifference/MarkedGraphBounds.lean`. The Lean file is not changed.
+  role_summary: DER-16041 (`MARKED-GRAPH-BOUNDS`). Finite census of `fm/lean/Math/WitnessedDifference/MarkedGraphBounds.lean`. The Lean file is not changed.
   tests:
     unit: 3
     integration: 0
@@ -929475,7 +929475,7 @@ files:
   filename: orbit_calibration.rs
   extension: .rs
   rel_path: rust/src/spine/succession/orbit_calibration.rs
-  role_summary: DER-16215 (`ORBITCALIBRATION`). Finite census of `lean4/WitnessedDifference/OrbitCalibration.lean`. The Lean file is not changed. `calibrated_scale` is not this node.
+  role_summary: DER-16215 (`ORBITCALIBRATION`). Finite census of `fm/lean/Math/WitnessedDifference/OrbitCalibration.lean`. The Lean file is not changed. `calibrated_scale` is not this node.
   tests:
     unit: 2
     integration: 0
@@ -929653,7 +929653,7 @@ files:
   filename: orbit_edit_clock.rs
   extension: .rs
   rel_path: rust/src/spine/succession/orbit_edit_clock.rs
-  role_summary: DER-16225 (`ORBITEDITCLOCK`). Finite census of `lean4/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`.
+  role_summary: DER-16225 (`ORBITEDITCLOCK`). Finite census of `fm/lean/Math/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`.
   tests:
     unit: 2
     integration: 0
@@ -930075,7 +930075,7 @@ files:
   filename: path_action.rs
   extension: .rs
   rel_path: rust/src/spine/succession/path_action.rs
-  role_summary: 'DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`lean4/WitnessedDifference/PathAction.lean`): `push`...'
+  role_summary: 'DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`fm/lean/Math/WitnessedDifference/PathAction.lean`): `push`...'
   tests:
     unit: 7
     integration: 0
@@ -931186,7 +931186,7 @@ files:
   filename: prefix_endpoint.rs
   extension: .rs
   rel_path: rust/src/spine/succession/prefix_endpoint.rs
-  role_summary: 'DER-208 (WDP-PREFIX-ENDPOINT-ADMISSIBILITY). Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`, `prefix_implies_endpoint`...'
+  role_summary: 'DER-208 (WDP-PREFIX-ENDPOINT-ADMISSIBILITY). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`, `prefix_implies_endpoint`...'
   tests:
     unit: 5
     integration: 2
@@ -931724,7 +931724,7 @@ files:
   filename: primitive_passage.rs
   extension: .rs
   rel_path: rust/src/spine/succession/primitive_passage.rs
-  role_summary: 'DER-250 (PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrimitivePassage.lean` (`zeroP_cons`, `obstP_factors`...'
+  role_summary: 'DER-250 (PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP). Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/PrimitivePassage.lean` (`zeroP_cons`, `obstP_factors`...'
   tests:
     unit: 6
     integration: 0
@@ -932357,7 +932357,7 @@ files:
   filename: refined_mark_pairs.rs
   extension: .rs
   rel_path: rust/src/spine/succession/refined_mark_pairs.rs
-  role_summary: DER-16221 (`REFINEDMARKPAIRS`). Finite census of `lean4/WitnessedDifference/RefinedMarkPairs.lean`. The Lean file is unchanged. Every carrier, every renaming, and every integer pair stay in Lean.
+  role_summary: DER-16221 (`REFINEDMARKPAIRS`). Finite census of `fm/lean/Math/WitnessedDifference/RefinedMarkPairs.lean`. The Lean file is unchanged. Every carrier, every renaming, and every integer pair stay in Lean.
   tests:
     unit: 2
     integration: 0
@@ -933581,7 +933581,7 @@ files:
   filename: relation_laws.rs
   extension: .rs
   rel_path: rust/src/spine/succession/relation_laws.rs
-  role_summary: 'TFQ-0697 (WDP-STANDALONE-RELATION-LAWS). Lean module mirrored on finite instances: `lean4/WitnessedDifference/RelationLaws.lean` (`original_coordinate_retained`, `update_twice`...'
+  role_summary: 'TFQ-0697 (WDP-STANDALONE-RELATION-LAWS). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/RelationLaws.lean` (`original_coordinate_retained`, `update_twice`...'
   tests:
     unit: 3
     integration: 0
@@ -934928,7 +934928,7 @@ files:
   filename: semiring_lumpability.rs
   extension: .rs
   rel_path: rust/src/spine/succession/semiring_lumpability.rs
-  role_summary: 'TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SemiringCoarseGraining.lean` (`powers_intertwine`, `length_one_necessary`...'
+  role_summary: 'TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SemiringCoarseGraining.lean` (`powers_intertwine`, `length_one_necessary`...'
   tests:
     unit: 4
     integration: 0
@@ -935073,7 +935073,7 @@ files:
   filename: shift_minimum_bounds.rs
   extension: .rs
   rel_path: rust/src/spine/succession/shift_minimum_bounds.rs
-  role_summary: DER-16206 (`SHIFTMINIMUMBOUNDS`). Finite census of `lean4/WitnessedDifference/ShiftMinimumBounds.lean`. The Lean file is not changed. `reverse_cost_le` and `minimum_bounds` stay there.
+  role_summary: DER-16206 (`SHIFTMINIMUMBOUNDS`). Finite census of `fm/lean/Math/WitnessedDifference/ShiftMinimumBounds.lean`. The Lean file is not changed. `reverse_cost_le` and `minimum_bounds` stay there.
   tests:
     unit: 2
     integration: 0
@@ -935341,7 +935341,7 @@ files:
   filename: sign_matrix_classification.rs
   extension: .rs
   rel_path: rust/src/spine/succession/sign_matrix_classification.rs
-  role_summary: DER-16218 (`SIGNMATRIXCLASSIFICATION`). Finite census of `lean4/WitnessedDifference/SignMatrixClassification.lean`. `MixingClassification.lean` is unchanged, and so is the classification file.
+  role_summary: DER-16218 (`SIGNMATRIXCLASSIFICATION`). Finite census of `fm/lean/Math/WitnessedDifference/SignMatrixClassification.lean`. `MixingClassification.lean` is unchanged, and so is the classification file.
   tests:
     unit: 2
     integration: 0
@@ -935695,7 +935695,7 @@ files:
   filename: simulation_cycle.rs
   extension: .rs
   rel_path: rust/src/spine/succession/simulation_cycle.rs
-  role_summary: 'DER-127 (L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`, `mu_run`...'
+  role_summary: 'DER-127 (L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`, `mu_run`...'
   tests:
     unit: 6
     integration: 0
@@ -935896,7 +935896,7 @@ files:
   filename: sink_totalised.rs
   extension: .rs
   rel_path: rust/src/spine/succession/sink_totalised.rs
-  role_summary: 'DER-251 (TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`, `sink_absorbing`...'
+  role_summary: 'DER-251 (TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`, `sink_absorbing`...'
   tests:
     unit: 8
     integration: 0
@@ -936262,7 +936262,7 @@ files:
   filename: stake_menu_transport.rs
   extension: .rs
   rel_path: rust/src/spine/succession/stake_menu_transport.rs
-  role_summary: DER-16039 (`STAKE-MENU-TRANSPORT`). Finite census of `lean4/WitnessedDifference/StakeMenuTransport.lean`. The Lean file is not changed.
+  role_summary: DER-16039 (`STAKE-MENU-TRANSPORT`). Finite census of `fm/lean/WitnessedDifference/StakeMenuTransport.lean`. The Lean file is not changed.
   tests:
     unit: 4
     integration: 0
@@ -936718,7 +936718,7 @@ files:
   filename: symmetric_repair_memory.rs
   extension: .rs
   rel_path: rust/src/spine/succession/symmetric_repair_memory.rs
-  role_summary: 'DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `lean4/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, and...'
+  role_summary: 'DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, and...'
   tests:
     unit: 4
     integration: 0
@@ -937871,7 +937871,7 @@ files:
   filename: trace_and_gluing.rs
   extension: .rs
   rel_path: rust/src/spine/succession/trace_and_gluing.rs
-  role_summary: DER-16040 (`TRACE-AND-GLUING`). Finite census of `lean4/WitnessedDifference/TraceAndGluing.lean`. The Lean file is not changed.
+  role_summary: DER-16040 (`TRACE-AND-GLUING`). Finite census of `fm/lean/WitnessedDifference/TraceAndGluing.lean`. The Lean file is not changed.
   tests:
     unit: 4
     integration: 0
@@ -938203,7 +938203,7 @@ files:
   filename: two_ness_floor.rs
   extension: .rs
   rel_path: rust/src/spine/succession/two_ness_floor.rs
-  role_summary: 'DER-137 (L57-TWO-NESS-FLOOR-AND-STEP-KEEP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/TwoNessFloor.lean` (`holdsTwo_parts`, `step_counts_le`, `replay_parts_le`...'
+  role_summary: 'DER-137 (L57-TWO-NESS-FLOOR-AND-STEP-KEEP). Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/TwoNessFloor.lean` (`holdsTwo_parts`, `step_counts_le`, `replay_parts_le`...'
   tests:
     unit: 5
     integration: 0

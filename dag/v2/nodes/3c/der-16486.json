@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "file": "fm/lean/Reasoning/TreeSubstitutionLaws.lean",
       "kind": "lean_decl",
       "module": "Reasoning.TreeSubstitutionLaws",
       "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",

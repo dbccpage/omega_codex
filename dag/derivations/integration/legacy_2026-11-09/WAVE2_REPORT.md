@@ -138,7 +138,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S11: WitnessedDifference.ObstructionReadings (DER-95)
 
-- File `lean4/WitnessedDifference/ObstructionReadings.lean`, receipt `docs/wdp_obstruction_readings_verification.json`, mutation test `tests/test_obstruction_readings_mutations.py`.
+- File `fm/lean/WitnessedDifference/ObstructionReadings.lean`, receipt `docs/wdp_obstruction_readings_verification.json`, mutation test `tests/test_obstruction_readings_mutations.py`.
 - Theorems: 83. Axioms seen: 6 none, 4 {propext}, 73 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**. Twelve results verified; the base-step embedding and two computed checks are not carried, and attainment of the cost bound for every target is OWED.
 - Carried:
@@ -208,7 +208,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S12: WitnessedDifference.ObstructionProtocolWitnesses (DER-96)
 
-- File `lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean`, receipt `docs/wdp_obstruction_protocol_witnesses_verification.json`, mutation test `tests/test_obstruction_protocol_witnesses_mutations.py`.
+- File `fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean`, receipt `docs/wdp_obstruction_protocol_witnesses_verification.json`, mutation test `tests/test_obstruction_protocol_witnesses_mutations.py`.
 - Theorems: 28. Axioms seen: 5 none, 8 {propext}, 15 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**.
 - Carried:
@@ -265,7 +265,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S13: WitnessedDifference.GaugeCostDistance (DER-97)
 
-- File `lean4/WitnessedDifference/GaugeCostDistance.lean`, receipt `docs/wdp_gauge_cost_distance_verification.json`, mutation test `tests/test_gauge_cost_distance_mutations.py`.
+- File `fm/lean/WitnessedDifference/GaugeCostDistance.lean`, receipt `docs/wdp_gauge_cost_distance_verification.json`, mutation test `tests/test_gauge_cost_distance_mutations.py`.
 - Theorems: 181. Axioms seen: 25 none, 19 {propext}, 137 {propext, Quot.sound}.
 - Review: FIXABLE, then SOUND. Status: **VERIFIED**. All five spec results verified. The carrier translation to Phi_1 stays OWED, as the plan requires.
 - Carried:
@@ -345,7 +345,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S14: WitnessedDifference.TriangleBlindness (DER-98)
 
-- File `lean4/WitnessedDifference/TriangleBlindness.lean`, receipt `docs/wdp_triangle_blindness_verification.json`, mutation test `tests/test_triangle_blindness_mutations.py`.
+- File `fm/lean/Math/WitnessedDifference/TriangleBlindness.lean`, receipt `docs/wdp_triangle_blindness_verification.json`, mutation test `tests/test_triangle_blindness_mutations.py`.
 - Theorems: 19. Axioms seen: 8 none, 1 {propext}, 10 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**.
 - Carried:
@@ -390,7 +390,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S15: WitnessedDifference.TwoRelationChangeCost (DER-99)
 
-- File `lean4/WitnessedDifference/TwoRelationChangeCost.lean`, receipt `docs/wdp_two_relation_change_cost_verification.json`, mutation test `tests/test_two_relation_change_cost_mutations.py`.
+- File `fm/lean/WitnessedDifference/TwoRelationChangeCost.lean`, receipt `docs/wdp_two_relation_change_cost_verification.json`, mutation test `tests/test_two_relation_change_cost_mutations.py`.
 - Theorems: 39. Axioms seen: 9 none, 4 {propext}, 26 {propext, Quot.sound}.
 - Review: FIXABLE. Status: **PLAUSIBLE**. The ninth-seed results are verified. Three results are carried only as ninth-seed analogues and the eighth-seed cost additivity is OWED.
 - Carried:
@@ -443,7 +443,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S16: LocalStrategyCapacity (DER-100)
 
-- File `lean4/LocalStrategyCapacity.lean`, receipt `docs/local_strategy_capacity_verification.json`, mutation test `tests/test_local_strategy_capacity_mutations.py`.
+- File `fm/lean/LocalStrategyCapacity.lean`, receipt `docs/local_strategy_capacity_verification.json`, mutation test `tests/test_local_strategy_capacity_mutations.py`.
 - Theorems: 45. Axioms seen: 2 none, 1 {propext}, 42 {propext, Quot.sound}.
 - Review: SOUND. Status: **PLAUSIBLE**. The capacity bound and the class exclusion are verified. The 2^w signature bound is carried for abstract signatures only; the source reader and aggregation layer is not modelled.
 - Carried:
@@ -516,7 +516,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S17: WitnessedDifference.FamilyKnowledge (DER-101)
 
-- File `lean4/WitnessedDifference/FamilyKnowledge.lean`, receipt `docs/wdp_family_knowledge_verification.json`, mutation test `tests/test_family_knowledge_mutations.py`.
+- File `fm/lean/FamilyKnowledge.lean`, receipt `docs/wdp_family_knowledge_verification.json`, mutation test `tests/test_family_knowledge_mutations.py`.
 - Theorems: 60. Axioms seen: 16 none, 10 {propext}, 34 {propext, Quot.sound}.
 - Review: FIXABLE, then SOUND. Status: **PLAUSIBLE**. Twelve results verified; the legacy clause that demurred claims are always known (`demurred_known`) is not carried.
 - Carried:
@@ -569,7 +569,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S20: WitnessedDifference.PointedInitiality (DER-102)
 
-- File `lean4/WitnessedDifference/PointedInitiality.lean`, receipt `docs/wdp_pointed_initiality_verification.json`, mutation test `tests/test_pointed_initiality_mutations.py`.
+- File `fm/lean/PointedInitiality.lean`, receipt `docs/wdp_pointed_initiality_verification.json`, mutation test `tests/test_pointed_initiality_mutations.py`.
 - Theorems: 24. Axioms seen: 8 none, 1 {propext}, 7 {Quot.sound}, 8 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**.
 - Carried:
@@ -613,7 +613,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S21: WitnessedDifference.NineReadings (DER-103)
 
-- File `lean4/WitnessedDifference/NineReadings.lean`, receipt `docs/wdp_nine_readings_verification.json`, mutation test `tests/test_nine_readings_mutations.py`.
+- File `fm/lean/WitnessedDifference/NineReadings.lean`, receipt `docs/wdp_nine_readings_verification.json`, mutation test `tests/test_nine_readings_mutations.py`.
 - Theorems: 146. Axioms seen: 35 none, 111 {propext}.
 - Review: FIXABLE. Status: **VERIFIED**. The four cells into Bl stay OPEN, as the plan requires.
 - Carried:
@@ -656,7 +656,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S22: RuleCoverageBlindness (DER-104)
 
-- File `lean4/RuleCoverageBlindness.lean`, receipt `docs/rule_coverage_blindness_verification.json`, mutation test `tests/test_rule_coverage_blindness_mutations.py`.
+- File `fm/lean/Studies/RuleCoverageBlindness.lean`, receipt `docs/rule_coverage_blindness_verification.json`, mutation test `tests/test_rule_coverage_blindness_mutations.py`.
 - Theorems: 19. Axioms seen: 10 none, 2 {propext}, 1 {Quot.sound}, 6 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**.
 - Carried:
@@ -690,7 +690,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S23: Regime4Renaming (DER-105)
 
-- File `lean4/Regime4Renaming.lean`, receipt `docs/regime4_renaming_verification.json`, mutation test `tests/test_regime4_renaming_mutations.py`.
+- File `fm/lean/Studies/Regime4Renaming.lean`, receipt `docs/regime4_renaming_verification.json`, mutation test `tests/test_regime4_renaming_mutations.py`.
 - Theorems: 63. Axioms seen: 1 none, 16 {propext}, 46 {propext, Quot.sound}.
 - Review: FIXABLE. Status: **PLAUSIBLE**. Only the response half of the legacy step transport is carried.
 - Carried:
@@ -737,7 +737,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S24: WitnessedDifference.RungIso (DER-106)
 
-- File `lean4/WitnessedDifference/RungIso.lean`, receipt `docs/wdp_rung_iso_verification.json`, mutation test `tests/test_rung_iso_mutations.py`.
+- File `fm/lean/WitnessedDifference/RungIso.lean`, receipt `docs/wdp_rung_iso_verification.json`, mutation test `tests/test_rung_iso_mutations.py`.
 - Theorems: 112. Axioms seen: 3 none, 33 {propext}, 76 {propext, Quot.sound}.
 - Review: SOUND. Status: **PLAUSIBLE**. Ten results verified. The exhausted-sources result is carried in part and the exhaustion step-keep theorems are not carried. Whether a stake condition weaker than Uniform suffices stays OPEN.
 - Carried:
@@ -799,7 +799,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S26: WitnessedDifference.DiscreteNoetherLadder (DER-107)
 
-- File `lean4/WitnessedDifference/DiscreteNoetherLadder.lean`, receipt `docs/wdp_discrete_noether_ladder_verification.json`, mutation test `tests/test_discrete_noether_ladder_mutations.py`.
+- File `fm/lean/Math/WitnessedDifference/DiscreteNoetherLadder.lean`, receipt `docs/wdp_discrete_noether_ladder_verification.json`, mutation test `tests/test_discrete_noether_ladder_mutations.py`.
 - Theorems: 41. Axioms seen: 7 none, 1 {propext}, 33 {propext, Quot.sound}.
 - Review: FIXABLE, then SOUND. Status: **VERIFIED**. The smooth tier is left OPEN by the plan and is not carried.
 - Carried:
@@ -853,7 +853,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S28: WitnessedDifference.DiagonalFlip (DER-108)
 
-- File `lean4/WitnessedDifference/DiagonalFlip.lean`, receipt `docs/wdp_diagonal_flip_verification.json`, mutation test `tests/test_diagonal_flip_mutations.py`.
+- File `fm/lean/Math/WitnessedDifference/DiagonalFlip.lean`, receipt `docs/wdp_diagonal_flip_verification.json`, mutation test `tests/test_diagonal_flip_mutations.py`.
 - Theorems: 12. Axioms seen: 5 none, 3 {Quot.sound}, 4 {propext, Quot.sound}.
 - Review: FIXABLE. Status: **PLAUSIBLE**. The generic lemma and the Fin c instance are verified. The link to the two existing Omega theorems is carried as local restatements of their propositions, not by import.
 - Carried:
@@ -886,13 +886,13 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 - Review round 1 (FIXABLE), findings as reported at that round:
   - [medium] docstring / diagFlip_ne_row / no_onto_family: diagFlip, diagFlip_ne_row and no_onto_family take {I V : Type} (universe 0 only), while OmegaCodex.InternalMetatheory.diagonal_non_exhaustion is stated for {Code : Type u}. Deriving it from diagFlip_ne_row works only at Code : Type; at Code : Type u it fails with a universe mismatch. So the instance claim is false as written for the universe-polymorphic theo
   - [low] fin_family_not_onto (legacy seq_uncountable): It states ¬ ∀ g, ∃ n, S n = g. Constructively this is weaker: you cannot get the witness from it without Classical. The legacy content is still in the module, since ⟨diagFlip (flipFin c hc) S, diagFlip_ne_row _ (flipFin_ne c hc) S⟩ gives the legacy form in one line with axioms [propext, Quot.sound]. But the header does not record that the form changed.
-  - [low] docstring: Its full name is OmegaCodex.InternalMetatheory.diagonal_non_exhaustion (lean4/InternalMetatheory.lean:479). `#check @InternalMetatheory.diagonal_non_exhaustion` gives an unknown identifier error.
+  - [low] docstring: Its full name is OmegaCodex.InternalMetatheory.diagonal_non_exhaustion (fm/lean/Studies/InternalMetatheory.lean:479). `#check @InternalMetatheory.diagonal_non_exhaustion` gives an unknown identifier error.
 - What was done about the findings: Definitions and lemmas generalised to `Sort u`; `diagonal_non_exhaustion_instance` restates the exact proposition of the existing theorem for `Code : Type u`; `seq_uncountable` carried in the legacy witness form. The integrator read the whole module after the fix; no second independent round.
 - Not checked by the reviewer: I did not check the DER-17/IMG-10 DAG attachment, or whether the module is registered in the lakefile (lake is not to be run). The probes ran against prebuilt .olean files for InternalMetatheory and GaussianIntQuantumReadout, which may be stale relative to the source, but the declarations I read in the source match what compiled.
 
 ### S29: WitnessedDifference.ObserverRedundancy (DER-109)
 
-- File `lean4/WitnessedDifference/ObserverRedundancy.lean`, receipt `docs/wdp_observer_redundancy_verification.json`, mutation test `tests/test_observer_redundancy_mutations.py`.
+- File `fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean`, receipt `docs/wdp_observer_redundancy_verification.json`, mutation test `tests/test_observer_redundancy_mutations.py`.
 - Theorems: 35. Axioms seen: 13 none, 5 {propext}, 17 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**.
 - Carried:
@@ -934,7 +934,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S30: WitnessedDifference.ObserverVisibility (DER-110)
 
-- File `lean4/WitnessedDifference/ObserverVisibility.lean`, receipt `docs/wdp_observer_visibility_verification.json`, mutation test `tests/test_observer_visibility_mutations.py`.
+- File `fm/lean/Math/WitnessedDifference/ObserverVisibility.lean`, receipt `docs/wdp_observer_visibility_verification.json`, mutation test `tests/test_observer_visibility_mutations.py`.
 - Theorems: 26. Axioms seen: 11 none, 7 {propext}, 8 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**.
 - Carried:
@@ -982,7 +982,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S31: WitnessedDifference.PhaseMultiplicity (DER-111)
 
-- File `lean4/WitnessedDifference/PhaseMultiplicity.lean`, receipt `docs/wdp_phase_multiplicity_verification.json`, mutation test `tests/test_phase_multiplicity_mutations.py`.
+- File `fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean`, receipt `docs/wdp_phase_multiplicity_verification.json`, mutation test `tests/test_phase_multiplicity_mutations.py`.
 - Theorems: 28. Axioms seen: 9 none, 19 {propext, Quot.sound}.
 - Review: FIXABLE, then SOUND. Status: **VERIFIED**. Standalone node; no claim about IMG-03.
 - Carried:
@@ -1026,7 +1026,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S34: HornSoundnessTransfer (DER-112)
 
-- File `lean4/HornSoundnessTransfer.lean`, receipt `docs/horn_soundness_transfer_verification.json`, mutation test `tests/test_horn_soundness_transfer_mutations.py`.
+- File `fm/lean/Math/Logic/HornSoundnessTransfer.lean`, receipt `docs/horn_soundness_transfer_verification.json`, mutation test `tests/test_horn_soundness_transfer_mutations.py`.
 - Theorems: 25. Axioms seen: 14 none, 11 {propext}.
 - Review: FIXABLE, then FIXABLE. Status: **VERIFIED**. The converse of the above-point identification without DecidableEq stays OPEN.
 - Carried:
@@ -1079,7 +1079,7 @@ Suggested next step: S42 and S41, because S24 is the largest unlock and S42 gate
 
 ### S35: WitnessedDifference.FiniteCommutatorTrace (DER-113)
 
-- File `lean4/WitnessedDifference/FiniteCommutatorTrace.lean`, receipt `docs/wdp_finite_commutator_trace_verification.json`, mutation test `tests/test_finite_commutator_trace_mutations.py`.
+- File `fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean`, receipt `docs/wdp_finite_commutator_trace_verification.json`, mutation test `tests/test_finite_commutator_trace_mutations.py`.
 - Theorems: 17. Axioms seen: 1 none, 6 {propext}, 10 {propext, Quot.sound}.
 - Review: SOUND. Status: **VERIFIED**.
 - Carried:

@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `4a6a4ef2-08bd-5b80-8552-97333289af2b`  
 > **Parent Derivation(s)**: TFQ-0545  
-> **Lean 4 Correspondence**: `WitnessedDifference.Boundaries` (`lean4/WitnessedDifference/Boundaries.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Boundaries` (`fm/lean/WitnessedDifference/Boundaries.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch04_cochains_quotients.py` (`solve_triangle_circulation_certificate`)  
 
 ---
@@ -59,7 +59,7 @@ Establish exactness at $Q^1$ and relate kernel of $d_1$ to first cohomology.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Obstruction`
-- **Source File**: `lean4/WitnessedDifference/Obstruction.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/Obstruction.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Obstruction.kappa_exact_sequence`

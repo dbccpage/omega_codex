@@ -68,7 +68,7 @@
    "best_copy": "TFQM:code/python/src/linear_algebra/smith_form.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_delta1_double_right_inverse, rp2_column_sum_even, rp2_single_triangle_not_integer_coboundary; scripts/check_cycle_balance_phi1.py:verify_cocycle_witness",
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_delta1_double_right_inverse, rp2_column_sum_even, rp2_single_triangle_not_integer_coboundary; scripts/check_cycle_balance_phi1.py:verify_cocycle_witness",
     "gap": "Omega Lean has only RP^2 table facts (delta1 * 2R = 2 I, even column sums, e_0 not an integer coboundary) and says the Z/2 value 'is not derived in this module'; the script's docstring says the torsion case 'is checked here only; it is not claimed as a Lean statement'. Missing: a general certificate predicate, unimodularity by inverse, the torsion cocycle lemma, full RP^2 invariant factors, Klein bottle, any Z/3 instance."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -91,7 +91,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/RankCertificate.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:provedRank, d1_rank_nullity, cycle_rational_betti",
+    "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:provedRank, d1_rank_nullity, cycle_rational_betti",
     "gap": "GenesisIncidence proves ranks for one fixed 3-edge complex by hand; Omega has no general rank-certificate soundness and no Python rank certificate (rank_exact in check_cycle_balance_phi1.py is elimination without a certificate)."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -134,7 +134,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/SimplicialHomology.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:betti, cycle_rational_betti, filled_rational_betti",
+    "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:betti, cycle_rational_betti, filled_rational_betti",
     "gap": "Omega defines betti as dim - rank - rank on Nat for one complex and proves ranks there; no general rank-nullity over Q."
    },
    "verdict": "REFERENCE",
@@ -181,7 +181,7 @@
    "best_copy": "PFP:code/rust/core_holonomy/src/gauge_fixing.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64, Int tables only)",
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean (DER-64, Int tables only)",
     "gap": "No GL(d,Q) tree gauge or gauge-equivalence decision on main."
    },
    "verdict": "REFERENCE",
@@ -204,7 +204,7 @@
    "best_copy": "TFQM:code/rust/src/holonomy/gauge_quotient.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (DER-54); lean4/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); lean4/WitnessedDifference/CochainTransport.lean:repair_transport",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (DER-54); fm/lean/Math/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); fm/lean/Math/WitnessedDifference/CochainTransport.lean:repair_transport",
     "gap": "Omega has the abstract trichotomy and exact sequence; only the rational-matrix instantiation is absent, which is a computation, not a result."
    },
    "verdict": "DUPLICATE",
@@ -227,7 +227,7 @@
    "best_copy": "TFQM:code/rust/src/holonomy/laplacian.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "DER-48 lean4/WitnessedDifference/SparseChainTransportBounds.lean (L1/Linf operator norms)",
+    "ref": "DER-48 fm/lean/Math/WitnessedDifference/SparseChainTransportBounds.lean (L1/Linf operator norms)",
     "gap": "No connection Laplacian on main."
    },
    "verdict": "REFERENCE",
@@ -250,7 +250,7 @@
    "best_copy": "TFQM:code/rust/src/holonomy/signed_transport.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed, gauge_or_odd_closed_walk, odd_closed_walk_no_gauge",
+    "ref": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed, gauge_or_odd_closed_walk, odd_closed_walk_no_gauge",
     "gap": "The per-component relative-gauge constancy is not stated separately on main; trivial from gauge_walk_parity."
    },
    "verdict": "DUPLICATE",
@@ -273,7 +273,7 @@
    "best_copy": "TFQM:code/rust/src/general_relativity/regge_deficit_holonomy.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean (DER-53: tetrahedral_bianchi_identity, obl_r03_* split)",
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean (DER-53: tetrahedral_bianchi_identity, obl_r03_* split)",
     "gap": "Omega has the Bianchi identity and the cochain-curvature / Regge-deficit split; the mod-turn correspondence receipt is new but is bookkeeping on declared data."
    },
    "verdict": "REFERENCE",
@@ -362,7 +362,7 @@
    "best_copy": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:wdp_meron_m3_gate_e_obstruction_and_margin_bypass",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:wdp_meron_m3_gate_e_obstruction_and_margin_bypass",
     "gap": "Omega's only non-PSD record checks 706440 = 4*21*841*10, |v|^2 = 8 and 88305*8 = 706440; it never evaluates v^T G v from G. A general 'x^T A x = c < 0 implies not PSD' lemma plus decided instances is missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -375,7 +375,7 @@
    "id": "linalg_homology-1/entropy-purity-and-baker-verdict",
    "statement": "For an admitted rational density (symmetric, trace 1, PSD by Schur, from a frozen fixture class S1..S8 with dimension <= 5): purity PURE iff tr rho^2 = 1, with S = 0; otherwise the verdict REFUSED_TRANSCENDENTAL rests on Baker's theorem (linear forms in logarithms of algebraic numbers), cited as input A1.",
    "kind": "open_claim",
-   "source_claims": "Header: 'Verdicts that name Baker input A1 are conditional on that cited input. This file does not prove transcendence'. Origin cites lean4/EntropyDichotomy.lean (outside this unit).",
+   "source_claims": "Header: 'Verdicts that name Baker input A1 are conditional on that cited input. This file does not prove transcendence'. Origin cites fm/lean/Math/Probability/EntropyDichotomy.lean (outside this unit).",
    "seen": "Read in full (1513 lines; JSON validation, wire parsing and CLI skimmed). Purity is exact; the transcendence clause is a citation, honestly labelled.",
    "sources": [
     "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:775",
@@ -478,7 +478,7 @@
    "best_copy": "TFQM:dag/derivations/10_finite_qm_core/sources/phase_fiber_holonomy_bridge_finite_map.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant (TFQ-0615); lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64)",
+    "ref": "fm/lean/AmplitudeBridge.lean:holonomy_gauge_invariant (TFQ-0615); fm/lean/WitnessedDifference/MarkedGaugeTransport.lean (DER-64)",
     "gap": "Main has gauge invariance for one phase loop and Int tree gauge; no mu_N classification for general graphs."
    },
    "verdict": "REFERENCE",
@@ -499,7 +499,7 @@
    "best_copy": "TFQM:code/python/src/qm/holonomy_bridge.py",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean (DER-116, Mermin-Peres)",
+    "ref": "fm/lean/ContextParityCertificates.lean (DER-116, Mermin-Peres)",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -521,7 +521,7 @@
    "best_copy": "TFQM:code/python/src/qm/holonomy_bridge.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I3_biadditive; lean4/WitnessedDifference/AmplitudeBridge.lean:quarticReadout_phaseBlind",
+    "ref": "fm/lean/Math/WitnessedDifference/Interference.lean:sorkin_I3_biadditive; fm/lean/AmplitudeBridge.lean:quarticReadout_phaseBlind",
     "gap": "I_3 = 0 for biadditive readouts is on main; the decided quartic I_3 = 36 countermodel is not."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -544,7 +544,7 @@
    "best_copy": "TFQM:code/python/src/qm/holonomy_bridge.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (d = 2 only)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (d = 2 only)",
     "gap": "d = 4 commutator and the clock tower absent; ledger is commentary."
    },
    "verdict": "REFERENCE",
@@ -568,7 +568,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/TorsorAndOperations.lean:c2Displacement_unique",
+    "ref": "fm/lean/TorsorAndOperations.lean:c2Displacement_unique",
     "gap": "Main has the C2 torsor only; no groupoid structure or isotropy coordinates."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -699,7 +699,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/WeylBundles.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness",
     "gap": "Main has d = 2 MUBs only; no Lagrangian-line partition or counting bound."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -720,7 +720,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteIndependence.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:BehavioralEq, unequal_classes_have_distinguishing_word",
+    "ref": "fm/lean/BehavioralQuotient.lean:BehavioralEq, unequal_classes_have_distinguishing_word",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -742,7 +742,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteIndependence.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+    "ref": "fm/lean/BehavioralQuotient.lean",
     "gap": "Main lacks the state-relative swap (trace independence) notion that T01's trace quotient needs."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -764,7 +764,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteSimulation.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RelationalRetention.lean (bisimulation)",
+    "ref": "fm/lean/Math/WitnessedDifference/RelationalRetention.lean (bisimulation)",
     "gap": "Main has bisimulation, not step-to-macro-word simulation of partial dynamics or the refinement-extension order."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -786,7 +786,7 @@
    "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FunctionalDependencies.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:lossless_split_iff_no_spurious",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean:lossless_split_iff_no_spurious",
     "gap": "Main has lossless iff no spurious tuple; no FD closure operator or FD-implies-lossless criterion."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -833,7 +833,7 @@
    "best_copy": "PFP:code/rust/tests/core_homology/restriction_dga.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean",
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean",
     "gap": ""
    },
    "verdict": "REFERENCE",
@@ -878,7 +878,7 @@
    "best_copy": "PFP:code/rust/core_solvers/src/cert_hodge_decomp.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch5.lean (harmonic parts)",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean (harmonic parts)",
     "gap": ""
    },
    "verdict": "REFERENCE",
@@ -1031,7 +1031,7 @@
    "best_copy": "TFQM:dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair",
+    "ref": "fm/lean/Math/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair",
     "gap": "The two no-retraction instances are not stated on main; they follow from injectivity plus H_0 ranks."
    },
    "verdict": "DUPLICATE",
@@ -1052,7 +1052,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed; lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction",
+    "ref": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed; fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -1073,7 +1073,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean; lean4/WitnessedDifference/ContextParityCertificates.lean (DER-116)",
+    "ref": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean; fm/lean/ContextParityCertificates.lean (DER-116)",
     "gap": "Main has no 'no joint measure with parity-supported marginals' clause."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -1094,7 +1094,7 @@
    "best_copy": "TFQM:dag/derivations/24_dressing_field/tfq_1136_dfm_hinge_holonomy_witness.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "DER-53 lean4/WitnessedDifference/DiscreteGaussBonnet.lean; lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
+    "ref": "DER-53 fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean; lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
     "gap": ""
    },
    "verdict": "SKIP",
@@ -1552,7 +1552,7 @@
   },
   {
    "source": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:1",
-   "claim": "Origin: lean4/EntropyDichotomy.lean theorem entropy_dichotomy_general_dimension",
+   "claim": "Origin: fm/lean/Math/Probability/EntropyDichotomy.lean theorem entropy_dichotomy_general_dimension",
    "finding": "The Python kernel admits only a frozen fixture class S1..S8 with dimension <= 5 and conductors {1,3,4,5,8}; the 'general dimension' name belongs to the Lean file, and the transcendence verdict is conditional on Baker (labelled A1). Honest in the header, but the verdict string REFUSED_TRANSCENDENTAL reads stronger than 'conditional on Baker'."
   }
  ]

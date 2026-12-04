@@ -121,7 +121,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves the qubit three-basis MUB overlaps over Z[i] (DER-62)."
@@ -208,7 +208,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global (Bool analogue, classical only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global (Bool analogue, classical only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Non-diagonal quantum frustration with a decidable Int certificate; minimum frustrated subfamily is 2 terms (singles satisfiable)."
@@ -258,7 +258,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction"
+    "ref": "fm/lean/Math/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as DER-94 and registry L57-research-15/cabello-ks-parity-obstruction."
@@ -275,7 +275,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CabelloParity.lean:double_count (Fin 18 tables only)"
+    "ref": "fm/lean/Math/WitnessedDifference/CabelloParity.lean:double_count (Fin 18 tables only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "General finite form of DER-94 double counting; makes the C027 parity checker a theorem and serves Mermin-Peres slices (LGGR-03, PFP-11)."
@@ -341,7 +341,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:pauli_relations; GaussianIntQuantumReadout.lean:xz_anticommutation"
+    "ref": "fm/lean/ComponentQuantum.lean:pauli_relations; GaussianIntQuantumReadout.lean:xz_anticommutation"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has single-qubit Pauli relations only; JW sign bookkeeping has no Omega consumer node."
@@ -425,7 +425,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-28/toric-odd-syndrome-refusal (one decide lemma proposed there)."

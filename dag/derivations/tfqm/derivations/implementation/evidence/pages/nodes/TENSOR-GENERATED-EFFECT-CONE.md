@@ -45,9 +45,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/TensorEffectCone.lean`
+### Lean: `fm/lean/TensorEffectCone.lean`
 
-- file: [lean4/TensorEffectCone.lean](../../../../../../lean4/TensorEffectCone.lean)
+- file: [fm/lean/TensorEffectCone.lean](../../../../../../lean4/TensorEffectCone.lean)
 - sha256 (`bytes`): `e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70`
 - cited in: node.lean, record TFQ-0414
 - replay: `verified`
@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/TensorEffectOrder.lean`
+### Lean: `fm/lean/TensorEffectOrder.lean`
 
-- file: [lean4/TensorEffectOrder.lean](../../../../../../lean4/TensorEffectOrder.lean)
+- file: [fm/lean/TensorEffectOrder.lean](../../../../../../lean4/TensorEffectOrder.lean)
 - sha256 (`bytes`): `7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52`
 - cited in: node.lean, record TFQ-0414
 - replay: `verified`
@@ -78,9 +78,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/TensorMeasurements.lean`
+### Lean: `fm/lean/TensorMeasurements.lean`
 
-- file: [lean4/TensorMeasurements.lean](../../../../../../lean4/TensorMeasurements.lean)
+- file: [fm/lean/TensorMeasurements.lean](../../../../../../lean4/TensorMeasurements.lean)
 - sha256 (`bytes`): `41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9`
 - cited in: node.lean, record TFQ-0414
 - replay: `verified`

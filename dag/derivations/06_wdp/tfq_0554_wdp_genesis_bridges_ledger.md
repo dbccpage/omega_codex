@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `cdbc715c-21d0-5b62-88a5-ed099e76d9a7`  
 > **Parent Derivation(s)**: TFQ-0597  
-> **Lean 4 Correspondence**: `WitnessedDifference.FoundationalBridges` (`lean4/WitnessedDifference/FoundationalBridges.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FoundationalBridges` (`fm/lean/WitnessedDifference/FoundationalBridges.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch21_open_obligations.py` (`evaluate_ch21`)  
 
 ---
@@ -60,7 +60,7 @@ Maintain explicit accounting for all nonclaims and open obligations.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FoundationalBridges`
-- **Source File**: `lean4/WitnessedDifference/FoundationalBridges.lean`
+- **Source File**: `fm/lean/WitnessedDifference/FoundationalBridges.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FoundationalBridges.mathematical_receipt_zero_authority`

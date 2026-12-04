@@ -3,7 +3,7 @@
     {
       "content_sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16499. Recovered claim (medium value): Squared aggregate collides on opposite-sign residuals Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean (sha256 b0e9523436f1), squaredAggregate_sign_collision. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "65cd16d351676101c74404b0de6a06c875673696edf996d9d3bce40cb9e595d7",
+  "statement": "Discharged by DER-16499. Recovered claim (medium value): Squared aggregate collides on opposite-sign residuals Read in fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean (sha256 b0e9523436f1), squaredAggregate_sign_collision. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cbe99c46c5badcf6ad7402632d7832477ebd5cf5f5ddfd81567ce18854126a66",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

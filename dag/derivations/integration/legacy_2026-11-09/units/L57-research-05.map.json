@@ -81,7 +81,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:replay_eq_applyDelta"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:replay_eq_applyDelta"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already proves replay/history correspondence for Regime4 (DER-32/33); this is a parallel bookkeeping model, not new mathematics."
@@ -97,7 +97,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/History.lean:decomposeAt_reconstruct"
+    "ref": "fm/lean/Math/WitnessedDifference/History.lean:decomposeAt_reconstruct"
    },
    "verdict": "REFERENCE",
    "reason": "Prefix stability of List append; holds by construction, Omega history modules cover the same fact."
@@ -113,7 +113,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Definitional readout soundness; Omega observer layer (DER-43/59) already has stronger factorization results."
@@ -130,7 +130,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:restriction_composition"
+    "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean:restriction_composition"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-67 already has dyadic restriction composition and fibers; cost preservation holds because costs are copied (CLAIMS admits this)."
@@ -147,7 +147,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-18 strict_measure_no_return covers no-return under strict Nat measure increase; Int-drop version is the same argument."
@@ -163,7 +163,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:from_empty_lower_bound"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:from_empty_lower_bound"
    },
    "verdict": "REFERENCE",
    "reason": "Standard potential bound; Omega has comparable potential/run-length bounds (DER-70); low marginal value."
@@ -179,7 +179,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Succession.lean:duration_potential"
+    "ref": "fm/lean/WitnessedDifference/Succession.lean:duration_potential"
    },
    "verdict": "DUPLICATE",
    "reason": "Telescoping of a potential difference over a closed path; Omega has duration_potential and exact_duration_path_independent (TFQ-0551)."
@@ -212,7 +212,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentRepair.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentRepair.lean"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Shortest-path weak duality as a refusal certificate; Omega has L1 primal-dual repair duality (DER-50/51) but no path-potential refusal lemma."
@@ -280,7 +280,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean"
+    "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "DER-67 has dyadic restriction fibers but no overlapping cover or chain-connectivity; small finite connectivity fact relevant to OWE-10."
@@ -312,7 +312,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:no_unique_adjacent_extension"
+    "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean:no_unique_adjacent_extension"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Overlapping three-child refinement differs from DER-67's two-branch fibers; include in the dyadic overlap slice."
@@ -377,7 +377,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean (DER-70)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-70 already proves budget conservation identities; this is omega arithmetic on a record."
@@ -527,7 +527,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Corollary of sealed closedRun_round_bound; Omega DER-08 explicit_pair_round_bound states 2(q0+m) <= n(n-1)."
@@ -544,7 +544,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Bounded check of a result Omega already has in Lean."
@@ -611,7 +611,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+    "fm/lean/LocalToGlobalConfluence.lean",
     "docs/wdp_local_to_global_confluence_verification.json",
     "dag node addition (new DER) with source 19L57G1@217130a research/endogenous_continuum/lean/InternalQuotienting.lean"
    ],

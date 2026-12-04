@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DeltoidCuspLiteralSemantics.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DeltoidCuspLiteralSemantics.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean",
       "sha256": "40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd",
       "language": "Lean 4"
     },
@@ -44,7 +44,7 @@
       "no_dephased_literal_vector"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DeltoidCuspLiteralSemantics.lean at sha256 40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean at sha256 40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -53,7 +53,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DeltoidCuspLiteralSemantics.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean",
         "sha256": "40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd"
       }
     ]
@@ -224,10 +224,74 @@
       "original_paths": [
         "lean4/Tfqm/DeltoidCuspLiteralSemantics.lean"
       ]
+    },
+    {
+      "bytes": 1864,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean\",\n    \"sha256\": \"40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DeltoidCuspLiteralSemantics\",\n  \"symbols\": [\n    \"phaseVector\",\n    \"rowAmplitude\",\n    \"F6_mod\",\n    \"sqrt_three_squared\",\n    \"sqrt_three_fourth\",\n    \"sqrt_three_6\",\n    \"sqrt_three_8\",\n    \"sqrt_three_10\",\n    \"sqrt_three_12\",\n    \"source0_semantics\",\n    \"source1_semantics\",\n    \"source2_semantics\",\n    \"source3_semantics\",\n    \"source4_semantics\",\n    \"source5_semantics\",\n    \"source6_semantics\",\n    \"source7_semantics\",\n    \"source8_semantics\",\n    \"source9_semantics\",\n    \"source10_semantics\",\n    \"source11_semantics\",\n    \"source12_semantics\",\n    \"source13_semantics\",\n    \"source14_semantics\",\n    \"source15_semantics\",\n    \"source16_semantics\",\n    \"no_phaseVector\",\n    \"reconstruct_coordinate\",\n    \"reconstruct_dephased_vector\",\n    \"no_dephased_literal_vector\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean at sha256 40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean\",\n      \"sha256\": \"40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean",
+          "sha256": "40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DeltoidCuspLiteralSemantics",
+        "symbols": [
+          "phaseVector",
+          "rowAmplitude",
+          "F6_mod",
+          "sqrt_three_squared",
+          "sqrt_three_fourth",
+          "sqrt_three_6",
+          "sqrt_three_8",
+          "sqrt_three_10",
+          "sqrt_three_12",
+          "source0_semantics",
+          "source1_semantics",
+          "source2_semantics",
+          "source3_semantics",
+          "source4_semantics",
+          "source5_semantics",
+          "source6_semantics",
+          "source7_semantics",
+          "source8_semantics",
+          "source9_semantics",
+          "source10_semantics",
+          "source11_semantics",
+          "source12_semantics",
+          "source13_semantics",
+          "source14_semantics",
+          "source15_semantics",
+          "source16_semantics",
+          "no_phaseVector",
+          "reconstruct_coordinate",
+          "reconstruct_dephased_vector",
+          "no_dephased_literal_vector"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean at sha256 40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean",
+            "sha256": "40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd"
+          }
+        ]
+      },
+      "sha256": "724783ae0364b6aa38462a62507bca8b4b41f84ca7b7c8526e51de7fe40c90be"
     }
   ],
-  "current_contract": "d321d747f2aac981949b621e31e4678428b24ec92423aba87c30e7b4e714b918",
-  "current_scoring": "08859fd18e3162250297a4f5e5b884875a3c59062dec9c15bcd994b59f984812",
+  "current_contract": "724783ae0364b6aa38462a62507bca8b4b41f84ca7b7c8526e51de7fe40c90be",
+  "current_scoring": "038b4d9502d3d11918ee068656fe6a9f5c58a26d59ecb147dd3269a2c64672af",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -384,6 +448,57 @@
       "original_paths": [
         "lean4/Tfqm/DeltoidCuspLiteralSemantics.lean"
       ]
+    },
+    {
+      "bytes": 1199,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean\",\n    \"sha256\": \"40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 306,\n    \"size_bytes\": 17335,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 30\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean\",\n      \"sha256\": \"40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean",
+          "sha256": "40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 306,
+          "size_bytes": 17335,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 30
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/DeltoidCuspLiteralSemantics.lean",
+            "sha256": "40ccc826e2f9a24797e3c1514503409068b7777c5766ec04b9a2f1b92e05edfd"
+          }
+        ]
+      },
+      "sha256": "038b4d9502d3d11918ee068656fe6a9f5c58a26d59ecb147dd3269a2c64672af"
     }
   ]
 }

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PathSumExtensions.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PathSumExtensions.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PathSumExtensions",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_path_sum_extensions_verification.json",

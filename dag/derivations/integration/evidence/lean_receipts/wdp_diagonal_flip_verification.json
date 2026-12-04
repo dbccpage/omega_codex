@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/DiagonalFlip.lean",
+  "source": "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean",
   "source_sha256": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
   "direct_imports": {},
   "import_closure": {},

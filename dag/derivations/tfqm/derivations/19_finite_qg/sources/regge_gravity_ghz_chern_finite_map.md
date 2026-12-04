@@ -7,7 +7,7 @@
 **Status:** `DONE` (Rust, Python, and core Lean 4 `FiniteQFTAndGravity.lean` verified with exit code 0 and zero `sorryAx`)  
 **Executable Rust Module:** `external:sha256:c5ad48d5c22ea89b1e481b44062e0de0f36728afa54ea6439e12e592c239f77a`  
 **Executable Python Module:** [`python/finite_qm/use_cases/regge_gravity_ghz_chern_control.py`](../python/finite_qm/use_cases/regge_gravity_ghz_chern_control.py)  
-**Lean 4 Mechanization:** [`lean4/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) and [`lean4/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) (sections QM-229, QM-230, QM-231)  
+**Lean 4 Mechanization:** [`fm/lean/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) and [`fm/lean/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) (sections QM-229, QM-230, QM-231)  
 **E2E Verification Suite:** [`tests/e2e/test_e2e_regge_gravity_ghz_chern_control.py`](../tests/e2e/test_e2e_regge_gravity_ghz_chern_control.py)
 
 ## 1. Executive Summary
@@ -39,7 +39,7 @@ An eigenvalue is exact or refused. `exact_eigenvalue` takes the Rayleigh quotien
    * Checked in Rust and Python only: the solar-limb deflection $1.751190''$ inside $[1.750, 1.752]''$ and the Newtonian half $0.875595''$ inside $[0.875, 0.876]''$; Mercury $42.980654''$ per century inside $[42.97, 42.99]''$; the $8 \times 8$ operators commute, are Hermitian and involutive, $A_1A_2A_3 = -B$ on $\mathbb{Q}(i)^8$, GHZ is an eigenvector of each with exact eigenvalues $(-1, -1, -1, +1)$, and of $M = B - A_1 - A_2 - A_3$ with eigenvalue $4$; the four-tick history constraint; the Haldane sign decisions.
 2. **What it does not support:**
    * The deflection and perihelion numbers are evaluated at the declared rational inputs ($GM_\odot$, $c$, $R_\odot$, Mercury's $a$ and $e$, orbits per century) and are not fits to data; the PPN factors are the standard parameterized forms, not derivations from a field equation. The Regge-calculus discretization named in the goal title is not implemented here; only the PPN endpoint checks are.
-   * `FiniteQFTAndGravity.lean` elaborates cleanly with core Lean 4 (`lean lean4/FiniteQFTAndGravity.lean`, no imports, zero warnings, zero `sorryAx`). A full `lake build` of the `quantum_mechanics` package requires Mathlib in an environment with network or cached Mathlib artifacts.
+   * `FiniteQFTAndGravity.lean` elaborates cleanly with core Lean 4 (`lean fm/lean/FiniteQFTAndGravity.lean`, no imports, zero warnings, zero `sorryAx`). A full `lake build` of the `quantum_mechanics` package requires Mathlib in an environment with network or cached Mathlib artifacts.
 3. **The narrowest defensible claim:**
    * Within the implemented code and at the listed inputs, the stated rational, Gaussian-rational and integer identities hold, the stated enclosures contain the stated values, and the stated windows contain the enclosures. The Mermin bound is a finite case analysis over 64 sign assignments, not a theorem about hidden-variable theories in general.
 4. **The next test needed:**

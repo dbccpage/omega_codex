@@ -18,9 +18,9 @@ schrodinger_iff_amplitude_flat, schrodinger_iff_amplitude_harmonic3 and residual
 
 Lean:
 
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.schrodinger_iff_amplitude_flat`
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.schrodinger_iff_amplitude_harmonic3`
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.residual_under_classical_equations`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.schrodinger_iff_amplitude_flat`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.schrodinger_iff_amplitude_harmonic3`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.residual_under_classical_equations`
 
 Exact checks:
 

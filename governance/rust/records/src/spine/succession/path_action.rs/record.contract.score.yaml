@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`lean4/WitnessedDifference/PathAction.lean`): `push`, `...",
+    "purpose": "DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`fm/lean/Math/WitnessedDifference/PathAction.lean`): `push`, `...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "is_relabel",
@@ -103,9 +103,64 @@
         ]
       },
       "sha256": "e992f3ba649a86c9ee7628e80597f649373b6a09337ba15e0bc640e92d28fe79"
+    },
+    {
+      "bytes": 1668,
+      "original_paths": [
+        "code/rust/src/spine/succession/path_action.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/path_action.rs\",\n    \"sha256\": \"f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-path_action.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`fm/lean/Math/WitnessedDifference/PathAction.lean`): `push`, `...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"is_relabel\",\n    \"push\",\n    \"pull\",\n    \"action\",\n    \"PhaseCarrier\",\n    \"Gauss\",\n    \"Turn\",\n    \"pow\",\n    \"path_phase\",\n    \"has_square_weights\",\n    \"path_weights\",\n    \"one\",\n    \"checked_mul\",\n    \"new\",\n    \"graph\",\n    \"maps\",\n    \"complete_tables\",\n    \"pairing_invariant_all_relations_and_maps\",\n    \"path_total\",\n    \"unmoved_value_changes_and_total_kept\",\n    \"action_adds_and_is_fixed_by_its_steps\",\n    \"action_tells_paths_apart\",\n    \"phase_laws\",\n    \"phase_is_the_unit_phase_to_the_action\",\n    \"path_action_refuses_invalid_input_and_overflow\",\n    \"sign_and_the_integers\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/path_action.rs",
+          "sha256": "f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-path_action.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`fm/lean/Math/WitnessedDifference/PathAction.lean`): `push`, `...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "is_relabel",
+          "push",
+          "pull",
+          "action",
+          "PhaseCarrier",
+          "Gauss",
+          "Turn",
+          "pow",
+          "path_phase",
+          "has_square_weights",
+          "path_weights",
+          "one",
+          "checked_mul",
+          "new",
+          "graph",
+          "maps",
+          "complete_tables",
+          "pairing_invariant_all_relations_and_maps",
+          "path_total",
+          "unmoved_value_changes_and_total_kept",
+          "action_adds_and_is_fixed_by_its_steps",
+          "action_tells_paths_apart",
+          "phase_laws",
+          "phase_is_the_unit_phase_to_the_action",
+          "path_action_refuses_invalid_input_and_overflow",
+          "sign_and_the_integers"
+        ]
+      },
+      "sha256": "4a675fd8e66e4d885e688caf3fc00db2252daa6705496562a9e7fded53e1a77d"
     }
   ],
-  "current_contract": "e992f3ba649a86c9ee7628e80597f649373b6a09337ba15e0bc640e92d28fe79",
+  "current_contract": "4a675fd8e66e4d885e688caf3fc00db2252daa6705496562a9e7fded53e1a77d",
   "current_scoring": "26a356d533b5c3d353cc7300886790922ce787718060a6459b844bebe9fc38cf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

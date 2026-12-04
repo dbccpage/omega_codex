@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/ZeroEquivalence.lean",
+  "artifact": "fm/lean/Studies/ZeroEquivalence.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "language": "Lean 4"
     },
@@ -107,7 +107,7 @@
       "static_kernel_does_not_determine_terminal"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/ZeroEquivalence.lean at sha256 493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d.",
+      "Source identity and static declaration census bound to fm/lean/Studies/ZeroEquivalence.lean at sha256 493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -116,13 +116,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/ZeroEquivalence.lean",
+        "path": "fm/lean/Studies/ZeroEquivalence.lean",
         "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
       }
     ]
   },
-  "current_contract": "64b829b2791d6cd452bd770634d78334f8d48dc7a94e22504bea6dc86de240a5",
-  "current_scoring": "ddfd71a6e30f58872505d30f083431f0301b8ab57dd815d8fd738b282c20394b",
+  "current_contract": "0a3559388aa2c281dc95d0577d12a37938acb8e8a3a8fbd10b9aeb264cbac658",
+  "current_scoring": "8a4cde9fcde39a9ead217adfd7e58baccfa14a2286c8e510b863768a57a0df11",
   "contract_history": [
     {
       "sha256": "64b829b2791d6cd452bd770634d78334f8d48dc7a94e22504bea6dc86de240a5",
@@ -250,6 +250,133 @@
       "original_paths": [
         "lean4/ZeroEquivalence.lean"
       ]
+    },
+    {
+      "bytes": 3689,
+      "original_paths": [
+        "fm/lean/Studies/ZeroEquivalence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/ZeroEquivalence.lean\",\n    \"sha256\": \"493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ZeroEquivalence\",\n  \"symbols\": [\n    \"Kernel\",\n    \"ZeroRel\",\n    \"zeroSetoid\",\n    \"ResidualQuotient\",\n    \"classOf\",\n    \"Nonzero\",\n    \"zeroRel_equivalence\",\n    \"nonzero_irrefl\",\n    \"nonzero_symm\",\n    \"nonzero_implies_ne\",\n    \"classOf_eq_iff_zeroRel\",\n    \"nonzero_iff_classes_ne\",\n    \"exists_nonzero_iff_distinct_classes\",\n    \"quotient_subsingleton_iff\",\n    \"UnaryCongruent\",\n    \"UnaryDescends\",\n    \"unaryFactor\",\n    \"unaryFactor_mk\",\n    \"unary_descends_iff\",\n    \"unaryFactor_unique\",\n    \"unary_no_factor_of_witness\",\n    \"BinaryCongruent\",\n    \"BinaryDescends\",\n    \"binaryFactor\",\n    \"binaryFactor_mk\",\n    \"binary_descends_iff\",\n    \"binaryFactor_unique\",\n    \"binary_no_factor_of_witness\",\n    \"ZeroStatusDescends\",\n    \"RefinesZero\",\n    \"zero_status_descends_iff_refines\",\n    \"zero_status_descends_own\",\n    \"DeltaCongruent\",\n    \"deltaFactor_exists_iff_deltaCongruent\",\n    \"pair_descends_iff\",\n    \"localGreenGlobalRed_pair_obstruction\",\n    \"fromSetoid\",\n    \"fromSetoid_zeroRel\",\n    \"forget_reconstruct_zeroRel\",\n    \"fromSetoid_exact_descends\",\n    \"exact_descends_implies_zero_status\",\n    \"constantAllZero\",\n    \"nonconstantAllZero\",\n    \"binary\",\n    \"Three\",\n    \"richDelta\",\n    \"rich\",\n    \"four_fixtures_zero_status_descends\",\n    \"constantAllZero_one_class\",\n    \"constantAllZero_exact_descends\",\n    \"nonconstantAllZero_one_class\",\n    \"nonconstantAllZero_failure_witness\",\n    \"nonconstantAllZero_not_exact_descends\",\n    \"binary_zeroRel_iff_eq\",\n    \"binary_nonzero_iff_S2\",\n    \"binary_two_classes\",\n    \"binary_exact_descends\",\n    \"rich_zeroRel_classes\",\n    \"rich_two_classes\",\n    \"rich_failure_witness\",\n    \"rich_not_exact_descends\",\n    \"presentation_inequality_without_class_inequality\",\n    \"same_zeroRel_different_values\",\n    \"same_zeroRel_different_descent\",\n    \"finite_localGreenGlobalRed\",\n    \"isolatedEdge\",\n    \"isolatedEdge_irrefl\",\n    \"isolatedEdge_symm\",\n    \"isolatedEdge_witness\",\n    \"isolatedEdge_not_zero_complement\",\n    \"isolatedEdge_not_equivalence_complement\",\n    \"emptyKernel\",\n    \"singletonKernel\",\n    \"empty_quotient\",\n    \"singleton_quotient\",\n    \"empty_exact_descends\",\n    \"singleton_exact_descends\",\n    \"empty_and_singleton_zero_status\",\n    \"relabel\",\n    \"relabel_zeroRel\",\n    \"relabel_nonzero\",\n    \"relabelQuotientMap\",\n    \"relabelQuotientInverse\",\n    \"relabel_quotient_left_inverse\",\n    \"relabel_quotient_right_inverse\",\n    \"relabel_exact_descends_iff\",\n    \"relabel_unary_descends_iff\",\n    \"zero_status_refuses_nonzero_identification\",\n    \"nonzero_collision_violates_irrefl\",\n    \"NoSuccessor\",\n    \"halted\",\n    \"identityStep\",\n    \"static_kernel_does_not_determine_terminal\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Studies/ZeroEquivalence.lean at sha256 493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/ZeroEquivalence.lean\",\n      \"sha256\": \"493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
+          "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ZeroEquivalence",
+        "symbols": [
+          "Kernel",
+          "ZeroRel",
+          "zeroSetoid",
+          "ResidualQuotient",
+          "classOf",
+          "Nonzero",
+          "zeroRel_equivalence",
+          "nonzero_irrefl",
+          "nonzero_symm",
+          "nonzero_implies_ne",
+          "classOf_eq_iff_zeroRel",
+          "nonzero_iff_classes_ne",
+          "exists_nonzero_iff_distinct_classes",
+          "quotient_subsingleton_iff",
+          "UnaryCongruent",
+          "UnaryDescends",
+          "unaryFactor",
+          "unaryFactor_mk",
+          "unary_descends_iff",
+          "unaryFactor_unique",
+          "unary_no_factor_of_witness",
+          "BinaryCongruent",
+          "BinaryDescends",
+          "binaryFactor",
+          "binaryFactor_mk",
+          "binary_descends_iff",
+          "binaryFactor_unique",
+          "binary_no_factor_of_witness",
+          "ZeroStatusDescends",
+          "RefinesZero",
+          "zero_status_descends_iff_refines",
+          "zero_status_descends_own",
+          "DeltaCongruent",
+          "deltaFactor_exists_iff_deltaCongruent",
+          "pair_descends_iff",
+          "localGreenGlobalRed_pair_obstruction",
+          "fromSetoid",
+          "fromSetoid_zeroRel",
+          "forget_reconstruct_zeroRel",
+          "fromSetoid_exact_descends",
+          "exact_descends_implies_zero_status",
+          "constantAllZero",
+          "nonconstantAllZero",
+          "binary",
+          "Three",
+          "richDelta",
+          "rich",
+          "four_fixtures_zero_status_descends",
+          "constantAllZero_one_class",
+          "constantAllZero_exact_descends",
+          "nonconstantAllZero_one_class",
+          "nonconstantAllZero_failure_witness",
+          "nonconstantAllZero_not_exact_descends",
+          "binary_zeroRel_iff_eq",
+          "binary_nonzero_iff_S2",
+          "binary_two_classes",
+          "binary_exact_descends",
+          "rich_zeroRel_classes",
+          "rich_two_classes",
+          "rich_failure_witness",
+          "rich_not_exact_descends",
+          "presentation_inequality_without_class_inequality",
+          "same_zeroRel_different_values",
+          "same_zeroRel_different_descent",
+          "finite_localGreenGlobalRed",
+          "isolatedEdge",
+          "isolatedEdge_irrefl",
+          "isolatedEdge_symm",
+          "isolatedEdge_witness",
+          "isolatedEdge_not_zero_complement",
+          "isolatedEdge_not_equivalence_complement",
+          "emptyKernel",
+          "singletonKernel",
+          "empty_quotient",
+          "singleton_quotient",
+          "empty_exact_descends",
+          "singleton_exact_descends",
+          "empty_and_singleton_zero_status",
+          "relabel",
+          "relabel_zeroRel",
+          "relabel_nonzero",
+          "relabelQuotientMap",
+          "relabelQuotientInverse",
+          "relabel_quotient_left_inverse",
+          "relabel_quotient_right_inverse",
+          "relabel_exact_descends_iff",
+          "relabel_unary_descends_iff",
+          "zero_status_refuses_nonzero_identification",
+          "nonzero_collision_violates_irrefl",
+          "NoSuccessor",
+          "halted",
+          "identityStep",
+          "static_kernel_does_not_determine_terminal"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Studies/ZeroEquivalence.lean at sha256 493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/ZeroEquivalence.lean",
+            "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+          }
+        ]
+      },
+      "sha256": "0a3559388aa2c281dc95d0577d12a37938acb8e8a3a8fbd10b9aeb264cbac658"
     }
   ],
   "scoring_history": [
@@ -303,6 +430,57 @@
       "original_paths": [
         "lean4/ZeroEquivalence.lean"
       ]
+    },
+    {
+      "bytes": 1157,
+      "original_paths": [
+        "fm/lean/Studies/ZeroEquivalence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/ZeroEquivalence.lean\",\n    \"sha256\": \"493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 586,\n    \"size_bytes\": 23082,\n    \"theorem_count\": 62,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 93\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/ZeroEquivalence.lean\",\n      \"sha256\": \"493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
+          "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 586,
+          "size_bytes": 23082,
+          "theorem_count": 62,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 93
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/ZeroEquivalence.lean",
+            "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+          }
+        ]
+      },
+      "sha256": "8a4cde9fcde39a9ead217adfd7e58baccfa14a2286c8e510b863768a57a0df11"
     }
   ]
 }

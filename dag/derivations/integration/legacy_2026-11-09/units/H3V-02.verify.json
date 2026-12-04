@@ -11,11 +11,11 @@
    "new": "Reach9 empty9 oneTerm9 1, costA8 (oneTerm9.name 0) = 5, and every Reach8 from givenA8 to that named state has >= 2 changes.",
    "evidence": "lean4/Ninth/Compare.lean:151 eighth_cost_fails; 5 is the eighth cost value, the route bound is 2 <= n, not 5."},
   {"id": "H3V-02/tenth-tagged-cost", "field": "omega_counterpart",
-   "old": "lean_decl lean4/WitnessedDifference/AdmissionCount.lean:potential (leftover costs 2, consistent with 1+2=3)",
+   "old": "lean_decl fm/lean/WitnessedDifference/AdmissionCount.lean:potential (leftover costs 2, consistent with 1+2=3)",
    "new": "none (analogy only; cite AdmissionCount.potential as contrast)",
    "evidence": "AdmissionCount l counts removed copies re-admittable by admitR/S; tenth 'clearable' tag comes from an identification. 3=1+2 is numeric, not the same notion; tenth minimum is bounded BFS."},
   {"id": "H3V-02/twelfth-recorded-cost", "field": "omega_counterpart",
-   "old": "lean_decl lean4/WitnessedDifference/AdmissionCount.lean:potential",
+   "old": "lean_decl fm/lean/WitnessedDifference/AdmissionCount.lean:potential",
    "new": "none (analogy only)",
    "evidence": "Twelfth record tag is an identification record, not an AdmissionCount leftover; cost 3 is BFS within 2 terms/5 rounds (recorded.json); no Omega declaration states it."}
  ],

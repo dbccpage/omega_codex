@@ -31,11 +31,11 @@ card_sym is the cardinality of a sum type; mem_ruleList shows ruleList M contain
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompTM.lean::card_sym`
-- `lean4/GenesisCompTM.lean::ruleList`
-- `lean4/GenesisCompTM.lean::mem_ruleList`
-- `lean4/GenesisCompTM.lean::reach_ruleList_iff`
-- `lean4/GenesisComputation.lean::canonicalRegime_pairwise`
+- `fm/lean/Studies/GenesisCompTM.lean::card_sym`
+- `fm/lean/Studies/GenesisCompTM.lean::ruleList`
+- `fm/lean/Studies/GenesisCompTM.lean::mem_ruleList`
+- `fm/lean/Studies/GenesisCompTM.lean::reach_ruleList_iff`
+- `fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise`
 
 ### Rust Certifiers
 - *none*
@@ -58,4 +58,4 @@ card_sym is the cardinality of a sum type; mem_ruleList shows ruleList M contain
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:101-112`
-  - `lean4/GenesisCompTM.lean:489-525`
+  - `fm/lean/Studies/GenesisCompTM.lean:489-525`

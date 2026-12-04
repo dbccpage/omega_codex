@@ -45,9 +45,9 @@ Thm 2b STANDARD / imported real analysis; audit: imported
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BornRedundancy.lean`
+### Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean`
 
-- file: [lean4/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
+- file: [fm/lean/Math/QuantumInfo/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
 - sha256 (`bytes`): `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b`
 - cited in: record TFQ-0291 (shared)
 - replay: `verified`
@@ -55,9 +55,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build BornRedundancy`
 - counts toward the grade: no
 
-### Lean: `lean4/L1MinkowskiSquareExpansion.lean`
+### Lean: `fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean`
 
-- file: [lean4/L1MinkowskiSquareExpansion.lean](../../../../../../lean4/L1MinkowskiSquareExpansion.lean)
+- file: [fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean](../../../../../../lean4/L1MinkowskiSquareExpansion.lean)
 - sha256 (`bytes`): `b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json (L1MinkowskiSquareExpansion), receipt dag/derivations/evidence/lean_receipts/pr_388_round2_replay.json (L1MinkowskiSquareExpansion)
 - replay: `verified`

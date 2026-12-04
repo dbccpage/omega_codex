@@ -290,7 +290,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves 6V - sumK = 6(V-E+F) from 2E=3F, sumK=2E (DER-53); same identity scaled by 6."
@@ -340,7 +340,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the 3x3 torus ranks (face_rank=8, star_rank=8) and an arithmetic quotient identity; non-orientable and CW instances are new."
@@ -389,7 +389,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the parity relation only on the 4-cycle; the charge-parity obstruction plus 2^(E-V+1) count is new and attaches to IMG-07 Gauss law."

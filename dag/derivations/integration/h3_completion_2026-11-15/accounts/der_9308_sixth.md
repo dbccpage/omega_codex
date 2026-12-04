@@ -5,7 +5,7 @@ Sixth-seed discharge for the one-change merged loop. The omega node today is OWE
 Source pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Sources: `paper/sixth/claim_ledger.md` (D8, R14), `lean4/Sixth/Cost.lean` (`lostA6`, `costA6`, `costA5`, `fifth_potential_fails`), `code/sixth/cost.py` (`lost`, `cost` with `bra` false).
 
-The Lean module is `lean4/WitnessedDifference/H3DischargeSixth.lean`. It imports nothing. The Rust walk is `code/rust/checks/checks_g10/src/h3_discharge_sixth.rs`. The caller is `code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs`. `lib.rs` was not changed, so that caller is not a cargo target.
+The Lean module is `fm/lean/WitnessedDifference/H3DischargeSixth.lean`. It imports nothing. The Rust walk is `code/rust/checks/checks_g10/src/h3_discharge_sixth.rs`. The caller is `code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs`. `lib.rs` was not changed, so that caller is not a cargo target.
 
 Assumption: the carrier counts the four pairs on terms `0` and `1`, names kept, `bra` not given. Identification uses `u < v` and writes the survivor as `u`. The unchosen identification is not read. D19 is not decided against the fifth seed.
 
@@ -18,7 +18,7 @@ Lower bound. Task: reach `loopState 1` (one term, both names on it, loop count `
 
 `sixth_merged_loop_gap` returns the walked step count, the fifth potential on the reached state, and whether that potential differs from the sixth cost and from the step count.
 
-Checks. Lean 4.33.0 on `lean4/WitnessedDifference/H3DischargeSixth.lean`, exit 0. The profile toolchain directory has no v4.33.0 folder; the binary used is the repo elan copy of Lean 4.33.0. `rustc --edition 2021 --test` on the src file, exit 0; the one test passed.
+Checks. Lean 4.33.0 on `fm/lean/WitnessedDifference/H3DischargeSixth.lean`, exit 0. The profile toolchain directory has no v4.33.0 folder; the binary used is the repo elan copy of Lean 4.33.0. `rustc --edition 2021 --test` on the src file, exit 0; the one test passed.
 
 Axioms. No axioms for `one_le_succ`, `Reach.zero_eq`, `reach_one`, `not_reach_zero`, `one_change_reaches_loopState`, `fifth_potential_differs_on_loop`, or `swap_names_preserves_cost6`.
 

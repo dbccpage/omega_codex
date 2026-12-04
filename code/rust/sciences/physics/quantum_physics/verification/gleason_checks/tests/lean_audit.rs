@@ -288,7 +288,7 @@ fn stale_source_fails() {
     let root = make_root(&MODULE_SOURCE);
     let exp = expectation(&root);
     write(&root, "BornGaussianTomographyReduction", "-- BornGaussianTomographyReduction\n-- edited\n");
-    assert!(has(&verify(&root, &good_output(), &exp).unwrap(), "stale source pin: lean4/BornGaussianTomographyReduction.lean"));
+    assert!(has(&verify(&root, &good_output(), &exp).unwrap(), "stale source pin: fm/lean/BornGaussianTomographyReduction.lean"));
 }
 
 #[test]
@@ -399,9 +399,9 @@ fn update_then_verify_round_trip() {
     assert_eq!(written["schema_version"], SCHEMA);
     let decls: serde_json::Map<String, Value> = expected_declarations().into_iter().map(|(m, n)| (m.to_string(), json!(n))).collect();
     assert_eq!(written["declarations"], Value::Object(decls));
-    let bridge = std::fs::read(root.join("lean4/GleasonGaussianBridge.lean")).unwrap();
+    let bridge = std::fs::read(root.join("fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean")).unwrap();
     let digest: String = Sha256::digest(&bridge).iter().map(|b| format!("{b:02x}")).collect();
-    assert_eq!(written["pins"]["lean4/GleasonGaussianBridge.lean"], digest.as_str());
+    assert_eq!(written["pins"]["fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean"], digest.as_str());
     let (_, ok) = run(&root, &verify_cmd(&out_path)).unwrap();
     assert!(ok);
     // a missing expectation file is itself a failure, never a silent pass

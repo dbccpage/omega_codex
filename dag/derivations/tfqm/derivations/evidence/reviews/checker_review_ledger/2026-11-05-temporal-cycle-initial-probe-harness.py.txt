@@ -19,7 +19,7 @@ for relative in (source,source.with_suffix('.contract.score.yaml')):
     if archive.exists():raise FileExistsError(archive)
     archive.write_bytes(data)
     originals.append({'path':relative.as_posix(),'sha256':hashlib.sha256(data).hexdigest(),'archive':archive.relative_to(root).as_posix()})
-receipt={'AuthorityEffect':'None','originals':originals,'origins':[{'path':'lean4/FermionSignImaginaryMuRealDet.lean','sha256':hashlib.sha256((root/'lean4/FermionSignImaginaryMuRealDet.lean').read_bytes()).hexdigest()}],
+receipt={'AuthorityEffect':'None','originals':originals,'origins':[{'path':'fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean','sha256':hashlib.sha256((root/'fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean').read_bytes()).hexdigest()}],
     'initial_retention':4,'runs':[],'probes':[]}
 spec=importlib.util.spec_from_file_location('original_temporal_cycle',root/source)
 module=importlib.util.module_from_spec(spec)

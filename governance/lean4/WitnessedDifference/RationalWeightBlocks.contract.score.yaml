@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/RationalWeightBlocks.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/RationalWeightBlocks.lean",
+      "path": "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean",
       "sha256": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalWeightBlocks.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/RationalWeightBlocks.lean",
+        "path": "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean",
         "sha256": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/RationalWeightBlocks.lean (61 lines, 2352 bytes): 5 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean (61 lines, 2352 bytes): 5 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -78,10 +78,52 @@
         ]
       },
       "sha256": "c20f665ec585e18a11c49fcfb632f9cecc1547279fdc86cc79434f2cb4691c31"
+    },
+    {
+      "bytes": 1235,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean\",\n    \"sha256\": \"aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/RationalWeightBlocks.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean\",\n      \"sha256\": \"aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean (61 lines, 2352 bytes): 5 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"unit\",\n    \"block\",\n    \"squareMass\",\n    \"mass_replicate\",\n    \"block_mass\",\n    \"lift\",\n    \"flatten_blocks\",\n    \"coordinate_count\",\n    \"normalized\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean",
+          "sha256": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalWeightBlocks.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean",
+            "sha256": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean (61 lines, 2352 bytes): 5 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "unit",
+          "block",
+          "squareMass",
+          "mass_replicate",
+          "block_mass",
+          "lift",
+          "flatten_blocks",
+          "coordinate_count",
+          "normalized"
+        ]
+      },
+      "sha256": "1a114215029733a67df460bb03092b7d9acf6cbcdc24f83bca29419bb41596af"
     }
   ],
-  "current_contract": "c20f665ec585e18a11c49fcfb632f9cecc1547279fdc86cc79434f2cb4691c31",
-  "current_scoring": "8ade4dbbef9a77b6372031e79ac1343f9ecd918bbbf23306aeab18bda59fa951",
+  "current_contract": "1a114215029733a67df460bb03092b7d9acf6cbcdc24f83bca29419bb41596af",
+  "current_scoring": "ce0d6ed443d7e96d5f1b89f9a60e90de953412e501136514bb055f90983b6736",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -135,6 +177,56 @@
         "score_token": null
       },
       "sha256": "8ade4dbbef9a77b6372031e79ac1343f9ecd918bbbf23306aeab18bda59fa951"
+    },
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean\",\n    \"sha256\": \"aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean\",\n      \"sha256\": \"aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 61,\n    \"size_bytes\": 2352,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean",
+          "sha256": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RationalWeightBlocks.lean",
+            "sha256": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 61,
+          "size_bytes": 2352,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ce0d6ed443d7e96d5f1b89f9a60e90de953412e501136514bb055f90983b6736"
     }
   ]
 }

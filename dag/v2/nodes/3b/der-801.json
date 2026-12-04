@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
+      "file": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C2.Presentations",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.replay-2026-11-24.json",

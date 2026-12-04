@@ -1,6 +1,6 @@
 # The beginning as one occurrence with unglued ends
 
-Module: `lean4/WitnessedDifference/Beginning.lean`, DAG node DER-333.
+Module: `fm/lean/WitnessedDifference/Beginning.lean`, DAG node DER-333.
 Receipt: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json` (35 theorems; 27 use no axiom, 7 use
 `Quot.sound` only, 1 uses `propext` and `Quot.sound`). `Quot.sound` is used by the quotient
 of ends by gluing (`ofEnds_injective`), by function extensionality in the uniqueness half of

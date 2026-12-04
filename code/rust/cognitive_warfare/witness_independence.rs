@@ -1,6 +1,6 @@
 //! Test civilization, slice 1: independence of witnesses (DER-10603).
 //!
-//! Rust twin of `lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean`.
+//! Rust twin of `fm/lean/CognitiveWarfare/TestCiv/WitnessIndependence.lean`.
 //! A civ has `size` actors `0..size`; the carrier is closed. Each actor may
 //! have observed the claim, may have heard it from other actors of the civ,
 //! and may wear an institution's uniform. The origins of a belief are the

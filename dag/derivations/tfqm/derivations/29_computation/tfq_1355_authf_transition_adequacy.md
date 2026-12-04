@@ -28,10 +28,10 @@ The positive half is trivial (the identity report); the negative half is the spl
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract`
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider`
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract`
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider`
 
 ### Rust Certifiers
 - `code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation`
@@ -53,7 +53,7 @@ The positive half is trivial (the identity report); the negative half is the spl
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/TapeTransition.lean:159-171`
-  - `lean4/AuthIncompleteness/TapeTransition.lean:175-180`
-  - `lean4/AuthIncompleteness/TapeTransition.lean:185-189`
-  - `lean4/AuthIncompleteness/TapeTransition.lean:194-202`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:159-171`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:175-180`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:185-189`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:194-202`

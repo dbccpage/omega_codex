@@ -4,7 +4,7 @@
 //! `proofs` of the frozen longitudinal publication source).
 //!
 //! The proof source is the repository's pinned
-//! `lean4/CognitiveWarfare/Source/Institution.lean`, byte-identical to the
+//! `fm/lean/CognitiveWarfare/Source/Institution.lean`, byte-identical to the
 //! `lean4/Institution.lean` that the archived replay copied into place.
 
 use crate::py::{int, py_eq, Object};
@@ -24,7 +24,7 @@ use std::{
 pub const CHECKER: &str = "finite-institution/1";
 pub const SCHEMA: &str = "institution-ledger/1";
 pub const TOOLCHAIN: &str = "leanprover/lean4:v4.35.0";
-pub const PROOF_SOURCE: &str = "lean4/CognitiveWarfare/Source/Institution.lean";
+pub const PROOF_SOURCE: &str = "fm/lean/CognitiveWarfare/Source/Institution.lean";
 const EXPECTED_SOURCE_SHA256: &str = "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291";
 const NAMES: [&str; 8] = [
     "witness_states",

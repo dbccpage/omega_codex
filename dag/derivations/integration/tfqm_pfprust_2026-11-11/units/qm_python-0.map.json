@@ -24,7 +24,7 @@
    "best_copy": "TFQM:lean4/BornRationalSphereObstruction.lean (statement and proof), with TFQM:code/python/src/qm/born_effect_valuation.py as the check",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import4_unforced",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:import4_unforced",
     "gap": "import4 is only quarticVal on Int; its docstring says 'No normalized frame-additive valuation on all projections is constructed'. CabelloParity (DER-94) is the 4D two-valued obstruction, not an additive non-quadratic frame function."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -48,7 +48,7 @@
    "best_copy": "TFQM:code/python/src/qm/born_effect_valuation.py (Rust twin qm/born_effect_valuation.rs is equal, with 20 tests)",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:leading_minor_trap",
+    "ref": "fm/lean/ComponentQuantum.lean:leading_minor_trap",
     "gap": "Omega has only the leading-minor trap example and choi_transpose_negative; it has no general LDL^T certificate with a negative witness."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -73,7 +73,7 @@
    "best_copy": "TFQM:code/python/src/qm/born_effect_valuation.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:probability_interval; lean4/WitnessedDifference/WdpBatch3.lean:born_rule_nonselection_gen_wdp_65 (TFQ-0579)",
+    "ref": "fm/lean/FiniteStateEffectReadout.lean:probability_interval; fm/lean/WitnessedDifference/WdpBatch3.lean:born_rule_nonselection_gen_wdp_65 (TFQ-0579)",
     "gap": "Omega gives the Born readout as data (FiniteStateEffectReadout) and proves nonselection from probability axioms alone; it does not derive the trace form from effect additivity."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -98,7 +98,7 @@
    "best_copy": "TFQM:code/python/src/qm/busch_effects.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ReadoutPlurality.lean (DER-80)",
+    "ref": "fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean (DER-80)",
     "gap": "DER-80 shows Galois-conjugate readout plurality over Z[sqrt2]; it does not show that positivity of a state depends on the embedding."
    },
    "verdict": "REFERENCE",
@@ -122,7 +122,7 @@
    "best_copy": "TFQM:code/python/src/qm/embedding_relativity.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ReadoutPlurality.lean (DER-80)",
+    "ref": "fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean (DER-80)",
     "gap": "DER-80 covers Galois plurality of readouts, not the embedding dependence of PSD."
    },
    "verdict": "REFERENCE",
@@ -146,7 +146,7 @@
    "best_copy": "TFQM:code/python/src/qm/complex_selection.py (Rust twin has the same content, 7 tests)",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (DER-72)",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (DER-72)",
     "gap": "DER-72 proves only the count K_d(4)=K_d(2)^2 iff d=2 (10 vs 9 for real). It gives no pair of states that local statistics cannot tell apart."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -170,7 +170,7 @@
    "best_copy": "TFQM:code/python/src/qm/complex_selection.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:l1_imp_complex_field_selection_and_gaussian_standin (DER-72)",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:l1_imp_complex_field_selection_and_gaussian_standin (DER-72)",
     "gap": "Omega has the dimension arithmetic, not the span ranks of actual product bases."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -194,7 +194,7 @@
    "best_copy": "TFQM:code/python/src/qm/complex_selection.py",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (DER-72)",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (DER-72)",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -240,7 +240,7 @@
    "best_copy": "TFQM:code/rust/src/qm/finite_wigner.rs (29 tests; same functions as the Python)",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:reachability_from_two_squares; lean4/WitnessedDifference/CertifiedPreservers.lean",
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean:reachability_from_two_squares; fm/lean/Math/WitnessedDifference/CertifiedPreservers.lean",
     "gap": "Omega takes the two-squares criterion as an explicit premise and has no tp-preserver that fails to be unitary. CertifiedPreservers says it postulates no preserver classification."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -264,7 +264,7 @@
    "best_copy": "TFQM:code/python/src/qm/finite_wigner.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_prime_parity",
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_prime_parity",
     "gap": "Omega imports the arithmetic theorem as a hypothesis (twoSquares). It has no executable witness generator."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -278,16 +278,16 @@
    "statement": "Finite Wigner theorem over Q(i)^n: a map of nonzero vectors that preserves transition probabilities is, ray by ray, induced by a linear or conjugate-linear similarity F with F^H F = dI. reconstruct(T,n) follows steps 1-5 on probes e_m, e_i0+e_j, e_i0+i e_j and returns tp-failure witnesses.",
    "kind": "theorem",
    "source_claims": "Rust and Python say they replay TFQM Lean FiniteWignerKernel / FiniteWignerTheorem / FiniteWignerSimilarity.",
-   "seen": "Python reconstructs exactly, but verify_induced checks the result only on supplied samples. TFQM lean4/FiniteWignerTheorem.lean exists (914 lines, 0 sorry) and is Mathlib-based.",
+   "seen": "Python reconstructs exactly, but verify_induced checks the result only on supplied samples. TFQM fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean exists (914 lines, 0 sorry) and is Mathlib-based.",
    "sources": [
     "TFQM:code/python/src/qm/finite_wigner.py:145",
     "TFQM:code/python/src/qm/finite_wigner.py:192",
-    "TFQM:lean4/FiniteWignerTheorem.lean:1"
+    "TFQM:fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean:1"
    ],
-   "best_copy": "TFQM:lean4/FiniteWignerTheorem.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:table_injective_iff_same_ray; lean4/WitnessedDifference/ProjectiveFrameRigidity.lean:mixed_ray_branch_rigidity",
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedPreservers.lean:table_injective_iff_same_ray; fm/lean/Math/WitnessedDifference/ProjectiveFrameRigidity.lean:mixed_ray_branch_rigidity",
     "gap": "Omega has ray separation and frame rigidity but no tp-preserver classification."
    },
    "verdict": "REFERENCE",
@@ -314,7 +314,7 @@
    "best_copy": "TFQM:code/python/src/qm/inner_product_uniqueness.py (proof: TFQM:lean4/SectorFormUniqueness.lean)",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/FiniteHermitianization.lean (CompatibleForm is supplied)",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean (CompatibleForm is supplied)",
     "gap": "Omega assumes the compatible form. It does not derive it up to scale from sector additivity and symmetry."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -338,7 +338,7 @@
    "best_copy": "TFQM:code/python/src/qm/clock_tower_control.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import7_unforced",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:import7_unforced",
     "gap": "import7 shows only that the Boolean toggle has no square root among endomaps of Bool; Omega has no unitary root over Q(i) and no real or stochastic non-existence for the 2x2 swap."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -360,7 +360,7 @@
    "best_copy": "TFQM:code/python/src/qm/clock_tower_control.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+    "ref": "fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean",
     "gap": "PhaseMultiplicity covers mu_N readout realizability, not refinement of clocks."
    },
    "verdict": "REFERENCE",
@@ -408,7 +408,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs (the plan's T14 source, 6 tests; the Python is a line-for-line twin)",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_global_table; noncontextual_iff_global_table",
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_le_two_of_global_table; noncontextual_iff_global_table",
     "gap": "Omega proves global table => CHSH <= 2 (the forward direction). The converse (facets => extension) is missing."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -431,7 +431,7 @@
    "best_copy": "TFQM:code/python/src/qm/chsh_norm_admission.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity; bs_quad_le",
+    "ref": "fm/lean/ComponentQuantum.lean:sos_identity; bs_quad_le",
     "gap": "Omega has the integer Tsirelson SOS and the bound; not the norm-admission comparison."
    },
    "verdict": "REFERENCE",
@@ -457,7 +457,7 @@
    "best_copy": "TFQM:code/rust/src/qm/discrete_time_stone.rs (11 tests, same content)",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:phaseU_no_square_root; no_rational_exponentiation; exponentiation_obstruction",
+    "ref": "fm/lean/AmplitudeBridge.lean:phaseU_no_square_root; no_rational_exponentiation; exponentiation_obstruction",
     "gap": "Omega's carrier is the phase (3+4i)/5 in Q(i), not the 2x2 rotation matrix. The two are identified by the commutant {aI+bJ} = Q(i); a one-line note covers this."
    },
    "verdict": "DUPLICATE",
@@ -482,7 +482,7 @@
    "best_copy": "TFQM:code/python/src/qm/dynamics_dichotomy.py",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:npow_phaseU_mod5_witness; phaseU_zpow_ne_one",
+    "ref": "fm/lean/AmplitudeBridge.lean:npow_phaseU_mod5_witness; phaseU_zpow_ne_one",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -505,10 +505,10 @@
     "TFQM:code/rust/src/qm/campaigns/continuum.rs:1",
     "PFP:code/rust/core_quantum_physics/src/continuum.rs:1"
    ],
-   "best_copy": "omega lean4/WitnessedDifference/FiniteCommutatorTrace.lean (all n)",
+   "best_copy": "omega fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean (all n)",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr; trace_commutator",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr; trace_commutator",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -530,7 +530,7 @@
    "best_copy": "TFQM:code/python/src/qm/norm_frontier.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:trace_commutator",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean:trace_commutator",
     "gap": "Omega has the identity but not the quantitative corollary."
    },
    "verdict": "INTEGRATE_DOC",
@@ -554,7 +554,7 @@
    "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation",
     "gap": "Omega has only N = 2 (XZ = -ZX)."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -581,7 +581,7 @@
    "best_copy": "TFQM:code/python/src/qm/expressibility.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness (DER-62)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness (DER-62)",
     "gap": "Omega has d = 2 only; no d = 3 MUBs and no discrete Wigner function."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -674,10 +674,10 @@
     "TFQM:code/rust/src/qm/campaigns/mermin_peres.rs:1",
     "PFP:tests/core_quantum_physics/boundary/mermin_peres_parity_obstruction.rs:1"
    ],
-   "best_copy": "omega lean4/WitnessedDifference/ContextParityCertificates.lean",
+   "best_copy": "omega fm/lean/ContextParityCertificates.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean (DER-116)",
+    "ref": "fm/lean/ContextParityCertificates.lean (DER-116)",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -699,10 +699,10 @@
     "TFQM:code/python/src/qm/everett_tree.py:280",
     "PFP:code/rust/core_quantum_physics/src/frame_function_polytope.rs:1"
    ],
-   "best_copy": "omega lean4/WitnessedDifference/CabelloParity.lean",
+   "best_copy": "omega fm/lean/Math/WitnessedDifference/CabelloParity.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (DER-94)",
+    "ref": "fm/lean/Math/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (DER-94)",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -724,7 +724,7 @@
    "best_copy": "TFQM:code/python/src/qm/frame_function.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CabelloParity.lean (rays only)",
+    "ref": "fm/lean/Math/WitnessedDifference/CabelloParity.lean (rays only)",
     "gap": "Omega has the rays but no statement that positivity on a finite frame does not imply PSD."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -793,10 +793,10 @@
     "TFQM:code/python/src/qm/everett_tree.py:188",
     "TFQM:code/python/src/qm/everett_tree.py:231"
    ],
-   "best_copy": "omega lean4/WitnessedDifference/EmpiricalModel.lean",
+   "best_copy": "omega fm/lean/EmpiricalModel.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_prBox; lean4/WitnessedDifference/ReconstructionClassification.lean:rational_quantum_witness_nonclassical; lean4/WitnessedDifference/Interference.lean",
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_prBox; fm/lean/Math/WitnessedDifference/ReconstructionClassification.lean:rational_quantum_witness_nonclassical; fm/lean/Math/WitnessedDifference/Interference.lean",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -819,7 +819,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/no_signalling.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:compatible_of_global; lean4/WitnessedDifference/Composition.lean",
+    "ref": "fm/lean/EmpiricalModel.lean:compatible_of_global; fm/lean/Math/WitnessedDifference/Composition.lean",
     "gap": "Omega has marginal compatibility for tables, not the operator-level partial trace."
    },
    "verdict": "REFERENCE",
@@ -857,7 +857,7 @@
    "statement": "Rational Born weights fine-grain to N* = lcm(denominators) equal branches. The smallest conductor with an irrational Born ratio is 5: the witness (1, zeta5+zeta5^4) has weight (5-sqrt5)/10 with minimal polynomial 5x^2-5x+1.",
    "kind": "exact_check",
    "source_claims": "Receipts claim lake build passed, pytest 715 and rust 142 tests.",
-   "seen": "lcm and minimal-polynomial checks are exact; the 23-target census is literal; generate_block_02_receipts hard-codes the gate results and Lean theorem names. TFQM lean4/RationalSector.lean does exist with those theorems.",
+   "seen": "lcm and minimal-polynomial checks are exact; the 23-target census is literal; generate_block_02_receipts hard-codes the gate results and Lean theorem names. TFQM fm/lean/Math/QuantumInfo/RationalSector.lean does exist with those theorems.",
    "sources": [
     "TFQM:code/python/src/qm/branch_finegraining.py:77",
     "TFQM:code/python/src/qm/branch_finegraining.py:208",
@@ -865,7 +865,7 @@
     "TFQM:code/python/src/qm/branch_finegraining.py:667",
     "PFP:code/rust/core_quantum_physics/src/branch_finegraining.rs:1"
    ],
-   "best_copy": "TFQM:lean4/RationalSector.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/RationalSector.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -891,7 +891,7 @@
    "best_copy": "TFQM:code/python/src/qm/derivation_closure.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ReadoutPlurality.lean (DER-80); lean4/WitnessedDifference/PhaseMultiplicity.lean",
+    "ref": "fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean (DER-80); fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean",
     "gap": "DER-80 shows plurality over Z[sqrt2]; this adds a conductor-12 two-parameter family."
    },
    "verdict": "REFERENCE",
@@ -912,7 +912,7 @@
    "best_copy": "TFQM:code/python/src/qm/derivation_closure.py",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity",
+    "ref": "fm/lean/ComponentQuantum.lean:sos_identity",
     "gap": ""
    },
    "verdict": "SKIP",
@@ -932,10 +932,10 @@
     "TFQM:code/python/src/qm/advanced_targets.py:858",
     "TFQM:code/python/src/qm/advanced_targets.py:902"
    ],
-   "best_copy": "omega lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+   "best_copy": "omega fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:commutation_quotient_dimension",
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:commutation_quotient_dimension",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -1146,7 +1146,7 @@
    "best_copy": "TFQM:code/python/src/qm/nonabelian_dfm.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean (DER-195)",
+    "ref": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean (DER-195)",
     "gap": "Non-abelian holonomy is owned elsewhere."
    },
    "verdict": "REFERENCE",
@@ -1218,7 +1218,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:choi_transpose_negative",
+    "ref": "fm/lean/ComponentQuantum.lean:choi_transpose_negative",
     "gap": ""
    },
    "verdict": "SKIP",
@@ -1590,7 +1590,7 @@
     "qm_python-0/finite-wigner-reconstruction"
    ],
    "twin": "TFQM:code/rust/src/qm/finite_wigner.rs",
-   "reading_note": "Read in full. The Rust twin (2243 lines, 29 tests) is better tested; the Lean proof is TFQM:lean4/FiniteWignerTheorem.lean (Mathlib)."
+   "reading_note": "Read in full. The Rust twin (2243 lines, 29 tests) is better tested; the Lean proof is TFQM:fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean (Mathlib)."
   },
   {
    "repo": "TFQM",
@@ -1751,7 +1751,7 @@
   {
    "source": "TFQM:code/python/src/qm/branch_finegraining.py:667",
    "claim": "Block-02 receipts report lake_build_passed, pytest 715, rust 142 tests and Lean theorem names.",
-   "finding": "Hard-coded in generate_block_02_receipts; nothing is run. (TFQM lean4/RationalSector.lean does exist.)"
+   "finding": "Hard-coded in generate_block_02_receipts; nothing is run. (TFQM fm/lean/Math/QuantumInfo/RationalSector.lean does exist.)"
   },
   {
    "source": "TFQM:code/python/src/qm/busch_effects.py:1155",

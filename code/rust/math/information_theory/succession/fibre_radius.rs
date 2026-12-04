@@ -1,6 +1,6 @@
 //! DER-16205 (`FIBRERADIUS`).
 //!
-//! Finite census of `lean4/WitnessedDifference/FibreRadius.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/FibreRadius.lean`.
 //! The Lean file is not changed. `positive_obstructs`, `centre_fits`,
 //! `radius_lower`, and `finite_fibre_minimax` stay there. This census does
 //! not range over every report table. It does not build a rational matrix

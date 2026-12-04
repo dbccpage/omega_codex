@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/WdpBatch6.lean",
+  "artifact": "fm/lean/WitnessedDifference/WdpBatch6.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/WdpBatch6.lean",
+      "path": "fm/lean/WitnessedDifference/WdpBatch6.lean",
       "sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WdpBatch6.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/WdpBatch6.lean",
+        "path": "fm/lean/WitnessedDifference/WdpBatch6.lean",
         "sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/WdpBatch6.lean (475 lines, 20605 bytes): 22 theorems/lemmas, 25 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/WdpBatch6.lean (475 lines, 20605 bytes): 22 theorems/lemmas, 25 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -164,10 +164,95 @@
         ]
       },
       "sha256": "4d2603be07a328ebe502957a135edb32c29442db65f052148c7aeccbfd6671fe"
+    },
+    {
+      "bytes": 2576,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/WdpBatch6.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/WdpBatch6.lean\",\n    \"sha256\": \"2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/WdpBatch6.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/WdpBatch6.lean\",\n      \"sha256\": \"2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/WdpBatch6.lean (475 lines, 20605 bytes): 22 theorems/lemmas, 25 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ThickenedVerdict\",\n    \"classifyThickenedAffine\",\n    \"thickened_affine_cell_soundness\",\n    \"thickened_affine_boundary_abstains\",\n    \"thickened_affine_no_false_verdict\",\n    \"thickened_fiber_not_singleton\",\n    \"thickened_affine_dyadic_covering_bound\",\n    \"BondConfig3\",\n    \"meronPlaquetteSyndrome\",\n    \"bondXor\",\n    \"bondWeight\",\n    \"meronNativeRepairAdapter\",\n    \"meron_plaquette_syndrome_adapter_sound\",\n    \"meron_single_bond_exact_recovery\",\n    \"modulo\",\n    \"meron_quotient_class_ne_physical_operator\",\n    \"chain4Xor\",\n    \"toric_completion_criterion_iff\",\n    \"toricSquareStarSyndrome\",\n    \"toric_star_syndrome_sum_zero\",\n    \"toric_restricted_tree_error_injective\",\n    \"toric_cycle_error_in_syndrome_kernel\",\n    \"toric_adaptive_transcript_indistinguishable\",\n    \"SeedCut\",\n    \"carrier_cut_challenge_floor_iff\",\n    \"inert_seed_cannot_generate_irreflexive_cut\",\n    \"round1UnaryMarkProfile\",\n    \"seed_round1_cut_and_residual_collapse\",\n    \"Cube3Edges\",\n    \"f01_0\",\n    \"f01_1\",\n    \"f02_0\",\n    \"f02_1\",\n    \"f12_0\",\n    \"f12_1\",\n    \"guarded_3cube_boundary_d2_d1_zero\",\n    \"path012\",\n    \"path021\",\n    \"path102\",\n    \"path120\",\n    \"path201\",\n    \"path210\",\n    \"guarded_3cube_all_six_paths_equal\",\n    \"puncturedCubeCochain\",\n    \"punctured_2face_holonomy_obstruction\",\n    \"asymmetricStepCost\",\n    \"asymmetricStepCost_ne\",\n    \"orientation_sensitive_pair_defect_nonreflection\",\n    \"GovernanceInterpretation\",\n    \"modelWithStanding\",\n    \"modelWithoutStanding\",\n    \"receipt_verification_independent_of_jurisdiction\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+          "sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WdpBatch6.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+            "sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/WdpBatch6.lean (475 lines, 20605 bytes): 22 theorems/lemmas, 25 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ThickenedVerdict",
+          "classifyThickenedAffine",
+          "thickened_affine_cell_soundness",
+          "thickened_affine_boundary_abstains",
+          "thickened_affine_no_false_verdict",
+          "thickened_fiber_not_singleton",
+          "thickened_affine_dyadic_covering_bound",
+          "BondConfig3",
+          "meronPlaquetteSyndrome",
+          "bondXor",
+          "bondWeight",
+          "meronNativeRepairAdapter",
+          "meron_plaquette_syndrome_adapter_sound",
+          "meron_single_bond_exact_recovery",
+          "modulo",
+          "meron_quotient_class_ne_physical_operator",
+          "chain4Xor",
+          "toric_completion_criterion_iff",
+          "toricSquareStarSyndrome",
+          "toric_star_syndrome_sum_zero",
+          "toric_restricted_tree_error_injective",
+          "toric_cycle_error_in_syndrome_kernel",
+          "toric_adaptive_transcript_indistinguishable",
+          "SeedCut",
+          "carrier_cut_challenge_floor_iff",
+          "inert_seed_cannot_generate_irreflexive_cut",
+          "round1UnaryMarkProfile",
+          "seed_round1_cut_and_residual_collapse",
+          "Cube3Edges",
+          "f01_0",
+          "f01_1",
+          "f02_0",
+          "f02_1",
+          "f12_0",
+          "f12_1",
+          "guarded_3cube_boundary_d2_d1_zero",
+          "path012",
+          "path021",
+          "path102",
+          "path120",
+          "path201",
+          "path210",
+          "guarded_3cube_all_six_paths_equal",
+          "puncturedCubeCochain",
+          "punctured_2face_holonomy_obstruction",
+          "asymmetricStepCost",
+          "asymmetricStepCost_ne",
+          "orientation_sensitive_pair_defect_nonreflection",
+          "GovernanceInterpretation",
+          "modelWithStanding",
+          "modelWithoutStanding",
+          "receipt_verification_independent_of_jurisdiction"
+        ]
+      },
+      "sha256": "c872a2d0eeda8fa180856700ab262ca0e9dcb98ca31a7637e9328655f6682a2f"
     }
   ],
-  "current_contract": "4d2603be07a328ebe502957a135edb32c29442db65f052148c7aeccbfd6671fe",
-  "current_scoring": "1a53f11a4763ef9ad44842c71a2861901bcc71080c9fb2e1035c9741ebbca537",
+  "current_contract": "c872a2d0eeda8fa180856700ab262ca0e9dcb98ca31a7637e9328655f6682a2f",
+  "current_scoring": "278bba4fda6d295fcc9af3a7ad71d09f9b8f3bdc5763eb55c2b4e7e9911142f7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -221,6 +306,56 @@
         "score_token": null
       },
       "sha256": "1a53f11a4763ef9ad44842c71a2861901bcc71080c9fb2e1035c9741ebbca537"
+    },
+    {
+      "bytes": 1024,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/WdpBatch6.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/WdpBatch6.lean\",\n    \"sha256\": \"2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/WdpBatch6.lean\",\n      \"sha256\": \"2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 25,\n    \"line_count\": 475,\n    \"size_bytes\": 20605,\n    \"sorry_count\": 0,\n    \"struct_count\": 5,\n    \"theorem_count\": 22\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+          "sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+            "sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 25,
+          "line_count": 475,
+          "size_bytes": 20605,
+          "sorry_count": 0,
+          "struct_count": 5,
+          "theorem_count": 22
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "278bba4fda6d295fcc9af3a7ad71d09f9b8f3bdc5763eb55c2b4e7e9911142f7"
     }
   ]
 }

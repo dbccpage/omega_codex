@@ -71,7 +71,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 .output()?,
         )?;
     }
-    let proof = root.join("lean4/Reasoning/GradeTwo/ReceiverReplay.lean");
+    let proof = root.join("fm/lean/ProofChecks/Reasoning/GradeTwo/ReceiverReplay.lean");
     let output = checked(
         Command::new("lean")
             .env("LEAN_PATH", &temp)

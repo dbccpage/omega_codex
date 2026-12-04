@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "file": "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.JointLorentzianCausalSpinor",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",

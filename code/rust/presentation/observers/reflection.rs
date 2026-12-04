@@ -1,4 +1,4 @@
-//! DER-40, TFQ-0677 — `lean4/WitnessedDifference/ContextReflection.lean`.
+//! DER-40, TFQ-0677 — `fm/lean/Math/WitnessedDifference/ContextReflection.lean`.
 //! Mirrors `System`, `Hom`, `Congruent`, `identity`, `compose`, `Closure`,
 //! `reflection`, `unit`, `factor`, `reflectHom`, and the theorems `hom_ext`,
 //! `identity_left`, `identity_right`, `composition_associative`,

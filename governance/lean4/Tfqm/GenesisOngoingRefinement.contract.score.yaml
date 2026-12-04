@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisOngoingRefinement.lean",
+  "artifact": "fm/lean/Tfqm/GenesisOngoingRefinement.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisOngoingRefinement.lean",
+      "path": "fm/lean/Tfqm/GenesisOngoingRefinement.lean",
       "sha256": "8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76",
       "language": "Lean 4"
     },
@@ -56,7 +56,7 @@
       "full_fewest_B"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisOngoingRefinement.lean at sha256 8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisOngoingRefinement.lean at sha256 8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -65,7 +65,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisOngoingRefinement.lean",
+        "path": "fm/lean/Tfqm/GenesisOngoingRefinement.lean",
         "sha256": "8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76"
       }
     ]
@@ -504,10 +504,86 @@
       "original_paths": [
         "lean4/Tfqm/GenesisOngoingRefinement.lean"
       ]
+    },
+    {
+      "bytes": 1985,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisOngoingRefinement.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisOngoingRefinement.lean\",\n    \"sha256\": \"8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisOngoingRefinement\",\n  \"symbols\": [\n    \"Wire\",\n    \"decode\",\n    \"encode\",\n    \"Legal\",\n    \"WF\",\n    \"legal_iff_source\",\n    \"wf_iff_source\",\n    \"wireCostA\",\n    \"wireCostB\",\n    \"costA_exact\",\n    \"costB_exact\",\n    \"addTerm\",\n    \"addAssertion\",\n    \"remove\",\n    \"identify\",\n    \"decode_addTerm\",\n    \"decode_addAssertion\",\n    \"decode_remove\",\n    \"decode_identify\",\n    \"Step\",\n    \"step_sound\",\n    \"step_complete\",\n    \"Reach\",\n    \"reach_sound\",\n    \"reach_complete\",\n    \"exact_transition_representation\",\n    \"legal_wf_preserved\",\n    \"rename\",\n    \"decode_rename\",\n    \"source_step_rename\",\n    \"source_reach_rename\",\n    \"renaming_costs\",\n    \"wire_reach_rename\",\n    \"tracked_obstruction_persists\",\n    \"identify_obstruction_iff\",\n    \"assertion_obstruction_iff\",\n    \"one_step_new_assertion_old_endpoints\",\n    \"build_lower_bound\",\n    \"build_two_steps\",\n    \"wire_build_lower_bound\",\n    \"full_fewest_A\",\n    \"full_fewest_B\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GenesisOngoingRefinement.lean at sha256 8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisOngoingRefinement.lean\",\n      \"sha256\": \"8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisOngoingRefinement.lean",
+          "sha256": "8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisOngoingRefinement",
+        "symbols": [
+          "Wire",
+          "decode",
+          "encode",
+          "Legal",
+          "WF",
+          "legal_iff_source",
+          "wf_iff_source",
+          "wireCostA",
+          "wireCostB",
+          "costA_exact",
+          "costB_exact",
+          "addTerm",
+          "addAssertion",
+          "remove",
+          "identify",
+          "decode_addTerm",
+          "decode_addAssertion",
+          "decode_remove",
+          "decode_identify",
+          "Step",
+          "step_sound",
+          "step_complete",
+          "Reach",
+          "reach_sound",
+          "reach_complete",
+          "exact_transition_representation",
+          "legal_wf_preserved",
+          "rename",
+          "decode_rename",
+          "source_step_rename",
+          "source_reach_rename",
+          "renaming_costs",
+          "wire_reach_rename",
+          "tracked_obstruction_persists",
+          "identify_obstruction_iff",
+          "assertion_obstruction_iff",
+          "one_step_new_assertion_old_endpoints",
+          "build_lower_bound",
+          "build_two_steps",
+          "wire_build_lower_bound",
+          "full_fewest_A",
+          "full_fewest_B"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisOngoingRefinement.lean at sha256 8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisOngoingRefinement.lean",
+            "sha256": "8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76"
+          }
+        ]
+      },
+      "sha256": "5be465e2569e66f051b48c31017f7f8299f521e249a14e9bbce98cbd75cd3c29"
     }
   ],
-  "current_contract": "915fff957575000b6ef33721485fb5f1607feeb7deadf326b9f7ac4d078f9284",
-  "current_scoring": "1be69d082828f756449ff33e2e53fceaacd0ac370deed15ff7c4031186b219c9",
+  "current_contract": "5be465e2569e66f051b48c31017f7f8299f521e249a14e9bbce98cbd75cd3c29",
+  "current_scoring": "8aead8c6f163b3f30155a7d5dca7fe6e3efca45b18378345bb7d0b43ab6e8e7c",
   "legacy_paths": {
     "lean4/CampaignGenesisOngoingRefinement.contract.score.yaml#campaign-pg-gen-ongoing-fewest-changes-contract": "65ffe7c17ba1f22b0d93e05c3d565b091adcb3dbf9a2c66d2ef97413a8385328",
     "lean4/CampaignGenesisOngoingRefinement.contract.score.yaml#campaign-pg-gen-ongoing-fewest-changes-scoring": "ed51607ae035ff264204af5ec7ff524f9a4bf1e3d818395cb9c21f365c5580b6"
@@ -1087,6 +1163,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisOngoingRefinement.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisOngoingRefinement.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisOngoingRefinement.lean\",\n    \"sha256\": \"8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 297,\n    \"size_bytes\": 14408,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 42\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisOngoingRefinement.lean\",\n      \"sha256\": \"8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisOngoingRefinement.lean",
+          "sha256": "8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 297,
+          "size_bytes": 14408,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 42
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisOngoingRefinement.lean",
+            "sha256": "8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76"
+          }
+        ]
+      },
+      "sha256": "8aead8c6f163b3f30155a7d5dca7fe6e3efca45b18378345bb7d0b43ab6e8e7c"
     }
   ]
 }

@@ -109,7 +109,7 @@ holds for the two definitions above, and that is all it says: it unfolds the def
 
 ## 4. Connection to Genesis Regime Replay
 
-In `lean4/PregenesisPresentationLift.lean` (a self-contained copy of a minimal regime record, not an import of `lean4/GenesisComputation.lean`), a regime with 2 data marks and no forms ($r = \langle 2, [], [], [], [] \rangle$) is defined. It is a separate model from the one in Sections 2 and 3: no Lean declaration links $q$ to $\mathrm{UnarySep}$.
+In `lean4/PregenesisPresentationLift.lean` (a self-contained copy of a minimal regime record, not an import of `fm/lean/Studies/GenesisComputation.lean`), a regime with 2 data marks and no forms ($r = \langle 2, [], [], [], [] \rangle$) is defined. It is a separate model from the one in Sections 2 and 3: no Lean declaration links $q$ to $\mathrm{UnarySep}$.
 A unary separation between data $i$ and $j$ requires the existence of a form index $f < \mathrm{length}(r.\mathrm{forms}) = 0$. Since no natural number is strictly less than 0, no separating form exists:
 $$\forall i, j, \; \neg \mathrm{UnarySep}(r, i, j)$$
 Thus, both $\mathrm{UnarySep}(r, 0, 1)$ and $\mathrm{UnarySep}(r, 1, 0)$ are false, which proves:

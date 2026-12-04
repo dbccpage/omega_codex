@@ -45,9 +45,9 @@ Tier-1 direction independence (Lemma 4.1), gauge proportionality (Corollary 2), 
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/L1SignedPermutationGauge.lean`
+### Lean: `fm/lean/Math/Analysis/L1SignedPermutationGauge.lean`
 
-- file: [lean4/L1SignedPermutationGauge.lean](../../../../../../lean4/L1SignedPermutationGauge.lean)
+- file: [fm/lean/Math/Analysis/L1SignedPermutationGauge.lean](../../../../../../lean4/L1SignedPermutationGauge.lean)
 - sha256 (`bytes`): `e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json (L1SignedPermutationGauge)
 - replay: `verified`

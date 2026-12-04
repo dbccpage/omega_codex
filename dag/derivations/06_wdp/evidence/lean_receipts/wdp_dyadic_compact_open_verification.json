@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/DyadicCompactOpen.lean",
+  "source": "fm/lean/Math/WitnessedDifference/DyadicCompactOpen.lean",
   "source_sha256": "7a8222a5160e45dbc5c7eb39bacb67935ab5326bc480de0dfca20bc7f7e2d664",
   "direct_imports": {},
   "import_closure": {},

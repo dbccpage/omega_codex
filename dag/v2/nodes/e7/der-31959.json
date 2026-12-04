@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/RegimeControls.lean",
+      "file": "fm/lean/Reasoning/RegimeControls.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RegimeControls",
       "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",

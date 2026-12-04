@@ -1,19 +1,19 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PromptBornBoundaryScope08.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PromptBornBoundaryScope08.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean",
       "sha256": "814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118",
       "language": "Lean 4"
     },
     "contract_urn": "urn:tfqm:lean4:Tfqm:PromptBornBoundaryScope08",
     "symbols": [],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PromptBornBoundaryScope08.lean at sha256 814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean at sha256 814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -22,7 +22,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PromptBornBoundaryScope08.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean",
         "sha256": "814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118"
       }
     ]
@@ -158,10 +158,43 @@
       "original_paths": [
         "lean4/Tfqm/PromptBornBoundaryScope08.lean"
       ]
+    },
+    {
+      "bytes": 1115,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean\",\n    \"sha256\": \"814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PromptBornBoundaryScope08\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean at sha256 814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean\",\n      \"sha256\": \"814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean",
+          "sha256": "814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PromptBornBoundaryScope08",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean at sha256 814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean",
+            "sha256": "814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118"
+          }
+        ]
+      },
+      "sha256": "8ce1d2326cdd7db1b8a982d254c7326192952664defc2237534d3069133773c0"
     }
   ],
-  "current_contract": "8c0ce411262197549f8b7c6f3dce408610cd30e10a0cb80133c721ab9f647484",
-  "current_scoring": "43abb59cdf209843777010d004c9130d8bd22b3b899beb58559d02ef0bcfa6f7",
+  "current_contract": "8ce1d2326cdd7db1b8a982d254c7326192952664defc2237534d3069133773c0",
+  "current_scoring": "9b06d9f77e17b018914479dab2ec8cc7f022a774e34b803a762a27627f13ef54",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/PromptBornBoundaryScope08.lean.contract.yaml": "6ad751a1914c8c1c267cc01ed2fb7bf9bdfb69ebfaa6a4831023b5e554f4b6b2",
@@ -370,6 +403,57 @@
       "original_paths": [
         "lean4/Tfqm/PromptBornBoundaryScope08.lean"
       ]
+    },
+    {
+      "bytes": 1189,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean\",\n    \"sha256\": \"814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 3,\n    \"size_bytes\": 164,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean\",\n      \"sha256\": \"814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean",
+          "sha256": "814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 3,
+          "size_bytes": 164,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/PromptBornBoundaryScope08.lean",
+            "sha256": "814ca99a95ec06aaddb2a0608eed9e224ef71f2d4204b996633d62383d66c118"
+          }
+        ]
+      },
+      "sha256": "9b06d9f77e17b018914479dab2ec8cc7f022a774e34b803a762a27627f13ef54"
     }
   ]
 }

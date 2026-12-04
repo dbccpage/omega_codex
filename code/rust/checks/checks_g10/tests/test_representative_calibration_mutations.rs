@@ -12,7 +12,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/RepresentativeCalibration.lean"],
+    sources: &["fm/lean/Math/WitnessedDifference/RepresentativeCalibration.lean"],
     mutant_file: "RepresentativeCalibrationMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

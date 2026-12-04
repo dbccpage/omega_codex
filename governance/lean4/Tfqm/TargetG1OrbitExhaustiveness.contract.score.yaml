@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetG1OrbitExhaustiveness.lean",
+  "artifact": "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetG1OrbitExhaustiveness.lean",
+      "path": "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean",
       "sha256": "5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00",
       "language": "Lean 4"
     },
@@ -57,7 +57,7 @@
       "target_g1_master_pigeonhole_exhaustiveness_synthesis_legacy"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetG1OrbitExhaustiveness.lean at sha256 5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean at sha256 5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -66,7 +66,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetG1OrbitExhaustiveness.lean",
+        "path": "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean",
         "sha256": "5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00"
       }
     ]
@@ -307,10 +307,87 @@
       "original_paths": [
         "lean4/Tfqm/TargetG1OrbitExhaustiveness.lean"
       ]
+    },
+    {
+      "bytes": 2872,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean\",\n    \"sha256\": \"5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetG1OrbitExhaustiveness\",\n  \"symbols\": [\n    \"Coordinate50\",\n    \"Coordinate50.entry_re\",\n    \"Coordinate50.entry_im\",\n    \"HadamardVariety50\",\n    \"IsDephasedHadamard\",\n    \"dephased_hadamard_imp_hadamard\",\n    \"dephased_hadamard_imp_dephased\",\n    \"corner_determinant\",\n    \"corner_determinant_zero_iff\",\n    \"annihilated_entry_nullstellensatz_identity\",\n    \"mu_triple_hadamard_transition\",\n    \"mu_triple_hadamard_transition_holds\",\n    \"transition_hadamard_property_iff\",\n    \"OrbitFamilyTag\",\n    \"triadCombinations\",\n    \"triad_combinations_five\",\n    \"triad_combinations_ge_ten\",\n    \"triad_moduli_pigeonhole_lemma\",\n    \"pairCombinations\",\n    \"pair_combinations_five\",\n    \"pair_combinations_ge_ten\",\n    \"reindexed_non_identity_pigeonhole_lemma\",\n    \"CrossOrbitTaoSzollosiIncompatible\",\n    \"cross_orbit_tao_szollosi_obstruction_holds\",\n    \"TaoTransitionUnimodularityFailure\",\n    \"tao_transition_unimodularity_failure_holds\",\n    \"SzollosiTransitionUnimodularityObstruction\",\n    \"szollosi_transition_unimodularity_obstruction_holds\",\n    \"moduliClassToKnownModuli\",\n    \"in_known_moduli_of_proposition_4_2\",\n    \"Conjecture2SliceModuliBridge\",\n    \"conjecture2_slice_moduli_bridge_of_analytic_certificates\",\n    \"pair_moduli_coverage_of_conjecture2_bridge\",\n    \"g1_bridge_from_conjecture2_bridge\",\n    \"target_g1_orbit_exhaustiveness_theorem\",\n    \"target_g1_comprehensive_moduli_synthesis\",\n    \"pigeonhole_dita_pair_existence\",\n    \"target_g1_orbit_exhaustiveness_theorem_pigeonhole_integrated\",\n    \"target_g1_master_pigeonhole_exhaustiveness_synthesis\",\n    \"target_g1_orbit_exhaustiveness_theorem_legacy\",\n    \"target_g1_comprehensive_moduli_synthesis_legacy\",\n    \"target_g1_orbit_exhaustiveness_theorem_pigeonhole_integrated_legacy\",\n    \"target_g1_master_pigeonhole_exhaustiveness_synthesis_legacy\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean at sha256 5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean\",\n      \"sha256\": \"5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean",
+          "sha256": "5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetG1OrbitExhaustiveness",
+        "symbols": [
+          "Coordinate50",
+          "Coordinate50.entry_re",
+          "Coordinate50.entry_im",
+          "HadamardVariety50",
+          "IsDephasedHadamard",
+          "dephased_hadamard_imp_hadamard",
+          "dephased_hadamard_imp_dephased",
+          "corner_determinant",
+          "corner_determinant_zero_iff",
+          "annihilated_entry_nullstellensatz_identity",
+          "mu_triple_hadamard_transition",
+          "mu_triple_hadamard_transition_holds",
+          "transition_hadamard_property_iff",
+          "OrbitFamilyTag",
+          "triadCombinations",
+          "triad_combinations_five",
+          "triad_combinations_ge_ten",
+          "triad_moduli_pigeonhole_lemma",
+          "pairCombinations",
+          "pair_combinations_five",
+          "pair_combinations_ge_ten",
+          "reindexed_non_identity_pigeonhole_lemma",
+          "CrossOrbitTaoSzollosiIncompatible",
+          "cross_orbit_tao_szollosi_obstruction_holds",
+          "TaoTransitionUnimodularityFailure",
+          "tao_transition_unimodularity_failure_holds",
+          "SzollosiTransitionUnimodularityObstruction",
+          "szollosi_transition_unimodularity_obstruction_holds",
+          "moduliClassToKnownModuli",
+          "in_known_moduli_of_proposition_4_2",
+          "Conjecture2SliceModuliBridge",
+          "conjecture2_slice_moduli_bridge_of_analytic_certificates",
+          "pair_moduli_coverage_of_conjecture2_bridge",
+          "g1_bridge_from_conjecture2_bridge",
+          "target_g1_orbit_exhaustiveness_theorem",
+          "target_g1_comprehensive_moduli_synthesis",
+          "pigeonhole_dita_pair_existence",
+          "target_g1_orbit_exhaustiveness_theorem_pigeonhole_integrated",
+          "target_g1_master_pigeonhole_exhaustiveness_synthesis",
+          "target_g1_orbit_exhaustiveness_theorem_legacy",
+          "target_g1_comprehensive_moduli_synthesis_legacy",
+          "target_g1_orbit_exhaustiveness_theorem_pigeonhole_integrated_legacy",
+          "target_g1_master_pigeonhole_exhaustiveness_synthesis_legacy"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean at sha256 5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean",
+            "sha256": "5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00"
+          }
+        ]
+      },
+      "sha256": "677abbc410c6970c524b6a2feafd8e3e9c333ad598348deb20ce6f6e172881cf"
     }
   ],
-  "current_contract": "3fabb98c864ae950ad976883210cf722ac84c977420eac98f3ec93a73b424938",
-  "current_scoring": "9307a548de8d8c672c1d33cc3db897f891eeb072a0e43950460992f2a10fa11f",
+  "current_contract": "677abbc410c6970c524b6a2feafd8e3e9c333ad598348deb20ce6f6e172881cf",
+  "current_scoring": "7acc1171aba11791639b0d87c20699084abe581194e30e3fd925d9d425c9af17",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -526,6 +603,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetG1OrbitExhaustiveness.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean\",\n    \"sha256\": \"5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 592,\n    \"size_bytes\": 30412,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 43\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean\",\n      \"sha256\": \"5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean",
+          "sha256": "5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 592,
+          "size_bytes": 30412,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 43
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetG1OrbitExhaustiveness.lean",
+            "sha256": "5afac5772f3844f20ce8a3615710fa2bbfbbab1695452ce7735bfd2911dbcc00"
+          }
+        ]
+      },
+      "sha256": "7acc1171aba11791639b0d87c20699084abe581194e30e3fd925d9d425c9af17"
     }
   ]
 }

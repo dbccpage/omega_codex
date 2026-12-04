@@ -286,7 +286,7 @@ Paths are relative to the monograph package
 **Related row outside this chapter.** `WDP-CH12-P01` (typing proposition,
 [Level 11](level_11_linear_sensing_projection.md)): Lean declarations `AcceptedObservation.status_ne_refuse`,
 `.status_ne_reject`, and `acceptance_does_not_entail_authority` in
-`lean4/WitnessedDifference/Observer.lean` are narrower than the row, as
+`fm/lean/WitnessedDifference/Observer.lean` are narrower than the row, as
 `CLAIM_MAP.md` records; executable binding `code/witnessed_difference/observation.py`.
 
 **What the executable bindings check.** In `outcomes.py`, the

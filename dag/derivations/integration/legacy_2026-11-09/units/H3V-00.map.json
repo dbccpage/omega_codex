@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PointedRelation.lean:irreflexive_related_implies_distinct"
+    "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:irreflexive_related_implies_distinct"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement already in Omega (TFQ-0537)."
@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PointedRelation.lean:pointed_relation_independence (nearby, not symmetry of the given pair)"
+    "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:pointed_relation_independence (nearby, not symmetry of the given pair)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Two decide-level countermodels; converse-pair independence not stated in Omega; 2 decls."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:offdiag_nonempty_iff / DER-02 census of 4 irreflexive Bool relations"
+    "ref": "fm/lean/TorsorAndOperations.lean:offdiag_nonempty_iff / DER-02 census of 4 irreflexive Bool relations"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-02 census (4 irreflexive relations on Bool, D2 and S2Bool) already contains this as a sub-case."
@@ -82,7 +82,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:merger_erases (different: closure-irreducibility, not image loops)"
+    "ref": "fm/lean/TorsorAndOperations.lean:merger_erases (different: closure-irreducibility, not image loops)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Core-only, axiom-free; the general identification-obstruction criterion is absent from Omega."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean (DER-18 no-return is a different monotone law)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean (DER-18 no-return is a different monotone law)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Small obstruction-persistence triple; constructive form of only_removal_restores needs a contrapositive restatement."
@@ -388,7 +388,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18, general strict-measure version)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return (DER-18, general strict-measure version)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Instance of DER-18 pattern plus exact length uniqueness (new); attach as DER-18 instance."
@@ -541,7 +541,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/IdentificationObstruction.lean",
+    "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean",
     "docs/wdp_identification_obstruction_verification.json",
     "dag node addition (DERIVED) child of TFQ-0537"
    ],
@@ -568,7 +568,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+    "fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean",
     "docs/wdp_additive_reach_containment_verification.json"
    ],
    "dag_attach": [
@@ -592,7 +592,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/CarryingMapObstruction.lean"
+    "fm/lean/WitnessedDifference/CarryingMapObstruction.lean"
    ],
    "dag_attach": [
     "TFQ-0537",

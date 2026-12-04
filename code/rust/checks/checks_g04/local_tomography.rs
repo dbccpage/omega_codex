@@ -1,5 +1,5 @@
 //! Exact checks for local tomography and tensor composition (the census and count results
-//! that accompany lean4/WitnessedDifference/LocalTomographyTensor.lean). Port of the former
+//! that accompany fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean). Port of the former
 //! `scripts/check_local_tomography.py`. Every figure is FINITE_COMPUTATION over integers and
 //! `BigRational`.
 //!

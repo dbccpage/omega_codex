@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HilbertWalkAll.lean",
+  "artifact": "fm/lean/Tfqm/HilbertWalkAll.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HilbertWalkAll.lean",
+      "path": "fm/lean/Tfqm/HilbertWalkAll.lean",
       "sha256": "d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e",
       "language": "Lean 4"
     },
@@ -39,7 +39,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HilbertWalkAll.lean at sha256 d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/HilbertWalkAll.lean at sha256 d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -48,7 +48,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HilbertWalkAll.lean",
+        "path": "fm/lean/Tfqm/HilbertWalkAll.lean",
         "sha256": "d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e"
       }
     ]
@@ -253,10 +253,69 @@
       "original_paths": [
         "lean4/Tfqm/HilbertWalkAll.lean"
       ]
+    },
+    {
+      "bytes": 2103,
+      "original_paths": [
+        "fm/lean/Tfqm/HilbertWalkAll.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HilbertWalkAll.lean\",\n    \"sha256\": \"d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertWalkAll\",\n  \"symbols\": [\n    \"walk_root_reaches_boundary\",\n    \"walk_root_reaches_frame_additivity\",\n    \"walk_root_assigns_superposition_and_entanglement\",\n    \"walk_root_threads_one_carrier_through_mixing\",\n    \"walk_root_bilinear_product_unique\",\n    \"walk_root_two_effect_rules_share_unit_total\",\n    \"walk_root_sign_fails_connectedness_shadow\",\n    \"walk_root_two_level_gauss_matrix_algebra\",\n    \"walk_root_finite_gauss_matrix_algebra\",\n    \"walk_root_gleason_cannot_run_on_two_label\",\n    \"walk_root_gleason_pack_still_imported\",\n    \"walk_root_remaining_mnC_extras\",\n    \"walk_root_drop_one_count\",\n    \"walk_root_four_report_id_dilations\",\n    \"walk_root_mix_doubles_total_any\",\n    \"walk_root_mix_mix_is_two\",\n    \"walk_root_bell_ptr_eq_ident\",\n    \"walk_root_diagonal_shadow_does_not_fix_channel\",\n    \"walk_root_combining_interface_has_rival\",\n    \"walk_root_one_carrier_through_H000_H016\",\n    \"walk_root_choice_free_fractional_weights\",\n    \"walk_root_two_permutation_lifts\",\n    \"walk_root_four_collapse_dilations\",\n    \"walk_root_remaining_import_list\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/HilbertWalkAll.lean at sha256 d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HilbertWalkAll.lean\",\n      \"sha256\": \"d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HilbertWalkAll.lean",
+          "sha256": "d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertWalkAll",
+        "symbols": [
+          "walk_root_reaches_boundary",
+          "walk_root_reaches_frame_additivity",
+          "walk_root_assigns_superposition_and_entanglement",
+          "walk_root_threads_one_carrier_through_mixing",
+          "walk_root_bilinear_product_unique",
+          "walk_root_two_effect_rules_share_unit_total",
+          "walk_root_sign_fails_connectedness_shadow",
+          "walk_root_two_level_gauss_matrix_algebra",
+          "walk_root_finite_gauss_matrix_algebra",
+          "walk_root_gleason_cannot_run_on_two_label",
+          "walk_root_gleason_pack_still_imported",
+          "walk_root_remaining_mnC_extras",
+          "walk_root_drop_one_count",
+          "walk_root_four_report_id_dilations",
+          "walk_root_mix_doubles_total_any",
+          "walk_root_mix_mix_is_two",
+          "walk_root_bell_ptr_eq_ident",
+          "walk_root_diagonal_shadow_does_not_fix_channel",
+          "walk_root_combining_interface_has_rival",
+          "walk_root_one_carrier_through_H000_H016",
+          "walk_root_choice_free_fractional_weights",
+          "walk_root_two_permutation_lifts",
+          "walk_root_four_collapse_dilations",
+          "walk_root_remaining_import_list",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/HilbertWalkAll.lean at sha256 d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HilbertWalkAll.lean",
+            "sha256": "d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e"
+          }
+        ]
+      },
+      "sha256": "0d3f6e10d6dd3ca6918cdcc7ef407a44b22f75a6ad7d81d882c35d07b1ccbbbf"
     }
   ],
-  "current_contract": "bf90c3e561f96e3b9528e80ca900c5fd289341347ddae0ea93f930550d881533",
-  "current_scoring": "4960d94388fa0edcf3e41b1d1226ece69f2ee593020f531d2243c192d93c858e",
+  "current_contract": "0d3f6e10d6dd3ca6918cdcc7ef407a44b22f75a6ad7d81d882c35d07b1ccbbbf",
+  "current_scoring": "7b517db0ee6e836d789aad746f1c39c9ec7f4fa2c18d6aa1a55d24684e2ee2f6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -472,6 +531,57 @@
       "original_paths": [
         "lean4/Tfqm/HilbertWalkAll.lean"
       ]
+    },
+    {
+      "bytes": 1149,
+      "original_paths": [
+        "fm/lean/Tfqm/HilbertWalkAll.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HilbertWalkAll.lean\",\n    \"sha256\": \"d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 417,\n    \"size_bytes\": 17401,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HilbertWalkAll.lean\",\n      \"sha256\": \"d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HilbertWalkAll.lean",
+          "sha256": "d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 417,
+          "size_bytes": 17401,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HilbertWalkAll.lean",
+            "sha256": "d3f3c0d3bc73a661d3bfc335738d849fad045c50ea943d2cece8f45d904a239e"
+          }
+        ]
+      },
+      "sha256": "7b517db0ee6e836d789aad746f1c39c9ec7f4fa2c18d6aa1a55d24684e2ee2f6"
     }
   ]
 }

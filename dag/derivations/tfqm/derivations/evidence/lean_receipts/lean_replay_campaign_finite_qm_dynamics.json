@@ -218,7 +218,7 @@
         "dag_node_statuses": {
           "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY": "PROVED_LEAN"
         },
-        "source": "lean4/RationalSector.lean",
+        "source": "fm/lean/Math/QuantumInfo/RationalSector.lean",
         "sha256": "60a60ca5bb7130f1e6f972532eeadb7f0ccb0dd4dac17b307c32201c566d8d6b",
         "sha256_after_build": "60a60ca5bb7130f1e6f972532eeadb7f0ccb0dd4dac17b307c32201c566d8d6b",
         "source_unchanged_during_build": true,
@@ -441,7 +441,7 @@
           "DYN-CLASSICAL-HAMILTON-NOETHER": "CONDITIONAL",
           "DYN-ALGEBRAIC-HAMILTON": "CONDITIONAL"
         },
-        "source": "lean4/FiniteQM.lean",
+        "source": "fm/lean/FiniteQM.lean",
         "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "sha256_after_build": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "source_unchanged_during_build": true,

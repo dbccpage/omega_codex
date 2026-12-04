@@ -20,7 +20,7 @@
 //! determinant, the cokernel criterion read from a certificate, rank certificates over Q, a
 //! GF(2) rank, and the census checks below.
 //!
-//! The Lean counterpart is lean4/WitnessedDifference/SmithCertificate.lean: the certificate
+//! The Lean counterpart is fm/lean/Math/WitnessedDifference/SmithCertificate.lean: the certificate
 //! predicate, the cokernel criterion, the cocycle witness, the Bockstein shift, and decided
 //! instances. The general count n^(z - r) * prod gcd(d_i, n), the UCT identity, the
 //! determinantal-divisor oracle and the observer-soundness check are carried here only, as

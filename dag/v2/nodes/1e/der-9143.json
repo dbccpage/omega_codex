@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "Quot.sound"
       ],
-      "file": "lean4/WitnessedDifference/FirstThings.lean",
+      "file": "fm/lean/WitnessedDifference/FirstThings.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FirstThings",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",

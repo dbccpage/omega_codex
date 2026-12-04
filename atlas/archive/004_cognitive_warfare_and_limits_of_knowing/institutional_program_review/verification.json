@@ -137,8 +137,8 @@
     "experiments/institutional_knowledge_transfer/python/validate.py": "ce50274fbe55261cfabdf6dca44fabb8f4d8ce0129b6504cbe78615dfa6a1f6d",
     "experiments/institutional_knowledge_transfer/rust/conflict_check.rs": "e6ca0a6c369e0c692e8e67231d5da487176f7249f15cbabec0d231ebf8e94c1f",
     "experiments/institutional_knowledge_transfer/source_manifest.json": "8cc80621b6098063370d55ffd4d73ad3df4b839c0f09fdad6c5ce9306c631a92",
-    "lean4/CognitiveWarfare/BenchmarkWarrant.lean": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
-    "lean4/CognitiveWarfare/ObserverCompletion.lean": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374"
+    "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+    "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374"
   },
   "historical_standing": "Original receipts and manifests retained. Complete archived Bell/Mathlib/4.35 and every unrelated CW package were not rebuilt. Current-source and submitted-edition checks do not imply Lean-Rust refinement, security or human/institutional empirical validation.",
   "review_edition_files_sha256": {

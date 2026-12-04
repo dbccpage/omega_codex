@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/AgentFour/Constructive.lean",
+  "artifact": "fm/lean/Math/Reasoning/AgentFour/Constructive.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/AgentFour/Constructive.lean",
+      "path": "fm/lean/Math/Reasoning/AgentFour/Constructive.lean",
       "sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Constructive.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/AgentFour/Constructive.lean",
+        "path": "fm/lean/Math/Reasoning/AgentFour/Constructive.lean",
         "sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/AgentFour/Constructive.lean (311 lines, 12410 bytes): 25 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/AgentFour/Constructive.lean (311 lines, 12410 bytes): 25 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -132,10 +132,79 @@
         ]
       },
       "sha256": "b1026eff8afee192959fa44320295045a80511800decb1458a6ca9cb5876ed9e"
+    },
+    {
+      "bytes": 1766,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/AgentFour/Constructive.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/AgentFour/Constructive.lean\",\n    \"sha256\": \"ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Constructive.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/AgentFour/Constructive.lean\",\n      \"sha256\": \"ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/AgentFour/Constructive.lean (311 lines, 12410 bytes): 25 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"absQ\",\n    \"abs_nonneg\",\n    \"signed_le_abs\",\n    \"calibrated_margins\",\n    \"projection\",\n    \"distance\",\n    \"projection_distance\",\n    \"MinAt\",\n    \"gauge_minimum\",\n    \"cut_equation\",\n    \"Triple\",\n    \"period\",\n    \"cut\",\n    \"equivalent\",\n    \"class_by_period\",\n    \"independent_survivors\",\n    \"consistent_prefix\",\n    \"anchor_distinguishes\",\n    \"guard_cost\",\n    \"cycle_witness\",\n    \"deletion_at_positive_cap\",\n    \"epsilon_ceiling\",\n    \"one_edge\",\n    \"changed_fit\",\n    \"reversal\",\n    \"loop_reversal\",\n    \"no_fixed_positive\",\n    \"halfSequence\",\n    \"dyadic_descent\",\n    \"tail\",\n    \"tail_decreases\",\n    \"invert_tail\",\n    \"wCost\",\n    \"weighted_min\",\n    \"scored_triggers\",\n    \"null_prefactor\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/AgentFour/Constructive.lean",
+          "sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Constructive.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/AgentFour/Constructive.lean",
+            "sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/AgentFour/Constructive.lean (311 lines, 12410 bytes): 25 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "absQ",
+          "abs_nonneg",
+          "signed_le_abs",
+          "calibrated_margins",
+          "projection",
+          "distance",
+          "projection_distance",
+          "MinAt",
+          "gauge_minimum",
+          "cut_equation",
+          "Triple",
+          "period",
+          "cut",
+          "equivalent",
+          "class_by_period",
+          "independent_survivors",
+          "consistent_prefix",
+          "anchor_distinguishes",
+          "guard_cost",
+          "cycle_witness",
+          "deletion_at_positive_cap",
+          "epsilon_ceiling",
+          "one_edge",
+          "changed_fit",
+          "reversal",
+          "loop_reversal",
+          "no_fixed_positive",
+          "halfSequence",
+          "dyadic_descent",
+          "tail",
+          "tail_decreases",
+          "invert_tail",
+          "wCost",
+          "weighted_min",
+          "scored_triggers",
+          "null_prefactor"
+        ]
+      },
+      "sha256": "0a2d2a9c6c2083431a5594a1f5ed7b5efdfa9f69860860068c964779bf99f567"
     }
   ],
-  "current_contract": "b1026eff8afee192959fa44320295045a80511800decb1458a6ca9cb5876ed9e",
-  "current_scoring": "dcb7bffe0d27f60352c0e1e28d0abe2440479fd2303c2953b0d0554585f348e4",
+  "current_contract": "0a2d2a9c6c2083431a5594a1f5ed7b5efdfa9f69860860068c964779bf99f567",
+  "current_scoring": "a4b6b8c6a4e0772acccf7f323b0d3fe01d09662208b22812b26b6563654d419d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -189,6 +258,56 @@
         "score_token": null
       },
       "sha256": "dcb7bffe0d27f60352c0e1e28d0abe2440479fd2303c2953b0d0554585f348e4"
+    },
+    {
+      "bytes": 1040,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/AgentFour/Constructive.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/AgentFour/Constructive.lean\",\n    \"sha256\": \"ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/AgentFour/Constructive.lean\",\n      \"sha256\": \"ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 311,\n    \"size_bytes\": 12410,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 25\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/AgentFour/Constructive.lean",
+          "sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/AgentFour/Constructive.lean",
+            "sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 311,
+          "size_bytes": 12410,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 25
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a4b6b8c6a4e0772acccf7f323b0d3fe01d09662208b22812b26b6563654d419d"
     }
   ]
 }

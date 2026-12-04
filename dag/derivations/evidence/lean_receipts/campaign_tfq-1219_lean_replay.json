@@ -2,7 +2,7 @@
   "schema_version": "campaign_lean_replay.v1",
   "node_id": "FSP-HINGE-LINEON-SIGN-CLAIM",
   "source_pins": {
-    "lean4/FoliatedFracton2Gauge.lean": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9",
+    "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9",
     "lean4/lakefile.lean": "5bb0e4b1ea5eae29714a2db05447ca6c3911293b919b0136cc6adef0d9f95c74",
     "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
     "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
@@ -13,7 +13,7 @@
       {
         "module": "FoliatedFracton2Gauge",
         "dag_node": "FSP-HINGE-LINEON-SIGN-CLAIM",
-        "source": "lean4/FoliatedFracton2Gauge.lean",
+        "source": "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean",
         "sha256": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9",
         "sha256_after_build": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9",
         "source_unchanged_during_build": true,

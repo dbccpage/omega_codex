@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/AlgebraicCornerReconstruction.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/AlgebraicCornerReconstruction.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean",
       "sha256": "8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a",
       "language": "Lean 4"
     },
@@ -46,7 +46,7 @@
       "grand_assembly_with_branch_map"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/AlgebraicCornerReconstruction.lean at sha256 8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean at sha256 8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -55,7 +55,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/AlgebraicCornerReconstruction.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean",
         "sha256": "8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a"
       }
     ]
@@ -274,10 +274,76 @@
       "original_paths": [
         "lean4/Tfqm/AlgebraicCornerReconstruction.lean"
       ]
+    },
+    {
+      "bytes": 2168,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean\",\n    \"sha256\": \"8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:AlgebraicCornerReconstruction\",\n  \"symbols\": [\n    \"Submatrix2\",\n    \"Corner3\",\n    \"canonicalCorner3\",\n    \"VanishingPolygonType\",\n    \"partitionLengths\",\n    \"partition_sum_six\",\n    \"mann_conway_jones_partition_trichotomy\",\n    \"crossRatioPhase\",\n    \"InMu6\",\n    \"CrossRatioInMu6\",\n    \"cross_ratio_constrained_to_mu6\",\n    \"cross_ratio_in_mu6_exhaustive\",\n    \"IsH2Submatrix\",\n    \"CornerSingular\",\n    \"IsH2Reducible\",\n    \"singular_corner_reduction_lemma\",\n    \"IsCubicCrossRatio\",\n    \"FiniteCornerWitness\",\n    \"HasFiniteCornerWitness\",\n    \"incidence_trichotomy_lemma\",\n    \"CornerReconstructionFramework\",\n    \"canonicalFramework\",\n    \"BranchReconstructionMap\",\n    \"algebraic_corner_reconstruction_to_moduli\",\n    \"orbit_catalog_exhaustive_of_branch_map\",\n    \"orbit_catalog_exhaustive\",\n    \"algebraic_corner_reconstruction_unconditioned\",\n    \"orbit_catalog_exhaustive_unconditioned\",\n    \"moduli_reduction_unconditional_g1_premise\",\n    \"moduli_reduction_unconditional_g1\",\n    \"grand_assembly_with_corner_reconstruction_unconditioned\",\n    \"grand_assembly_with_branch_map\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean at sha256 8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean\",\n      \"sha256\": \"8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean",
+          "sha256": "8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:AlgebraicCornerReconstruction",
+        "symbols": [
+          "Submatrix2",
+          "Corner3",
+          "canonicalCorner3",
+          "VanishingPolygonType",
+          "partitionLengths",
+          "partition_sum_six",
+          "mann_conway_jones_partition_trichotomy",
+          "crossRatioPhase",
+          "InMu6",
+          "CrossRatioInMu6",
+          "cross_ratio_constrained_to_mu6",
+          "cross_ratio_in_mu6_exhaustive",
+          "IsH2Submatrix",
+          "CornerSingular",
+          "IsH2Reducible",
+          "singular_corner_reduction_lemma",
+          "IsCubicCrossRatio",
+          "FiniteCornerWitness",
+          "HasFiniteCornerWitness",
+          "incidence_trichotomy_lemma",
+          "CornerReconstructionFramework",
+          "canonicalFramework",
+          "BranchReconstructionMap",
+          "algebraic_corner_reconstruction_to_moduli",
+          "orbit_catalog_exhaustive_of_branch_map",
+          "orbit_catalog_exhaustive",
+          "algebraic_corner_reconstruction_unconditioned",
+          "orbit_catalog_exhaustive_unconditioned",
+          "moduli_reduction_unconditional_g1_premise",
+          "moduli_reduction_unconditional_g1",
+          "grand_assembly_with_corner_reconstruction_unconditioned",
+          "grand_assembly_with_branch_map"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean at sha256 8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean",
+            "sha256": "8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a"
+          }
+        ]
+      },
+      "sha256": "95b2ac685debbe9dd007e15639b8c37da3f8479b3186f156513a36e2ce14c67c"
     }
   ],
-  "current_contract": "f2b3e727d097dd21a37af0e56a9467410740df4a243ead6bed50db88b4b0a229",
-  "current_scoring": "03640fb33d2a847a12f69a954581aa13c58c811f875b1e6dad2370022989c203",
+  "current_contract": "95b2ac685debbe9dd007e15639b8c37da3f8479b3186f156513a36e2ce14c67c",
+  "current_scoring": "0dfdd96138cc648dc2955f742b77b2ac135f12addacef18000735f3e4a591102",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -493,6 +559,57 @@
       "original_paths": [
         "lean4/Tfqm/AlgebraicCornerReconstruction.lean"
       ]
+    },
+    {
+      "bytes": 1197,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean\",\n    \"sha256\": \"8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 392,\n    \"size_bytes\": 17294,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 32\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean\",\n      \"sha256\": \"8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean",
+          "sha256": "8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 392,
+          "size_bytes": 17294,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 32
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/AlgebraicCornerReconstruction.lean",
+            "sha256": "8df34732af065da6bdb3c7c4c3d4ab1fdccaba9555f35449804fcf156ae6fe2a"
+          }
+        ]
+      },
+      "sha256": "0dfdd96138cc648dc2955f742b77b2ac135f12addacef18000735f3e4a591102"
     }
   ]
 }

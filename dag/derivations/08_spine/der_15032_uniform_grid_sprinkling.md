@@ -4,7 +4,7 @@ Test 2 (`H_lorentz`, part 3) of the Hypothesis `H` reconstruction on `S0_lean_co
 
 ## 1. Record
 
-- **Lean 4.33.0 core module:** [`lean4/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../lean4/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
+- **Lean 4.33.0 core module:** [`fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../lean4/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
 - **Primary theorems:**
   - `grid_K1_closed`, `grid_K2_closed_Q`
   - `meanR_eq_pGrid`, `grid_moments_concrete_witnesses`, `pGrid_square_bias_bound`

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TaoConfluenceObstruction.lean",
+  "artifact": "fm/lean/Tfqm/TaoConfluenceObstruction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TaoConfluenceObstruction.lean",
+      "path": "fm/lean/Tfqm/TaoConfluenceObstruction.lean",
       "sha256": "55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05",
       "language": "Lean 4"
     },
@@ -34,7 +34,7 @@
       "tao_confluence_gluing_grand_synthesis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TaoConfluenceObstruction.lean at sha256 55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TaoConfluenceObstruction.lean at sha256 55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -43,7 +43,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TaoConfluenceObstruction.lean",
+        "path": "fm/lean/Tfqm/TaoConfluenceObstruction.lean",
         "sha256": "55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05"
       }
     ]
@@ -194,10 +194,64 @@
       "original_paths": [
         "lean4/Tfqm/TaoConfluenceObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1725,
+      "original_paths": [
+        "fm/lean/Tfqm/TaoConfluenceObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TaoConfluenceObstruction.lean\",\n    \"sha256\": \"55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TaoConfluenceObstruction\",\n  \"symbols\": [\n    \"delta_tao_frac\",\n    \"epsilon_tao_frac\",\n    \"epsilon_tao_pos\",\n    \"epsilon_tao_reduced_numerator\",\n    \"epsilon_tao_reduced_denominator\",\n    \"CubicPhasePoint\",\n    \"cubicPhasePointCount\",\n    \"cubic_phase_point_count_eq\",\n    \"cubicPhasePointDescription\",\n    \"InTubularTaoNeighborhood\",\n    \"CornerSingularAtTao\",\n    \"IsCubicSpectrum\",\n    \"tao_confluence_in_cher_tao_orbit\",\n    \"TaoConfluenceParameters\",\n    \"tao_confluence_floor_pos\",\n    \"TaoConfluenceTripleWitness\",\n    \"HasTaoConfluenceCurvatureBound\",\n    \"tao_confluence_extension_obstruction\",\n    \"tao_confluence_no_fourth_basis\",\n    \"tao_confluence_gluing_grand_synthesis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TaoConfluenceObstruction.lean at sha256 55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TaoConfluenceObstruction.lean\",\n      \"sha256\": \"55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TaoConfluenceObstruction.lean",
+          "sha256": "55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TaoConfluenceObstruction",
+        "symbols": [
+          "delta_tao_frac",
+          "epsilon_tao_frac",
+          "epsilon_tao_pos",
+          "epsilon_tao_reduced_numerator",
+          "epsilon_tao_reduced_denominator",
+          "CubicPhasePoint",
+          "cubicPhasePointCount",
+          "cubic_phase_point_count_eq",
+          "cubicPhasePointDescription",
+          "InTubularTaoNeighborhood",
+          "CornerSingularAtTao",
+          "IsCubicSpectrum",
+          "tao_confluence_in_cher_tao_orbit",
+          "TaoConfluenceParameters",
+          "tao_confluence_floor_pos",
+          "TaoConfluenceTripleWitness",
+          "HasTaoConfluenceCurvatureBound",
+          "tao_confluence_extension_obstruction",
+          "tao_confluence_no_fourth_basis",
+          "tao_confluence_gluing_grand_synthesis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TaoConfluenceObstruction.lean at sha256 55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TaoConfluenceObstruction.lean",
+            "sha256": "55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05"
+          }
+        ]
+      },
+      "sha256": "3284af627003dabcb768da4a18c1372165c3fa910d9c001d4dd0863d6bfae8fa"
     }
   ],
-  "current_contract": "ebf66b0357499f7fe8f1d4db579bf9c64a5d278a40ee82111984497fb8a7c22c",
-  "current_scoring": "084ec1764f50c83ad10c323e2814c9392cf12aae3dcb1711b50e2bda44063d2b",
+  "current_contract": "3284af627003dabcb768da4a18c1372165c3fa910d9c001d4dd0863d6bfae8fa",
+  "current_scoring": "d0fdc42d9950a1f4b7dfb79a7b135b2cf405a030b488f6f6012a1ff71b4f2dd5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -354,6 +408,57 @@
       "original_paths": [
         "lean4/Tfqm/TaoConfluenceObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1167,
+      "original_paths": [
+        "fm/lean/Tfqm/TaoConfluenceObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TaoConfluenceObstruction.lean\",\n    \"sha256\": \"55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 148,\n    \"size_bytes\": 5705,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 20\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TaoConfluenceObstruction.lean\",\n      \"sha256\": \"55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TaoConfluenceObstruction.lean",
+          "sha256": "55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 148,
+          "size_bytes": 5705,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 20
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TaoConfluenceObstruction.lean",
+            "sha256": "55270bf852fecae8eaef60c25d4784ef2a87b0b9ddcc3e3525185792ad842e05"
+          }
+        ]
+      },
+      "sha256": "d0fdc42d9950a1f4b7dfb79a7b135b2cf405a030b488f6f6012a1ff71b4f2dd5"
     }
   ]
 }

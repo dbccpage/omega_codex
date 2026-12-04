@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CollapseDilations.lean",
+  "artifact": "fm/lean/Math/Tfqm/CollapseDilations.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CollapseDilations.lean",
+      "path": "fm/lean/Math/Tfqm/CollapseDilations.lean",
       "sha256": "5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae",
       "language": "Lean 4"
     },
@@ -40,7 +40,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CollapseDilations.lean at sha256 5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CollapseDilations.lean at sha256 5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -49,7 +49,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CollapseDilations.lean",
+        "path": "fm/lean/Math/Tfqm/CollapseDilations.lean",
         "sha256": "5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae"
       }
     ]
@@ -256,10 +256,70 @@
       "original_paths": [
         "lean4/Tfqm/CollapseDilations.lean"
       ]
+    },
+    {
+      "bytes": 1660,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CollapseDilations.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CollapseDilations.lean\",\n    \"sha256\": \"5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CollapseDilations\",\n  \"symbols\": [\n    \"prepared\",\n    \"CollapseDilation\",\n    \"colOf\",\n    \"colInv\",\n    \"colOf_left\",\n    \"colOf_right\",\n    \"colOf_reduces\",\n    \"ofSwaps\",\n    \"dFF\",\n    \"dFT\",\n    \"dTF\",\n    \"dTT\",\n    \"four_maps_pairwise_unequal\",\n    \"prepared_pair_injective\",\n    \"prepared_seconds_differ\",\n    \"prepared_false_false\",\n    \"prepared_true_false\",\n    \"unprepared_pair_injective\",\n    \"collide_prepared\",\n    \"unprepared_not_in_false_fiber\",\n    \"unprepared_report_true\",\n    \"unprepared_seconds_differ\",\n    \"map_eq_colOf\",\n    \"eq_ofSwaps\",\n    \"four_reversible_dilations_of_collapse\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CollapseDilations.lean at sha256 5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CollapseDilations.lean\",\n      \"sha256\": \"5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CollapseDilations.lean",
+          "sha256": "5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CollapseDilations",
+        "symbols": [
+          "prepared",
+          "CollapseDilation",
+          "colOf",
+          "colInv",
+          "colOf_left",
+          "colOf_right",
+          "colOf_reduces",
+          "ofSwaps",
+          "dFF",
+          "dFT",
+          "dTF",
+          "dTT",
+          "four_maps_pairwise_unequal",
+          "prepared_pair_injective",
+          "prepared_seconds_differ",
+          "prepared_false_false",
+          "prepared_true_false",
+          "unprepared_pair_injective",
+          "collide_prepared",
+          "unprepared_not_in_false_fiber",
+          "unprepared_report_true",
+          "unprepared_seconds_differ",
+          "map_eq_colOf",
+          "eq_ofSwaps",
+          "four_reversible_dilations_of_collapse",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CollapseDilations.lean at sha256 5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CollapseDilations.lean",
+            "sha256": "5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae"
+          }
+        ]
+      },
+      "sha256": "20515084f6f42d97da45eb988b1a7fb56631b8c44915427fa6c1447371db9524"
     }
   ],
-  "current_contract": "3a2859a0d7732effa213b2b82ae176a2a03a92493fac24632afca677e25e3160",
-  "current_scoring": "fb160c2237f311e8c9f9774c09ebb6393d647499ca27afb0d959e9828a3b96cd",
+  "current_contract": "20515084f6f42d97da45eb988b1a7fb56631b8c44915427fa6c1447371db9524",
+  "current_scoring": "641c6a9d8de4f59a52c821f7f3df10cdfbdd0bdfda59d470b375f9128bc61313",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -475,6 +535,57 @@
       "original_paths": [
         "lean4/Tfqm/CollapseDilations.lean"
       ]
+    },
+    {
+      "bytes": 1164,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CollapseDilations.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CollapseDilations.lean\",\n    \"sha256\": \"5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 218,\n    \"size_bytes\": 8288,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CollapseDilations.lean\",\n      \"sha256\": \"5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CollapseDilations.lean",
+          "sha256": "5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 218,
+          "size_bytes": 8288,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CollapseDilations.lean",
+            "sha256": "5e215575a05df32a74179ff48601a40c0f1d186b2dfbe27898f65427da720bae"
+          }
+        ]
+      },
+      "sha256": "641c6a9d8de4f59a52c821f7f3df10cdfbdd0bdfda59d470b375f9128bc61313"
     }
   ]
 }

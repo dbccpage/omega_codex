@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Statement mutations of Owe41Counterexample (DER-503) that must fail to compile. Each mutation changes a fixture value or a theorem statement of `lean4/WitnessedDifference/Owe41Counterexample.lean` so that it becomes false. A mutation that s",
+    "purpose": "Statement mutations of Owe41Counterexample (DER-503) that must fail to compile. Each mutation changes a fixture value or a theorem statement of `fm/lean/WitnessedDifference/Owe41Counterexample.lean` so that it becomes false. A mutation that s",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -59,9 +59,42 @@
         ]
       },
       "sha256": "e3e3410778c905536bd3e1defc33188c896a2b3c2357e3379355c53cf3877eed"
+    },
+    {
+      "bytes": 1303,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs\",\n    \"sha256\": \"5944607734a7396419a01decd9d0a7a995298bdc9473c2eb95eac0cf03dd522a\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Statement mutations of Owe41Counterexample (DER-503) that must fail to compile. Each mutation changes a fixture value or a theorem statement of `fm/lean/WitnessedDifference/Owe41Counterexample.lean` so that it becomes false. A mutation that s\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"mutation_anchors_occur_exactly_once\",\n    \"original_compiles\",\n    \"mutations_fail_to_compile\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs",
+          "sha256": "5944607734a7396419a01decd9d0a7a995298bdc9473c2eb95eac0cf03dd522a"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Statement mutations of Owe41Counterexample (DER-503) that must fail to compile. Each mutation changes a fixture value or a theorem statement of `fm/lean/WitnessedDifference/Owe41Counterexample.lean` so that it becomes false. A mutation that s",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "mutation_anchors_occur_exactly_once",
+          "original_compiles",
+          "mutations_fail_to_compile"
+        ]
+      },
+      "sha256": "8dbe885d81462372dd984dddef899291099480d22ec697a896cbe36d214e0ed0"
     }
   ],
-  "current_contract": "e3e3410778c905536bd3e1defc33188c896a2b3c2357e3379355c53cf3877eed",
+  "current_contract": "8dbe885d81462372dd984dddef899291099480d22ec697a896cbe36d214e0ed0",
   "current_scoring": "36d03343ff934d4533df3417b8c615c12ee7e8ba80f7725c8e0902f7ff818731",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

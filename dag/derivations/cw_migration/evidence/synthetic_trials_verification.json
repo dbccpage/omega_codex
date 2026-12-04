@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+  "source": "fm/lean/ProofChecks/CognitiveWarfare/SyntheticTrials.lean",
   "source_sha256": "e0d8c5e6ea49463727be865df2c72b7a6d3034ec0c6ac1c56b1f8e2c83875eef",
   "direct_imports": {},
   "import_closure": {},

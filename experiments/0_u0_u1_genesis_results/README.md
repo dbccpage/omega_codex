@@ -2,6 +2,8 @@
 
 <!-- markdownlint-configure-file { "MD013": false } -->
 
+The [source catalog](source_catalog.yaml) lists each file in the two archives, derivation stages 01–07, education, Hamilton–Noether sources, the U0/U1/Authorization Lean folders and the root Lean tree. The inventory revision fixes the file set. Locations and descriptions follow the source revision, with prior paths in the summaries of moved files and pinned links for the five deleted files. Search by repository path or summary. The [U0 decision-memory experiment](u0_decision_memory/README.md) contains the replay entry point and original records.
+
 This collection holds independent responses to the [eight Genesis integration prompts](../../atlas/archive/000_genesis/docs/corpus_integration_prompts.md). Open a prompt to see the exact input shared by all three agents, then open an answer and its provider receipt. The answers are research submissions for later comparison. Each author’s mathematical claims, proposed checks and project changes remain for separate review.
 
 | Prompt and supplied evidence | Astra 6.2 · max | Fugu Ultra V2 · xhigh | NVIDIA Nemotron 3 Ultra |
@@ -40,3 +42,7 @@ An outstanding request produces a nonzero exit status. The check reconstructs ea
 ## Adding another agent
 
 Reuse each `prompt.md` verbatim for a comparable run. Add a distinct agent or run name, its answer file, and its numbered receipts alongside the existing files. Record the run in the batch index and add an answer column here. A changed prompt or evidence packet belongs in its own edition with its own input digest. Leave interpretation and project decisions to the later comparison.
+
+## Follow-up experiments
+
+[What can a party recover from a finite record?](finite_record_controls/README.md) gives executable tests for predicting a next reading, distinguishing two tensors, and counting resets. It compares the prediction test with Liv and Tom’s two filing sheets.

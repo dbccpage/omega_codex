@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+  "artifact": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "graft_disjoint"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean at sha256 1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990.",
+      "Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean at sha256 1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,13 +83,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+        "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
         "sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990"
       }
     ]
   },
-  "current_contract": "827342069b1a2de7af7f0fe4a7a44bb0ba12650af213605e0e937d4c85702642",
-  "current_scoring": "1ee799e08c8f5509924ffc83f7a10df67966e39ca7a1fb7062c6906727e9ec87",
+  "current_contract": "db2545d1016a26ea29f393597be133a311bdca0f90fa5544045ea4e7204fb6c0",
+  "current_scoring": "8c71c7bc1b86eac4c1b3148d2f7a1cef2b23b7529d9e05b9b8a4b4755f176918",
   "contract_history": [
     {
       "sha256": "56df5a7c7270e4403eef0514413fe62f6a86a070957c3b77551b1f6af7322d71",
@@ -281,6 +281,100 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean"
       ]
+    },
+    {
+      "bytes": 2621,
+      "original_paths": [
+        "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean\",\n    \"sha256\": \"1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ExplicitGraftLaws\",\n  \"symbols\": [\n    \"transportPermutation\",\n    \"transportPermutation_value\",\n    \"transportPermutation_ext\",\n    \"splice_left_unit\",\n    \"splice_right_unit\",\n    \"newSlot\",\n    \"oldSlot\",\n    \"newSlot_val\",\n    \"oldSlot_val\",\n    \"oldSlot_injective\",\n    \"newSlot_injective\",\n    \"oldSlot_ne_newSlot\",\n    \"splice_newSlot\",\n    \"splice_oldSlot\",\n    \"NestedOccurrence\",\n    \"nestedLeft\",\n    \"nestedRight\",\n    \"nested_coordinate\",\n    \"nestedLeft_surjective\",\n    \"nestedMap\",\n    \"nestedLeft_natural\",\n    \"nestedRight_natural\",\n    \"nested_size\",\n    \"splice_nested\",\n    \"oldSlot_lt_oldSlot\",\n    \"newSlot_lt_oldSlot\",\n    \"oldSlot_lt_newSlot\",\n    \"DisjointOccurrence\",\n    \"disjointLeft\",\n    \"disjointRight\",\n    \"disjoint_coordinate\",\n    \"disjointLeft_surjective\",\n    \"disjointMap\",\n    \"disjointLeft_natural\",\n    \"disjointRight_natural\",\n    \"disjoint_size\",\n    \"splice_disjoint\",\n    \"fork_left_input\",\n    \"fork_right_input\",\n    \"fork_skeleton_shared\",\n    \"fork_right_skeleton_after_left\",\n    \"fork_left_skeleton_after_right\",\n    \"liftFork\",\n    \"liftFork_left\",\n    \"liftFork_right\",\n    \"tree_fork\",\n    \"forest_fork\",\n    \"transportArity\",\n    \"ext\",\n    \"unit\",\n    \"graft_left_unit\",\n    \"graft_right_unit\",\n    \"selected_nested\",\n    \"graft_nested\",\n    \"selected_fork_after_left\",\n    \"selected_fork_after_right\",\n    \"graft_tree_disjoint_of_fork\",\n    \"selected_fork\",\n    \"graft_tree_disjoint\",\n    \"graft_disjoint\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean at sha256 1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean\",\n      \"sha256\": \"1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
+          "sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ExplicitGraftLaws",
+        "symbols": [
+          "transportPermutation",
+          "transportPermutation_value",
+          "transportPermutation_ext",
+          "splice_left_unit",
+          "splice_right_unit",
+          "newSlot",
+          "oldSlot",
+          "newSlot_val",
+          "oldSlot_val",
+          "oldSlot_injective",
+          "newSlot_injective",
+          "oldSlot_ne_newSlot",
+          "splice_newSlot",
+          "splice_oldSlot",
+          "NestedOccurrence",
+          "nestedLeft",
+          "nestedRight",
+          "nested_coordinate",
+          "nestedLeft_surjective",
+          "nestedMap",
+          "nestedLeft_natural",
+          "nestedRight_natural",
+          "nested_size",
+          "splice_nested",
+          "oldSlot_lt_oldSlot",
+          "newSlot_lt_oldSlot",
+          "oldSlot_lt_newSlot",
+          "DisjointOccurrence",
+          "disjointLeft",
+          "disjointRight",
+          "disjoint_coordinate",
+          "disjointLeft_surjective",
+          "disjointMap",
+          "disjointLeft_natural",
+          "disjointRight_natural",
+          "disjoint_size",
+          "splice_disjoint",
+          "fork_left_input",
+          "fork_right_input",
+          "fork_skeleton_shared",
+          "fork_right_skeleton_after_left",
+          "fork_left_skeleton_after_right",
+          "liftFork",
+          "liftFork_left",
+          "liftFork_right",
+          "tree_fork",
+          "forest_fork",
+          "transportArity",
+          "ext",
+          "unit",
+          "graft_left_unit",
+          "graft_right_unit",
+          "selected_nested",
+          "graft_nested",
+          "selected_fork_after_left",
+          "selected_fork_after_right",
+          "graft_tree_disjoint_of_fork",
+          "selected_fork",
+          "graft_tree_disjoint",
+          "graft_disjoint"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean at sha256 1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
+            "sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990"
+          }
+        ]
+      },
+      "sha256": "db2545d1016a26ea29f393597be133a311bdca0f90fa5544045ea4e7204fb6c0"
     }
   ],
   "scoring_history": [
@@ -385,6 +479,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean"
       ]
+    },
+    {
+      "bytes": 1185,
+      "original_paths": [
+        "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean\",\n    \"sha256\": \"1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 734,\n    \"size_bytes\": 36190,\n    \"theorem_count\": 47,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 63\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean\",\n      \"sha256\": \"1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
+          "sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 734,
+          "size_bytes": 36190,
+          "theorem_count": 47,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 63
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
+            "sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990"
+          }
+        ]
+      },
+      "sha256": "8c71c7bc1b86eac4c1b3148d2f7a1cef2b23b7529d9e05b9b8a4b4755f176918"
     }
   ]
 }

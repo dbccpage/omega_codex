@@ -31,10 +31,10 @@ Written during recovery, not recovered: compiled with lean v4.35.0 against the M
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider`
-- `lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction`
-- `lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction`
-- `lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance`
+- `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider`
+- `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction`
+- `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction`
+- `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance`
 
 ### Rust Certifiers
 - *none*
@@ -56,8 +56,8 @@ Written during recovery, not recovered: compiled with lean v4.35.0 against the M
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/MathlibBridge.lean:32-39`
-  - `lean4/AuthIncompleteness/MathlibBridge.lean:42-47`
-  - `lean4/AuthIncompleteness/MathlibBridge.lean:51-57`
-  - `lean4/AuthIncompleteness/MathlibBridge.lean:66-69`
+  - `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:32-39`
+  - `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:42-47`
+  - `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:51-57`
+  - `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:66-69`
   - `atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md:85-91`

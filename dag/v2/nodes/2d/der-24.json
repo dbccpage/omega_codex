@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/MinimalSeparation.lean",
+      "file": "fm/lean/Studies/MinimalSeparation.lean",
       "kind": "lean_decl",
       "module": "MinimalSeparation",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",

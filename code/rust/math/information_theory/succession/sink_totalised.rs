@@ -1,7 +1,7 @@
 //! DER-251 (TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`,
+//! `fm/lean/Math/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`,
 //! `sink_absorbing`, `trun_some`, `tobs_trun`, `partial_equiv_iff_behavioral`,
 //! `answer_none_iff`, `sink_alone`, `partial_equiv_step`, `shortest_distinguishing_word`,
 //! `availability_distinguishes`, `avail_fixture`, `orders_enable_singles`,

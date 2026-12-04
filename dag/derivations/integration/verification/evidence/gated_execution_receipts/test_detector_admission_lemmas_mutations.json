@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_detector_admission_lemmas_verification.json": "70636f897cc87ccb26e1b8441613c19ca80be67d24f5de06989679bdf77cafaf",
-    "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf",
+    "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf",
     "tests/test_detector_admission_lemmas_mutations.py": "edae0aadb623764e05d4078596fc96ac46982f83d185a18fff9be4120ba45141"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

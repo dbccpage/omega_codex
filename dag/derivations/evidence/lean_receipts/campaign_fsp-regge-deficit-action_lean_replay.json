@@ -19,7 +19,7 @@
       {
         "module": "ReggeFiniteAction",
         "dag_node": "FSP-REGGE-DEFICIT-ACTION",
-        "source": "lean4/ReggeFiniteAction.lean",
+        "source": "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean",
         "sha256": "86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc",
         "sha256_after_build": "86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc",
         "source_unchanged_during_build": true,
@@ -125,7 +125,7 @@
       "lakefile": "import Lake\nopen Lake DSL\nrequire mathlib from \"/workspace/review-round2/mathlib-replay/.lake/packages/mathlib\"\npackage CampaignReplay\nlean_lib ReggeFiniteAction where\n  roots := #[`ReggeFiniteAction]\n",
       "lean_toolchain": "leanprover/lean4:v4.35.0\n",
       "source_copy": {
-        "from": "lean4/ReggeFiniteAction.lean",
+        "from": "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean",
         "to": "ReggeFiniteAction.lean",
         "sha256": "dd1ccb8b8bc8e402055f561c46b161f41d2c3b007203e9716c5f067c4e131089"
       }

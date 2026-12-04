@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/DisjointBoxDistance.lean",
+  "artifact": "fm/lean/Math/Reasoning/DisjointBoxDistance.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/DisjointBoxDistance.lean",
+      "path": "fm/lean/Math/Reasoning/DisjointBoxDistance.lean",
       "sha256": "b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/DisjointBoxDistance.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/DisjointBoxDistance.lean",
+        "path": "fm/lean/Math/Reasoning/DisjointBoxDistance.lean",
         "sha256": "b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/DisjointBoxDistance.lean (122 lines, 4733 bytes): 9 theorems/lemmas, 15 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/DisjointBoxDistance.lean (122 lines, 4733 bytes): 9 theorems/lemmas, 15 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -108,10 +108,67 @@
         ]
       },
       "sha256": "704116074939fb2cfb2c513b39fd717869b1057e99bbd36f87627af806d97cee"
+    },
+    {
+      "bytes": 1467,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/DisjointBoxDistance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/DisjointBoxDistance.lean\",\n    \"sha256\": \"b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/DisjointBoxDistance.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/DisjointBoxDistance.lean\",\n      \"sha256\": \"b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/DisjointBoxDistance.lean (122 lines, 4733 bytes): 9 theorems/lemmas, 15 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Assignment\",\n    \"Context\",\n    \"Cell\",\n    \"Joint\",\n    \"contexts\",\n    \"cell\",\n    \"total\",\n    \"mass\",\n    \"marginal_unit\",\n    \"losses\",\n    \"every_assignment_loses_twice\",\n    \"badMass\",\n    \"add_losses\",\n    \"all_losses\",\n    \"packing_zero\",\n    \"Fits\",\n    \"maximum_packing\",\n    \"deviation\",\n    \"rowL1\",\n    \"distance\",\n    \"row_bound\",\n    \"distance_bound\",\n    \"extremizer\",\n    \"attained_and_refutes_half_distance\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/DisjointBoxDistance.lean",
+          "sha256": "b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/DisjointBoxDistance.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/DisjointBoxDistance.lean",
+            "sha256": "b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/DisjointBoxDistance.lean (122 lines, 4733 bytes): 9 theorems/lemmas, 15 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Assignment",
+          "Context",
+          "Cell",
+          "Joint",
+          "contexts",
+          "cell",
+          "total",
+          "mass",
+          "marginal_unit",
+          "losses",
+          "every_assignment_loses_twice",
+          "badMass",
+          "add_losses",
+          "all_losses",
+          "packing_zero",
+          "Fits",
+          "maximum_packing",
+          "deviation",
+          "rowL1",
+          "distance",
+          "row_bound",
+          "distance_bound",
+          "extremizer",
+          "attained_and_refutes_half_distance"
+        ]
+      },
+      "sha256": "846fafd88a490bbbffe049a1b48b2ae6aded8d37720ec0635a765b38697fc544"
     }
   ],
-  "current_contract": "704116074939fb2cfb2c513b39fd717869b1057e99bbd36f87627af806d97cee",
-  "current_scoring": "018ee271d02f479ad2cded765145b6a2cd83ff9123aa80e8b97dc9aec242da6d",
+  "current_contract": "846fafd88a490bbbffe049a1b48b2ae6aded8d37720ec0635a765b38697fc544",
+  "current_scoring": "ae0d7e08450014fded666df1fc6ae0c2c129f543ef9a8330563b4bd1c22b443e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -165,6 +222,56 @@
         "score_token": null
       },
       "sha256": "018ee271d02f479ad2cded765145b6a2cd83ff9123aa80e8b97dc9aec242da6d"
+    },
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/DisjointBoxDistance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/DisjointBoxDistance.lean\",\n    \"sha256\": \"b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/DisjointBoxDistance.lean\",\n      \"sha256\": \"b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 15,\n    \"line_count\": 122,\n    \"size_bytes\": 4733,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/DisjointBoxDistance.lean",
+          "sha256": "b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/DisjointBoxDistance.lean",
+            "sha256": "b237ed604fb5e98d000c4237c66c44d89893f3b1f4acac284c0dce475dbd924f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 15,
+          "line_count": 122,
+          "size_bytes": 4733,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ae0d7e08450014fded666df1fc6ae0c2c129f543ef9a8330563b4bd1c22b443e"
     }
   ]
 }

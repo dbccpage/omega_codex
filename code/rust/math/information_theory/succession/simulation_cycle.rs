@@ -1,7 +1,7 @@
 //! DER-127 (L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`,
+//! `fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean` (`run_append`, `reach_trans`,
 //! `mu_run`, `core_run_of_mu_le`, `cycle_core`, `swap_core`, `strict_reach_antisymm`,
 //! `strict_no_return_run`, `run_trHist`, `trHist_append`, `lift_reach`, `lift_cycle_core`,
 //! `acyclic_of_core_injective`, `counter_core_injective`, `counter_acyclic`, `toggle_cycle`,

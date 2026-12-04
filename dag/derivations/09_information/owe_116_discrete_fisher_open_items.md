@@ -41,7 +41,7 @@ A condition stated in the node: supplying a limit, a continuum identity, or the 
 5. `mid_exact`, `forward_split` and `mean_split` show the three forms differ by remainders of different order and sign. Nothing in them says which one the source's continuum expression discretises to.
 6. DER-336 states no limit and no dynamics, by design.
 
-**What is carried (DER-336, `lean4/WitnessedDifference/DiscreteFisher.lean`).**
+**What is carried (DER-336, `fm/lean/Math/WitnessedDifference/DiscreteFisher.lean`).**
 
 - `amp_step`, `energy_bump`: the exact step on three entries and on a chain.
 - `first_order_zero_iff`, `amp_step_min`, `amp_step_min_strict`, `amp_step_not_flat`: the local minimum (task: choose the middle entry given its neighbours; comparison class: all integer moves; cost measure: the two squared differences that contain it).
@@ -87,4 +87,4 @@ Recorded in the node: the source is L. Smolin, arXiv:1506.02938 v1, eqs. (31) an
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-None found. The theorem names the node relies on (`amp_step`, `energy_bump`, `mid_exact`, `forward_split`, `mean_split`) are declared in `lean4/WitnessedDifference/DiscreteFisher.lean`, and that file contains no ring statement and no statement with a division carried out, as the node says.
+None found. The theorem names the node relies on (`amp_step`, `energy_bump`, `mid_exact`, `forward_split`, `mean_split`) are declared in `fm/lean/Math/WitnessedDifference/DiscreteFisher.lean`, and that file contains no ring statement and no statement with a division carried out, as the node says.

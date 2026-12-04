@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/CycleSumSlots.lean",
+  "source": "fm/lean/Math/Reasoning/CycleSumSlots.lean",
   "source_sha256": "25a632e01ee6356a0c51af99a3c33a91afead135c4ad831457b141d5d5cefe7c",
   "direct_imports": {},
   "import_closure": {},

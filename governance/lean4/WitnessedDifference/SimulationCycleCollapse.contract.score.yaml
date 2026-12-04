@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
       "sha256": "8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SimulationCycleCollapse.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+        "path": "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
         "sha256": "8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SimulationCycleCollapse.lean (567 lines, 29249 bytes): 41 theorems/lemmas, 18 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean (567 lines, 29249 bytes): 41 theorems/lemmas, 18 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -184,10 +184,105 @@
         ]
       },
       "sha256": "c21cabe34d7243a6fa30f5022cef23bf4fedb99a3f385436f99885f52408a25e"
+    },
+    {
+      "bytes": 2392,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean\",\n    \"sha256\": \"8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SimulationCycleCollapse.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean\",\n      \"sha256\": \"8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean (567 lines, 29249 bytes): 41 theorems/lemmas, 18 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"run\",\n    \"Reach\",\n    \"run_append\",\n    \"reach_trans\",\n    \"reach_step\",\n    \"MonotoneHost\",\n    \"mu_run\",\n    \"core_run_of_mu_le\",\n    \"cycle_core\",\n    \"swap_core\",\n    \"strict_reach_antisymm\",\n    \"StepRel\",\n    \"plus_head\",\n    \"plus_of_run\",\n    \"strict_no_return_run\",\n    \"Sim\",\n    \"trHist\",\n    \"run_trHist\",\n    \"trHist_append\",\n    \"lift_reach\",\n    \"idSim\",\n    \"comp\",\n    \"comp_trHist\",\n    \"constSim\",\n    \"lift_cycle_core\",\n    \"lift_cycle_core_comp\",\n    \"acyclic_of_core_injective\",\n    \"occStep\",\n    \"occHost\",\n    \"succStep\",\n    \"counterSim\",\n    \"counter_core_injective\",\n    \"counter_acyclic\",\n    \"toggle\",\n    \"toggle_cycle\",\n    \"toggle_core_collapse\",\n    \"regStep\",\n    \"regHost\",\n    \"regSim\",\n    \"counter_encoding\",\n    \"toggle_counter_encoding\",\n    \"acyclic_needs_core_injective\",\n    \"cycle_core_needs_keep\",\n    \"cycle_core_needs_mono\",\n    \"rot\",\n    \"rot_period_four\",\n    \"rot_cycle\",\n    \"rot_period_exact\",\n    \"rot_core_collapse\",\n    \"rot_no_faithful_counter\",\n    \"rot_const_sim_exists\",\n    \"ObsSim\",\n    \"replay_obs\",\n    \"obs_on_cycle\",\n    \"obs_const_on_cycle\",\n    \"toggle_no_faithful_obs\",\n    \"toggleObsSim\",\n    \"toggle_obs_sim_regHost\",\n    \"obs_const_needs_faithful\",\n    \"idObsSim\",\n    \"idObsSim_faithful\",\n    \"host_obs_const_on_cycle\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
+          "sha256": "8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SimulationCycleCollapse.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
+            "sha256": "8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean (567 lines, 29249 bytes): 41 theorems/lemmas, 18 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "run",
+          "Reach",
+          "run_append",
+          "reach_trans",
+          "reach_step",
+          "MonotoneHost",
+          "mu_run",
+          "core_run_of_mu_le",
+          "cycle_core",
+          "swap_core",
+          "strict_reach_antisymm",
+          "StepRel",
+          "plus_head",
+          "plus_of_run",
+          "strict_no_return_run",
+          "Sim",
+          "trHist",
+          "run_trHist",
+          "trHist_append",
+          "lift_reach",
+          "idSim",
+          "comp",
+          "comp_trHist",
+          "constSim",
+          "lift_cycle_core",
+          "lift_cycle_core_comp",
+          "acyclic_of_core_injective",
+          "occStep",
+          "occHost",
+          "succStep",
+          "counterSim",
+          "counter_core_injective",
+          "counter_acyclic",
+          "toggle",
+          "toggle_cycle",
+          "toggle_core_collapse",
+          "regStep",
+          "regHost",
+          "regSim",
+          "counter_encoding",
+          "toggle_counter_encoding",
+          "acyclic_needs_core_injective",
+          "cycle_core_needs_keep",
+          "cycle_core_needs_mono",
+          "rot",
+          "rot_period_four",
+          "rot_cycle",
+          "rot_period_exact",
+          "rot_core_collapse",
+          "rot_no_faithful_counter",
+          "rot_const_sim_exists",
+          "ObsSim",
+          "replay_obs",
+          "obs_on_cycle",
+          "obs_const_on_cycle",
+          "toggle_no_faithful_obs",
+          "toggleObsSim",
+          "toggle_obs_sim_regHost",
+          "obs_const_needs_faithful",
+          "idObsSim",
+          "idObsSim_faithful",
+          "host_obs_const_on_cycle"
+        ]
+      },
+      "sha256": "16e99910c65e9b2402e1fe72192d1dfcb24b01b90475b03284fcb7cea580ce60"
     }
   ],
-  "current_contract": "c21cabe34d7243a6fa30f5022cef23bf4fedb99a3f385436f99885f52408a25e",
-  "current_scoring": "1e1aa6894418fd69c4403a122dd357ac0d0d2cd8e5aa5f3540e5ef8d5324c693",
+  "current_contract": "16e99910c65e9b2402e1fe72192d1dfcb24b01b90475b03284fcb7cea580ce60",
+  "current_scoring": "ace8a38f032e54ce9b6782434529d34377c856b71b7394295450db3e221a0fa0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -241,6 +336,56 @@
         "score_token": null
       },
       "sha256": "1e1aa6894418fd69c4403a122dd357ac0d0d2cd8e5aa5f3540e5ef8d5324c693"
+    },
+    {
+      "bytes": 1062,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean\",\n    \"sha256\": \"8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean\",\n      \"sha256\": \"8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 18,\n    \"line_count\": 567,\n    \"size_bytes\": 29249,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 41\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
+          "sha256": "8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean",
+            "sha256": "8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 18,
+          "line_count": 567,
+          "size_bytes": 29249,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 41
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ace8a38f032e54ce9b6782434529d34377c856b71b7394295450db3e221a0fa0"
     }
   ]
 }

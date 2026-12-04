@@ -3,7 +3,7 @@
   "source_checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
   "source_binding": "Working-tree bytes. Module receipts came from earlier Lean runs. Source hashes, direct imports and transitive import hashes were independently compared with the current checkout and the pinned lean-toolchain. The new Lean invocation checks only the displayed closed decoder examples.",
   "lean_modules": {
-    "lean4/PrimitiveDifference.lean": {
+    "fm/lean/PrimitiveDifference.lean": {
       "path": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
       "sha256": "7c098b40780e9f8a8c47ce60f0b4318a0acd5821bcfe4aab63a85256fafbde5b",
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
@@ -49,7 +49,7 @@
         "static_relation_does_not_force_refusal": []
       }
     },
-    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": {
+    "fm/lean/ApartnessSchemaPrices.lean": {
       "path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json",
       "sha256": "e0f325b3745f411f80bc9f37d67e5694b5ca7ad2585775541852bfd7a5d76ad6",
       "source_sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
@@ -69,7 +69,7 @@
         "oriented_not_cotrans": []
       }
     },
-    "lean4/WitnessedDifference/PointedInitiality.lean": {
+    "fm/lean/PointedInitiality.lean": {
       "path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json",
       "sha256": "dc8a0a9ef9eed010438da97b778bdc77ebee348a3b08bf29ecd9632501d2983a",
       "source_sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
@@ -145,7 +145,7 @@
         ]
       }
     },
-    "lean4/WitnessedDifference/NineReadings.lean": {
+    "fm/lean/WitnessedDifference/NineReadings.lean": {
       "path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json",
       "sha256": "0a7fa91bb98db3af002c3d1e67ec36cc2c1082f8658b89545616011ccdfee775",
       "source_sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
@@ -525,7 +525,7 @@
         "kind_tally": []
       }
     },
-    "lean4/WitnessedDifference/PointingFloor.lean": {
+    "fm/lean/Math/WitnessedDifference/PointingFloor.lean": {
       "path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json",
       "sha256": "11799cf116e4cc037fd2876f70e1f0136ca04d0c6a7cb2b55aebe6e6d5bc9101",
       "source_sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
@@ -602,7 +602,7 @@
         "direction_not_recovered": []
       }
     },
-    "lean4/WitnessedDifference/Beginning.lean": {
+    "fm/lean/WitnessedDifference/Beginning.lean": {
       "path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json",
       "sha256": "a201141e564685573abb14aeb2cec97686bc484786de28ebb910cc82200e2310",
       "source_sha256": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
@@ -666,7 +666,7 @@
         "loop_step_not_oneway": []
       }
     },
-    "lean4/WitnessedDifference/LocatedCellPrices.lean": {
+    "fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean": {
       "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_located_cell_prices_verification.json",
       "sha256": "80496ca542e16846114fb70733eb4a96d455fb2f6aaac181f23084cf4dbcbb02",
       "source_sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
@@ -731,7 +731,7 @@
         "negBoolComp_of_boolComp": []
       }
     },
-    "lean4/WitnessedDifference/PointingExtraction.lean": {
+    "fm/lean/Math/WitnessedDifference/PointingExtraction.lean": {
       "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointing_extraction_verification.json",
       "sha256": "b5a60eec4f0fac889e6c51137737e058b4e376b950888df9b749fd9ff157795d",
       "source_sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
@@ -766,7 +766,7 @@
         ]
       }
     },
-    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": {
+    "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean": {
       "path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json",
       "sha256": "e9d3a82af58f3bbbf6686e81405831bae57178974fb86d2bec257559e245678e",
       "source_sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
@@ -808,7 +808,7 @@
         ]
       }
     },
-    "lean4/Research/UnnamedStructure/C6/Rebuild.lean": {
+    "fm/lean/Research/UnnamedStructure/C6/Rebuild.lean": {
       "path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.replay-2026-11-24.json",
       "sha256": "fb624f36dce46a5b90cf55329bd76fb78a6bac1e7e2e10e3549b1749da66ab8c",
       "source_sha256": "a240ac72cf4f8c633149b3dd507afe0506d6fa770b3d39736156c0c6e975641e",
@@ -836,7 +836,7 @@
         "floor_supply_iff_bool_embeds_rebuilt": []
       }
     },
-    "lean4/Research/UnnamedStructure/C6/OrientationPrice.lean": {
+    "fm/lean/Research/UnnamedStructure/C6/OrientationPrice.lean": {
       "path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.replay-2026-11-24.json",
       "sha256": "9ac184b8a7544bd76539af7adf62dafd81ef933f7e8246c05341cccc13cd05c7",
       "source_sha256": "f35375c7031c0e4a8b33c3a692af050a5df9fef374b519bc15175c486ceb8f15",

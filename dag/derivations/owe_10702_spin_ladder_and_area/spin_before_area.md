@@ -23,4 +23,4 @@ The one- and six-site preparations are explicit nonzero exchange-invariant state
 
 ## Replay
 
-With Lean 4.33.0 and the dependency sources at `34910544298f5798ba48bbb7c90ab14c186c427c`, run `lake env lean lean4/WitnessedDifference/SpinBeforeArea.lean`. The ten public theorems passed. The one- and six-site readings and preparation sizes have no axiom dependencies. The mixed and two-site control theorems use `propext`. The six general results use `propext` and `Quot.sound`. [Formal source](../../../lean4/WitnessedDifference/SpinBeforeArea.lean)
+With Lean 4.33.0 and the dependency sources at `34910544298f5798ba48bbb7c90ab14c186c427c`, run `lake env lean fm/lean/Math/WitnessedDifference/SpinBeforeArea.lean`. The ten public theorems passed. The one- and six-site readings and preparation sizes have no axiom dependencies. The mixed and two-site control theorems use `propext`. The six general results use `propext` and `Quot.sound`. [Formal source](../../../lean4/WitnessedDifference/SpinBeforeArea.lean)

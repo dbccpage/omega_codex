@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+  "source": "fm/lean/LocalToGlobalConfluence.lean",
   "source_sha256": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
   "direct_imports": {},
   "import_closure": {},

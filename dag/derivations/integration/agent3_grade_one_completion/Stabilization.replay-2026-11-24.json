@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeOne/Stabilization.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/GradeOne/Stabilization.lean",
   "source_sha256": "ae8671365058923f9018de75b749f5ada76c79889dfddcd946d9374a9fb328fe",
   "direct_imports": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/PromptCivilization/BoundedStabilization.lean": "ed224bdad3024df6bb5fa13680475af21dcc48f34d1a9feb9002044758e96792"

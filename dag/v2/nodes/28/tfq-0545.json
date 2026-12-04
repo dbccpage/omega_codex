@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/Obstruction.lean",
+      "file": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Obstruction",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_obstruction_verification.json",

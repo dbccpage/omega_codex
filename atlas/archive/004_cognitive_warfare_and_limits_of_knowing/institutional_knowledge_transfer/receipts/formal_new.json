@@ -28,44 +28,44 @@
     ]
   },
   "compiled_imports": {
-    "lean4/MirrorNonIdentification.lean": {
+    "fm/lean/MirrorNonIdentification.lean": {
       "source_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
       "olean_sha256": "578cc8fb8a235dc75940317ae122885777ff76531a26c7879fe2a7cb47298988",
       "project_imports": [
-        "lean4/PrimitiveDifference.lean"
+        "fm/lean/PrimitiveDifference.lean"
       ]
     },
-    "lean4/PrimitiveDifference.lean": {
+    "fm/lean/PrimitiveDifference.lean": {
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "olean_sha256": "8e0015b78cba1b20e69cc13b4d42915a92684ed98cf5928a4829dce3ee5a12b0",
       "project_imports": []
     },
-    "lean4/RetentionAndRefusal.lean": {
+    "fm/lean/RetentionAndRefusal.lean": {
       "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
       "olean_sha256": "e9ee99a1db19e5cc0096ba7dd243298be6151e4d1984c0652ba1365993493137",
       "project_imports": [
-        "lean4/TorsorAndOperations.lean",
-        "lean4/ZeroEquivalence.lean"
+        "fm/lean/TorsorAndOperations.lean",
+        "fm/lean/Studies/ZeroEquivalence.lean"
       ]
     },
-    "lean4/TorsorAndOperations.lean": {
+    "fm/lean/TorsorAndOperations.lean": {
       "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
       "olean_sha256": "3790163a0ce60267804a5acab55f3b5b8a3fa79c90727733745b252b4bb36f35",
       "project_imports": [
-        "lean4/PrimitiveDifference.lean",
-        "lean4/MirrorNonIdentification.lean"
+        "fm/lean/PrimitiveDifference.lean",
+        "fm/lean/MirrorNonIdentification.lean"
       ]
     },
-    "lean4/WitnessedDifference/SequentialRetention.lean": {
+    "fm/lean/Math/WitnessedDifference/SequentialRetention.lean": {
       "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
       "olean_sha256": "ac414e7d28f7516fc9141fd78f0191c6af42f249d1639ccfe6ab3c7b10a94a75",
       "project_imports": []
     },
-    "lean4/ZeroEquivalence.lean": {
+    "fm/lean/Studies/ZeroEquivalence.lean": {
       "source_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "olean_sha256": "3d11f2d36fc6cc741a4ac752ab1b85f6130d05effb3716a83cfa6f706ae15836",
       "project_imports": [
-        "lean4/PrimitiveDifference.lean"
+        "fm/lean/PrimitiveDifference.lean"
       ]
     }
   },

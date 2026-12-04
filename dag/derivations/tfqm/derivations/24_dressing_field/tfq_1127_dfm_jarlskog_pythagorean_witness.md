@@ -34,7 +34,7 @@ Lean evaluates one fixed instance by grind (three quartets, three row norms, one
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::three_gen_ckm_substantial_jarlskog_witness`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::three_gen_ckm_substantial_jarlskog_witness`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_ckm_jarlskog_bipartite_dfm_control`
@@ -57,5 +57,5 @@ Lean evaluates one fixed instance by grind (three quartets, three row norms, one
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:204-208`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:213-241`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:213-241`
   - `code/rust/src/ravera_dfm/lib.rs`

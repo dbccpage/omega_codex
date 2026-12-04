@@ -70,7 +70,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.ObserverAdapterCompleteness
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ObserverAdapterCompleteness`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ObserverAdapterCompleteness` (`lean4/WitnessedDifference/ObserverAdapterCompleteness.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/adapter_completeness.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ObserverAdapterCompleteness` (`fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/adapter_completeness.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ObserverAdapterCompleteness` (`27` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/adapter_completeness.py` within the declared finite discrete model.
@@ -84,7 +84,7 @@ Establish and check the invariant declarations in `WitnessedDifference.ObserverA
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ObserverAdapterCompleteness`
-- **Source File**: `lean4/WitnessedDifference/ObserverAdapterCompleteness.lean`
+- **Source File**: `fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_adapter_completeness_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

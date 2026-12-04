@@ -7,7 +7,7 @@
 ## Context
 The absorbed manuscript `docs/01_substantiated/wd2_finite_distinction_carriers.md` and claim ledger `docs/01_substantiated/wd2_claim_ledger.md` establish seven results (`WD2-L1` and `WD2-T1` through `WD2-T6`) for finite Moore machines $(S, \Sigma, Y, u, p)$ and horizon distinguishability relations $R_n$.
 
-All seven results (`WD2-L1` and `WD2-T1` through `WD2-T6`) now have complete, sorry-free Lean 4 proofs in `lean4/WitnessedDifference/FiniteDistinction.lean` (audited in `lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean`) alongside executable Python checks in `code/witnessed_difference/finite_distinction.py`.
+All seven results (`WD2-L1` and `WD2-T1` through `WD2-T6`) now have complete, sorry-free Lean 4 proofs in `fm/lean/FiniteDistinction.lean` (audited in `fm/lean/ProofChecks/WitnessedDifference/FiniteDistinctionAxiomReport.lean`) alongside executable Python checks in `code/witnessed_difference/finite_distinction.py`.
 
 ---
 

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+  "artifact": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
       "sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "finite_zeta_source_forgetfulness_is_shadow_collision"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean at sha256 17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean at sha256 17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+        "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
         "sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213"
       }
     ]
@@ -323,10 +323,104 @@
       "original_paths": [
         "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean"
       ]
+    },
+    {
+      "bytes": 4234,
+      "original_paths": [
+        "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean\",\n    \"sha256\": \"17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:ShadowBoundary\",\n  \"symbols\": [\n    \"shadowPrimitiveDifference\",\n    \"ShadowFiberInvariant\",\n    \"shadow_value_descends_iff_fiber_invariant\",\n    \"no_factor_through_shadow_of_collision\",\n    \"bridge_factorization_implies_fiber_invariant\",\n    \"bridge_factorization_descends_to_bridge_quotient\",\n    \"coarsened_shadow_invariant_lifts_to_refinement\",\n    \"coarsened_factor_lifts_to_refinement\",\n    \"coarsened_quotient_descent_lifts_to_refinement\",\n    \"no_coarsened_invariant_if_no_refinement_invariant\",\n    \"no_coarsened_factor_if_no_refinement_factor\",\n    \"no_coarsened_quotient_descent_if_no_refinement_quotient_descent\",\n    \"fiber_equivalent_shadow_invariant_iff\",\n    \"mutually_decodable_factorization_iff\",\n    \"fiber_equivalent_quotient_descent_iff\",\n    \"mutually_decodable_no_factorization_iff\",\n    \"encodedTarget\",\n    \"TargetImageInjective\",\n    \"injective_encoding_implies_target_image_injective\",\n    \"target_image_injective_encoded_target_fibers\",\n    \"encoded_target_fiber_equivalence_implies_target_image_injective\",\n    \"target_image_injective_iff_encoded_target_fiber_equivalence\",\n    \"target_image_injective_preserves_target_distinction\",\n    \"encoded_collision_on_distinct_targets_blocks_target_image_injective\",\n    \"target_image_injective_preserves_downstream_shadow_invariant\",\n    \"target_image_injective_preserves_downstream_quotient_descent\",\n    \"target_image_injective_composition\",\n    \"composed_target_image_injective_implies_first\",\n    \"composed_target_image_injective_implies_second_on_first_image\",\n    \"target_image_injective_composition_iff\",\n    \"unsafe_first_stage_blocks_composed_target_image_injective\",\n    \"unsafe_second_stage_blocks_composed_target_image_injective\",\n    \"JointTargetImageInjective\",\n    \"pair_target_image_injective_iff_joint\",\n    \"left_target_image_injective_implies_joint\",\n    \"right_target_image_injective_implies_joint\",\n    \"left_target_image_injective_implies_pair_safe\",\n    \"right_target_image_injective_implies_pair_safe\",\n    \"joint_encoded_collision_on_distinct_targets_blocks_pair_safe\",\n    \"pair_safe_blocks_joint_encoded_collision\",\n    \"target_encoding_preserves_shadow_invariant\",\n    \"injective_target_encoding_reflects_shadow_invariant\",\n    \"target_image_injective_reflects_shadow_invariant\",\n    \"injective_target_encoding_shadow_invariant_iff\",\n    \"target_image_injective_shadow_invariant_iff\",\n    \"target_encoding_preserves_quotient_descent\",\n    \"injective_target_encoding_reflects_quotient_descent\",\n    \"target_image_injective_reflects_quotient_descent\",\n    \"injective_target_encoding_quotient_descent_iff\",\n    \"target_image_injective_quotient_descent_iff\",\n    \"encoded_invariant_on_target_collision_forces_noninjective\",\n    \"encoded_quotient_descent_on_target_collision_forces_noninjective\",\n    \"bridge_factorization_separates_target_distinct_worlds\",\n    \"nonseparating_bridge_cannot_decode_target\",\n    \"packet_shape_forgetfulness_is_shadow_collision\",\n    \"LocalShadowWorld\",\n    \"localPassShadow\",\n    \"globalGreenTarget\",\n    \"local_pass_shadow_forgets_global_green\",\n    \"finite_zeta_source_forgetfulness_is_shadow_collision\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean at sha256 17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean\",\n      \"sha256\": \"17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:ShadowBoundary",
+        "symbols": [
+          "shadowPrimitiveDifference",
+          "ShadowFiberInvariant",
+          "shadow_value_descends_iff_fiber_invariant",
+          "no_factor_through_shadow_of_collision",
+          "bridge_factorization_implies_fiber_invariant",
+          "bridge_factorization_descends_to_bridge_quotient",
+          "coarsened_shadow_invariant_lifts_to_refinement",
+          "coarsened_factor_lifts_to_refinement",
+          "coarsened_quotient_descent_lifts_to_refinement",
+          "no_coarsened_invariant_if_no_refinement_invariant",
+          "no_coarsened_factor_if_no_refinement_factor",
+          "no_coarsened_quotient_descent_if_no_refinement_quotient_descent",
+          "fiber_equivalent_shadow_invariant_iff",
+          "mutually_decodable_factorization_iff",
+          "fiber_equivalent_quotient_descent_iff",
+          "mutually_decodable_no_factorization_iff",
+          "encodedTarget",
+          "TargetImageInjective",
+          "injective_encoding_implies_target_image_injective",
+          "target_image_injective_encoded_target_fibers",
+          "encoded_target_fiber_equivalence_implies_target_image_injective",
+          "target_image_injective_iff_encoded_target_fiber_equivalence",
+          "target_image_injective_preserves_target_distinction",
+          "encoded_collision_on_distinct_targets_blocks_target_image_injective",
+          "target_image_injective_preserves_downstream_shadow_invariant",
+          "target_image_injective_preserves_downstream_quotient_descent",
+          "target_image_injective_composition",
+          "composed_target_image_injective_implies_first",
+          "composed_target_image_injective_implies_second_on_first_image",
+          "target_image_injective_composition_iff",
+          "unsafe_first_stage_blocks_composed_target_image_injective",
+          "unsafe_second_stage_blocks_composed_target_image_injective",
+          "JointTargetImageInjective",
+          "pair_target_image_injective_iff_joint",
+          "left_target_image_injective_implies_joint",
+          "right_target_image_injective_implies_joint",
+          "left_target_image_injective_implies_pair_safe",
+          "right_target_image_injective_implies_pair_safe",
+          "joint_encoded_collision_on_distinct_targets_blocks_pair_safe",
+          "pair_safe_blocks_joint_encoded_collision",
+          "target_encoding_preserves_shadow_invariant",
+          "injective_target_encoding_reflects_shadow_invariant",
+          "target_image_injective_reflects_shadow_invariant",
+          "injective_target_encoding_shadow_invariant_iff",
+          "target_image_injective_shadow_invariant_iff",
+          "target_encoding_preserves_quotient_descent",
+          "injective_target_encoding_reflects_quotient_descent",
+          "target_image_injective_reflects_quotient_descent",
+          "injective_target_encoding_quotient_descent_iff",
+          "target_image_injective_quotient_descent_iff",
+          "encoded_invariant_on_target_collision_forces_noninjective",
+          "encoded_quotient_descent_on_target_collision_forces_noninjective",
+          "bridge_factorization_separates_target_distinct_worlds",
+          "nonseparating_bridge_cannot_decode_target",
+          "packet_shape_forgetfulness_is_shadow_collision",
+          "LocalShadowWorld",
+          "localPassShadow",
+          "globalGreenTarget",
+          "local_pass_shadow_forgets_global_green",
+          "finite_zeta_source_forgetfulness_is_shadow_collision"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean at sha256 17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+            "sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213"
+          }
+        ]
+      },
+      "sha256": "e1a1ce9d14b635c709e272531711c10f0a51b483b6fbc7351cebe75f48592696"
     }
   ],
-  "current_contract": "aa0fa695a3a728059c561bd715978755ef253ef537e717845acfd632de4e55e6",
-  "current_scoring": "d8148509f5a6895900df410fcc84715a329c06cdae80a2e516c8500174d5e138",
+  "current_contract": "e1a1ce9d14b635c709e272531711c10f0a51b483b6fbc7351cebe75f48592696",
+  "current_scoring": "547506b09b5c99ddebfb73ee6dab5500c16230b0ba5542524d7b8c6a53b5ef9c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -484,6 +578,57 @@
       "original_paths": [
         "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean"
       ]
+    },
+    {
+      "bytes": 1198,
+      "original_paths": [
+        "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean\",\n    \"sha256\": \"17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1197,\n    \"size_bytes\": 50798,\n    \"theorem_count\": 67,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 79\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean\",\n      \"sha256\": \"17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1197,
+          "size_bytes": 50798,
+          "theorem_count": 67,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 79
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+            "sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213"
+          }
+        ]
+      },
+      "sha256": "547506b09b5c99ddebfb73ee6dab5500c16230b0ba5542524d7b8c6a53b5ef9c"
     }
   ]
 }

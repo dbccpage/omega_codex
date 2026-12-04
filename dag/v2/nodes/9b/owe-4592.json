@@ -3,7 +3,7 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24592. Recovered claim (low value): Halt status: halting alone gives nonAuthorityHalt, gates without witness give checklistCertified, gates and witness give authority, witness mismatch refuses, unhalted is proposal. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), evalHalt theorems. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:halt_alone_not_authority) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c017adffdcfc2335b2e1d0d2bf81b5855d28d0d8df042cccb67cc65644f33579",
+  "statement": "Discharged by DER-24592. Recovered claim (low value): Halt status: halting alone gives nonAuthorityHalt, gates without witness give checklistCertified, gates and witness give authority, witness mismatch refuses, unhalted is proposal. Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), evalHalt theorems. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:halt_alone_not_authority) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5c093cbbc9ee055812468066bf2e0f4ad12a14b1703be0a158c9488bf495047c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero, cycle_circulation_gauge_invariance; lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero, cycle_circulation_gauge_invariance; fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves telescoping for n-cycles and lists (registry L57-research-16/ra-difference-additive reuses SemiringTransport)."
@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact integer statement already in WdpBatch4."
@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves both bound and attainment for every integer 1-cochain on the triangle (TFQ-0003 framing)."
@@ -169,7 +169,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
    },
    "verdict": "DUPLICATE",
    "reason": "Contrapositive of coboundary_trivial_holonomy; registry L57-research-22/sc-presentation-quotient-obstruction maps here."
@@ -185,7 +185,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already models d1 on the triangle and its gauge invariance (DER-54 degree-1 window trichotomy)."
@@ -201,7 +201,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
    },
    "verdict": "DUPLICATE",
    "reason": "Dual (cochain) form already proved; registry L57-research-12/m109-square-nilpotency."
@@ -218,7 +218,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has the closed-surface (tetrahedral) cancellation; two-face gluing is a trivial special case, not worth a module."
@@ -235,7 +235,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the combinatorial Gauss-Bonnet in sixth-turn units (DER-53)."
@@ -301,7 +301,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image, rt10_decodeFin_off_image_eq_default"
+    "ref": "fm/lean/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image, rt10_decodeFin_off_image_eq_default"
    },
    "verdict": "REFERENCE",
    "reason": "Omega's rt10 decodes off-image to a default; PFP instead returns a typed refusal. Note the design contrast in a doc; no new theorem."
@@ -350,7 +350,7 @@
    ],
    "omega_counterpart": {
     "kind": "doc",
-    "ref": "AGENTS.md (a minimum must state task, comparison class and cost measure); lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+    "ref": "AGENTS.md (a minimum must state task, comparison class and cost measure); fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's rule and its six mu1 ties already state this; registry H3V-04/additions-not-round-20 cites AGENTS.md the same way."
@@ -417,7 +417,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
    },
    "verdict": "DUPLICATE",
    "reason": "Same attainment pattern; Omega's is over Int, so the Q fixture is a scaled instance."
@@ -509,7 +509,7 @@
    ],
    "depends_on_omega": [
     "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean (sumDiff, sumDiff_telescope)",
-    "lean4/LocalGlobalObstruction.lean (triangle case, for a consistency corollary)"
+    "fm/lean/Math/Algebra/LocalGlobalObstruction.lean (triangle case, for a consistency corollary)"
    ],
    "est_decls": 7,
    "value": "high",

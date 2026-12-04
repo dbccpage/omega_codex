@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/OrbitEditClock.lean",
+      "file": "fm/lean/Math/WitnessedDifference/OrbitEditClock.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.OrbitEditClock",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/OrbitEditClock.json",

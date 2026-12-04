@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
+  "artifact": "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean",
       "sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d",
       "language": "Lean 4"
     },
@@ -84,7 +84,7 @@
       "earliest_enclosed_plan"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/InterventionPlanning.lean at sha256 caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d.",
+      "Source identity and static declaration census bound to fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean at sha256 caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -93,13 +93,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
+        "path": "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean",
         "sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d"
       }
     ]
   },
-  "current_contract": "e1c0f36e8aec879e0329880e5a65558b36fbd2975f10e735764c3d25655f3d37",
-  "current_scoring": "318e145f53341723ae4c86ae00a63a7b0ba301b8237a84aae206ebcc3a1869fb",
+  "current_contract": "39dfbafbaa8d62e654109fc0462fdfea1a364f7198ebb83e937a214422157982",
+  "current_scoring": "ff9fcccbdc8d220dcd592ac86e0b1098ee351c1638e31035e6094c972624a8b6",
   "contract_history": [
     {
       "sha256": "e1c0f36e8aec879e0329880e5a65558b36fbd2975f10e735764c3d25655f3d37",
@@ -204,6 +204,110 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Source/InterventionPlanning.lean"
       ]
+    },
+    {
+      "bytes": 3176,
+      "original_paths": [
+        "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean\",\n    \"sha256\": \"caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:InterventionPlanning\",\n  \"symbols\": [\n    \"ite_eq_left\",\n    \"ite_eq_right\",\n    \"dite_eq_left\",\n    \"Dynamics\",\n    \"Permitted\",\n    \"Child\",\n    \"Plan\",\n    \"Valid\",\n    \"Feasible\",\n    \"branch_table\",\n    \"feasible_iff_plan\",\n    \"successor_in_child\",\n    \"forbidden_in_belief\",\n    \"max_child_cost_fits\",\n    \"RefusalClosed\",\n    \"closed_refusal_all_budgets\",\n    \"stable_winning_complement_closed\",\n    \"ranked_belief_feasible\",\n    \"cost_label_bounds_feasible\",\n    \"ranked_cost_label_exact\",\n    \"deterministicSupport\",\n    \"deterministic_support_membership\",\n    \"feasible_under_support_restriction\",\n    \"closed_refusal_under_support_expansion\",\n    \"abstract_child_covers_successor\",\n    \"abstraction_transfers_feasibility\",\n    \"abstraction_value_allowance\",\n    \"BeliefImage\",\n    \"ExactOutcomes\",\n    \"exact_quotient_child\",\n    \"exact_quotient_permission\",\n    \"exact_quotient_feasibility\",\n    \"ProjectedOutcome\",\n    \"RefinedTogether\",\n    \"exact_quotient_refines_split\",\n    \"stable_partition_realizes_quotient\",\n    \"intervention_refinement_round_limit\",\n    \"exact_quotient_refines_every_round\",\n    \"value_difference_excludes_exact_merge\",\n    \"outcome_difference_excludes_exact_merge\",\n    \"first_split_has_outcome\",\n    \"round_outcome_excludes_exact_merge\",\n    \"InWindow\",\n    \"intervention_window_iff_deadline\",\n    \"PrefixCost\",\n    \"intervention_prefix_cost_le_budget\",\n    \"intervention_prefix_preserves_margin\",\n    \"UpdatedError\",\n    \"action_enclosure_safe_before_reset\",\n    \"updated_error_monotone\",\n    \"Enclosed\",\n    \"enclosed_plan_monotone\",\n    \"EnclosureFeasible\",\n    \"enclosure_feasible_iff_plan\",\n    \"TrimErrorLimit\",\n    \"lt_trim_error_limit\",\n    \"ActionErrorLimit\",\n    \"lt_action_error_limit\",\n    \"MaxErrorLimit\",\n    \"lt_max_error_limit\",\n    \"ErrorLimit\",\n    \"lt_error_limit_iff_feasible\",\n    \"maximum_integral_error\",\n    \"enclosure_feasible_mono_time\",\n    \"FirstDeadline\",\n    \"first_deadline_iff_adjacent\",\n    \"deadline_ceiling_refuses\",\n    \"BisectDeadline\",\n    \"bisect_deadline_correct\",\n    \"earliest_enclosed_plan\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean at sha256 caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean\",\n      \"sha256\": \"caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean",
+          "sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:InterventionPlanning",
+        "symbols": [
+          "ite_eq_left",
+          "ite_eq_right",
+          "dite_eq_left",
+          "Dynamics",
+          "Permitted",
+          "Child",
+          "Plan",
+          "Valid",
+          "Feasible",
+          "branch_table",
+          "feasible_iff_plan",
+          "successor_in_child",
+          "forbidden_in_belief",
+          "max_child_cost_fits",
+          "RefusalClosed",
+          "closed_refusal_all_budgets",
+          "stable_winning_complement_closed",
+          "ranked_belief_feasible",
+          "cost_label_bounds_feasible",
+          "ranked_cost_label_exact",
+          "deterministicSupport",
+          "deterministic_support_membership",
+          "feasible_under_support_restriction",
+          "closed_refusal_under_support_expansion",
+          "abstract_child_covers_successor",
+          "abstraction_transfers_feasibility",
+          "abstraction_value_allowance",
+          "BeliefImage",
+          "ExactOutcomes",
+          "exact_quotient_child",
+          "exact_quotient_permission",
+          "exact_quotient_feasibility",
+          "ProjectedOutcome",
+          "RefinedTogether",
+          "exact_quotient_refines_split",
+          "stable_partition_realizes_quotient",
+          "intervention_refinement_round_limit",
+          "exact_quotient_refines_every_round",
+          "value_difference_excludes_exact_merge",
+          "outcome_difference_excludes_exact_merge",
+          "first_split_has_outcome",
+          "round_outcome_excludes_exact_merge",
+          "InWindow",
+          "intervention_window_iff_deadline",
+          "PrefixCost",
+          "intervention_prefix_cost_le_budget",
+          "intervention_prefix_preserves_margin",
+          "UpdatedError",
+          "action_enclosure_safe_before_reset",
+          "updated_error_monotone",
+          "Enclosed",
+          "enclosed_plan_monotone",
+          "EnclosureFeasible",
+          "enclosure_feasible_iff_plan",
+          "TrimErrorLimit",
+          "lt_trim_error_limit",
+          "ActionErrorLimit",
+          "lt_action_error_limit",
+          "MaxErrorLimit",
+          "lt_max_error_limit",
+          "ErrorLimit",
+          "lt_error_limit_iff_feasible",
+          "maximum_integral_error",
+          "enclosure_feasible_mono_time",
+          "FirstDeadline",
+          "first_deadline_iff_adjacent",
+          "deadline_ceiling_refuses",
+          "BisectDeadline",
+          "bisect_deadline_correct",
+          "earliest_enclosed_plan"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean at sha256 caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean",
+            "sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d"
+          }
+        ]
+      },
+      "sha256": "39dfbafbaa8d62e654109fc0462fdfea1a364f7198ebb83e937a214422157982"
     }
   ],
   "scoring_history": [
@@ -257,6 +361,57 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Source/InterventionPlanning.lean"
       ]
+    },
+    {
+      "bytes": 1199,
+      "original_paths": [
+        "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean\",\n    \"sha256\": \"caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 988,\n    \"size_bytes\": 50499,\n    \"theorem_count\": 47,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 70\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean\",\n      \"sha256\": \"caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean",
+          "sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 988,
+          "size_bytes": 50499,
+          "theorem_count": 47,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 70
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean",
+            "sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d"
+          }
+        ]
+      },
+      "sha256": "ff9fcccbdc8d220dcd592ac86e0b1098ee351c1638e31035e6094c972624a8b6"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/AgentFour/UpstreamProofs.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/AgentFour/UpstreamProofs.lean",
   "source_sha256": "d96b57ed80461d247ef4ba28a12ff375cad016805dc06875e16e67d2d64931a2",
   "direct_imports": {
     "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean": "a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5",

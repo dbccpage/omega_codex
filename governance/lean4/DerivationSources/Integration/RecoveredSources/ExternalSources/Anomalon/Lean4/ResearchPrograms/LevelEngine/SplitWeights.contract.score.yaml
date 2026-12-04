@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+  "artifact": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
       "sha256": "189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "mut_split_members"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean at sha256 189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean at sha256 189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,13 +83,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+        "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
         "sha256": "189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e"
       }
     ]
   },
-  "current_contract": "9dd455a69bf8866dc6e7594e3de360e153c07ef5b807b5d85cbc9a309a1ed9c7",
-  "current_scoring": "c076e7b6d43ab8e9435c15da82ccd845f9b40048ee0dc2dd33bdc67fe8210c73",
+  "current_contract": "e72bd656485e8706abbde6dae9fe107872014bd0a5253581c01381b949b79193",
+  "current_scoring": "0dc1de26b1719505542630a1c42dd0dd5463636902598c65b8fef1802f0c469c",
   "contract_history": [
     {
       "sha256": "da671623cbbf3d52c7eaff4d4d222ba154a304183d4d9873153203dbaea153ca",
@@ -280,6 +280,100 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean"
       ]
+    },
+    {
+      "bytes": 2781,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean\",\n    \"sha256\": \"189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:SplitWeights\",\n  \"symbols\": [\n    \"Pair\",\n    \"padd\",\n    \"pmul\",\n    \"mirror\",\n    \"size\",\n    \"psum\",\n    \"rowSize\",\n    \"PTable\",\n    \"pentry\",\n    \"pmm\",\n    \"mirrorT\",\n    \"unitT\",\n    \"zeroT\",\n    \"ptadd\",\n    \"papply\",\n    \"isSplitMember\",\n    \"isComplete\",\n    \"unitSize\",\n    \"splitMembers\",\n    \"weightsExact\",\n    \"row_pos\",\n    \"split_pos\",\n    \"weights_pos\",\n    \"row_own_neg\",\n    \"split_own_neg\",\n    \"weights_own_neg\",\n    \"row_near_unit\",\n    \"split_near_unit\",\n    \"weights_near_unit\",\n    \"row_near_member\",\n    \"split_near_member\",\n    \"weights_near_member\",\n    \"row_near_incomplete\",\n    \"split_near_incomplete\",\n    \"weights_near_incomplete\",\n    \"row_mut\",\n    \"split_mut\",\n    \"weights_mut\",\n    \"pos_unit_size\",\n    \"pos_split_members\",\n    \"pos_complete\",\n    \"pos_weights_exact\",\n    \"own_neg_unit_size\",\n    \"own_neg_split_members\",\n    \"own_neg_complete\",\n    \"own_neg_weights_exact\",\n    \"near_unit_unit_size\",\n    \"near_unit_split_members\",\n    \"near_unit_complete\",\n    \"near_unit_weights_exact\",\n    \"near_member_unit_size\",\n    \"near_member_split_members\",\n    \"near_member_complete\",\n    \"near_member_weights_exact\",\n    \"near_incomplete_unit_size\",\n    \"near_incomplete_split_members\",\n    \"near_incomplete_complete\",\n    \"near_incomplete_weights_exact\",\n    \"mut_unit_size\",\n    \"mut_split_members\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean at sha256 189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean\",\n      \"sha256\": \"189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+          "sha256": "189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:SplitWeights",
+        "symbols": [
+          "Pair",
+          "padd",
+          "pmul",
+          "mirror",
+          "size",
+          "psum",
+          "rowSize",
+          "PTable",
+          "pentry",
+          "pmm",
+          "mirrorT",
+          "unitT",
+          "zeroT",
+          "ptadd",
+          "papply",
+          "isSplitMember",
+          "isComplete",
+          "unitSize",
+          "splitMembers",
+          "weightsExact",
+          "row_pos",
+          "split_pos",
+          "weights_pos",
+          "row_own_neg",
+          "split_own_neg",
+          "weights_own_neg",
+          "row_near_unit",
+          "split_near_unit",
+          "weights_near_unit",
+          "row_near_member",
+          "split_near_member",
+          "weights_near_member",
+          "row_near_incomplete",
+          "split_near_incomplete",
+          "weights_near_incomplete",
+          "row_mut",
+          "split_mut",
+          "weights_mut",
+          "pos_unit_size",
+          "pos_split_members",
+          "pos_complete",
+          "pos_weights_exact",
+          "own_neg_unit_size",
+          "own_neg_split_members",
+          "own_neg_complete",
+          "own_neg_weights_exact",
+          "near_unit_unit_size",
+          "near_unit_split_members",
+          "near_unit_complete",
+          "near_unit_weights_exact",
+          "near_member_unit_size",
+          "near_member_split_members",
+          "near_member_complete",
+          "near_member_weights_exact",
+          "near_incomplete_unit_size",
+          "near_incomplete_split_members",
+          "near_incomplete_complete",
+          "near_incomplete_weights_exact",
+          "mut_unit_size",
+          "mut_split_members"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean at sha256 189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+            "sha256": "189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e"
+          }
+        ]
+      },
+      "sha256": "e72bd656485e8706abbde6dae9fe107872014bd0a5253581c01381b949b79193"
     }
   ],
   "scoring_history": [
@@ -384,6 +478,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean"
       ]
+    },
+    {
+      "bytes": 1372,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean\",\n    \"sha256\": \"189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 179,\n    \"size_bytes\": 7989,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 62\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean\",\n      \"sha256\": \"189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+          "sha256": "189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 179,
+          "size_bytes": 7989,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 62
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+            "sha256": "189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e"
+          }
+        ]
+      },
+      "sha256": "0dc1de26b1719505542630a1c42dd0dd5463636902598c65b8fef1802f0c469c"
     }
   ]
 }

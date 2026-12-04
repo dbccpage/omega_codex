@@ -128,10 +128,10 @@ def test_t4_03_lean4_history_preservation_and_case_parity_replay(
     sibling_set = set(lean_corpus["git_lean_all"])
     sha_by_rel = lean_corpus["sha_by_rel"]
     by_rel = lean_records_loaded["by_rel"]
-    assert len(sha_by_rel) == 3668
+    assert len(sha_by_rel) == 2042
 
     # Confirm StrongCouplingAreaLaw Git-cased record keeps full multi-entry history and passes
-    fqcd_src = "lean4/FQCD/StrongCouplingAreaLaw.lean"
+    fqcd_src = "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean"
     fqcd_rec = expected_lean_record_rel(fqcd_src, sibling_set)
     assert fqcd_rec == "governance/lean4/FQCD/StrongCouplingAreaLaw.contract.score.yaml"
     assert fqcd_rec in by_rel
@@ -148,7 +148,7 @@ def test_t4_03_lean4_history_preservation_and_case_parity_replay(
         == []
     )
 
-    # Check all 3,648 Lean files resolve cleanly
+    # Check the placed Lean corpus resolves cleanly
     failures: list[str] = []
     for src, src_sha in sorted(sha_by_rel.items()):
         rec_rel = expected_lean_record_rel(src, sibling_set)
@@ -226,7 +226,7 @@ def test_t4_05_cross_corpus_provenance_vertical_slice(
     require_deliverable(dag_master_extract_loaded, "dag_master_extract.yaml", repo_root / "dag_master_extract.yaml")
 
     sibling_set = set(lean_corpus["git_lean_all"])
-    lean_src = "lean4/FQCD/StrongCouplingAreaLaw.lean"
+    lean_src = "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean"
     lean_rec = expected_lean_record_rel(lean_src, sibling_set)
     assert lean_rec in lean_records_loaded["by_rel"]
 

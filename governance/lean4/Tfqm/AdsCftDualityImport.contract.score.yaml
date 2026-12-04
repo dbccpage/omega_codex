@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/AdsCftDualityImport.lean",
+  "artifact": "fm/lean/Math/Tfqm/AdsCftDualityImport.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/AdsCftDualityImport.lean",
+      "path": "fm/lean/Math/Tfqm/AdsCftDualityImport.lean",
       "sha256": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b",
       "language": "Lean 4"
     },
@@ -50,7 +50,7 @@
       "boundary_annihilator_obstruction"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/AdsCftDualityImport.lean at sha256 19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/AdsCftDualityImport.lean at sha256 19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -59,7 +59,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/AdsCftDualityImport.lean",
+        "path": "fm/lean/Math/Tfqm/AdsCftDualityImport.lean",
         "sha256": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b"
       }
     ]
@@ -298,10 +298,80 @@
       "original_paths": [
         "lean4/Tfqm/AdsCftDualityImport.lean"
       ]
+    },
+    {
+      "bytes": 2151,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/AdsCftDualityImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/AdsCftDualityImport.lean\",\n    \"sha256\": \"19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:AdsCftDualityImport\",\n  \"symbols\": [\n    \"gkpwMassSq\",\n    \"shadowDimension\",\n    \"gkpwDiscriminant\",\n    \"bfBound\",\n    \"gkpwRootPlus\",\n    \"gkpwRootMinus\",\n    \"shadowDimension_involutive\",\n    \"shadowDimension_sum\",\n    \"gkpwMassSq_shadow_eq\",\n    \"gkpw_vieta_product\",\n    \"gkpw_completed_square\",\n    \"gkpw_roots_from_square_discriminant\",\n    \"bf_bound_iff_discriminant_nonneg\",\n    \"bf_saturation_double_root\",\n    \"gkpwMassSq_ge_bfBound\",\n    \"no_rational_root_below_bf_bound\",\n    \"recorded_ads5_and_ads3_gkpw_points\",\n    \"tHooftCoupling\",\n    \"ribbonEulerChar\",\n    \"closedSurfaceEulerChar\",\n    \"ribbonDoubleLineWeight\",\n    \"thooft_factorization\",\n    \"thooft_planar_vs_torus_suppression\",\n    \"recorded_thooft_and_gauge_counts\",\n    \"bulkPushforward\",\n    \"boundaryPullback\",\n    \"quadExpectation\",\n    \"pullback_pushforward_id\",\n    \"pushforward_mul_of_isometry\",\n    \"correlator_dictionary_pullback\",\n    \"correlator_dictionary_match\",\n    \"codeIsometry12\",\n    \"boundaryAnnihilator12\",\n    \"codeIsometry12_is_isometry\",\n    \"codeIsometry12_projector_ne_one\",\n    \"boundary_annihilator_obstruction\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/AdsCftDualityImport.lean at sha256 19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/AdsCftDualityImport.lean\",\n      \"sha256\": \"19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/AdsCftDualityImport.lean",
+          "sha256": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:AdsCftDualityImport",
+        "symbols": [
+          "gkpwMassSq",
+          "shadowDimension",
+          "gkpwDiscriminant",
+          "bfBound",
+          "gkpwRootPlus",
+          "gkpwRootMinus",
+          "shadowDimension_involutive",
+          "shadowDimension_sum",
+          "gkpwMassSq_shadow_eq",
+          "gkpw_vieta_product",
+          "gkpw_completed_square",
+          "gkpw_roots_from_square_discriminant",
+          "bf_bound_iff_discriminant_nonneg",
+          "bf_saturation_double_root",
+          "gkpwMassSq_ge_bfBound",
+          "no_rational_root_below_bf_bound",
+          "recorded_ads5_and_ads3_gkpw_points",
+          "tHooftCoupling",
+          "ribbonEulerChar",
+          "closedSurfaceEulerChar",
+          "ribbonDoubleLineWeight",
+          "thooft_factorization",
+          "thooft_planar_vs_torus_suppression",
+          "recorded_thooft_and_gauge_counts",
+          "bulkPushforward",
+          "boundaryPullback",
+          "quadExpectation",
+          "pullback_pushforward_id",
+          "pushforward_mul_of_isometry",
+          "correlator_dictionary_pullback",
+          "correlator_dictionary_match",
+          "codeIsometry12",
+          "boundaryAnnihilator12",
+          "codeIsometry12_is_isometry",
+          "codeIsometry12_projector_ne_one",
+          "boundary_annihilator_obstruction"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/AdsCftDualityImport.lean at sha256 19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/AdsCftDualityImport.lean",
+            "sha256": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b"
+          }
+        ]
+      },
+      "sha256": "05928b30e897025d3b7caee6bcd5f6c82b565623d225ba633ed0e0d09c120824"
     }
   ],
-  "current_contract": "e9470b092561f1f8965bc21b688ba2b8a634fbdbefa1e175c18e6f0ffee12764",
-  "current_scoring": "4632e12ac3106b24b1f024999202f1a0edafae4829a3a1c643f0d1c4c81d50ee",
+  "current_contract": "05928b30e897025d3b7caee6bcd5f6c82b565623d225ba633ed0e0d09c120824",
+  "current_scoring": "1160b28107f04c842b47b19c7c018fe556498c563d857f7e64ab47e44188ca74",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -553,6 +623,57 @@
       "original_paths": [
         "lean4/Tfqm/AdsCftDualityImport.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/AdsCftDualityImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/AdsCftDualityImport.lean\",\n    \"sha256\": \"19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 377,\n    \"size_bytes\": 17396,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 36\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/AdsCftDualityImport.lean\",\n      \"sha256\": \"19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/AdsCftDualityImport.lean",
+          "sha256": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 377,
+          "size_bytes": 17396,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 36
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/AdsCftDualityImport.lean",
+            "sha256": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b"
+          }
+        ]
+      },
+      "sha256": "1160b28107f04c842b47b19c7c018fe556498c563d857f7e64ab47e44188ca74"
     }
   ]
 }

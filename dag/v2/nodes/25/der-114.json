@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CycleL1Minimum.lean",
+      "file": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CycleL1Minimum",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_cycle_l1_minimum_verification.json",
@@ -128,31 +128,31 @@
     {
       "content_sha256": "18b9652804f24e66b5ef02d48b7a5bb8ed0cf6ff31021c41cddf4657ed378994",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
+      "path": "fm/lean/Studies/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalCycle.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/RationalCycle.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "d9cc68424c1298f401a3e06c09bb997b4fc5f718b849bf65b188b148a1ee8077",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Statements.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N06Wdp/LggrCochainRecovery/Statements.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "1c1bdd61e569c29637a9be9c50ace2b903efdba63e154b18eed699b5302d7a99",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N06Wdp/LggrCochainRecovery/Oracle.lean",
       "role": "document_reference"
     },
     {
@@ -276,8 +276,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/CycleL1Minimum.lean (core-only reconstruction of PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SparseLanding.lean and SparseLandingGeneral.lean, with the cycle, CUT and worked-example sources; structural obstruction over the class of all Int potentials on a k-cycle, a finite-sum inequality only, not a statement about any physical system). Task: zero the circulation h = sum of claims; comparison class: all Int potentials; cost measure: sum w_e*|c_e - (u_(e+1) - u_e)|. The coboundary sums to zero around the cycle (cobd_sum_zero); for 0 <= wmin <= w_e every potential costs at least wmin*|h| (cycle_lower_bound, from Obstruction.dual_certificate_lower_bound with the constant dual +-wmin); a potential with residual h on one edge j and zero elsewhere costs w_j*|h| (cycle_attained), so with a lightest edge the minimum is wmin*|h| (cycle_minimum), and for unit weights it is |h| (cycle_unit_minimum, any k including 0). If edge j is strictly lightest and w_j >= 0, every potential whose cost is w_j*|h| has residual h on j and zero elsewhere (cycle_unique_residual; the spec hypothesis h != 0 is unused and dropped; potentials are unique only up to an additive constant). Negative fixtures: on the unit triangle two potentials with different residuals both reach the minimum 4 (tie_two_minimisers), so the legacy nearest coboundary is not unique; on weights (1,2,2) the CUT residual costs 8 and the spread residual (2,1,1) costs 6 against the minimum 4 (cut_cost, proj_cost, cut_not_minimal, proj_not_minimal, cut_minimum_value, cut_unique_residual), while under unit weights the CUT costs 4, the unit-weight minimum (cut_unit_weights_cost, tie_two_minimisers); the vector (-1,-1,-1,0) fails conservation on the declared C4 (c4_dual_conservation_fails); a negative weight breaks the margin inequality (margin_needs_nonneg_weight). C4 fixture with edge 03 declared against the cycle direction: claims (2,-3,5,7), along-cycle claim -7 on edge 30, holonomy -3, potential (0,2,-1,4) leaves residual (0,0,0,3) at cost 3, dual (-1,-1,-1,1) is box-feasible, conserved at every vertex and pairs with the claims to 3 (c4_along_edge3, c4_potential_residual, c4_cost_three, c4_minimum, c4_dual_feasible, c4_constant_dual). Margin lemma with supplied sign and support bits: margin <= directional derivative for nonnegative weights (margin_le_dirDeriv, dirDeriv_pos). Cites WdpBatch9.weighted_l1_unique_minimal_mass_concentration as the k = 4 nonnegative-residual case, without importing it. Differences from the source: Int weights with 0 <= wmin, general k, no h != 0; the sign bit is arbitrary data. Admissions: Lean core host, additive cost target, chosen carrier of Nat-indexed Int functions. OPEN/OWED: rational uniqueness is not yet transported; arbitrary real-valued statements require a separate argument; the legacy convexity closure of the uniqueness prose; graphs other than the cycle. The LGGR C17 recovery in lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalCycle.lean formally lifts the lower bound and attainment to every rational potential on every finite nonempty rational weighted cycle, with arbitrary edge orientations, a supplied minimum-weight index and nonnegative minimum weight. It applies the existing integer cycle_lower_bound and cycle_attained through DER-219 finite_common_scale (a common-denominator helper, not its minimax conclusion) and DER-115 rational finite sums; weighted cost scales by the square of the denominator. All source integer circulation conjuncts and the DER-208 unfilled-triangle witness are recovered separately. Thirteen result declarations across the shared C15-C18 package have actual propext/Quot.sound audits. Native Lean executes 1116 rational cycle and 603 forest cases against exact Rust LP, certificate and original source-monitor outputs, with rejected mutations. Positive-weight runtime admission is narrower than the nonnegative-weight theorem. Single-cycle minima do not add on overlapping cycles; the shared-edge counterexample is checked. Rational uniqueness, arbitrary real data and general-graph minima remain open; no new DAG node or LGGR retirement.",
-  "statement_sha256": "04531f4afc8cecb4bc15f2e15162cf41257bb5d33e2e4d8aa571c73abdcba216",
+  "statement": "In fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean (core-only reconstruction of PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SparseLanding.lean and SparseLandingGeneral.lean, with the cycle, CUT and worked-example sources; structural obstruction over the class of all Int potentials on a k-cycle, a finite-sum inequality only, not a statement about any physical system). Task: zero the circulation h = sum of claims; comparison class: all Int potentials; cost measure: sum w_e*|c_e - (u_(e+1) - u_e)|. The coboundary sums to zero around the cycle (cobd_sum_zero); for 0 <= wmin <= w_e every potential costs at least wmin*|h| (cycle_lower_bound, from Obstruction.dual_certificate_lower_bound with the constant dual +-wmin); a potential with residual h on one edge j and zero elsewhere costs w_j*|h| (cycle_attained), so with a lightest edge the minimum is wmin*|h| (cycle_minimum), and for unit weights it is |h| (cycle_unit_minimum, any k including 0). If edge j is strictly lightest and w_j >= 0, every potential whose cost is w_j*|h| has residual h on j and zero elsewhere (cycle_unique_residual; the spec hypothesis h != 0 is unused and dropped; potentials are unique only up to an additive constant). Negative fixtures: on the unit triangle two potentials with different residuals both reach the minimum 4 (tie_two_minimisers), so the legacy nearest coboundary is not unique; on weights (1,2,2) the CUT residual costs 8 and the spread residual (2,1,1) costs 6 against the minimum 4 (cut_cost, proj_cost, cut_not_minimal, proj_not_minimal, cut_minimum_value, cut_unique_residual), while under unit weights the CUT costs 4, the unit-weight minimum (cut_unit_weights_cost, tie_two_minimisers); the vector (-1,-1,-1,0) fails conservation on the declared C4 (c4_dual_conservation_fails); a negative weight breaks the margin inequality (margin_needs_nonneg_weight). C4 fixture with edge 03 declared against the cycle direction: claims (2,-3,5,7), along-cycle claim -7 on edge 30, holonomy -3, potential (0,2,-1,4) leaves residual (0,0,0,3) at cost 3, dual (-1,-1,-1,1) is box-feasible, conserved at every vertex and pairs with the claims to 3 (c4_along_edge3, c4_potential_residual, c4_cost_three, c4_minimum, c4_dual_feasible, c4_constant_dual). Margin lemma with supplied sign and support bits: margin <= directional derivative for nonnegative weights (margin_le_dirDeriv, dirDeriv_pos). Cites WdpBatch9.weighted_l1_unique_minimal_mass_concentration as the k = 4 nonnegative-residual case, without importing it. Differences from the source: Int weights with 0 <= wmin, general k, no h != 0; the sign bit is arbitrary data. Admissions: Lean core host, additive cost target, chosen carrier of Nat-indexed Int functions. OPEN/OWED: rational uniqueness is not yet transported; arbitrary real-valued statements require a separate argument; the legacy convexity closure of the uniqueness prose; graphs other than the cycle. The LGGR C17 recovery in fm/lean/Math/AlgebraicTopology/RationalCycle.lean formally lifts the lower bound and attainment to every rational potential on every finite nonempty rational weighted cycle, with arbitrary edge orientations, a supplied minimum-weight index and nonnegative minimum weight. It applies the existing integer cycle_lower_bound and cycle_attained through DER-219 finite_common_scale (a common-denominator helper, not its minimax conclusion) and DER-115 rational finite sums; weighted cost scales by the square of the denominator. All source integer circulation conjuncts and the DER-208 unfilled-triangle witness are recovered separately. Thirteen result declarations across the shared C15-C18 package have actual propext/Quot.sound audits. Native Lean executes 1116 rational cycle and 603 forest cases against exact Rust LP, certificate and original source-monitor outputs, with rejected mutations. Positive-weight runtime admission is narrower than the nonnegative-weight theorem. Single-cycle minima do not add on overlapping cycles; the shared-edge counterexample is checked. Rational uniqueness, arbitrary real data and general-graph minima remain open; no new DAG node or LGGR retirement.",
+  "statement_sha256": "c2e8078141e36df54ead695cc8c89fa632aa9ef209a0cfc4f9327e4917c0da64",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -9,7 +9,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/GenesisIsoTransport.lean";
+const SOURCE: &str = "fm/lean/WitnessedDifference/GenesisIsoTransport.lean";
 const STEM: &str = "GenesisIsoTransport";
 
 /// (label, original text, mutated text)

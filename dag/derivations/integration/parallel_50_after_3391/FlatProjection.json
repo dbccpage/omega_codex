@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/FlatProjection.lean",
+  "source": "fm/lean/Math/Reasoning/FlatProjection.lean",
   "source_sha256": "f2934478f06df9e3231c47fa3c99c6950ed8531b1a036498a2c74a46b387b552",
   "direct_imports": {
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27"
+    "fm/lean/Math/Algebra/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27"
   },
   "import_closure": {
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27"
+    "fm/lean/Math/Algebra/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -59,7 +59,7 @@ for _ in range(300):
 print("4. Englert pure-marker case: V^2 + D^2 = 1 with V=|<dL|dR>|, D=sqrt(1-|<dL|dR>|^2) OK")
 
 # 5. Hadamard interferometer (repo witness): weights identical before mixing, different after
-H=np.array([[1,1],[1,-1]])          # unnormalized, as in lean4/InterferenceNonDescent.lean
+H=np.array([[1,1],[1,-1]])          # unnormalized, as in fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean
 for v,name in [((1,1),"(1,1)"),((1,-1),"(1,-1)")]:
     v=np.array(v); w=np.abs(v)**2; out=H@v; wout=np.abs(out)**2
     print(f"5. {name}: weights before mixing {tuple(w)}, after Hadamard mixing {tuple(wout)}")

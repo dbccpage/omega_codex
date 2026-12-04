@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeOne/Grammar.lean",
+  "artifact": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeOne/Grammar.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
       "sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/Grammar.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeOne/Grammar.lean",
+        "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
         "sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeOne/Grammar.lean (45 lines, 2304 bytes): 4 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean (45 lines, 2304 bytes): 4 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -68,10 +68,47 @@
         ]
       },
       "sha256": "ebd911ce908b304b5d74583068ef8ba4ed32bd018faf643d3afa0fc584d2a3c4"
+    },
+    {
+      "bytes": 1229,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean\",\n    \"sha256\": \"e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/Grammar.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean\",\n      \"sha256\": \"e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean (45 lines, 2304 bytes): 4 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"expressivity_norm_le_grammar_ceiling_laws\",\n    \"expressivityNorm_le_length_mul_cap\",\n    \"replay_fidelity_clause_iff_laws\",\n    \"fixed_alphabet_nesting_preserves_declarations_laws\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
+          "sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/Grammar.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
+            "sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean (45 lines, 2304 bytes): 4 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "expressivity_norm_le_grammar_ceiling_laws",
+          "expressivityNorm_le_length_mul_cap",
+          "replay_fidelity_clause_iff_laws",
+          "fixed_alphabet_nesting_preserves_declarations_laws"
+        ]
+      },
+      "sha256": "c974b2dd7abd799f1aa9501befff39c69c504509fb504544297a74fe9dd3d521"
     }
   ],
-  "current_contract": "ebd911ce908b304b5d74583068ef8ba4ed32bd018faf643d3afa0fc584d2a3c4",
-  "current_scoring": "1373015ed00d0c105a6e4fd0ac760dd436a8259527af7fc7d643f9b3d3efe0a9",
+  "current_contract": "c974b2dd7abd799f1aa9501befff39c69c504509fb504544297a74fe9dd3d521",
+  "current_scoring": "6b2d1b1fadb363ddfc5831f66616d692e34b4638108ba212590f7cc4ce9280d3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -125,6 +162,56 @@
         "score_token": null
       },
       "sha256": "1373015ed00d0c105a6e4fd0ac760dd436a8259527af7fc7d643f9b3d3efe0a9"
+    },
+    {
+      "bytes": 1038,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean\",\n    \"sha256\": \"e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean\",\n      \"sha256\": \"e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 45,\n    \"size_bytes\": 2304,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
+          "sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
+            "sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 45,
+          "size_bytes": 2304,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "6b2d1b1fadb363ddfc5831f66616d692e34b4638108ba212590f7cc4ce9280d3"
     }
   ]
 }

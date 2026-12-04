@@ -10,7 +10,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/HollowSphereDualities.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/HollowSphereDualities.lean";
 const STEM: &str = "HollowSphereDualities";
 
 /// (label, original text, mutated text)

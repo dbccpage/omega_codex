@@ -17,7 +17,7 @@ Claimed: lineons confined to 1D hinge lines cannot exchange without collision, s
 Give a fermionic fracton Hamiltonian, its declared representation and show all path weights nonnegative, including lineons on intersecting hinges; ledger GIN-C24 withdraws the fixture reading.
 
 ### Witness Audit
-Formally proved in Lean 4 (lean4/FoliatedFracton2Gauge.lean) with zero sorry and standard axioms only: 1D collision-avoiding paths preserve relative ordering and forbid exchange without collision, while intersecting anticommuting 2x2 Pauli holonomies (AB = -BA) yield commutator trace -2 (contrasted with non-commuting SU(2) counterexamples with positive trace 14/25) and 3-prong multi-hinge Y-junctions admit a 6-step collision-free exchange unless hinge-axis conservation holds. Reference implementation and test suite verified in Python (code/python/src/fsp/foliated_fracton_2gauge_defects.py) and Rust (code/rust/src/fsp/foliated_fracton_lineon.rs), plus standalone check script (dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py).
+Formally proved in Lean 4 (fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean) with zero sorry and standard axioms only: 1D collision-avoiding paths preserve relative ordering and forbid exchange without collision, while intersecting anticommuting 2x2 Pauli holonomies (AB = -BA) yield commutator trace -2 (contrasted with non-commuting SU(2) counterexamples with positive trace 14/25) and 3-prong multi-hinge Y-junctions admit a 6-step collision-free exchange unless hinge-axis conservation holds. Reference implementation and test suite verified in Python (code/python/src/fsp/foliated_fracton_2gauge_defects.py) and Rust (code/rust/src/fsp/foliated_fracton_lineon.rs), plus standalone check script (dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py).
 
 ---
 
@@ -28,18 +28,18 @@ Formally proved in Lean 4 (lean4/FoliatedFracton2Gauge.lean) with zero sorry and
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two`
-- `lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two`
+- `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample`
 
 ### Rust Certifiers
 - `code/rust/src/fsp/foliated_fracton_lineon.rs`

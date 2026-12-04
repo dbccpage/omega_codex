@@ -25,7 +25,7 @@ def recorded_checkout():
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copyfile(root / rel, dest)
         # This copy was already the registered module before the layout change.
-        shutil.copyfile(root / "lean4/Owe200/ForkQuotient.lean", review / "ForkQuotient.lean")
+        shutil.copyfile(root / "fm/lean/Math/Owe200/ForkQuotient.lean", review / "ForkQuotient.lean")
         yield review
 
 

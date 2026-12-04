@@ -34,12 +34,12 @@ Cited NonAbelianGaugeSigns.lean::imaginary_chemical_potential_positivity does no
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FermionSignImaginaryMuRealDet.lean::staggered_adjoint`
-- `lean4/FermionSignImaginaryMuRealDet.lean::det_real_of_involution`
-- `lean4/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg`
-- `lean4/FermionSignImaginaryMuRealDet.lean::staggered_det_pos`
-- `lean4/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative`
-- `lean4/FermionSignImaginaryMuRealDet.lean::centerSum_periodic`
+- `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_adjoint`
+- `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::det_real_of_involution`
+- `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg`
+- `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_det_pos`
+- `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative`
+- `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::centerSum_periodic`
 
 ### Rust Certifiers
 - *none*

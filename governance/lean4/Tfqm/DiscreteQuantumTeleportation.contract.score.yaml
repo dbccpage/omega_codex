@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DiscreteQuantumTeleportation.lean",
+  "artifact": "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DiscreteQuantumTeleportation.lean",
+      "path": "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean",
       "sha256": "6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c",
       "language": "Lean 4"
     },
@@ -34,7 +34,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DiscreteQuantumTeleportation.lean at sha256 6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean at sha256 6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -43,7 +43,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DiscreteQuantumTeleportation.lean",
+        "path": "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean",
         "sha256": "6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c"
       }
     ]
@@ -238,10 +238,64 @@
       "original_paths": [
         "lean4/Tfqm/DiscreteQuantumTeleportation.lean"
       ]
+    },
+    {
+      "bytes": 1541,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean\",\n    \"sha256\": \"6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DiscreteQuantumTeleportation\",\n  \"symbols\": [\n    \"Mat2\",\n    \"mul\",\n    \"eye2\",\n    \"sigmaX\",\n    \"sigmaZ\",\n    \"sigmaXZ\",\n    \"sigmaZX\",\n    \"sigma_x_squared\",\n    \"sigma_z_squared\",\n    \"zx_xz_product\",\n    \"TeleportOutcome\",\n    \"bobChannel\",\n    \"bobRecovery\",\n    \"branch00_exact_recovery\",\n    \"branch01_exact_recovery\",\n    \"branch10_exact_recovery\",\n    \"branch11_exact_recovery\",\n    \"all_branches_teleport_identity\",\n    \"classical_bit_capacity\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean at sha256 6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean\",\n      \"sha256\": \"6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean",
+          "sha256": "6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DiscreteQuantumTeleportation",
+        "symbols": [
+          "Mat2",
+          "mul",
+          "eye2",
+          "sigmaX",
+          "sigmaZ",
+          "sigmaXZ",
+          "sigmaZX",
+          "sigma_x_squared",
+          "sigma_z_squared",
+          "zx_xz_product",
+          "TeleportOutcome",
+          "bobChannel",
+          "bobRecovery",
+          "branch00_exact_recovery",
+          "branch01_exact_recovery",
+          "branch10_exact_recovery",
+          "branch11_exact_recovery",
+          "all_branches_teleport_identity",
+          "classical_bit_capacity",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean at sha256 6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean",
+            "sha256": "6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c"
+          }
+        ]
+      },
+      "sha256": "6d072e38992885835e5634ad4e37bdb1169de1808d999cb73a276448de52fa64"
     }
   ],
-  "current_contract": "2593ea077263bad536b9a90630594116abef7628f6a08db0efb7c73859e32534",
-  "current_scoring": "3bf46439b5950e36f6adbd7876ca91d72afa9dd4d035f379a6b2723bed4d91af",
+  "current_contract": "6d072e38992885835e5634ad4e37bdb1169de1808d999cb73a276448de52fa64",
+  "current_scoring": "45b7a9ca5e2a37c5c4eb4f3cfebb76d71828e1e17a4ea4958113480bf2c70fac",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -457,6 +511,57 @@
       "original_paths": [
         "lean4/Tfqm/DiscreteQuantumTeleportation.lean"
       ]
+    },
+    {
+      "bytes": 1184,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean\",\n    \"sha256\": \"6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 74,\n    \"size_bytes\": 2382,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 20\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean\",\n      \"sha256\": \"6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean",
+          "sha256": "6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 74,
+          "size_bytes": 2382,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 20
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DiscreteQuantumTeleportation.lean",
+            "sha256": "6a1b48567ad827b10b6bdbba95b84d5daa6cf51bffbe2a0f707469f66a288c7c"
+          }
+        ]
+      },
+      "sha256": "45b7a9ca5e2a37c5c4eb4f3cfebb76d71828e1e17a4ea4958113480bf2c70fac"
     }
   ]
 }

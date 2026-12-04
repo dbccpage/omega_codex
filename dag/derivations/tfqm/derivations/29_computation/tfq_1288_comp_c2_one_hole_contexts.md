@@ -31,11 +31,11 @@ oneHole_iff_split is an iff by induction on the slot list; ofSplit_injective is 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::oneHole_iff_split`
-- `lean4/GenesisComputation.lean::ofSplit_injective`
-- `lean4/GenesisComputation.lean::plug1_ofSplit`
-- `lean4/GenesisComputation.lean::holes_ofSplit`
-- `lean4/GenesisComputation.lean::plug1_ofSplit_eq_plug`
+- `fm/lean/Studies/GenesisComputation.lean::oneHole_iff_split`
+- `fm/lean/Studies/GenesisComputation.lean::ofSplit_injective`
+- `fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit`
+- `fm/lean/Studies/GenesisComputation.lean::holes_ofSplit`
+- `fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit_eq_plug`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::contexts`
@@ -59,4 +59,4 @@ oneHole_iff_split is an iff by induction on the slot list; ofSplit_injective is 
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:68-74`
-  - `lean4/GenesisComputation.lean:402-432`
+  - `fm/lean/Studies/GenesisComputation.lean:402-432`

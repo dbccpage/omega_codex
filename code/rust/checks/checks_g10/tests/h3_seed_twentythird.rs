@@ -155,7 +155,7 @@ fn code_without_comments(text: &str) -> String {
 
 #[test]
 fn module_names_map_and_the_two_phi1_readings() {
-    let path = codex_check_common::repo_path("lean4/WitnessedDifference/H3SeedTwentythird.lean");
+    let path = codex_check_common::repo_path("fm/lean/WitnessedDifference/H3SeedTwentythird.lean");
     let text = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display()));
     let text = text.replace("\r\n", "\n");
     for needle in [
@@ -197,7 +197,7 @@ fn module_names_map_and_the_two_phi1_readings() {
     assert!(!body.contains("sorry"), "sorry is not a proof");
     assert!(!body.contains("admit"), "admit is not a proof");
     assert!(!text.contains("import Mathlib"));
-    let der97 = codex_check_common::repo_path("lean4/WitnessedDifference/GaugeCostDistance.lean");
+    let der97 = codex_check_common::repo_path("fm/lean/WitnessedDifference/GaugeCostDistance.lean");
     let host = std::fs::read_to_string(&der97).unwrap_or_else(|e| panic!("{}: {e}", der97.display()));
     assert!(!host.contains("Twentythird/Map.lean"), "DER-97 does not name Map.lean");
     assert!(host.contains("no equality with"), "DER-97 records that Phi_1 is unstated");

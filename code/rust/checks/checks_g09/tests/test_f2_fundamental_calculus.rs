@@ -8,7 +8,7 @@ use std::{process::Command, sync::Once, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_fundamental_calculus";
 const H: Harness = Harness::new(
-    "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+    "fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean",
     "FundamentalCalculusMutant.lean",
 );
 const MUTANTS: &[Mutation] = &[
@@ -82,7 +82,7 @@ const MUTANTS: &[Mutation] = &[
 ];
 
 const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v22/f2_fundamental_calculus.json";
-const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean";
+const ORACLE_SOURCE: &str = "fm/lean/ProofChecks/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
     lggr_custody::read_verified_input(root, REPLAY_MANIFEST, ORACLE_SOURCE)
@@ -155,7 +155,7 @@ fn source_custody_and_anchors() {
         "code/rust/checks/checks_g09/lean_mutation.rs",
         "code/rust/checks/common/lib.rs",
         "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
-        "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+        "fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean",
         "dag/derivations/09_information/f2_interval_domain/sources.json",
     ].into_iter().map(str::to_owned).collect();
     for name in [
@@ -171,7 +171,7 @@ fn source_custody_and_anchors() {
     ] {
         expected.insert(format!("lean4/WitnessedDifference/{name}.lean"));
     }
-    expected.insert("lean4/WitnessedDifference/F2/FundamentalCalculus.lean".to_owned());
+    expected.insert("fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean".to_owned());
     for name in [
         "axioms.txt",
         "theorem_types.txt",

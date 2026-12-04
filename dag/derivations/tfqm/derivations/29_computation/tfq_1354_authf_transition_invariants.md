@@ -31,10 +31,10 @@ Case analysis on four constructors with rfl; axiom-free.
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract`
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace`
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract`
-- `lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract`
+- `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract`
 
 ### Rust Certifiers
 - *none*
@@ -56,8 +56,8 @@ Case analysis on four constructors with rfl; axiom-free.
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/TapeTransition.lean:119-125`
-  - `lean4/AuthIncompleteness/TapeTransition.lean:129-132`
-  - `lean4/AuthIncompleteness/TapeTransition.lean:136-139`
-  - `lean4/AuthIncompleteness/TapeTransition.lean:142-147`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:119-125`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:129-132`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:136-139`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:142-147`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:83-83`

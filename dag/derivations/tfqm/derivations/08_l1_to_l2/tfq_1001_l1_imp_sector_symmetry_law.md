@@ -35,21 +35,21 @@ Supplied law of the quadratic readout in dag/derivations/evidence/results/L1-IMP
 - `lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.Generated`
 - `lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.invariant_of_generated`
 - `lean4/SectorFormUniqueness.lean::InnerProductFinite.SectorForm.diag_const_of_transitive`
-- `lean4/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Invariant`
-- `lean4/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Generated`
-- `lean4/PermutationUnitary.lean::HilbertWalk.PermutationUnitary.permutation_isometry`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.Invariant`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.TransitiveOn`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.Generated`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.InSameOrbit`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_on_orbit`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive_generated`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one_generated`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_2`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_3`
-- `lean4/L1SectorSymmetry.lean::L1SectorSymmetry.unif12_not_sectorAdditive`
+- `fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Invariant`
+- `fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean::InnerProductFinite.HermitianSectorForm.Generated`
+- `fm/lean/Math/LinearAlgebra/PermutationUnitary.lean::HilbertWalk.PermutationUnitary.permutation_isometry`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.Invariant`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.TransitiveOn`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.Generated`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.InSameOrbit`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_on_orbit`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive_generated`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.diag_const_of_transitive`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one_generated`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.eq_smul_one`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_2`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.distinguished_labels_break_uniqueness_3`
+- `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean::L1SectorSymmetry.unif12_not_sectorAdditive`
 
 ### Rust Certifiers
 - `code/rust/src/qm/inner_product_uniqueness.rs::invariance_certificate`
@@ -68,7 +68,7 @@ Supplied law of the quadratic readout in dag/derivations/evidence/results/L1-IMP
 - **Cited Sources**:
   - `dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md`
   - `dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/review.md`
-  - `lean4/PermutationUnitary.lean`
+  - `fm/lean/Math/LinearAlgebra/PermutationUnitary.lean`
   - `dag/derivations/independent/l1-imp-sector-symmetry-law.md`
   - `dag/derivations/08_l1_to_l2/checks/l1-imp-sector-symmetry-law.py`
   - `dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json`

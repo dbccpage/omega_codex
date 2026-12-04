@@ -34,8 +34,8 @@ The two existing theorems state exactly these identities by ext and grind over R
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent`
-- `lean4/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one`
 
 ### Rust Certifiers
 - *none*
@@ -44,7 +44,7 @@ The two existing theorems state exactly these identities by ext and grind over R
 - `code/rust/src/ravera_dfm/lib.rs::pillar6`
 
 ### Cited by the source, not in this checkout
-- `external:lean4/RaveraDfmFiniteToContinuum.lean::weinberg_rational_projectors_and_custodial_rho_one (name cited by the dossier; no such declaration in the file)`
+- `external:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::weinberg_rational_projectors_and_custodial_rho_one (name cited by the dossier; no such declaration in the file)`
 
 ---
 
@@ -58,4 +58,4 @@ The two existing theorems state exactly these identities by ext and grind over R
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:174-176`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:70-111`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:70-111`

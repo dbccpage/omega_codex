@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/MixingObstruction.lean",
+  "artifact": "fm/lean/Math/Tfqm/MixingObstruction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/MixingObstruction.lean",
+      "path": "fm/lean/Math/Tfqm/MixingObstruction.lean",
       "sha256": "c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962",
       "language": "Lean 4"
     },
@@ -21,7 +21,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/MixingObstruction.lean at sha256 c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/MixingObstruction.lean at sha256 c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -30,7 +30,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/MixingObstruction.lean",
+        "path": "fm/lean/Math/Tfqm/MixingObstruction.lean",
         "sha256": "c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962"
       }
     ]
@@ -155,10 +155,51 @@
       "original_paths": [
         "lean4/Tfqm/MixingObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1204,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/MixingObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/MixingObstruction.lean\",\n    \"sha256\": \"c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:MixingObstruction\",\n  \"symbols\": [\n    \"mix\",\n    \"mixedReadout\",\n    \"mix_psi1\",\n    \"mix_psi2\",\n    \"mix_separates\",\n    \"no_descent_through_quotient\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/MixingObstruction.lean at sha256 c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/MixingObstruction.lean\",\n      \"sha256\": \"c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/MixingObstruction.lean",
+          "sha256": "c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:MixingObstruction",
+        "symbols": [
+          "mix",
+          "mixedReadout",
+          "mix_psi1",
+          "mix_psi2",
+          "mix_separates",
+          "no_descent_through_quotient",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/MixingObstruction.lean at sha256 c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/MixingObstruction.lean",
+            "sha256": "c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962"
+          }
+        ]
+      },
+      "sha256": "89044675291a9d4c06f02d9d8efee0aa628ebd467aef96e8ae378fe1426b1df4"
     }
   ],
-  "current_contract": "6f4a6fa3a5e8983bac6eae1e2e83bcaf2329165efecb5bb5130ae1a9339f8439",
-  "current_scoring": "36b200560edcc19ed298e78dc288d33c7eaa70373f8f99593f98cd5b658b8afb",
+  "current_contract": "89044675291a9d4c06f02d9d8efee0aa628ebd467aef96e8ae378fe1426b1df4",
+  "current_scoring": "dd5e6574e6a7615b58f462ca7aa7009fa25998019919b5f15c75657750d46cb6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -315,6 +356,57 @@
       "original_paths": [
         "lean4/Tfqm/MixingObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/MixingObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/MixingObstruction.lean\",\n    \"sha256\": \"c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 43,\n    \"size_bytes\": 1527,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/MixingObstruction.lean\",\n      \"sha256\": \"c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/MixingObstruction.lean",
+          "sha256": "c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 43,
+          "size_bytes": 1527,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/MixingObstruction.lean",
+            "sha256": "c24133e10b9a38a71aec639773abf5d974b75dfb18632cfced0ab8f42c1c8962"
+          }
+        ]
+      },
+      "sha256": "dd5e6574e6a7615b58f462ca7aa7009fa25998019919b5f15c75657750d46cb6"
     }
   ]
 }

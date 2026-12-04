@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FrustratedSpectrumObstruction.lean",
+  "artifact": "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FrustratedSpectrumObstruction.lean",
+      "path": "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean",
       "sha256": "db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "disjoint_pair_residual_nonzero"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FrustratedSpectrumObstruction.lean at sha256 db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean at sha256 db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,7 +31,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FrustratedSpectrumObstruction.lean",
+        "path": "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean",
         "sha256": "db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6"
       }
     ]
@@ -158,10 +158,52 @@
       "original_paths": [
         "lean4/Tfqm/FrustratedSpectrumObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1338,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean\",\n    \"sha256\": \"db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FrustratedSpectrumObstruction\",\n  \"symbols\": [\n    \"JwSign\",\n    \"toInt\",\n    \"TrotterPath\",\n    \"BipartiteInvolution\",\n    \"bipartite_pair_exact_cancellation\",\n    \"DisjointWeightSpectra\",\n    \"disjoint_spectra_obstructs_involution\",\n    \"disjoint_pair_residual_nonzero\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean at sha256 db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean\",\n      \"sha256\": \"db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean",
+          "sha256": "db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FrustratedSpectrumObstruction",
+        "symbols": [
+          "JwSign",
+          "toInt",
+          "TrotterPath",
+          "BipartiteInvolution",
+          "bipartite_pair_exact_cancellation",
+          "DisjointWeightSpectra",
+          "disjoint_spectra_obstructs_involution",
+          "disjoint_pair_residual_nonzero"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean at sha256 db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean",
+            "sha256": "db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6"
+          }
+        ]
+      },
+      "sha256": "bc3a1a58186eb330a1813aa985291c43a21847d9faaa2a332c52a08fda700005"
     }
   ],
-  "current_contract": "a35187a692f52f6f154eb991afc1eaa2b36d36a8dec9cee8c75085020fef87c9",
-  "current_scoring": "aa7a1c08a150053f6f8126a8f263cf6bdf55348b6e9fbfc9d480bef868ba1d4a",
+  "current_contract": "bc3a1a58186eb330a1813aa985291c43a21847d9faaa2a332c52a08fda700005",
+  "current_scoring": "22e42e70592aac6aa22842cb139829e8e7554408b1fa5a76391ef73304a27834",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -318,6 +360,57 @@
       "original_paths": [
         "lean4/Tfqm/FrustratedSpectrumObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1185,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean\",\n    \"sha256\": \"db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 69,\n    \"size_bytes\": 2113,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean\",\n      \"sha256\": \"db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean",
+          "sha256": "db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 69,
+          "size_bytes": 2113,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrustratedSpectrumObstruction.lean",
+            "sha256": "db20364a976b092df741cdf603bbd932bcf14927e6fae15cc3deac4d4b2bafb6"
+          }
+        ]
+      },
+      "sha256": "22e42e70592aac6aa22842cb139829e8e7554408b1fa5a76391ef73304a27834"
     }
   ]
 }

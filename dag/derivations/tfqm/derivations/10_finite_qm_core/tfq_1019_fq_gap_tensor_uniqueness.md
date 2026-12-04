@@ -46,8 +46,8 @@ The 20261019 scope audit remains a determinant obstruction on a supplied rationa
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance`
 - `lean4/TensorUniquenessOuterProducts.lean::TensorUniquenessOuterProducts.outerDet`
 - `lean4/TensorUniquenessOuterProducts.lean::TensorUniquenessOuterProducts.identityDet`
 - `lean4/TensorUniquenessOuterProducts.lean::TensorUniquenessOuterProducts.identityNotOuter`

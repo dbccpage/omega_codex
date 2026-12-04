@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "file": "fm/lean/Reasoning/RecoveredStructures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RecoveredStructures",
       "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
@@ -38,13 +38,13 @@
     {
       "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Laws.lean",
+      "path": "fm/lean/Math/Algebra/ExactRat/Laws.lean",
       "role": "document_reference"
     }
   ],

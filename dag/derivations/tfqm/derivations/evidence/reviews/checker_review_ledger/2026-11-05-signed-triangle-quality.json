@@ -139,6 +139,6 @@
     "dag/derivations/implementation/mypy.ini": "5165f5293fae5f397d99c840184e5a118ce2a0559c178865285082fa91c05bb0",
     "dag/derivations/implementation/checker_tests/requirements.txt": "848c6eb21f30cb102a66ce71d54cf36772929aaef549aeb51e07fe879061bbf4",
     "SCORING.md": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a",
-    "lean4/SignedTriangleSwitching.lean": "4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8"
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean": "4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8"
   }
 }

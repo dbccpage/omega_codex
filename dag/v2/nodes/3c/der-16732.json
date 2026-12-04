@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/StreamingRecovery.lean",
       "kind": "lean_decl",
       "module": "Reasoning.StreamingRecovery",
       "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",

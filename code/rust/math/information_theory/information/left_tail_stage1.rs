@@ -4,11 +4,11 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.LeftTailMinimality`
-//!   (`lean4/WitnessedDifference/LeftTailMinimality.lean`)
+//!   (`fm/lean/WitnessedDifference/LeftTailMinimality.lean`)
 //! - `WitnessedDifference.FormerTwonessBoundary`
-//!   (`lean4/WitnessedDifference/FormerTwonessBoundary.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/FormerTwonessBoundary.lean`)
 //! - `WitnessedDifference.ChoicePrinciplePrices`
-//!   (`lean4/WitnessedDifference/ChoicePrinciplePrices.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/ChoicePrinciplePrices.lean`)
 //!
 //! Legacy source: none. Integers only, zero floats, 100% checked arithmetic and
 //! `try_from` conversions returning [`Refused`]. Finite censuses check bounded

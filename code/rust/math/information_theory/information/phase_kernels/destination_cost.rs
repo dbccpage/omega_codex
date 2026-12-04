@@ -1,6 +1,6 @@
 //! DER-11512 (`OWE-9503`). Destination-indexed quadratic step cost on `Z/p`.
 //!
-//! Mirrors `lean4/PhaseKernels/DestinationCost.lean` (`dest_mass_keeping_iff`,
+//! Mirrors `fm/lean/Math/PhaseKernels/DestinationCost.lean` (`dest_mass_keeping_iff`,
 //! `dest_uniform_coefficient`, `dest_nonzero_coefficient`):
 //! For odd prime `p`, `K(y, x) = z^(alpha(x) * (x - y)^2)` (`z` of exact order `p` in `Z[z]`)
 //! keeps mass iff `alpha(x) == alpha(0) mod p` for all `x < p` and `alpha(0) != 0 mod p`

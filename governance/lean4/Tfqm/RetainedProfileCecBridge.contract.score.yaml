@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/RetainedProfileCecBridge.lean",
+  "artifact": "fm/lean/Tfqm/RetainedProfileCecBridge.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/RetainedProfileCecBridge.lean",
+      "path": "fm/lean/Tfqm/RetainedProfileCecBridge.lean",
       "sha256": "d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad",
       "language": "Lean 4"
     },
@@ -67,7 +67,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/RetainedProfileCecBridge.lean at sha256 d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/RetainedProfileCecBridge.lean at sha256 d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -76,7 +76,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/RetainedProfileCecBridge.lean",
+        "path": "fm/lean/Tfqm/RetainedProfileCecBridge.lean",
         "sha256": "d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad"
       }
     ]
@@ -337,10 +337,97 @@
       "original_paths": [
         "lean4/Tfqm/RetainedProfileCecBridge.lean"
       ]
+    },
+    {
+      "bytes": 2614,
+      "original_paths": [
+        "fm/lean/Tfqm/RetainedProfileCecBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/RetainedProfileCecBridge.lean\",\n    \"sha256\": \"d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:RetainedProfileCecBridge\",\n  \"symbols\": [\n    \"RetainedDiff\",\n    \"Protected\",\n    \"ProfileDifference\",\n    \"ZeroRel_r\",\n    \"ActiveObstruction\",\n    \"retainedDiff_zeroRel_protected_activeObstruction\",\n    \"boolRetainedDeclaration\",\n    \"boolConstantProfile\",\n    \"boolNeverProtected\",\n    \"unprotected_collapse_countermodel\",\n    \"Presentation\",\n    \"run\",\n    \"run_append\",\n    \"SameLevelRepair\",\n    \"SameLevelRepair.trans\",\n    \"sameLevelRepair_replays_in_same_carrier_and_signature\",\n    \"Terminal\",\n    \"TerminalEvidence\",\n    \"classifyTerminal\",\n    \"classifyTerminal_sameLevelRepair_iff\",\n    \"classifyTerminal_conservativeExtensionProposal_iff\",\n    \"classifyTerminal_typedRefusal_iff\",\n    \"classifyTerminal_total\",\n    \"classifyTerminal_exclusive\",\n    \"ConservativeExtensionCertificate\",\n    \"carrierEmbed_injective\",\n    \"signatureEmbed_injective\",\n    \"embedded_zeroRel_refines\",\n    \"embedded_nonzero_preserved\",\n    \"DemandFamily\",\n    \"DemandOrbitRel\",\n    \"demandOrbitRel_equivalence\",\n    \"demandOrbitSetoid\",\n    \"demandOrbit_step_congruent\",\n    \"DemandOrbitQuotient\",\n    \"demandOrbitClass\",\n    \"demandOrbitClass_eq_iff\",\n    \"quotientTransition\",\n    \"quotientTransition_carries_demandOrbitClass\",\n    \"ObserverExtension\",\n    \"ThreeState\",\n    \"baseProfile\",\n    \"refinementAProfile\",\n    \"refinementBProfile\",\n    \"forgetBool\",\n    \"refinementA\",\n    \"refinementB\",\n    \"refinement_profiles_not_related_by_postmap\",\n    \"nonunique_equalCost_extension_countermodel\",\n    \"ScopeFence\",\n    \"bridgeScope\",\n    \"bridgeScope_hardFalse\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/RetainedProfileCecBridge.lean at sha256 d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/RetainedProfileCecBridge.lean\",\n      \"sha256\": \"d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/RetainedProfileCecBridge.lean",
+          "sha256": "d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:RetainedProfileCecBridge",
+        "symbols": [
+          "RetainedDiff",
+          "Protected",
+          "ProfileDifference",
+          "ZeroRel_r",
+          "ActiveObstruction",
+          "retainedDiff_zeroRel_protected_activeObstruction",
+          "boolRetainedDeclaration",
+          "boolConstantProfile",
+          "boolNeverProtected",
+          "unprotected_collapse_countermodel",
+          "Presentation",
+          "run",
+          "run_append",
+          "SameLevelRepair",
+          "SameLevelRepair.trans",
+          "sameLevelRepair_replays_in_same_carrier_and_signature",
+          "Terminal",
+          "TerminalEvidence",
+          "classifyTerminal",
+          "classifyTerminal_sameLevelRepair_iff",
+          "classifyTerminal_conservativeExtensionProposal_iff",
+          "classifyTerminal_typedRefusal_iff",
+          "classifyTerminal_total",
+          "classifyTerminal_exclusive",
+          "ConservativeExtensionCertificate",
+          "carrierEmbed_injective",
+          "signatureEmbed_injective",
+          "embedded_zeroRel_refines",
+          "embedded_nonzero_preserved",
+          "DemandFamily",
+          "DemandOrbitRel",
+          "demandOrbitRel_equivalence",
+          "demandOrbitSetoid",
+          "demandOrbit_step_congruent",
+          "DemandOrbitQuotient",
+          "demandOrbitClass",
+          "demandOrbitClass_eq_iff",
+          "quotientTransition",
+          "quotientTransition_carries_demandOrbitClass",
+          "ObserverExtension",
+          "ThreeState",
+          "baseProfile",
+          "refinementAProfile",
+          "refinementBProfile",
+          "forgetBool",
+          "refinementA",
+          "refinementB",
+          "refinement_profiles_not_related_by_postmap",
+          "nonunique_equalCost_extension_countermodel",
+          "ScopeFence",
+          "bridgeScope",
+          "bridgeScope_hardFalse",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/RetainedProfileCecBridge.lean at sha256 d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/RetainedProfileCecBridge.lean",
+            "sha256": "d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad"
+          }
+        ]
+      },
+      "sha256": "42127293a76238edaac8ddb55243514202b6751b553b0b37faa965c6cd0fe50b"
     }
   ],
-  "current_contract": "0eff7e0c0c7348aadc76a9a2979bd741e3f58a1ec23bb69a3222a062b78f4055",
-  "current_scoring": "47893a4423f872eba7ade1de675b487b2e211826ab684ef204e473692d9b2469",
+  "current_contract": "42127293a76238edaac8ddb55243514202b6751b553b0b37faa965c6cd0fe50b",
+  "current_scoring": "bdbb6f3910b2e4fa25f35b256b4980316a4eb6355b23b620af391c2e2918f089",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -556,6 +643,57 @@
       "original_paths": [
         "lean4/Tfqm/RetainedProfileCecBridge.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Tfqm/RetainedProfileCecBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/RetainedProfileCecBridge.lean\",\n    \"sha256\": \"d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 451,\n    \"size_bytes\": 16542,\n    \"theorem_count\": 20,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 53\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/RetainedProfileCecBridge.lean\",\n      \"sha256\": \"d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/RetainedProfileCecBridge.lean",
+          "sha256": "d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 451,
+          "size_bytes": 16542,
+          "theorem_count": 20,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 53
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/RetainedProfileCecBridge.lean",
+            "sha256": "d145e89176f28449e940f2cd8c5b1d6c00a57ca9ab4aa01648d8fc7b190c43ad"
+          }
+        ]
+      },
+      "sha256": "bdbb6f3910b2e4fa25f35b256b4980316a4eb6355b23b620af391c2e2918f089"
     }
   ]
 }

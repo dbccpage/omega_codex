@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PachnerMasterConstraintFiniteness.lean",
+  "artifact": "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PachnerMasterConstraintFiniteness.lean",
+      "path": "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean",
       "sha256": "e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075",
       "language": "Lean 4"
     },
@@ -71,7 +71,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PachnerMasterConstraintFiniteness.lean at sha256 e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean at sha256 e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -80,7 +80,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PachnerMasterConstraintFiniteness.lean",
+        "path": "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean",
         "sha256": "e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075"
       }
     ]
@@ -349,10 +349,101 @@
       "original_paths": [
         "lean4/Tfqm/PachnerMasterConstraintFiniteness.lean"
       ]
+    },
+    {
+      "bytes": 2991,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean\",\n    \"sha256\": \"e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PachnerMasterConstraintFiniteness\",\n  \"symbols\": [\n    \"Boundary2TetSpins\",\n    \"Boundary3TetSpins\",\n    \"defect2Tet\",\n    \"defect3Tet\",\n    \"vacuum2TetSpins\",\n    \"vacuum3TetSpins\",\n    \"bad2TetSpins\",\n    \"bad3TetSpins\",\n    \"State2Tet\",\n    \"State3Tet\",\n    \"vacuumState2Tet\",\n    \"vacuumState3Tet\",\n    \"badState2Tet\",\n    \"badState3Tet\",\n    \"pachner_2tet_vacuum_admissible\",\n    \"pachner_3tet_vacuum_admissible\",\n    \"pachner_2tet_bad_defect\",\n    \"pachner_3tet_bad_defect\",\n    \"projector2Tet\",\n    \"projector3Tet\",\n    \"pachner_projector_2tet_vacuum\",\n    \"pachner_projector_3tet_vacuum\",\n    \"pachner_projector_2tet_bad\",\n    \"pachner_projector_3tet_bad\",\n    \"pachner_projector_2tet_idempotent\",\n    \"pachner_projector_3tet_idempotent\",\n    \"projector2Tet_idempotent_all\",\n    \"projector3Tet_idempotent_all\",\n    \"pachner2to3\",\n    \"pachner_maps_vacuum\",\n    \"pachner_projector_intertwining\",\n    \"pachner_annihilates_inadmissible\",\n    \"pachner_kernel_preservation\",\n    \"pachner_preserves_external_defect\",\n    \"partitionFunction2Tet\",\n    \"partitionFunction3Tet\",\n    \"partition_function_2tet_vacuum\",\n    \"partition_function_3tet_vacuum\",\n    \"partition_function_2tet_phase_invariant_i\",\n    \"partition_function_2tet_phase_invariant_zeta12\",\n    \"partition_function_3tet_phase_invariant_i\",\n    \"partition_function_3tet_phase_invariant_zeta12\",\n    \"partition_function_2tet_bad_vanishes\",\n    \"partition_function_3tet_bad_vanishes\",\n    \"pachner_partition_function_invariant\",\n    \"pachner_truncation_bound\",\n    \"TruncatedSpin\",\n    \"TruncatedBoundary2TetSpins\",\n    \"TruncatedBoundary2TetSpins.toBoundarySpins\",\n    \"truncated_spin_bound\",\n    \"truncated_spins_all_bounded_2tet\",\n    \"finitePartitionSum2Tet\",\n    \"finite_partition_sum_vacuum\",\n    \"finite_partition_sum_inadmissible_invariant\",\n    \"pachner_partition_function_finite\",\n    \"falsification_degenerate_carrier\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean at sha256 e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean\",\n      \"sha256\": \"e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean",
+          "sha256": "e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PachnerMasterConstraintFiniteness",
+        "symbols": [
+          "Boundary2TetSpins",
+          "Boundary3TetSpins",
+          "defect2Tet",
+          "defect3Tet",
+          "vacuum2TetSpins",
+          "vacuum3TetSpins",
+          "bad2TetSpins",
+          "bad3TetSpins",
+          "State2Tet",
+          "State3Tet",
+          "vacuumState2Tet",
+          "vacuumState3Tet",
+          "badState2Tet",
+          "badState3Tet",
+          "pachner_2tet_vacuum_admissible",
+          "pachner_3tet_vacuum_admissible",
+          "pachner_2tet_bad_defect",
+          "pachner_3tet_bad_defect",
+          "projector2Tet",
+          "projector3Tet",
+          "pachner_projector_2tet_vacuum",
+          "pachner_projector_3tet_vacuum",
+          "pachner_projector_2tet_bad",
+          "pachner_projector_3tet_bad",
+          "pachner_projector_2tet_idempotent",
+          "pachner_projector_3tet_idempotent",
+          "projector2Tet_idempotent_all",
+          "projector3Tet_idempotent_all",
+          "pachner2to3",
+          "pachner_maps_vacuum",
+          "pachner_projector_intertwining",
+          "pachner_annihilates_inadmissible",
+          "pachner_kernel_preservation",
+          "pachner_preserves_external_defect",
+          "partitionFunction2Tet",
+          "partitionFunction3Tet",
+          "partition_function_2tet_vacuum",
+          "partition_function_3tet_vacuum",
+          "partition_function_2tet_phase_invariant_i",
+          "partition_function_2tet_phase_invariant_zeta12",
+          "partition_function_3tet_phase_invariant_i",
+          "partition_function_3tet_phase_invariant_zeta12",
+          "partition_function_2tet_bad_vanishes",
+          "partition_function_3tet_bad_vanishes",
+          "pachner_partition_function_invariant",
+          "pachner_truncation_bound",
+          "TruncatedSpin",
+          "TruncatedBoundary2TetSpins",
+          "TruncatedBoundary2TetSpins.toBoundarySpins",
+          "truncated_spin_bound",
+          "truncated_spins_all_bounded_2tet",
+          "finitePartitionSum2Tet",
+          "finite_partition_sum_vacuum",
+          "finite_partition_sum_inadmissible_invariant",
+          "pachner_partition_function_finite",
+          "falsification_degenerate_carrier",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean at sha256 e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean",
+            "sha256": "e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075"
+          }
+        ]
+      },
+      "sha256": "1baeb0c46fad35559a9fa3f8f460ff4fed5775919fde005495a39c648c81144c"
     }
   ],
-  "current_contract": "5d5c5ae35dfa687712abec06379d93937358cc14dc0743960dfb218734c8de25",
-  "current_scoring": "9a7d9d12e24784503019f2d24b62130001dbb1d7c890ad3139acb826824980cf",
+  "current_contract": "1baeb0c46fad35559a9fa3f8f460ff4fed5775919fde005495a39c648c81144c",
+  "current_scoring": "501e0adc96bbd5c3a3aa1bac76f1ed77fc73d88cfa4b2649602093f600defbd4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -568,6 +659,57 @@
       "original_paths": [
         "lean4/Tfqm/PachnerMasterConstraintFiniteness.lean"
       ]
+    },
+    {
+      "bytes": 1196,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean\",\n    \"sha256\": \"e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 297,\n    \"size_bytes\": 9978,\n    \"theorem_count\": 33,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 57\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean\",\n      \"sha256\": \"e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean",
+          "sha256": "e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 297,
+          "size_bytes": 9978,
+          "theorem_count": 33,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 57
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/PachnerMasterConstraintFiniteness.lean",
+            "sha256": "e14c53d8460b652d047433edd388f677736334e6a2cdf8b7a4394313cc976075"
+          }
+        ]
+      },
+      "sha256": "501e0adc96bbd5c3a3aa1bac76f1ed77fc73d88cfa4b2649602093f600defbd4"
     }
   ]
 }

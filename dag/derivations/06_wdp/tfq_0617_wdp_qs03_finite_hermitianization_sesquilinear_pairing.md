@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `1d3dc877-3116-57b9-9a00-b06ab3817827`  
 > **Parent Derivation(s)**: TFQ-0616  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteHermitianization` (`lean4/WitnessedDifference/FiniteHermitianization.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteHermitianization` (`fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/hermitianization.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteHermitianization`
-- **Source File**: `lean4/WitnessedDifference/FiniteHermitianization.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FiniteHermitianization.hermitian_conjugate_symmetry`

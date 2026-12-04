@@ -4,7 +4,7 @@
 use super::finite::{rank, Res};
 
 // ---------------------------------------------------------------------------
-// TFQ-0657 — `lean4/WitnessedDifference/GenerativeHistoryCompression.lean`.
+// TFQ-0657 — `fm/lean/GenerativeHistoryCompression.lean`.
 // Mirrors `Signature`, `GeneratedPath`/`Path`, `Path.comp`, `replay`,
 // `transitionSignature`, `transitionEvents`, `Interpretation`, `Path.fold`,
 // `QuestionTheory`, `ContextEq`, `Compressed`, `compressedComp`,
@@ -173,8 +173,8 @@ pub fn transition_signature(step: &[Vec<Option<usize>>]) -> Res<(Signature, Vec<
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0664 — `lean4/WitnessedDifference/NativeFutureCompression.lean`, and
-// TFQ-0575 — `lean4/WitnessedDifference/WdpBatch3.lean`, section 4 only.
+// TFQ-0664 — `fm/lean/Math/WitnessedDifference/NativeFutureCompression.lean`, and
+// TFQ-0575 — `fm/lean/WitnessedDifference/WdpBatch3.lean`, section 4 only.
 // TFQ-0664 mirrors `sumOn`, `signedSum`, `clipped`, `removalAnswers`,
 // `BoundedCounts`, `countReport`, `Price`, `priceAdd`, `Offer`, `Signature`,
 // `signature`, `FinePath`, `LayerPath`, and `sumOn_add`, `sumOn_sub`,
@@ -388,7 +388,7 @@ pub fn layer_path<'a>(source: &'a Sig, actions: &[usize]) -> Res<Option<(Price, 
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0571 — `lean4/WitnessedDifference/WdpBatch2.lean`, section 4 only.
+// TFQ-0571 — `fm/lean/Math/WitnessedDifference/WdpBatch2.lean`, section 4 only.
 // Mirrors `CompletionDimensionPackage` and `raw_completion_lower_bound`,
 // `quotient_completion_lower_bound`, `sharp_joint_completion_lower_bound`,
 // `sharp_joint_gap_identity`, `sharp_observer_completion_formula_gen_wdp_70`,
@@ -530,7 +530,7 @@ pub fn native_preimage<V: Eq>(source_image: &[V], repair_value: &V) -> Option<us
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0573 — `lean4/WitnessedDifference/WdpBatch3.lean`, section 2 only.
+// TFQ-0573 — `fm/lean/WitnessedDifference/WdpBatch3.lean`, section 2 only.
 // Mirrors `ObsUpdate`/`HandoffGood` (as `handoff_class`), `EightState`,
 // `futureClass`, `flipReadStep`, `restoreStep`, `readA`, `readB`, the five
 // cost constants, and `obs_decoder_unique_on_nonempty`,

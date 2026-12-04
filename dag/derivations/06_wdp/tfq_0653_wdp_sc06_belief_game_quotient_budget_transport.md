@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `10e5309d-7396-57b6-a092-7891a5d6e695`  
 > **Parent Derivation(s)**: TFQ-0652  
-> **Lean 4 Correspondence**: `WitnessedDifference.BeliefGameQuotient` (`lean4/WitnessedDifference/BeliefGameQuotient.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.BeliefGameQuotient` (`fm/lean/Math/WitnessedDifference/BeliefGameQuotient.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/belief_game.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.BeliefGameQuotient`
-- **Source File**: `lean4/WitnessedDifference/BeliefGameQuotient.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/BeliefGameQuotient.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.BeliefGameQuotient.reach_transport`

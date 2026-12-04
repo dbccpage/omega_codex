@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/FiniteAuthorityObligations.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/FiniteAuthorityObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteAuthorityObligations",
       "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "role": "document_reference"
     }
   ],

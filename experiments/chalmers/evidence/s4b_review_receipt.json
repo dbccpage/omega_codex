@@ -13,7 +13,7 @@
     "experiments/general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py": "9b5d4c1e35f92ffac7bba3f8f465f40e501818d2e4b76dcb33018fc1d5a09df7",
     "experiments/general_relativity/lean4/GR002/ExactRat.lean": "f74c6fc607463ea98132b7e15544908eb79edd2fc8ed695ec64ed30c2113704f",
     "experiments/general_relativity/lean4/GR002/ConformalScaleDescent.lean": "01aab542fa50fda0235a14a267f030308d8e302f8331b7abc132ada547affd0d",
-    "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe"
+    "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe"
   },
   "python": {
     "version": "3.12.14",

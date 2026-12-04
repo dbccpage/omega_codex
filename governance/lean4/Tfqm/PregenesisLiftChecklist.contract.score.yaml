@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PregenesisLiftChecklist.lean",
+  "artifact": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PregenesisLiftChecklist.lean",
+      "path": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
       "sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b",
       "language": "Lean 4"
     },
@@ -42,7 +42,7 @@
       "tfq0376_justified_lift_six_check_scope_certificate"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PregenesisLiftChecklist.lean at sha256 6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/PregenesisLiftChecklist.lean at sha256 6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -51,7 +51,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PregenesisLiftChecklist.lean",
+        "path": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
         "sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b"
       }
     ]
@@ -269,10 +269,72 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisLiftChecklist.lean"
       ]
+    },
+    {
+      "bytes": 2196,
+      "original_paths": [
+        "fm/lean/Tfqm/PregenesisLiftChecklist.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PregenesisLiftChecklist.lean\",\n    \"sha256\": \"6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PregenesisLiftChecklist\",\n  \"symbols\": [\n    \"and\",\n    \"Section15CheckSlot\",\n    \"TransitionStage\",\n    \"SearchCensusState\",\n    \"JustifiedLiftChecklistRecord\",\n    \"isExhaustiveCensus\",\n    \"qualifiesAsSuccessor\",\n    \"qualifiesAsProposedLift\",\n    \"allSixChecksClosed\",\n    \"uniqueMinimalExtensionLicensed\",\n    \"obstructionCertifiedOnDeclaredDomain\",\n    \"section15_six_check_slots_and_stages_distinct\",\n    \"budget_stop_never_licenses_obstruction_or_minimal_lift\",\n    \"candidateCost\",\n    \"candidateRepairsFailure\",\n    \"uninspected_tail_witness_refutes_budget_stop_claims\",\n    \"tiedFourMinimaRecord\",\n    \"tied_minima_plurality_blocks_unique_minimal_extension\",\n    \"completeUniqueLiftRecord\",\n    \"omitting_any_single_section15_check_blocks_licensing\",\n    \"successorOnlyRecord\",\n    \"proposedLiftOnlyRecord\",\n    \"stage_progression_fence_successor_proposed_licensed\",\n    \"pregenesis_collapsed_barrier_and_refine_separates_witness\",\n    \"pregenesis_chain_retraction_and_demand_accounting_witness\",\n    \"triangleTwoColorObstructionRecord\",\n    \"exhaustive_vs_budget_stopped_triangle_obstruction\",\n    \"tfq0376_justified_lift_six_check_scope_certificate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/PregenesisLiftChecklist.lean at sha256 6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PregenesisLiftChecklist.lean\",\n      \"sha256\": \"6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
+          "sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PregenesisLiftChecklist",
+        "symbols": [
+          "and",
+          "Section15CheckSlot",
+          "TransitionStage",
+          "SearchCensusState",
+          "JustifiedLiftChecklistRecord",
+          "isExhaustiveCensus",
+          "qualifiesAsSuccessor",
+          "qualifiesAsProposedLift",
+          "allSixChecksClosed",
+          "uniqueMinimalExtensionLicensed",
+          "obstructionCertifiedOnDeclaredDomain",
+          "section15_six_check_slots_and_stages_distinct",
+          "budget_stop_never_licenses_obstruction_or_minimal_lift",
+          "candidateCost",
+          "candidateRepairsFailure",
+          "uninspected_tail_witness_refutes_budget_stop_claims",
+          "tiedFourMinimaRecord",
+          "tied_minima_plurality_blocks_unique_minimal_extension",
+          "completeUniqueLiftRecord",
+          "omitting_any_single_section15_check_blocks_licensing",
+          "successorOnlyRecord",
+          "proposedLiftOnlyRecord",
+          "stage_progression_fence_successor_proposed_licensed",
+          "pregenesis_collapsed_barrier_and_refine_separates_witness",
+          "pregenesis_chain_retraction_and_demand_accounting_witness",
+          "triangleTwoColorObstructionRecord",
+          "exhaustive_vs_budget_stopped_triangle_obstruction",
+          "tfq0376_justified_lift_six_check_scope_certificate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/PregenesisLiftChecklist.lean at sha256 6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
+            "sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b"
+          }
+        ]
+      },
+      "sha256": "af05c8d09a220d27cad7a7437d924729d33fa9b9d1bcbc7f360be973eb37ffce"
     }
   ],
-  "current_contract": "330806b32ed502cc6813e1983c199756a069f9fc8dfd06c06f75fd077a838984",
-  "current_scoring": "8ffdb9e57cbddb283b715e22adb40d6615d8d8ea8dac503097920635445fc14f",
+  "current_contract": "af05c8d09a220d27cad7a7437d924729d33fa9b9d1bcbc7f360be973eb37ffce",
+  "current_scoring": "e72c60e8ae119346675c6b750c620e267dd9192bfbedb3de11e570f09dbf8b1d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0376-registration": "beeb17ce05d620d153c73111c765d357d2f34df01c8e4d6fcffa48f54cf59cfd",
@@ -527,6 +589,57 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisLiftChecklist.lean"
       ]
+    },
+    {
+      "bytes": 1167,
+      "original_paths": [
+        "fm/lean/Tfqm/PregenesisLiftChecklist.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PregenesisLiftChecklist.lean\",\n    \"sha256\": \"6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 340,\n    \"size_bytes\": 17678,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 28\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PregenesisLiftChecklist.lean\",\n      \"sha256\": \"6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
+          "sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 340,
+          "size_bytes": 17678,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 28
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
+            "sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b"
+          }
+        ]
+      },
+      "sha256": "e72c60e8ae119346675c6b750c620e267dd9192bfbedb3de11e570f09dbf8b1d"
     }
   ]
 }

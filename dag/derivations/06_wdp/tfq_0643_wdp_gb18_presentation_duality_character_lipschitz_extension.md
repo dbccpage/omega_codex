@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `0caa8f03-fa82-5717-ad91-2218e78e380a`  
 > **Parent Derivation(s)**: TFQ-0642  
-> **Lean 4 Correspondence**: `WitnessedDifference.PresentationDuality` (`lean4/WitnessedDifference/PresentationDuality.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PresentationDuality` (`fm/lean/Math/WitnessedDifference/PresentationDuality.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/presentation_duality.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.PresentationDuality`
-- **Source File**: `lean4/WitnessedDifference/PresentationDuality.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/PresentationDuality.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.PresentationDuality.character_pc_of_lipschitz`

@@ -4,7 +4,7 @@
   "title": "k-cycle weighted L1 minimum w_min*|h| with ties and C4 fixture",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/CycleL1Minimum.lean",
+   "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
    "docs/wdp_cycle_l1_minimum_verification.json",
    "tests/test_cycle_l1_minimum_mutations.py",
    "dag/derivation_dag.json: node NEW-A01 (DERIVED)"
@@ -76,7 +76,7 @@
   "title": "Parity certificates for contextuality: soundness, odd dimension, Mermin-Peres, GHZ, Specker",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/ContextParityCertificates.lean",
+   "fm/lean/ContextParityCertificates.lean",
    "docs/wdp_context_parity_certificates_verification.json",
    "tests/test_context_parity_certificates_mutations.py",
    "dag/derivation_dag.json: node NEW-A03 (DERIVED, sibling of DER-94)"
@@ -110,7 +110,7 @@
   "title": "Action sufficiency on listed carriers, Helly-2 failure, act 1 vs identify 11",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/ActionSufficiency.lean",
+   "fm/lean/Math/WitnessedDifference/ActionSufficiency.lean",
    "docs/wdp_action_sufficiency_verification.json",
    "tests/test_action_sufficiency_mutations.py",
    "dag/derivation_dag.json: node NEW-A04 (DERIVED)"
@@ -146,7 +146,7 @@
   "title": "Universal-image (forall-along-q) descent adjunction",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/UniversalImageDescent.lean",
+   "fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean",
    "docs/wdp_universal_image_descent_verification.json",
    "tests/test_universal_image_descent_mutations.py",
    "dag/derivation_dag.json: node NEW-A05 (DERIVED)"
@@ -179,7 +179,7 @@
   "title": "Representative calibration completeness and sharpness",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/RepresentativeCalibration.lean",
+   "fm/lean/Math/WitnessedDifference/RepresentativeCalibration.lean",
    "docs/wdp_representative_calibration_verification.json",
    "tests/test_representative_calibration_mutations.py",
    "dag/derivation_dag.json: node NEW-A06 (DERIVED)"
@@ -245,7 +245,7 @@
   "title": "Tolerance-sum holonomy bound and local-green/global-red witness",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
+   "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
    "docs/wdp_tolerance_holonomy_bound_verification.json",
    "tests/test_tolerance_holonomy_bound_mutations.py",
    "dag/derivation_dag.json: node NEW-A08 (DERIVED)"

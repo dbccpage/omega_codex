@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/GradeTwo/AgentTwo.lean",
+      "file": "fm/lean/GradeTwo/AgentTwo.lean",
       "kind": "lean_decl",
       "module": "GradeTwo.AgentTwo",
       "receipt_path": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",

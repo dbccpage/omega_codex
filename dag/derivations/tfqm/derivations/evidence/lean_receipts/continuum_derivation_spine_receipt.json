@@ -3,7 +3,7 @@
   "authority_effect": "None",
   "phase": "Phase 5 - 8-Stage Inherited Continuum Derivation Spine",
   "lean_module": {
-    "path": "lean4/ContinuumDerivationSpine.lean",
+    "path": "fm/lean/Studies/ContinuumDerivationSpine.lean",
     "sha256": "f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068"
   },
   "stages": {
@@ -61,7 +61,7 @@
   "tfq_0307_operational_noncontextuality_bridge": {
     "verified": true,
     "ks_no_colouring_certificate": {
-      "lean_file": "lean4/BornGaussianRationalNoColouring.lean",
+      "lean_file": "fm/lean/BornGaussianRationalNoColouring.lean",
       "box_rays_count": 49,
       "pair_completion_frames_count": 82,
       "pair_completions_outside_box_count": 54,

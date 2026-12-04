@@ -45,9 +45,9 @@ Thm 2a MECHANIZED / finite (rational l1 additivity defect kernel, natural-expone
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BornRedundancy.lean`
+### Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean`
 
-- file: [lean4/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
+- file: [fm/lean/Math/QuantumInfo/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
 - sha256 (`bytes`): `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b`
 - cited in: node.lean, record TFQ-0291 (shared)
 - replay: `verified`

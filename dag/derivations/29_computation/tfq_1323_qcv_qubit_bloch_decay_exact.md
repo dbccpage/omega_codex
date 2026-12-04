@@ -31,11 +31,11 @@ RatRot packages a rational matrix with R^T R = 1; sqDist is the dot product of t
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcEntropySink.lean::sqDist_runB`
-- `lean4/QcEntropySink.lean::sqDist_runB_le`
-- `lean4/QcEntropySink.lean::sqDist_stepB`
-- `lean4/QcEntropySink.lean::rot_dot`
-- `lean4/QcEntropySink.lean::blochMat_sq`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB_le`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_stepB`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::rot_dot`
+- `fm/lean/Math/QuantumInfo/QcEntropySink.lean::blochMat_sq`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_step`

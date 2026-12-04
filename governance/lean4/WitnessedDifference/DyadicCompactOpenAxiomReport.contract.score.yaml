@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+  "artifact": "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
       "sha256": "50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
         "sha256": "50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/DyadicCompactOpenAxiomReport.lean (4 lines, 191 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean (4 lines, 191 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -58,10 +58,42 @@
         "symbols": []
       },
       "sha256": "8d1b0769d62699b4a1beb510b14cf05f701dcd3e259eaa2802d34db0b2b9703f"
+    },
+    {
+      "bytes": 1125,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean\",\n    \"sha256\": \"50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DyadicCompactOpenAxiomReport.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean\",\n      \"sha256\": \"50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean (4 lines, 191 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+          "sha256": "50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+            "sha256": "50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean (4 lines, 191 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "b199e25b663a3dbf467643bc819397d7cc6c73a25b58c485db3b4f5c09e1b139"
     }
   ],
-  "current_contract": "8d1b0769d62699b4a1beb510b14cf05f701dcd3e259eaa2802d34db0b2b9703f",
-  "current_scoring": "789fb4a0f06a90509a846b7aff57eb3bc1ef6497c8e0578c26a9b72dd6e455ba",
+  "current_contract": "b199e25b663a3dbf467643bc819397d7cc6c73a25b58c485db3b4f5c09e1b139",
+  "current_scoring": "a62630fc3f6bf1dc309d5614c3a1413b793f606dce83f5e0e54995940a5611f6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -115,6 +147,56 @@
         "score_token": null
       },
       "sha256": "789fb4a0f06a90509a846b7aff57eb3bc1ef6497c8e0578c26a9b72dd6e455ba"
+    },
+    {
+      "bytes": 1080,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean\",\n    \"sha256\": \"50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean\",\n      \"sha256\": \"50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 4,\n    \"size_bytes\": 191,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+          "sha256": "50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/DyadicCompactOpenAxiomReport.lean",
+            "sha256": "50da57de928d97f30e389fef274a03b9d5ae488ac09979b8ea886978cf07dfc9"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 4,
+          "size_bytes": 191,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a62630fc3f6bf1dc309d5614c3a1413b793f606dce83f5e0e54995940a5611f6"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WdpProtectedQuestions.lean",
+  "artifact": "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WdpProtectedQuestions.lean",
+      "path": "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean",
       "sha256": "a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937",
       "language": "Lean 4"
     },
@@ -29,7 +29,7 @@
       "bool_instance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WdpProtectedQuestions.lean at sha256 a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpProtectedQuestions.lean at sha256 a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -38,13 +38,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WdpProtectedQuestions.lean",
+        "path": "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean",
         "sha256": "a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937"
       }
     ]
   },
-  "current_contract": "f77b4bd43d3006d9063b16aad1b76a67bb98c4d3d9f849af6f56028952822596",
-  "current_scoring": "99550862f61c65ceaf44f121f62a1f56e8eb6e7141b26f5ea7fc076bc112f76c",
+  "current_contract": "1c16deda065cd1d53e362a1f0f822053a04872dfb38aba3fdf6bd72fb35cc8e8",
+  "current_scoring": "d74c7aea3bec4d53e6364a727ab31bdef0200d48bb0b2d79a731f4a5c0811d8e",
   "contract_history": [
     {
       "sha256": "3220117f92f9b3ed0d1b6dad747c36f5549c11fb99080f589ca8cfc794696948",
@@ -179,6 +179,55 @@
       "original_paths": [
         "lean4/Tfqm/WdpProtectedQuestions.lean"
       ]
+    },
+    {
+      "bytes": 1477,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WdpProtectedQuestions.lean\",\n    \"sha256\": \"a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WdpProtectedQuestions\",\n  \"symbols\": [\n    \"FixesPointwise\",\n    \"InvariantUnder\",\n    \"Selecting\",\n    \"MinimalSelecting\",\n    \"no_fully_invariant_point\",\n    \"no_fully_invariant_point_card\",\n    \"invariantUnder_iff\",\n    \"selecting_iff\",\n    \"selecting_iff_nonempty\",\n    \"minimalSelecting_iff_singleton\",\n    \"frontierEquiv\",\n    \"frontier_card\",\n    \"one_point_empty_selects\",\n    \"empty_carrier_no_selection\",\n    \"bool_instance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpProtectedQuestions.lean at sha256 a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WdpProtectedQuestions.lean\",\n      \"sha256\": \"a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean",
+          "sha256": "a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WdpProtectedQuestions",
+        "symbols": [
+          "FixesPointwise",
+          "InvariantUnder",
+          "Selecting",
+          "MinimalSelecting",
+          "no_fully_invariant_point",
+          "no_fully_invariant_point_card",
+          "invariantUnder_iff",
+          "selecting_iff",
+          "selecting_iff_nonempty",
+          "minimalSelecting_iff_singleton",
+          "frontierEquiv",
+          "frontier_card",
+          "one_point_empty_selects",
+          "empty_carrier_no_selection",
+          "bool_instance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpProtectedQuestions.lean at sha256 a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean",
+            "sha256": "a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937"
+          }
+        ]
+      },
+      "sha256": "1c16deda065cd1d53e362a1f0f822053a04872dfb38aba3fdf6bd72fb35cc8e8"
     }
   ],
   "scoring_history": [
@@ -330,6 +379,57 @@
       "original_paths": [
         "lean4/Tfqm/WdpProtectedQuestions.lean"
       ]
+    },
+    {
+      "bytes": 1172,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WdpProtectedQuestions.lean\",\n    \"sha256\": \"a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 169,\n    \"size_bytes\": 8276,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WdpProtectedQuestions.lean\",\n      \"sha256\": \"a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean",
+          "sha256": "a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 169,
+          "size_bytes": 8276,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WdpProtectedQuestions.lean",
+            "sha256": "a7d5d6803298dea34d336f5502e0ce9826646983a4d8a0731f54cfdbe2296937"
+          }
+        ]
+      },
+      "sha256": "d74c7aea3bec4d53e6364a727ab31bdef0200d48bb0b2d79a731f4a5c0811d8e"
     }
   ],
   "legacy_paths": {

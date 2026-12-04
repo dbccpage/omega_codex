@@ -10,7 +10,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/MinkowskiRepair.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/MinkowskiRepair.lean";
 const STEM: &str = "MinkowskiRepair";
 
 /// (label, original text, mutated text)

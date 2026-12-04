@@ -5,7 +5,7 @@
 //! each control and why. It makes no formal claim.
 //!
 //! Target. `OmegaGateTarget` is the statement of
-//! `OmegaCodex.MinimalSeparation.genesis_mark_not_separable4` (lean4/MinimalSeparation.lean),
+//! `OmegaCodex.MinimalSeparation.genesis_mark_not_separable4` (fm/lean/Studies/MinimalSeparation.lean),
 //! written out as a Prop. The Lean guard first checks by `isDefEq` that the target equals
 //! that theorem's type (TARGET_UNANCHORED otherwise).
 //!

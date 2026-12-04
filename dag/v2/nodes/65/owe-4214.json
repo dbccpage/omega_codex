@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): overlap_dual_residual Read in dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md (sha256 bb9e626065da), REFERENCE. A check exists (lean4/WitnessedDifference/CompletionRelativeObstruction.lean (mentioned; check decl)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "311a35fd701dd1fb3c48f37ec91e61f7aa32fcc7422e5a8de40b69b1cceeea8f",
+  "statement": "Recovered claim (low value): overlap_dual_residual Read in dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md (sha256 bb9e626065da), REFERENCE. A check exists (fm/lean/Math/WitnessedDifference/CompletionRelativeObstruction.lean (mentioned; check decl)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5546e5f2870d62a32e8f2f35d31ac49be3768b651bb359095ddbeb1d95dbb67e",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

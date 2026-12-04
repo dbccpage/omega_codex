@@ -20,7 +20,7 @@ ledger_rows:
   - "N03"
   - "N05"
 lean_module: "WitnessedDifference.PointingExtraction"
-lean_file: "lean4/WitnessedDifference/PointingExtraction.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/PointingExtraction.lean"
 receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointing_extraction_verification.json"
 lean_theorems:
   - "singleEdge_irrefl"
@@ -67,7 +67,7 @@ Node `DER-402` (`POINTING-EXTRACTION-UNIQUE-CHOICE`), proposed bucket `DERIVED`,
 
 Statement as registered in `dag/derivation_dag.json`:
 
-> In lean4/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.
+> In fm/lean/Math/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.
 
 ### 1.3 What is supplied
 
@@ -112,7 +112,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.PointingExtraction`, file `lean4/WitnessedDifference/PointingExtraction.lean`.
+- **Module**: `WitnessedDifference.PointingExtraction`, file `fm/lean/Math/WitnessedDifference/PointingExtraction.lean`.
 - **Imports**: `WitnessedDifference.LocatedCellPrices`. No Mathlib.
 - **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointing_extraction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da` (equal to the SHA-256 of the file when this paper was written).

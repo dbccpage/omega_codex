@@ -887,9 +887,9 @@
       "node_id": "IMPL-FSP-SWITCHING-NORMAL-FORM-NF002",
       "review": "dag/derivations/evidence/results/IMPL-FSP-SWITCHING-NORMAL-FORM-NF002/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
       "scope_effect": "consistent",
-      "reason": "Review audited four declared graphs; the current node text (owned by the application sync) cites lean4/SwitchingNormalForm.lean and its T1-T5 and enumeration symbols, which supersede the review.",
+      "reason": "Review audited four declared graphs; the current node text (owned by the application sync) cites fm/lean/Math/Combinatorics/SwitchingNormalForm.lean and its T1-T5 and enumeration symbols, which supersede the review.",
       "superseded_by": [
-        "lean4/SwitchingNormalForm.lean"
+        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean"
       ]
     },
     {
@@ -928,7 +928,7 @@
       "scope_effect": "statement_narrowed",
       "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean.",
       "statement": "For integer lists of equal length: if a dual vector z is annihilated by every coboundary (z . (coboundary p') = 0 for all p'), satisfies the capacity bound |z_i| <= w_i, and closes the gap (sum w_i |r_i| = z . omega), then sum w_i |r_i| is a lower bound: sum w_i |r_i| <= sum w_i |(omega + coboundary(p'))_i| for every p'. The theorem does not assume that r is feasible (r = omega + coboundary(p) for some p); only a feasible r attains the minimum. Without feasibility the conclusion can hold for a non-feasible r: omega = [1], coboundary = 0, w = [1], z = [0], r = [0] meets every hypothesis, yet the only feasible residual is [1].",
-      "bottleneck": "Stated over integer lists in lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger."
+      "bottleneck": "Stated over integer lists in fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger."
     },
     {
       "node_id": "L1-GS000-EDGEWISE-L1",

@@ -1,7 +1,7 @@
 //! DER-12306. Gaussian-integer pair readouts under mixing, swap, parallelogram, and axis separability.
 //!
 //! Lean module mirrored: `WitnessedDifference.GaussianReadout`
-//! (`lean4/WitnessedDifference/GaussianReadout.lean`): `m`, `unmix`, `isRoot`, `decomp`, `vTwo`,
+//! (`fm/lean/Math/WitnessedDifference/GaussianReadout.lean`): `m`, `unmix`, `isRoot`, `decomp`, `vTwo`,
 //! `depth_sum`, `root_class_sizes`, `orbit_class`, `par_readout`, `rational_squares`,
 //! `mix_swap_par`, `mix_add`, `testComponent_depth_le_l1Bound`, `testComponentBool_iff`,
 //! `weak_axis_re_im_counterexample`, `weak_real_axes_counterexample`.

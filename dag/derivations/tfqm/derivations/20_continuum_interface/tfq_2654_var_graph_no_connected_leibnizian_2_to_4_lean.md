@@ -14,20 +14,20 @@ With the definitions of VAR-GRAPH-LEIBNIZ-IFF-TRIVIAL-AUT-LEAN: no connected gra
 
 ## Evidence
 
-lean4/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); no_connected_leibnizian_2, _3, _4, checkAll_sound, gk2_leibnizian and gk2_R0 report only propext, Classical.choice and Quot.sound; the decided cases use decide +kernel. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
+fm/lean/Math/Combinatorics/VarietyGraph.lean compiled with Lean 4.35.0 (Lean core only); no_connected_leibnizian_2, _3, _4, checkAll_sound, gk2_leibnizian and gk2_R0 report only propext, Classical.choice and Quot.sound; the decided cases use decide +kernel. Receipt: dag/derivations/evidence/lean_receipts/least_action_lean_replay.json.
 
 Lean:
 
-- `lean4/VarietyGraph.lean::VarietyGraph.no_connected_leibnizian_2`
-- `lean4/VarietyGraph.lean::VarietyGraph.no_connected_leibnizian_3`
-- `lean4/VarietyGraph.lean::VarietyGraph.no_connected_leibnizian_4`
-- `lean4/VarietyGraph.lean::VarietyGraph.checkAll_sound`
-- `lean4/VarietyGraph.lean::VarietyGraph.gk2_connected`
-- `lean4/VarietyGraph.lean::VarietyGraph.gk2_leibnizian`
-- `lean4/VarietyGraph.lean::VarietyGraph.gk2_K02`
-- `lean4/VarietyGraph.lean::VarietyGraph.gk2_K13`
-- `lean4/VarietyGraph.lean::VarietyGraph.gk2_R0`
-- `lean4/VarietyGraph.lean::VarietyGraph.path3_K01`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.no_connected_leibnizian_2`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.no_connected_leibnizian_3`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.no_connected_leibnizian_4`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.checkAll_sound`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.gk2_connected`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.gk2_leibnizian`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.gk2_K02`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.gk2_K13`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.gk2_R0`
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean::VarietyGraph.path3_K01`
 
 Rust:
 
@@ -35,7 +35,7 @@ Rust:
 
 Files:
 
-- `lean4/VarietyGraph.lean` (theorems `no_connected_leibnizian_2`, `_3`, `_4`, `checkAll_sound`, `gk2_leibnizian`, `gk2_K02`, `gk2_K13`, `gk2_R0`, `path3_K01`)
+- `fm/lean/Math/Combinatorics/VarietyGraph.lean` (theorems `no_connected_leibnizian_2`, `_3`, `_4`, `checkAll_sound`, `gk2_leibnizian`, `gk2_K02`, `gk2_K13`, `gk2_R0`, `path3_K01`)
 - replay receipt `dag/derivations/evidence/lean_receipts/least_action_lean_replay.json`
 
 ## Limits

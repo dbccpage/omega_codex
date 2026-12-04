@@ -174,73 +174,73 @@
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+                                    "path":  "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean",
                                     "sha256":  "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
                                     "chars":  3756
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/CognitiveWarfare/Source/Institution.lean",
+                                    "path":  "fm/lean/CognitiveWarfare/Source/Institution.lean",
                                     "sha256":  "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
                                     "chars":  1984
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+                                    "path":  "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean",
                                     "sha256":  "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
                                     "chars":  15606
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/CognitiveWarfare/Source/InquiryBoundary.lean",
+                                    "path":  "fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean",
                                     "sha256":  "a228781e46e8c528be7bd8dcfead06fea5476fb049c1b51061ed9944e29c624b",
                                     "chars":  4306
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/CognitiveWarfare/Source/CheckedArchive.lean",
+                                    "path":  "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean",
                                     "sha256":  "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
                                     "chars":  2728
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
+                                    "path":  "fm/lean/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
                                     "sha256":  "4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1",
                                     "chars":  7434
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/CognitiveWarfare/Papers009to014.lean",
+                                    "path":  "fm/lean/CognitiveWarfare/Papers009to014.lean",
                                     "sha256":  "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
                                     "chars":  23329
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/Reasoning/ClaimTerms.lean",
+                                    "path":  "fm/lean/Reasoning/ClaimTerms.lean",
                                     "sha256":  "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f",
                                     "chars":  9625
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/Reasoning/ObservationIdentity.lean",
+                                    "path":  "fm/lean/ObservationIdentity.lean",
                                     "sha256":  "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
                                     "chars":  7144
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/Reasoning/ReportDescent.lean",
+                                    "path":  "fm/lean/ReportDescent.lean",
                                     "sha256":  "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
                                     "chars":  9341
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/Reasoning/ReportClosure.lean",
+                                    "path":  "fm/lean/Math/Reasoning/ReportClosure.lean",
                                     "sha256":  "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
                                     "chars":  10091
                                 },
                                 {
                                     "source":  "omega_codex@40baab7b",
-                                    "path":  "lean4/Reasoning/SummarySufficiency.lean",
+                                    "path":  "fm/lean/SummarySufficiency.lean",
                                     "sha256":  "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
                                     "chars":  7099
                                 },
@@ -271,7 +271,7 @@
                                {
                                    "source":  "omega_codex@40baab7b",
                                    "path":  "atlas/archive/100_cognitive_warfare/100_.../lean/WarrantAndDeception.lean \u0026 110_.../lean/SituatedInquiry.lean",
-                                   "reason":  "Core definitions/theorems already delivered verbatim in lean4/CognitiveWarfare/Papers009to014.lean (and snapshots preserved in 00_sources/omega_codex_snapshots/ for Round 2 audit)."
+                                   "reason":  "Core definitions/theorems already delivered verbatim in fm/lean/CognitiveWarfare/Papers009to014.lean (and snapshots preserved in 00_sources/omega_codex_snapshots/ for Round 2 audit)."
                                },
                                {
                                    "source":  "omega_codex@40baab7b",

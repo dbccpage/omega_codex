@@ -1,7 +1,7 @@
 # A finite Noether statement for one relabelling (where action first appears, slice 6)
 
 Node DER-348. Lean module `WitnessedDifference.RelabelNoether`
-(`lean4/WitnessedDifference/RelabelNoether.lean`, 10 theorems, receipt
+(`fm/lean/Math/WitnessedDifference/RelabelNoether.lean`, 10 theorems, receipt
 `dag/derivations/08_succession/evidence/lean_receipts/wdp_relabel_noether_verification.json`). Rust mirror
 `code/rust/src/spine/succession/relabel_noether.rs`. Spine rung 3 (Succession).
 

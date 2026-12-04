@@ -41,7 +41,7 @@
     "commit": "0f545f28ccdea87e610730303d3cd711d9c8a3c7",
     "files": [
       {
-        "path": "lean4/PricedObservation.lean",
+        "path": "fm/lean/Math/InformationTheory/PricedObservation.lean",
         "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
         "vendored_as": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean"
       },

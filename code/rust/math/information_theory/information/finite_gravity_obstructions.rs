@@ -1,6 +1,6 @@
 //! Finite gravity obstructions, Regge variation gap, discrete Bianchi contrast, and multi-plaquette holonomy (`DER-12710`).
 //!
-//! Mirrors `lean4/WitnessedDifference/FiniteGravityObstructions.lean`:
+//! Mirrors `fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean`:
 //! 1. Orthogonal integer step frame `(1,0,0), (0,1,0), (0,0,1)` in `Z^3` gives `fold_turn_4` of
 //!    exact order `4` (`OWE-10700` on `OWE-9300`), whereas diagonal corners `(1,1,0), (0,1,1)` have
 //!    nonzero inner product `1`;

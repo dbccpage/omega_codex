@@ -31,12 +31,12 @@ step_closed derives closure of S0 under the machine from the composite tr_suppor
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompUniv.lean::used_marks_finite`
-- `lean4/GenesisCompUniv.lean::used_state_marks_finite`
-- `lean4/GenesisCompUniv.lean::card_G1`
-- `lean4/GenesisCompUniv.lean::step_closed`
-- `lean4/GenesisCompUniv.lean::init_mem`
-- `lean4/GenesisCompUniv.lean::markSet`
+- `fm/lean/Studies/GenesisCompUniv.lean::used_marks_finite`
+- `fm/lean/Studies/GenesisCompUniv.lean::used_state_marks_finite`
+- `fm/lean/Studies/GenesisCompUniv.lean::card_G1`
+- `fm/lean/Studies/GenesisCompUniv.lean::step_closed`
+- `fm/lean/Studies/GenesisCompUniv.lean::init_mem`
+- `fm/lean/Studies/GenesisCompUniv.lean::markSet`
 
 ### Rust Certifiers
 - *none*
@@ -59,4 +59,4 @@ step_closed derives closure of S0 under the machine from the composite tr_suppor
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:114-127`
-  - `lean4/GenesisCompUniv.lean:250-262`
+  - `fm/lean/Studies/GenesisCompUniv.lean:250-262`

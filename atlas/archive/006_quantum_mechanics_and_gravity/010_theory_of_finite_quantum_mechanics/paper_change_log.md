@@ -32,7 +32,7 @@ Moved all 21 executable control files out of `atlas/archive/quantum_like_files/c
 
 | Relocated Destination Path | Kind | SHA-256 Digest | Notes |
 |---|---|---|---|
-| [`code/rust/review_controls.rs`](code/rust/review_controls.rs) | Rust (standalone) | `738a644894da46fe2f1483875db1724305f907185a5bc49904cc3b868280f0e2` | Verified live against `lean4/BornGaussianFiniteModel.lean` (`rustc --edition 2021 -O`, exit 0). |
+| [`code/rust/review_controls.rs`](code/rust/review_controls.rs) | Rust (standalone) | `738a644894da46fe2f1483875db1724305f907185a5bc49904cc3b868280f0e2` | Verified live against `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean` (`rustc --edition 2021 -O`, exit 0). |
 | [`code/rust/sign_controls.rs`](code/rust/sign_controls.rs) | Rust (standalone) | `2e1bad9a569412b9764b4c44ff960f86dc172cb9cef193135ee2c156c10577f0` | Verified live (`rustc --edition 2021 -O`, 26/26 checks passed). |
 | [`code/python/electroweak_dfm_weinberg_control.py`](code/python/electroweak_dfm_weinberg_control.py) | Python (stdlib) | `9ad60d818948ffbcd699e86dcbf8d183db7327c923821eac7c59db96d2d2b0b7` | Syntax checked + executed live (`evaluate_electroweak_dfm_weinberg_control()`, `True`). |
 | [`code/python/finite_qm_expressibility_and_measurement_control.py`](code/python/finite_qm_expressibility_and_measurement_control.py) | Python (stdlib) | `fa87e97da569aad4be890cf2a0b7114e8ed37f5980fb5f8f4107387806e38a94` | Syntax checked + executed live (`11` Class I, `4` Class II, `3` Class III verified). |

@@ -1,6 +1,6 @@
 //! DER-16119 (`SYMMETRIC-REPAIR-MEMORY`).
 //!
-//! Finite census of `lean4/WitnessedDifference/SymmetricRepairMemory.lean`:
+//! Finite census of `fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean`:
 //! `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`,
 //! and `triangle_collision`.
 //!

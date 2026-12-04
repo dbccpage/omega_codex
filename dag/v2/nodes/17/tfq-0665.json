@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/SparseChainTransportBounds.lean",
+      "file": "fm/lean/Math/WitnessedDifference/SparseChainTransportBounds.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SparseChainTransportBounds",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json",

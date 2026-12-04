@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/GleasonContinuumShadow.lean",
+  "artifact": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/GleasonContinuumShadow.lean",
+      "path": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
       "sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24"
     },
     "boundaries": [
@@ -18,7 +18,7 @@
     "contract_urn": "urn:tfqm:fq-born-qi3:gleasoncontinuumshadow",
     "evidence": [
       {
-        "path": "lean4/GleasonContinuumShadow.lean",
+        "path": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
         "role": "source",
         "sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24"
       },
@@ -45,7 +45,7 @@
     "purpose": "Formalize the Phase 3 continuum shadow and bridge over Q(i)^3: finite observation quotient factorization, 2*eps collision bounds, 9-ray tomographic decoding section, 27*eps stability bounds, and the constructive rational modulus for quadRay.",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24",
-    "subject": "lean4/GleasonContinuumShadow.lean",
+    "subject": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
     "symbols": [
       "BornFinite.ContinuumShadow.ObservationProfile",
       "BornFinite.ContinuumShadow.FibreConstant",
@@ -396,10 +396,144 @@
         ]
       },
       "sha256": "a300471db98e75184101e3c4ee282f09f9e9b90a14b9eeb4fe2ab0919a97150d"
+    },
+    {
+      "bytes": 10378,
+      "original_paths": [
+        "lean4/GleasonContinuumShadow.contract.score.yaml#phase3-continuum-shadow-l4d-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean\",\n    \"sha256\": \"2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24\"\n  },\n  \"boundaries\": [\n    \"The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.\",\n    \"FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered.\"\n  ],\n  \"claim\": \"Density-matrix completion of the Gleason hinge on Q(i)^3 (FQ-BORN-QI3-CONTINUUM-COMPLETION). toMatrix rho is the complex 3 x 3 matrix of a rational Hermitian form: Hermitian, trace rho.tr, acting on iota g as rho.applyVec g. born_density_matrix_of_uniformlyRayContinuous: for every nonnegative frame function f on Q(i)^3 that is uniformly continuous on rays (declared input IsUniformlyRayContinuous f) there is a positive semidefinite trace-one complex matrix rhoC with F f v = Re <v, rhoC v>/<v,v> on every nonzero v in C^3 and f g = Re <g, rhoC g>/<g,g> on every nonzero g in Q(i)^3, and rhoC is the only Hermitian matrix with the first property (polarization, eq_of_re_dotC_mulVec_self). F_eq_QcRay is the signed version without positivity (continuous scale-invariant extensions agreeing on rational points agree, eq_on_nonzero_of_eq_on_ι). isUniformlyRayContinuous_quadRay: the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays (compactness of the unit sphere of C^3 and phase alignment of unit representatives). uniformlyRayContinuous_frameFunction_iff: the frame functions on Q(i)^3 that are uniformly continuous on rays are exactly the Rayleigh quotients of trace-one rational Hermitian forms on nonzero vectors.\",\n  \"contract_id\": \"phase3-continuum-shadow-l4d-v1\",\n  \"contract_urn\": \"urn:tfqm:fq-born-qi3:gleasoncontinuumshadow\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean\",\n      \"role\": \"source\",\n      \"sha256\": \"2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24\"\n    },\n    {\n      \"path\": \"dag/research/gleason_lean_audit.json\",\n      \"role\": \"axiom_and_build_audit\",\n      \"sha256\": \"b0a35372ace7807305b95f4153f076058de9641124e8a729c792fad782e7cc2f\"\n    },\n    {\n      \"path\": \"dag/research/gleason_continuum_shadow_receipt.json\",\n      \"role\": \"phase3_continuum_shadow_receipt\",\n      \"sha256\": \"03238875337f1dc5e65806a95549bd34660a9a6fa3f1469c83449e3a4292631d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"role\": \"rubric\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Density-matrix completion of the Gleason hinge on Q(i)^3 (FQ-BORN-QI3-CONTINUUM-COMPLETION). toMatrix rho is the complex 3 x 3 matrix of a rational Hermitian form: Hermitian, trace rho.tr, acting on iota g as rho.applyVec g. born_density_matrix_of_uniformlyRayContinuous: for every nonnegative frame function f on Q(i)^3 that is uniformly continuous on rays (declared input IsUniformlyRayContinuous f) there is a positive semidefinite trace-one complex matrix rhoC with F f v = Re <v, rhoC v>/<v,v> on every nonzero v in C^3 and f g = Re <g, rhoC g>/<g,g> on every nonzero g in Q(i)^3, and rhoC is the only Hermitian matrix with the first property (polarization, eq_of_re_dotC_mulVec_self). F_eq_QcRay is the signed version without positivity (continuous scale-invariant extensions agreeing on rational points agree, eq_on_nonzero_of_eq_on_ι). isUniformlyRayContinuous_quadRay: the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays (compactness of the unit sphere of C^3 and phase alignment of unit representatives). uniformlyRayContinuous_frameFunction_iff: the frame functions on Q(i)^3 that are uniformly continuous on rays are exactly the Rayleigh quotients of trace-one rational Hermitian forms on nonzero vectors.\",\n    \"AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS stays REFUTED, FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM stays OPEN and FQ-GAP-BORN-UNIQUENESS-GLEASON stays CONDITIONAL.\"\n  ],\n  \"purpose\": \"Formalize the Phase 3 continuum shadow and bridge over Q(i)^3: finite observation quotient factorization, 2*eps collision bounds, 9-ray tomographic decoding section, 27*eps stability bounds, and the constructive rational modulus for quadRay.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24\",\n  \"subject\": \"fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean\",\n  \"symbols\": [\n    \"BornFinite.ContinuumShadow.ObservationProfile\",\n    \"BornFinite.ContinuumShadow.FibreConstant\",\n    \"BornFinite.ContinuumShadow.FactorsThroughOnRange\",\n    \"BornFinite.ContinuumShadow.FactorsThroughTotal\",\n    \"BornFinite.ContinuumShadow.descendOnRange\",\n    \"BornFinite.ContinuumShadow.descendOnRange_spec\",\n    \"BornFinite.ContinuumShadow.descendOnRange_unique\",\n    \"BornFinite.ContinuumShadow.fibreConstant_iff_factorsThroughOnRange\",\n    \"BornFinite.ContinuumShadow.factorsThroughOnRange_of_factorsThroughTotal\",\n    \"BornFinite.ContinuumShadow.extendFromRange_nonunique_outside_range\",\n    \"BornFinite.ContinuumShadow.ApproxDecodes\",\n    \"BornFinite.ContinuumShadow.approxDecodes_query_diff_le\",\n    \"BornFinite.ContinuumShadow.approxDecodes_collision_bound\",\n    \"BornFinite.ContinuumShadow.approxDecodes_ne_of_gap_gt_two_eps\",\n    \"BornFinite.ContinuumShadow.profileL1Dist\",\n    \"BornFinite.ContinuumShadow.profileL1Dist_nonneg\",\n    \"BornFinite.ContinuumShadow.profileL1Dist_self\",\n    \"BornFinite.ContinuumShadow.profileL1Dist_comm\",\n    \"BornFinite.ContinuumShadow.profileL1Dist_triangle\",\n    \"BornFinite.ContinuumShadow.profileL1Dist_eq_zero_iff\",\n    \"BornFinite.ContinuumShadow.profileL1Dist_zero_not_eq_of_collision\",\n    \"BornFinite.ContinuumShadow.stageRayProfile\",\n    \"BornFinite.ContinuumShadow.stageRefinement\",\n    \"BornFinite.ContinuumShadow.stageRefinement_stageRayProfile\",\n    \"BornFinite.ContinuumShadow.stageRefinement_trans\",\n    \"BornFinite.ContinuumShadow.fibreConstant_mono_stage\",\n    \"BornFinite.ContinuumShadow.anchorRay\",\n    \"BornFinite.ContinuumShadow.anchorRay_nonZero\",\n    \"BornFinite.ContinuumShadow.nineRayProfile\",\n    \"BornFinite.ContinuumShadow.decodeNineRayProfile\",\n    \"BornFinite.ContinuumShadow.decodeNineRayProfile_nineRayProfile\",\n    \"BornFinite.ContinuumShadow.tomographyForm_eq_of_nineRayProfile_eq\",\n    \"BornFinite.ContinuumShadow.nineRayProfile_quadRay_tomographyForm\",\n    \"BornFinite.ContinuumShadow.nineRayProfile_quadRay_decode\",\n    \"BornFinite.ContinuumShadow.decodeNineRayProfile_quadRay\",\n    \"BornFinite.ContinuumShadow.IsQuadraticRayFunction\",\n    \"BornFinite.ContinuumShadow.IsNormalizedQuadraticRayFunction\",\n    \"BornFinite.ContinuumShadow.decodeNineRayProfile_eq_of_isQuadratic\",\n    \"BornFinite.ContinuumShadow.quadratic_ray_eq_decodeNineRayProfile\",\n    \"BornFinite.ContinuumShadow.quadratic_fibreConstant_nineRayProfile\",\n    \"BornFinite.ContinuumShadow.maximallyMixedForm3\",\n    \"BornFinite.ContinuumShadow.maximallyMixedForm3_tr\",\n    \"BornFinite.ContinuumShadow.quadRay_maximallyMixedForm3\",\n    \"BornFinite.ContinuumShadow.vanishesOnNineRays_iff_nineRayProfile_eq_zero\",\n    \"BornFinite.ContinuumShadow.nineRayProfile_s3_eq_zero\",\n    \"BornFinite.ContinuumShadow.s3_aliases_zero_on_witness_111\",\n    \"BornFinite.ContinuumShadow.exoticQi3_witness_111_eq_two_thirds\",\n    \"BornFinite.ContinuumShadow.nineRayProfile_exoticQi3_eq_maximallyMixed\",\n    \"BornFinite.ContinuumShadow.exoticQi3_aliases_maximallyMixed_on_witness_111\",\n    \"BornFinite.ContinuumShadow.NineRayClose\",\n    \"BornFinite.ContinuumShadow.subForm\",\n    \"BornFinite.ContinuumShadow.quadNum_subForm\",\n    \"BornFinite.ContinuumShadow.quadRay_subForm\",\n    \"BornFinite.ContinuumShadow.tr_subForm\",\n    \"BornFinite.ContinuumShadow.tomography_diag_error_le\",\n    \"BornFinite.ContinuumShadow.tomography_offdiag_error_le\",\n    \"BornFinite.ContinuumShadow.tomography_coeffNorm_sub_le\",\n    \"BornFinite.ContinuumShadow.tomography_quadRay_error_le\",\n    \"BornFinite.ContinuumShadow.tomography_trace_error_le\",\n    \"BornFinite.ContinuumShadow.tomography_approx_nonneg_of_nineRayClose\",\n    \"BornFinite.ContinuumShadow.nineRayClose_trans\",\n    \"BornFinite.ContinuumShadow.tomography_quadRay_error_trans\",\n    \"BornFinite.ContinuumShadow.abs_Qc_le_coeffNorm_mul_nsq\",\n    \"BornFinite.ContinuumShadow.abs_QcRay_le_coeffNorm\",\n    \"BornFinite.ContinuumShadow.nsq_add_eq\",\n    \"BornFinite.ContinuumShadow.nsq_parallelogram\",\n    \"BornFinite.ContinuumShadow.Qc_add_sub\",\n    \"BornFinite.ContinuumShadow.Qc_sub_eq_re_dotC_sub_add\",\n    \"BornFinite.ContinuumShadow.Qc_scaled_polar_bound\",\n    \"BornFinite.ContinuumShadow.sq_Qc_sub_le\",\n    \"BornFinite.ContinuumShadow.abs_Qc_sub_le\",\n    \"BornFinite.ContinuumShadow.raySinSq_nonneg_of_nonZero\",\n    \"BornFinite.ContinuumShadow.sq_quadRay_sub_le\",\n    \"BornFinite.ContinuumShadow.sq_quadRay_sub_le_eight\",\n    \"BornFinite.ContinuumShadow.abs_quadRay_sub_le_sqrt\",\n    \"BornFinite.ContinuumShadow.rationalRayModulus\",\n    \"BornFinite.ContinuumShadow.rationalRayModulus_pos\",\n    \"BornFinite.ContinuumShadow.quadRay_sub_lt_of_raySinSq_lt_modulus\",\n    \"BornFinite.ContinuumShadow.isUniformlyRayContinuous_quadRay_constructive\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
+          "sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24"
+        },
+        "boundaries": [
+          "The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.",
+          "FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered."
+        ],
+        "claim": "Density-matrix completion of the Gleason hinge on Q(i)^3 (FQ-BORN-QI3-CONTINUUM-COMPLETION). toMatrix rho is the complex 3 x 3 matrix of a rational Hermitian form: Hermitian, trace rho.tr, acting on iota g as rho.applyVec g. born_density_matrix_of_uniformlyRayContinuous: for every nonnegative frame function f on Q(i)^3 that is uniformly continuous on rays (declared input IsUniformlyRayContinuous f) there is a positive semidefinite trace-one complex matrix rhoC with F f v = Re <v, rhoC v>/<v,v> on every nonzero v in C^3 and f g = Re <g, rhoC g>/<g,g> on every nonzero g in Q(i)^3, and rhoC is the only Hermitian matrix with the first property (polarization, eq_of_re_dotC_mulVec_self). F_eq_QcRay is the signed version without positivity (continuous scale-invariant extensions agreeing on rational points agree, eq_on_nonzero_of_eq_on_ι). isUniformlyRayContinuous_quadRay: the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays (compactness of the unit sphere of C^3 and phase alignment of unit representatives). uniformlyRayContinuous_frameFunction_iff: the frame functions on Q(i)^3 that are uniformly continuous on rays are exactly the Rayleigh quotients of trace-one rational Hermitian forms on nonzero vectors.",
+        "contract_id": "phase3-continuum-shadow-l4d-v1",
+        "contract_urn": "urn:tfqm:fq-born-qi3:gleasoncontinuumshadow",
+        "evidence": [
+          {
+            "path": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
+            "role": "source",
+            "sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24"
+          },
+          {
+            "path": "dag/research/gleason_lean_audit.json",
+            "role": "axiom_and_build_audit",
+            "sha256": "b0a35372ace7807305b95f4153f076058de9641124e8a729c792fad782e7cc2f"
+          },
+          {
+            "path": "dag/research/gleason_continuum_shadow_receipt.json",
+            "role": "phase3_continuum_shadow_receipt",
+            "sha256": "03238875337f1dc5e65806a95549bd34660a9a6fa3f1469c83449e3a4292631d"
+          },
+          {
+            "path": "SCORING.md",
+            "role": "rubric",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Density-matrix completion of the Gleason hinge on Q(i)^3 (FQ-BORN-QI3-CONTINUUM-COMPLETION). toMatrix rho is the complex 3 x 3 matrix of a rational Hermitian form: Hermitian, trace rho.tr, acting on iota g as rho.applyVec g. born_density_matrix_of_uniformlyRayContinuous: for every nonnegative frame function f on Q(i)^3 that is uniformly continuous on rays (declared input IsUniformlyRayContinuous f) there is a positive semidefinite trace-one complex matrix rhoC with F f v = Re <v, rhoC v>/<v,v> on every nonzero v in C^3 and f g = Re <g, rhoC g>/<g,g> on every nonzero g in Q(i)^3, and rhoC is the only Hermitian matrix with the first property (polarization, eq_of_re_dotC_mulVec_self). F_eq_QcRay is the signed version without positivity (continuous scale-invariant extensions agreeing on rational points agree, eq_on_nonzero_of_eq_on_ι). isUniformlyRayContinuous_quadRay: the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays (compactness of the unit sphere of C^3 and phase alignment of unit representatives). uniformlyRayContinuous_frameFunction_iff: the frame functions on Q(i)^3 that are uniformly continuous on rays are exactly the Rayleigh quotients of trace-one rational Hermitian forms on nonzero vectors.",
+          "AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS stays REFUTED, FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM stays OPEN and FQ-GAP-BORN-UNIQUENESS-GLEASON stays CONDITIONAL."
+        ],
+        "purpose": "Formalize the Phase 3 continuum shadow and bridge over Q(i)^3: finite observation quotient factorization, 2*eps collision bounds, 9-ray tomographic decoding section, 27*eps stability bounds, and the constructive rational modulus for quadRay.",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24",
+        "subject": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
+        "symbols": [
+          "BornFinite.ContinuumShadow.ObservationProfile",
+          "BornFinite.ContinuumShadow.FibreConstant",
+          "BornFinite.ContinuumShadow.FactorsThroughOnRange",
+          "BornFinite.ContinuumShadow.FactorsThroughTotal",
+          "BornFinite.ContinuumShadow.descendOnRange",
+          "BornFinite.ContinuumShadow.descendOnRange_spec",
+          "BornFinite.ContinuumShadow.descendOnRange_unique",
+          "BornFinite.ContinuumShadow.fibreConstant_iff_factorsThroughOnRange",
+          "BornFinite.ContinuumShadow.factorsThroughOnRange_of_factorsThroughTotal",
+          "BornFinite.ContinuumShadow.extendFromRange_nonunique_outside_range",
+          "BornFinite.ContinuumShadow.ApproxDecodes",
+          "BornFinite.ContinuumShadow.approxDecodes_query_diff_le",
+          "BornFinite.ContinuumShadow.approxDecodes_collision_bound",
+          "BornFinite.ContinuumShadow.approxDecodes_ne_of_gap_gt_two_eps",
+          "BornFinite.ContinuumShadow.profileL1Dist",
+          "BornFinite.ContinuumShadow.profileL1Dist_nonneg",
+          "BornFinite.ContinuumShadow.profileL1Dist_self",
+          "BornFinite.ContinuumShadow.profileL1Dist_comm",
+          "BornFinite.ContinuumShadow.profileL1Dist_triangle",
+          "BornFinite.ContinuumShadow.profileL1Dist_eq_zero_iff",
+          "BornFinite.ContinuumShadow.profileL1Dist_zero_not_eq_of_collision",
+          "BornFinite.ContinuumShadow.stageRayProfile",
+          "BornFinite.ContinuumShadow.stageRefinement",
+          "BornFinite.ContinuumShadow.stageRefinement_stageRayProfile",
+          "BornFinite.ContinuumShadow.stageRefinement_trans",
+          "BornFinite.ContinuumShadow.fibreConstant_mono_stage",
+          "BornFinite.ContinuumShadow.anchorRay",
+          "BornFinite.ContinuumShadow.anchorRay_nonZero",
+          "BornFinite.ContinuumShadow.nineRayProfile",
+          "BornFinite.ContinuumShadow.decodeNineRayProfile",
+          "BornFinite.ContinuumShadow.decodeNineRayProfile_nineRayProfile",
+          "BornFinite.ContinuumShadow.tomographyForm_eq_of_nineRayProfile_eq",
+          "BornFinite.ContinuumShadow.nineRayProfile_quadRay_tomographyForm",
+          "BornFinite.ContinuumShadow.nineRayProfile_quadRay_decode",
+          "BornFinite.ContinuumShadow.decodeNineRayProfile_quadRay",
+          "BornFinite.ContinuumShadow.IsQuadraticRayFunction",
+          "BornFinite.ContinuumShadow.IsNormalizedQuadraticRayFunction",
+          "BornFinite.ContinuumShadow.decodeNineRayProfile_eq_of_isQuadratic",
+          "BornFinite.ContinuumShadow.quadratic_ray_eq_decodeNineRayProfile",
+          "BornFinite.ContinuumShadow.quadratic_fibreConstant_nineRayProfile",
+          "BornFinite.ContinuumShadow.maximallyMixedForm3",
+          "BornFinite.ContinuumShadow.maximallyMixedForm3_tr",
+          "BornFinite.ContinuumShadow.quadRay_maximallyMixedForm3",
+          "BornFinite.ContinuumShadow.vanishesOnNineRays_iff_nineRayProfile_eq_zero",
+          "BornFinite.ContinuumShadow.nineRayProfile_s3_eq_zero",
+          "BornFinite.ContinuumShadow.s3_aliases_zero_on_witness_111",
+          "BornFinite.ContinuumShadow.exoticQi3_witness_111_eq_two_thirds",
+          "BornFinite.ContinuumShadow.nineRayProfile_exoticQi3_eq_maximallyMixed",
+          "BornFinite.ContinuumShadow.exoticQi3_aliases_maximallyMixed_on_witness_111",
+          "BornFinite.ContinuumShadow.NineRayClose",
+          "BornFinite.ContinuumShadow.subForm",
+          "BornFinite.ContinuumShadow.quadNum_subForm",
+          "BornFinite.ContinuumShadow.quadRay_subForm",
+          "BornFinite.ContinuumShadow.tr_subForm",
+          "BornFinite.ContinuumShadow.tomography_diag_error_le",
+          "BornFinite.ContinuumShadow.tomography_offdiag_error_le",
+          "BornFinite.ContinuumShadow.tomography_coeffNorm_sub_le",
+          "BornFinite.ContinuumShadow.tomography_quadRay_error_le",
+          "BornFinite.ContinuumShadow.tomography_trace_error_le",
+          "BornFinite.ContinuumShadow.tomography_approx_nonneg_of_nineRayClose",
+          "BornFinite.ContinuumShadow.nineRayClose_trans",
+          "BornFinite.ContinuumShadow.tomography_quadRay_error_trans",
+          "BornFinite.ContinuumShadow.abs_Qc_le_coeffNorm_mul_nsq",
+          "BornFinite.ContinuumShadow.abs_QcRay_le_coeffNorm",
+          "BornFinite.ContinuumShadow.nsq_add_eq",
+          "BornFinite.ContinuumShadow.nsq_parallelogram",
+          "BornFinite.ContinuumShadow.Qc_add_sub",
+          "BornFinite.ContinuumShadow.Qc_sub_eq_re_dotC_sub_add",
+          "BornFinite.ContinuumShadow.Qc_scaled_polar_bound",
+          "BornFinite.ContinuumShadow.sq_Qc_sub_le",
+          "BornFinite.ContinuumShadow.abs_Qc_sub_le",
+          "BornFinite.ContinuumShadow.raySinSq_nonneg_of_nonZero",
+          "BornFinite.ContinuumShadow.sq_quadRay_sub_le",
+          "BornFinite.ContinuumShadow.sq_quadRay_sub_le_eight",
+          "BornFinite.ContinuumShadow.abs_quadRay_sub_le_sqrt",
+          "BornFinite.ContinuumShadow.rationalRayModulus",
+          "BornFinite.ContinuumShadow.rationalRayModulus_pos",
+          "BornFinite.ContinuumShadow.quadRay_sub_lt_of_raySinSq_lt_modulus",
+          "BornFinite.ContinuumShadow.isUniformlyRayContinuous_quadRay_constructive"
+        ]
+      },
+      "sha256": "1c3e0d43d2a51b9c1735b4a1b8ec4a03bcdabb47437b1324aeccfdb3202fb461"
     }
   ],
-  "current_contract": "a300471db98e75184101e3c4ee282f09f9e9b90a14b9eeb4fe2ab0919a97150d",
-  "current_scoring": "d4a89fa60033b798eb83a488491436ed5c0590c6dd94b8a4c4ea5a3bb8362f5d",
+  "current_contract": "1c3e0d43d2a51b9c1735b4a1b8ec4a03bcdabb47437b1324aeccfdb3202fb461",
+  "current_scoring": "da4a84c387ff23f6e369672a08e8336dd317e512120b4c913cb7cefa737c9cac",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -675,6 +809,76 @@
         "score_token": "L4D"
       },
       "sha256": "d4a89fa60033b798eb83a488491436ed5c0590c6dd94b8a4c4ea5a3bb8362f5d"
+    },
+    {
+      "bytes": 4823,
+      "original_paths": [
+        "lean4/GleasonContinuumShadow.contract.score.yaml#phase3-continuum-shadow-l4d-v1-rust-audit-2026-11-17-lakefile-repin-2026-11-18"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean\",\n    \"sha256\": \"2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24\"\n  },\n  \"assessment_id\": \"phase3-continuum-shadow-l4d-v1-rust-audit-2026-11-17-lakefile-repin-2026-11-18\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.\",\n    \"G2\": \"Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.\",\n    \"G3\": \"Lean 4.35 kernel build and per-declaration axiom audit (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.\",\n    \"G4\": \"Kernel-checked by lake build; every named declaration has a #print axioms report, verified by `gleason-checks lean-audit verify` (code/rust/src/gleason_checks/src/lean_audit.rs) against the pinned expectation on real Lean output (dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json); the main theorems are listed by name in the replay receipt. The expectation was re-pinned on 2026-11-18 for lean4/lakefile.lean only (lean_lib GleasonBoundaryWitnesses added; pins of every audited module, declarations and toolchain unchanged), and `gleason-checks lean-audit verify` on the same 2026-11-17 Lean output passes against it (1078 declarations).\",\n    \"G5\": \"Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target. The lean-gleason workflow is manual only (workflow_dispatch) and was not run for this record.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-18T01:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean\",\n      \"sha256\": \"2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_continuum_shadow_receipt.json\",\n      \"sha256\": \"80ca1de2d1701709afa9168511e28fbb59be93a4af85010e476e407303fed65c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json\",\n      \"sha256\": \"cc905b283acf12d6ec8327a77758c05665f1abf8dbcb204fe847ee320bd53d0f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.\",\n  \"limitations\": [\n    \"The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.\",\n    \"FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
+          "sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24"
+        },
+        "assessment_id": "phase3-continuum-shadow-l4d-v1-rust-audit-2026-11-17-lakefile-repin-2026-11-18",
+        "basis": {
+          "G1": "Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.",
+          "G2": "Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.",
+          "G3": "Lean 4.35 kernel build and per-declaration axiom audit (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.",
+          "G4": "Kernel-checked by lake build; every named declaration has a #print axioms report, verified by `gleason-checks lean-audit verify` (code/rust/src/gleason_checks/src/lean_audit.rs) against the pinned expectation on real Lean output (dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json); the main theorems are listed by name in the replay receipt. The expectation was re-pinned on 2026-11-18 for lean4/lakefile.lean only (lean_lib GleasonBoundaryWitnesses added; pins of every audited module, declarations and toolchain unchanged), and `gleason-checks lean-audit verify` on the same 2026-11-17 Lean output passes against it (1078 declarations).",
+          "G5": "Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target. The lean-gleason workflow is manual only (workflow_dispatch) and was not run for this record."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-18T01:30:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
+            "sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_continuum_shadow_receipt.json",
+            "sha256": "80ca1de2d1701709afa9168511e28fbb59be93a4af85010e476e407303fed65c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json",
+            "sha256": "cc905b283acf12d6ec8327a77758c05665f1abf8dbcb204fe847ee320bd53d0f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.",
+        "limitations": [
+          "The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.",
+          "FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "da4a84c387ff23f6e369672a08e8336dd317e512120b4c913cb7cefa737c9cac"
     }
   ]
 }

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-16225 (`ORBITEDITCLOCK`). Finite census of `lean4/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does...",
+    "purpose": "DER-16225 (`ORBITEDITCLOCK`). Finite census of `fm/lean/Math/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "LENGTH_MAX",
@@ -113,9 +113,69 @@
         ]
       },
       "sha256": "41c83a381d9840d68f8dbda70f73bea4e02a4e57fc4bc44d784e45c519242f6a"
+    },
+    {
+      "bytes": 1774,
+      "original_paths": [
+        "code/rust/src/spine/succession/orbit_edit_clock.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/orbit_edit_clock.rs\",\n    \"sha256\": \"7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-orbit_edit_clock.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16225 (`ORBITEDITCLOCK`). Finite census of `fm/lean/Math/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LENGTH_MAX\",\n    \"TARGET_ENTRY_MAX\",\n    \"SEARCH_ENTRY_MAX\",\n    \"PROFILES\",\n    \"ONE_STEP_EDITS\",\n    \"PRICE_11\",\n    \"PRICE_21\",\n    \"WEIGHT_A\",\n    \"WEIGHT_B\",\n    \"RETURN_LEN\",\n    \"STAY_LEN\",\n    \"RETURN_WITNESSES\",\n    \"Census\",\n    \"target_row\",\n    \"search_state\",\n    \"profile_sum\",\n    \"path_edits\",\n    \"target_profiles\",\n    \"one_step_edits\",\n    \"increment_path\",\n    \"first_seen_depth\",\n    \"return_from_zero\",\n    \"two_cycle_weights\",\n    \"orbit_edit_clock_census\",\n    \"add_coordinate\",\n    \"remove_coordinate\",\n    \"one_coordinate_step\",\n    \"sum_changes_by_one\",\n    \"class_size\",\n    \"orbit_edit_clock_census_counts\",\n    \"orbit_edit_clock_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/orbit_edit_clock.rs",
+          "sha256": "7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-orbit_edit_clock.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16225 (`ORBITEDITCLOCK`). Finite census of `fm/lean/Math/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LENGTH_MAX",
+          "TARGET_ENTRY_MAX",
+          "SEARCH_ENTRY_MAX",
+          "PROFILES",
+          "ONE_STEP_EDITS",
+          "PRICE_11",
+          "PRICE_21",
+          "WEIGHT_A",
+          "WEIGHT_B",
+          "RETURN_LEN",
+          "STAY_LEN",
+          "RETURN_WITNESSES",
+          "Census",
+          "target_row",
+          "search_state",
+          "profile_sum",
+          "path_edits",
+          "target_profiles",
+          "one_step_edits",
+          "increment_path",
+          "first_seen_depth",
+          "return_from_zero",
+          "two_cycle_weights",
+          "orbit_edit_clock_census",
+          "add_coordinate",
+          "remove_coordinate",
+          "one_coordinate_step",
+          "sum_changes_by_one",
+          "class_size",
+          "orbit_edit_clock_census_counts",
+          "orbit_edit_clock_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "949c8e63402dc9d6ffec2d4a1e660a5c3e0384742dabb05a0773a39cb7ba2658"
     }
   ],
-  "current_contract": "41c83a381d9840d68f8dbda70f73bea4e02a4e57fc4bc44d784e45c519242f6a",
+  "current_contract": "949c8e63402dc9d6ffec2d4a1e660a5c3e0384742dabb05a0773a39cb7ba2658",
   "current_scoring": "030343607afc216b0b547f1b2c7b83a4f8738ce0178c6d48b6e87348a245e92c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-37, TFQ-0628 — `lean4/WitnessedDifference/Source25PairTransport.lean`. Mirrors `sumOn`, `incidence`, `fiberPush`, `matrixPush`, `State`, `Relation`, `Change`, `wayRound`, `tripleLE`, `norm...",
+    "purpose": "DER-37, TFQ-0628 — `fm/lean/WitnessedDifference/Source25PairTransport.lean`. Mirrors `sumOn`, `incidence`, `fiberPush`, `matrixPush`, `State`, `Relation`, `Change`, `wayRound`, `tripleLE`, `norm...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Table",
@@ -103,9 +103,64 @@
         ]
       },
       "sha256": "d1ea28ab593797d9b20bb330f3fa8bc5c865aab062118d635b15b3a5cabc7a07"
+    },
+    {
+      "bytes": 1523,
+      "original_paths": [
+        "code/rust/src/presentation/observers/pair_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/pair_transport.rs\",\n    \"sha256\": \"ffbceda9a5de6af470672cd08a69999d19fd90261a36670257be658115b0a4ae\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-observers-pair_transport.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-37, TFQ-0628 — `fm/lean/WitnessedDifference/Source25PairTransport.lean`. Mirrors `sumOn`, `incidence`, `fiberPush`, `matrixPush`, `State`, `Relation`, `Change`, `wayRound`, `tripleLE`, `norm...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Table\",\n    \"Triple\",\n    \"sum_on\",\n    \"incidence\",\n    \"fiber_push\",\n    \"matrix_push\",\n    \"Push\",\n    \"State\",\n    \"Relation\",\n    \"Change\",\n    \"way_round\",\n    \"normalize\",\n    \"enabled\",\n    \"identification_map\",\n    \"carry\",\n    \"step_with\",\n    \"source_step\",\n    \"native_formula_step\",\n    \"addition_price\",\n    \"Execution\",\n    \"execute\",\n    \"entry\",\n    \"push_table\",\n    \"new\",\n    \"counts\",\n    \"change_count\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/pair_transport.rs",
+          "sha256": "ffbceda9a5de6af470672cd08a69999d19fd90261a36670257be658115b0a4ae"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-pair_transport.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-37, TFQ-0628 — `fm/lean/WitnessedDifference/Source25PairTransport.lean`. Mirrors `sumOn`, `incidence`, `fiberPush`, `matrixPush`, `State`, `Relation`, `Change`, `wayRound`, `tripleLE`, `norm...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Table",
+          "Triple",
+          "sum_on",
+          "incidence",
+          "fiber_push",
+          "matrix_push",
+          "Push",
+          "State",
+          "Relation",
+          "Change",
+          "way_round",
+          "normalize",
+          "enabled",
+          "identification_map",
+          "carry",
+          "step_with",
+          "source_step",
+          "native_formula_step",
+          "addition_price",
+          "Execution",
+          "execute",
+          "entry",
+          "push_table",
+          "new",
+          "counts",
+          "change_count"
+        ]
+      },
+      "sha256": "bc28a55ce5d79a6757d36919686f301f4588e073691924355e069b6da0786a6d"
     }
   ],
-  "current_contract": "d1ea28ab593797d9b20bb330f3fa8bc5c865aab062118d635b15b3a5cabc7a07",
+  "current_contract": "bc28a55ce5d79a6757d36919686f301f4588e073691924355e069b6da0786a6d",
   "current_scoring": "3e67c0a932e15db3b82383e0bc67a641aa67ee4d61f64b2e34cf9c525fcd14ea",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

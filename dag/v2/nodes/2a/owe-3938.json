@@ -27,8 +27,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Deterministic G1 class receipt quoting exact Lean declarations, task and toolchain hashes; local_strategy.py replays colour-ball strategies with chain bound 15. Legacy source: code/derivation/g1_class_receipt.py; code/derivation/local_strategy.py; code/run_local_strategy.py. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/g1-receipt-check; main carries only a special case or weaker form (DER-100 / lean4/LocalStrategyCapacity.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "29222671c4bdf83e672b7e09caa7fe1592f007bd47992c5f13ecfefe435c0e79",
+  "statement": "Recovered claim (low value): Deterministic G1 class receipt quoting exact Lean declarations, task and toolchain hashes; local_strategy.py replays colour-ball strategies with chain bound 15. Legacy source: code/derivation/g1_class_receipt.py; code/derivation/local_strategy.py; code/run_local_strategy.py. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/g1-receipt-check; main carries only a special case or weaker form (DER-100 / fm/lean/LocalStrategyCapacity.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3553ed260be1831197b1349cf21824256d9c5aadfd4423205f540cb36b73d07f",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

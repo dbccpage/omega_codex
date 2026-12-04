@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean",
+      "file": "fm/lean/Math/CognitiveWarfare/Source/FinitePrefixBudget.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.FinitePrefixBudget",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/finite_prefix_budget_verification.json",

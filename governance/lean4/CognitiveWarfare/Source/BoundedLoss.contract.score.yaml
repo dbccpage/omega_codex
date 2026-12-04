@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
+  "artifact": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
+      "path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
       "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d",
       "language": "Lean 4"
     },
@@ -179,7 +179,7 @@
       "recovery_directional_gap_bound"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/BoundedLoss.lean at sha256 a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d.",
+      "Source identity and static declaration census bound to fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean at sha256 a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -188,13 +188,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
+        "path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
         "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d"
       }
     ]
   },
-  "current_contract": "5e5e7c02f22f30fb051973f2d5b8dd37d925b7e41383ecbd9472229de339b8dd",
-  "current_scoring": "8908bc7afff37986e2b307e1c913c43e231209c7a25dd36040d856ba11a8465a",
+  "current_contract": "1dbb2d1d5f118a20be50a583d424f7896eef45c0c4e45ed1d90211232407b26a",
+  "current_scoring": "e758078b726877b27e10d1dfd1fdfc08a025c41886992cb2c524bde5cbadfceb",
   "contract_history": [
     {
       "sha256": "5e5e7c02f22f30fb051973f2d5b8dd37d925b7e41383ecbd9472229de339b8dd",
@@ -394,6 +394,205 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Source/BoundedLoss.lean"
       ]
+    },
+    {
+      "bytes": 6442,
+      "original_paths": [
+        "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean\",\n    \"sha256\": \"a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:BoundedLoss\",\n  \"symbols\": [\n    \"ite_eq_left\",\n    \"ite_eq_right\",\n    \"dite_eq_left\",\n    \"total\",\n    \"positivePart\",\n    \"total_mono\",\n    \"total_scale\",\n    \"positive_sub_negative\",\n    \"balanced_mass_is_half_l1\",\n    \"bounded_loss\",\n    \"attainingLoss\",\n    \"attaining_loss\",\n    \"simulate\",\n    \"total_add\",\n    \"total_sub\",\n    \"simulation_nonnegative\",\n    \"simulation_sum\",\n    \"simulation_mass\",\n    \"simulation_risk_transfer\",\n    \"total_zero\",\n    \"eventScore\",\n    \"weighted_simulation_sum\",\n    \"deficiency_event_lower\",\n    \"matching_deficiency_bound\",\n    \"binary_erasure_lower\",\n    \"binary_erasure_attainment\",\n    \"absoluteSlack\",\n    \"absolute_slack_le_iff\",\n    \"simulation_slack_sound\",\n    \"simulation_slack_complete\",\n    \"nonnegative_surplus_iff\",\n    \"standard_weak_duality_scaled\",\n    \"standard_zero_gap_optimal_scaled\",\n    \"scaledCertificateValid\",\n    \"replayed_candidate_optimal\",\n    \"spendPivots\",\n    \"pivot_budget_exact\",\n    \"simulation_error_le_mass\",\n    \"composeKernel\",\n    \"compose_kernel_stochastic\",\n    \"simulation_composes\",\n    \"positiveMass\",\n    \"simulation_contracts_positive_mass\",\n    \"positiveMass_add_scaled_le\",\n    \"composed_error_bound\",\n    \"dual_prices_bounded_payoff\",\n    \"common_mass_payoff_shift\",\n    \"decision_payoff_gap_le\",\n    \"decision_dual_lower\",\n    \"prior_slack_iff\",\n    \"prior_error_le_uniform\",\n    \"fixed_prior_payoff_range\",\n    \"binary_prior_mass_lower\",\n    \"binary_prior_mass_attains\",\n    \"least_favorable_dual_columns\",\n    \"least_favorable_primal_budget\",\n    \"least_favorable_zero_gap\",\n    \"report_task_recovers\",\n    \"compressionTask\",\n    \"compressionReport\",\n    \"compressionDecoder\",\n    \"compression_nonconstant_task\",\n    \"point_recovery_forces_injective\",\n    \"compression_reverse_lower\",\n    \"compressionRecoveryNumerator\",\n    \"compression_recovery_stochastic\",\n    \"compression_reverse_attains\",\n    \"point_variation_eq_missing_mass\",\n    \"point_fiber_error_lower\",\n    \"uniform_fiber_point_error\",\n    \"smaller_fiber_error_le\",\n    \"largest_fiber_optimal\",\n    \"weighted_fiber_error_lower\",\n    \"weighted_fiber_error_attains\",\n    \"weighted_point_recovery_optimal\",\n    \"fiber_positive_mass_gap\",\n    \"balanced_fiber_cancels\",\n    \"recovery_excludes_fiber_loss\",\n    \"conditional_row_replays\",\n    \"recovery_forces_conditional_proportionality\",\n    \"exact_recovery_contracts_back\",\n    \"shared_recovery_forces_proportionality\",\n    \"positiveMass_scale\",\n    \"signed_recovery_error_bound\",\n    \"recovery_gap_le_residual\",\n    \"report_pair_gap_lower\",\n    \"conditional_residual_scaled\",\n    \"conditional_fiber_upper\",\n    \"balanced_reverse_error\",\n    \"uniform_error_iff_fold_max\",\n    \"positive_part_segment_linear\",\n    \"report_gap_segment_bound\",\n    \"report_gap_endpoint_max\",\n    \"report_gap_sign_invariant\",\n    \"binary_testing_mixture_bound\",\n    \"binary_payoff_increment_budget\",\n    \"binary_envelope_prefix\",\n    \"total_swap\",\n    \"binary_envelope_gap_le\",\n    \"classification_indicator_sum\",\n    \"classification_pooling_le\",\n    \"classification_gap_le_recovery\",\n    \"triangle_classification_gap_bound\",\n    \"triangle_recovery_error_lower\",\n    \"triangle_uniform_recovery_attains\",\n    \"erasure_omission_le_positive_part\",\n    \"balanced_support_incidence\",\n    \"balanced_erasure_weighted_lower\",\n    \"balanced_erasure_uniform_coordinate\",\n    \"balanced_erasure_uniform_attains\",\n    \"balanced_erasure_optimal_lower\",\n    \"erasure_residual_from_overlap\",\n    \"erasure_refill_coordinate\",\n    \"erasure_refill_total\",\n    \"capped_erasure_error\",\n    \"erasure_refill_support_overlap\",\n    \"prior_support_overlap_total\",\n    \"top_support_overlap_bound\",\n    \"top_support_overlap_attains\",\n    \"erasure_layer_overlap\",\n    \"erasure_layer_weighted_overlap\",\n    \"erasure_marginal_allocation_optimal\",\n    \"erasure_layer_repacking\",\n    \"erasure_refill_at_coordinate_max\",\n    \"erasure_error_from_overlap\",\n    \"erasure_dual_overlap_bound\",\n    \"erasure_row_prices_certify\",\n    \"fiber_conditional_error_scale\",\n    \"prior_fiber_error_decomposes\",\n    \"prior_fiber_optima_add\",\n    \"fiber_overlap_prices_bound\",\n    \"fiber_normalization_price_bound\",\n    \"fiber_overlap_allowance\",\n    \"cross_fiber_repaired_column\",\n    \"cross_fiber_column_repair_minimal\",\n    \"cross_fiber_recovery_price_bound\",\n    \"priced_zero_extension_row\",\n    \"priced_violated_column_is_missing\",\n    \"priced_full_dual_feasible\",\n    \"priced_master_optimal\",\n    \"recovery_payoff_clipping\",\n    \"recovery_clipped_score_le\",\n    \"recovery_payoff_identity_lower\",\n    \"recovery_decision_gap_le_weighted_error\",\n    \"recovery_prior_support_attains\",\n    \"recovery_prior_optimal_of_gap\",\n    \"total_nonnegative_zero_at\",\n    \"recovery_report_slack_identity\",\n    \"recovery_optimal_output_score\",\n    \"recovery_residual_payoff_tight\",\n    \"recovery_variation_tight_at\",\n    \"recovery_optimality_squeeze\",\n    \"recovery_segment_residual\",\n    \"recovery_segment_crossing_up\",\n    \"recovery_segment_crossing_down\",\n    \"recovery_segment_piece_affine\",\n    \"recovery_segment_row_convex\",\n    \"recovery_segment_piece_bound\",\n    \"recovery_perturbation_row_bound\",\n    \"recovery_perturbation_weighted\",\n    \"recovery_perturbation_decision_gap\",\n    \"recovery_perturbation_bracket\",\n    \"recovery_payoff_oscillation\",\n    \"recovery_report_optimum_change\",\n    \"recovery_directional_gap_bound\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean at sha256 a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean\",\n      \"sha256\": \"a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+          "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:BoundedLoss",
+        "symbols": [
+          "ite_eq_left",
+          "ite_eq_right",
+          "dite_eq_left",
+          "total",
+          "positivePart",
+          "total_mono",
+          "total_scale",
+          "positive_sub_negative",
+          "balanced_mass_is_half_l1",
+          "bounded_loss",
+          "attainingLoss",
+          "attaining_loss",
+          "simulate",
+          "total_add",
+          "total_sub",
+          "simulation_nonnegative",
+          "simulation_sum",
+          "simulation_mass",
+          "simulation_risk_transfer",
+          "total_zero",
+          "eventScore",
+          "weighted_simulation_sum",
+          "deficiency_event_lower",
+          "matching_deficiency_bound",
+          "binary_erasure_lower",
+          "binary_erasure_attainment",
+          "absoluteSlack",
+          "absolute_slack_le_iff",
+          "simulation_slack_sound",
+          "simulation_slack_complete",
+          "nonnegative_surplus_iff",
+          "standard_weak_duality_scaled",
+          "standard_zero_gap_optimal_scaled",
+          "scaledCertificateValid",
+          "replayed_candidate_optimal",
+          "spendPivots",
+          "pivot_budget_exact",
+          "simulation_error_le_mass",
+          "composeKernel",
+          "compose_kernel_stochastic",
+          "simulation_composes",
+          "positiveMass",
+          "simulation_contracts_positive_mass",
+          "positiveMass_add_scaled_le",
+          "composed_error_bound",
+          "dual_prices_bounded_payoff",
+          "common_mass_payoff_shift",
+          "decision_payoff_gap_le",
+          "decision_dual_lower",
+          "prior_slack_iff",
+          "prior_error_le_uniform",
+          "fixed_prior_payoff_range",
+          "binary_prior_mass_lower",
+          "binary_prior_mass_attains",
+          "least_favorable_dual_columns",
+          "least_favorable_primal_budget",
+          "least_favorable_zero_gap",
+          "report_task_recovers",
+          "compressionTask",
+          "compressionReport",
+          "compressionDecoder",
+          "compression_nonconstant_task",
+          "point_recovery_forces_injective",
+          "compression_reverse_lower",
+          "compressionRecoveryNumerator",
+          "compression_recovery_stochastic",
+          "compression_reverse_attains",
+          "point_variation_eq_missing_mass",
+          "point_fiber_error_lower",
+          "uniform_fiber_point_error",
+          "smaller_fiber_error_le",
+          "largest_fiber_optimal",
+          "weighted_fiber_error_lower",
+          "weighted_fiber_error_attains",
+          "weighted_point_recovery_optimal",
+          "fiber_positive_mass_gap",
+          "balanced_fiber_cancels",
+          "recovery_excludes_fiber_loss",
+          "conditional_row_replays",
+          "recovery_forces_conditional_proportionality",
+          "exact_recovery_contracts_back",
+          "shared_recovery_forces_proportionality",
+          "positiveMass_scale",
+          "signed_recovery_error_bound",
+          "recovery_gap_le_residual",
+          "report_pair_gap_lower",
+          "conditional_residual_scaled",
+          "conditional_fiber_upper",
+          "balanced_reverse_error",
+          "uniform_error_iff_fold_max",
+          "positive_part_segment_linear",
+          "report_gap_segment_bound",
+          "report_gap_endpoint_max",
+          "report_gap_sign_invariant",
+          "binary_testing_mixture_bound",
+          "binary_payoff_increment_budget",
+          "binary_envelope_prefix",
+          "total_swap",
+          "binary_envelope_gap_le",
+          "classification_indicator_sum",
+          "classification_pooling_le",
+          "classification_gap_le_recovery",
+          "triangle_classification_gap_bound",
+          "triangle_recovery_error_lower",
+          "triangle_uniform_recovery_attains",
+          "erasure_omission_le_positive_part",
+          "balanced_support_incidence",
+          "balanced_erasure_weighted_lower",
+          "balanced_erasure_uniform_coordinate",
+          "balanced_erasure_uniform_attains",
+          "balanced_erasure_optimal_lower",
+          "erasure_residual_from_overlap",
+          "erasure_refill_coordinate",
+          "erasure_refill_total",
+          "capped_erasure_error",
+          "erasure_refill_support_overlap",
+          "prior_support_overlap_total",
+          "top_support_overlap_bound",
+          "top_support_overlap_attains",
+          "erasure_layer_overlap",
+          "erasure_layer_weighted_overlap",
+          "erasure_marginal_allocation_optimal",
+          "erasure_layer_repacking",
+          "erasure_refill_at_coordinate_max",
+          "erasure_error_from_overlap",
+          "erasure_dual_overlap_bound",
+          "erasure_row_prices_certify",
+          "fiber_conditional_error_scale",
+          "prior_fiber_error_decomposes",
+          "prior_fiber_optima_add",
+          "fiber_overlap_prices_bound",
+          "fiber_normalization_price_bound",
+          "fiber_overlap_allowance",
+          "cross_fiber_repaired_column",
+          "cross_fiber_column_repair_minimal",
+          "cross_fiber_recovery_price_bound",
+          "priced_zero_extension_row",
+          "priced_violated_column_is_missing",
+          "priced_full_dual_feasible",
+          "priced_master_optimal",
+          "recovery_payoff_clipping",
+          "recovery_clipped_score_le",
+          "recovery_payoff_identity_lower",
+          "recovery_decision_gap_le_weighted_error",
+          "recovery_prior_support_attains",
+          "recovery_prior_optimal_of_gap",
+          "total_nonnegative_zero_at",
+          "recovery_report_slack_identity",
+          "recovery_optimal_output_score",
+          "recovery_residual_payoff_tight",
+          "recovery_variation_tight_at",
+          "recovery_optimality_squeeze",
+          "recovery_segment_residual",
+          "recovery_segment_crossing_up",
+          "recovery_segment_crossing_down",
+          "recovery_segment_piece_affine",
+          "recovery_segment_row_convex",
+          "recovery_segment_piece_bound",
+          "recovery_perturbation_row_bound",
+          "recovery_perturbation_weighted",
+          "recovery_perturbation_decision_gap",
+          "recovery_perturbation_bracket",
+          "recovery_payoff_oscillation",
+          "recovery_report_optimum_change",
+          "recovery_directional_gap_bound"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean at sha256 a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d"
+          }
+        ]
+      },
+      "sha256": "1dbb2d1d5f118a20be50a583d424f7896eef45c0c4e45ed1d90211232407b26a"
     }
   ],
   "scoring_history": [
@@ -447,6 +646,57 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Source/BoundedLoss.lean"
       ]
+    },
+    {
+      "bytes": 1195,
+      "original_paths": [
+        "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean\",\n    \"sha256\": \"a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 2726,\n    \"size_bytes\": 139462,\n    \"theorem_count\": 151,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 165\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean\",\n      \"sha256\": \"a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+          "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 2726,
+          "size_bytes": 139462,
+          "theorem_count": 151,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 165
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d"
+          }
+        ]
+      },
+      "sha256": "e758078b726877b27e10d1dfd1fdfc08a025c41886992cb2c524bde5cbadfceb"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PregenesisPresentationLift.lean",
+  "artifact": "fm/lean/Tfqm/PregenesisPresentationLift.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PregenesisPresentationLift.lean",
+      "path": "fm/lean/Tfqm/PregenesisPresentationLift.lean",
       "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc",
       "language": "Lean 4"
     },
@@ -56,7 +56,7 @@
       "two_marks_in_unformed_regime_collapsed"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PregenesisPresentationLift.lean at sha256 fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/PregenesisPresentationLift.lean at sha256 fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -65,7 +65,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PregenesisPresentationLift.lean",
+        "path": "fm/lean/Tfqm/PregenesisPresentationLift.lean",
         "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc"
       }
     ]
@@ -265,10 +265,86 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisPresentationLift.lean"
       ]
+    },
+    {
+      "bytes": 2177,
+      "original_paths": [
+        "fm/lean/Tfqm/PregenesisPresentationLift.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PregenesisPresentationLift.lean\",\n    \"sha256\": \"fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PregenesisPresentationLift\",\n  \"symbols\": [\n    \"Inscription\",\n    \"nil_ne_markA\",\n    \"markA_ne_nil\",\n    \"P0\",\n    \"P1\",\n    \"markA_not_in_P0\",\n    \"markA_in_P1\",\n    \"P0_subset_P1\",\n    \"P0_ssubset_P1\",\n    \"Distinctions\",\n    \"emptyDistinctions\",\n    \"O0\",\n    \"O1\",\n    \"O1_eq_O0\",\n    \"no_new_internal_distinction\",\n    \"q\",\n    \"q_non_injective_witness\",\n    \"exists_distinct_presentations_same_class\",\n    \"new_presentation_not_implies_new_internal_class\",\n    \"same_internal_class_not_implies_same_presentation\",\n    \"general_non_injectivity_consequences\",\n    \"IdentityConvention\",\n    \"ConvEquiv\",\n    \"convEquiv_refl\",\n    \"convEquiv_symm\",\n    \"convEquiv_trans\",\n    \"opaque_nil_markA_equiv\",\n    \"exact_nil_markA_not_equiv\",\n    \"exact_convention_injective\",\n    \"HasCollapsingPresentations\",\n    \"holds_under_opaque\",\n    \"fails_under_exact\",\n    \"statement_holds_under_opaque_only\",\n    \"opaque_quotient_card\",\n    \"exact_presentation_card\",\n    \"opaque_collapse_card_ratio\",\n    \"Regime\",\n    \"unformedRegime\",\n    \"UnarySep\",\n    \"Collapsed\",\n    \"unformed_not_unarySep\",\n    \"two_marks_in_unformed_regime_collapsed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/PregenesisPresentationLift.lean at sha256 fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PregenesisPresentationLift.lean\",\n      \"sha256\": \"fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PregenesisPresentationLift.lean",
+          "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PregenesisPresentationLift",
+        "symbols": [
+          "Inscription",
+          "nil_ne_markA",
+          "markA_ne_nil",
+          "P0",
+          "P1",
+          "markA_not_in_P0",
+          "markA_in_P1",
+          "P0_subset_P1",
+          "P0_ssubset_P1",
+          "Distinctions",
+          "emptyDistinctions",
+          "O0",
+          "O1",
+          "O1_eq_O0",
+          "no_new_internal_distinction",
+          "q",
+          "q_non_injective_witness",
+          "exists_distinct_presentations_same_class",
+          "new_presentation_not_implies_new_internal_class",
+          "same_internal_class_not_implies_same_presentation",
+          "general_non_injectivity_consequences",
+          "IdentityConvention",
+          "ConvEquiv",
+          "convEquiv_refl",
+          "convEquiv_symm",
+          "convEquiv_trans",
+          "opaque_nil_markA_equiv",
+          "exact_nil_markA_not_equiv",
+          "exact_convention_injective",
+          "HasCollapsingPresentations",
+          "holds_under_opaque",
+          "fails_under_exact",
+          "statement_holds_under_opaque_only",
+          "opaque_quotient_card",
+          "exact_presentation_card",
+          "opaque_collapse_card_ratio",
+          "Regime",
+          "unformedRegime",
+          "UnarySep",
+          "Collapsed",
+          "unformed_not_unarySep",
+          "two_marks_in_unformed_regime_collapsed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/PregenesisPresentationLift.lean at sha256 fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PregenesisPresentationLift.lean",
+            "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc"
+          }
+        ]
+      },
+      "sha256": "7f86f7c1038f26fdf5f9c9918b99414018d0f46bb085a75a360c27a97f009361"
     }
   ],
-  "current_contract": "c28c2517e54a90997d08cc9419fcf5b60236e1e3e6973ed947355d4245f8463f",
-  "current_scoring": "07db4eafdf0dca1ea8604c44902021e9d46bb62646b75a747990b3ae98625b76",
+  "current_contract": "7f86f7c1038f26fdf5f9c9918b99414018d0f46bb085a75a360c27a97f009361",
+  "current_scoring": "843f4341059b7caae74ecfd4c040d56ff2c36e81d780dc1e0d9376eff1010e95",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -425,6 +501,57 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisPresentationLift.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Tfqm/PregenesisPresentationLift.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PregenesisPresentationLift.lean\",\n    \"sha256\": \"fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 338,\n    \"size_bytes\": 13897,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 42\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PregenesisPresentationLift.lean\",\n      \"sha256\": \"fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PregenesisPresentationLift.lean",
+          "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 338,
+          "size_bytes": 13897,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 42
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PregenesisPresentationLift.lean",
+            "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc"
+          }
+        ]
+      },
+      "sha256": "843f4341059b7caae74ecfd4c040d56ff2c36e81d780dc1e0d9376eff1010e95"
     }
   ]
 }

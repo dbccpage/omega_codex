@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-29 (SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE). Lean module mirrored exhaustively: `lean4/TorsorAndOperations.lean`, Section 7 (`diagSwap_involutive_and_free`, `transp...",
+    "purpose": "DER-29 (SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE). Lean module mirrored exhaustively: `fm/lean/TorsorAndOperations.lean`, Section 7 (`diagSwap_involutive_and_free`, `transp...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Pair",
@@ -77,9 +77,51 @@
         ]
       },
       "sha256": "0cebb67d12045e05a7eab1f5d073f18f97a7ae95570b5bf922e40eb4be0998e2"
+    },
+    {
+      "bytes": 1433,
+      "original_paths": [
+        "code/rust/src/spine/succession/pair_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/pair_quotient.rs\",\n    \"sha256\": \"21ed44b7052b676b1044bb3f65dafdec049bfba679d57bc96a1c14bdba98f9a6\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-pair_quotient.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-29 (SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE). Lean module mirrored exhaustively: `fm/lean/TorsorAndOperations.lean`, Section 7 (`diagSwap_involutive_and_free`, `transp...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Pair\",\n    \"diag_swap\",\n    \"transpose_pair\",\n    \"difference\",\n    \"pair_to_fin3\",\n    \"pair_to_fin3_dual\",\n    \"swap3\",\n    \"offer12\",\n    \"pairs\",\n    \"diag_swap_is_a_free_involution_preserving_difference\",\n    \"transpose_fixes_exactly_the_diagonal\",\n    \"pair_to_fin3_is_surjective_with_the_stated_kernel\",\n    \"both_quotients_intertwine_the_symmetries\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/pair_quotient.rs",
+          "sha256": "21ed44b7052b676b1044bb3f65dafdec049bfba679d57bc96a1c14bdba98f9a6"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-pair_quotient.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-29 (SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE). Lean module mirrored exhaustively: `fm/lean/TorsorAndOperations.lean`, Section 7 (`diagSwap_involutive_and_free`, `transp...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Pair",
+          "diag_swap",
+          "transpose_pair",
+          "difference",
+          "pair_to_fin3",
+          "pair_to_fin3_dual",
+          "swap3",
+          "offer12",
+          "pairs",
+          "diag_swap_is_a_free_involution_preserving_difference",
+          "transpose_fixes_exactly_the_diagonal",
+          "pair_to_fin3_is_surjective_with_the_stated_kernel",
+          "both_quotients_intertwine_the_symmetries"
+        ]
+      },
+      "sha256": "09ee9c7cb301578696310cc37294d3573496b67703864b03ef479685c7f087b7"
     }
   ],
-  "current_contract": "0cebb67d12045e05a7eab1f5d073f18f97a7ae95570b5bf922e40eb4be0998e2",
+  "current_contract": "09ee9c7cb301578696310cc37294d3573496b67703864b03ef479685c7f087b7",
   "current_scoring": "662be071625ff6a695ccd7c9b3fbff63a5bae3d184af6e4aa32c6d63bc6dda6a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

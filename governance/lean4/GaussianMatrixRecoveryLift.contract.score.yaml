@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/GaussianMatrixRecoveryLift.lean",
+  "artifact": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/GaussianMatrixRecoveryLift.lean",
+      "path": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
       "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
     },
     "boundaries": [
@@ -15,7 +15,7 @@
     "contract_id": "stage09-finite-hilbert-operator-price-v1",
     "evidence": [
       {
-        "path": "lean4/GaussianMatrixRecoveryLift.lean",
+        "path": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
         "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
       },
       {
@@ -24,7 +24,7 @@
       }
     ],
     "owned_invariants": [
-      "All exported declarations in lean4/GaussianMatrixRecoveryLift.lean satisfy exact discrete/rational invariants with AuthorityEffect: None."
+      "All exported declarations in fm/lean/Studies/GaussianMatrixRecoveryLift.lean satisfy exact discrete/rational invariants with AuthorityEffect: None."
     ],
     "purpose": "Recorded finite counterparts, Q(i) division-closure Hadamard unitarity, spectral sqrt(2) obstruction, MatN *-algebra, Rungs 2-6 Born shares, and pure-density coherence gap for Stage 09 (TFQ-0309..TFQ-0315).",
     "schema_id": "tfqm.source-contract.v1"
@@ -160,10 +160,45 @@
         "schema_id": "tfqm.source-contract.v1"
       },
       "sha256": "94aead94b12067f4965943a288bc71101b64e7a02ca5db69827676161b8ff1dc"
+    },
+    {
+      "bytes": 1213,
+      "original_paths": [
+        "lean4/GaussianMatrixRecoveryLift.contract.score.yaml#stage09-finite-hilbert-operator-price-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Studies/GaussianMatrixRecoveryLift.lean\",\n    \"sha256\": \"813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34\"\n  },\n  \"boundaries\": [\n    \"Scoped strictly to declared finite/rational algebraic and combinatorial counterparts for Stage 09; continuum or unbuilt obligations remain fenced.\"\n  ],\n  \"contract_id\": \"stage09-finite-hilbert-operator-price-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/GaussianMatrixRecoveryLift.lean\",\n      \"sha256\": \"813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"All exported declarations in fm/lean/Studies/GaussianMatrixRecoveryLift.lean satisfy exact discrete/rational invariants with AuthorityEffect: None.\"\n  ],\n  \"purpose\": \"Recorded finite counterparts, Q(i) division-closure Hadamard unitarity, spectral sqrt(2) obstruction, MatN *-algebra, Rungs 2-6 Born shares, and pure-density coherence gap for Stage 09 (TFQ-0309..TFQ-0315).\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+          "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
+        },
+        "boundaries": [
+          "Scoped strictly to declared finite/rational algebraic and combinatorial counterparts for Stage 09; continuum or unbuilt obligations remain fenced."
+        ],
+        "contract_id": "stage09-finite-hilbert-operator-price-v1",
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+            "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "All exported declarations in fm/lean/Studies/GaussianMatrixRecoveryLift.lean satisfy exact discrete/rational invariants with AuthorityEffect: None."
+        ],
+        "purpose": "Recorded finite counterparts, Q(i) division-closure Hadamard unitarity, spectral sqrt(2) obstruction, MatN *-algebra, Rungs 2-6 Born shares, and pure-density coherence gap for Stage 09 (TFQ-0309..TFQ-0315).",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "fa210861c85ef245d14dffc67b0e00cef375c519fc3a5cbcde16f57fbcae9531"
     }
   ],
-  "current_contract": "94aead94b12067f4965943a288bc71101b64e7a02ca5db69827676161b8ff1dc",
-  "current_scoring": "c72186b317ba6a1c91b9211aff9e469ff42a0ebe52733be6a81d579bc658ec47",
+  "current_contract": "fa210861c85ef245d14dffc67b0e00cef375c519fc3a5cbcde16f57fbcae9531",
+  "current_scoring": "9f0bc209a8c0e7d4f8a487da1f1a0f9b28a3ac8b29785f26bef2be05c00e4797",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0006-registration": "923ad31c3fbb1860805bf37312d1bd1060008d2a5b6b0cd92742b040c58811ea",
@@ -377,6 +412,65 @@
         "support_exception": false
       },
       "sha256": "c72186b317ba6a1c91b9211aff9e469ff42a0ebe52733be6a81d579bc658ec47"
+    },
+    {
+      "bytes": 2116,
+      "original_paths": [
+        "lean4/GaussianMatrixRecoveryLift.contract.score.yaml#stage09-finite-hilbert-operator-price-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Studies/GaussianMatrixRecoveryLift.lean\",\n    \"sha256\": \"813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34\"\n  },\n  \"assessment_id\": \"stage09-finite-hilbert-operator-price-v1\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Recorded finite counterparts, Q(i) division-closure Hadamard unitarity, spectral sqrt(2) obstruction, MatN *-algebra, Rungs 2-6 Born shares, and pure-density coherence gap for Stage 09 (TFQ-0309..TFQ-0315).\",\n    \"G2\": \"Exact integer, rational, or kernel-checked symbolic arithmetic with zero unadmitted floats.\",\n    \"G3\": \"Explicit scope fence and fail-closed boundary refusal or kernel axiom audit.\",\n    \"G4\": \"Verified by lake build (zero sorry, zero custom axioms) and pytest unit/negative/mutation suite.\",\n    \"G5\": \"Bounded cyclomatic and nesting complexity within declared module boundaries.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-08T05:25:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/GaussianMatrixRecoveryLift.lean\",\n      \"sha256\": \"813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Recorded finite counterparts, Q(i) division-closure Hadamard unitarity, spectral sqrt(2) obstruction, MatN *-algebra, Rungs 2-6 Born shares, and pure-density coherence gap for Stage 09 (TFQ-0309..TFQ-0315).\",\n  \"open_higher_grade_findings\": [\n    \"Full continuum completion and d>=3 Gleason obligations beyond declared finite/rational scope remain fenced.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+          "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
+        },
+        "assessment_id": "stage09-finite-hilbert-operator-price-v1",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Recorded finite counterparts, Q(i) division-closure Hadamard unitarity, spectral sqrt(2) obstruction, MatN *-algebra, Rungs 2-6 Born shares, and pure-density coherence gap for Stage 09 (TFQ-0309..TFQ-0315).",
+          "G2": "Exact integer, rational, or kernel-checked symbolic arithmetic with zero unadmitted floats.",
+          "G3": "Explicit scope fence and fail-closed boundary refusal or kernel axiom audit.",
+          "G4": "Verified by lake build (zero sorry, zero custom axioms) and pytest unit/negative/mutation suite.",
+          "G5": "Bounded cyclomatic and nesting complexity within declared module boundaries."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-08T05:25:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+            "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Recorded finite counterparts, Q(i) division-closure Hadamard unitarity, spectral sqrt(2) obstruction, MatN *-algebra, Rungs 2-6 Born shares, and pure-density coherence gap for Stage 09 (TFQ-0309..TFQ-0315).",
+        "open_higher_grade_findings": [
+          "Full continuum completion and d>=3 Gleason obligations beyond declared finite/rational scope remain fenced."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "9f0bc209a8c0e7d4f8a487da1f1a0f9b28a3ac8b29785f26bef2be05c00e4797"
     }
   ]
 }

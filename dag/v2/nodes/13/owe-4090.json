@@ -3,7 +3,7 @@
     {
       "content_sha256": "cfb4272e2a1f7988a7473982906c86464b359865043f69f8fa3c0e7d14de08e9",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean",
       "role": "document_reference"
     }
   ],
@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Finite replay: 741 table rows of dyadic partitions/sums/bounds over Q agree with DyadicSchedules definitions (finite check of the module's theorems) Read in lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean (sha256 cfb4272e2a1f), checkTable. A check exists (lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f3e40c9239f99a7ec25fa4dfdc7ad9c0cecde46629d7af500f92b16084344951",
+  "statement": "Recovered claim (low value): Finite replay: 741 table rows of dyadic partitions/sums/bounds over Q agree with DyadicSchedules definitions (finite check of the module's theorems) Read in fm/lean/ProofChecks/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean (sha256 cfb4272e2a1f), checkTable. A check exists (fm/lean/ProofChecks/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "284e259a76b36cd42ee6048fb6bd135cdb18a4d1cc7fe13cb4d847d972e13cb5",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

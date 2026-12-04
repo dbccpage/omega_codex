@@ -23,13 +23,13 @@
   "existing_omega_overlap_review": {
     "sources_inspected": [
       {
-        "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+        "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
         "sha256": "25c407572245c872c0d04b12158f7a72d286878cb2452ac2f1e209b99abaaf3b",
         "inspection_extent": "complete file",
         "validation": "source reading only; no build, execution or axiom audit performed"
       },
       {
-        "file": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+        "file": "fm/lean/BehavioralQuotient.lean",
         "sha256": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
         "inspection_extent": "opening definitions and selected canonicalization/RREF declarations; not full file",
         "validation": "source reading only; no build, execution or axiom audit performed"
@@ -49,7 +49,7 @@
     ],
     "findings": [
       {
-        "existing": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+        "existing": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
         "actual_scope": "Integer ordered-pair tables with loops, a supplied root, additive vertex-gradient shifts, idempotence, equal normal forms iff gradient-related, finite loop/pair/triangle obstruction criterion, and coherent pullback/re-normalization.",
         "implication": "A root-gauge normal form already exists in source. A rational arbitrary-matrix quotient section or F2 multigraph switcher is not the same admitted domain/action; compare before proposing a port.",
         "evidence_limit": "The declarations were read, not re-elaborated or axiom-censused in this audit."
@@ -61,7 +61,7 @@
         "evidence_limit": "No new execution or correctness check performed."
       },
       {
-        "existing": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+        "existing": "fm/lean/BehavioralQuotient.lean",
         "actual_scope": "All finite-context-word readout equality for a declared deterministic action, greatest invariant relation and quotient/descent declarations.",
         "implication": "Mean/max or mutation-result examples should instantiate existing descent principles where possible; do not present a new name as a new theorem.",
         "evidence_limit": "Opening definitions and theorem statements inspected, not entire-file verification."
@@ -308,8 +308,8 @@
       "title": "Specify quotient readout descent before canonical representative choice",
       "approval_required_before_implementation": true,
       "sources": [
-        "lean4/ZeroEquivalence.lean",
-        "lean4/MirrorNonIdentification.lean",
+        "fm/lean/Studies/ZeroEquivalence.lean",
+        "fm/lean/MirrorNonIdentification.lean",
         "contracts/nf.epistemic.odnf.yaml",
         "contracts/nf.derivation.obnf.yaml"
       ],

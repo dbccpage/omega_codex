@@ -851,7 +851,7 @@ const bridges = {
   question:'Starting from the sealed pair, where does the first new event come from?',
   boundary:'The DAG prices the task. On an anonymous equality carrier with a third site, a deterministic unary update commuting with every transposition fixes every site. On two sites a deterministic orbit repeats by its second update.',
   criterion:'An operational construction must exhibit the allocator, order, asymmetry or active dynamics it uses. Counting a supplied step, or replaying a report about one, does not generate the rule.',
-  sources:[['lean4/WitnessedDifference/BridgeObligationReductions.lean','Step and allocation controls'],['dag/derivations/08_succession/der_500_naturals_from_succession.md','Counting on a supplied step']],
+  sources:[['fm/lean/WitnessedDifference/BridgeObligationReductions.lean','Step and allocation controls'],['dag/derivations/08_succession/der_500_naturals_from_succession.md','Counting on a supplied step']],
   inputs:{
    'DER-06':['motivates_bridge','Separability depends on the instantiated observations of the regime. A demand or rule name alone supplies no new separating instance.'],
    'DER-56':['motivates_bridge','Fresh-length allocation and a supplied active guard can advance. A fixed point or an idle external schedule stutters.'],
@@ -1015,7 +1015,7 @@ function repoLink(path,label=path){
  if(!path)return '';
  const parts=path.split('/');if(parts.some(x=>x==='..')||/^[a-z]+:|^[/\\]/i.test(path))return esc(label);
  const local='<a href="../'+parts.map(encodeURIComponent).join('/')+'" target="_blank" rel="noopener">'+esc(label)+'</a>';
- const bundled=path.startsWith('dag/')||path==='lean-toolchain'||['lean4/WitnessedDifference/FiniteHostPrinciples.lean','lean4/WitnessedDifference/EdgeWithoutNodes.lean','lean4/IncidenceIdentity.lean'].includes(path);
+ const bundled=path.startsWith('dag/')||path==='lean-toolchain'||['fm/lean/Math/WitnessedDifference/FiniteHostPrinciples.lean','fm/lean/EdgeWithoutNodes.lean','fm/lean/IncidenceIdentity.lean'].includes(path);
  if(bundled)return local+' <small>('+canonicalLink(path,'pinned source')+')</small>';
  return canonicalLink(path,label);
 }

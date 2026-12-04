@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.RecordDetermination"
-lean_file: "lean4/WitnessedDifference/RecordDetermination.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/RecordDetermination.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_record_determination_verification.json"
 parents:
   - "OWE-01"
@@ -66,7 +66,7 @@ Step 5 (negative fixtures). `truth_without_determination`: `isTrue true ∧ ¬ D
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.RecordDetermination` in `lean4/WitnessedDifference/RecordDetermination.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_record_determination_verification.json`: the receipt records 15 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally none: 15. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.RecordDetermination` in `fm/lean/Math/WitnessedDifference/RecordDetermination.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_record_determination_verification.json`: the receipt records 15 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally none: 15. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 15 theorems of the receipt are bound to this node.
 

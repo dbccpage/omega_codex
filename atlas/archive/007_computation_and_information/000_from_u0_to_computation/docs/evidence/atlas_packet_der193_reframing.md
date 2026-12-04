@@ -15,7 +15,7 @@
 1. **`S0_lean_core_host` (`OWE-01`, `SUPPLIED_HOST_TERMS`)**: Shared by all eight `DERIVED` cone claims (`DER-193`, `DER-44988`, `DER-44992`, `DER-44983`, `DER-44990`, `DER-44991`, `DER-12901`, `DER-9800`). External Lean developments (`anthropics/formal-math` `eth/` and `vp-vnp/` on Lean `4.33.1` + Mathlib + `Classical.choice`) do not hold on `S0_lean_core_host` and stay quarantined outside Track A core.
 2. **Open Complexity Terms on `OWE-51` (`COMP-P-VERSUS-NP-OPEN`)**: Holds on `["tm_cost_model_laws", "standard_complexity_class_equivalence", "p_versus_np_open_question"]` (`U0C-12`, `U0C-29`); external `3-SAT` / `#k-SAT` reports remain `REPORTED / UNCHECKED` (`OWE-53` unused).
 3. **Depth-2 Graph & `missing_evidence_warnings` (`12` warnings)**:
-   - Direct edges on `DER-193`: `OWE-01 --[supplies_terms]--> DER-193` and `DER-01 --[extends_to]--> DER-193` (`lean4/PrimitiveDifference.lean:L1–L189`).
+   - Direct edges on `DER-193`: `OWE-01 --[supplies_terms]--> DER-193` and `DER-01 --[extends_to]--> DER-193` (`fm/lean/PrimitiveDifference.lean:L1–L189`).
    - Raw `dag/derivation_dag.json` entries for `DER-193`, `DER-12901`, and `DER-9800` retain legacy `code/rust/src/checks/...` paths (`U0C-31`), relocated in-tree to `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs`, and `code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs`.
    - `DER-44983`, `DER-44988`, `DER-44990`, `DER-44991`, and `DER-44992` carry verified Lean `4.33.0` receipts without registered Rust checks in `dag/derivation_dag.json`; M3 adds sovereign Rust coverage in `omega_codex_kernels::spine::signed_tensor_crossing`, `checks_g07`, and `checks_g09`.
 
@@ -65,7 +65,7 @@
 - **Results & Countermodels**: `involution_cancel` (`L148`), `involution_cancel_filter` (`L161`), and `involution_cancel_count` (`L179`); `cubic_signed_sum` (`L217`) and `cubic_cheap` (`L221`) recover `S(x0 x1 x2) = 6` matching `DER-193` `x012_counts`. Countermodels `flip0_not_reversing` (`L226`) and `flip0_breaks_cancellation` (`L229`) show fixed-point sum `0 != 6` when sign reversal fails.
 
 ### 3.7 `DER-9800` — `BookedPhase.Kernel` (`BOOKED-PHASE-KERNEL`) & `QuantumCircuitBridge` (`U0C-21`)
-- **Source**: `lean4/BookedPhase/Kernel.lean` (`L1–L378`, `38` receipt theorems, `holds_on: ["S0_lean_core_host"]`) and `experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean` (`L1–L978`, `77` public / `78` total theorems).
+- **Source**: `fm/lean/Math/BookedPhase/Kernel.lean` (`L1–L378`, `38` receipt theorems, `holds_on: ["S0_lean_core_host"]`) and `experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean` (`L1–L978`, `77` public / `78` total theorems).
 - **Results & Countermodels**: `branch_decomposition` (`L214`), `bookedAQ_sound` (`L248`), `kernel` (`L270`), `kernel_wf` (`L311`), `calls_length` (`L320`, `2^k` calls), `calls_size` (`L325`), `ccz_amp` (`L342`, `(6, 0)` matching `S = 6`), and `ccz_booked_one` (`L344`), with countermodels `needs_certificate` (`L372`) and `needs_dimension` (`L375`).
 
 ### 3.8 `OWE-51` (`COMP-P-VERSUS-NP-OPEN`) & Ledger Claim `U0C-29`

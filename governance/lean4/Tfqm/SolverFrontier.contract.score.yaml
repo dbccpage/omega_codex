@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/SolverFrontier.lean",
+  "artifact": "fm/lean/Math/Tfqm/SolverFrontier.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/SolverFrontier.lean",
+      "path": "fm/lean/Math/Tfqm/SolverFrontier.lean",
       "sha256": "2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/SolverFrontier.lean at sha256 2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SolverFrontier.lean at sha256 2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/SolverFrontier.lean",
+        "path": "fm/lean/Math/Tfqm/SolverFrontier.lean",
         "sha256": "2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4"
       }
     ]
@@ -205,10 +205,53 @@
       "original_paths": [
         "lean4/Tfqm/SolverFrontier.lean"
       ]
+    },
+    {
+      "bytes": 1315,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SolverFrontier.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SolverFrontier.lean\",\n    \"sha256\": \"2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SolverFrontier\",\n  \"symbols\": [\n    \"Candidate\",\n    \"onFrontier\",\n    \"selectFrontier\",\n    \"mem_selectFrontier_iff\",\n    \"verified_of_mem_selectFrontier\",\n    \"no_strict_dominator_of_mem_selectFrontier\",\n    \"all_verified_coMinima_retained\",\n    \"coMinima_pair_retained\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/SolverFrontier.lean at sha256 2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SolverFrontier.lean\",\n      \"sha256\": \"2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SolverFrontier.lean",
+          "sha256": "2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SolverFrontier",
+        "symbols": [
+          "Candidate",
+          "onFrontier",
+          "selectFrontier",
+          "mem_selectFrontier_iff",
+          "verified_of_mem_selectFrontier",
+          "no_strict_dominator_of_mem_selectFrontier",
+          "all_verified_coMinima_retained",
+          "coMinima_pair_retained",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SolverFrontier.lean at sha256 2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SolverFrontier.lean",
+            "sha256": "2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4"
+          }
+        ]
+      },
+      "sha256": "163a55400aca779dad1f94b2170245ea71e1e781f5feb2a88b71a1fcdfb7be8c"
     }
   ],
-  "current_contract": "d81916aea200860ae4107c4e97c21519c80b695d4618e1bed82242a9dc3b3f34",
-  "current_scoring": "358b141ab78cbf4591ab66d774c654fda6bfc277ce62edb9480fc846ba1e5684",
+  "current_contract": "163a55400aca779dad1f94b2170245ea71e1e781f5feb2a88b71a1fcdfb7be8c",
+  "current_scoring": "8bf9cf2c0b509189debf6bbef1ed36535001d79e362446b331a59280653e363b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -424,6 +467,57 @@
       "original_paths": [
         "lean4/Tfqm/SolverFrontier.lean"
       ]
+    },
+    {
+      "bytes": 1156,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SolverFrontier.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SolverFrontier.lean\",\n    \"sha256\": \"2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 105,\n    \"size_bytes\": 4142,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SolverFrontier.lean\",\n      \"sha256\": \"2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SolverFrontier.lean",
+          "sha256": "2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 105,
+          "size_bytes": 4142,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SolverFrontier.lean",
+            "sha256": "2edf000a801c579061dc7663f1c9f5070285a08c7e475c1c9f78f488a6d641d4"
+          }
+        ]
+      },
+      "sha256": "8bf9cf2c0b509189debf6bbef1ed36535001d79e362446b331a59280653e363b"
     }
   ]
 }

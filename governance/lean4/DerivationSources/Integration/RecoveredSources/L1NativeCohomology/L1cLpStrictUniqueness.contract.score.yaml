@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean",
+  "artifact": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
       "sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "gauge_fixed_lp_zero_difference"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean at sha256 97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b.",
+      "Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean at sha256 97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,13 +32,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean",
+        "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
         "sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b"
       }
     ]
   },
-  "current_contract": "d989d9ed797aee63da88c62ad8dbea3f612b282ff8179dc1524761fcc1fecbbc",
-  "current_scoring": "5c4dc8747ee3bf2301eccdff618c0fff502c8aa260ea1c62b09d30493716b81b",
+  "current_contract": "09c46498eddfc7aacdeb7bed15eb28b1ca9457a59492deb925298df75716588b",
+  "current_scoring": "5ef2c8ca469fedc9628ed177beb848551f2b569731167f2ef889d5d173a580ba",
   "contract_history": [
     {
       "sha256": "c0226fe7539874a9bdfb5917a3db28424070dd3791ddfb802faf317b9f0b8c61",
@@ -125,6 +125,49 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean"
       ]
+    },
+    {
+      "bytes": 1415,
+      "original_paths": [
+        "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean\",\n    \"sha256\": \"97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:L1NativeCohomology:L1cLpStrictUniqueness\",\n  \"symbols\": [\n    \"nat_sq_zero\",\n    \"nat_pow_pos\",\n    \"nat_pow_zero\",\n    \"l2sq3_zero_iff\",\n    \"lp_pow3_zero_iff\",\n    \"sub_potential3\",\n    \"sub_potential_gauge_fixed\",\n    \"gauge_fixed_l2_zero_difference\",\n    \"gauge_fixed_lp_zero_difference\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean at sha256 97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean\",\n      \"sha256\": \"97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
+          "sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:L1NativeCohomology:L1cLpStrictUniqueness",
+        "symbols": [
+          "nat_sq_zero",
+          "nat_pow_pos",
+          "nat_pow_zero",
+          "l2sq3_zero_iff",
+          "lp_pow3_zero_iff",
+          "sub_potential3",
+          "sub_potential_gauge_fixed",
+          "gauge_fixed_l2_zero_difference",
+          "gauge_fixed_lp_zero_difference"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean at sha256 97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
+            "sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b"
+          }
+        ]
+      },
+      "sha256": "09c46498eddfc7aacdeb7bed15eb28b1ca9457a59492deb925298df75716588b"
     }
   ],
   "scoring_history": [
@@ -229,6 +272,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean"
       ]
+    },
+    {
+      "bytes": 1196,
+      "original_paths": [
+        "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean\",\n    \"sha256\": \"97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 152,\n    \"size_bytes\": 5753,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean\",\n      \"sha256\": \"97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
+          "sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 152,
+          "size_bytes": 5753,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
+            "sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b"
+          }
+        ]
+      },
+      "sha256": "5ef2c8ca469fedc9628ed177beb848551f2b569731167f2ef889d5d173a580ba"
     }
   ]
 }

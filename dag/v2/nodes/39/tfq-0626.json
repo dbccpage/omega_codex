@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean",
+      "file": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ProposalAdmissionBridge",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_proposal_admission_bridge_verification.json",

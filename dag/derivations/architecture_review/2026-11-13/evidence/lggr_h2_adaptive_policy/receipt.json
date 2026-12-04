@@ -65,7 +65,7 @@
   },
   "formal_boundary": {
     "codex_pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-    "path": "lean4/PricedObservation.lean",
+    "path": "fm/lean/Math/InformationTheory/PricedObservation.lean",
     "theorem": "V_bellman",
     "line": 697,
     "source_sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",

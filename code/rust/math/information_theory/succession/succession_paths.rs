@@ -1,7 +1,7 @@
 //! TFQ-0550 (PGW-WDP-SUCCESSION-STRICT-ORDER) and TFQ-0551
 //! (PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS).
 //!
-//! Lean module mirrored on finite instances: `lean4/WitnessedDifference/Succession.lean`
+//! Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/Succession.lean`
 //! (`append_assoc`, `duration_append`, `duration_potential`,
 //! `exact_duration_path_independent`, `constitutiveOrder_trans`,
 //! `constitutiveOrder_irrefl_of_m3`, `immediateSuccession_irrefl_of_m3`,

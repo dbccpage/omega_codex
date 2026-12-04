@@ -47,9 +47,9 @@ ledger: LEAN PROVED (RECEIPTED); H008/H009 headers: "Candidate only. Not PROVEN.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: record TFQ-0251 (shared)
 - replay: `verified`
@@ -57,9 +57,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 - counts toward the grade: no
 
-### Lean: `lean4/HilbertWalkPhaseBlindPresentation.lean`
+### Lean: `fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean`
 
-- file: [lean4/HilbertWalkPhaseBlindPresentation.lean](../../../../../../lean4/HilbertWalkPhaseBlindPresentation.lean)
+- file: [fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean](../../../../../../lean4/HilbertWalkPhaseBlindPresentation.lean)
 - sha256 (`bytes`): `e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04`
 - cited in: node.lean
 - replay: `verified`
@@ -72,9 +72,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/PhaseFiber.lean`
+### Lean: `fm/lean/Math/QuantumInfo/PhaseFiber.lean`
 
-- file: [lean4/PhaseFiber.lean](../../../../../../lean4/PhaseFiber.lean)
+- file: [fm/lean/Math/QuantumInfo/PhaseFiber.lean](../../../../../../lean4/PhaseFiber.lean)
 - sha256 (`bytes`): `ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300`
 - cited in: node.lean
 - replay: `verified`

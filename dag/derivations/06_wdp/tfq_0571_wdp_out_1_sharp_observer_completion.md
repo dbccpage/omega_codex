@@ -34,7 +34,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `0442f530-cf75-5f3b-b45a-d96d89376edc`  
 > **Parent Derivation(s)**: TFQ-0553, TFQ-0544  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch2` (`lean4/WitnessedDifference/WdpBatch2.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch2` (`fm/lean/Math/WitnessedDifference/WdpBatch2.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/observer_completion.py` (`sharp_observer_completion_dim`)  
 
 ---
@@ -45,7 +45,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes.
 
 ### 1.2 Formal Mathematical Statement
-In `lean4/WitnessedDifference/WdpBatch2.lean` the results are stated over a supplied package of natural-number dimensions, `CompletionDimensionPackage` (`dimK`, `dimKB`, `dimRK`, `dimRKB`, `dimKL`, `dimRKL` and the row count `m`). It carries inclusion hypotheses and the rank bounds `dimRK - dimRKL ≤ m` and `dimK - dimKL ≤ m`. Here $K = \ker O_0$, $B$ is the repair subspace and $L$ is the kernel of a candidate completion. No subspace is constructed.
+In `fm/lean/Math/WitnessedDifference/WdpBatch2.lean` the results are stated over a supplied package of natural-number dimensions, `CompletionDimensionPackage` (`dimK`, `dimKB`, `dimRK`, `dimRKB`, `dimKL`, `dimRKL` and the row count `m`). It carries inclusion hypotheses and the rank bounds `dimRK - dimRKL ≤ m` and `dimK - dimKL ≤ m`. Here $K = \ker O_0$, $B$ is the repair subspace and $L$ is the kernel of a candidate completion. No subspace is constructed.
 
 - `raw_completion_lower_bound`: if `dimRKL = 0`, then `dimRK ≤ m`.
 - `quotient_completion_lower_bound`: if `dimKL ≤ dimKB`, then `dimK - dimKB ≤ m`.
@@ -74,8 +74,8 @@ Lower bounds on the rows of a completion, and an attained formula, over a suppli
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch2`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch2.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch2Rep.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/WdpBatch2.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch2Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch2.raw_completion_lower_bound`

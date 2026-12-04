@@ -165,7 +165,7 @@ New production mathematics lives in
 in `omega_wdp/src/diagnostic_routing.rs`. The paper's hermetic Python reference
 is `code/witnessed_difference/context_reflection.py`.
 
-The new core-only Lean file `lean4/WitnessedDifference/ContextReflection.lean`
+The new core-only Lean file `fm/lean/Math/WitnessedDifference/ContextReflection.lean`
 proves category identities/associativity, generated-congruence preservation,
 actual comma initiality, reflector identity/composition and unit naturality,
 and the general reflecting-unit no-go plus its three-state countermodel. The

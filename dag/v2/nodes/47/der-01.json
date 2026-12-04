@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/PrimitiveDifference.lean",
+      "file": "fm/lean/PrimitiveDifference.lean",
       "kind": "lean_decl",
       "module": "PrimitiveDifference",
       "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
@@ -42,13 +42,13 @@
     {
       "content_sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "role": "secondary_lean_source"
     },
     {

@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.tally_le_rawNorm,localGreen_of_globalGreen; lean4/WitnessedDifference/Obstruction.lean:observer_passivity_of_infimum"
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.tally_le_rawNorm,localGreen_of_globalGreen; fm/lean/Math/WitnessedDifference/Obstruction.lean:observer_passivity_of_infimum"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Atlas copy is Mathlib-only (real seminorms); Omega core lean4 has no list-based All-Green passivity. Core-only Nat gauge version is reconstructible."
@@ -155,7 +155,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean (DER-51 ker kappa = im d0); lean4/LocalGlobalObstruction.lean (DER-30 triangle exactness)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean (DER-51 ker kappa = im d0); fm/lean/Math/Algebra/LocalGlobalObstruction.lean (DER-30 triangle exactness)"
    },
    "verdict": "REFERENCE",
    "reason": "Instance of ker(kappa)=im(d0) on a filled 2-complex, already covered by DER-30/DER-51."
@@ -171,7 +171,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
    },
    "verdict": "SKIP",
    "reason": "Telescoping identity; Omega already has d1 o d0 = 0 on simplices."
@@ -238,7 +238,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RelationalRetention.lean:swapping_symmetry_forbids_asymmetric_pair"
+    "ref": "fm/lean/Math/WitnessedDifference/RelationalRetention.lean:swapping_symmetry_forbids_asymmetric_pair"
    },
    "verdict": "REFERENCE",
    "reason": "Tautology of the stipulated model (ledger itself says so); Omega has the general swap-invariance-forbids-asymmetry theorem."
@@ -255,7 +255,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MirrorNonIdentification.lean (DER-04); lean4/PrimitiveDifference.lean (DER-01)"
+    "ref": "fm/lean/MirrorNonIdentification.lean (DER-04); fm/lean/PrimitiveDifference.lean (DER-01)"
    },
    "verdict": "REFERENCE",
    "reason": "Decide-level fixture; 'orientation costs exactly one capability' lacks task, comparison class and cost measure."
@@ -319,7 +319,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
    },
    "verdict": "SKIP",
    "reason": "Structure-eta rfl facts; Omega already states commutation of independent steps generically."
@@ -353,7 +353,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MirrorNonIdentification.lean (DER-04)"
+    "ref": "fm/lean/MirrorNonIdentification.lean (DER-04)"
    },
    "verdict": "SKIP",
    "reason": "rfl-level; DER-04 already covers swap-equivariant observation on S2Bool."
@@ -369,7 +369,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CountingFailure.lean:marginal_first,marginal_second"
+    "ref": "fm/lean/Math/WitnessedDifference/CountingFailure.lean:marginal_first,marginal_second"
    },
    "verdict": "SKIP",
    "reason": "Field-independence by rfl; 'spacelike' and TVD claims are Python/prose naming only."
@@ -403,7 +403,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:rInfinity_coarsest_congruence"
+    "ref": "fm/lean/FiniteDistinction.lean:rInfinity_coarsest_congruence"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the general coarsest-congruence result over arbitrary finite systems."
@@ -436,7 +436,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean (DER-60)"
+    "ref": "fm/lean/AdditiveTensorCompletion.lean (DER-60)"
    },
    "verdict": "SKIP",
    "reason": "Cartesian-product associativity, rfl; not a tensor product in any amplitude sense."
@@ -522,7 +522,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CountingFailure.lean:marginal_first,marginal_second"
+    "ref": "fm/lean/Math/WitnessedDifference/CountingFailure.lean:marginal_first,marginal_second"
    },
    "verdict": "REFERENCE",
    "reason": "Correct marginalization identity, but over Nat it covers only sharp 0/1 partitions, not general effects."
@@ -539,7 +539,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I2_cross"
+    "ref": "fm/lean/Math/WitnessedDifference/Interference.lean:sorkin_I2_cross"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves I2 = B a b + B b a for any biadditive pairing; the numeric instances add nothing."
@@ -556,7 +556,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I3_biadditive"
+    "ref": "fm/lean/Math/WitnessedDifference/Interference.lean:sorkin_I3_biadditive"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's biadditive-pairing theorem is strictly more general."
@@ -573,7 +573,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Interference.lean (docstring: 'there is no general-k statement')"
+    "ref": "fm/lean/Math/WitnessedDifference/Interference.lean (docstring: 'there is no general-k statement')"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega states only k=2,3; a general-k vanishing for biadditive pairings over lists closes an explicit gap in TFQ-0620."
@@ -590,7 +590,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I3_biadditive"
+    "ref": "fm/lean/Math/WitnessedDifference/Interference.lean:sorkin_I3_biadditive"
    },
    "verdict": "SKIP",
    "reason": "Subsumed by the general biadditive theorem; sampling adds no evidence."
@@ -610,7 +610,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObserverVisibility.lean",
+    "fm/lean/Math/WitnessedDifference/ObserverVisibility.lean",
     "docs/wdp_observer_visibility_verification.json",
     "new DER node in dag/derivation_dag.json"
    ],
@@ -633,7 +633,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/Interference.lean (or InterferenceGeneral.lean)",
+    "fm/lean/Math/WitnessedDifference/Interference.lean (or InterferenceGeneral.lean)",
     "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md"
    ],
    "dag_attach": [

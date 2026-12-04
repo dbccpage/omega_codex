@@ -44,7 +44,7 @@ Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruc
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.BookkeepingObstruction`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.BookkeepingObstruction` (`lean4/WitnessedDifference/BookkeepingObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
+Establish and check the invariant declarations in `WitnessedDifference.BookkeepingObstruction` (`fm/lean/Math/WitnessedDifference/BookkeepingObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.BookkeepingObstruction` (`3` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch08_multiplicity_weight.py` within the declared finite discrete model.
@@ -58,7 +58,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Bookkeepi
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.BookkeepingObstruction`
-- **Source File**: `lean4/WitnessedDifference/BookkeepingObstruction.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/BookkeepingObstruction.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_bookkeeping_obstruction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

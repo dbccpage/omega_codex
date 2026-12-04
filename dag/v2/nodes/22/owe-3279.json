@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16390. Recovered claim (medium value): recover_P5_independent_corpus: given G1 boundary-slice decomposition and multiplicative proposal q and action a weights with conjunctive evaluator, the global evaluated sum of q*a equals sum over boundaries of right-sum times left-sum (via C1_evaluated_kernel_composition; propext, Quot.sound) Read in dag/derivations/09_information/lggr_proposal_recovery/execution/first-replay.txt (sha256 45e7313326a3), proof term. A check exists (lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_independent_corpus) but no node states this result. Also stated in: dag/derivations/09_information/lggr_proposal_recovery/execution/proof.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "4e9d57c747948642e90df9bf83be1ae7f8915e6b1f0007a61fd71cddf130ed9b",
+  "statement": "Discharged by DER-16390. Recovered claim (medium value): recover_P5_independent_corpus: given G1 boundary-slice decomposition and multiplicative proposal q and action a weights with conjunctive evaluator, the global evaluated sum of q*a equals sum over boundaries of right-sum times left-sum (via C1_evaluated_kernel_composition; propext, Quot.sound) Read in dag/derivations/09_information/lggr_proposal_recovery/execution/first-replay.txt (sha256 45e7313326a3), proof term. A check exists (fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_independent_corpus) but no node states this result. Also stated in: dag/derivations/09_information/lggr_proposal_recovery/execution/proof.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "adaef6e53db5e75b0993da87cd57b3eba9ed5fddaa88456db7d59813b93ad714",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

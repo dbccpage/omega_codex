@@ -31,12 +31,12 @@ Step is an existential over the context (u,v) and the rule; Ctx.plug is u ++ w +
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::Step`
-- `lean4/GenesisComputation.lean::Reach`
-- `lean4/GenesisComputation.lean::Ctx.plug`
-- `lean4/GenesisComputation.lean::step_iff_plug`
-- `lean4/GenesisComputation.lean::Step.context`
-- `lean4/GenesisComputation.lean::Reach.context`
+- `fm/lean/Studies/GenesisComputation.lean::Step`
+- `fm/lean/Studies/GenesisComputation.lean::Reach`
+- `fm/lean/Studies/GenesisComputation.lean::Ctx.plug`
+- `fm/lean/Studies/GenesisComputation.lean::step_iff_plug`
+- `fm/lean/Studies/GenesisComputation.lean::Step.context`
+- `fm/lean/Studies/GenesisComputation.lean::Reach.context`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::Srs`
@@ -63,4 +63,4 @@ Step is an existential over the context (u,v) and the rule; Ctx.plug is u ++ w +
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:68-74`
-  - `lean4/GenesisComputation.lean:267-271`
+  - `fm/lean/Studies/GenesisComputation.lean:267-271`

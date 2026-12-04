@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/AdaptiveQueryBudget.lean",
+  "source": "fm/lean/Math/WitnessedDifference/AdaptiveQueryBudget.lean",
   "source_sha256": "702bff4645863e9d99c92a0be71379497d96a2640cad1d40f96802d2990cedb4",
   "direct_imports": {},
   "import_closure": {},

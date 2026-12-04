@@ -2,7 +2,7 @@
 
 No repository file was opened in this turn. In particular, the exact contents of
 
-- `lean4/WitnessedDifference/DyadicPresentation.lean`,
+- `fm/lean/WitnessedDifference/DyadicPresentation.lean`,
 - `dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md`, and
 - `atlas/archive/070_witnessed_difference_programme/docs/`
 

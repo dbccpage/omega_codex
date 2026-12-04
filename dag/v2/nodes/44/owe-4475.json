@@ -3,7 +3,7 @@
     {
       "content_sha256": "d4fbee0e7ce6288cfbde7042569ebd06401e4cb9200885ebe20017ae607b8a62",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Bicategory.lean",
+      "path": "fm/lean/Math/CategoryTheory/Bicategory.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24475. Recovered claim (low value): Iso2.trans: composite of 2-isomorphisms is a 2-isomorphism (inverse laws shown from vcomp_assoc and unit laws) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Bicategory.lean (sha256 d4fbee0e7ce6), lines 48-64. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5d86d8cbe39c505ccfaf12295f39dc26e2135c4222b42ca74958ffe141616825",
+  "statement": "Discharged by DER-24475. Recovered claim (low value): Iso2.trans: composite of 2-isomorphisms is a 2-isomorphism (inverse laws shown from vcomp_assoc and unit laws) Read in fm/lean/Math/CategoryTheory/Bicategory.lean (sha256 d4fbee0e7ce6), lines 48-64. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8f17053b64a46bf093a4fcef8eaf6e7a8598161b8b387b79d9f4f2a64f557b31",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

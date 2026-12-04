@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-11030. Linear pieces of the least L1 repair cost. Lean module mirrored: `WitnessedDifference.RepairPieces` (`lean4/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signO...",
+    "purpose": "DER-11030. Linear pieces of the least L1 repair cost. Lean module mirrored: `WitnessedDifference.RepairPieces` (`fm/lean/Math/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signO...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Graph",
@@ -93,9 +93,59 @@
         ]
       },
       "sha256": "9b8bd5bcf5322e849ac12355fb44f5b1720d7add9f0f3e5a8a30e15598e3f451"
+    },
+    {
+      "bytes": 1421,
+      "original_paths": [
+        "code/rust/src/spine/information/repair_pieces.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/repair_pieces.rs\",\n    \"sha256\": \"b8343528c18de4620110f4d1c9566ab5ab62fd2c43ceb03438b4c61167952f2f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-repair_pieces.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11030. Linear pieces of the least L1 repair cost. Lean module mirrored: `WitnessedDifference.RepairPieces` (`fm/lean/Math/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signO...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Graph\",\n    \"dot\",\n    \"sum_abs\",\n    \"words\",\n    \"conserved\",\n    \"zero_edges_acyclic\",\n    \"pieces\",\n    \"max_piece\",\n    \"least_cost\",\n    \"bouquet\",\n    \"complete\",\n    \"triangle\",\n    \"theta\",\n    \"diamond\",\n    \"figure_eight\",\n    \"diamond_with_pendant_triangle\",\n    \"wheel4\",\n    \"prism\",\n    \"k33\",\n    \"find\",\n    \"cycle_edges\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/repair_pieces.rs",
+          "sha256": "b8343528c18de4620110f4d1c9566ab5ab62fd2c43ceb03438b4c61167952f2f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-repair_pieces.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11030. Linear pieces of the least L1 repair cost. Lean module mirrored: `WitnessedDifference.RepairPieces` (`fm/lean/Math/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signO...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Graph",
+          "dot",
+          "sum_abs",
+          "words",
+          "conserved",
+          "zero_edges_acyclic",
+          "pieces",
+          "max_piece",
+          "least_cost",
+          "bouquet",
+          "complete",
+          "triangle",
+          "theta",
+          "diamond",
+          "figure_eight",
+          "diamond_with_pendant_triangle",
+          "wheel4",
+          "prism",
+          "k33",
+          "find",
+          "cycle_edges"
+        ]
+      },
+      "sha256": "1227dc4e6afcc3e7cba151655fec73abb68449b0c8de92c7968b29e661cd72c8"
     }
   ],
-  "current_contract": "9b8bd5bcf5322e849ac12355fb44f5b1720d7add9f0f3e5a8a30e15598e3f451",
+  "current_contract": "1227dc4e6afcc3e7cba151655fec73abb68449b0c8de92c7968b29e661cd72c8",
   "current_scoring": "d7ac722a2afbb837ed5546bff9e1e9bd52046030ee3b2ab6f434d39aa7b394cb",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

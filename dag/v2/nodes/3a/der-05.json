@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ZeroEquivalence.lean",
+      "file": "fm/lean/Studies/ZeroEquivalence.lean",
       "kind": "lean_decl",
       "module": "ZeroEquivalence",
       "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
@@ -79,31 +79,31 @@
     {
       "content_sha256": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/Observation.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ObservationCompat.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "a790329118df28dc62c35aa772ff738decce230d1a9345df050199fcc093eaef",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/StageRefinement.lean",
+      "path": "fm/lean/Math/InformationTheory/StageRefinement.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "d9591951339326889e2c59f2cdfa8bcd6491aee8627ef7bf53aa5b8370592dc8",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -169,13 +169,13 @@
     {
       "content_sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
       "role": "document_reference"
     },
     {

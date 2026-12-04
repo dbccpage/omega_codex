@@ -66,7 +66,7 @@
    "status": "python_checked",
    "source": "ops/research_papers/use_cases/paper_iteration/duration_profile.py:FIXTURES",
    "admissions": ["edge orientations and face row d1=(1,1,-1) supplied"],
-   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact; DER-30 triangle_int_exact_iff"},
+   "omega_counterpart": {"kind": "lean_decl", "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact; DER-30 triangle_int_exact_iff"},
    "verdict": "DUPLICATE",
    "reason": "Exactness on the filled triangle and non-exactness via nonzero cycle pairing are already Lean-proved in Omega."
   },
@@ -88,7 +88,7 @@
    "status": "refuted",
    "source": "ops/research_papers/use_cases/paper_iteration/duration_profile.py:PAPER_CONDITIONS[CLOSED_NON_EXACT] and module docstring",
    "admissions": ["standard dot pairing on C^1", "cyclic d0 rows (-1,1,0),(0,-1,1),(1,0,-1)"],
-   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (requires C.IsCycle z)"},
+   "omega_counterpart": {"kind": "lean_decl", "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (requires C.IsCycle z)"},
    "verdict": "INTEGRATE_DOC",
    "reason": "Prose condition is wrong (code routes via solver, unaffected); Omega's Lean already states the correct cycle hypothesis. Record erratum."
   },
@@ -132,7 +132,7 @@
    "status": "python_checked",
    "source": "ops/research_papers/domain/coda/gtla_authority.py:GTLAAuthorityResolver.resolve",
    "admissions": ["'cryptographic grant' is any non-empty string; no verification"],
-   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; level_08_fda_gtla_authority.md CODA-11/CODA-21"},
+   "omega_counterpart": {"kind": "lean_decl", "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; level_08_fda_gtla_authority.md CODA-11/CODA-21"},
    "verdict": "DUPLICATE",
    "reason": "Evidence-without-grant separation and the coproduct of terminals are already in Omega's Lean and CODA level 8."
   },
@@ -198,7 +198,7 @@
    "status": "prose_only",
    "source": "ops/research_papers/domain/rules/math_claim_rules.py:DiagnosticDistinctionRule, AuditUndeterminedReportingRule",
    "admissions": ["regex detectors only"],
-   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/Routing.lean (undetermined verdict constructor)"},
+   "omega_counterpart": {"kind": "lean_decl", "ref": "fm/lean/WitnessedDifference/Routing.lean (undetermined verdict constructor)"},
    "verdict": "REFERENCE",
    "reason": "This is reporting discipline that Omega's three-way routing already carries. Cite it only."
   },
@@ -209,7 +209,7 @@
    "status": "prose_only",
    "source": "ops/research_papers/domain/rules/supplement/c01_c05.py, c06_c10.py, c11_c17.py; supplement_review_rules.py",
    "admissions": ["AST/regex code scanners over another package", "constants come from a paper not in this unit"],
-   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/Obstruction.lean:observer_passivity_of_infimum (passivity, nearest)"},
+   "omega_counterpart": {"kind": "lean_decl", "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:observer_passivity_of_infimum (passivity, nearest)"},
    "verdict": "REFERENCE",
    "reason": "These are code-hygiene audits of a separate deposit; the passivity chain already exists in Omega Lean. Nothing new to reconstruct."
   },

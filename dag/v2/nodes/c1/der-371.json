@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+      "file": "fm/lean/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
       "receipt_path": "dag/derivations/06_wdp/woland_selected_recheck_verdict/evidence/lean_receipts/woland_selected_recheck_verdict_verification.json",

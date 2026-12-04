@@ -32,21 +32,21 @@ Supplied law of the ray dynamics in dag/derivations/evidence/results/L1-IMP-LINE
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FiniteWignerTheorem.lean::WignerFinite.Theorem.TpPreserving`
-- `lean4/FiniteWignerKernel.lean::WignerFinite.Kernel.tp`
-- `lean4/FiniteWignerKernel.lean::WignerFinite.Kernel.tp_eq_born`
-- `lean4/FiniteWignerSimilarity.lean::WignerFinite.Similarity.tpPreserving_iff_born`
-- `lean4/FiniteWignerTheorem.lean::WignerFinite.Theorem.tpPreserving_of_similarity`
-- `lean4/TransitionProbability.lean::TransitionProbability.linear_calibration_tpPreserving`
-- `lean4/TransitionProbability.lean::TransitionProbability.linear_calibration_wigner`
-- `lean4/TransitionProbability.lean::TransitionProbability.tomography_tpPreserving`
-- `lean4/TransitionProbability.lean::TransitionProbability.tomography_sameRay`
-- `lean4/TransitionProbability.lean::TransitionProbability.insufficient_operational_package`
-- `lean4/TransitionProbability.lean::TransitionProbability.countermodelRayEquiv`
-- `lean4/TransitionProbability.lean::TransitionProbability.conditionalConjugation_realProbes`
-- `lean4/TransitionProbability.lean::TransitionProbability.insufficient_lattice_package`
-- `lean4/TransitionProbability.lean::TransitionProbability.stretchRayEquiv`
-- `lean4/TransitionProbability.lean::TransitionProbability.oneSector_tpPreserving`
+- `fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean::WignerFinite.Theorem.TpPreserving`
+- `fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean::WignerFinite.Kernel.tp`
+- `fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean::WignerFinite.Kernel.tp_eq_born`
+- `fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean::WignerFinite.Similarity.tpPreserving_iff_born`
+- `fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean::WignerFinite.Theorem.tpPreserving_of_similarity`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.linear_calibration_tpPreserving`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.linear_calibration_wigner`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.tomography_tpPreserving`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.tomography_sameRay`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.insufficient_operational_package`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.countermodelRayEquiv`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.conditionalConjugation_realProbes`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.insufficient_lattice_package`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.stretchRayEquiv`
+- `fm/lean/Math/QuantumInfo/TransitionProbability.lean::TransitionProbability.oneSector_tpPreserving`
 
 ### Rust Certifiers
 - `code/rust/src/qm/finite_wigner.rs::transition_probability`
@@ -66,7 +66,7 @@ Supplied law of the ray dynamics in dag/derivations/evidence/results/L1-IMP-LINE
 - **Cited Sources**:
   - `dag/derivations/evidence/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md`
   - `dag/derivations/evidence/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/review.md`
-  - `lean4/FiniteWignerTheorem.lean`
+  - `fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean`
   - `dag/derivations/independent/l1-imp-transition-probability-law.md`
   - `dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json`
   - `dag/derivations/08_l1_to_l2/checks/l1-imp-transition-probability-law.py`

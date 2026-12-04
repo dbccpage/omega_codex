@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/OccurrenceChartGluing.lean",
+  "artifact": "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/OccurrenceChartGluing.lean",
+      "path": "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean",
       "sha256": "67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OccurrenceChartGluing.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/OccurrenceChartGluing.lean",
+        "path": "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean",
         "sha256": "67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/OccurrenceChartGluing.lean (295 lines, 16509 bytes): 18 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/OccurrenceChartGluing.lean (295 lines, 16509 bytes): 18 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -104,10 +104,65 @@
         ]
       },
       "sha256": "56f2b3a186c1c0143eb556706554eb57c7313d1c8e892e97b95fb03acf7f9670"
+    },
+    {
+      "bytes": 1778,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/OccurrenceChartGluing.lean\",\n    \"sha256\": \"67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/OccurrenceChartGluing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OccurrenceChartGluing.lean\",\n      \"sha256\": \"67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/OccurrenceChartGluing.lean (295 lines, 16509 bytes): 18 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"extendReport\",\n    \"extension_breaks_unique_fibers\",\n    \"extension_preserves_indexed_observations\",\n    \"no_indexed_observation_license\",\n    \"bound_license_iff_coverage\",\n    \"extension_has_no_occurrence\",\n    \"no_indexed_observation_occurrence\",\n    \"opposite\",\n    \"opposite_twice\",\n    \"certified_partner_is_opposite\",\n    \"CompatiblePartners\",\n    \"unique_partner_iff_compatible\",\n    \"descended_partner_involutive\",\n    \"descended_partner_free_iff\",\n    \"coloring_iff_chart_bits\",\n    \"squareFill\",\n    \"square_coloring_and_competing_partners\",\n    \"competing_opposites\",\n    \"cycle_partner_conflicts\",\n    \"cycle_controls\",\n    \"vertex_coloring_iff_quotient\",\n    \"cycle_quotient_color_controls\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean",
+          "sha256": "67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OccurrenceChartGluing.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean",
+            "sha256": "67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/OccurrenceChartGluing.lean (295 lines, 16509 bytes): 18 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "extendReport",
+          "extension_breaks_unique_fibers",
+          "extension_preserves_indexed_observations",
+          "no_indexed_observation_license",
+          "bound_license_iff_coverage",
+          "extension_has_no_occurrence",
+          "no_indexed_observation_occurrence",
+          "opposite",
+          "opposite_twice",
+          "certified_partner_is_opposite",
+          "CompatiblePartners",
+          "unique_partner_iff_compatible",
+          "descended_partner_involutive",
+          "descended_partner_free_iff",
+          "coloring_iff_chart_bits",
+          "squareFill",
+          "square_coloring_and_competing_partners",
+          "competing_opposites",
+          "cycle_partner_conflicts",
+          "cycle_controls",
+          "vertex_coloring_iff_quotient",
+          "cycle_quotient_color_controls"
+        ]
+      },
+      "sha256": "7c7344e1139e58f2becb58683af168c08a7f758601293da8a1de1570383b017a"
     }
   ],
-  "current_contract": "56f2b3a186c1c0143eb556706554eb57c7313d1c8e892e97b95fb03acf7f9670",
-  "current_scoring": "a156a3e721bcb3f79abb580090d1c185bb3e38b7a5c18eee7d57698efd65c8ea",
+  "current_contract": "7c7344e1139e58f2becb58683af168c08a7f758601293da8a1de1570383b017a",
+  "current_scoring": "972008b73a76c7a6ea840116f6684f75627982b518276b20bbf0cf122bbc87e7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -161,6 +216,56 @@
         "score_token": null
       },
       "sha256": "a156a3e721bcb3f79abb580090d1c185bb3e38b7a5c18eee7d57698efd65c8ea"
+    },
+    {
+      "bytes": 1047,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/OccurrenceChartGluing.lean\",\n    \"sha256\": \"67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OccurrenceChartGluing.lean\",\n      \"sha256\": \"67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 295,\n    \"size_bytes\": 16509,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean",
+          "sha256": "67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OccurrenceChartGluing.lean",
+            "sha256": "67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 295,
+          "size_bytes": 16509,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "972008b73a76c7a6ea840116f6684f75627982b518276b20bbf0cf122bbc87e7"
     }
   ]
 }

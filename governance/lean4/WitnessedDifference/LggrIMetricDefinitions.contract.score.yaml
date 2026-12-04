@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+  "artifact": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIMetricDefinitions.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LggrIMetricDefinitions.lean (236 lines, 9495 bytes): 27 theorems/lemmas, 19 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean (236 lines, 9495 bytes): 27 theorems/lemmas, 19 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -164,10 +164,95 @@
         ]
       },
       "sha256": "db04121676d30e2cd448c59be31890db9cd96955d3e030d481f3e824915739bd"
+    },
+    {
+      "bytes": 2273,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean\",\n    \"sha256\": \"b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrIMetricDefinitions.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean\",\n      \"sha256\": \"b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean (236 lines, 9495 bytes): 27 theorems/lemmas, 19 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"qAbs\",\n    \"qAbs_zero_iff\",\n    \"q_cast_sub\",\n    \"isNGD\",\n    \"isPGD\",\n    \"isZDR\",\n    \"EvalTriple\",\n    \"isNGDTriple\",\n    \"isPGDTriple\",\n    \"isZDRTriple\",\n    \"classCount\",\n    \"toOmega\",\n    \"source_ngd\",\n    \"source_pgd\",\n    \"source_zdr\",\n    \"source_class_count\",\n    \"E1_ngd_pgd_zdr_partition\",\n    \"NonemptySample\",\n    \"countRate\",\n    \"ngdConditional\",\n    \"MetricReport\",\n    \"rates\",\n    \"metrics\",\n    \"empty_sample_refused\",\n    \"nonempty_sample_accepted\",\n    \"E1_rate_definitions\",\n    \"conditional_ngd_none_iff\",\n    \"conditional_ngd_formula\",\n    \"absolute_defect_rate_from_omega\",\n    \"sub_div\",\n    \"normalized_count_balance\",\n    \"absolutePassRateGap\",\n    \"pass_rate_gap_formula\",\n    \"defaultEpsilon\",\n    \"rke\",\n    \"nrke\",\n    \"rke_zero_iff\",\n    \"nrke_zero_denominator\",\n    \"nrke_formula\",\n    \"nrke_defined_iff\",\n    \"default_epsilon_positive\",\n    \"KernelMode\",\n    \"KernelValue\",\n    \"KernelError\",\n    \"checkedKernelMetrics\",\n    \"mismatched_modes_refused\",\n    \"checked_kernel_formula\",\n    \"twoNegative\",\n    \"rate_gap_is_not_kernel_error\",\n    \"zero_kernels_default_normalization\",\n    \"zero_direct_positive_composed\",\n    \"zero_epsilon_zero_direct_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
+          "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIMetricDefinitions.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
+            "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean (236 lines, 9495 bytes): 27 theorems/lemmas, 19 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "qAbs",
+          "qAbs_zero_iff",
+          "q_cast_sub",
+          "isNGD",
+          "isPGD",
+          "isZDR",
+          "EvalTriple",
+          "isNGDTriple",
+          "isPGDTriple",
+          "isZDRTriple",
+          "classCount",
+          "toOmega",
+          "source_ngd",
+          "source_pgd",
+          "source_zdr",
+          "source_class_count",
+          "E1_ngd_pgd_zdr_partition",
+          "NonemptySample",
+          "countRate",
+          "ngdConditional",
+          "MetricReport",
+          "rates",
+          "metrics",
+          "empty_sample_refused",
+          "nonempty_sample_accepted",
+          "E1_rate_definitions",
+          "conditional_ngd_none_iff",
+          "conditional_ngd_formula",
+          "absolute_defect_rate_from_omega",
+          "sub_div",
+          "normalized_count_balance",
+          "absolutePassRateGap",
+          "pass_rate_gap_formula",
+          "defaultEpsilon",
+          "rke",
+          "nrke",
+          "rke_zero_iff",
+          "nrke_zero_denominator",
+          "nrke_formula",
+          "nrke_defined_iff",
+          "default_epsilon_positive",
+          "KernelMode",
+          "KernelValue",
+          "KernelError",
+          "checkedKernelMetrics",
+          "mismatched_modes_refused",
+          "checked_kernel_formula",
+          "twoNegative",
+          "rate_gap_is_not_kernel_error",
+          "zero_kernels_default_normalization",
+          "zero_direct_positive_composed",
+          "zero_epsilon_zero_direct_refused"
+        ]
+      },
+      "sha256": "a2454f74c6be30bd2793496a06d895e937027581b8e073402d3ed0111292b3d8"
     }
   ],
-  "current_contract": "db04121676d30e2cd448c59be31890db9cd96955d3e030d481f3e824915739bd",
-  "current_scoring": "6a9a593d0a15320423cdd454658c21d85abfedabef4172dac41605e01f57105f",
+  "current_contract": "a2454f74c6be30bd2793496a06d895e937027581b8e073402d3ed0111292b3d8",
+  "current_scoring": "25b499e2d5dfabc53ce73d63618060e29524d1d38f422ad0faa5a5fabb3daeb8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -221,6 +306,56 @@
         "score_token": null
       },
       "sha256": "6a9a593d0a15320423cdd454658c21d85abfedabef4172dac41605e01f57105f"
+    },
+    {
+      "bytes": 1049,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean\",\n    \"sha256\": \"b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean\",\n      \"sha256\": \"b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 19,\n    \"line_count\": 236,\n    \"size_bytes\": 9495,\n    \"sorry_count\": 0,\n    \"struct_count\": 6,\n    \"theorem_count\": 27\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
+          "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
+            "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 19,
+          "line_count": 236,
+          "size_bytes": 9495,
+          "sorry_count": 0,
+          "struct_count": 6,
+          "theorem_count": 27
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "25b499e2d5dfabc53ce73d63618060e29524d1d38f422ad0faa5a5fabb3daeb8"
     }
   ]
 }

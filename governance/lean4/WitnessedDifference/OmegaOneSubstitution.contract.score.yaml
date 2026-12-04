@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/OmegaOneSubstitution.lean",
+  "artifact": "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/OmegaOneSubstitution.lean",
+      "path": "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean",
       "sha256": "0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OmegaOneSubstitution.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/OmegaOneSubstitution.lean",
+        "path": "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean",
         "sha256": "0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/OmegaOneSubstitution.lean (715 lines, 31648 bytes): 43 theorems/lemmas, 19 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/OmegaOneSubstitution.lean (715 lines, 31648 bytes): 43 theorems/lemmas, 19 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -186,10 +186,106 @@
         ]
       },
       "sha256": "d5a926b7dd7bfbd775d6a01dfce2ae52e31179dba0db799e8cc8035461accfbf"
+    },
+    {
+      "bytes": 2483,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/OmegaOneSubstitution.lean\",\n    \"sha256\": \"0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/OmegaOneSubstitution.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OmegaOneSubstitution.lean\",\n      \"sha256\": \"0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/OmegaOneSubstitution.lean (715 lines, 31648 bytes): 43 theorems/lemmas, 19 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"IsEndOn\",\n    \"EndOn\",\n    \"firstOn\",\n    \"secondOn\",\n    \"renamePair\",\n    \"distinct_ends_on\",\n    \"mapEnd\",\n    \"mapEnd_first\",\n    \"mapEnd_second\",\n    \"mapEnd_surjective\",\n    \"mapEnd_injective_iff\",\n    \"isEndOn_rename_iff\",\n    \"invEnd\",\n    \"invEnd_left\",\n    \"invEnd_right\",\n    \"IrreflAlong\",\n    \"irreflAlong_forward\",\n    \"irreflAlong_backward\",\n    \"irreflAlong_map\",\n    \"irreflAlong_inv\",\n    \"irreflAlong_empty_of_merge\",\n    \"mapPath\",\n    \"mapPath_nil\",\n    \"mapPath_append\",\n    \"mapPath_id\",\n    \"mapPath_comp\",\n    \"mapPath_eq_extend\",\n    \"pathVertices\",\n    \"pathVertices_head\",\n    \"pathVertices_mapPath\",\n    \"pathVertices_injective\",\n    \"list_map_inj\",\n    \"mapPath_injective\",\n    \"mapEndpoint_iff\",\n    \"endpoint_reading_pullback_iff\",\n    \"renamed_roundTrip_readings\",\n    \"renameSheet\",\n    \"rename_mark_preserved\",\n    \"matches_map\",\n    \"exactRoster_map\",\n    \"matches_neq_map\",\n    \"rename_edge_iff\",\n    \"rename_whole_iff\",\n    \"PathReading\",\n    \"scanPath\",\n    \"readPath\",\n    \"pathVerdict\",\n    \"scanPath_map\",\n    \"readPath_map\",\n    \"scanPath_last_isEnd\",\n    \"readPath_ends_isEnd\",\n    \"nat_beq_true\",\n    \"nat_beq_false\",\n    \"verdict_invariant_under_rename\",\n    \"merging_rename_failure_diagnosis\",\n    \"SubstFailure\",\n    \"lookupRename\",\n    \"checkStepDistinct\",\n    \"diagnoseSubst\",\n    \"renameAB\",\n    \"renameAA\",\n    \"witness_38_to_ab\",\n    \"witness_38_to_aa_merge\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean",
+          "sha256": "0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OmegaOneSubstitution.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean",
+            "sha256": "0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/OmegaOneSubstitution.lean (715 lines, 31648 bytes): 43 theorems/lemmas, 19 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "IsEndOn",
+          "EndOn",
+          "firstOn",
+          "secondOn",
+          "renamePair",
+          "distinct_ends_on",
+          "mapEnd",
+          "mapEnd_first",
+          "mapEnd_second",
+          "mapEnd_surjective",
+          "mapEnd_injective_iff",
+          "isEndOn_rename_iff",
+          "invEnd",
+          "invEnd_left",
+          "invEnd_right",
+          "IrreflAlong",
+          "irreflAlong_forward",
+          "irreflAlong_backward",
+          "irreflAlong_map",
+          "irreflAlong_inv",
+          "irreflAlong_empty_of_merge",
+          "mapPath",
+          "mapPath_nil",
+          "mapPath_append",
+          "mapPath_id",
+          "mapPath_comp",
+          "mapPath_eq_extend",
+          "pathVertices",
+          "pathVertices_head",
+          "pathVertices_mapPath",
+          "pathVertices_injective",
+          "list_map_inj",
+          "mapPath_injective",
+          "mapEndpoint_iff",
+          "endpoint_reading_pullback_iff",
+          "renamed_roundTrip_readings",
+          "renameSheet",
+          "rename_mark_preserved",
+          "matches_map",
+          "exactRoster_map",
+          "matches_neq_map",
+          "rename_edge_iff",
+          "rename_whole_iff",
+          "PathReading",
+          "scanPath",
+          "readPath",
+          "pathVerdict",
+          "scanPath_map",
+          "readPath_map",
+          "scanPath_last_isEnd",
+          "readPath_ends_isEnd",
+          "nat_beq_true",
+          "nat_beq_false",
+          "verdict_invariant_under_rename",
+          "merging_rename_failure_diagnosis",
+          "SubstFailure",
+          "lookupRename",
+          "checkStepDistinct",
+          "diagnoseSubst",
+          "renameAB",
+          "renameAA",
+          "witness_38_to_ab",
+          "witness_38_to_aa_merge"
+        ]
+      },
+      "sha256": "085a09713c3a84ca752131b5341e361abb9fbe1ea75c70230fe4336bcbb1b422"
     }
   ],
-  "current_contract": "d5a926b7dd7bfbd775d6a01dfce2ae52e31179dba0db799e8cc8035461accfbf",
-  "current_scoring": "84c7bf2eae8e311a4734bf5081b74ad98de454553f3919f27a771a78bc33687a",
+  "current_contract": "085a09713c3a84ca752131b5341e361abb9fbe1ea75c70230fe4336bcbb1b422",
+  "current_scoring": "1a897fe684fdea3f507e1389e607266793576ba07a981bb5389b871cdd8f68b6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -243,6 +339,56 @@
         "score_token": null
       },
       "sha256": "84c7bf2eae8e311a4734bf5081b74ad98de454553f3919f27a771a78bc33687a"
+    },
+    {
+      "bytes": 1046,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/OmegaOneSubstitution.lean\",\n    \"sha256\": \"0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OmegaOneSubstitution.lean\",\n      \"sha256\": \"0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 19,\n    \"line_count\": 715,\n    \"size_bytes\": 31648,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 43\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean",
+          "sha256": "0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OmegaOneSubstitution.lean",
+            "sha256": "0885978b881e64bc84fd8a706eaa69b644dbc2849410128e1f8ebc0b24136687"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 19,
+          "line_count": 715,
+          "size_bytes": 31648,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 43
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "1a897fe684fdea3f507e1389e607266793576ba07a981bb5389b871cdd8f68b6"
     }
   ]
 }

@@ -27,8 +27,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): The untagged reifying refusal discipline's stepper equals occurrence admission on every state and event; only the tagged discipline yields a witnessed oriented pair in two admissions. Legacy source: paper/refusal_difference.md:R4; lean4/Derivation/Refusal.lean:reifyUntagged_eq_occurrence/reifyTagged_two_admissions. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/refusal-untagged-is-occurrence; main carries only a special case or weaker form (DER-09 / lean4/RetentionAndRefusal.lean:reifyUntagged_grows_carrier_on_dup,tag_separates_reified_modes). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d8e0a87da52f8d0b562eaaafe637ab5cd07808e6d9f32ef560f502e63a30b453",
+  "statement": "Recovered claim (medium value): The untagged reifying refusal discipline's stepper equals occurrence admission on every state and event; only the tagged discipline yields a witnessed oriented pair in two admissions. Legacy source: paper/refusal_difference.md:R4; lean4/Derivation/Refusal.lean:reifyUntagged_eq_occurrence/reifyTagged_two_admissions. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/refusal-untagged-is-occurrence; main carries only a special case or weaker form (DER-09 / fm/lean/RetentionAndRefusal.lean:reifyUntagged_grows_carrier_on_dup,tag_separates_reified_modes). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7f886fb7350d296eb7b9d2b0bf2ad850a45706a6f1cfc6268729a2a9bff11df7",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

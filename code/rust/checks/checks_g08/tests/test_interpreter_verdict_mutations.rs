@@ -12,7 +12,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/InterpreterVerdict.lean";
+const SOURCE: &str = "fm/lean/Studies/InterpreterVerdict.lean";
 const STEM: &str = "InterpreterVerdict";
 
 /// (label, original text, mutated text)

@@ -110,7 +110,7 @@ In lean/OmegaCodex/Core.lean: on a declared repeat-free sector list, a cost that
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `OmegaCodex.Core`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `OmegaCodex.Core` (`lean4/OmegaCodex/Core.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
+Establish and check the invariant declarations in `OmegaCodex.Core` (`fm/lean/OmegaCodex/Core.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `OmegaCodex.Core` (`62` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py` within the declared finite discrete model.
@@ -124,7 +124,7 @@ Establish and check the invariant declarations in `OmegaCodex.Core` (`lean4/Omeg
 
 ### 2.1 Lean 4 Module
 - **Module**: `OmegaCodex.Core`
-- **Source File**: `lean4/OmegaCodex/Core.lean`
+- **Source File**: `fm/lean/OmegaCodex/Core.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_core_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

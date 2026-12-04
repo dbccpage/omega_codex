@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/LatticeDiracDoubling.lean",
+  "artifact": "fm/lean/Tfqm/LatticeDiracDoubling.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/LatticeDiracDoubling.lean",
+      "path": "fm/lean/Tfqm/LatticeDiracDoubling.lean",
       "sha256": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2",
       "language": "Lean 4"
     },
@@ -50,7 +50,7 @@
       "tfq0026_tri_language_replay_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/LatticeDiracDoubling.lean at sha256 c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/LatticeDiracDoubling.lean at sha256 c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -59,7 +59,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/LatticeDiracDoubling.lean",
+        "path": "fm/lean/Tfqm/LatticeDiracDoubling.lean",
         "sha256": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2"
       }
     ]
@@ -294,10 +294,80 @@
       "original_paths": [
         "lean4/Tfqm/LatticeDiracDoubling.lean"
       ]
+    },
+    {
+      "bytes": 2049,
+      "original_paths": [
+        "fm/lean/Tfqm/LatticeDiracDoubling.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/LatticeDiracDoubling.lean\",\n    \"sha256\": \"c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:LatticeDiracDoubling\",\n  \"symbols\": [\n    \"GaussInt\",\n    \"giZero\",\n    \"giOne\",\n    \"giNegOne\",\n    \"giI\",\n    \"giNegI\",\n    \"giAdd\",\n    \"giMul\",\n    \"Mat2GI\",\n    \"mat2GIZero\",\n    \"mat2GIId\",\n    \"mat2GIAdd\",\n    \"mat2GIMul\",\n    \"mat2GIScale\",\n    \"mat2GIAnticomm\",\n    \"gamma1\",\n    \"gamma2\",\n    \"gamma5\",\n    \"euclidean_clifford_anticommutator_relations\",\n    \"naiveSymmetricDiff\",\n    \"naive_symmetric_difference_vanishes_at_zero_and_pi_modes\",\n    \"axisPeriodicZeroModes\",\n    \"naiveSpeciesCount\",\n    \"even_vs_odd_period_pi_mode_periodicity\",\n    \"naive_species_count_values_1d_to_4d\",\n    \"wilsonCornerMass\",\n    \"wilson_term_lifts_nonzero_pi_corners\",\n    \"wilson_critical_mass_selects_corner_shell\",\n    \"carrierDimension\",\n    \"admitLatticeCarrier\",\n    \"carrier_dimension_admission_guard_128\",\n    \"wilson_scalar_mass_breaks_gamma5_anticommutativity_fence\",\n    \"finite_brillouin_grid_cardinality_fence\",\n    \"Tfq0026ScopeLedger\",\n    \"tfq0026RepoLedger\",\n    \"tfq0026_tri_language_replay_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/LatticeDiracDoubling.lean at sha256 c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/LatticeDiracDoubling.lean\",\n      \"sha256\": \"c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/LatticeDiracDoubling.lean",
+          "sha256": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:LatticeDiracDoubling",
+        "symbols": [
+          "GaussInt",
+          "giZero",
+          "giOne",
+          "giNegOne",
+          "giI",
+          "giNegI",
+          "giAdd",
+          "giMul",
+          "Mat2GI",
+          "mat2GIZero",
+          "mat2GIId",
+          "mat2GIAdd",
+          "mat2GIMul",
+          "mat2GIScale",
+          "mat2GIAnticomm",
+          "gamma1",
+          "gamma2",
+          "gamma5",
+          "euclidean_clifford_anticommutator_relations",
+          "naiveSymmetricDiff",
+          "naive_symmetric_difference_vanishes_at_zero_and_pi_modes",
+          "axisPeriodicZeroModes",
+          "naiveSpeciesCount",
+          "even_vs_odd_period_pi_mode_periodicity",
+          "naive_species_count_values_1d_to_4d",
+          "wilsonCornerMass",
+          "wilson_term_lifts_nonzero_pi_corners",
+          "wilson_critical_mass_selects_corner_shell",
+          "carrierDimension",
+          "admitLatticeCarrier",
+          "carrier_dimension_admission_guard_128",
+          "wilson_scalar_mass_breaks_gamma5_anticommutativity_fence",
+          "finite_brillouin_grid_cardinality_fence",
+          "Tfq0026ScopeLedger",
+          "tfq0026RepoLedger",
+          "tfq0026_tri_language_replay_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/LatticeDiracDoubling.lean at sha256 c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/LatticeDiracDoubling.lean",
+            "sha256": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2"
+          }
+        ]
+      },
+      "sha256": "253809a6f445bd29569aa5d4dfff4beb19b33aaf42716383bf034f84723e3696"
     }
   ],
-  "current_contract": "0aef37b8fc1d56d9f56eca71ad6a9f0888f41233941dafeb74480172d47924eb",
-  "current_scoring": "e7dd019a56319956a9d537afc997b9adf8251d1e07a0a0c9b29a39a202252115",
+  "current_contract": "253809a6f445bd29569aa5d4dfff4beb19b33aaf42716383bf034f84723e3696",
+  "current_scoring": "16a5c453e7fc2229e65b0a105310051a98902833d3804e8e2d041e10b7a4de7a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0026-registration": "49f87021ceab7715033f049ab69d26a045d0735c68b11c76122d9927caa62d46",
@@ -552,6 +622,57 @@
       "original_paths": [
         "lean4/Tfqm/LatticeDiracDoubling.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Tfqm/LatticeDiracDoubling.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/LatticeDiracDoubling.lean\",\n    \"sha256\": \"c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 276,\n    \"size_bytes\": 12783,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 36\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/LatticeDiracDoubling.lean\",\n      \"sha256\": \"c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/LatticeDiracDoubling.lean",
+          "sha256": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 276,
+          "size_bytes": 12783,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 36
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/LatticeDiracDoubling.lean",
+            "sha256": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2"
+          }
+        ]
+      },
+      "sha256": "16a5c453e7fc2229e65b0a105310051a98902833d3804e8e2d041e10b7a4de7a"
     }
   ]
 }

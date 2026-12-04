@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CycleL1Minimum.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CycleL1Minimum.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
       "sha256": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CycleL1Minimum.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CycleL1Minimum.lean",
+        "path": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
         "sha256": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CycleL1Minimum.lean (584 lines, 26754 bytes): 43 theorems/lemmas, 18 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean (584 lines, 26754 bytes): 43 theorems/lemmas, 18 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -184,10 +184,105 @@
         ]
       },
       "sha256": "82eaf5a3d1650d5a228802c020003117ce4f2cffd8b7dd2dfa3b2b85c4e03dbf"
+    },
+    {
+      "bytes": 2298,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean\",\n    \"sha256\": \"2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CycleL1Minimum.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean\",\n      \"sha256\": \"2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean (584 lines, 26754 bytes): 43 theorems/lemmas, 18 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sumOver_append\",\n    \"sumOver_range_succ\",\n    \"sumOver_const_mul\",\n    \"sumOver_sub\",\n    \"sumOver_congr\",\n    \"sumOver_indicator\",\n    \"sumOver_nonneg_zero\",\n    \"qabs_nonneg\",\n    \"qabs_add_le\",\n    \"qabs_eq_zero\",\n    \"qabs_sum_le\",\n    \"cobd\",\n    \"hol\",\n    \"cost\",\n    \"tele_sum\",\n    \"cobd_sum_zero\",\n    \"cycle_lower_bound\",\n    \"concPot\",\n    \"concPot_end\",\n    \"concPot_cobd\",\n    \"cycle_attained\",\n    \"cycle_minimum\",\n    \"cycle_unit_minimum\",\n    \"cycle_unique_residual\",\n    \"pot\",\n    \"triC\",\n    \"tri_hol\",\n    \"tie_two_minimisers\",\n    \"wCut\",\n    \"l1Pot\",\n    \"cutPot\",\n    \"projPot\",\n    \"l1_cost\",\n    \"cut_cost\",\n    \"proj_cost\",\n    \"proj_stationary\",\n    \"cut_unit_weights_cost\",\n    \"cut_not_minimal\",\n    \"proj_not_minimal\",\n    \"cut_minimum_value\",\n    \"cut_unique_residual\",\n    \"c4Declared\",\n    \"c4Along\",\n    \"c4Src\",\n    \"c4Dst\",\n    \"c4Cobd\",\n    \"c4Div\",\n    \"c4_along_edge3\",\n    \"c4_potential_residual\",\n    \"c4_cost_three\",\n    \"c4_along_residual_negates_declared\",\n    \"c4_minimum\",\n    \"c4_dual_feasible\",\n    \"c4_dual_conservation_fails\",\n    \"c4_constant_dual\",\n    \"Coord\",\n    \"termD\",\n    \"termM\",\n    \"term_le\",\n    \"margin_le_dirDeriv\",\n    \"dirDeriv_pos\",\n    \"margin_needs_nonneg_weight\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
+          "sha256": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CycleL1Minimum.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
+            "sha256": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean (584 lines, 26754 bytes): 43 theorems/lemmas, 18 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sumOver_append",
+          "sumOver_range_succ",
+          "sumOver_const_mul",
+          "sumOver_sub",
+          "sumOver_congr",
+          "sumOver_indicator",
+          "sumOver_nonneg_zero",
+          "qabs_nonneg",
+          "qabs_add_le",
+          "qabs_eq_zero",
+          "qabs_sum_le",
+          "cobd",
+          "hol",
+          "cost",
+          "tele_sum",
+          "cobd_sum_zero",
+          "cycle_lower_bound",
+          "concPot",
+          "concPot_end",
+          "concPot_cobd",
+          "cycle_attained",
+          "cycle_minimum",
+          "cycle_unit_minimum",
+          "cycle_unique_residual",
+          "pot",
+          "triC",
+          "tri_hol",
+          "tie_two_minimisers",
+          "wCut",
+          "l1Pot",
+          "cutPot",
+          "projPot",
+          "l1_cost",
+          "cut_cost",
+          "proj_cost",
+          "proj_stationary",
+          "cut_unit_weights_cost",
+          "cut_not_minimal",
+          "proj_not_minimal",
+          "cut_minimum_value",
+          "cut_unique_residual",
+          "c4Declared",
+          "c4Along",
+          "c4Src",
+          "c4Dst",
+          "c4Cobd",
+          "c4Div",
+          "c4_along_edge3",
+          "c4_potential_residual",
+          "c4_cost_three",
+          "c4_along_residual_negates_declared",
+          "c4_minimum",
+          "c4_dual_feasible",
+          "c4_dual_conservation_fails",
+          "c4_constant_dual",
+          "Coord",
+          "termD",
+          "termM",
+          "term_le",
+          "margin_le_dirDeriv",
+          "dirDeriv_pos",
+          "margin_needs_nonneg_weight"
+        ]
+      },
+      "sha256": "c46ac517dc2cd4e24031c988e34d6ca5ad50f390a03b640ac766ccdf48747712"
     }
   ],
-  "current_contract": "82eaf5a3d1650d5a228802c020003117ce4f2cffd8b7dd2dfa3b2b85c4e03dbf",
-  "current_scoring": "478c26121e6d55c45d74c6ecae2e463ae4f026893818c0fe60a9aefe04a7d472",
+  "current_contract": "c46ac517dc2cd4e24031c988e34d6ca5ad50f390a03b640ac766ccdf48747712",
+  "current_scoring": "a96349f33baf41d3af85d585f416a6195c56bfa19c738c674f6a31d1b28af691",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -241,6 +336,56 @@
         "score_token": null
       },
       "sha256": "478c26121e6d55c45d74c6ecae2e463ae4f026893818c0fe60a9aefe04a7d472"
+    },
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean\",\n    \"sha256\": \"2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean\",\n      \"sha256\": \"2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 18,\n    \"line_count\": 584,\n    \"size_bytes\": 26754,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 43\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
+          "sha256": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean",
+            "sha256": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 18,
+          "line_count": 584,
+          "size_bytes": 26754,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 43
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a96349f33baf41d3af85d585f416a6195c56bfa19c738c674f6a31d1b28af691"
     }
   ]
 }

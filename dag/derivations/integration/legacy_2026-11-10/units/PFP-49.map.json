@@ -366,7 +366,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (converse only; no state-count bound)"
+    "ref": "fm/lean/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (converse only; no state-count bound)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A stated minimum: task recognise L, class complete DFAs, cost state count. Extends DER-39 with pigeonhole."
@@ -471,8 +471,8 @@
     "DER-39"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/BehavioralQuotient.lean",
-    "lean4/WitnessedDifference/ObserverResolution.lean"
+    "fm/lean/BehavioralQuotient.lean",
+    "fm/lean/Math/WitnessedDifference/ObserverResolution.lean"
    ],
    "est_decls": 10,
    "value": "high",
@@ -520,7 +520,7 @@
     "DER-89"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean"
+    "fm/lean/LocalToGlobalConfluence.lean"
    ],
    "est_decls": 12,
    "value": "medium",
@@ -540,7 +540,7 @@
    ],
    "dag_attach": [],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/ObserverResolution.lean",
+    "fm/lean/Math/WitnessedDifference/ObserverResolution.lean",
     "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean"
    ],
    "est_decls": 8,

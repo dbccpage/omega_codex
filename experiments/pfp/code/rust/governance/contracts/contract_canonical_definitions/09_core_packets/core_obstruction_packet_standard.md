@@ -82,7 +82,7 @@ Each field binds to the Rust machinery that computes it. **Pinned 2026-06-20** a
 | Carrier | `CochainPrimitiveDifference::Carrier = Vec<Q>` — `core_homology/src/cochain_primitive_difference.rs:34` | pinned |
 | C⁰ / C¹ / C² | `CochainComplex.{c0_dim,c1_dim,c2_dim}` — `core_homology/src/cochain_complex.rs:56–60` | partial (dims, not first-class groups) |
 | d₀ / d₁ | `CochainComplex.{d0,d1}: CoboundaryMap` — `cochain_complex.rs:62,64` (`coboundary.rs:12`) | pinned |
-| ZeroRel / primitive difference | `CochainPrimitiveDifference::zero` — `cochain_primitive_difference.rs:45`; Lean `CoreCore.PrimitiveDifference.ZeroRel` — `lean4/PrimitiveDifference.lean:24` | pinned |
+| ZeroRel / primitive difference | `CochainPrimitiveDifference::zero` — `cochain_primitive_difference.rs:45`; Lean `CoreCore.PrimitiveDifference.ZeroRel` — `fm/lean/PrimitiveDifference.lean:24` | pinned |
 | B¹ = im(d₀) | `rank_coboundary(complex,0)` — `core_homology/src/cohomology.rs:41` (column space of `d0.matrix`; no reified type) | partial |
 | Q¹ = C¹/im(d₀) | `QuotientSpace<K>` / `QuotientClass<K>` (`ModImageOfBoundary`) — `core_homology/src/quotient.rs:37,81,11` | pinned |
 | Φ₁ (quotient mass) | `TerminalBranchResult.phi1` — `core_homology/src/residual_gate.rs:34`; exact `VerifiedExactPhi1` — `core_functional/src/phi1.rs` | pinned |

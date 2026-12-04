@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `c43a77a8-f287-5fa3-b382-23e210e37763`  
 > **Parent Derivation(s)**: TFQ-0542  
-> **Lean 4 Correspondence**: `WitnessedDifference.Boundaries` (`lean4/WitnessedDifference/Boundaries.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Boundaries` (`fm/lean/WitnessedDifference/Boundaries.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch04_cochains_quotients.py` (`verify_growth_monotonicity`)  
 
 ---
@@ -59,7 +59,7 @@ Demonstrate that cycle obstruction cannot be witnessed without admitting 2-cells
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Obstruction`
-- **Source File**: `lean4/WitnessedDifference/Obstruction.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/Obstruction.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Obstruction.closure_charge_le_opnorm_mul_phi`

@@ -1,14 +1,14 @@
 //! TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`,
+//! `fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean` (`mdagger_involutive`,
 //! `mdagger_mmul`, `mmul_assoc`, `frobenius_dagger`, `gram_zero`, `madd_zero_right`,
 //! `post_mass_eq_readout_numerator`, `post_mass_partition`, `postFactor_compose`,
 //! `postFactor_zero`, `unitary_mass_preserving`, `unitary_reversible`, `x_gate_unitary`,
 //! `x_gate_transports_basis_factor`, `x_gate_round_trip`, `two_mul_sq`,
 //! `two_mul_add_one_sq`, `nat_sq_parity_decomp`, `nat_two_mul_sq_ne_sq`,
-//! `int_two_mul_sq_ne_sq`), over `GaussianRat` of `lean4/WitnessedDifference/FiniteHermitianization.lean`
-//! and `GMatrix2` of `lean4/WitnessedDifference/FiniteStateEffectReadout.lean`.
+//! `int_two_mul_sq_ne_sq`), over `GaussianRat` of `fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean`
+//! and `GMatrix2` of `fm/lean/FiniteStateEffectReadout.lean`.
 //!
 //! Legacy source: new, no legacy source (written from the Lean statements).
 //!

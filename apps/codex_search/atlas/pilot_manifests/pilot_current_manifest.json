@@ -45,7 +45,7 @@
         {
           "source_id": "der52_lean",
           "kind": "lean_decl",
-          "path": "lean4/WitnessedDifference/LocalCompatibility.lean",
+          "path": "fm/lean/LocalCompatibility.lean",
           "sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
           "change_impact": "formal_witness"
         },
@@ -136,7 +136,7 @@
         {
           "source_id": "der49_lean",
           "kind": "lean_decl",
-          "path": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean",
           "sha256": "81c3376af11eca130e706463bb040e441d5c850ab83dafc7b3d347853c13a0d2",
           "change_impact": "formal_witness"
         },

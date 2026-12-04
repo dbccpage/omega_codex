@@ -12,7 +12,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/ObserverRedundancy.lean"],
+    sources: &["fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean"],
     mutant_file: "ObserverRedundancyMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

@@ -46,7 +46,7 @@ Status: **nothing landed** on the Cubical Agda side. Zero `.agda` files were add
 
 Per `dag/derivations/08_finite_to_continuum/cubical_agda_track.md` and `OWE-350` (`univalent_identity_host_terms`), the fixed comparison target across hosts is:
 
-1. Restate `DiffObs`, `Bij`, and `PresIso` with the same fields as `lean4/WitnessedDifference/FamilyClosureNaturality.lean` (`DER-130`).
+1. Restate `DiffObs`, `Bij`, and `PresIso` with the same fields as `fm/lean/FamilyClosureNaturality.lean` (`DER-130`).
 2. Establish the groupoid laws on `PresIso` (`DER-700`).
 3. State and check untruncated presentation univalence: an explicit two-sided equivalence between identifications of two bundled presentations and `PresIso` records, retaining every automorphism rather than collapsing to `Nonempty (PresIso P Q)`.
 4. Exhibit the two distinct self-identifications (`refl` and `negIso`) on the two-element `xor` presentation `xorObs`.

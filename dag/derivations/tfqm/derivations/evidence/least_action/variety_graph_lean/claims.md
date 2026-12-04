@@ -1,4 +1,4 @@
-# Claim table: Python check claims against Lean names (lean4/VarietyGraph.lean)
+# Claim table: Python check claims against Lean names (fm/lean/Math/Combinatorics/VarietyGraph.lean)
 
 | Claim | Lean name | Verdict |
 |---|---|---|

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Paper000Relational.lean",
+      "file": "fm/lean/CognitiveWarfare/Paper000Relational.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Paper000Relational",
       "receipt_path": "dag/derivations/cw_migration/evidence/paper000_relational_verification.json",

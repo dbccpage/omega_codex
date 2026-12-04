@@ -45,9 +45,9 @@ imported / lost on this host (GaussInt is not a field); conditional selection of
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ComplexFieldImport.lean`
+### Lean: `fm/lean/Math/Algebra/ComplexFieldImport.lean`
 
-- file: [lean4/ComplexFieldImport.lean](../../../../../../lean4/ComplexFieldImport.lean)
+- file: [fm/lean/Math/Algebra/ComplexFieldImport.lean](../../../../../../lean4/ComplexFieldImport.lean)
 - sha256 (`bytes`): `52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-complex-field_lean_replay.json (ComplexFieldImport), receipt dag/derivations/evidence/lean_receipts/pr_390_round2_replay.json (ComplexFieldImport), record TFQ-1029
 - replay: `verified`

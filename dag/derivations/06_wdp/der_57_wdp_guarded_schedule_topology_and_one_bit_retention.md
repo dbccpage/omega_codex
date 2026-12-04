@@ -74,7 +74,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.GuardedScheduleTopology (29
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.GuardedScheduleTopology`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.GuardedScheduleTopology` (`lean4/WitnessedDifference/GuardedScheduleTopology.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/schedule_topology.py`.
+Establish and check the invariant declarations in `WitnessedDifference.GuardedScheduleTopology` (`fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/schedule_topology.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.GuardedScheduleTopology` (`29` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/schedule_topology.py` within the declared finite discrete model.
@@ -88,7 +88,7 @@ Establish and check the invariant declarations in `WitnessedDifference.GuardedSc
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GuardedScheduleTopology`
-- **Source File**: `lean4/WitnessedDifference/GuardedScheduleTopology.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_schedule_topology_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+  "source": "fm/lean/CognitiveWarfare/ProbabilisticGluing.lean",
   "source_sha256": "e0637bdf517fa146cb4a5b136667e4437b63756bac17a8d9e1d898309cd14b7a",
   "direct_imports": {},
   "import_closure": {},

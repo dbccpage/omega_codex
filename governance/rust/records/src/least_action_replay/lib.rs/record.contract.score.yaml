@@ -55,7 +55,7 @@
     "owned_invariants": [
       "Every refusal is a variant of ReplayError; library code has no unwrap, expect, panic, assertion or unchecked indexing.",
       "Lean receipt rows have the fields and key order of evidence/lean_receipts/classical_action_wave_lean_replay.json, plus imports_sha256 on rows whose module imports the base module; the receipt is written (through a temporary file and a rename) only when every row of the table passes; any refusal deletes the receipt.",
-      "--check accepts a Lean receipt only when the toolchain and reported version are 4.35.0, every row matches the table, its flags and its source hash, axioms are within the allowed set, the keys of each row's axioms map equal its anchors, and the hash of lean4/ClassicalActionWave.lean matches for importing modules.",
+      "--check accepts a Lean receipt only when the toolchain and reported version are 4.35.0, every row matches the table, its flags and its source hash, axioms are within the allowed set, the keys of each row's axioms map equal its anchors, and the hash of fm/lean/Math/Analysis/ClassicalActionWave.lean matches for importing modules.",
       "The Rust verification record is written or withdrawn on every refusal, so a stale success never remains; --check requires each crate's default and ignored runs ok and a passed count above zero in the default run (passed ignored tests do not make up for it); --check also refuses a record whose errors list is absent or not empty.",
       "Every child process runs from an argument list with no shell and a deadline covering child polling and output-read waits. Unix isolates a process group and requests its termination when the child exits and at the deadline; Windows requests only direct-child termination.",
       "AuthorityEffect is None.",
@@ -1755,9 +1755,117 @@
         ]
       },
       "sha256": "43cbb9c15ea3aa954c3ed3fe0ebeb15668cf901254d7028d78566c1009dcd77f"
+    },
+    {
+      "bytes": 9050,
+      "original_paths": [
+        "code/rust/src/least_action_replay/lib.contract.score.yaml#least-action-replay-lib-2026-11-13-portability-scope-path-rebind-2026-11-16c"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/least_action_replay/lib.rs\",\n    \"sha256\": \"6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155\"\n  },\n  \"boundaries\": [\n    \"The Lean half is a lexical admission scan plus the compiler's own axiom report; it is not an independent kernel replay. The scan is an allow-list for the four table modules: outside comments they may contain no double quote, guillemet, backtick, character literal, attribute or `#` other than `#print axioms <name>`, none of the listed words, no comment opener after a symbol and no import other than the base module; every non-ASCII character is a word separator. Module code runs during the build and the audit; the harness is not a sandbox.\",\n    \"The axiom audit reads the compiler's standard output only and accepts exactly one report per anchor and nothing else; a change of the compiler's wording is refused (missing anchor or unexpected text), not accepted.\",\n    \"On Unix the isolated child process group is sent a termination request when the child exits and at the deadline; a descendant starting a new session can survive. On Windows only direct-child termination is requested and descendants can survive. The harness is not a sandbox.\",\n    \"Rust crates are judged by their own tests and committed expected files; the harness does not render those outputs itself and does not check that a crate compares them byte for byte.\",\n    \"The Rust half was run for real on this tree (verification.json, passed true); it records what the crates' own tests reported.\",\n    \"The recorded list of local dependencies is what cargo metadata reported at record time; --check does not recompute the closure, and the governance build script's reads of governance/policy.json and companion files are not bound (they affect build warnings only).\",\n    \"The record does not hash the harness's own code; --check does not re-derive the dependency closure, does not read .cargo/config.toml outside code/rust or a toolchain file outside code/rust, does not hash non-.rs files of dependency directories and checks only the form of the toolchain reports; the include scan does not tell comments or strings from code and refuses any include whose path is not one plain string literal.\",\n    \"A manifest target path ([lib] path, [[test]] path) and an include in a dependency source are not checked; RUSTUP_TOOLCHAIN, CARGO_HOME, PATH, the other CARGO_* variables and the linker still reach cargo.\",\n    \"The include! and #[path] refusals are lexical: they find the plain spellings only (not a macro renamed by use, r#path, a comment between the tokens, an attribute made by a macro, or a cfg_attr predicate containing ]); --check requires of each toolchain report only the tool name, a commit-hash line and a host line.\",\n    \"The 2026-11-13 successor is validated on Windows: 84 unit tests and the three real Rust engine replay suites passed. Unix-only shell-fixture and process-group assertions remain historical; they were not run during this review.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:least-action-replay:lib.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/least_action_replay/lib.rs\",\n      \"sha256\": \"6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/replay_portability_tests.txt\",\n      \"sha256\": \"7e1ad7fc3b2600b81c67b20d2ac3cda072941772b5b3f714c72f1b8770199235\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/README.md\",\n      \"sha256\": \"abf5895e652e5ab75fba49cc0acc84226444f4c0179406a99dbee0c94a21e353\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/least_action_replay_mutations.txt\",\n      \"sha256\": \"26be3405971b3634a22a09e4e845ee8fa7c45464d4b39474fa5de80f6587daf5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/least_action_lean_replay.json\",\n      \"sha256\": \"b6756a2ddbb905122d7b48aac6c6795689055af955801f89c1e3b0e87993413a\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/verification.json\",\n      \"sha256\": \"9bdf0e8d4721fc3baec15280a0946ad919a802fec254601cc35edbb5a0e04c93\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Every refusal is a variant of ReplayError; library code has no unwrap, expect, panic, assertion or unchecked indexing.\",\n    \"Lean receipt rows have the fields and key order of evidence/lean_receipts/classical_action_wave_lean_replay.json, plus imports_sha256 on rows whose module imports the base module; the receipt is written (through a temporary file and a rename) only when every row of the table passes; any refusal deletes the receipt.\",\n    \"--check accepts a Lean receipt only when the toolchain and reported version are 4.35.0, every row matches the table, its flags and its source hash, axioms are within the allowed set, the keys of each row's axioms map equal its anchors, and the hash of fm/lean/Math/Analysis/ClassicalActionWave.lean matches for importing modules.\",\n    \"The Rust verification record is written or withdrawn on every refusal, so a stale success never remains; --check requires each crate's default and ignored runs ok and a passed count above zero in the default run (passed ignored tests do not make up for it); --check also refuses a record whose errors list is absent or not empty.\",\n    \"Every child process runs from an argument list with no shell and a deadline covering child polling and output-read waits. Unix isolates a process group and requests its termination when the child exits and at the deadline; Windows requests only direct-child termination.\",\n    \"AuthorityEffect is None.\",\n    \"The admission scan lexes comments only and refuses every string, guillemet, backtick, character literal, attribute, other `#` command, listed word and comment opener glued to a symbol, so no literal mode exists to desynchronise.\",\n    \"After refusals the closing line states, for each half that ran, whether it passed or refused and what is on disk afterwards (read from the files): withdrawn only when a receipt existed and is gone, and an older receipt or record that may remain in place is said so.\",\n    \"The Rust verification record (schema v2) lists, per crate, the SHA-256 of every source file of the crate and of the build inputs (the workspace manifest and lockfile, the optional cargo configuration and toolchain files, and every source file of each local dependency directory found with cargo metadata), sorted and explicit, and the full rustc and cargo version reports; --check recomputes the hashes without cargo and refuses any difference, a missing manifest or lockfile entry, a row without build inputs, an empty or foreign expected_outputs list and a row without a recorded default or ignored run; a source or build input edited during the run is refused. Every repository file that a crate source reads with include_str! or include_bytes! must be declared in the table (expected or included), is hashed under included_files and recomputed by --check, and a source that includes an undeclared file or names the path in a form that is not one plain string literal is refused; the expected and included files are hashed before and after the runs (a difference is refused), and cargo runs without WRITE_EVIDENCE and TFQM_WRITE_EVIDENCE in its environment.\",\n    \"Every cargo run and both -vV calls run with the write switches, the compiler, wrapper, flag and rustdoc variables (and their CARGO_BUILD_* forms) and every CARGO_PROFILE_* and CARGO_TARGET_<triple>_* variable removed; CARGO_TARGET_DIR is kept. A table crate source that uses include! or a #[path] attribute (also through cfg_attr) is refused.\",\n    \"For existing local dependency directories, both root and directory are canonicalized before repository containment is tested; a failed canonical containment check is refused without a lexical retry. Absent synthetic fixture directories retain the lexical comparison.\"\n  ],\n  \"purpose\": \"Rerun the Lean modules and Rust test suites of the least-action work with typed refusals and receipts, as one command.\",\n  \"role\": \"least-action replay harness library\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155\",\n  \"subject\": \"code/rust/src/least_action_replay/lib.rs\",\n  \"symbols\": [\n    \"ReplayError\",\n    \"LEAN_NODES\",\n    \"RUST_CRATES\",\n    \"parse_axiom_output\",\n    \"audit_axioms\",\n    \"scan_admissions\",\n    \"blank_comments\",\n    \"require_lean_version\",\n    \"run_captured\",\n    \"Json\",\n    \"LeanReceipt\",\n    \"run_lean\",\n    \"run_rust\",\n    \"check_lean\",\n    \"check_rust\",\n    \"parse_options\",\n    \"run\",\n    \"audit_source\",\n    \"closing_message\",\n    \"imports_base\",\n    \"run_rust_with\",\n    \"FORBIDDEN_WORDS\",\n    \"FORBIDDEN_CHARS\",\n    \"Failure\",\n    \"local_dependencies\",\n    \"build_inputs\",\n    \"crate_sources\",\n    \"crate_includes\",\n    \"include_literals\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/least_action_replay/lib.rs",
+          "sha256": "6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155"
+        },
+        "boundaries": [
+          "The Lean half is a lexical admission scan plus the compiler's own axiom report; it is not an independent kernel replay. The scan is an allow-list for the four table modules: outside comments they may contain no double quote, guillemet, backtick, character literal, attribute or `#` other than `#print axioms <name>`, none of the listed words, no comment opener after a symbol and no import other than the base module; every non-ASCII character is a word separator. Module code runs during the build and the audit; the harness is not a sandbox.",
+          "The axiom audit reads the compiler's standard output only and accepts exactly one report per anchor and nothing else; a change of the compiler's wording is refused (missing anchor or unexpected text), not accepted.",
+          "On Unix the isolated child process group is sent a termination request when the child exits and at the deadline; a descendant starting a new session can survive. On Windows only direct-child termination is requested and descendants can survive. The harness is not a sandbox.",
+          "Rust crates are judged by their own tests and committed expected files; the harness does not render those outputs itself and does not check that a crate compares them byte for byte.",
+          "The Rust half was run for real on this tree (verification.json, passed true); it records what the crates' own tests reported.",
+          "The recorded list of local dependencies is what cargo metadata reported at record time; --check does not recompute the closure, and the governance build script's reads of governance/policy.json and companion files are not bound (they affect build warnings only).",
+          "The record does not hash the harness's own code; --check does not re-derive the dependency closure, does not read .cargo/config.toml outside code/rust or a toolchain file outside code/rust, does not hash non-.rs files of dependency directories and checks only the form of the toolchain reports; the include scan does not tell comments or strings from code and refuses any include whose path is not one plain string literal.",
+          "A manifest target path ([lib] path, [[test]] path) and an include in a dependency source are not checked; RUSTUP_TOOLCHAIN, CARGO_HOME, PATH, the other CARGO_* variables and the linker still reach cargo.",
+          "The include! and #[path] refusals are lexical: they find the plain spellings only (not a macro renamed by use, r#path, a comment between the tokens, an attribute made by a macro, or a cfg_attr predicate containing ]); --check requires of each toolchain report only the tool name, a commit-hash line and a host line.",
+          "The 2026-11-13 successor is validated on Windows: 84 unit tests and the three real Rust engine replay suites passed. Unix-only shell-fixture and process-group assertions remain historical; they were not run during this review."
+        ],
+        "contract_urn": "urn:tfqm:least-action-replay:lib.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/least_action_replay/lib.rs",
+            "sha256": "6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/replay_portability_tests.txt",
+            "sha256": "7e1ad7fc3b2600b81c67b20d2ac3cda072941772b5b3f714c72f1b8770199235"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/README.md",
+            "sha256": "abf5895e652e5ab75fba49cc0acc84226444f4c0179406a99dbee0c94a21e353"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/least_action_replay_mutations.txt",
+            "sha256": "26be3405971b3634a22a09e4e845ee8fa7c45464d4b39474fa5de80f6587daf5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/least_action_lean_replay.json",
+            "sha256": "b6756a2ddbb905122d7b48aac6c6795689055af955801f89c1e3b0e87993413a"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/verification.json",
+            "sha256": "9bdf0e8d4721fc3baec15280a0946ad919a802fec254601cc35edbb5a0e04c93"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Every refusal is a variant of ReplayError; library code has no unwrap, expect, panic, assertion or unchecked indexing.",
+          "Lean receipt rows have the fields and key order of evidence/lean_receipts/classical_action_wave_lean_replay.json, plus imports_sha256 on rows whose module imports the base module; the receipt is written (through a temporary file and a rename) only when every row of the table passes; any refusal deletes the receipt.",
+          "--check accepts a Lean receipt only when the toolchain and reported version are 4.35.0, every row matches the table, its flags and its source hash, axioms are within the allowed set, the keys of each row's axioms map equal its anchors, and the hash of fm/lean/Math/Analysis/ClassicalActionWave.lean matches for importing modules.",
+          "The Rust verification record is written or withdrawn on every refusal, so a stale success never remains; --check requires each crate's default and ignored runs ok and a passed count above zero in the default run (passed ignored tests do not make up for it); --check also refuses a record whose errors list is absent or not empty.",
+          "Every child process runs from an argument list with no shell and a deadline covering child polling and output-read waits. Unix isolates a process group and requests its termination when the child exits and at the deadline; Windows requests only direct-child termination.",
+          "AuthorityEffect is None.",
+          "The admission scan lexes comments only and refuses every string, guillemet, backtick, character literal, attribute, other `#` command, listed word and comment opener glued to a symbol, so no literal mode exists to desynchronise.",
+          "After refusals the closing line states, for each half that ran, whether it passed or refused and what is on disk afterwards (read from the files): withdrawn only when a receipt existed and is gone, and an older receipt or record that may remain in place is said so.",
+          "The Rust verification record (schema v2) lists, per crate, the SHA-256 of every source file of the crate and of the build inputs (the workspace manifest and lockfile, the optional cargo configuration and toolchain files, and every source file of each local dependency directory found with cargo metadata), sorted and explicit, and the full rustc and cargo version reports; --check recomputes the hashes without cargo and refuses any difference, a missing manifest or lockfile entry, a row without build inputs, an empty or foreign expected_outputs list and a row without a recorded default or ignored run; a source or build input edited during the run is refused. Every repository file that a crate source reads with include_str! or include_bytes! must be declared in the table (expected or included), is hashed under included_files and recomputed by --check, and a source that includes an undeclared file or names the path in a form that is not one plain string literal is refused; the expected and included files are hashed before and after the runs (a difference is refused), and cargo runs without WRITE_EVIDENCE and TFQM_WRITE_EVIDENCE in its environment.",
+          "Every cargo run and both -vV calls run with the write switches, the compiler, wrapper, flag and rustdoc variables (and their CARGO_BUILD_* forms) and every CARGO_PROFILE_* and CARGO_TARGET_<triple>_* variable removed; CARGO_TARGET_DIR is kept. A table crate source that uses include! or a #[path] attribute (also through cfg_attr) is refused.",
+          "For existing local dependency directories, both root and directory are canonicalized before repository containment is tested; a failed canonical containment check is refused without a lexical retry. Absent synthetic fixture directories retain the lexical comparison."
+        ],
+        "purpose": "Rerun the Lean modules and Rust test suites of the least-action work with typed refusals and receipts, as one command.",
+        "role": "least-action replay harness library",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155",
+        "subject": "code/rust/src/least_action_replay/lib.rs",
+        "symbols": [
+          "ReplayError",
+          "LEAN_NODES",
+          "RUST_CRATES",
+          "parse_axiom_output",
+          "audit_axioms",
+          "scan_admissions",
+          "blank_comments",
+          "require_lean_version",
+          "run_captured",
+          "Json",
+          "LeanReceipt",
+          "run_lean",
+          "run_rust",
+          "check_lean",
+          "check_rust",
+          "parse_options",
+          "run",
+          "audit_source",
+          "closing_message",
+          "imports_base",
+          "run_rust_with",
+          "FORBIDDEN_WORDS",
+          "FORBIDDEN_CHARS",
+          "Failure",
+          "local_dependencies",
+          "build_inputs",
+          "crate_sources",
+          "crate_includes",
+          "include_literals"
+        ]
+      },
+      "sha256": "eb89f84eed29460e8e5208e6428c02811e0126e759115b2ef4cf60b1071e3b5e"
     }
   ],
-  "current_contract": "43cbb9c15ea3aa954c3ed3fe0ebeb15668cf901254d7028d78566c1009dcd77f",
+  "current_contract": "eb89f84eed29460e8e5208e6428c02811e0126e759115b2ef4cf60b1071e3b5e",
   "current_scoring": "1e762a64a4ea292a477239fd4a5831494f6ffdb30b1f5cb5ea7d260a37e4c8e4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

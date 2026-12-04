@@ -169,7 +169,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
-            lean_file: "lean4/WitnessedDifference/LeftTailMinimality.lean",
+            lean_file: "fm/lean/WitnessedDifference/LeftTailMinimality.lean",
             lean_theorems: &[
                 "w0Prop_iff_ends_with_tight",
                 "cand1_tri_countermodel",
@@ -190,7 +190,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
-            lean_file: "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/FormerTwonessBoundary.lean",
             lean_theorems: &[
                 "oneClosed_atMostOne",
                 "oneClosed_no_offDiagonal",
@@ -210,7 +210,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
-            lean_file: "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/HornAbovePointConverse.lean",
             lean_theorems: &[
                 "transfers_above_point_imp_entails_forces_singleton",
                 "transfers_above_point_iff_entails_forces_singleton",
@@ -226,7 +226,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "6ea0d4f54542cf26f4666ff4f70abddd6ef5f9ed",
-            lean_file: "lean4/WitnessedDifference/SuccessionTranslationTotals.lean",
+            lean_file: "fm/lean/WitnessedDifference/SuccessionTranslationTotals.lean",
             lean_theorems: &[
                 "sim_endpoints_agree",
                 "owe34_fixed_enc_branchHost_nonunique",
@@ -246,7 +246,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "6ea0d4f54542cf26f4666ff4f70abddd6ef5f9ed",
-            lean_file: "lean4/WitnessedDifference/SuccessionTranslationTotals.lean",
+            lean_file: "fm/lean/WitnessedDifference/SuccessionTranslationTotals.lean",
             lean_theorems: &[
                 "totals_empty16",
                 "totals_potential",
@@ -269,7 +269,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "f186696cd08e6aa983d674ad2ac54f0f636590fb",
-            lean_file: "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/WitnessedIdentityGroupoid.lean",
             lean_theorems: &[
                 "bwd_car_htpy",
                 "bwd_res_htpy",
@@ -292,7 +292,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "f186696cd08e6aa983d674ad2ac54f0f636590fb",
-            lean_file: "lean4/WitnessedDifference/ReadoutPathDescent.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean",
             lean_theorems: &[
                 "transportCarrier_comp",
                 "transportCarrier_wpath2",
@@ -314,7 +314,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "f186696cd08e6aa983d674ad2ac54f0f636590fb",
-            lean_file: "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
             lean_theorems: &[
                 "isSetPres_iff_aut_trivial",
                 "not_isSetPres_xorPres",
@@ -337,7 +337,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "c698e4be7b5227afaecfa07ea328c635990bcb15",
-            lean_file: "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/RelatedFamily2Groupoid.lean",
             lean_theorems: &[
                 "congruence_whiskerL",
                 "congruence_whiskerR",
@@ -363,7 +363,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "c698e4be7b5227afaecfa07ea328c635990bcb15",
-            lean_file: "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/RelatedFamily2Groupoid.lean",
             lean_theorems: &[
                 "walkWPath_mapPair",
                 "walkWPath_single_fwd",
@@ -385,7 +385,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "4373e2294e74ce36561c74ca125310b7e9c09eda",
-            lean_file: "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+            lean_file: "fm/lean/WitnessedDifference/LocalGlobalObstructionSchema.lean",
             lean_theorems: &[
                 "loopFixed_iff_freeClosure",
                 "loopFixed_iff_relatedClosure",
@@ -404,7 +404,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "4373e2294e74ce36561c74ca125310b7e9c09eda",
-            lean_file: "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+            lean_file: "fm/lean/WitnessedDifference/LocalGlobalObstructionSchema.lean",
             lean_theorems: &[
                 "routed_gluing_constructive",
                 "signPropFamily_localLoopPairs",
@@ -424,7 +424,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
-            lean_file: "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
             lean_theorems: &[
                 "four_mul_qCoupled_sq_sum",
                 "qCoupled_eq_zero_iff",
@@ -448,7 +448,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
-            lean_file: "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
             lean_theorems: &[
                 "not_l1Pair_capacityConservation",
             ],
@@ -463,7 +463,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
-            lean_file: "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
             lean_theorems: &[
                 "l1Pair_probeIndep_forward",
                 "not_l1Pair_probeIndep_reverse",
@@ -480,7 +480,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
-            lean_file: "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
             lean_theorems: &[
                 "born_slot_characterization_iff",
                 "born_readout_characterization_iff",
@@ -497,7 +497,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
-            lean_file: "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean",
             lean_theorems: &[
                 "null_keeping_linear_iff",
                 "quad11_calibrated_eq_squaredInterval",
@@ -517,7 +517,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
-            lean_file: "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
             lean_theorems: &[
                 "abelianShadow_vanishes_on_commutator",
                 "commutator_plaquette_h1_zero",
@@ -537,7 +537,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
-            lean_file: "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
             lean_theorems: &[
                 "scalar_unitary_walk_single_branch",
                 "detShiftGraph_compCount",
@@ -558,7 +558,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
-            lean_file: "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+            lean_file: "fm/lean/DyadicThreadTopologyPrices.lean",
             lean_theorems: &[
                 "intThread_add",
                 "intThread_injective",
@@ -576,7 +576,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
-            lean_file: "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+            lean_file: "fm/lean/DyadicThreadTopologyPrices.lean",
             lean_theorems: &[
                 "discreteContinuous_all",
                 "dyadicModChar_twoAdicContinuous",
@@ -595,7 +595,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "cd156452a36fd0c484176c8d90a60ff52749db12",
-            lean_file: "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+            lean_file: "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean",
             lean_theorems: &[
                 "closureEval_eq_true_iff_eqvSame",
                 "consistent_factors_cls",
@@ -619,7 +619,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "cd156452a36fd0c484176c8d90a60ff52749db12",
-            lean_file: "lean4/WitnessedDifference/UnaryCheckConverse.lean",
+            lean_file: "fm/lean/WitnessedDifference/UnaryCheckConverse.lean",
             lean_theorems: &[
                 "wfCtx_allUnary_slots_eq_singleton_none",
                 "separable_implies_unarySeparatedBool_of_allUnary",
@@ -645,7 +645,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "417e28855eaa9bfd224a78b6dc44669ab785174a",
-            lean_file: "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+            lean_file: "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
             lean_theorems: &[
                 "atMostNBound_eq_promisedCount",
                 "atMostClasses_iff_information_le",
@@ -670,7 +670,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "417e28855eaa9bfd224a78b6dc44669ab785174a",
-            lean_file: "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+            lean_file: "fm/lean/WitnessedDifference/RungDemandAndClassCount.lean",
             lean_theorems: &[
                 "mem_allWfContexts_iff",
                 "separableGeneralBool_iff_separable",
@@ -693,7 +693,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
         },
         evidence: Some(RetirementEvidence {
             commit: "417e28855eaa9bfd224a78b6dc44669ab785174a",
-            lean_file: "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+            lean_file: "fm/lean/WitnessedDifference/RungDemandAndClassCount.lean",
             lean_theorems: &[
                 "collapsed_equivalence",
                 "reps_iff_noDupCompleteReps",

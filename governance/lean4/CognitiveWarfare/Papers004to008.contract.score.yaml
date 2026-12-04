@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/CognitiveWarfare/Papers004to008.lean",
+  "artifact": "fm/lean/CognitiveWarfare/Papers004to008.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
       "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
       "language": "Lean 4"
     },
@@ -78,7 +78,7 @@
       "raw_not_contact"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Papers004to008.lean at sha256 f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588.",
+      "Source identity and static declaration census bound to fm/lean/CognitiveWarfare/Papers004to008.lean at sha256 f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -87,13 +87,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
         "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588"
       }
     ]
   },
-  "current_contract": "027c31f330c8c03e3ca396400e29d159368dbef32829a1cb44a59f6c178c4dc8",
-  "current_scoring": "5a8b398a78718c784cd208905d28cdb788a3d1c3b401e43961a064c609329ce7",
+  "current_contract": "cf7f2d52ced6716aea34f75205c90a439fc23efb937dccc3f69b85b09e55a41c",
+  "current_scoring": "b2f54b05b1698b2e721d4a1ed47bb6a2ee07e6accd1ffe6b86df727790790fd8",
   "contract_history": [
     {
       "sha256": "027c31f330c8c03e3ca396400e29d159368dbef32829a1cb44a59f6c178c4dc8",
@@ -192,6 +192,104 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Papers004to008.lean"
       ]
+    },
+    {
+      "bytes": 2344,
+      "original_paths": [
+        "fm/lean/CognitiveWarfare/Papers004to008.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/CognitiveWarfare/Papers004to008.lean\",\n    \"sha256\": \"f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Papers004to008\",\n  \"symbols\": [\n    \"reserve_same_sum\",\n    \"reserve_sign_split\",\n    \"sum_does_not_fix_nonneg\",\n    \"idx3\",\n    \"on\",\n    \"step4\",\n    \"step2\",\n    \"evolve\",\n    \"futOr\",\n    \"rule30_same_key\",\n    \"rule30_futures\",\n    \"rule110_same_key\",\n    \"rule110_futures\",\n    \"rule90_left_commutes\",\n    \"rule90_flip_left\",\n    \"pop3\",\n    \"eight_graphs\",\n    \"pop_image\",\n    \"connected\",\n    \"count_refines_connected\",\n    \"connected_misses_count\",\n    \"edge01\",\n    \"count_misses_edge\",\n    \"edge_misses_count\",\n    \"par3\",\n    \"count_refines_par\",\n    \"par_misses_count\",\n    \"reachable\",\n    \"iso_iff_count\",\n    \"common_constant\",\n    \"common_one_block\",\n    \"symPop\",\n    \"sym_attains\",\n    \"sym_between\",\n    \"signed\",\n    \"signed_not_from_sym\",\n    \"sym_fixes_signed_parity\",\n    \"Mark\",\n    \"Reading\",\n    \"readFalse\",\n    \"readTrue\",\n    \"no_shared_reading\",\n    \"selection_supplies_reading\",\n    \"OpCarrier\",\n    \"Transport\",\n    \"hostAccept\",\n    \"hostReject\",\n    \"same_interp\",\n    \"accept_blocks_transport\",\n    \"Comm\",\n    \"no_comm_accept\",\n    \"hostOff\",\n    \"hostNone\",\n    \"imageAccept\",\n    \"imageOp\",\n    \"off_image_accept\",\n    \"off_image_op\",\n    \"off_image_no_transport\",\n    \"image_gap\",\n    \"Term\",\n    \"Ev\",\n    \"Termz\",\n    \"raw\",\n    \"raw_not_contact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/CognitiveWarfare/Papers004to008.lean at sha256 f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CognitiveWarfare/Papers004to008.lean\",\n      \"sha256\": \"f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
+          "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Papers004to008",
+        "symbols": [
+          "reserve_same_sum",
+          "reserve_sign_split",
+          "sum_does_not_fix_nonneg",
+          "idx3",
+          "on",
+          "step4",
+          "step2",
+          "evolve",
+          "futOr",
+          "rule30_same_key",
+          "rule30_futures",
+          "rule110_same_key",
+          "rule110_futures",
+          "rule90_left_commutes",
+          "rule90_flip_left",
+          "pop3",
+          "eight_graphs",
+          "pop_image",
+          "connected",
+          "count_refines_connected",
+          "connected_misses_count",
+          "edge01",
+          "count_misses_edge",
+          "edge_misses_count",
+          "par3",
+          "count_refines_par",
+          "par_misses_count",
+          "reachable",
+          "iso_iff_count",
+          "common_constant",
+          "common_one_block",
+          "symPop",
+          "sym_attains",
+          "sym_between",
+          "signed",
+          "signed_not_from_sym",
+          "sym_fixes_signed_parity",
+          "Mark",
+          "Reading",
+          "readFalse",
+          "readTrue",
+          "no_shared_reading",
+          "selection_supplies_reading",
+          "OpCarrier",
+          "Transport",
+          "hostAccept",
+          "hostReject",
+          "same_interp",
+          "accept_blocks_transport",
+          "Comm",
+          "no_comm_accept",
+          "hostOff",
+          "hostNone",
+          "imageAccept",
+          "imageOp",
+          "off_image_accept",
+          "off_image_op",
+          "off_image_no_transport",
+          "image_gap",
+          "Term",
+          "Ev",
+          "Termz",
+          "raw",
+          "raw_not_contact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/CognitiveWarfare/Papers004to008.lean at sha256 f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
+            "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588"
+          }
+        ]
+      },
+      "sha256": "cf7f2d52ced6716aea34f75205c90a439fc23efb937dccc3f69b85b09e55a41c"
     }
   ],
   "scoring_history": [
@@ -245,6 +343,57 @@
       "original_paths": [
         "lean4/CognitiveWarfare/Papers004to008.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/CognitiveWarfare/Papers004to008.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/CognitiveWarfare/Papers004to008.lean\",\n    \"sha256\": \"f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 327,\n    \"size_bytes\": 11204,\n    \"theorem_count\": 34,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 64\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CognitiveWarfare/Papers004to008.lean\",\n      \"sha256\": \"f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
+          "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 327,
+          "size_bytes": 11204,
+          "theorem_count": 34,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 64
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
+            "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588"
+          }
+        ]
+      },
+      "sha256": "b2f54b05b1698b2e721d4a1ed47bb6a2ee07e6accd1ffe6b86df727790790fd8"
     }
   ]
 }

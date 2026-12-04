@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+  "artifact": "fm/lean/ScalarWalkNoMixing.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+      "path": "fm/lean/ScalarWalkNoMixing.lean",
       "sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ScalarWalkNoMixing.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+        "path": "fm/lean/ScalarWalkNoMixing.lean",
         "sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ScalarWalkNoMixing.lean (252 lines, 10477 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ScalarWalkNoMixing.lean (252 lines, 10477 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -116,10 +116,71 @@
         ]
       },
       "sha256": "f01346e2fe5dd3178c0588dc2a04bd63640753a18c0a6b05ded3138e27986af0"
+    },
+    {
+      "bytes": 1519,
+      "original_paths": [
+        "fm/lean/ScalarWalkNoMixing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ScalarWalkNoMixing.lean\",\n    \"sha256\": \"b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ScalarWalkNoMixing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ScalarWalkNoMixing.lean\",\n      \"sha256\": \"b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ScalarWalkNoMixing.lean (252 lines, 10477 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"G\",\n    \"walk\",\n    \"adjWalk\",\n    \"iter\",\n    \"light_cone\",\n    \"walk_periodic\",\n    \"iter_periodic\",\n    \"delta\",\n    \"delta_periodic\",\n    \"emod_ne_zero_of_pos\",\n    \"emod_ne_zero_of_neg\",\n    \"delta_zero\",\n    \"delta_pos\",\n    \"delta_neg\",\n    \"gmul_gzero\",\n    \"gmul_gone\",\n    \"gadd_gzero\",\n    \"gzero_gadd\",\n    \"walk_delta\",\n    \"unitary_coefficients\",\n    \"gnorm_conj\",\n    \"gmul_eq_zero\",\n    \"gconj_eq_zero\",\n    \"at_most_one_term\",\n    \"no_mixing\",\n    \"surviving_norm\",\n    \"gpow\",\n    \"pure_shift_iter\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ScalarWalkNoMixing.lean",
+          "sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ScalarWalkNoMixing.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ScalarWalkNoMixing.lean",
+            "sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ScalarWalkNoMixing.lean (252 lines, 10477 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "G",
+          "walk",
+          "adjWalk",
+          "iter",
+          "light_cone",
+          "walk_periodic",
+          "iter_periodic",
+          "delta",
+          "delta_periodic",
+          "emod_ne_zero_of_pos",
+          "emod_ne_zero_of_neg",
+          "delta_zero",
+          "delta_pos",
+          "delta_neg",
+          "gmul_gzero",
+          "gmul_gone",
+          "gadd_gzero",
+          "gzero_gadd",
+          "walk_delta",
+          "unitary_coefficients",
+          "gnorm_conj",
+          "gmul_eq_zero",
+          "gconj_eq_zero",
+          "at_most_one_term",
+          "no_mixing",
+          "surviving_norm",
+          "gpow",
+          "pure_shift_iter"
+        ]
+      },
+      "sha256": "e5ed46655098fb9c68a3ed476b0935c97fb7505f68d235be1688fa3bfaad24ef"
     }
   ],
-  "current_contract": "f01346e2fe5dd3178c0588dc2a04bd63640753a18c0a6b05ded3138e27986af0",
-  "current_scoring": "42e5474dbf8280ef017c71db00f8b8e3478a88277dedf0b38978fc59918828df",
+  "current_contract": "e5ed46655098fb9c68a3ed476b0935c97fb7505f68d235be1688fa3bfaad24ef",
+  "current_scoring": "e7d1b7e9a18e1fe57d4aab150e849ad4810b506d54f6f6174338a4fe4619adeb",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -173,6 +234,56 @@
         "score_token": null
       },
       "sha256": "42e5474dbf8280ef017c71db00f8b8e3478a88277dedf0b38978fc59918828df"
+    },
+    {
+      "bytes": 1001,
+      "original_paths": [
+        "fm/lean/ScalarWalkNoMixing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ScalarWalkNoMixing.lean\",\n    \"sha256\": \"b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ScalarWalkNoMixing.lean\",\n      \"sha256\": \"b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 252,\n    \"size_bytes\": 10477,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 22\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ScalarWalkNoMixing.lean",
+          "sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ScalarWalkNoMixing.lean",
+            "sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 252,
+          "size_bytes": 10477,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 22
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e7d1b7e9a18e1fe57d4aab150e849ad4810b506d54f6f6174338a4fe4619adeb"
     }
   ]
 }

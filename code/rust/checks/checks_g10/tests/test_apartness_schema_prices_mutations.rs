@@ -12,7 +12,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/ApartnessSchemaPrices.lean"],
+    sources: &["fm/lean/ApartnessSchemaPrices.lean"],
     mutant_file: "ApartnessSchemaPricesMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

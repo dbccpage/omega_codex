@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CountingFailure.lean",
+      "file": "fm/lean/Math/WitnessedDifference/CountingFailure.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CountingFailure",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",

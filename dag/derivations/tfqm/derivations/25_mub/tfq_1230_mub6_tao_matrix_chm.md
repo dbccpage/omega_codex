@@ -28,7 +28,7 @@ taoMatrix_isCH6 is IsCH6 for the fixed literal matrix.
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/MasterClassification.lean::taoMatrix_isCH6`
+- `fm/lean/Studies/MasterClassification.lean::taoMatrix_isCH6`
 
 ### Rust Certifiers
 - *none*

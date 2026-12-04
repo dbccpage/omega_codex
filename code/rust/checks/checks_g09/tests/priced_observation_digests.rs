@@ -2,7 +2,7 @@
 //! (The Python script had no test; this one is new.)
 //!
 //! It checks only that the table lists exactly the declarations found in
-//! `lean4/PricedObservation.lean`, in order and with the same kinds. The digests
+//! `fm/lean/Math/InformationTheory/PricedObservation.lean`, in order and with the same kinds. The digests
 //! themselves need the Lean toolchain: `priced_observation_digests --check`.
 
 use checks_g09::priced_observation_digests::{declarations, SOURCE, TABLE};

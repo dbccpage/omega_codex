@@ -36,7 +36,7 @@ The Lean bianchi_loop is h1 h2 h2^{-1} h1^{-1} = I in the 2x2 boost plane, true 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::cartan_regge_hinge_holonomy_and_bianchi_witness`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::cartan_regge_hinge_holonomy_and_bianchi_witness`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_cartan_regge_lorentz_tetrad_dfm_control`
@@ -59,5 +59,5 @@ The Lean bianchi_loop is h1 h2 h2^{-1} h1^{-1} = I in the 2x2 boost plane, true 
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:258-260`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:365-385`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:365-385`
   - `code/rust/src/ravera_dfm/lib.rs`

@@ -23,11 +23,11 @@ The programme asks how much structure can be made explicit when you start from a
 
 | Item | Kind | Status | Where |
 | --- | --- | --- | --- |
-| In a relation with an irreflexive law, related ends are unequal (`irrefl_witness_ne`) | formal distinction | PROVED | `lean4/PrimitiveDifference.lean` (named in the research map) |
-| No rule that treats every element alike can pick one element of a bare finite set (`no_fully_invariant_point`, ledger row WDP-CH03-P01) | structural obstruction | PROVED (`theorem no_fully_invariant_point` exists in `lean4/WitnessedDifference/Symmetry.lean`; I did not read its proof) | ledger row in the atlas |
-| If a report gives the same answer for two inputs, any target that differs on them cannot be computed from the report alone | structural obstruction | ARGUED in the research map; the Bool countermodel in `ObserverDescent` shows that compatibility alone does not force admissibility | `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `lean4/WitnessedDifference/ObserverDescent.lean` |
+| In a relation with an irreflexive law, related ends are unequal (`irrefl_witness_ne`) | formal distinction | PROVED | `fm/lean/PrimitiveDifference.lean` (named in the research map) |
+| No rule that treats every element alike can pick one element of a bare finite set (`no_fully_invariant_point`, ledger row WDP-CH03-P01) | structural obstruction | PROVED (`theorem no_fully_invariant_point` exists in `fm/lean/Math/WitnessedDifference/Symmetry.lean`; I did not read its proof) | ledger row in the atlas |
+| If a report gives the same answer for two inputs, any target that differs on them cannot be computed from the report alone | structural obstruction | ARGUED in the research map; the Bool countermodel in `ObserverDescent` shows that compatibility alone does not force admissibility | `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `fm/lean/Math/WitnessedDifference/ObserverDescent.lean` |
 | An observation receipt with five fields (WDP-CH12-D01) | operational specification | A written definition. It says what a record must contain. | Level 11 |
-| An event `supply "<>"` kept in a recorded history and replayed | operational specification (recording rule) | PROVED for the stated replay interface | `lean4/WitnessedDifference/GenesisConstruction.lean` |
+| An event `supply "<>"` kept in a recorded history and replayed | operational specification (recording rule) | PROVED for the stated replay interface | `fm/lean/WitnessedDifference/GenesisConstruction.lean` |
 | A person or instrument actually performing a test | performed witnessing | None was found in the files read for this page. The monograph's own nonclaim says a formal witness is not experience or agency (WDP-CH00-N02). | ledger, atlas |
 
 ## What this does not say

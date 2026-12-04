@@ -37,7 +37,7 @@ Admission, until discharged: for every alphabet size `k` and window length `2d +
 
 **Why it is owed.** DER-100 carries the upper half for every `k` and `d`: at and above the threshold two deep indices collide. That half is a pigeonhole count: there are at most `k^(2d+1)` windows and, at the threshold, more deep indices than that. The lower half asks for a sequence that uses every window exactly once. That is a construction, not a count, and it is carried in three parameter families only.
 
-**What is carried (DER-100, `lean4/LocalStrategyCapacity.lean`).**
+**What is carried (DER-100, `fm/lean/LocalStrategyCapacity.lean`).**
 
 - The collision for every `k` and `d`: `colour_window_collision` (equal windows at two deep indices once `k ^ (2 * d + 1) + 2 * d + 2 ≤ n`) and `capacity_bound` (equal values of any window-local view).
 - Radius 0, every `k ≥ 1`: `radius_zero_minimum_alphabet`, `(∃ S : LocalStrategy 0, FiniteDeclaration k S ∧ ClearsOn S n) ↔ n < k + 2`; and in the view form `local_view_can_separate`.
@@ -80,4 +80,4 @@ Recorded in the node: 19L57G1 at revision `217130a`, `research/two_theorems/CLAI
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-None found. `colour_window_collision`, `capacity_bound`, `radius_zero_minimum_alphabet`, `radius_one_separates_below_threshold` and `radiusTwo_classification` are declared in `lean4/LocalStrategyCapacity.lean` with the statements summarised above.
+None found. `colour_window_collision`, `capacity_bound`, `radius_zero_minimum_alphabet`, `radius_one_separates_below_threshold` and `radiusTwo_classification` are declared in `fm/lean/LocalStrategyCapacity.lean` with the statements summarised above.

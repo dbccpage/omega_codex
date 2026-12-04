@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+  "artifact": "fm/lean/ConstructiveOrderedField.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "path": "fm/lean/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ConstructiveOrderedField.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "path": "fm/lean/ConstructiveOrderedField.lean",
         "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ConstructiveOrderedField.lean (124 lines, 5205 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ConstructiveOrderedField.lean (124 lines, 5205 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -116,10 +116,71 @@
         ]
       },
       "sha256": "4597bf46ee76c1ba9673f8e28bb231b9ea96629a2239a1b3255e06ca00adad6c"
+    },
+    {
+      "bytes": 1632,
+      "original_paths": [
+        "fm/lean/ConstructiveOrderedField.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ConstructiveOrderedField.lean\",\n    \"sha256\": \"ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ConstructiveOrderedField.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ConstructiveOrderedField.lean\",\n      \"sha256\": \"ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ConstructiveOrderedField.lean (124 lines, 5205 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"le_of_not_le\",\n    \"lt_of_not_le\",\n    \"le_of_not_lt\",\n    \"lt_of_le_of_ne\",\n    \"not_lt_of_le\",\n    \"decidableEq\",\n    \"decidableLT\",\n    \"mul_nonneg\",\n    \"sub_mul\",\n    \"mul_sub\",\n    \"mul_le_right\",\n    \"mul_le_left\",\n    \"mul_nonpos_of_nonneg_of_nonpos\",\n    \"mul_nonpos_of_nonpos_of_nonneg\",\n    \"mul_nonneg_of_nonpos_of_nonpos\",\n    \"inv_pos\",\n    \"addAssociative\",\n    \"addCommutative\",\n    \"mulAssociative\",\n    \"mulCommutative\",\n    \"sub_add_sub_cancel\",\n    \"add_sub_add\",\n    \"product_sub\",\n    \"product_error\",\n    \"quotient_add\",\n    \"quotient_product_sub\",\n    \"sub_nonpos\",\n    \"neg_lt_neg\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ConstructiveOrderedField.lean",
+          "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ConstructiveOrderedField.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ConstructiveOrderedField.lean",
+            "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ConstructiveOrderedField.lean (124 lines, 5205 bytes): 22 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "le_of_not_le",
+          "lt_of_not_le",
+          "le_of_not_lt",
+          "lt_of_le_of_ne",
+          "not_lt_of_le",
+          "decidableEq",
+          "decidableLT",
+          "mul_nonneg",
+          "sub_mul",
+          "mul_sub",
+          "mul_le_right",
+          "mul_le_left",
+          "mul_nonpos_of_nonneg_of_nonpos",
+          "mul_nonpos_of_nonpos_of_nonneg",
+          "mul_nonneg_of_nonpos_of_nonpos",
+          "inv_pos",
+          "addAssociative",
+          "addCommutative",
+          "mulAssociative",
+          "mulCommutative",
+          "sub_add_sub_cancel",
+          "add_sub_add",
+          "product_sub",
+          "product_error",
+          "quotient_add",
+          "quotient_product_sub",
+          "sub_nonpos",
+          "neg_lt_neg"
+        ]
+      },
+      "sha256": "ccb6699a1961cbd3ff2e5ae351ced80cf11294def5f1cdfda9fa98644e9ff72f"
     }
   ],
-  "current_contract": "4597bf46ee76c1ba9673f8e28bb231b9ea96629a2239a1b3255e06ca00adad6c",
-  "current_scoring": "7d9b913ddb65a92d1450b189962570d4e16fcc6a2cf34b2781b1250df0e9af68",
+  "current_contract": "ccb6699a1961cbd3ff2e5ae351ced80cf11294def5f1cdfda9fa98644e9ff72f",
+  "current_scoring": "8f112801a7ac600c6bd67c81d0acb24cc29d32b953282b3a24d1f23545b7ba97",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -173,6 +234,56 @@
         "score_token": null
       },
       "sha256": "7d9b913ddb65a92d1450b189962570d4e16fcc6a2cf34b2781b1250df0e9af68"
+    },
+    {
+      "bytes": 1012,
+      "original_paths": [
+        "fm/lean/ConstructiveOrderedField.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ConstructiveOrderedField.lean\",\n    \"sha256\": \"ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ConstructiveOrderedField.lean\",\n      \"sha256\": \"ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 124,\n    \"size_bytes\": 5205,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 22\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ConstructiveOrderedField.lean",
+          "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ConstructiveOrderedField.lean",
+            "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 124,
+          "size_bytes": 5205,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 22
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "8f112801a7ac600c6bd67c81d0acb24cc29d32b953282b3a24d1f23545b7ba97"
     }
   ]
 }

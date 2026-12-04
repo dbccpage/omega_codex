@@ -4,7 +4,7 @@
     "checks/independent/check_tfq_1219_fsp_hinge_lineon_sign_claim.py": {
       "role": "Finite lineon verification application with validated immutable path ownership, exact matrix/scalar interfaces, bounded symbolic construction and typed case/CLI integration",
       "profile": "Exact",
-      "origin": "lean4/FoliatedFracton2Gauge.lean",
+      "origin": "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean",
       "cost": "Positions and rational input components <=4096 bits; <=4096 simultaneous hops or trajectory samples; O(n) validation and order/witness scans, intermediate positions need at most 4097 bits. Exact holonomy is fixed 2x2 with bounded shared Gaussian components. Symbolic curvature constructs one unevaluated acos or returns a fixed integral value. Default receipt has 77 obligations.",
       "groups": [
         {

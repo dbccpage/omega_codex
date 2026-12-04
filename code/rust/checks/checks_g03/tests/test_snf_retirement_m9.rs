@@ -26,8 +26,8 @@ const SLICE_HASH: &str = "2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70d
 const SLICE_COMMIT: &str = "eae17dd09e441288aaea7ace9d5f1c1859abb0ee";
 const EXT_HASH: &str = "655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e";
 const EXT_COMMIT: &str = "73d3df71801edd9119c75c4ff7b744254c79ec04";
-const WORK_SLICE: &str = "lean4/SnfRetirement/BqnfSlice.lean";
-const WORK_EXT: &str = "lean4/SnfRetirement/ExternalBqnf.lean";
+const WORK_SLICE: &str = "fm/lean/Math/SnfRetirement/BqnfSlice.lean";
+const WORK_EXT: &str = "fm/lean/Math/SnfRetirement/ExternalBqnf.lean";
 const SLICE_RECEIPT: &str = "dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json";
 const EXT_RECEIPT: &str = "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json";
 
@@ -217,7 +217,7 @@ fn expected_rows() -> Vec<(&'static str, &'static str, &'static str, &'static st
         ("lean4/SimplexNf.lean", "20afd352500956d1e0c2d9f7a3fdba3b756303e362d5839a9175d3b4704d2a66", "73d3df71801edd9119c75c4ff7b744254c79ec04", "none", "The file is an import barrel. It states no theorem."),
         ("lean4/SimplexNf/Axioms.lean", "44271aa4feb7e4aac750cf7cbefa6e197bb7e971f630bb4adc1dcf33654ff2bb", "73d3df71801edd9119c75c4ff7b744254c79ec04", "none", "The file is an axiom census and states no theorem of its own. The names it prints link to DER-10000 through DER-10012 and DER-01."),
         ("lean4/SimplexNf/BqnfSlice.lean", SLICE_HASH, SLICE_COMMIT, "DER-10000, DER-10001, DER-10002, DER-10003, DER-10004, DER-10005", "The file states residual_zero_of_exact, circulation_of_coboundary, nonzero_circulation_rules_out_potential, d1_d0_of_declared_face, groupSum_append, insert_agrees_with_recomputed_group_sum, and d1_d0_does_not_determine_group_sum. Those statements are DER-10000, DER-10001, DER-10002, DER-10003, DER-10004, and DER-10005. groupSum_append shares DER-10004 with the insert statement."),
-        ("lean4/SimplexNf/ExternalBqnf.lean", EXT_HASH, EXT_COMMIT, "DER-01, DER-10000, DER-10001, DER-10002, DER-10006, DER-10007, DER-10008, DER-10009, DER-10010, DER-10011, DER-10012", "distinct_of_witnessed_difference matches irrefl_witness_ne and links to DER-01. DER-102 states pointed initiality, so it is not the node for that separation. exact_repair_vanishes is the residual cancellation on DER-10000. circulation_coboundary_zero is the 3-cycle cancellation on DER-10001. non_exact_circulation_unrepairable is DER-10002. zero_defect_preserves is DER-10006, stated for all arguments. The other theorems are ported to lean4/SnfRetirement/ExternalBqnf.lean as DER-10007 (repair laws), DER-10008 (circulation invariance), DER-10009 (scalar mean), DER-10010 ((SUM, COUNT) report), DER-10011 (balanced defect) and DER-10012 (obstruction routes), which discharge OWE-4546, OWE-3387, OWE-3389, OWE-3388, OWE-4547 and OWE-4548."),
+        ("lean4/SimplexNf/ExternalBqnf.lean", EXT_HASH, EXT_COMMIT, "DER-01, DER-10000, DER-10001, DER-10002, DER-10006, DER-10007, DER-10008, DER-10009, DER-10010, DER-10011, DER-10012", "distinct_of_witnessed_difference matches irrefl_witness_ne and links to DER-01. DER-102 states pointed initiality, so it is not the node for that separation. exact_repair_vanishes is the residual cancellation on DER-10000. circulation_coboundary_zero is the 3-cycle cancellation on DER-10001. non_exact_circulation_unrepairable is DER-10002. zero_defect_preserves is DER-10006, stated for all arguments. The other theorems are ported to fm/lean/Math/SnfRetirement/ExternalBqnf.lean as DER-10007 (repair laws), DER-10008 (circulation invariance), DER-10009 (scalar mean), DER-10010 ((SUM, COUNT) report), DER-10011 (balanced defect) and DER-10012 (obstruction routes), which discharge OWE-4546, OWE-3387, OWE-3389, OWE-3388, OWE-4547 and OWE-4548."),
     ]
 }
 

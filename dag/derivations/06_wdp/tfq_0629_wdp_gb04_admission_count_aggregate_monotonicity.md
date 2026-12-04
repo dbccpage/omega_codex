@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `9413f20b-8e22-5406-9677-612c445cd709`  
 > **Parent Derivation(s)**: TFQ-0628  
-> **Lean 4 Correspondence**: `WitnessedDifference.AdmissionCount` (`lean4/WitnessedDifference/AdmissionCount.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.AdmissionCount` (`fm/lean/WitnessedDifference/AdmissionCount.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/admission_count.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.AdmissionCount`
-- **Source File**: `lean4/WitnessedDifference/AdmissionCount.lean`
+- **Source File**: `fm/lean/WitnessedDifference/AdmissionCount.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.AdmissionCount.every_step_potential_upper`

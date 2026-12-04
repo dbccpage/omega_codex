@@ -7,7 +7,7 @@ spine_band: "B-GOV"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.AccountabilityInstances"
-lean_file: "lean4/WitnessedDifference/AccountabilityInstances.lean"
+lean_file: "fm/lean/WitnessedDifference/AccountabilityInstances.lean"
 receipt: "dag/derivations/integration/evidence/lean_receipts/wdp_accountability_instances_verification.json"
 parents:
   - "OWE-01"

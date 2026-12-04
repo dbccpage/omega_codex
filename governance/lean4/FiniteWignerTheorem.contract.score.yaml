@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/FiniteWignerTheorem.lean",
+  "artifact": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/FiniteWignerTheorem.lean",
+      "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
       "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
       "language": "Lean 4"
     },
@@ -93,7 +93,7 @@
       "similarity_bijective"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/FiniteWignerTheorem.lean at sha256 77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527.",
+      "Source identity and static declaration census bound to fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean at sha256 77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -102,7 +102,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/FiniteWignerTheorem.lean",
+        "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
         "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
       },
       {
@@ -111,8 +111,8 @@
       }
     ]
   },
-  "current_contract": "0dbc4013aa32c4da04f41836b8044193404c5f4b46462538181a4c566fbd2fdb",
-  "current_scoring": "d54533819387b3c1bc9dc04af2cea32b8d8fb15b450c85134902d7c53d864168",
+  "current_contract": "3ad57f4b0c4b871683da58706572bffd915baf4217916923283f3b3421b0ada4",
+  "current_scoring": "935464be7326f351647335d08defb5327be0452b171c5e3fca73e64823fd1306",
   "contract_history": [
     {
       "sha256": "35cdf7d3216fb0e193f460a9593c76a7ac24fb0f0262d1874caee0901028a05c",
@@ -444,6 +444,123 @@
       "original_paths": [
         "lean4/FiniteWignerTheorem.lean"
       ]
+    },
+    {
+      "bytes": 2669,
+      "original_paths": [
+        "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean\",\n    \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:FiniteWignerTheorem\",\n  \"symbols\": [\n    \"TpPreserving\",\n    \"p\",\n    \"qs\",\n    \"star_smul_I\",\n    \"normSq_smul_I\",\n    \"ip_p_left\",\n    \"ip_qs_left\",\n    \"p_apply\",\n    \"qs_apply\",\n    \"vnorm_p\",\n    \"vnorm_qs\",\n    \"p_ne_zero\",\n    \"qs_ne_zero\",\n    \"p_apply_i\",\n    \"p_apply_j\",\n    \"p_apply_other\",\n    \"qs_apply_i\",\n    \"qs_apply_j\",\n    \"qs_apply_other\",\n    \"tp_e_left\",\n    \"smul_inv_apply_self\",\n    \"normSq_inv\",\n    \"normSq_div\",\n    \"vnorm_add_of_ip_zero\",\n    \"tp_e_qs\",\n    \"tp_ej_qs\",\n    \"tp_p_qs\",\n    \"eq_smul_I_of_normSq\",\n    \"normSq_ip_qs\",\n    \"normSq_ip_p\",\n    \"coord_rigidity\",\n    \"coord_zero\",\n    \"g\",\n    \"align\",\n    \"f\",\n    \"F\",\n    \"d\",\n    \"sgn\",\n    \"align_i\",\n    \"align_of_ne\",\n    \"f_i\",\n    \"F_mulVec_e\",\n    \"g_ne_zero\",\n    \"ip_g_g\",\n    \"d_pos\",\n    \"d_ne_zero\",\n    \"expansion_g\",\n    \"ip_g_eq\",\n    \"tp_g_T\",\n    \"coords_g_eq_zero\",\n    \"p_coord_eq\",\n    \"p_coord_ne_zero\",\n    \"align_ne_zero\",\n    \"f_ne_zero\",\n    \"ip_f_f\",\n    \"vnorm_f\",\n    \"similarity_F\",\n    \"expansion_f\",\n    \"T_e_eq\",\n    \"T_p_eq\",\n    \"tp_transport\",\n    \"tp_e_transport\",\n    \"tp_p_transport\",\n    \"vnorm_coords_eq\",\n    \"coords_f_eq_zero\",\n    \"coords_f_ne_zero\",\n    \"sgn_spec\",\n    \"tp_qs_transport\",\n    \"normalised_data\",\n    \"stage1\",\n    \"T_r_eq\",\n    \"sgn_consistent\",\n    \"stage2\",\n    \"induced_of_sign\",\n    \"exists_sign\",\n    \"finite_wigner\",\n    \"finite_wigner_cases\",\n    \"tpPreserving_of_similarity\",\n    \"similarity_bijective\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean at sha256 77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean\",\n      \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\"\n    },\n    {\n      \"path\": \"lean4/FiniteWignerTheorem.lean.doc.yaml\",\n      \"sha256\": \"33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
+          "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:FiniteWignerTheorem",
+        "symbols": [
+          "TpPreserving",
+          "p",
+          "qs",
+          "star_smul_I",
+          "normSq_smul_I",
+          "ip_p_left",
+          "ip_qs_left",
+          "p_apply",
+          "qs_apply",
+          "vnorm_p",
+          "vnorm_qs",
+          "p_ne_zero",
+          "qs_ne_zero",
+          "p_apply_i",
+          "p_apply_j",
+          "p_apply_other",
+          "qs_apply_i",
+          "qs_apply_j",
+          "qs_apply_other",
+          "tp_e_left",
+          "smul_inv_apply_self",
+          "normSq_inv",
+          "normSq_div",
+          "vnorm_add_of_ip_zero",
+          "tp_e_qs",
+          "tp_ej_qs",
+          "tp_p_qs",
+          "eq_smul_I_of_normSq",
+          "normSq_ip_qs",
+          "normSq_ip_p",
+          "coord_rigidity",
+          "coord_zero",
+          "g",
+          "align",
+          "f",
+          "F",
+          "d",
+          "sgn",
+          "align_i",
+          "align_of_ne",
+          "f_i",
+          "F_mulVec_e",
+          "g_ne_zero",
+          "ip_g_g",
+          "d_pos",
+          "d_ne_zero",
+          "expansion_g",
+          "ip_g_eq",
+          "tp_g_T",
+          "coords_g_eq_zero",
+          "p_coord_eq",
+          "p_coord_ne_zero",
+          "align_ne_zero",
+          "f_ne_zero",
+          "ip_f_f",
+          "vnorm_f",
+          "similarity_F",
+          "expansion_f",
+          "T_e_eq",
+          "T_p_eq",
+          "tp_transport",
+          "tp_e_transport",
+          "tp_p_transport",
+          "vnorm_coords_eq",
+          "coords_f_eq_zero",
+          "coords_f_ne_zero",
+          "sgn_spec",
+          "tp_qs_transport",
+          "normalised_data",
+          "stage1",
+          "T_r_eq",
+          "sgn_consistent",
+          "stage2",
+          "induced_of_sign",
+          "exists_sign",
+          "finite_wigner",
+          "finite_wigner_cases",
+          "tpPreserving_of_similarity",
+          "similarity_bijective"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean at sha256 77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
+            "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
+          },
+          {
+            "path": "lean4/FiniteWignerTheorem.lean.doc.yaml",
+            "sha256": "33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67"
+          }
+        ]
+      },
+      "sha256": "3ad57f4b0c4b871683da58706572bffd915baf4217916923283f3b3421b0ada4"
     }
   ],
   "scoring_history": [
@@ -591,6 +708,61 @@
       "original_paths": [
         "lean4/FiniteWignerTheorem.lean"
       ]
+    },
+    {
+      "bytes": 1336,
+      "original_paths": [
+        "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean\",\n    \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 914,\n    \"size_bytes\": 43120,\n    \"theorem_count\": 70,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 79\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean\",\n      \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\"\n    },\n    {\n      \"path\": \"lean4/FiniteWignerTheorem.lean.doc.yaml\",\n      \"sha256\": \"33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
+          "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 914,
+          "size_bytes": 43120,
+          "theorem_count": 70,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 79
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
+            "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
+          },
+          {
+            "path": "lean4/FiniteWignerTheorem.lean.doc.yaml",
+            "sha256": "33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67"
+          }
+        ]
+      },
+      "sha256": "935464be7326f351647335d08defb5327be0452b171c5e3fca73e64823fd1306"
     }
   ],
   "legacy_paths": {

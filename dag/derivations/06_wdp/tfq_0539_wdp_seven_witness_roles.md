@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `3b6acf08-795d-531f-8426-d409992edcae`  
 > **Parent Derivation(s)**: TFQ-0538  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteDistinction` (`lean4/WitnessedDifference/FiniteDistinction.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteDistinction` (`fm/lean/FiniteDistinction.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch02_residuals_witness.py` (`evaluate_ch02`)  
 
 ---
@@ -60,7 +60,7 @@ Enforce strict isolation among the seven witness roles and refuse silent type co
 
 ### 2.1 Lean 4 Module
 - **Module**: `RetentionAndRefusal`
-- **Source File**: `lean4/RetentionAndRefusal.lean`
+- **Source File**: `fm/lean/RetentionAndRefusal.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `OmegaCodex.RetentionAndRefusal.silent_eq_metaMarker`

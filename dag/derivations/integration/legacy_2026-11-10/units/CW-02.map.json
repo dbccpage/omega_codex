@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision"
+    "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:report_collision"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement as report_collision; also ProposalAdmissionBridge.equal_report_opposite_decision_no_decoder."
@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LegacyObserverAdapters.lean:no_recovery_after_update_erasure (analogous update countermodel)"
+    "ref": "fm/lean/WitnessedDifference/LegacyObserverAdapters.lean:no_recovery_after_update_erasure (analogous update countermodel)"
    },
    "verdict": "REFERENCE",
    "reason": "Refutes the source's own v1.0.0 Prop 2.4; Omega already has update/report countermodels of this shape."
@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:behavioral_eq_action, greatest_invariant_relation"
+    "ref": "fm/lean/BehavioralQuotient.lean:behavioral_eq_action, greatest_invariant_relation"
    },
    "verdict": "DUPLICATE",
    "reason": "Word-closure of a step-invariant relation is BehavioralQuotient; collision corollary is WitnessedReasoning.history_collision."
@@ -68,7 +68,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:greatest_invariant_relation (DER-39, TFQ-0541)"
+    "ref": "fm/lean/BehavioralQuotient.lean:greatest_invariant_relation (DER-39, TFQ-0541)"
    },
    "verdict": "DUPLICATE",
    "reason": "BehavioralEq is FutureEq; greatest_invariant_relation is stable_relation_refines_future_eq."
@@ -86,7 +86,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:comparison_surjective; ProfilePreorderAndGenerator.lean:multi_round_memory_capacity_lower_bound"
+    "ref": "fm/lean/BehavioralQuotient.lean:comparison_surjective; ProfilePreorderAndGenerator.lean:multi_round_memory_capacity_lower_bound"
    },
    "verdict": "REFERENCE",
    "reason": "Surjection onto the behavioural quotient plus pigeonhole already gives it; a counting corollary could be added inside a slice but is not new mathematics."
@@ -103,7 +103,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant; ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant; ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
    },
    "verdict": "DUPLICATE",
    "reason": "Image-decoder iff fiber constancy already in ComponentReports (TFQ-0660) and Descent.function_descends_iff_fiber_constant."
@@ -119,7 +119,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:joint_report_equality_iff, factorization_iff_fiber_constancy"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:joint_report_equality_iff, factorization_iff_fiber_constancy"
    },
    "verdict": "DUPLICATE",
    "reason": "Instances of factorization through a product report; joint_report_equality_iff covers the pair case."
@@ -154,7 +154,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:presentation_blind_spot"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:presentation_blind_spot"
    },
    "verdict": "REFERENCE",
    "reason": "Contrapositive of invariance; Omega's blind-spot and MirrorNonIdentification results already carry this."
@@ -171,7 +171,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the compatible-locals/no-global countermodel with compatibility proved, which CW does not mechanise."
@@ -223,7 +223,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual (TFQ-0690)"
+    "ref": "fm/lean/EmpiricalModel.lean:prBox_stronglyContextual (TFQ-0690)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same support-level strong contextuality in +-1 form; TFQ-0596 also records the missing global section."
@@ -241,7 +241,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality; WdpBatch4.lean:weighted_l1_weak_duality_triangle"
+    "ref": "fm/lean/EmpiricalRepair.lean:weak_duality; WdpBatch4.lean:weighted_l1_weak_duality_triangle"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has integer LP and triangle l1 duality, not the contextual-defect form; core reconstruction over Int/Rat with List sums is small."
@@ -347,7 +347,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only, Int pseudometric)"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only, Int pseudometric)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A stated minimum (task: scalar readout from report; class: all decoders; cost: worst error). Omega has only the 2e diameter half."
@@ -398,7 +398,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:strict_gap_forces_equivalence"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:strict_gap_forces_equivalence"
    },
    "verdict": "REFERENCE",
    "reason": "Same 2e-gap pattern as strict_gap_forces_equivalence; standard decision-theory bound."
@@ -433,7 +433,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_adaptive_transcript_indistinguishable (adaptive non-improvement, different statement)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch6.lean:toric_adaptive_transcript_indistinguishable (adaptive non-improvement, different statement)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Exact minimum adaptive witness acquisition (task: done; class: adaptive plans; cost: depth); relevant to OWE-07; Omega lacks it."
@@ -518,7 +518,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:presentation_blind_spot (TFQ-0591)"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:presentation_blind_spot (TFQ-0591)"
    },
    "verdict": "DUPLICATE",
    "reason": "invariant_verdict_blind restates its hypothesis; Omega's presentation_blind_spot is the non-vacuous form."
@@ -536,7 +536,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already separates acceptance from authority (TFQ-0589, TFQ-0592, TFQ-0554); the CW gate is an implementation model."
@@ -554,7 +554,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant (consistency = value constant on key fibers)"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant (consistency = value constant on key fibers)"
    },
    "verdict": "REFERENCE",
    "reason": "Operational memory contract; mathematical content is fiber constancy already in Omega."
@@ -652,7 +652,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/AdaptiveQueryBudget.lean",
+    "fm/lean/Math/WitnessedDifference/AdaptiveQueryBudget.lean",
     "docs/wdp_adaptive_query_budget_verification.json",
     "dag node NEW-A01"
    ],

@@ -1,4 +1,4 @@
-//! Statement mutations on `lean4/BlackHoles/HappyThreeReadings.lean` (`DER-15040..15042`)
+//! Statement mutations on `fm/lean/BlackHoles/HappyThreeReadings.lean` (`DER-15040..15042`)
 //! that must fail to compile under `OMEGA_TEST_LEAN_MUTATIONS=1`:
 //! - `M01`: dropping `Y^T = -Y` phase sign on Bell contraction (`Y_0 X_1 ⊗ Y_2 X_3`)
 //! - `M02`: conflating missing `Z`-probe domain (`dim E = 0, M_partner = 0`) with `S_QM = 1`
@@ -46,7 +46,7 @@ fn harness() -> Harness {
     Harness {
         timeout: true,
         ..Harness::new(
-            "lean4/BlackHoles/HappyThreeReadings.lean",
+            "fm/lean/BlackHoles/HappyThreeReadings.lean",
             "HappyThreeReadingsMutant.lean",
         )
     }

@@ -30,7 +30,7 @@ fn table() -> MutationSet {
 #[test]
 fn test_table_is_the_python_table() {
     let t = table();
-    assert_eq!(t.source, "lean4/WitnessedDifference/GammaReconciliation.lean");
+    assert_eq!(t.source, "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean");
     assert_eq!(t.end_marker, "end WitnessedDifference.GammaReconciliation");
     assert_eq!(t.mutant_file, "GammaReconciliationMutant.lean");
     assert_eq!(

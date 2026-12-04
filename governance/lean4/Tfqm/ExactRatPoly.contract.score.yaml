@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ExactRatPoly.lean",
+  "artifact": "fm/lean/Math/Tfqm/ExactRatPoly.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ExactRatPoly.lean",
+      "path": "fm/lean/Math/Tfqm/ExactRatPoly.lean",
       "sha256": "03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed",
       "language": "Lean 4"
     },
@@ -62,7 +62,7 @@
       "halving_bound"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ExactRatPoly.lean at sha256 03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ExactRatPoly.lean at sha256 03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -71,7 +71,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ExactRatPoly.lean",
+        "path": "fm/lean/Math/Tfqm/ExactRatPoly.lean",
         "sha256": "03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed"
       }
     ]
@@ -316,10 +316,92 @@
       "original_paths": [
         "lean4/Tfqm/ExactRatPoly.lean"
       ]
+    },
+    {
+      "bytes": 1892,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ExactRatPoly.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ExactRatPoly.lean\",\n    \"sha256\": \"03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ExactRatPoly\",\n  \"symbols\": [\n    \"eq_neg_of_add_eq_zero\",\n    \"mul_neg\",\n    \"add_sub_cancel_left\",\n    \"zero_lt_iff\",\n    \"nonneg_add\",\n    \"pos_add_nonneg\",\n    \"zero_lt_one\",\n    \"nonneg_of_mul_pos_left\",\n    \"natQ\",\n    \"natQ_nonneg\",\n    \"natQ_pos\",\n    \"qpow\",\n    \"qpow_pos\",\n    \"Poly\",\n    \"eval\",\n    \"padd\",\n    \"pneg\",\n    \"scale\",\n    \"mulX1\",\n    \"shift\",\n    \"diff\",\n    \"eval_padd\",\n    \"eval_pneg\",\n    \"eval_scale\",\n    \"eval_cons_zero\",\n    \"eval_mulX1\",\n    \"eval_single\",\n    \"eval_shift\",\n    \"eval_diff\",\n    \"tailZero\",\n    \"eval_tailZero\",\n    \"isConst\",\n    \"eval_const\",\n    \"nonneg_step\",\n    \"pos_step\",\n    \"startsNonneg\",\n    \"constAfter\",\n    \"nonneg_from\",\n    \"startsPositive\",\n    \"pos_from\",\n    \"eval_append\",\n    \"pow_mul_inv\",\n    \"eval_reverse\",\n    \"belowBy\",\n    \"aboveBy\",\n    \"eval_belowBy\",\n    \"eval_aboveBy\",\n    \"halving_bound\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ExactRatPoly.lean at sha256 03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ExactRatPoly.lean\",\n      \"sha256\": \"03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ExactRatPoly.lean",
+          "sha256": "03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ExactRatPoly",
+        "symbols": [
+          "eq_neg_of_add_eq_zero",
+          "mul_neg",
+          "add_sub_cancel_left",
+          "zero_lt_iff",
+          "nonneg_add",
+          "pos_add_nonneg",
+          "zero_lt_one",
+          "nonneg_of_mul_pos_left",
+          "natQ",
+          "natQ_nonneg",
+          "natQ_pos",
+          "qpow",
+          "qpow_pos",
+          "Poly",
+          "eval",
+          "padd",
+          "pneg",
+          "scale",
+          "mulX1",
+          "shift",
+          "diff",
+          "eval_padd",
+          "eval_pneg",
+          "eval_scale",
+          "eval_cons_zero",
+          "eval_mulX1",
+          "eval_single",
+          "eval_shift",
+          "eval_diff",
+          "tailZero",
+          "eval_tailZero",
+          "isConst",
+          "eval_const",
+          "nonneg_step",
+          "pos_step",
+          "startsNonneg",
+          "constAfter",
+          "nonneg_from",
+          "startsPositive",
+          "pos_from",
+          "eval_append",
+          "pow_mul_inv",
+          "eval_reverse",
+          "belowBy",
+          "aboveBy",
+          "eval_belowBy",
+          "eval_aboveBy",
+          "halving_bound"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ExactRatPoly.lean at sha256 03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ExactRatPoly.lean",
+            "sha256": "03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed"
+          }
+        ]
+      },
+      "sha256": "d87156dd9762a81d6174db95f740621bcdc296bb0b814e649fa9ddbc5069f502"
     }
   ],
-  "current_contract": "c59a9e245c31ecbadb18732bfb150a72cd46f93ad747c3186be346d6fff89baf",
-  "current_scoring": "5f16c78f7102ad6403ed3dc0bb44f82ab2f32faca512bdda306d2515a010b585",
+  "current_contract": "d87156dd9762a81d6174db95f740621bcdc296bb0b814e649fa9ddbc5069f502",
+  "current_scoring": "486f57cd5475c37cc14a6ce3c69a173cf833e4be49ab02ae422142a1b7090faf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -473,6 +555,57 @@
       "original_paths": [
         "lean4/Tfqm/ExactRatPoly.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ExactRatPoly.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ExactRatPoly.lean\",\n    \"sha256\": \"03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 374,\n    \"size_bytes\": 13413,\n    \"theorem_count\": 31,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 48\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ExactRatPoly.lean\",\n      \"sha256\": \"03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ExactRatPoly.lean",
+          "sha256": "03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 374,
+          "size_bytes": 13413,
+          "theorem_count": 31,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 48
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ExactRatPoly.lean",
+            "sha256": "03ec6c0e7b0d14c4f721f0f30eee374f4dea58741bfb5b2833528cfbe81039ed"
+          }
+        ]
+      },
+      "sha256": "486f57cd5475c37cc14a6ce3c69a173cf833e4be49ab02ae422142a1b7090faf"
     }
   ]
 }

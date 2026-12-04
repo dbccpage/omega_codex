@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24258. Recovered claim (low value): AtpuC5Circuit.residuals_eq: residual outputs equal residualSpec h u (h_ij xor u_i xor u_j) Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), residuals_eq. A check exists (lean4/Atpu/AtpuC5Circuit.lean:residuals_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "81e85142f26f1b0ee13c7e58ebb988c8d2a7f08c1b5ff75678faa3c758faf71e",
+  "statement": "Discharged by DER-24258. Recovered claim (low value): AtpuC5Circuit.residuals_eq: residual outputs equal residualSpec h u (h_ij xor u_i xor u_j) Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), residuals_eq. A check exists (fm/lean/Atpu/AtpuC5Circuit.lean:residuals_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c7e8a71575f5f3a23c4734de7e1bbd933c55b745c88d3ce890339363f7061df0",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

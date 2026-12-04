@@ -11,7 +11,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/SmithCertificate.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/SmithCertificate.lean";
 const STEM: &str = "SmithCertificate";
 
 // label: (target declaration, original text, mutated text). Every mutant is a false

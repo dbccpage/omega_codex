@@ -1,7 +1,7 @@
 //! DER-343. Pairing, additive action and phase on finite paths.
 //!
 //! Lean module mirrored on finite instances: `WitnessedDifference.PathAction`
-//! (`lean4/WitnessedDifference/PathAction.lean`): `push`, `pull`, `push_append`,
+//! (`fm/lean/Math/WitnessedDifference/PathAction.lean`): `push`, `pull`, `push_append`,
 //! `pairing_invariant`, `pull_difference`, `one_step`, `difference_on_step`, `total_kept`,
 //! `unmoved_value_changes`, `action_append`, `additive_is_action`,
 //! `action_tells_paths_apart`, `lop_not_a_difference`, `PhaseCarrier.pow_add`,

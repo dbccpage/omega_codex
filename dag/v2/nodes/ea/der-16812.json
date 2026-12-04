@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/DirectedTriangleRepair.lean",
+      "file": "fm/lean/Math/Reasoning/DirectedTriangleRepair.lean",
       "kind": "lean_decl",
       "module": "Reasoning.DirectedTriangleRepair",
       "receipt_path": "dag/derivations/integration/grade_one_agent_1/DirectedTriangleRepair.json",

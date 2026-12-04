@@ -73,7 +73,7 @@
    "kind": "countermodel", "status": "lean_proved",
    "source": "papers/pfp/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level21DiscreteRegge.lean:scalar_sum_does_not_certify_closure (cited at INJECTIONS.md Round P2)",
    "admissions": ["carrier List (List Int) 4x4 matrices", "chosen +-1 scalar labelling of the four hinges", "by decide; axioms [propext]"],
-   "omega_counterpart": {"kind": "dag_node", "ref": "DER-53 (lean4/WitnessedDifference/DiscreteGaussBonnet.lean: obl_r03_zero_cochain_curvature_with_positive_regge_deficit) - abelian split only"},
+   "omega_counterpart": {"kind": "dag_node", "ref": "DER-53 (fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean: obl_r03_zero_cochain_curvature_with_positive_regge_deficit) - abelian split only"},
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the abelian cochain/Regge split but no non-commuting loop countermodel. It is a 4-declaration decide file; its home unit is the paper 008 lean4 folder."},
   {"id": "PFP-34/level21-withdrawn-deficit-theorem",

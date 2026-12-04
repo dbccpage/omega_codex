@@ -1,7 +1,7 @@
 //! Exact rational bound calculator and dyadic Riemann-sum oracle for the F2
 //! activation score `S(x) = C(x)(1 - D(x))` and Horner polynomial curves on `[0, 1]`.
 //!
-//! Mirrors `lean4/WitnessedDifference/F2/ScoreBounds.lean`
+//! Mirrors `fm/lean/Math/WitnessedDifference/F2/ScoreBounds.lean`
 //! using independent power-sum evaluation and explicit binomial remainder
 //! formulas (`sum_{k >= 2} (2^k - k - 1) |c_k|`), cross-checked against
 //! recursive Horner bounds.

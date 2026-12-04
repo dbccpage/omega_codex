@@ -388,7 +388,7 @@ The derivation also explains the dependency order of later WDP chapters:
 Written claims and their machine evidence remain separate:
 
 - Lean source:
-  `lean4/WitnessedDifference/GenerativeHistoryCompression.lean`
+  `fm/lean/GenerativeHistoryCompression.lean`
 - Lean receipt:
   `lean4/generative_history_compression_axioms.txt`
 - finite model and checker:

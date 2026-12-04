@@ -3,7 +3,7 @@
     {
       "content_sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24637. Recovered claim (low value): Witness of local-green/global-red yields a context obstruction Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean (sha256 b0e9523436f1), localGreenGlobalRed_context_obstruction_of_witness. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:localGreenGlobalRed_context_obstruction_of_witness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "adfdc72b1c0e1a9863766096df958b57eb621ee09964ee3288b3b1200986d8f6",
+  "statement": "Discharged by DER-24637. Recovered claim (low value): Witness of local-green/global-red yields a context obstruction Read in fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean (sha256 b0e9523436f1), localGreenGlobalRed_context_obstruction_of_witness. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:localGreenGlobalRed_context_obstruction_of_witness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ca64fb55d141616167bd53147f0f548315e478e7cee3e694d8cc38b49f2b150f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

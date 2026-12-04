@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIFiveTrace",
       "receipt_path": "dag/derivations/09_information/der_364/evidence/lean_adapter.json",

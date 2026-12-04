@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/MyrheimMeyer.lean",
+      "file": "fm/lean/Math/WitnessedDifference/MyrheimMeyer.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.MyrheimMeyer",
       "receipt_path": "dag/derivations/09_information/myrheim_meyer/evidence/lean.json",
@@ -84,8 +84,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/MyrheimMeyer.lean, establishes for every n >= 2 that the n x n two-dimensional causal diamond (N = n^2 vertices) has exact ordering fraction (n + 3) / (2 (n + 1)) (diamond_ordering_fraction), bounded in (1/2, 3/4) for all n >= 4 (diamond_bounds_of_ge4), so the tie-reporting rational classifier against [1, 1/2, 8/35, 1/10] yields [1] at n = 2, the exact tie [1, 2] at n = 3, and [2] for n >= 4; also checks unique Hasse cover generation and minimality and 2 x 2 diamond Mobius inversion.",
-  "statement_sha256": "7df8421896b07a2cc3f83638ee727aaf273203ffe10d53747b5e920164a41041",
+  "statement": "In fm/lean/Math/WitnessedDifference/MyrheimMeyer.lean, establishes for every n >= 2 that the n x n two-dimensional causal diamond (N = n^2 vertices) has exact ordering fraction (n + 3) / (2 (n + 1)) (diamond_ordering_fraction), bounded in (1/2, 3/4) for all n >= 4 (diamond_bounds_of_ge4), so the tie-reporting rational classifier against [1, 1/2, 8/35, 1/10] yields [1] at n = 2, the exact tie [1, 2] at n = 3, and [2] for n >= 4; also checks unique Hasse cover generation and minimality and 2 x 2 diamond Mobius inversion.",
+  "statement_sha256": "50dd2cb5807a9297b8eb590200eea3000b0ff5f59a1ef7a3806e5fb5b92cd809",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

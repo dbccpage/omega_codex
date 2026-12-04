@@ -9,73 +9,73 @@
   "relevance_conclusion": "Volume I correspondence unchanged. The two added DAG nodes concern fixed-basis tensor-fit fixtures and an open presentation-search question, not the missing Volume I obligations. Candidate theorem and Rust sources are byte-identical. The five candidate DAG nodes change only receipt paths; receipt bytes are identical. Derivation prose changes only receipt references.",
   "proof_source_bindings": [
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "replayed_git_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
       "current_git_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
       "identical": true
     },
     {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "replayed_git_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
       "current_git_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
       "identical": true
     },
     {
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "replayed_git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
       "current_git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
       "identical": true
     },
     {
-      "path": "lean4/MirrorNonIdentification.lean",
+      "path": "fm/lean/MirrorNonIdentification.lean",
       "replayed_git_blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
       "current_git_blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
       "identical": true
     },
     {
-      "path": "lean4/TorsorAndOperations.lean",
+      "path": "fm/lean/TorsorAndOperations.lean",
       "replayed_git_blob": "e030d59cceb34e5a6fb669d50e005318e537ada3",
       "current_git_blob": "e030d59cceb34e5a6fb669d50e005318e537ada3",
       "identical": true
     },
     {
-      "path": "lean4/RetentionAndRefusal.lean",
+      "path": "fm/lean/RetentionAndRefusal.lean",
       "replayed_git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623",
       "current_git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623",
       "identical": true
     },
     {
-      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
       "replayed_git_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
       "current_git_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
       "identical": true
     },
     {
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "replayed_git_blob": "cf0aefa621ee69870662f6961bce7c0f7ef73804",
       "current_git_blob": "cf0aefa621ee69870662f6961bce7c0f7ef73804",
       "identical": true
     },
     {
-      "path": "lean4/WitnessedDifference/Core.lean",
+      "path": "fm/lean/Core.lean",
       "replayed_git_blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
       "current_git_blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
       "identical": true
     },
     {
-      "path": "lean4/WitnessedDifference/Succession.lean",
+      "path": "fm/lean/WitnessedDifference/Succession.lean",
       "replayed_git_blob": "df19901677ad8a09a222401ced844ab87bb0bfb1",
       "current_git_blob": "df19901677ad8a09a222401ced844ab87bb0bfb1",
       "identical": true
     },
     {
-      "path": "lean4/WitnessedDifference/PathAction.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PathAction.lean",
       "replayed_git_blob": "03a78199a4f9c910b83ba2424f476781b7b3c9d6",
       "current_git_blob": "03a78199a4f9c910b83ba2424f476781b7b3c9d6",
       "identical": true
     },
     {
-      "path": "lean4/WitnessedDifference/PathSum.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
       "replayed_git_blob": "75ffd71cccc2617ed97a8eccd7a99afb5e666e7e",
       "current_git_blob": "75ffd71cccc2617ed97a8eccd7a99afb5e666e7e",
       "identical": true

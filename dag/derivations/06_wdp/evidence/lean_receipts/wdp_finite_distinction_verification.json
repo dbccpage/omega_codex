@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/FiniteDistinction.lean",
+  "source": "fm/lean/FiniteDistinction.lean",
   "source_sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
   "direct_imports": {},
   "import_closure": {},

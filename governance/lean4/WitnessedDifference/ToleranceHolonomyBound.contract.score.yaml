@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
       "sha256": "759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ToleranceHolonomyBound.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
         "sha256": "759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ToleranceHolonomyBound.lean (276 lines, 11928 bytes): 18 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean (276 lines, 11928 bytes): 18 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -122,10 +122,74 @@
         ]
       },
       "sha256": "6c9a1a384b1e847706dbe2b6e6c31dd20e40b0cdbb253868c039592a7e0a3843"
+    },
+    {
+      "bytes": 1771,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean\",\n    \"sha256\": \"759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ToleranceHolonomyBound.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean\",\n      \"sha256\": \"759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean (276 lines, 11928 bytes): 18 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Edge\",\n    \"sgn\",\n    \"hol\",\n    \"tauSum\",\n    \"Green\",\n    \"AllGreen\",\n    \"uniformField\",\n    \"sharpField\",\n    \"zeroField\",\n    \"natAbs_sgn_mul\",\n    \"sgn_mul_self\",\n    \"holonomy_bound\",\n    \"hol_sharpField\",\n    \"sharp_field_green\",\n    \"sharp_field_attains\",\n    \"hol_uniformField\",\n    \"hol_zeroField\",\n    \"zero_field_green\",\n    \"local_green_global_red\",\n    \"two_green_fields_differ\",\n    \"hexagon\",\n    \"hexagon_values\",\n    \"hexagonZeroTol\",\n    \"hexagon_zero_tolerance_no_witness\",\n    \"witness_needs_edge\",\n    \"witness_needs_positive_m\",\n    \"offEdge\",\n    \"bound_fails_without_green\",\n    \"mixed\",\n    \"mixed_sign_constant_field\",\n    \"mixed_sign_signed_field\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
+          "sha256": "759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ToleranceHolonomyBound.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
+            "sha256": "759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean (276 lines, 11928 bytes): 18 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Edge",
+          "sgn",
+          "hol",
+          "tauSum",
+          "Green",
+          "AllGreen",
+          "uniformField",
+          "sharpField",
+          "zeroField",
+          "natAbs_sgn_mul",
+          "sgn_mul_self",
+          "holonomy_bound",
+          "hol_sharpField",
+          "sharp_field_green",
+          "sharp_field_attains",
+          "hol_uniformField",
+          "hol_zeroField",
+          "zero_field_green",
+          "local_green_global_red",
+          "two_green_fields_differ",
+          "hexagon",
+          "hexagon_values",
+          "hexagonZeroTol",
+          "hexagon_zero_tolerance_no_witness",
+          "witness_needs_edge",
+          "witness_needs_positive_m",
+          "offEdge",
+          "bound_fails_without_green",
+          "mixed",
+          "mixed_sign_constant_field",
+          "mixed_sign_signed_field"
+        ]
+      },
+      "sha256": "f1fd5090d059738cfa36a52df9e081e854545e75c8e422143925490ee2049ff5"
     }
   ],
-  "current_contract": "6c9a1a384b1e847706dbe2b6e6c31dd20e40b0cdbb253868c039592a7e0a3843",
-  "current_scoring": "882b83a027dcaf2def50866f5c0ba7b854910a38911678585bb458b9bc3080ed",
+  "current_contract": "f1fd5090d059738cfa36a52df9e081e854545e75c8e422143925490ee2049ff5",
+  "current_scoring": "acf13ebfc584c3cb3490387716eddf0f1850fddca06e9414834943d33bf7bbd6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -179,6 +243,56 @@
         "score_token": null
       },
       "sha256": "882b83a027dcaf2def50866f5c0ba7b854910a38911678585bb458b9bc3080ed"
+    },
+    {
+      "bytes": 1060,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean\",\n    \"sha256\": \"759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean\",\n      \"sha256\": \"759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 12,\n    \"line_count\": 276,\n    \"size_bytes\": 11928,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
+          "sha256": "759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean",
+            "sha256": "759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 12,
+          "line_count": 276,
+          "size_bytes": 11928,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "acf13ebfc584c3cb3490387716eddf0f1850fddca06e9414834943d33bf7bbd6"
     }
   ]
 }

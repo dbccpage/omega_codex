@@ -1,7 +1,7 @@
 //! DER-347. The sum over one middle configuration for the quadratic cost.
 //!
 //! Lean module mirrored on finite instances: `WitnessedDifference.QuadraticPathSum`
-//! (`lean4/WitnessedDifference/QuadraticPathSum.lean`): `iph`, `sum_shift_int`,
+//! (`fm/lean/Math/WitnessedDifference/QuadraticPathSum.lean`): `iph`, `sum_shift_int`,
 //! `quadratic_middle_sum_general`, `quadratic_middle_sum`, `two_units_middle_sum`,
 //! `four_units_no_shift`, `four_units_middle_sum`, `three_units_factor`,
 //! `three_units_middle_sum`.

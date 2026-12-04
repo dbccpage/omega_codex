@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisHottShadow.lean",
+  "artifact": "fm/lean/Tfqm/GenesisHottShadow.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisHottShadow.lean",
+      "path": "fm/lean/Tfqm/GenesisHottShadow.lean",
       "sha256": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "globular_pair_card"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisHottShadow.lean at sha256 0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottShadow.lean at sha256 0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisHottShadow.lean",
+        "path": "fm/lean/Tfqm/GenesisHottShadow.lean",
         "sha256": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d"
       }
     ]
@@ -318,10 +318,104 @@
       "original_paths": [
         "lean4/Tfqm/GenesisHottShadow.lean"
       ]
+    },
+    {
+      "bytes": 2582,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisHottShadow.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisHottShadow.lean\",\n    \"sha256\": \"0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisHottShadow\",\n  \"symbols\": [\n    \"AdmissionTupleShadow\",\n    \"shadowOf\",\n    \"regimeWf\",\n    \"supply_preserves_shadow\",\n    \"replay_cons_supply\",\n    \"shadow_eq_iff\",\n    \"supply_history_stays_empty\",\n    \"first_separation_shadow\",\n    \"first_separation_shadow_of_replay\",\n    \"first_separation_tuples_are_unary\",\n    \"first_separation_no_binary_tuple\",\n    \"edgeHistory\",\n    \"edgeRegime\",\n    \"reverseEdgeHistory\",\n    \"reverseEdgeRegime\",\n    \"edge_replay\",\n    \"reverse_edge_replay\",\n    \"edge_shadow\",\n    \"reverse_shadow\",\n    \"edge_and_reverse_differ\",\n    \"empty_wf\",\n    \"edge_wf\",\n    \"reverse_edge_wf\",\n    \"first_separation_wf\",\n    \"fragment_replay\",\n    \"fragment_does_not_store_argument_order\",\n    \"FinSemiSimplicial1\",\n    \"FinGlobular1\",\n    \"FinSimplicial1\",\n    \"forwardReading\",\n    \"backwardReading\",\n    \"recoversEdge\",\n    \"edgeIndex\",\n    \"forward_recovers\",\n    \"backward_recovers\",\n    \"edgeFace0\",\n    \"edgeFace0_forward\",\n    \"edgeFace0_backward\",\n    \"forward_ne_backward\",\n    \"edge_regime_does_not_determine_semisimplicial1\",\n    \"recoversFun\",\n    \"recoversFunB\",\n    \"face_map_card\",\n    \"recovers_fun_card\",\n    \"forward_fun_recovers\",\n    \"backward_fun_recovers\",\n    \"globeForward\",\n    \"globeBackward\",\n    \"recoversGlobe\",\n    \"globeIndex\",\n    \"globe_forward_recovers\",\n    \"globe_backward_recovers\",\n    \"globeSrc0\",\n    \"globeSrc0_forward\",\n    \"globeSrc0_backward\",\n    \"globe_forward_ne_backward\",\n    \"edge_regime_does_not_determine_globular1\",\n    \"recoversGlobeFun\",\n    \"recoversGlobeB\",\n    \"globular_pair_card\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottShadow.lean at sha256 0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisHottShadow.lean\",\n      \"sha256\": \"0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisHottShadow.lean",
+          "sha256": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisHottShadow",
+        "symbols": [
+          "AdmissionTupleShadow",
+          "shadowOf",
+          "regimeWf",
+          "supply_preserves_shadow",
+          "replay_cons_supply",
+          "shadow_eq_iff",
+          "supply_history_stays_empty",
+          "first_separation_shadow",
+          "first_separation_shadow_of_replay",
+          "first_separation_tuples_are_unary",
+          "first_separation_no_binary_tuple",
+          "edgeHistory",
+          "edgeRegime",
+          "reverseEdgeHistory",
+          "reverseEdgeRegime",
+          "edge_replay",
+          "reverse_edge_replay",
+          "edge_shadow",
+          "reverse_shadow",
+          "edge_and_reverse_differ",
+          "empty_wf",
+          "edge_wf",
+          "reverse_edge_wf",
+          "first_separation_wf",
+          "fragment_replay",
+          "fragment_does_not_store_argument_order",
+          "FinSemiSimplicial1",
+          "FinGlobular1",
+          "FinSimplicial1",
+          "forwardReading",
+          "backwardReading",
+          "recoversEdge",
+          "edgeIndex",
+          "forward_recovers",
+          "backward_recovers",
+          "edgeFace0",
+          "edgeFace0_forward",
+          "edgeFace0_backward",
+          "forward_ne_backward",
+          "edge_regime_does_not_determine_semisimplicial1",
+          "recoversFun",
+          "recoversFunB",
+          "face_map_card",
+          "recovers_fun_card",
+          "forward_fun_recovers",
+          "backward_fun_recovers",
+          "globeForward",
+          "globeBackward",
+          "recoversGlobe",
+          "globeIndex",
+          "globe_forward_recovers",
+          "globe_backward_recovers",
+          "globeSrc0",
+          "globeSrc0_forward",
+          "globeSrc0_backward",
+          "globe_forward_ne_backward",
+          "edge_regime_does_not_determine_globular1",
+          "recoversGlobeFun",
+          "recoversGlobeB",
+          "globular_pair_card"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottShadow.lean at sha256 0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisHottShadow.lean",
+            "sha256": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d"
+          }
+        ]
+      },
+      "sha256": "93fa14b2ac3ad4af102dbf23faf2010054410cd9d7e1b93a5b53b41da15fc703"
     }
   ],
-  "current_contract": "5a67d5bbd1eb49b73fc2508a4a7c54da6d33a064193c3b07366570ba56ffff73",
-  "current_scoring": "aec6e858f715f493d00b0ae277693a68fb3addd6c567db3f801d8c4173f385b8",
+  "current_contract": "93fa14b2ac3ad4af102dbf23faf2010054410cd9d7e1b93a5b53b41da15fc703",
+  "current_scoring": "879d7c793eb8fed063e2623b85cab03320dd31da2cda6cbc882759266a8ebbf0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -478,6 +572,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisHottShadow.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisHottShadow.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisHottShadow.lean\",\n    \"sha256\": \"0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 609,\n    \"size_bytes\": 20458,\n    \"theorem_count\": 50,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 89\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisHottShadow.lean\",\n      \"sha256\": \"0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisHottShadow.lean",
+          "sha256": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 609,
+          "size_bytes": 20458,
+          "theorem_count": 50,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 89
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisHottShadow.lean",
+            "sha256": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d"
+          }
+        ]
+      },
+      "sha256": "879d7c793eb8fed063e2623b85cab03320dd31da2cda6cbc882759266a8ebbf0"
     }
   ]
 }

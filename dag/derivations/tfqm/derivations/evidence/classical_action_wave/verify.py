@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-The Lean module lean4/ClassicalActionWave.lean imports nothing (Lean core only), so it is
+The Lean module fm/lean/Math/Analysis/ClassicalActionWave.lean imports nothing (Lean core only), so it is
 compiled directly with the toolchain named in lean4/lean-toolchain; no Mathlib build is needed.
 --lean-bin may select an installed Lean executable; otherwise the declared toolchain under
 ELAN_HOME is used. The exact SymPy check in checks/ imports no repository code. The receipt
@@ -39,7 +39,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-LEAN_SOURCE = ROOT / "lean4/ClassicalActionWave.lean"
+LEAN_SOURCE = ROOT / "fm/lean/Math/Analysis/ClassicalActionWave.lean"
 CHECK = HERE / "checks/classical_action_wave_check.py"
 THEOREMS = """residual_identity schrodinger_iff_amplitude_flat residual_under_classical_equations
 residual_identity3 schrodinger_iff_amplitude_harmonic3 residual_add residual_sum
@@ -244,7 +244,7 @@ def main() -> int:
         "checked_at": receipt["checked_at_utc"],
         "source": "evidence/classical_action_wave/verify.py (direct lean compilation; the module imports nothing)",
         "lean_replay": {"toolchain": toolchain, "executable": executable, "results": [{
-            "module": "ClassicalActionWave", "dag_node": node, "source": "lean4/ClassicalActionWave.lean",
+            "module": "ClassicalActionWave", "dag_node": node, "source": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
             "sha256": source_hash, "sha256_after_build": source_hash,
             "source_unchanged_during_build": True, "exit_code": lean["exit_code"],
             "admission_scan_passed": hole_free, "axiom_audit_passed": axiom_ok,

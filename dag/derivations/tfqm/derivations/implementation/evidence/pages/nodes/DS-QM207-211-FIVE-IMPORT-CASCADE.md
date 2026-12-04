@@ -45,9 +45,9 @@ QM207-C1 phase-blindness of L1 weights, QM208-C3 quadratic cross-term interferen
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BornPairingBoundary.lean`
+### Lean: `fm/lean/Studies/BornPairingBoundary.lean`
 
-- file: [lean4/BornPairingBoundary.lean](../../../../../../lean4/BornPairingBoundary.lean)
+- file: [fm/lean/Studies/BornPairingBoundary.lean](../../../../../../lean4/BornPairingBoundary.lean)
 - sha256 (`bytes`): `1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29`
 - cited in: node.lean, record TFQ-1042
 - replay: `verified`
@@ -60,9 +60,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1042
 - replay: `verified`

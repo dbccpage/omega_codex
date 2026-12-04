@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/MeronThermoLimitConstants.lean",
+      "file": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.MeronThermoLimitConstants",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_meron_thermo_limit_constants_verification.json",

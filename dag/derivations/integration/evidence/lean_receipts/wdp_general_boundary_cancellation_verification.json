@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+  "source": "fm/lean/GeneralBoundaryCancellation.lean",
   "source_sha256": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
   "direct_imports": {},
   "import_closure": {},

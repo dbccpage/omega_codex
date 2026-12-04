@@ -3,7 +3,7 @@
     {
       "content_sha256": "d943958f408d9f86522238555d1c67166bf838fd8edd703bcf215cf9630fd501",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Triangulated.lean",
+      "path": "fm/lean/Math/CategoryTheory/Triangulated.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24511. Recovered claim (low value): TR2_rotation, distinguished_comp_zero, octahedral_braid: theorem only re-exports a structure field (assumed axiom), not a proof Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Triangulated.lean (sha256 d943958f408d), lines 188-214. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a8cb2a84186a813723eeeaed80372b98c210f8e64593ec0efed6250529bf605d",
+  "statement": "Discharged by DER-24511. Recovered claim (low value): TR2_rotation, distinguished_comp_zero, octahedral_braid: theorem only re-exports a structure field (assumed axiom), not a proof Read in fm/lean/Math/CategoryTheory/Triangulated.lean (sha256 d943958f408d), lines 188-214. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4382c71785a1a50ffb1741e9f9e71ca99c596f579c6e5ba43e3c7ea5bcf994ab",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

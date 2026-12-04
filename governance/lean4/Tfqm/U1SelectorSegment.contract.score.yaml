@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/U1SelectorSegment.lean",
+  "artifact": "fm/lean/Math/Tfqm/U1SelectorSegment.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/U1SelectorSegment.lean",
+      "path": "fm/lean/Math/Tfqm/U1SelectorSegment.lean",
       "sha256": "beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2",
       "language": "Lean 4"
     },
@@ -34,7 +34,7 @@
       "cayley_reaches_south_pole"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/U1SelectorSegment.lean at sha256 beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1SelectorSegment.lean at sha256 beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -43,13 +43,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/U1SelectorSegment.lean",
+        "path": "fm/lean/Math/Tfqm/U1SelectorSegment.lean",
         "sha256": "beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2"
       }
     ]
   },
-  "current_contract": "7a8db51a949d76bdbf23d46f664f9ed058f6296546d7e833ea7f6a8ab4100683",
-  "current_scoring": "ef9ff445f4fcc5ab5c5537505643fba2871cda2e3003a85efda09491fc0223a0",
+  "current_contract": "0e6ceaeefa8233aa780f05932e675018384e50f82dc1f2c10957b99d6f7bd17b",
+  "current_scoring": "8c4b97645621af3142c51991035e7686e3f86c6767ae91ebe6a6aa82ccf6c7aa",
   "contract_history": [
     {
       "sha256": "c55b2b1f2c57d243c253e915be311c3b5ad45ddbcad55a015345d28dd81eddda",
@@ -201,6 +201,60 @@
       "original_paths": [
         "lean4/Tfqm/U1SelectorSegment.lean"
       ]
+    },
+    {
+      "bytes": 1500,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1SelectorSegment.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1SelectorSegment.lean\",\n    \"sha256\": \"beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:U1SelectorSegment\",\n  \"symbols\": [\n    \"cmul\",\n    \"cpow\",\n    \"cpow_succ\",\n    \"re_rec\",\n    \"Wseq\",\n    \"Wseq_cast\",\n    \"Wseq_mod\",\n    \"not_torsion_of_den\",\n    \"no_point_with_x_half\",\n    \"circle_integral_case\",\n    \"mu4\",\n    \"circle_torsion\",\n    \"mu4_pow_four\",\n    \"circle_torsion_iff\",\n    \"torsion_exponent_divides_four\",\n    \"cube_root_trivial\",\n    \"u345_infinite_order\",\n    \"cayley_on_circle\",\n    \"every_point_is_cayley\",\n    \"cayley_reaches_south_pole\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1SelectorSegment.lean at sha256 beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1SelectorSegment.lean\",\n      \"sha256\": \"beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1SelectorSegment.lean",
+          "sha256": "beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:U1SelectorSegment",
+        "symbols": [
+          "cmul",
+          "cpow",
+          "cpow_succ",
+          "re_rec",
+          "Wseq",
+          "Wseq_cast",
+          "Wseq_mod",
+          "not_torsion_of_den",
+          "no_point_with_x_half",
+          "circle_integral_case",
+          "mu4",
+          "circle_torsion",
+          "mu4_pow_four",
+          "circle_torsion_iff",
+          "torsion_exponent_divides_four",
+          "cube_root_trivial",
+          "u345_infinite_order",
+          "cayley_on_circle",
+          "every_point_is_cayley",
+          "cayley_reaches_south_pole"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1SelectorSegment.lean at sha256 beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1SelectorSegment.lean",
+            "sha256": "beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2"
+          }
+        ]
+      },
+      "sha256": "0e6ceaeefa8233aa780f05932e675018384e50f82dc1f2c10957b99d6f7bd17b"
     }
   ],
   "scoring_history": [
@@ -352,6 +406,57 @@
       "original_paths": [
         "lean4/Tfqm/U1SelectorSegment.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1SelectorSegment.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1SelectorSegment.lean\",\n    \"sha256\": \"beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 275,\n    \"size_bytes\": 13353,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 20\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1SelectorSegment.lean\",\n      \"sha256\": \"beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1SelectorSegment.lean",
+          "sha256": "beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 275,
+          "size_bytes": 13353,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 20
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1SelectorSegment.lean",
+            "sha256": "beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2"
+          }
+        ]
+      },
+      "sha256": "8c4b97645621af3142c51991035e7686e3f86c6767ae91ebe6a6aa82ccf6c7aa"
     }
   ],
   "legacy_paths": {

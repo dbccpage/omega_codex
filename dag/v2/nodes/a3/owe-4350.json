@@ -3,7 +3,7 @@
     {
       "content_sha256": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Laws.lean",
+      "path": "fm/lean/Math/Algebra/ExactRat/Laws.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16565. Recovered claim (low value): QN field law: x != 0 implies x * x^-1 = 1, 0^-1 = 0 (mul_inv_cancel, inv_zero) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Laws.lean (sha256 f2a045283f58), lines 152-185. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e4c925d00ecf0896486d933d18308536aa26183ac1b9e73a8b4f57e596c14390",
+  "statement": "Discharged by DER-16565. Recovered claim (low value): QN field law: x != 0 implies x * x^-1 = 1, 0^-1 = 0 (mul_inv_cancel, inv_zero) Read in fm/lean/Math/Algebra/ExactRat/Laws.lean (sha256 f2a045283f58), lines 152-185. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5d40419d54caa87c2d94821ea47538926e59ce3473eb656dd42ba72ee49245e4",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

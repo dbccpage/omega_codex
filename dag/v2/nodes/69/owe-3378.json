@@ -3,7 +3,7 @@
     {
       "content_sha256": "92ecff49713de01f714e5aba81031dfba03d4425d880ab5dce60db9e5998aabf",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FarBlind.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FarBlind.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16460. Recovered claim (medium value): For the entangled table [[1/2,1/2],[1/2,-1/2]], joint weights are exact (Z: 1/4 each; X: 1/2,0,0,1/2) and Alice's marginal [1/2,1/2] is the same for Bob's Z and X choices. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FarBlind.lean (sha256 92ecff49713d), pos_far_choice_blind, pos_table_exact. A check exists (level_engine/FarBlind.lean:pos_far_choice_blind) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "396af8271027f7caf7c4e0d914b6cc24a2bd28e1f7c563d35cf4764a448d4a42",
+  "statement": "Discharged by DER-16460. Recovered claim (medium value): For the entangled table [[1/2,1/2],[1/2,-1/2]], joint weights are exact (Z: 1/4 each; X: 1/2,0,0,1/2) and Alice's marginal [1/2,1/2] is the same for Bob's Z and X choices. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FarBlind.lean (sha256 92ecff49713d), pos_far_choice_blind, pos_table_exact. A check exists (level_engine/FarBlind.lean:pos_far_choice_blind) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a325c73538ed49da79ad8aab97cb219413b89e8e76486599b69a2ee6ea5dc634",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

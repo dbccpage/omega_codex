@@ -78,7 +78,7 @@ Run from the repository root.
 ```text
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.RecoveredStructures --verify-receipt
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.QuotientFactors --verify-receipt
-lake -f dag/derivations/integration/parallel_50_4305_4354/lakefile.toml env lean lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean
+lake -f dag/derivations/integration/parallel_50_4305_4354/lakefile.toml env lean fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts recovered_structures_discharge_the_assigned_claims
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts scoped_project_receipt_binds_its_lake_configuration

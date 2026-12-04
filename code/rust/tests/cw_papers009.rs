@@ -196,7 +196,7 @@ fn evaluation_fixtures() {
 #[test]
 fn papers009_axioms_and_node_ids() {
     harness::check_module(
-        "lean4/CognitiveWarfare/Papers009to014.lean",
+        "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "CognitiveWarfare.Papers009to014",
         "Papers009to014",
         71,

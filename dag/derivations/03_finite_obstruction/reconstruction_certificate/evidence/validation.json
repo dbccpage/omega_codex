@@ -66,7 +66,7 @@
     "No physical operation, experiment, probability law, or phase-selection law is derived."
   ],
   "source_hashes": {
-    "lean4/WitnessedDifference/ReconstructionCertificate.lean": "ad922f2e1d0521d2e3f6152958795a6fd689c08d9fc51f906b285a42009ece70",
+    "fm/lean/Math/WitnessedDifference/ReconstructionCertificate.lean": "ad922f2e1d0521d2e3f6152958795a6fd689c08d9fc51f906b285a42009ece70",
     "code/rust/src/reconstruction_certificate.rs": "ccc2570c2ced04d6f68a2783d9ddeb52590045e882be989ca5242cad544c90ec",
     "code/rust/src/lib.rs": "cc30b24613c45cf6543a446a6ef1e8c2ec7c1856b0c26c82e1eef7ed7afe218a",
     "code/rust/tests/reconstruction_certificate.rs": "0dd76c026df59e3afc25f6550bb82247b7491b895a29fdbcbdc0a62418ef663a",

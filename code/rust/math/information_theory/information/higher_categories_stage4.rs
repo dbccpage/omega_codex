@@ -6,11 +6,11 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.CoherentPresentation2Groupoid`
-//!   (`lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/CoherentPresentation2Groupoid.lean`)
 //! - `WitnessedDifference.RelatedFamily2Groupoid`
-//!   (`lean4/WitnessedDifference/RelatedFamily2Groupoid.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/RelatedFamily2Groupoid.lean`)
 //! - `WitnessedDifference.MonoidalAssociatorObstruction`
-//!   (`lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/MonoidalAssociatorObstruction.lean`)
 //!
 //! Legacy source: none. Integers only where finite carrier sizes, indices,
 //! modular loop elements, or census counts are checked; zero floats; 100%

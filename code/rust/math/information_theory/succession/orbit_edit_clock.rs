@@ -1,6 +1,6 @@
 //! DER-16225 (`ORBITEDITCLOCK`).
 //!
-//! Finite census of `lean4/WitnessedDifference/OrbitEditClock.lean`. The Lean
+//! Finite census of `fm/lean/Math/WitnessedDifference/OrbitEditClock.lean`. The Lean
 //! file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This
 //! census does not redo that census and does not reopen `calibrated_scale`.
 //! `elapsed_bound`, for every path, stays in Lean. DER-16223 is not a row.

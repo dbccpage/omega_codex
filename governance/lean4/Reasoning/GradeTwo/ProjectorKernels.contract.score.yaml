@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+  "artifact": "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+      "path": "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean",
       "sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/ProjectorKernels.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+        "path": "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean",
         "sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeTwo/ProjectorKernels.lean (177 lines, 9589 bytes): 15 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean (177 lines, 9589 bytes): 15 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -116,10 +116,71 @@
         ]
       },
       "sha256": "ef23108bf6abb938f282200811673d0a567a2ba195ec20457615331796ebd178"
+    },
+    {
+      "bytes": 1748,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean\",\n    \"sha256\": \"73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/ProjectorKernels.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean\",\n      \"sha256\": \"73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean (177 lines, 9589 bytes): 15 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"swapped\",\n    \"twiceTriplet\",\n    \"supports\",\n    \"leftNumerators\",\n    \"multiplier\",\n    \"productEntry\",\n    \"triplet_projectors\",\n    \"integer_left_inverses\",\n    \"pair_entry_bound\",\n    \"forbidden\",\n    \"surviving_products\",\n    \"all_pairs_injective_certificate\",\n    \"diagonalTrace\",\n    \"nontrivial_diagonal_trace\",\n    \"identity_diagonal_trace\",\n    \"wordTrace\",\n    \"independent_word_trace\",\n    \"scaledSectorTrace\",\n    \"generator_sector_dimension\",\n    \"minimizing_sector_multiplicity\",\n    \"involution_splits\",\n    \"sign\",\n    \"commuting_split_preserves_eigenvalue\",\n    \"disjoint_signs\",\n    \"applyWord\",\n    \"wordSign\",\n    \"word_on_eigenvector\",\n    \"penalty_on_sector\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean",
+          "sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/ProjectorKernels.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean",
+            "sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean (177 lines, 9589 bytes): 15 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "swapped",
+          "twiceTriplet",
+          "supports",
+          "leftNumerators",
+          "multiplier",
+          "productEntry",
+          "triplet_projectors",
+          "integer_left_inverses",
+          "pair_entry_bound",
+          "forbidden",
+          "surviving_products",
+          "all_pairs_injective_certificate",
+          "diagonalTrace",
+          "nontrivial_diagonal_trace",
+          "identity_diagonal_trace",
+          "wordTrace",
+          "independent_word_trace",
+          "scaledSectorTrace",
+          "generator_sector_dimension",
+          "minimizing_sector_multiplicity",
+          "involution_splits",
+          "sign",
+          "commuting_split_preserves_eigenvalue",
+          "disjoint_signs",
+          "applyWord",
+          "wordSign",
+          "word_on_eigenvector",
+          "penalty_on_sector"
+        ]
+      },
+      "sha256": "185b1f73ba648db13272cd0f265af85049bc863dde0fb356819f8db69fbea687"
     }
   ],
-  "current_contract": "ef23108bf6abb938f282200811673d0a567a2ba195ec20457615331796ebd178",
-  "current_scoring": "c5e45772f1a00f45230251eef26cfb5d13dd2716d5bc564062427adf399b18f4",
+  "current_contract": "185b1f73ba648db13272cd0f265af85049bc863dde0fb356819f8db69fbea687",
+  "current_scoring": "38ec842a20a032d010a18ed659d40c27dc34df0e01105a8cd5976e07a8c6d727",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -173,6 +234,56 @@
         "score_token": null
       },
       "sha256": "c5e45772f1a00f45230251eef26cfb5d13dd2716d5bc564062427adf399b18f4"
+    },
+    {
+      "bytes": 1045,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean\",\n    \"sha256\": \"73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean\",\n      \"sha256\": \"73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 177,\n    \"size_bytes\": 9589,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 15\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean",
+          "sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/GradeTwo/ProjectorKernels.lean",
+            "sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 177,
+          "size_bytes": 9589,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 15
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "38ec842a20a032d010a18ed659d40c27dc34df0e01105a8cd5976e07a8c6d727"
     }
   ]
 }

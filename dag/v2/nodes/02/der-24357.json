@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/Grammar.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Grammar",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/Grammar.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
       "role": "document_reference"
     }
   ],

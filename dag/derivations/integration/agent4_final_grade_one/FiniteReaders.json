@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/AgentFour/FiniteReaders.lean",
+  "source": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
   "source_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
   "direct_imports": {},
   "import_closure": {},

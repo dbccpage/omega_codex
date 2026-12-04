@@ -19,7 +19,7 @@ ledger_rows:
   - "N03"
   - "N04"
 lean_module: "WitnessedDifference.LocatedCellPrices"
-lean_file: "lean4/WitnessedDifference/LocatedCellPrices.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean"
 receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_located_cell_prices_verification.json"
 lean_theorems:
   - "boolComp_em"
@@ -89,7 +89,7 @@ Node `DER-400` (`LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION`), proposed bucket `D
 
 Statement as registered in `dag/derivation_dag.json`:
 
-> In lean4/WitnessedDifference/LocatedCellPrices.lean (formal distinction only): with EM (excluded middle over Prop), BoolComp (every predicate on every type has a Boolean characteristic function) and UniqueChoiceBool (a total single-valued relation into Bool is the graph of a function) as definitions, BoolComp is EM together with UniqueChoiceBool (boolComp_iff); each of the four implications into reading Bl that DER-103 leaves OPEN, quantified over every Setting, is equivalent to BoolComp (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, jointly open_cells_priced); UniqueChoiceBool is a Boolean readout of the decided propositions (uniqueChoiceBool_iff_decided_readout); the least relation on a pair is located exactly when identity with each endpoint has a Boolean characteristic function (edge_located_iff) and that, asked of every carrier with two distinct points, gives EM (edge_located_schema_em); locatedness of every observer apartness of DER-90 is equivalent to the weak law together with UniqueChoiceBool (located_schema_iff). PRICED, not derived free, not refuted; no statement that the principles lack a derivation in the host.
+> In fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean (formal distinction only): with EM (excluded middle over Prop), BoolComp (every predicate on every type has a Boolean characteristic function) and UniqueChoiceBool (a total single-valued relation into Bool is the graph of a function) as definitions, BoolComp is EM together with UniqueChoiceBool (boolComp_iff); each of the four implications into reading Bl that DER-103 leaves OPEN, quantified over every Setting, is equivalent to BoolComp (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, jointly open_cells_priced); UniqueChoiceBool is a Boolean readout of the decided propositions (uniqueChoiceBool_iff_decided_readout); the least relation on a pair is located exactly when identity with each endpoint has a Boolean characteristic function (edge_located_iff) and that, asked of every carrier with two distinct points, gives EM (edge_located_schema_em); locatedness of every observer apartness of DER-90 is equivalent to the weak law together with UniqueChoiceBool (located_schema_iff). PRICED, not derived free, not refuted; no statement that the principles lack a derivation in the host.
 
 ### 1.3 What is supplied
 
@@ -138,7 +138,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.LocatedCellPrices`, file `lean4/WitnessedDifference/LocatedCellPrices.lean`.
+- **Module**: `WitnessedDifference.LocatedCellPrices`, file `fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean`.
 - **Imports**: `WitnessedDifference.PointingFloor`. No Mathlib.
 - **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_located_cell_prices_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48` (equal to the SHA-256 of the file when this paper was written).

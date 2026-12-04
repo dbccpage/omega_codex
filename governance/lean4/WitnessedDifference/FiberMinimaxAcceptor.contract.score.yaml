@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiberMinimaxAcceptor.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+        "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
         "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/FiberMinimaxAcceptor.lean (647 lines, 29342 bytes): 35 theorems/lemmas, 16 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean (647 lines, 29342 bytes): 35 theorems/lemmas, 16 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -164,10 +164,95 @@
         ]
       },
       "sha256": "55b7bc4e58f8633b27f13a2ccc74bd6c1fca991475a94fb7fa90b0afc3827747"
+    },
+    {
+      "bytes": 2350,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean\",\n    \"sha256\": \"6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FiberMinimaxAcceptor.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean\",\n      \"sha256\": \"6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean (647 lines, 29342 bytes): 35 theorems/lemmas, 16 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"WholeFiber\",\n    \"Sound\",\n    \"wholeFiber_sound\",\n    \"sound_le_wholeFiber\",\n    \"sound_iff_le_wholeFiber\",\n    \"pointwise_correct_strictly_larger\",\n    \"ReportOnly\",\n    \"verdict_ceiling\",\n    \"verdict_ceiling_comp\",\n    \"verdict_ceiling_postprocessed\",\n    \"no_exact_evaluator_of_collision\",\n    \"exact_evaluator_fiber_constant\",\n    \"collision_of_not_fiber_constant\",\n    \"Hit\",\n    \"hitCount\",\n    \"AllColliding\",\n    \"Disj\",\n    \"hitCount_eq_length\",\n    \"hitCount_postprocessed\",\n    \"pick\",\n    \"distinct_error_states\",\n    \"cmP\",\n    \"cmQ\",\n    \"cmEv\",\n    \"cmPairs\",\n    \"cm_error_iff\",\n    \"shared_state_countermodel\",\n    \"midpoint_error\",\n    \"midpoint_error_fiber\",\n    \"pair_floor\",\n    \"attained_fiber_minimax\",\n    \"midpoint_floor_fixture\",\n    \"refinement_decoder_transfer\",\n    \"refinement_strictly_helps\",\n    \"ReportAgree\",\n    \"iterFrom\",\n    \"iterFrom_congr\",\n    \"recursion_verdict_ceiling\",\n    \"recursion_pair_floor\",\n    \"addObs\",\n    \"spread\",\n    \"addObs_spread_mono\",\n    \"addObs_widens\",\n    \"addObs_contains\",\n    \"foldObs_spread_mono\",\n    \"foldObs_contains\",\n    \"foldObs_lo_attained\",\n    \"foldObs_hi_attained\",\n    \"TraceCollision\",\n    \"trace_collision_mono\",\n    \"streaming_verdict_ceiling\",\n    \"trace_collision_not_downward\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
+          "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiberMinimaxAcceptor.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
+            "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean (647 lines, 29342 bytes): 35 theorems/lemmas, 16 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "WholeFiber",
+          "Sound",
+          "wholeFiber_sound",
+          "sound_le_wholeFiber",
+          "sound_iff_le_wholeFiber",
+          "pointwise_correct_strictly_larger",
+          "ReportOnly",
+          "verdict_ceiling",
+          "verdict_ceiling_comp",
+          "verdict_ceiling_postprocessed",
+          "no_exact_evaluator_of_collision",
+          "exact_evaluator_fiber_constant",
+          "collision_of_not_fiber_constant",
+          "Hit",
+          "hitCount",
+          "AllColliding",
+          "Disj",
+          "hitCount_eq_length",
+          "hitCount_postprocessed",
+          "pick",
+          "distinct_error_states",
+          "cmP",
+          "cmQ",
+          "cmEv",
+          "cmPairs",
+          "cm_error_iff",
+          "shared_state_countermodel",
+          "midpoint_error",
+          "midpoint_error_fiber",
+          "pair_floor",
+          "attained_fiber_minimax",
+          "midpoint_floor_fixture",
+          "refinement_decoder_transfer",
+          "refinement_strictly_helps",
+          "ReportAgree",
+          "iterFrom",
+          "iterFrom_congr",
+          "recursion_verdict_ceiling",
+          "recursion_pair_floor",
+          "addObs",
+          "spread",
+          "addObs_spread_mono",
+          "addObs_widens",
+          "addObs_contains",
+          "foldObs_spread_mono",
+          "foldObs_contains",
+          "foldObs_lo_attained",
+          "foldObs_hi_attained",
+          "TraceCollision",
+          "trace_collision_mono",
+          "streaming_verdict_ceiling",
+          "trace_collision_not_downward"
+        ]
+      },
+      "sha256": "e7fa531597744e913ecd71991c742ae9d32537216dacebc43a58e5bbcc00a88c"
     }
   ],
-  "current_contract": "55b7bc4e58f8633b27f13a2ccc74bd6c1fca991475a94fb7fa90b0afc3827747",
-  "current_scoring": "c238868ebbea2781d9bd5f3428a1c9e1599ee4b9adda78ce6152cfd596ba7269",
+  "current_contract": "e7fa531597744e913ecd71991c742ae9d32537216dacebc43a58e5bbcc00a88c",
+  "current_scoring": "c2c1db79ee30a54842ed13605c9fb351fd42f6299822ed19d57894fcd0ad82df",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -221,6 +306,56 @@
         "score_token": null
       },
       "sha256": "c238868ebbea2781d9bd5f3428a1c9e1599ee4b9adda78ce6152cfd596ba7269"
+    },
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean\",\n    \"sha256\": \"6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean\",\n      \"sha256\": \"6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 16,\n    \"line_count\": 647,\n    \"size_bytes\": 29342,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 35\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
+          "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
+            "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 16,
+          "line_count": 647,
+          "size_bytes": 29342,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 35
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c2c1db79ee30a54842ed13605c9fb351fd42f6299822ed19d57894fcd0ad82df"
     }
   ]
 }

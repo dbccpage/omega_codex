@@ -46,9 +46,9 @@ OPEN gap GAP-F001-S000-002 (continuum interface)
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ContinuumHilbertImport.lean`
+### Lean: `fm/lean/ProofChecks/ContinuumHilbertImport.lean`
 
-- file: [lean4/ContinuumHilbertImport.lean](../../../../../../lean4/ContinuumHilbertImport.lean)
+- file: [fm/lean/ProofChecks/ContinuumHilbertImport.lean](../../../../../../lean4/ContinuumHilbertImport.lean)
 - sha256 (`bytes`): `9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-continuum-hilbert_lean_replay.json (ContinuumHilbertImport), record TFQ-1035
 - replay: `verified`
@@ -71,9 +71,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1035
 - replay: `verified`

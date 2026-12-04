@@ -1,12 +1,12 @@
 {
   "accepted": [
     {
-      "citation": "lean4/WitnessedDifference/MarkBytePositions.lean handoff_cannot_name_first",
+      "citation": "fm/lean/WitnessedDifference/MarkBytePositions.lean handoff_cannot_name_first",
       "claim": "The parties cannot name a carrier or a canonical first occupant from the shared inscription, the accepted byte frame, or an exchange-invariant rule. A classifier that sees only <> cannot decide Ends for every supplied carrier. A function handed the frame, receipt, supply event, scope, and offered bits cannot name the occupant at byte 0 across both bound, covering, and licensed readings. No pick of one end is fixed by every self-swap.",
       "evidence": [
-        "lean4/WitnessedDifference/FirstThings.lean",
-        "lean4/WitnessedDifference/MarkBytePositions.lean",
-        "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+        "fm/lean/WitnessedDifference/FirstThings.lean",
+        "fm/lean/WitnessedDifference/MarkBytePositions.lean",
+        "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean",
         "experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md"
       ],
       "id": "p2",
@@ -630,13 +630,13 @@
     },
     {
       "id": "p3",
-      "reason": "The necessity claim is false. lean4/WitnessedDifference/Beginning.lean step_oneway only says a supplied strictly raising Nat count yields a one-way step. own_ends_asymm and oneOcc already give a one-way edge from unglued ends with no raising count, and lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean orient gives a directed edge from a supplied end. The open OWE-05 license, propositional oneOrbit, and no_internal_half_exchange in lean4/Research/UnnamedStructure/C4/QuantumFork.lean do not make that 'only when' true.",
+      "reason": "The necessity claim is false. fm/lean/WitnessedDifference/Beginning.lean step_oneway only says a supplied strictly raising Nat count yields a one-way step. own_ends_asymm and oneOcc already give a one-way edge from unglued ends with no raising count, and fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean orient gives a directed edge from a supplied end. The open OWE-05 license, propositional oneOrbit, and no_internal_half_exchange in fm/lean/Research/UnnamedStructure/C4/QuantumFork.lean do not make that 'only when' true.",
       "stage": "adversary",
       "station": "u0-mark"
     },
     {
       "id": "p7",
-      "reason": "Blank, head, state, and transition alignment are not open. lean4/Computation/TuringRewriting.lean defines Cfg.q, Cfg.head, BlankEq, step via default, and proves word_step_fwd and word_step_bwd. lean4/Computation/BinaryTMClock.lean uses blank none and proves binary_size_law. lean4/ExternalHosts/FixedInterpreter.lean machine_law ties ∃ v, Eval to TuringRewriting.Halts. code_exists_iff, decWord_encWord, width_zero_collapses, realises, halfR, parityR, and cutoff_report_insufficient match their narrower sentences. atlas/archive/007_computation_and_information/000_from_u0_to_computation/dag/derivations/cmp-011.md still leaves the returned value on that compiled TM0 tape unbound; the claim's open list is wider than that gap.",
+      "reason": "Blank, head, state, and transition alignment are not open. lean4/Computation/TuringRewriting.lean defines Cfg.q, Cfg.head, BlankEq, step via default, and proves word_step_fwd and word_step_bwd. lean4/Computation/BinaryTMClock.lean uses blank none and proves binary_size_law. fm/lean/ExternalHosts/FixedInterpreter.lean machine_law ties ∃ v, Eval to TuringRewriting.Halts. code_exists_iff, decWord_encWord, width_zero_collapses, realises, halfR, parityR, and cutoff_report_insufficient match their narrower sentences. atlas/archive/007_computation_and_information/000_from_u0_to_computation/dag/derivations/cmp-011.md still leaves the returned value on that compiled TM0 tape unbound; the claim's open list is wider than that gap.",
       "stage": "adversary",
       "station": "bit-to-machine"
     }

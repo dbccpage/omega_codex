@@ -49,7 +49,7 @@
       "bound_files": [
         "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
         "dag/derivations/09_information/der_9123/evidence/lean.json",
-        "lean4/WitnessedDifference/ConstructiveOrderedField.lean"
+        "fm/lean/ConstructiveOrderedField.lean"
       ],
       "receipt_scope": "Binds the Rust suite, Lean module and theorem receipt only. It does not bind every workspace file or the shared harness."
     },

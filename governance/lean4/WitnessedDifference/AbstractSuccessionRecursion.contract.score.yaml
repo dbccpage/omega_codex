@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/AbstractSuccessionRecursion.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/AbstractSuccessionRecursion.lean",
+      "path": "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean",
       "sha256": "62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AbstractSuccessionRecursion.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/AbstractSuccessionRecursion.lean",
+        "path": "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean",
         "sha256": "62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/AbstractSuccessionRecursion.lean (102 lines, 4094 bytes): 8 theorems/lemmas, 8 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean (102 lines, 4094 bytes): 8 theorems/lemmas, 8 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -94,10 +94,60 @@
         ]
       },
       "sha256": "e3e8a74e41af3babe6be9438890c6e4bd52596a9dc48e3e0fdc9b9225fbe9d46"
+    },
+    {
+      "bytes": 1419,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean\",\n    \"sha256\": \"62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/AbstractSuccessionRecursion.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean\",\n      \"sha256\": \"62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean (102 lines, 4094 bytes): 8 theorems/lemmas, 8 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Next\",\n    \"search_accessible\",\n    \"search\",\n    \"Rank\",\n    \"findRank\",\n    \"rankDecEq\",\n    \"rank_iff_decidable_equality\",\n    \"rank_iter\",\n    \"along\",\n    \"eliminate\",\n    \"eliminate_iter\",\n    \"eliminate_origin\",\n    \"eliminate_step\",\n    \"sum\",\n    \"sum_graph\",\n    \"translate\",\n    \"translate_graph\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean",
+          "sha256": "62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AbstractSuccessionRecursion.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean",
+            "sha256": "62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean (102 lines, 4094 bytes): 8 theorems/lemmas, 8 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Next",
+          "search_accessible",
+          "search",
+          "Rank",
+          "findRank",
+          "rankDecEq",
+          "rank_iff_decidable_equality",
+          "rank_iter",
+          "along",
+          "eliminate",
+          "eliminate_iter",
+          "eliminate_origin",
+          "eliminate_step",
+          "sum",
+          "sum_graph",
+          "translate",
+          "translate_graph"
+        ]
+      },
+      "sha256": "70901380ce61d52958c38c8de607156dd7d4345e15a4e13ce2bb276366b5e8c0"
     }
   ],
-  "current_contract": "e3e8a74e41af3babe6be9438890c6e4bd52596a9dc48e3e0fdc9b9225fbe9d46",
-  "current_scoring": "2fa2cfe4d8f615d3393f497fc2e44ee48ec61c22e0f87da383c29c8fea01d03d",
+  "current_contract": "70901380ce61d52958c38c8de607156dd7d4345e15a4e13ce2bb276366b5e8c0",
+  "current_scoring": "9f9fbf500dc28291937c27e243162847454a6346c57c8cbd8f8c0d21033d7270",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -151,6 +201,56 @@
         "score_token": null
       },
       "sha256": "2fa2cfe4d8f615d3393f497fc2e44ee48ec61c22e0f87da383c29c8fea01d03d"
+    },
+    {
+      "bytes": 1067,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean\",\n    \"sha256\": \"62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean\",\n      \"sha256\": \"62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 102,\n    \"size_bytes\": 4094,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean",
+          "sha256": "62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/AbstractSuccessionRecursion.lean",
+            "sha256": "62665a554bd03d5d08c09dbf1cef793006c9b47874f421d0c71a88020c926545"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 102,
+          "size_bytes": 4094,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9f9fbf500dc28291937c27e243162847454a6346c57c8cbd8f8c0d21033d7270"
     }
   ]
 }

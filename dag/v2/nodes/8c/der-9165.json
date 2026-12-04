@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/BellFragmentGluing.lean",
+      "file": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BellFragmentGluing",
       "receipt_path": "dag/derivations/03_finite_obstruction/bell_fragment_gluing/evidence/lean.json",

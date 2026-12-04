@@ -37,20 +37,20 @@ imported / refused on this host
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.no_report_half_step`
-- `lean4/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.continuous_dynamics_fork`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries`
-- `lean4/ContinuousTimeImport.lean::toggle_images`
-- `lean4/ContinuousTimeImport.lean::no_toggle_square_root`
-- `lean4/ContinuousTimeImport.lean::gAdd_coords`
-- `lean4/ContinuousTimeImport.lean::gMul_coords`
-- `lean4/ContinuousTimeImport.lean::swap_exchanges`
-- `lean4/ContinuousTimeImport.lean::scale4_swap`
-- `lean4/ContinuousTimeImport.lean::interp_twice_is_scaled_swap`
-- `lean4/ContinuousTimeImport.lean::interpNeg_twice_is_scaled_swap`
-- `lean4/ContinuousTimeImport.lean::witness_interp`
-- `lean4/ContinuousTimeImport.lean::witness_neg`
-- `lean4/ContinuousTimeImport.lean::interpolants_differ`
+- `fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.no_report_half_step`
+- `fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean::HilbertWalk.ContinuousDynamicsFork.continuous_dynamics_fork`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::toggle_images`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::no_toggle_square_root`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::gAdd_coords`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::gMul_coords`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::swap_exchanges`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::scale4_swap`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::interp_twice_is_scaled_swap`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::interpNeg_twice_is_scaled_swap`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::witness_interp`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::witness_neg`
+- `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean::interpolants_differ`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`

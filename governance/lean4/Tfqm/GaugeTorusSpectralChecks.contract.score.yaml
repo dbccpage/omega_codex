@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeTorusSpectralChecks.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeTorusSpectralChecks.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean",
       "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "printed_muon_outside_reported_error"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeTorusSpectralChecks.lean at sha256 41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean at sha256 41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,7 +47,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeTorusSpectralChecks.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean",
         "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98"
       }
     ]
@@ -341,10 +341,68 @@
       "original_paths": [
         "lean4/Tfqm/GaugeTorusSpectralChecks.lean"
       ]
+    },
+    {
+      "bytes": 1902,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean\",\n    \"sha256\": \"41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeTorusSpectralChecks\",\n  \"symbols\": [\n    \"positiveCurlZeta\",\n    \"positiveCurlZeta_series\",\n    \"positiveCurlZeta_derivative\",\n    \"positiveCurl_logdet\",\n    \"positiveCurl_logdet_not_truncated\",\n    \"even_evolution_ne_heat\",\n    \"cyclic_invariance_does_not_select_weight\",\n    \"quadratic_not_amplitude_invariant\",\n    \"quadratic_radial_derivative\",\n    \"curlTerm\",\n    \"curlTerm_summable\",\n    \"cutoffCurlZeta\",\n    \"cutoffCurlZeta_series\",\n    \"curlTerm_derivative\",\n    \"cutoffCurlZeta_derivative\",\n    \"cutoff_logdet_successor\",\n    \"cutoff_logdet_two\",\n    \"cutoff_logdet_three\",\n    \"cutoff_determinant_ratio_two\",\n    \"cutoff_determinant_ratio_three\",\n    \"framing_phase_not_positive_dressing\",\n    \"left_invariant_nonempty_eq_univ\",\n    \"trefoil_quadratic_unique_other_root\",\n    \"printed_muon_outside_reported_error\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean at sha256 41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean\",\n      \"sha256\": \"41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean",
+          "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeTorusSpectralChecks",
+        "symbols": [
+          "positiveCurlZeta",
+          "positiveCurlZeta_series",
+          "positiveCurlZeta_derivative",
+          "positiveCurl_logdet",
+          "positiveCurl_logdet_not_truncated",
+          "even_evolution_ne_heat",
+          "cyclic_invariance_does_not_select_weight",
+          "quadratic_not_amplitude_invariant",
+          "quadratic_radial_derivative",
+          "curlTerm",
+          "curlTerm_summable",
+          "cutoffCurlZeta",
+          "cutoffCurlZeta_series",
+          "curlTerm_derivative",
+          "cutoffCurlZeta_derivative",
+          "cutoff_logdet_successor",
+          "cutoff_logdet_two",
+          "cutoff_logdet_three",
+          "cutoff_determinant_ratio_two",
+          "cutoff_determinant_ratio_three",
+          "framing_phase_not_positive_dressing",
+          "left_invariant_nonempty_eq_univ",
+          "trefoil_quadratic_unique_other_root",
+          "printed_muon_outside_reported_error"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean at sha256 41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean",
+            "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98"
+          }
+        ]
+      },
+      "sha256": "c347c308d9ac48bdb663276dfb1de340f7f9490f052f5d7d9c10da160467c21e"
     }
   ],
-  "current_contract": "d0152b6b32da9fdd949b7b8c0be2f813205f20af61b3f18ff075e725b455d164",
-  "current_scoring": "e31a27d7328aa82747699653ee8644f2e459d84e26d3897240bb01d1038a9aed",
+  "current_contract": "c347c308d9ac48bdb663276dfb1de340f7f9490f052f5d7d9c10da160467c21e",
+  "current_scoring": "d39a32f5c303379dcf36e41b5ee5491761237e3c480b4e3204ac141a3e6c5b15",
   "history_order": "Append order; earlier records preserved.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -621,6 +679,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeTorusSpectralChecks.lean"
       ]
+    },
+    {
+      "bytes": 1193,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean\",\n    \"sha256\": \"41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 302,\n    \"size_bytes\": 13344,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean\",\n      \"sha256\": \"41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean",
+          "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 302,
+          "size_bytes": 13344,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeTorusSpectralChecks.lean",
+            "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98"
+          }
+        ]
+      },
+      "sha256": "d39a32f5c303379dcf36e41b5ee5491761237e3c480b4e3204ac141a3e6c5b15"
     }
   ]
 }

@@ -3,7 +3,7 @@
     {
       "content_sha256": "b9b93a34881b4a79de6ebf84238354e94afc044b4d846062e1f4c311f1558b9f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean",
       "role": "document_reference"
     }
   ],
@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): 643-row finite replay: Horner remainder <= bound, score remainder = decomposition and <= bound, dyadic score sum identities/bounds, oriented sum antisymmetry, on Q Read in lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean (sha256 b9b93a34881b), checkTable. A check exists (lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean:checkTable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ceb1338b63dc20a7b6df27e72de33248b0a958ae1db51b01a445155fa7702769",
+  "statement": "Recovered claim (low value): 643-row finite replay: Horner remainder <= bound, score remainder = decomposition and <= bound, dyadic score sum identities/bounds, oriented sum antisymmetry, on Q Read in fm/lean/ProofChecks/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean (sha256 b9b93a34881b), checkTable. A check exists (fm/lean/ProofChecks/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean:checkTable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8ba90ac358e095fbabfd93a66f33373402b2d753ebddb086ea49bc5190fa33a5",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

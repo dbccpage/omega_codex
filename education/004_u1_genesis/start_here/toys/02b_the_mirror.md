@@ -30,8 +30,8 @@ The project builds two small models, with the same two presentations in each. In
 
 | Plain statement | Status | Name and file |
 |---|---|---|
-| In one model the two presentations share a referent. In the other they do not. | PROVED | `one_referent_assignment`, `two_referent_assignment`, `identity_answer_correct`, `lean4/MirrorNonIdentification.lean` |
-| The two models give identical observations. | COUNTERMODEL | `same_accessible_relation`, `identical_observations`, `lean4/MirrorNonIdentification.lean` |
+| In one model the two presentations share a referent. In the other they do not. | PROVED | `one_referent_assignment`, `two_referent_assignment`, `identity_answer_correct`, `fm/lean/MirrorNonIdentification.lean` |
+| The two models give identical observations. | COUNTERMODEL | `same_accessible_relation`, `identical_observations`, `fm/lean/MirrorNonIdentification.lean` |
 | The correct answers differ between the models. | PROVED | `different_identity_answers`, same file |
 | No function of the observation alone answers correctly in both models. | PROVED | `mirror_non_identification`, same file |
 | Presentation difference cannot be recovered from the shared-referent projection alone. | PROVED | `presentation_difference_does_not_descend`, same file |

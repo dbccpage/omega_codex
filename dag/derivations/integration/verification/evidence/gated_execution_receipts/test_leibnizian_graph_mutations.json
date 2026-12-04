@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_leibnizian_graph_verification.json": "8054820861e4ddf1515a861fea346134e03878cf22cae9c6c9ecee9fac612b20",
-    "lean4/WitnessedDifference/LeibnizianGraph.lean": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
+    "fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
     "tests/test_leibnizian_graph_mutations.py": "8e896bc79012e063ac0fc099392893fc11c19d03f712be36235c3fa74c8e318d"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

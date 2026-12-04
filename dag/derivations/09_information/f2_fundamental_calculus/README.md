@@ -1,4 +1,4 @@
-> Moved: `FundamentalCalculus.lean` now lives at [lean4/WitnessedDifference/F2/FundamentalCalculus.lean](../../../../lean4/WitnessedDifference/F2/FundamentalCalculus.lean) (module `WitnessedDifference.F2.FundamentalCalculus`, a `WitnessedDifference` Lake root).
+> Moved: `FundamentalCalculus.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean](../../../../lean4/WitnessedDifference/F2/FundamentalCalculus.lean) (module `WitnessedDifference.F2.FundamentalCalculus`, a `WitnessedDifference` Lake root).
 
 # F2: a conditional fundamental theorem of calculus
 

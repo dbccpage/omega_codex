@@ -24,7 +24,7 @@
       "Companion binds exact source path and live SHA-256 digest.",
       "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Test civ slice 2 (DER-10604): identity across presentations. Rust twin of `lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`. A candidate identification maps participants of an earlier occurrence (`0..a`) to participants of a later one (`0..b`), partially. [`check`] returns the first ",
+    "purpose": "Test civ slice 2 (DER-10604): identity across presentations. Rust twin of `fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`. A candidate identification maps participants of an earlier occurrence (`0..a`) to participants of a later one (`0..b`), partially. [`check`] returns the first ",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Refusal",
@@ -72,9 +72,48 @@
         ]
       },
       "sha256": "6941311937d6323af802ed0eb113b4e811e010e20a76e336271745a591181f26"
+    },
+    {
+      "bytes": 1450,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/identity_across_presentations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/identity_across_presentations.rs\",\n    \"sha256\": \"62c1b97f4930ec7f4f962364d69596965ea3ef22ad3e9d5d8324164a8344d46a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/identity_across_presentations.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:identity_across_presentations\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs\",\n      \"sha256\": \"5f31a5b4335ec41068529743befce0e3a925702120e072738f0ac1ecbb2e1518\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Test civ slice 2 (DER-10604): identity across presentations. Rust twin of `fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`. A candidate identification maps participants of an earlier occurrence (`0..a`) to participants of a later one (`0..b`), partially. [`check`] returns the first \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Refusal\",\n    \"Terms\",\n    \"check\",\n    \"key_candidates\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/identity_across_presentations.rs",
+          "sha256": "62c1b97f4930ec7f4f962364d69596965ea3ef22ad3e9d5d8324164a8344d46a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/identity_across_presentations.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:identity_across_presentations",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs",
+            "sha256": "5f31a5b4335ec41068529743befce0e3a925702120e072738f0ac1ecbb2e1518"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Test civ slice 2 (DER-10604): identity across presentations. Rust twin of `fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`. A candidate identification maps participants of an earlier occurrence (`0..a`) to participants of a later one (`0..b`), partially. [`check`] returns the first ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Refusal",
+          "Terms",
+          "check",
+          "key_candidates"
+        ]
+      },
+      "sha256": "62edde1aecceaaa18cf1cf07ab01d30bfb5ce5eccea12dc2869026023087b998"
     }
   ],
-  "current_contract": "6941311937d6323af802ed0eb113b4e811e010e20a76e336271745a591181f26",
+  "current_contract": "62edde1aecceaaa18cf1cf07ab01d30bfb5ce5eccea12dc2869026023087b998",
   "current_scoring": "dd332192240ec86ae62cfef8106324377fd7a60e3f3bc0edc656aad61f21a908",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

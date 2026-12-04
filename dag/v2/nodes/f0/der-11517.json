@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/TraceCharacterGauss.lean",
+      "file": "fm/lean/Math/PhaseKernels/TraceCharacterGauss.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.TraceCharacterGauss",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/evidence/lean.json",
@@ -128,8 +128,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/TraceCharacterGauss.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510; extends DER-11515 and DER-11516): defines FinField.toScalars, derives x^q = x (finField_pow_card_eq_self), prime-characteristic Frobenius additivity (char_p_add_pow, frob_add), and absolute trace additivity and Frobenius invariance (absTrace_add, absTrace_frob_eq_self); establishes uniform p^(k-1) trace fibers (trace_surjective, trace_fiber_eq_ker_length, trace_ker_mul_prime_eq_card, trace_fiber_uniform_prime_pow); constructs traceStarAddChar and instantiates linear-sum dichotomy, quadratic Gauss norm q, and prime Gauss norm/sign laws (trace_linear_char_sum_dichotomy, trace_quad_gauss_norm_sq, prime_gauss_sum_norm_and_sq) with inhabited GF(9) and GF(27) Eisenstein fixtures and zero_trace_countermodel, discharging OWE-3847.",
-  "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+  "statement": "In fm/lean/Math/PhaseKernels/TraceCharacterGauss.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510; extends DER-11515 and DER-11516): defines FinField.toScalars, derives x^q = x (finField_pow_card_eq_self), prime-characteristic Frobenius additivity (char_p_add_pow, frob_add), and absolute trace additivity and Frobenius invariance (absTrace_add, absTrace_frob_eq_self); establishes uniform p^(k-1) trace fibers (trace_surjective, trace_fiber_eq_ker_length, trace_ker_mul_prime_eq_card, trace_fiber_uniform_prime_pow); constructs traceStarAddChar and instantiates linear-sum dichotomy, quadratic Gauss norm q, and prime Gauss norm/sign laws (trace_linear_char_sum_dichotomy, trace_quad_gauss_norm_sq, prime_gauss_sum_norm_and_sq) with inhabited GF(9) and GF(27) Eisenstein fixtures and zero_trace_countermodel, discharging OWE-3847.",
+  "statement_sha256": "38816422123bd383e3c2bb20e72f206d1829ad05523d91abddcfb05580fc6114",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

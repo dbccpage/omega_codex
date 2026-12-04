@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
+  "artifact": "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
+      "path": "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
       "sha256": "ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49",
       "language": "Lean 4"
     },
@@ -15,7 +15,7 @@
       "checkBinders"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/ForkSoundness/NativeForkReplay.lean at sha256 ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean at sha256 ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -24,13 +24,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
+        "path": "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
         "sha256": "ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49"
       }
     ]
   },
-  "current_contract": "21d548aa40908ec58d0cd4e7442e1de99bbd27df8084bc73e05d5d7f0bd583ff",
-  "current_scoring": "418d5aee029b87996781503193fb1e1a0c6feeaf62ecbab4f706e75cfaa39535",
+  "current_contract": "ec2ed425a9cbe34585c8853c3e54b041d3a2c0597c09ea98e2a30441c150d8c7",
+  "current_scoring": "bc67057ce2db5d1f8976c3fd294ca2b22e72142c5217e3d4f61f52aa99268e87",
   "contract_history": [
     {
       "sha256": "ec4aa8e47d5c5a3a8743458ca742d7f0f0adb19104b8fef7c31f5f9092bf02cc",
@@ -101,6 +101,41 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkSoundness/NativeForkReplay.lean"
       ]
+    },
+    {
+      "bytes": 1193,
+      "original_paths": [
+        "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean\",\n    \"sha256\": \"ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:ForkSoundness:NativeForkReplay\",\n  \"symbols\": [\n    \"checkBinders\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean at sha256 ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean\",\n      \"sha256\": \"ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
+          "sha256": "ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:ForkSoundness:NativeForkReplay",
+        "symbols": [
+          "checkBinders"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean at sha256 ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
+            "sha256": "ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49"
+          }
+        ]
+      },
+      "sha256": "ec2ed425a9cbe34585c8853c3e54b041d3a2c0597c09ea98e2a30441c150d8c7"
     }
   ],
   "scoring_history": [
@@ -205,6 +240,57 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkSoundness/NativeForkReplay.lean"
       ]
+    },
+    {
+      "bytes": 1219,
+      "original_paths": [
+        "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean\",\n    \"sha256\": \"ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 60,\n    \"size_bytes\": 3821,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean\",\n      \"sha256\": \"ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
+          "sha256": "ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 60,
+          "size_bytes": 3821,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Owe200/Review/ForkSoundness/NativeForkReplay.lean",
+            "sha256": "ceb0891cae0b0fc93359fa9063982a6587d091d7323100e5f354e9032795dc49"
+          }
+        ]
+      },
+      "sha256": "bc67057ce2db5d1f8976c3fd294ca2b22e72142c5217e3d4f61f52aa99268e87"
     }
   ]
 }

@@ -29,7 +29,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/LeibnizianGraph.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean";
 const STEM: &str = "LeibnizianGraph";
 
 /// (label, original text, mutated text)

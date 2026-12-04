@@ -45,9 +45,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/NoisyComputationViabilityCertificate.lean`
+### Lean: `fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean`
 
-- file: [lean4/NoisyComputationViabilityCertificate.lean](../../../../../../lean4/NoisyComputationViabilityCertificate.lean)
+- file: [fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean](../../../../../../lean4/NoisyComputationViabilityCertificate.lean)
 - sha256 (`bytes`): `c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json (NoisyComputationViabilityCertificate), receipt dag/derivations/evidence/lean_receipts/pr_385_round2_replay.json (NoisyComputationViabilityCertificate), record TFQ-1324
 - replay: `verified`
@@ -62,9 +62,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/QcSelfObstruction.lean`
+### Lean: `fm/lean/Studies/QcSelfObstruction.lean`
 
-- file: [lean4/QcSelfObstruction.lean](../../../../../../lean4/QcSelfObstruction.lean)
+- file: [fm/lean/Studies/QcSelfObstruction.lean](../../../../../../lean4/QcSelfObstruction.lean)
 - sha256 (`bytes`): `be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83`
 - cited in: node.lean, record TFQ-1324
 - replay: `verified`

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CausalOrder.lean",
+      "file": "fm/lean/Math/WitnessedDifference/CausalOrder.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CausalOrder",
       "receipt_path": "dag/derivations/09_information/causal_order/evidence/lean.json",
@@ -91,8 +91,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/CausalOrder.lean, establishes bounded walk transitivity and rank-increasing acyclicity vs three-step cyclic self-loops on finite step graphs, and on the supplied (1+1) rational Lorentzian terms OWE-10600 checks lightcone interval factorization, strict partial order laws and orthochronous rational boost invariance of timelikeLt, spacelike non-transitivity ((0,0) to (1,2) to (2,0)), and coordinate-time order reversal on spacelike pairs under the (5/4, 3/4) boost.",
-  "statement_sha256": "e609bcc23c1b3d8787df3208242e2c48c8e90bd5a59eaf6c27e9952b590e2acf",
+  "statement": "In fm/lean/Math/WitnessedDifference/CausalOrder.lean, establishes bounded walk transitivity and rank-increasing acyclicity vs three-step cyclic self-loops on finite step graphs, and on the supplied (1+1) rational Lorentzian terms OWE-10600 checks lightcone interval factorization, strict partial order laws and orthochronous rational boost invariance of timelikeLt, spacelike non-transitivity ((0,0) to (1,2) to (2,0)), and coordinate-time order reversal on spacelike pairs under the (5/4, 3/4) boost.",
+  "statement_sha256": "4532fc9ff6ae262d263000d8817f1edbc87e295e01c5388e55ec87d038d6b82f",
   "status_detail": "DERIVED_CONDITIONALLY",
   "subjects": [
     {

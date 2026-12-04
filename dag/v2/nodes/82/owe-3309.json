@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16827. Recovered claim (medium value): preparation_preserves, evidence_binding, finite_repair_correct, accepted_repair_bound_and_minimum: board/offers/budget preserved; accepted evidence requires matching context, offered price and ledger membership; accepted repair is a C5 minimum edit Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Boundary.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+  "statement": "Discharged by DER-16827. Recovered claim (medium value): preparation_preserves, evidence_binding, finite_repair_correct, accepted_repair_bound_and_minimum: board/offers/budget preserved; accepted evidence requires matching context, offered price and ledger membership; accepted repair is a C5 minimum edit Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (fm/lean/AutoP/AutoPFinite/Boundary.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "99bbc735b37b3e72ba1a6e84a4214855981f6ba6185f78f8812f2bb95f492838",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

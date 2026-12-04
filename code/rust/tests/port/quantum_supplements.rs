@@ -401,7 +401,7 @@ fn pythagorean_rotation_maps_5_0_to_3_4_and_lean_correspondence() {
         .find(|p| p.join("lakefile.toml").is_file())
         .expect("repository root containing lakefile.toml")
         .to_path_buf();
-    let lean = std::fs::read_to_string(root.join("lean4/WitnessedDifference/RationalUnitaryReachability.lean")).unwrap();
+    let lean = std::fs::read_to_string(root.join("fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean")).unwrap();
     let receipt = std::fs::read_to_string(root.join("dag/derivations/06_wdp/evidence/lean_receipts/wdp_rational_unitary_reachability_verification.json")).unwrap();
     assert!(receipt.contains("\"verified\": true"));
     let section = |key: &str| -> String {

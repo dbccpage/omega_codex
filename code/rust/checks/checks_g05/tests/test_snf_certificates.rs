@@ -12,8 +12,8 @@ use codex_check_common::repo_path;
 use std::process::Command;
 
 const BIN: &str = env!("CARGO_BIN_EXE_check_snf_certificates");
-const LEAN: &str = "lean4/WitnessedDifference/SmithCertificate.lean";
-const WDP2: &str = "lean4/WitnessedDifference/WdpBatch2.lean";
+const LEAN: &str = "fm/lean/Math/WitnessedDifference/SmithCertificate.lean";
+const WDP2: &str = "fm/lean/Math/WitnessedDifference/WdpBatch2.lean";
 
 /// The rows of `def <name> : List (List Int) :=` up to the next `/-`: every bracket group
 /// that holds only digits, minus signs, commas and spaces.

@@ -52,7 +52,7 @@ DERIVED_CONDITIONALLY: Under the supplied 10-slot carrier Stick10 = Fin 10 -> Bo
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `ProfilePreorderAndGenerator`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `ProfilePreorderAndGenerator` (`lean4/ProfilePreorderAndGenerator.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+Establish and check the invariant declarations in `ProfilePreorderAndGenerator` (`fm/lean/Studies/ProfilePreorderAndGenerator.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `ProfilePreorderAndGenerator` (`9` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
@@ -66,7 +66,7 @@ Establish and check the invariant declarations in `ProfilePreorderAndGenerator` 
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProfilePreorderAndGenerator`
-- **Source File**: `lean4/ProfilePreorderAndGenerator.lean`
+- **Source File**: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_local_to_global_confluence_verification.json": "a65881d70213d53a7c72dceb3013983440b39c24d24e95f80225e04d7b81edf3",
-    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+    "fm/lean/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
     "tests/test_local_to_global_confluence_mutations.py": "661c4567fbd00bd9d1607e8d2ae379396df52cce9ee9fb285799d579908d2af9"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

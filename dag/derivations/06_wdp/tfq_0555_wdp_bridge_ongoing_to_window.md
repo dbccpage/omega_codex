@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `OPEN_OBLIGATION`  
 > **UUID**: `9bbf4493-1bac-5676-886a-9bd927e505f8`  
 > **Parent Derivation(s)**: TFQ-0554  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`lean4/WitnessedDifference/WdpBatch5.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`fm/lean/WitnessedDifference/WdpBatch5.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/sameness_and_refinement.py` (`antisymmetrized_excess`)  
 
 ---
@@ -62,8 +62,8 @@ Establish potential raising maps to exact coboundaries and demonstrate skew-symm
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch5`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch5.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch5Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch5.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch5Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch5.antisym_excess_loop_zero`

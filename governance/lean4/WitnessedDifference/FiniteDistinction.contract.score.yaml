@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/FiniteDistinction.lean",
+  "artifact": "fm/lean/FiniteDistinction.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/FiniteDistinction.lean",
+      "path": "fm/lean/FiniteDistinction.lean",
       "sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteDistinction.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/FiniteDistinction.lean",
+        "path": "fm/lean/FiniteDistinction.lean",
         "sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/FiniteDistinction.lean (764 lines, 32581 bytes): 34 theorems/lemmas, 17 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/FiniteDistinction.lean (764 lines, 32581 bytes): 34 theorems/lemmas, 17 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -162,10 +162,94 @@
         ]
       },
       "sha256": "51d216d11daba5de055e41ebb2a292670a280e48ec47ba1321aa78973ef846d0"
+    },
+    {
+      "bytes": 2410,
+      "original_paths": [
+        "fm/lean/FiniteDistinction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/FiniteDistinction.lean\",\n    \"sha256\": \"f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FiniteDistinction.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/FiniteDistinction.lean\",\n      \"sha256\": \"f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/FiniteDistinction.lean (764 lines, 32581 bytes): 34 theorems/lemmas, 17 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"related\",\n    \"list_all_true\",\n    \"nat_beq_self\",\n    \"related_refl\",\n    \"related_symm\",\n    \"related_trans\",\n    \"related_mono\",\n    \"list_all_congr\",\n    \"related_stable\",\n    \"sharpUpdate\",\n    \"sharpObserve\",\n    \"sharp_m5_bound\",\n    \"runWord\",\n    \"WordInAlphabet\",\n    \"wordInAlphabet_nil\",\n    \"wordInAlphabet_cons\",\n    \"word_kernel_agreement\",\n    \"PolyRelated\",\n    \"polyRunWord\",\n    \"polyRelated_observe\",\n    \"polyRelated_mono\",\n    \"poly_word_kernel_agreement\",\n    \"strict_refinement_count_lower_bound\",\n    \"stabilization_horizon_le_card_sub_b0\",\n    \"runWord_sharpUpdate_replicate\",\n    \"sharp_chain_general_witness\",\n    \"IsUpdateCongruence\",\n    \"isUpdateCongruence_iff_r1_eq_r0\",\n    \"r1_eq_r0_iff_forall_rn_eq_r0\",\n    \"forall_rn_eq_r0_iff_no_separating_word\",\n    \"no_escape_equivalence\",\n    \"exists_of_list_all_eq_false\",\n    \"related_observe_eq\",\n    \"shortest_separating_word\",\n    \"reportTrace\",\n    \"factored_report_preserves_polyRelated\",\n    \"factored_report_preserves_related\",\n    \"unfactored_report_splits_r0\",\n    \"RInfinity\",\n    \"rInfinity_iff_word_kernel\",\n    \"rInfinity_coarsest_congruence\",\n    \"stabilized_polyRelated_iff_rInfinity\",\n    \"rInfinitySetoid\",\n    \"MinimalQuotient\",\n    \"minimalObserve\",\n    \"minimalUpdate\",\n    \"congruenceObserve\",\n    \"congruenceUpdate\",\n    \"comparisonMap\",\n    \"minimal_runWord\",\n    \"minimal_deterministic_quotient_factorization\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/FiniteDistinction.lean",
+          "sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteDistinction.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/FiniteDistinction.lean",
+            "sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/FiniteDistinction.lean (764 lines, 32581 bytes): 34 theorems/lemmas, 17 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "related",
+          "list_all_true",
+          "nat_beq_self",
+          "related_refl",
+          "related_symm",
+          "related_trans",
+          "related_mono",
+          "list_all_congr",
+          "related_stable",
+          "sharpUpdate",
+          "sharpObserve",
+          "sharp_m5_bound",
+          "runWord",
+          "WordInAlphabet",
+          "wordInAlphabet_nil",
+          "wordInAlphabet_cons",
+          "word_kernel_agreement",
+          "PolyRelated",
+          "polyRunWord",
+          "polyRelated_observe",
+          "polyRelated_mono",
+          "poly_word_kernel_agreement",
+          "strict_refinement_count_lower_bound",
+          "stabilization_horizon_le_card_sub_b0",
+          "runWord_sharpUpdate_replicate",
+          "sharp_chain_general_witness",
+          "IsUpdateCongruence",
+          "isUpdateCongruence_iff_r1_eq_r0",
+          "r1_eq_r0_iff_forall_rn_eq_r0",
+          "forall_rn_eq_r0_iff_no_separating_word",
+          "no_escape_equivalence",
+          "exists_of_list_all_eq_false",
+          "related_observe_eq",
+          "shortest_separating_word",
+          "reportTrace",
+          "factored_report_preserves_polyRelated",
+          "factored_report_preserves_related",
+          "unfactored_report_splits_r0",
+          "RInfinity",
+          "rInfinity_iff_word_kernel",
+          "rInfinity_coarsest_congruence",
+          "stabilized_polyRelated_iff_rInfinity",
+          "rInfinitySetoid",
+          "MinimalQuotient",
+          "minimalObserve",
+          "minimalUpdate",
+          "congruenceObserve",
+          "congruenceUpdate",
+          "comparisonMap",
+          "minimal_runWord",
+          "minimal_deterministic_quotient_factorization"
+        ]
+      },
+      "sha256": "74dde9360369e7c46254f86799b6905d2ae78a309a43886eabbdcd7c2fbca467"
     }
   ],
-  "current_contract": "51d216d11daba5de055e41ebb2a292670a280e48ec47ba1321aa78973ef846d0",
-  "current_scoring": "0b7bd04b7b821ba0cba0cf2007b2fce9a6ed8503ce70568305d479d46a5a43b5",
+  "current_contract": "74dde9360369e7c46254f86799b6905d2ae78a309a43886eabbdcd7c2fbca467",
+  "current_scoring": "dcdffa92e3066131f80a496fb9917ffed787abf8bff664c7f4aedf1b8fdbbd4c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -219,6 +303,56 @@
         "score_token": null
       },
       "sha256": "0b7bd04b7b821ba0cba0cf2007b2fce9a6ed8503ce70568305d479d46a5a43b5"
+    },
+    {
+      "bytes": 1000,
+      "original_paths": [
+        "fm/lean/FiniteDistinction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/FiniteDistinction.lean\",\n    \"sha256\": \"f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/FiniteDistinction.lean\",\n      \"sha256\": \"f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 17,\n    \"line_count\": 764,\n    \"size_bytes\": 32581,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 34\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/FiniteDistinction.lean",
+          "sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/FiniteDistinction.lean",
+            "sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 17,
+          "line_count": 764,
+          "size_bytes": 32581,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 34
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "dcdffa92e3066131f80a496fb9917ffed787abf8bff664c7f4aedf1b8fdbbd4c"
     }
   ]
 }

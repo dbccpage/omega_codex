@@ -21,7 +21,7 @@ These summaries reflect selected stage headers and representative declarations, 
 - `lean4/GenesisHottShadow.lean` explicitly supplies a regime with cardinality, form arities, tuples, rules and required pairs. Its introduction says it does not obtain simplicial or globular face data from that regime, or prove the determination claim.
 - `lean4/InertDiamond.lean` supplies a token type, state, event alphabet and step rules. Supply is inert by the defined step rule; the file explicitly exhibits a rival rule. It does not prove inertness from the inscription itself.
 - `lean4/CochainObstruction.lean` distinguishes caller-supplied contract certificates from an explicit triangle instance. Some contract-field negation hypotheses can be unsatisfiable; the file itself warns that such firewall results need not provide mathematical content. The triangle result is scoped to the stated complex.
-- `lean4/InterferenceNonDescent.lean` supplies Gaussian-integer vectors, a phase-blind map and a mixing operation. It states a finite no-factorization result for that specified readout; it does not derive physical quantum mechanics.
+- `fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean` supplies Gaussian-integer vectors, a phase-blind map and a mixing operation. It states a finite no-factorization result for that specified readout; it does not derive physical quantum mechanics.
 - `lean4/OntologyBasic.lean` defines a difference package from source and target sorts and a binary delta, while its structure package has a carrier and proposition-valued fields. `OntologyPrimitiveBridge.lean` accepts descent propositions as inputs. Names and authority status do not establish those propositions or derive the packages from a primitive.
 
 ## Imported copies

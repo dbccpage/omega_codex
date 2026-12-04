@@ -9,7 +9,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness { prebuild: Some("OccurrenceLadder"), ..Harness::new("lean4/OccurrenceLadder.lean", "OccurrenceLadderMutant.lean") };
+const HARNESS: Harness = Harness { prebuild: Some("OccurrenceLadder"), ..Harness::new("fm/lean/Studies/OccurrenceLadder.lean", "OccurrenceLadderMutant.lean") };
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

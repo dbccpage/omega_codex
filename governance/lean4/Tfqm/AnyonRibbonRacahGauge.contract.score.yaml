@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/AnyonRibbonRacahGauge.lean",
+  "artifact": "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/AnyonRibbonRacahGauge.lean",
+      "path": "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean",
       "sha256": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24",
       "language": "Lean 4"
     },
@@ -53,7 +53,7 @@
       "tfq0044_su2_level_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/AnyonRibbonRacahGauge.lean at sha256 39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/AnyonRibbonRacahGauge.lean at sha256 39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -62,7 +62,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/AnyonRibbonRacahGauge.lean",
+        "path": "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean",
         "sha256": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24"
       }
     ]
@@ -303,10 +303,83 @@
       "original_paths": [
         "lean4/Tfqm/AnyonRibbonRacahGauge.lean"
       ]
+    },
+    {
+      "bytes": 2183,
+      "original_paths": [
+        "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/AnyonRibbonRacahGauge.lean\",\n    \"sha256\": \"39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:AnyonRibbonRacahGauge\",\n  \"symbols\": [\n    \"su2MaxLevel\",\n    \"su2LevelRank\",\n    \"su2RootOrder\",\n    \"su2CentralCharge\",\n    \"su2Admissible\",\n    \"su2_level_rank_and_root_order_bounds\",\n    \"su2_level_central_charge_and_level3_fibonacci_subring\",\n    \"QPhi\",\n    \"qphiZero\",\n    \"qphiOne\",\n    \"qphiPhi\",\n    \"qphiPhiInv\",\n    \"qphiAdd\",\n    \"qphiSub\",\n    \"qphiNeg\",\n    \"qphiMul\",\n    \"qphi_golden_ratio_identities\",\n    \"racahF00\",\n    \"racahF02\",\n    \"racahF20\",\n    \"racahF22\",\n    \"treeWeight0\",\n    \"treeWeight2\",\n    \"racah_level3_fibonacci_f_matrix_not_euclidean_orthonormal\",\n    \"racah_level3_fibonacci_f_matrix_weighted_metric_unitarity\",\n    \"su3ColorCasimirCF\",\n    \"su3ColorCasimirCA\",\n    \"su2_level_quantum_dimensions_not_su3_casimirs_fence\",\n    \"su3LevelRank\",\n    \"su2DualLabel\",\n    \"su3DualWeight\",\n    \"su2_weight_lattice_rank1_not_su3_rank2_color_fusion_fence\",\n    \"su2_vs_su3_level_simple_object_count_separation\",\n    \"su2LevelBudgetAdmitted\",\n    \"cyclotomicFieldAdmitsSu2Level\",\n    \"su2_level_budget_and_field_refusal_predicates\",\n    \"Tfq0044ScopeLedger\",\n    \"tfq0044RepoLedger\",\n    \"tfq0044_su2_level_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/AnyonRibbonRacahGauge.lean at sha256 39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/AnyonRibbonRacahGauge.lean\",\n      \"sha256\": \"39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean",
+          "sha256": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:AnyonRibbonRacahGauge",
+        "symbols": [
+          "su2MaxLevel",
+          "su2LevelRank",
+          "su2RootOrder",
+          "su2CentralCharge",
+          "su2Admissible",
+          "su2_level_rank_and_root_order_bounds",
+          "su2_level_central_charge_and_level3_fibonacci_subring",
+          "QPhi",
+          "qphiZero",
+          "qphiOne",
+          "qphiPhi",
+          "qphiPhiInv",
+          "qphiAdd",
+          "qphiSub",
+          "qphiNeg",
+          "qphiMul",
+          "qphi_golden_ratio_identities",
+          "racahF00",
+          "racahF02",
+          "racahF20",
+          "racahF22",
+          "treeWeight0",
+          "treeWeight2",
+          "racah_level3_fibonacci_f_matrix_not_euclidean_orthonormal",
+          "racah_level3_fibonacci_f_matrix_weighted_metric_unitarity",
+          "su3ColorCasimirCF",
+          "su3ColorCasimirCA",
+          "su2_level_quantum_dimensions_not_su3_casimirs_fence",
+          "su3LevelRank",
+          "su2DualLabel",
+          "su3DualWeight",
+          "su2_weight_lattice_rank1_not_su3_rank2_color_fusion_fence",
+          "su2_vs_su3_level_simple_object_count_separation",
+          "su2LevelBudgetAdmitted",
+          "cyclotomicFieldAdmitsSu2Level",
+          "su2_level_budget_and_field_refusal_predicates",
+          "Tfq0044ScopeLedger",
+          "tfq0044RepoLedger",
+          "tfq0044_su2_level_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/AnyonRibbonRacahGauge.lean at sha256 39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean",
+            "sha256": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24"
+          }
+        ]
+      },
+      "sha256": "120c6fefe7d6367de8ccc5a46ef818eee6faf40fe60d74ddaa42377bc9fdd194"
     }
   ],
-  "current_contract": "74bd4d6e47c12f1dd7d5cdb61a9294354c424a0ff7765355f201a11452cdce9b",
-  "current_scoring": "e06cd0615a4897ff2ddbbffba9b8c02b36b3bd2d30fc550deda5f6342f10fbe5",
+  "current_contract": "120c6fefe7d6367de8ccc5a46ef818eee6faf40fe60d74ddaa42377bc9fdd194",
+  "current_scoring": "8d675136e7381d75a8b8ce1a2e1ad8c4b518a9ffc1dd7873f019d85e6afc18a0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0044-registration": "a99695b521a5c3329bbdbc2119550fd8ed1ba0fb0cde4fd55f822ed59f5ff961",
@@ -561,6 +634,57 @@
       "original_paths": [
         "lean4/Tfqm/AnyonRibbonRacahGauge.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/AnyonRibbonRacahGauge.lean\",\n    \"sha256\": \"39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 298,\n    \"size_bytes\": 14906,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/AnyonRibbonRacahGauge.lean\",\n      \"sha256\": \"39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean",
+          "sha256": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 298,
+          "size_bytes": 14906,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/AnyonRibbonRacahGauge.lean",
+            "sha256": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24"
+          }
+        ]
+      },
+      "sha256": "8d675136e7381d75a8b8ce1a2e1ad8c4b518a9ffc1dd7873f019d85e6afc18a0"
     }
   ]
 }

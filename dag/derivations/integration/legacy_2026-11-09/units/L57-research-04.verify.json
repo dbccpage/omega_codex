@@ -5,7 +5,7 @@
   {"id": "L57-research-04/cycle-core-collapse", "field": "source", "old": "Adapter.lean:swap_core; Sim.lean:passage_sim_cycle",
    "new": "research/native_bridge/lean/ResearchNativeBridge/Sim.lean:lift_cycle_core; Path.lean:cycle_core (generic); swap_core/passage_sim_cycle are passage instances",
    "evidence": "The host-generic statement (monotone mu, core fixed when mu fixed) is Sim.lift_cycle_core via Path.cycle_core; swap_core and passage_sim_cycle fix the host to PState/step."},
-  {"id": "L57-research-04/dynamics-menu-ties", "field": "omega_counterpart", "old": "lean_decl lean4/MinimalSeparation.lean:mu2_unique_general",
+  {"id": "L57-research-04/dynamics-menu-ties", "field": "omega_counterpart", "old": "lean_decl fm/lean/Studies/MinimalSeparation.lean:mu2_unique_general",
    "new": "doc audit/2026-11-05_minimal_chain/4_priced_containers.md (rows S2b/S2c: 6 mu1 ties, 2 mu2 ties, Iso needed)",
    "evidence": "mu2_unique_general proves iso-uniqueness, not the 6/2 tie counts; the counts are recorded in 4_priced_containers.md. WDP ledger P2-NO-KING is marked NOT_CARRIED."}
  ],

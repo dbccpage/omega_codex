@@ -70,7 +70,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FootprintCommutation.lean",
+          "path": "fm/lean/Math/WitnessedDifference/FootprintCommutation.lean",
           "aliases": 1,
           "blob": "9f5a51cac22768f8e505894580da254d63cffcd7",
           "name": "interferes_symm",
@@ -110,7 +110,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FootprintCommutation.lean",
+          "path": "fm/lean/Math/WitnessedDifference/FootprintCommutation.lean",
           "aliases": 1,
           "blob": "9f5a51cac22768f8e505894580da254d63cffcd7",
           "name": "isDisjoint_symm",
@@ -165,7 +165,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "negIso_moves",
@@ -235,7 +235,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "mapPair_symm_left",
@@ -307,7 +307,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "mapPair_oneInv",
@@ -347,7 +347,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "sec_closure_eq",
@@ -387,7 +387,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "natural_iff_natural_closure",
@@ -427,7 +427,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "natural_closure_closure",
@@ -482,7 +482,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "mapPair_refl",
@@ -554,7 +554,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "mapPair_one",
@@ -594,7 +594,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "mapPair_nil",
@@ -649,7 +649,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "mapPair_trans",
@@ -736,7 +736,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "zeroRel_transport",
@@ -823,7 +823,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "mapPair_symm_right",
@@ -895,7 +895,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "path": "fm/lean/FamilyClosureNaturality.lean",
           "aliases": 1,
           "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
           "name": "natural_symm",
@@ -935,7 +935,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "liftStep_quotes",
@@ -975,7 +975,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "supp_ne_of_quiescent_ne",
@@ -1021,7 +1021,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "codes_separated_needs_guard",
@@ -1067,7 +1067,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "vsep_uncoded",
@@ -1113,7 +1113,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "rstep_ne_lift",
@@ -1159,7 +1159,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "liftStep_not_interprets",
@@ -1205,7 +1205,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "codes_agree_of_guardsPass",
@@ -1251,7 +1251,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "aligned_trajectory",
@@ -1297,7 +1297,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "wf_of_reqs_data",
@@ -1337,7 +1337,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "lawful_unique_at",
@@ -1383,7 +1383,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "coded_pair_not_vsep",
@@ -1429,7 +1429,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "vsep_symm",
@@ -1475,7 +1475,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/InterpreterVerdict.lean",
+          "path": "fm/lean/Studies/InterpreterVerdict.lean",
           "aliases": 1,
           "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
           "name": "lawful_unique",
@@ -1519,7 +1519,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "module": "PrimitiveDifference",
       "source_path": "PrimitiveDifference.lean",
       "dependencies": [],
@@ -1529,7 +1529,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/MirrorNonIdentification.lean",
+      "path": "fm/lean/MirrorNonIdentification.lean",
       "module": "MirrorNonIdentification",
       "source_path": "MirrorNonIdentification.lean",
       "dependencies": [
@@ -1541,7 +1541,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/TorsorAndOperations.lean",
+      "path": "fm/lean/TorsorAndOperations.lean",
       "module": "TorsorAndOperations",
       "source_path": "TorsorAndOperations.lean",
       "dependencies": [
@@ -1554,7 +1554,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "module": "ZeroEquivalence",
       "source_path": "ZeroEquivalence.lean",
       "dependencies": [
@@ -1566,7 +1566,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/MinimalSeparation.lean",
+      "path": "fm/lean/Studies/MinimalSeparation.lean",
       "module": "MinimalSeparation",
       "source_path": "MinimalSeparation.lean",
       "dependencies": [
@@ -1579,7 +1579,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/RetentionAndRefusal.lean",
+      "path": "fm/lean/RetentionAndRefusal.lean",
       "module": "RetentionAndRefusal",
       "source_path": "RetentionAndRefusal.lean",
       "dependencies": [
@@ -1592,7 +1592,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/InternalMetatheory.lean",
+      "path": "fm/lean/Studies/InternalMetatheory.lean",
       "module": "InternalMetatheory",
       "source_path": "InternalMetatheory.lean",
       "dependencies": [
@@ -1606,7 +1606,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/LawfulDiagonal.lean",
+      "path": "fm/lean/WitnessedDifference/LawfulDiagonal.lean",
       "module": "WitnessedDifference.LawfulDiagonal",
       "source_path": "WitnessedDifference/LawfulDiagonal.lean",
       "dependencies": [
@@ -1618,7 +1618,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/InterpreterVerdict.lean",
+      "path": "fm/lean/Studies/InterpreterVerdict.lean",
       "module": "InterpreterVerdict",
       "source_path": "InterpreterVerdict.lean",
       "dependencies": [
@@ -1632,7 +1632,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
+      "path": "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean",
       "module": "WitnessedDifference.GuardedHistoryCoherence",
       "source_path": "WitnessedDifference/GuardedHistoryCoherence.lean",
       "dependencies": [],
@@ -1642,7 +1642,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/FootprintCommutation.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FootprintCommutation.lean",
       "module": "WitnessedDifference.FootprintCommutation",
       "source_path": "WitnessedDifference/FootprintCommutation.lean",
       "dependencies": [
@@ -1654,7 +1654,7 @@
     {
       "repo": "omega_codex",
       "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "path": "fm/lean/FamilyClosureNaturality.lean",
       "module": "WitnessedDifference.FamilyClosureNaturality",
       "source_path": "WitnessedDifference/FamilyClosureNaturality.lean",
       "dependencies": [],

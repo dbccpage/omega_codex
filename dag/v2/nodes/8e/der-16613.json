@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/ObservableCarrier.lean",
+      "file": "fm/lean/Math/Reasoning/ObservableCarrier.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ObservableCarrier",
       "receipt_path": "dag/derivations/integration/next_thousand/ObservableCarrier.json",

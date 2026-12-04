@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/BalancePreservingEdits.lean",
+      "file": "fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BalancePreservingEdits",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_balance_preserving_edits_verification.json",

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/PauliStrings.lean",
+  "source": "fm/lean/PauliStrings.lean",
   "source_sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c",
   "direct_imports": {},
   "import_closure": {},

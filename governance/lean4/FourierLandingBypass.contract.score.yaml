@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/FourierLandingBypass.lean",
+  "artifact": "fm/lean/Math/MUB/FourierLandingBypass.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/FourierLandingBypass.lean",
+      "path": "fm/lean/Math/MUB/FourierLandingBypass.lean",
       "sha256": "cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3",
       "language": "Lean 4"
     },
@@ -48,7 +48,7 @@
       "marker_family_bound_fails"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/FourierLandingBypass.lean at sha256 cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/FourierLandingBypass.lean at sha256 cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -57,7 +57,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/FourierLandingBypass.lean",
+        "path": "fm/lean/Math/MUB/FourierLandingBypass.lean",
         "sha256": "cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3"
       }
     ]
@@ -174,10 +174,78 @@
       "original_paths": [
         "lean4/FourierLandingBypass.lean"
       ]
+    },
+    {
+      "bytes": 2014,
+      "original_paths": [
+        "fm/lean/Math/MUB/FourierLandingBypass.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/FourierLandingBypass.lean\",\n    \"sha256\": \"cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:FourierLandingBypass\",\n  \"symbols\": [\n    \"IsUnitary6\",\n    \"enumeratedStrictPairs\",\n    \"enumeratedStrictPairs_length\",\n    \"enumeratedStrictPairs_length_binom\",\n    \"strict_pair_cardinality\",\n    \"enumeratedStrictPairs_nodup\",\n    \"mem_enumeratedStrictPairs\",\n    \"ConfigEdge\",\n    \"fin21_lt_enum_length\",\n    \"edgePair\",\n    \"edgePair_mem\",\n    \"edgePair_strict\",\n    \"edgeAt\",\n    \"edgeAt_endpoints_ne\",\n    \"indexOfEdge\",\n    \"edgeAt_indexOfEdge\",\n    \"edgeAt_injective\",\n    \"strict_pairs_equiv_fin21\",\n    \"EdgeUnitaryTransition\",\n    \"EdgeUnitaryTransition.entry\",\n    \"TransitionFamily\",\n    \"cycShift\",\n    \"NontrivialCyclicInvariance\",\n    \"markerMatrix\",\n    \"markerMatrix_not_nontrivial_cyclic\",\n    \"markerLabeling\",\n    \"markerLabeling_has_no_landing_edge\",\n    \"marker_family_misses_conclusion\",\n    \"landingBool\",\n    \"nonLandingCount\",\n    \"fourier_landing_pigeonhole\",\n    \"landingBool_marker\",\n    \"marker_family_nonLandingCount\",\n    \"marker_family_bound_fails\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/FourierLandingBypass.lean at sha256 cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/FourierLandingBypass.lean\",\n      \"sha256\": \"cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/FourierLandingBypass.lean",
+          "sha256": "cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:FourierLandingBypass",
+        "symbols": [
+          "IsUnitary6",
+          "enumeratedStrictPairs",
+          "enumeratedStrictPairs_length",
+          "enumeratedStrictPairs_length_binom",
+          "strict_pair_cardinality",
+          "enumeratedStrictPairs_nodup",
+          "mem_enumeratedStrictPairs",
+          "ConfigEdge",
+          "fin21_lt_enum_length",
+          "edgePair",
+          "edgePair_mem",
+          "edgePair_strict",
+          "edgeAt",
+          "edgeAt_endpoints_ne",
+          "indexOfEdge",
+          "edgeAt_indexOfEdge",
+          "edgeAt_injective",
+          "strict_pairs_equiv_fin21",
+          "EdgeUnitaryTransition",
+          "EdgeUnitaryTransition.entry",
+          "TransitionFamily",
+          "cycShift",
+          "NontrivialCyclicInvariance",
+          "markerMatrix",
+          "markerMatrix_not_nontrivial_cyclic",
+          "markerLabeling",
+          "markerLabeling_has_no_landing_edge",
+          "marker_family_misses_conclusion",
+          "landingBool",
+          "nonLandingCount",
+          "fourier_landing_pigeonhole",
+          "landingBool_marker",
+          "marker_family_nonLandingCount",
+          "marker_family_bound_fails"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/FourierLandingBypass.lean at sha256 cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/FourierLandingBypass.lean",
+            "sha256": "cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3"
+          }
+        ]
+      },
+      "sha256": "dd75c99c94a7d8a421fadf0a664101cdf6cb17f27c243ca833d1193cd7b419a2"
     }
   ],
-  "current_contract": "780f91e62a2e1261c4bcc48f365be938c7682fc7d18ac82a6295ca1719e336d2",
-  "current_scoring": "fd404c9ff3968a311b761ef1d8a6d72bc74dbf654c9b0a5e216286818b4b154b",
+  "current_contract": "dd75c99c94a7d8a421fadf0a664101cdf6cb17f27c243ca833d1193cd7b419a2",
+  "current_scoring": "8e64d330c4ca0c8798f76a876a982a4c8c1858cc48d96d4d29d6ea0b6122b20b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -285,6 +353,57 @@
       "original_paths": [
         "lean4/FourierLandingBypass.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Math/MUB/FourierLandingBypass.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/FourierLandingBypass.lean\",\n    \"sha256\": \"cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 285,\n    \"size_bytes\": 11001,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 34\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/FourierLandingBypass.lean\",\n      \"sha256\": \"cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/FourierLandingBypass.lean",
+          "sha256": "cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 285,
+          "size_bytes": 11001,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 34
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/FourierLandingBypass.lean",
+            "sha256": "cadb43f097b2ba93b76dc19c931a66fbf3bc29143174aa930f2858588334fcf3"
+          }
+        ]
+      },
+      "sha256": "8e64d330c4ca0c8798f76a876a982a4c8c1858cc48d96d4d29d6ea0b6122b20b"
     }
   ]
 }

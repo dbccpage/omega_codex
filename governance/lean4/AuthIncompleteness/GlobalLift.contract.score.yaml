@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/AuthIncompleteness/GlobalLift.lean",
+  "artifact": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/AuthIncompleteness/GlobalLift.lean",
+      "path": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
       "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
       "language": "Lean 4"
     },
@@ -20,7 +20,7 @@
       "no_source_decider_blocks_total_authorizer"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/AuthIncompleteness/GlobalLift.lean at sha256 9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b.",
+      "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean at sha256 9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -29,13 +29,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/AuthIncompleteness/GlobalLift.lean",
+        "path": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
         "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b"
       }
     ]
   },
-  "current_contract": "8e549735c9090297b12bad57fe944b27581f99ad52a03e7877159bd91965e160",
-  "current_scoring": "04fbdb52e49e4c12bb8bdc38b197f2cab28aa2ff989ca5f16fcf606992d3b144",
+  "current_contract": "279672a670246ef2790a2968d60f22fa577e843d2517258eeb8c8c8aee93d483",
+  "current_scoring": "7709a3ace9d83f3d95fc0cc00cedaa30c1ba429bfbdfbd30a3c676f07f9a6cee",
   "contract_history": [
     {
       "sha256": "b8e79fc3b4b37a57204604ee641436a81b554ca68ad39a4614eccf1ae2f15aa6",
@@ -110,6 +110,46 @@
       "original_paths": [
         "lean4/AuthIncompleteness/GlobalLift.lean"
       ]
+    },
+    {
+      "bytes": 1304,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean\",\n    \"sha256\": \"9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AuthIncompleteness:GlobalLift\",\n  \"symbols\": [\n    \"Decides\",\n    \"NoTotalDecider\",\n    \"ValidityReduction\",\n    \"ClosedUnderReduction\",\n    \"total_authorizer_yields_source_decider\",\n    \"no_source_decider_blocks_total_authorizer\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean at sha256 9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean\",\n      \"sha256\": \"9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
+          "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:GlobalLift",
+        "symbols": [
+          "Decides",
+          "NoTotalDecider",
+          "ValidityReduction",
+          "ClosedUnderReduction",
+          "total_authorizer_yields_source_decider",
+          "no_source_decider_blocks_total_authorizer"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean at sha256 9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
+            "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b"
+          }
+        ]
+      },
+      "sha256": "279672a670246ef2790a2968d60f22fa577e843d2517258eeb8c8c8aee93d483"
     }
   ],
   "scoring_history": [
@@ -208,6 +248,57 @@
       "original_paths": [
         "lean4/AuthIncompleteness/GlobalLift.lean"
       ]
+    },
+    {
+      "bytes": 1194,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean\",\n    \"sha256\": \"9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 104,\n    \"size_bytes\": 4855,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 6\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean\",\n      \"sha256\": \"9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
+          "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 104,
+          "size_bytes": 4855,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 6
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
+            "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b"
+          }
+        ]
+      },
+      "sha256": "7709a3ace9d83f3d95fc0cc00cedaa30c1ba429bfbdfbd30a3c676f07f9a6cee"
     }
   ],
   "legacy_paths": {

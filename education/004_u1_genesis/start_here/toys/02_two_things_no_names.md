@@ -30,12 +30,12 @@ All items below are about the two-position set called Bool in Lean. Its two memb
 
 | Plain statement | Status | Name and file |
 |---|---|---|
-| Two positions are "different" exactly when they are not equal. The same-or-different answer for a pair is unchanged if both are swapped. | PROVED | `difference_correct`, `binary_difference_swap_invariant`, `lean4/PrimitiveDifference.lean` |
-| Any one-coin question whose answer is unchanged by the swap gives the same answer for both coins. | PROVED | `no_invariant_unary_separator`, `lean4/PrimitiveDifference.lean` |
+| Two positions are "different" exactly when they are not equal. The same-or-different answer for a pair is unchanged if both are swapped. | PROVED | `difference_correct`, `binary_difference_swap_invariant`, `fm/lean/PrimitiveDifference.lean` |
+| Any one-coin question whose answer is unchanged by the swap gives the same answer for both coins. | PROVED | `no_invariant_unary_separator`, `fm/lean/PrimitiveDifference.lean` |
 | Each position has one counterpart. Doing it twice returns you. No position is its own counterpart. | PROVED | `counterpart_involution`, `counterpart_ne`, `counterpart_unique`, `no_swap_fixed_participant`, same file |
 | Every map that keeps all the same-or-different answers unchanged (both ways) commutes with taking the counterpart. | PROVED | `counterpart_equivariant`, same file |
-| The only maps that preserve the two-position difference are "leave alone" and "swap". | PROVED | `S2_automorphism_iff`, `lean4/TorsorAndOperations.lean` |
-| With a one-way arrow instead (a pair with a tail and a head), the only map that preserves it is "leave alone". The two ends are then distinguishable. | PROVED | `D2_automorphism_trivial`, `lean4/TorsorAndOperations.lean` |
+| The only maps that preserve the two-position difference are "leave alone" and "swap". | PROVED | `S2_automorphism_iff`, `fm/lean/TorsorAndOperations.lean` |
+| With a one-way arrow instead (a pair with a tail and a head), the only map that preserves it is "leave alone". The two ends are then distinguishable. | PROVED | `D2_automorphism_trivial`, `fm/lean/TorsorAndOperations.lean` |
 | The two-element group (leave alone, swap) acts on the two positions. The swap leaves no position where it was, and any position reaches any other. The step from x to y is unique, and it is the same step if you swap both. | PROVED | `c2Act_free`, `c2Act_transitive`, `c2Displacement_spec`, `c2Displacement_unique`, `c2Displacement_swap_invariant`, same file |
 | A position pair is "different" exactly when its step is the swap. | PROVED | `c2Displacement_nonid_iff_S2`, same file |
 | The starting assumptions (Lean core as the host, an admitted different pair, and for the torsor file a symmetric closure and composition of maps) are taken on purpose. | ADMITTED | listed as unpriced inputs for DER-01 and DER-02 in `dag/derivation_dag.json` |

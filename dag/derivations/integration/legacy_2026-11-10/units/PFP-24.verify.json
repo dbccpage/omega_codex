@@ -2,7 +2,7 @@
  "corrections": [
   {"id": "PFP-24/reentry-composition-and-budget", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "FaithfulRepresentation.GuardedStep fixes spent+1 (unit Nat cost); reentry_budget_bound is the unit case only. Source's cost>=delta>0, floor(B/delta) bound is not in Omega; composition part is."},
-  {"id": "PFP-24/k-cycle-weighted-l1-lightest-edge", "field": "omega_counterpart", "old": "CycleQuotient.closed_cycle_coboundary_zero; WdpBatch4.weighted_l1_weak_duality_triangle (k=3)", "new": "add lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (DER-50)",
+  {"id": "PFP-24/k-cycle-weighted-l1-lightest-edge", "field": "omega_counterpart", "old": "CycleQuotient.closed_cycle_coboundary_zero; WdpBatch4.weighted_l1_weak_duality_triangle (k=3)", "new": "add fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (DER-50)",
    "evidence": "WdpBatch9 proves lightest-edge concentration for k=4, nonneg residuals, strict-min edge. Mapper's 'no lightest-edge attainment in Omega' is wrong for k=4; general k is still absent, so INTEGRATE_LEAN stays."},
   {"id": "PFP-24/terminalizer-policy-not-typechecked", "field": "omega_counterpart", "old": "none", "new": "doc: research/reviews/tfqm-proof-review-status.json entry Imported/LegacyTopLevel/TerminalizerPolicy.lean (not_yet_proof_reviewed)",
    "evidence": "Omega already inventories a TerminalizerPolicy.lean as not proof-reviewed; the ledger note should annotate that row (confirm sha matches the_symbol_game@52cb545) instead of starting a new one."},

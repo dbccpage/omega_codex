@@ -19,7 +19,7 @@ ledger_rows:
   - "N03"
   - "N05"
 lean_module: "WitnessedDifference.PointedInitiality"
-lean_file: "lean4/WitnessedDifference/PointedInitiality.lean"
+lean_file: "fm/lean/PointedInitiality.lean"
 receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json"
 lean_theorems:
   - "hom_ext"
@@ -84,7 +84,7 @@ Node `DER-102` (`L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2`), bucket `DERIVED`,
 
 The statement field of the node in `dag/derivation_dag.json`, verbatim:
 
-> In lean4/WitnessedDifference/PointedInitiality.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCats.lean and textbook/audit/probes/D/cats_probe.lean; formal distinction, not an obstruction, operational specification or performed witnessing): objects are pointed witnessed relations (carrier, relation, two designated points, one asserted edge between them; named admitted signature) and morphisms preserve both points and the relation. The oriented two-point object d2 has exactly one morphism into every object, existence and uniqueness, with no irreflexivity assumed (d2_initial, d2_unique_endo); with irreflexivity the unique map is injective (d2_map_injective) and without it the one-point reflexive target collapses it (d2_map_not_injective_into_loop). The symmetric two-point object has no morphism to d2 and is not weakly initial (s2_no_hom_to_d2, s2_not_initial); wideObj (n+1) on Fin (n+3) has two distinct morphisms to d2 and is not initial (wideHomA_ne_wideHomB, larger_not_initial, wideObj_succ_two_distinct); the only endomorphism of d2 or of s2 is the identity, and the Bool swap preserves S2 but is not a morphism (pointed_rigid, swap_preserves_s2, swap_not_hom_s2). New relative to the source: the carrier of any initial object is in bijection with Bool by explicit inverse maps taken from the unique morphisms to and from d2, matching the designated points, with no choice (initial_carrier_bool, initial_unique_endo, initial_a_ne_b, initial_edge_iff, initial_toBool_unique). Correction to the legacy paper sentence that every structure from ptd_on_every_larger_carrier admits two distinct morphisms out: wideObj 0 on the two-point carrier Fin 2 is initial, so the sentence fails at n = 0, and wideObj n is initial exactly when n = 0 (wideObj_zero_initial, wideObj_zero_morphisms_equal, wideObj_initial_iff, wideObj_irrefl, ptd_on_every_larger_carrier). Differs from D2_initial_pointed in lean4/TorsorAndOperations.lean, which is existence only, on Bool relation tables, and needs R x x = false. Task for the cardinality statement: map uniquely into every object; comparison class: all pointed witnessed relations on Type; no cost measure. Left out: faithful-presentation category of bigObj3, irreflexive and symmetric full subcategories, d2Swap_initial.
+> In fm/lean/PointedInitiality.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCats.lean and textbook/audit/probes/D/cats_probe.lean; formal distinction, not an obstruction, operational specification or performed witnessing): objects are pointed witnessed relations (carrier, relation, two designated points, one asserted edge between them; named admitted signature) and morphisms preserve both points and the relation. The oriented two-point object d2 has exactly one morphism into every object, existence and uniqueness, with no irreflexivity assumed (d2_initial, d2_unique_endo); with irreflexivity the unique map is injective (d2_map_injective) and without it the one-point reflexive target collapses it (d2_map_not_injective_into_loop). The symmetric two-point object has no morphism to d2 and is not weakly initial (s2_no_hom_to_d2, s2_not_initial); wideObj (n+1) on Fin (n+3) has two distinct morphisms to d2 and is not initial (wideHomA_ne_wideHomB, larger_not_initial, wideObj_succ_two_distinct); the only endomorphism of d2 or of s2 is the identity, and the Bool swap preserves S2 but is not a morphism (pointed_rigid, swap_preserves_s2, swap_not_hom_s2). New relative to the source: the carrier of any initial object is in bijection with Bool by explicit inverse maps taken from the unique morphisms to and from d2, matching the designated points, with no choice (initial_carrier_bool, initial_unique_endo, initial_a_ne_b, initial_edge_iff, initial_toBool_unique). Correction to the legacy paper sentence that every structure from ptd_on_every_larger_carrier admits two distinct morphisms out: wideObj 0 on the two-point carrier Fin 2 is initial, so the sentence fails at n = 0, and wideObj n is initial exactly when n = 0 (wideObj_zero_initial, wideObj_zero_morphisms_equal, wideObj_initial_iff, wideObj_irrefl, ptd_on_every_larger_carrier). Differs from D2_initial_pointed in fm/lean/TorsorAndOperations.lean, which is existence only, on Bool relation tables, and needs R x x = false. Task for the cardinality statement: map uniquely into every object; comparison class: all pointed witnessed relations on Type; no cost measure. Left out: faithful-presentation category of bigObj3, irreflexive and symmetric full subcategories, d2Swap_initial.
 
 ### 1.3 What is supplied
 
@@ -133,13 +133,13 @@ The cardinality statement of item 6 is stated with its frame, as the DAG stateme
 - A derivation of the pointing, of the asserted pair or of the signature. They are supplied.
 - Initiality for any other class of maps (see DER-335) or any other class of objects.
 - Left out of the reconstruction, as the DAG statement lists: the faithful-presentation category of `bigObj3`, the irreflexive and symmetric full subcategories, and `d2Swap_initial`.
-- This node differs from `D2_initial_pointed` in `lean4/TorsorAndOperations.lean` (DER-02), which is existence only, on Bool relation tables, and needs `R x x = false`. Neither statement is derived from the other here.
+- This node differs from `D2_initial_pointed` in `fm/lean/TorsorAndOperations.lean` (DER-02), which is existence only, on Bool relation tables, and needs `R x x = false`. Neither statement is derived from the other here.
 
 ## §2. Formal Proof Correspondence
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.PointedInitiality`, file `lean4/WitnessedDifference/PointedInitiality.lean`.
+- **Module**: `WitnessedDifference.PointedInitiality`, file `fm/lean/PointedInitiality.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
 - **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a` (equal to the SHA-256 of the file when this paper was written).

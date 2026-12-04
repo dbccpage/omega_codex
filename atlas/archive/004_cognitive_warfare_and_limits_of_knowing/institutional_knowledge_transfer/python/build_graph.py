@@ -198,10 +198,10 @@ def make():
             c["gap_ids"].append(oid);c["dependency_edge_ids"].append(edge(oid,c["new_graph_node_id"],"proposed-bridge",criterion,False))
     # Explicit objects referred to in actual proof bodies. A witnessed relation is a separate start.
     objects=[
-      ("CASES","Listed local cases and equality","definition","lean4/RetentionAndRefusal.lean","IK-CLM-0202"),
-      ("DIFFERENCE","A relation with two witnessed endpoints","primitive","lean4/PrimitiveDifference.lean","IK-CLM-0203"),
-      ("CONFLICT","Conflict between retained symbols","definition","lean4/WitnessedDifference/SequentialRetention.lean","IK-CLM-0227"),
-      ("PROFILE","Specified family of readouts","definition","lean4/SideRecordMinimum.lean","IK-CLM-0207"),
+      ("CASES","Listed local cases and equality","definition","fm/lean/RetentionAndRefusal.lean","IK-CLM-0202"),
+      ("DIFFERENCE","A relation with two witnessed endpoints","primitive","fm/lean/PrimitiveDifference.lean","IK-CLM-0203"),
+      ("CONFLICT","Conflict between retained symbols","definition","fm/lean/Math/WitnessedDifference/SequentialRetention.lean","IK-CLM-0227"),
+      ("PROFILE","Specified family of readouts","definition","fm/lean/Math/InformationTheory/SideRecordMinimum.lean","IK-CLM-0207"),
     ]
     for key,lab,kind,p,cl in objects:
         a=node("IK-OBJ-"+key,kind,lab,4,"SUPPLIED",source={"path":p})

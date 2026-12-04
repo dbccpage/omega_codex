@@ -3,7 +3,7 @@
     {
       "content_sha256": "a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
       "role": "document_reference"
     }
   ],
@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Finite replay: 787 rows of finite FTC identities and error bounds over Q agree with FundamentalCalculus definitions Read in lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean (sha256 a950bc0e9156), checkTable. A check exists (lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f694b4a33aee48949924d7f64026cefd155b268a7bac4e52b983d9c16ff6e905",
+  "statement": "Recovered claim (low value): Finite replay: 787 rows of finite FTC identities and error bounds over Q agree with FundamentalCalculus definitions Read in fm/lean/ProofChecks/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean (sha256 a950bc0e9156), checkTable. A check exists (fm/lean/ProofChecks/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "86cb937b19d4b075d3bf3037daf30f954e916a01775159740b9b72a7d033fda5",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/HigherStageCensus.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/HigherStageCensus.lean",
       "kind": "lean_decl",
       "module": "Reasoning.HigherStageCensus",
       "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/HigherStageCensus.json",

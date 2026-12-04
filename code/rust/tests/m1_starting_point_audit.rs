@@ -1401,7 +1401,7 @@ fn group_c_pr197_rational_lorentz_boost_custody_audit() {
     let root = repo_root();
     let pr197_files: [(&str, &str, usize, &[&str]); 3] = [
         (
-            "lean4/WitnessedDifference/RationalLorentzBoost.lean",
+            "fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean",
             "e9f5a0d7fac5cb42d046a2c1c58ad736b3ad173e8daf7aed27ab437c204a5521",
             45,
             &[
@@ -1846,10 +1846,10 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
         let id = n.get("id").and_then(Json::as_str).unwrap();
         assert!(by_id.insert(id, n).is_none(), "duplicate node id {id}");
         if let Some(lf) = n.get("artifacts").and_then(|a| a.get("lean_file")).and_then(Json::as_str) {
-            if lf == "lean4/IncidenceIdentity.lean" {
+            if lf == "fm/lean/IncidenceIdentity.lean" {
                 assert_eq!(id, "DER-9140", "unexpected owner for IncidenceIdentity");
             }
-            if lf == "lean4/WitnessedDifference/RationalLorentzBoost.lean" {
+            if lf == "fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean" {
                 assert_eq!(id, "DER-9708", "unexpected owner for RationalLorentzBoost");
             }
         }
@@ -1867,8 +1867,8 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
         let thms = art.get("lean_theorems").unwrap().as_string_list().unwrap();
         assert_eq!(thms.len(), expected_theorems);
     };
-    check_derived("DER-384", "lean4/WitnessedDifference/ClockComparison.lean", 28);
-    check_derived("DER-9140", "lean4/IncidenceIdentity.lean", 17);
+    check_derived("DER-384", "fm/lean/WitnessedDifference/ClockComparison.lean", 28);
+    check_derived("DER-9140", "fm/lean/IncidenceIdentity.lean", 17);
     let incidence = by_id["DER-9140"].get("artifacts").unwrap();
     assert_eq!(
         incidence.get("receipt_json").and_then(Json::as_str),
@@ -1886,7 +1886,7 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
         .as_string_list()
         .unwrap()
         .contains(&"dag/derivations/09_information/der_9140_incidence_identity.md"));
-    check_derived("DER-53", "lean4/WitnessedDifference/DiscreteGaussBonnet.lean", 15);
+    check_derived("DER-53", "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean", 15);
     check_derived(
         "TFQ-0682",
         "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
@@ -2089,8 +2089,8 @@ const EXPECTED_EXECUTED_CHECK_IDS: [&str; 14] = [
 const REQUIRED_BOUND_FILES: [&str; 12] = [
     "docs/u0_to_clock_starting_point.md",
     "code/rust/tests/m1_starting_point_audit.rs",
-    "lean4/WitnessedDifference/ClockComparison.lean",
-    "lean4/WitnessedDifference/RationalLorentzBoost.lean",
+    "fm/lean/WitnessedDifference/ClockComparison.lean",
+    "fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean",
     "code/rust/tests/rational_lorentz_boost.rs",
     "docs/rational_lorentz_boost.md",
     "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
@@ -2496,7 +2496,7 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
     );
 
     // Cross-check cited Lean declarations against live `.lean` sources on disk.
-    let inc_src = fs::read_to_string(root.join("lean4/IncidenceIdentity.lean")).unwrap();
+    let inc_src = fs::read_to_string(root.join("fm/lean/IncidenceIdentity.lean")).unwrap();
     for (src_decl, doc_sym) in [
         ("inductive Identified", "Identified"),
         ("def cycleLinks", "cycleLinks"),
@@ -2504,7 +2504,7 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
         assert!(inc_src.contains(src_decl), "IncidenceIdentity.lean missing '{src_decl}'");
         assert!(doc_text.contains(doc_sym), "{doc_rel} must cite '{doc_sym}'");
     }
-    let obs_src = fs::read_to_string(root.join("lean4/WitnessedDifference/Observer.lean")).unwrap();
+    let obs_src = fs::read_to_string(root.join("fm/lean/WitnessedDifference/Observer.lean")).unwrap();
     for (src_decl, doc_sym) in [
         ("structure Memory", "Memory"),
         ("retrieve_store :", "retrieve_store"),
@@ -2513,9 +2513,9 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
         assert!(doc_text.contains(doc_sym), "{doc_rel} must cite '{doc_sym}'");
     }
     let cc_src =
-        fs::read_to_string(root.join("lean4/WitnessedDifference/ClockComparison.lean")).unwrap();
+        fs::read_to_string(root.join("fm/lean/WitnessedDifference/ClockComparison.lean")).unwrap();
     let rlb_src = fs::read_to_string(
-        root.join("lean4/WitnessedDifference/RationalLorentzBoost.lean"),
+        root.join("fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean"),
     )
     .unwrap();
     for cc_decl in [
@@ -2899,7 +2899,7 @@ fn group_d_live_lean_axiom_and_type_audit_matches_receipt() {
     );
 
     let out_rlb = Command::new("lake")
-        .args(["env", "lean", "lean4/WitnessedDifference/RationalLorentzBoost.lean"])
+        .args(["env", "lean", "fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean"])
         .current_dir(&root)
         .output()
         .expect("failed to execute `lake env lean` for RationalLorentzBoost");

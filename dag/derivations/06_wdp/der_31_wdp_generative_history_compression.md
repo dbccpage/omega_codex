@@ -60,14 +60,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-31` (`WDP-GENERATIVE-HISTORY-COMPRESSION`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/GenerativeHistoryCompression.lean, establishes the free path category Path over a TransitionSystem (Path.nil_comp, Path.comp_nil, Path.comp_assoc, replay_transitionEvents, transitionEvents_comp), unique functorial catamorphism folding into any CategoryTarget (Path.fold_comp, Path.fold_unique), question-preserving contextual equivalence ContextEq as the greatest congruence preserving Question.ask (contextEq_refl, contextEq_symm, contextEq_trans, contextEq_preserves_question, contextEq_prefix, contextEq_suffix, greatest_question_preserving_congruence), the compressed history quotient CompressedHistory with induced composition and question factorization (compressed_left_identity, compressed_right_identity, compressed_associative, contextEq_iff_equal_compressed_classes, compressedAsk_mk), and vertex-boundary telescoping across composable paths and parallel 2-cells (Path.vertexBoundary_telescopes, parallel_comparison_boundary_zero).
+In fm/lean/GenerativeHistoryCompression.lean, establishes the free path category Path over a TransitionSystem (Path.nil_comp, Path.comp_nil, Path.comp_assoc, replay_transitionEvents, transitionEvents_comp), unique functorial catamorphism folding into any CategoryTarget (Path.fold_comp, Path.fold_unique), question-preserving contextual equivalence ContextEq as the greatest congruence preserving Question.ask (contextEq_refl, contextEq_symm, contextEq_trans, contextEq_preserves_question, contextEq_prefix, contextEq_suffix, greatest_question_preserving_congruence), the compressed history quotient CompressedHistory with induced composition and question factorization (compressed_left_identity, compressed_right_identity, compressed_associative, contextEq_iff_equal_compressed_classes, compressedAsk_mk), and vertex-boundary telescoping across composable paths and parallel 2-cells (Path.vertexBoundary_telescopes, parallel_comparison_boundary_zero).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S3_endomorphism_composition`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.GenerativeHistoryCompression`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.GenerativeHistoryCompression` (`lean4/WitnessedDifference/GenerativeHistoryCompression.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/generative_history.py`.
+Establish and check the invariant declarations in `WitnessedDifference.GenerativeHistoryCompression` (`fm/lean/GenerativeHistoryCompression.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/generative_history.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.GenerativeHistoryCompression` (`21` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/generative_history.py` within the declared finite discrete model.
@@ -81,7 +81,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Generativ
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GenerativeHistoryCompression`
-- **Source File**: `lean4/WitnessedDifference/GenerativeHistoryCompression.lean`
+- **Source File**: `fm/lean/GenerativeHistoryCompression.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_generative_history_compression_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

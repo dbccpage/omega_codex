@@ -7,7 +7,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrICountGap"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrICountGap.lean",
+        "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "LggrE2Mutant.lean",
     )
 };
@@ -93,7 +93,7 @@ fn e2_exact_source_correspondence_and_custody() {
     let source=norm("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean");
     let copied = &source[source.find("def isLocalGreenTriple").unwrap()
         ..source.find("def singletonAllGreen").unwrap()];
-    let target = norm("lean4/WitnessedDifference/LggrICountGap.lean");
+    let target = norm("fm/lean/WitnessedDifference/LggrICountGap.lean");
     let active =
         &target[target.find("def isLocalGreenTriple").unwrap()..target.find("end Source").unwrap()];
     assert_eq!(copied.trim(), active.trim());

@@ -259,7 +259,7 @@
     "status": "prose_only",
     "statement": "Weighted L1 dual feasibility is d^T y = 0 and |y_i| <= w_i; <y,omega> is a lower bound, and equality certifies optimality only after both feasibilities are checked.",
     "admissions": [],
-    "omega_counterpart": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality (triangle); DualWitnessCertificateCore only stores weak_duality as a supplied field",
+    "omega_counterpart": "fm/lean/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality (triangle); DualWitnessCertificateCore only stores weak_duality as a supplied field",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -333,7 +333,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality (triangle only); general case is PFP-13 slice general_finite_certificate_optimality"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality (triangle only); general case is PFP-13 slice general_finite_certificate_optimality"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -377,7 +377,7 @@
   "title": "Observer coverage bound and blind-mode countermodels",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/ObserverCoverage.lean"
+   "fm/lean/Math/WitnessedDifference/ObserverCoverage.lean"
   ],
   "unit_slices": [
    {
@@ -394,7 +394,7 @@
      "DER-69"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/SemiringTransport.lean"
+     "fm/lean/Math/WitnessedDifference/SemiringTransport.lean"
     ],
     "est_decls": 8
    },
@@ -405,7 +405,7 @@
     "goal": "Prove the weighted raw-norm coordinate bound under joint adequacy, the blind-mode transfer countermodel, the ceiling lemmas, and that a quotient residual gives no raw bound (one-edge exact shift).",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/ObserverCoverage.lean"
+     "fm/lean/Math/WitnessedDifference/ObserverCoverage.lean"
     ],
     "dag_attach": [
      "DER-69"
@@ -501,7 +501,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FunctionalClassification.lean:BlindSpot, linked_blind_spot (single observer only)"
+     "ref": "fm/lean/Math/WitnessedDifference/FunctionalClassification.lean:BlindSpot, linked_blind_spot (single observer only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -531,7 +531,7 @@
     "admissions": [
      "exact Fraction residual check; LP observer is illustrative float"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/DistinctImageCompletion.lean:quotient_row_hides_realizable_defect (same pattern, different carrier)",
+    "omega_counterpart": "fm/lean/ProofChecks/WitnessedDifference/DistinctImageCompletion.lean:quotient_row_hides_realizable_defect (same pattern, different carrier)",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -575,7 +575,7 @@
   "title": "Adaptive query budget, depth 2 vs 3",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/AdaptiveQueryBudget.lean"
+   "fm/lean/Math/WitnessedDifference/AdaptiveQueryBudget.lean"
   ],
   "unit_slices": [
    {
@@ -585,7 +585,7 @@
     "goal": "Core-only reconstruction of possible_iff_bounded_plan over List worlds with leaf soundness, plus the Fin 4 fixture showing adaptive depth 2 vs non-adaptive 3.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/AdaptiveQueryBudget.lean",
+     "fm/lean/Math/WitnessedDifference/AdaptiveQueryBudget.lean",
      "docs/wdp_adaptive_query_budget_verification.json",
      "dag node NEW-A01"
     ],
@@ -632,7 +632,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_adaptive_transcript_indistinguishable (adaptive non-improvement, different statement)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch6.lean:toric_adaptive_transcript_indistinguishable (adaptive non-improvement, different statement)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -732,7 +732,7 @@
   "title": "Greatest sound report-only acceptor; k-pair error floor (minimax part duplicates ComponentReports.fiber_diameter_le: cite, do not re-prove)",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean"
+   "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean"
   ],
   "unit_slices": [
    {
@@ -788,8 +788,8 @@
      "TFQ-0626"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/ComponentReports.lean",
-     "lean4/WitnessedDifference/ProposalAdmissionBridge.lean"
+     "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
+     "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean"
     ],
     "est_decls": 9
    }
@@ -809,7 +809,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only, Int pseudometric)"
+     "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only, Int pseudometric)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -862,7 +862,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower half only)"
+     "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower half only)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -880,7 +880,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision (qualitative form)"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision (qualitative form)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -896,7 +896,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
+     "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -928,7 +928,7 @@
      "Int targets",
      "a+b even for attainment"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le,strict_gap_forces_equivalence,equality_threshold_countermodel; lean4/WitnessedDifference/LocalObservationCompletion.lean:common_report_error",
+    "omega_counterpart": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:fiber_diameter_le,strict_gap_forces_equivalence,equality_threshold_countermodel; fm/lean/Math/WitnessedDifference/LocalObservationCompletion.lean:common_report_error",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -997,7 +997,7 @@
   "title": "Report-grounded improvement plus charged horizon (needs pigeonhole_inj_le from ProfilePreorderAndGenerator, so a root lean_lib)",
   "depends_on": "-",
   "targets": [
-   "lean4/ReportGroundedImprovement.lean"
+   "fm/lean/Math/Order/ReportGroundedImprovement.lean"
   ],
   "unit_slices": [
    {
@@ -1109,7 +1109,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (Nat-indexed form)"
+     "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (Nat-indexed form)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1188,7 +1188,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:strict_refinement_count_lower_bound"
+     "ref": "fm/lean/FiniteDistinction.lean:strict_refinement_count_lower_bound"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -1217,7 +1217,7 @@
   "title": "Harary balance plus n-cycle parity and F2 triangle minimum",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/SignedGraphBalance.lean"
+   "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean"
   ],
   "unit_slices": [
    {
@@ -1227,7 +1227,7 @@
     "goal": "On a finite edge list (loops, multi-edges) prove a Bool vertex gauge exists iff every closed walk has even parity, given root paths; fixtures: odd self-loop, all-positive triangle, (1,1,0).",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/SignedGraphBalance.lean",
+     "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean",
      "docs/wdp_signed_graph_balance_verification.json",
      "dag node addition (DER-next) extending DER-64 / DER-13"
     ],
@@ -1248,7 +1248,7 @@
     "goal": "Add TFI two-site identity-gauge fixture and a gauge-or-odd-cycle certificate statement to the PFP-16 SignedGraphBalance module.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/SignedGraphBalance.lean (fixtures section)"
+     "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean (fixtures section)"
     ],
     "dag_attach": [],
     "depends_on_omega": [
@@ -1284,7 +1284,7 @@
     "goal": "Prove that for every s : Fin 3 -> Bool the residual (1,1,1) xor d0 s has weight >= 1, and weight 1 is attained; task: AFM bonds, class: all 8 spins, cost: Hamming weight.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/LocalGlobalObstruction.lean (append) or lean4/WitnessedDifference/F2TriangleFrustration.lean"
+     "fm/lean/Math/Algebra/LocalGlobalObstruction.lean (append) or lean4/WitnessedDifference/F2TriangleFrustration.lean"
     ],
     "dag_attach": [
      "DER-30",
@@ -1345,7 +1345,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (C3 only)"
+     "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (C3 only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1380,7 +1380,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction; lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+     "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction; fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1396,7 +1396,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (TFQ-0627)"
+     "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (TFQ-0627)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1414,7 +1414,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (Int L1 analogue)"
+     "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (Int L1 analogue)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1448,7 +1448,7 @@
   "title": "Sign-reversing involution cancellation (total and partial)",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/InvolutionCancellation.lean"
+   "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean"
   ],
   "unit_slices": [
    {
@@ -1458,7 +1458,7 @@
     "goal": "Prove that an involutive, fixed-point-free, sign-reversing, weight-preserving map on a finite list makes the signed sum over it zero; add the +2,-1,-1 countermodel (zero total, no pairing).",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/InvolutionCancellation.lean",
+     "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean",
      "docs/wdp_involution_cancellation_verification.json"
     ],
     "dag_attach": [
@@ -1476,7 +1476,7 @@
     "goal": "For a finite list with signs and weights, a fixed-point-free involution on S0 that reverses sign and keeps weight, plus nonnegative survivors, gives total = survivor sum >= 0; fixture p,n,s.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/InvolutionCancellation.lean (section partial, with PFP-16 slice)"
+     "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean (section partial, with PFP-16 slice)"
     ],
     "dag_attach": [
      "DER-91"
@@ -1500,7 +1500,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:ite_pair_cancel (single pair only)"
+     "ref": "fm/lean/GeneralBoundaryCancellation.lean:ite_pair_cancel (single pair only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
@@ -1543,7 +1543,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (pairwise cancellation for boundary terms only)"
+     "ref": "fm/lean/GeneralBoundaryCancellation.lean (pairwise cancellation for boundary terms only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1583,7 +1583,7 @@
   "title": "Detector admission Lemmas A-C (Nat n only; t=5/2 stays prose)",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean"
+   "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean"
   ],
   "unit_slices": [
    {
@@ -1897,7 +1897,7 @@
   "title": "Kernel join and alignment, reusing ObserverResolution.KernelLe",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/KernelJoin.lean"
+   "fm/lean/Math/WitnessedDifference/KernelJoin.lean"
   ],
   "unit_slices": [
    {
@@ -1907,7 +1907,7 @@
     "goal": "Join of two kernels, its quotient as greatest common invariant, nontriviality iff join not total, Fin 3 total-join countermodel, alignment repair/failure, non-identifiability of KerLE.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/KernelJoin.lean",
+     "fm/lean/Math/WitnessedDifference/KernelJoin.lean",
      "docs/wdp_kernel_join_verification.json",
      "dag node NEW-A02 (DERIVED)"
     ],
@@ -1932,7 +1932,7 @@
      "inductive Join (EqvGen-style)",
      "Quot, Quot.sound"
     ],
-    "omega_counterpart": "lean_decl lean4/WitnessedDifference/ObserverResolution.lean:KernelLe, observer_kernel_preorder (order only, no join)",
+    "omega_counterpart": "lean_decl fm/lean/Math/WitnessedDifference/ObserverResolution.lean:KernelLe, observer_kernel_preorder (order only, no join)",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -1951,7 +1951,7 @@
      "carrier Fin 3",
      "chosen partitions"
     ],
-    "omega_counterpart": "lean_decl lean4/OccurrenceLadder.lean:mergeA, mergeB, bit_cuts_incomparable (same Fin 3 partitions up to relabelling; proves incomparability only)",
+    "omega_counterpart": "lean_decl fm/lean/Studies/OccurrenceLadder.lean:mergeA, mergeB, bit_cuts_incomparable (same Fin 3 partitions up to relabelling; proves incomparability only)",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -1990,7 +1990,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision (same collision pattern)"
+     "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:report_collision (same collision pattern)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2009,7 +2009,7 @@
   "title": "Annulus: closed but not exact, minimum L1 repair 9",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/AnnulusRepairMinimum.lean"
+   "fm/lean/Math/WitnessedDifference/AnnulusRepairMinimum.lean"
   ],
   "unit_slices": [
    {
@@ -2019,7 +2019,7 @@
     "goal": "Instantiate Obstruction weak duality on the 6-triangle annulus: closed on every face, circulation 3, matching primal a and dual y prove min unit L1 repair = 9 over all Int potentials.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+     "fm/lean/Math/WitnessedDifference/AnnulusRepairMinimum.lean",
      "docs/wdp_annulus_repair_minimum_verification.json",
      "dag node NEW-A01 (DERIVED)"
     ],
@@ -2049,7 +2049,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal (generic; no annulus instance)"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal (generic; no annulus instance)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2085,7 +2085,7 @@
   "title": "Record-relative determination operator",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/RecordDetermination.lean"
+   "fm/lean/Math/WitnessedDifference/RecordDetermination.lean"
   ],
   "unit_slices": [
    {
@@ -2095,7 +2095,7 @@
     "goal": "Define Determined r p x on record fibers; prove factivity, positive introspection, own-record determination, refinement monotonicity and gate-soundness-implies-fiber-determination.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/RecordDetermination.lean",
+     "fm/lean/Math/WitnessedDifference/RecordDetermination.lean",
      "docs/wdp_record_determination_verification.json",
      "dag node NEW-A03 (DERIVED)"
     ],
@@ -2175,7 +2175,7 @@
   "title": "Correct the WdpBatch2 RP^2 docstring (H^2(RP^2;Z)=Z/2) and re-receipt; also tie rp2TotalBoundary to the table if cheap",
   "depends_on": "A10 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/WdpBatch2.lean (docstring, plus at most one new theorem)",
+   "fm/lean/Math/WitnessedDifference/WdpBatch2.lean (docstring, plus at most one new theorem)",
    "docs/<its receipt>"
   ],
   "unit_slices": [
@@ -2186,7 +2186,7 @@
     "goal": "Fix WdpBatch2.lean: rp2_delta1_double_right_inverse gives a right inverse over Q, not Int; H^2(RP2;Z)=Z/2, as the same file's mod-2 lemmas and C019 mode Z show. Cite C019 in the TFQ-0549 ledger.",
     "kind": "doc_ledger",
     "target_paths": [
-     "lean4/WitnessedDifference/WdpBatch2.lean (docstring only)",
+     "fm/lean/Math/WitnessedDifference/WdpBatch2.lean (docstring only)",
      "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md"
     ],
     "dag_attach": [
@@ -2232,7 +2232,7 @@
   "title": "Tseitin handshake parity",
   "depends_on": "A03 (merged, DER-116)",
   "targets": [
-   "lean4/WitnessedDifference/TseitinParity.lean"
+   "fm/lean/Math/WitnessedDifference/TseitinParity.lean"
   ],
   "unit_slices": [
    {
@@ -2270,7 +2270,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
@@ -2329,7 +2329,7 @@
      "TFQ-0544"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/Obstruction.lean"
+     "fm/lean/Math/WitnessedDifference/Obstruction.lean"
     ],
     "est_decls": 0
    }
@@ -2345,7 +2345,7 @@
      "certificates supplied, not searched",
      "strictly positive rational weights"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound,matching_certificate_is_optimal",
+    "omega_counterpart": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound,matching_certificate_is_optimal",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -2386,7 +2386,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
     },
     "verdict": "INTEGRATE_CHECK",
     "verifier_corrections": []
@@ -2403,7 +2403,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, triangle_l1_weak_duality_bound"
+     "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, triangle_l1_weak_duality_bound"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2465,7 +2465,7 @@
     ],
     "omega_counterpart": {
      "kind": "dag_node",
-     "ref": "TFQ-0549 (lean4/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
+     "ref": "TFQ-0549 (fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
     },
     "verdict": "INTEGRATE_CHECK",
     "verifier_corrections": []
@@ -2479,7 +2479,7 @@
     "admissions": [
      "witness taken from computed U, not independently re-checked against d2"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_boundary",
+    "omega_counterpart": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_boundary",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -2502,7 +2502,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
     },
     "verdict": "INTEGRATE_CHECK",
     "verifier_corrections": []
@@ -2538,7 +2538,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:finite_obstruction_certificate_complete"
+     "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:finite_obstruction_certificate_complete"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -2557,7 +2557,7 @@
   "title": "Evaluator gluing defect, split into the Bool core and the carrier-mixing part",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/EvaluatorGluingDefect.lean"
+   "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean"
   ],
   "unit_slices": [
    {
@@ -2567,7 +2567,7 @@
     "goal": "Reconstruct Δ_E = eg − e1e2 trichotomy, count-gap and moment identities, cancellation and dashboard countermodels, diagnostic-packet ladder, Bool-key minimum, and carrier-mixing forced NGD.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+     "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
      "docs/wdp_evaluator_gluing_defect_verification.json",
      "dag node DER-95 (new)"
     ],
@@ -2773,7 +2773,7 @@
   "title": "Completion-relative 2-adic obstruction: thread with no integer lift",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/CompletionRelativeObstruction.lean"
+   "fm/lean/Math/WitnessedDifference/CompletionRelativeObstruction.lean"
   ],
   "unit_slices": [
    {
@@ -2783,7 +2783,7 @@
     "goal": "Reconstruct 3x_n+1=(−2)^n, stage compatibility, no integral global solution, and the stagewise moving-witness iff for finite descent.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/CompletionRelativeObstruction.lean",
+     "fm/lean/Math/WitnessedDifference/CompletionRelativeObstruction.lean",
      "dag node DER-97 (new)"
     ],
     "dag_attach": [
@@ -2826,7 +2826,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
+     "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2859,7 +2859,7 @@
   "title": "Mermin p* / Q58 CF tables in Lean, by decide on an Int scale",
   "depends_on": "A09 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/CfNegativeMassFixtures.lean"
+   "fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean"
   ],
   "unit_slices": [
    {

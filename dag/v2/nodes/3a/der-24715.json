@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeTwo/Gram.lean",
+      "file": "fm/lean/Math/Reasoning/GradeTwo/Gram.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.Gram",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/Gram.replay-2026-11-24.json",

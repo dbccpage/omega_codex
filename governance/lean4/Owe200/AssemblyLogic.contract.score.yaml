@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/AssemblyLogic.lean",
+  "artifact": "fm/lean/Math/Owe200/AssemblyLogic.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/AssemblyLogic.lean",
+      "path": "fm/lean/Math/Owe200/AssemblyLogic.lean",
       "sha256": "911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "five_on_terms"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/AssemblyLogic.lean at sha256 911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37.",
+      "Source identity and static declaration census bound to fm/lean/Math/Owe200/AssemblyLogic.lean at sha256 911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,13 +47,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/AssemblyLogic.lean",
+        "path": "fm/lean/Math/Owe200/AssemblyLogic.lean",
         "sha256": "911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37"
       }
     ]
   },
-  "current_contract": "40c14b038d208b30e03180bf2dddff876f3d041efe002a1ccbe241546b6bceb6",
-  "current_scoring": "6022d7cd4c09a4541505fc746556796673992b9716e06106a40ff4d8e3aee153",
+  "current_contract": "d1f1fdcda2c03cd551a8fc55b17b268ac116a43ec53d4eb644971ad666664d17",
+  "current_scoring": "c6ac3177dd59d99a361d15a370a3811ef12c0e646e34fbef90b416ecc81b9fb1",
   "contract_history": [
     {
       "sha256": "40c14b038d208b30e03180bf2dddff876f3d041efe002a1ccbe241546b6bceb6",
@@ -112,6 +112,64 @@
       "original_paths": [
         "lean4/Owe200/AssemblyLogic.lean"
       ]
+    },
+    {
+      "bytes": 1461,
+      "original_paths": [
+        "fm/lean/Math/Owe200/AssemblyLogic.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/AssemblyLogic.lean\",\n    \"sha256\": \"911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:AssemblyLogic\",\n  \"symbols\": [\n    \"inputs\",\n    \"bits\",\n    \"bitCase\",\n    \"bit_beta\",\n    \"diagonal\",\n    \"graph\",\n    \"no_readout\",\n    \"EM\",\n    \"WLEM\",\n    \"BoolComp\",\n    \"SectionFor\",\n    \"UniqueBool\",\n    \"Unique\",\n    \"no_boolComp\",\n    \"relation\",\n    \"graph_total_unique\",\n    \"graphObj\",\n    \"graphInput\",\n    \"graphBit\",\n    \"graph_image_obstruction\",\n    \"no_uniqueBool\",\n    \"no_unique\",\n    \"wlem\",\n    \"five_on_terms\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Owe200/AssemblyLogic.lean at sha256 911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/AssemblyLogic.lean\",\n      \"sha256\": \"911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/AssemblyLogic.lean",
+          "sha256": "911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:AssemblyLogic",
+        "symbols": [
+          "inputs",
+          "bits",
+          "bitCase",
+          "bit_beta",
+          "diagonal",
+          "graph",
+          "no_readout",
+          "EM",
+          "WLEM",
+          "BoolComp",
+          "SectionFor",
+          "UniqueBool",
+          "Unique",
+          "no_boolComp",
+          "relation",
+          "graph_total_unique",
+          "graphObj",
+          "graphInput",
+          "graphBit",
+          "graph_image_obstruction",
+          "no_uniqueBool",
+          "no_unique",
+          "wlem",
+          "five_on_terms"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Owe200/AssemblyLogic.lean at sha256 911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/AssemblyLogic.lean",
+            "sha256": "911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37"
+          }
+        ]
+      },
+      "sha256": "d1f1fdcda2c03cd551a8fc55b17b268ac116a43ec53d4eb644971ad666664d17"
     }
   ],
   "scoring_history": [
@@ -165,6 +223,57 @@
       "original_paths": [
         "lean4/Owe200/AssemblyLogic.lean"
       ]
+    },
+    {
+      "bytes": 1159,
+      "original_paths": [
+        "fm/lean/Math/Owe200/AssemblyLogic.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/AssemblyLogic.lean\",\n    \"sha256\": \"911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 164,\n    \"size_bytes\": 6279,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/AssemblyLogic.lean\",\n      \"sha256\": \"911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/AssemblyLogic.lean",
+          "sha256": "911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 164,
+          "size_bytes": 6279,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/AssemblyLogic.lean",
+            "sha256": "911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37"
+          }
+        ]
+      },
+      "sha256": "c6ac3177dd59d99a361d15a370a3811ef12c0e646e34fbef90b416ecc81b9fb1"
     }
   ]
 }

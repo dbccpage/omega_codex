@@ -8,13 +8,13 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.InnerSeparabilityCountermodel`
-//!   (`lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean`)
 //! - `WitnessedDifference.BornReadoutCharacterization`
-//!   (`lean4/WitnessedDifference/BornReadoutCharacterization.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean`)
 //! - `WitnessedDifference.QuadraticPathHolonomy`
-//!   (`lean4/WitnessedDifference/QuadraticPathHolonomy.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean`)
 //! - `WitnessedDifference.ClassicalZeroClassRetract`
-//!   (`lean4/WitnessedDifference/ClassicalZeroClassRetract.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/ClassicalZeroClassRetract.lean`)
 //!
 //! Legacy source: none. Integers only; zero floats; 100% checked arithmetic,
 //! bounds-checked slice indexing, and `try_from` conversions returning [`Refused`].

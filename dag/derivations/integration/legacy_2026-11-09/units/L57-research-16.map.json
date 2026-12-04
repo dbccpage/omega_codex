@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I2_cross (abstract biadditive form); GaussianIntQuantumReadout.GaussianInt"
+    "ref": "fm/lean/Math/WitnessedDifference/Interference.lean:sorkin_I2_cross (abstract biadditive form); GaussianIntQuantumReadout.GaussianInt"
    },
    "verdict": "REFERENCE",
    "reason": "Abstract I2 cross-term already in Omega; Z[i] instance is a trivial specialization."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (Z[i] carrier, no such witnesses)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (Z[i] carrier, no such witnesses)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Concrete decide-level witnesses; small companion to the multiplicity bound."
@@ -163,7 +163,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean (mu1/mu2 on Item4; no blindness theorem)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean (mu1/mu2 on Item4; no blindness theorem)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Small, clean factoring no-go about base-free cost measures; complements MinimalSeparation mu2 uniqueness."
@@ -246,7 +246,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch8Rep.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima (related six/two counts)"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch8Rep.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima (related six/two counts)"
    },
    "verdict": "REFERENCE",
    "reason": "Agrees with Omega's existing first-separation mu1=6 / mu2=2 facts."
@@ -291,7 +291,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
    },
    "verdict": "DUPLICATE",
    "reason": "Same telescoping/zero-holonomy content as Omega vertex-potential holonomy; only the action packaging differs."
@@ -307,7 +307,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (analogous, cochain setting)"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (analogous, cochain setting)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Separates additive costs from exact (potential) costs at item level; corrects prior claim that additivity gives an action."
@@ -387,7 +387,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (DER-15)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (DER-15)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega DER-15 already proves the Bool raw-vs-natural section obstruction."
@@ -405,7 +405,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean / DER-67 refinement towers (different carrier)"
+    "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean / DER-67 refinement towers (different carrier)"
    },
    "verdict": "REFERENCE",
    "reason": "Declared-fixture lemmas; towerDown_after_towerUp is definitional; low integration value."
@@ -471,7 +471,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:no_swap_fixed_participant"
+    "ref": "fm/lean/PrimitiveDifference.lean:no_swap_fixed_participant"
    },
    "verdict": "DUPLICATE",
    "reason": "Swap orbit on {(T,F),(F,T)} is Omega's counterpart on Bool; non-membership in diagonal is trivial."
@@ -518,7 +518,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:identified_witness_violates_irrefl"
+    "ref": "fm/lean/PrimitiveDifference.lean:identified_witness_violates_irrefl"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the general Push/irreflexivity collision theorem."
@@ -631,7 +631,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+    "fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean",
     "docs/phase_multiplicity_verification.json",
     "dag node addition DER-new under IMG-03"
    ],

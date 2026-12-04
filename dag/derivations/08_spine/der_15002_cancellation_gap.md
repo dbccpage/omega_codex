@@ -10,7 +10,7 @@ Registration note for `DER-15002` (Test 1a, `H_refinement` quantum-mechanics leg
 | Terms (`holds_on`) | `S0_lean_core_host` (`OWE-01`) |
 | `claim_version` | `v1` (all target constants `|(q - 1) D|^2 + |q^K + 1|^2 = 4`, `|D / K|^2 <= 4 / (g K^2)`, `|D / K|^2 >= 1/2`, `|z - 1|^2 <= 4 / K^2` confirmed exact in Lean 4.33.0 core and Rust `BigRational`) |
 | `AuthorityEffect` | `None` |
-| Lean 4.33.0 core module | [`lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean`](../../../lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean) (`WitnessedDifference.DiscreteSchrodingerRefinement`, Section 4, 6 exported `der15002_*` theorems) |
+| Lean 4.33.0 core module | [`fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean`](../../../lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean) (`WitnessedDifference.DiscreteSchrodingerRefinement`, Section 4, 6 exported `der15002_*` theorems) |
 | `#print axioms` scope | strictly within `{propext, Quot.sound}` (`0` `sorry`, `0` `admit`, `0` `Classical.choice`, `0` `native_decide`, `0` Mathlib) |
 | Exact Rust oracle & replay | [`code/rust/src/spine/information/discrete_schrodinger_refinement.rs`](../../../code/rust/src/spine/information/discrete_schrodinger_refinement.rs), [`code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs`](../../../code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs) (`BigInt`/`BigRational`, zero floats, zero `unwrap`/`expect`/`panic!`) |
 | Statement-mutation suite | [`code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs) (`M08` for `DER-15002`; 1 mutated source file rejected by the compiler) |

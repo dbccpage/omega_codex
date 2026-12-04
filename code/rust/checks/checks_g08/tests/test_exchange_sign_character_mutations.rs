@@ -27,7 +27,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/ExchangeSignCharacter.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean";
 const STEM: &str = "ExchangeSignCharacter";
 
 /// (label, original text, mutated text)

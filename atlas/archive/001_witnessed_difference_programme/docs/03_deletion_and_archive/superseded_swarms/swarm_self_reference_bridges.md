@@ -224,7 +224,7 @@ New named adapter: `omega_wdp/src/self_reference_adapter.rs`.
 Focused native tests: owner `tests/finite_self_reference.rs` and WDP
 `tests/self_reference_adapter.rs`.
 Hermetic reference: `code/self_reference_bridges.py` and its targeted test file.
-Lean: `lean4/WitnessedDifference/SelfReferenceBridges.lean`.
+Lean: `fm/lean/WitnessedDifference/SelfReferenceBridges.lean`.
 
 The Lean file has ten verified theorem declarations, with no `sorry` or custom
 axioms. Six list no axioms; the partial-factor and its two later-map corollaries

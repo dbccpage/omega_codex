@@ -23,7 +23,7 @@ Run these commands from the repository root with the pinned Lean and Rust toolch
 ```sh
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.FiniteRecoveryChecks --verify-receipt dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json
 lake build Reasoning.FiniteReadoutLaws Reasoning.ThreeValuedSemantics Reasoning.PresentationObligations
-lake env lean lean4/DerivationSources/Integration/GradeOneAgent4/Matches.lean
+lake env lean fm/lean/ProofChecks/DerivationSources/Integration/GradeOneAgent4/Matches.lean
 ```
 
 The twelve new theorem declarations use only the kernel dependencies listed per name in the receipt. Among the four matches, translation uses `propext`, the two direct numerical and truth-table matches use no axioms, and the graph result uses `propext` and `Quot.sound`. [Source-bound receipt and dependency census](FiniteRecoveryChecks.json)

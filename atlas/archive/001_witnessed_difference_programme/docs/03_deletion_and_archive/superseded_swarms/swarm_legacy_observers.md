@@ -39,7 +39,7 @@ A self-target report is available only for an existing declared component and a 
 
 Generic linear algebra semantics live in `omega_functional/src/linear_observer_presentation.rs`, reusing the exact linear-algebra owner. WDP assembly lives in `omega_wdp/src/legacy_observer_adapters.rs`; its sealed layers expose the actual maps and validated payloads. The Python reference is `code/witnessed_difference/semantic_legacy_observers.py`. SourceCustody validates syntax only; the separately checked source inventory carries byte-level hash evidence.
 
-Focused checks passed: native functional owner 2/2; WDP adapters 6/6; Python reference and inventory 8/8. Countermodels cover missing operational edges, missing store, blind readout, missing policy/component, incompatible repair maps, lossy quantum shadows and rejected invented six-component semantics. `lean4/WitnessedDifference/LegacyObserverAdapters.lean` compiles; its three printed principal theorems have no axioms, recorded in `lean4/legacy_observer_adapter_axioms.txt`.
+Focused checks passed: native functional owner 2/2; WDP adapters 6/6; Python reference and inventory 8/8. Countermodels cover missing operational edges, missing store, blind readout, missing policy/component, incompatible repair maps, lossy quantum shadows and rejected invented six-component semantics. `fm/lean/WitnessedDifference/LegacyObserverAdapters.lean` compiles; its three printed principal theorems have no axioms, recorded in `lean4/legacy_observer_adapter_axioms.txt`.
 
 CH10-O01 now cites these semantic adapters together with the source-specific extensions and complete adapter criteria in Appendix K. Every family retains its own declared domain; fields are not copied from the normalized packet into a different source.
 

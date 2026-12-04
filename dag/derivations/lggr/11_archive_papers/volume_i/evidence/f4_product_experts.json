@@ -500,7 +500,7 @@
       "bytes": 25563
     },
     {
-      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
       "sha": "f48954be702e0be3a8fc0294559087f71dfde0d0",
       "status": "added",
       "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
@@ -530,31 +530,31 @@
   ],
   "remote_raw_text_verification": [
     {
-      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "path": "fm/lean/AdditiveTensorCompletion.lean",
       "git_blob": "af256527c36428068105ffaf3e6324f63b221f71",
       "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
       "bytes": 30314
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "path": "fm/lean/ConstructiveOrderedField.lean",
       "git_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "bytes": 5205
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "path": "fm/lean/ConstructiveRationalHost.lean",
       "git_blob": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "bytes": 5535
     },
     {
-      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
       "git_blob": "2f08e043dbaab610696c98132fd5cbe044781e0f",
       "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
       "bytes": 11045
     },
     {
-      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "git_blob": "d9f36e46f32d076fcf42f4da3eb1c4a2ebd7ba0e",
       "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
       "bytes": 43054
@@ -590,7 +590,7 @@
       "bytes": 14519
     },
     {
-      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
       "git_blob": "f48954be702e0be3a8fc0294559087f71dfde0d0",
       "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
       "bytes": 14299
@@ -628,32 +628,32 @@
   ],
   "source_bound_inputs": [
     {
-      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
       "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
       "git_blob": "f48954be702e0be3a8fc0294559087f71dfde0d0"
     },
     {
-      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "path": "fm/lean/AdditiveTensorCompletion.lean",
       "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
       "git_blob": "af256527c36428068105ffaf3e6324f63b221f71"
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "path": "fm/lean/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "git_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb"
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "path": "fm/lean/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "git_blob": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e"
     },
     {
-      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
       "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
       "git_blob": "2f08e043dbaab610696c98132fd5cbe044781e0f"
     },
     {
-      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
       "git_blob": "d9f36e46f32d076fcf42f4da3eb1c4a2ebd7ba0e"
     },

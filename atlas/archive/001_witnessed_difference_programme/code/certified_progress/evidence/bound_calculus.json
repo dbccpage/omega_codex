@@ -1276,7 +1276,7 @@
     "code/certified_progress/replay.py": "13800b85f2a1d9a05b8ce4db8183154c9fbe3c06e5e829dfd6ccc14187f7f3f7",
     "code/certified_progress/reporting.py": "457840bad4eed68fa32651c3edb22c8dd789ec497d1689bd1d9ab0f5bf80c4ef",
     "code/certified_progress/structural.py": "f5184493db60c6db77c1b2883afbf0ea99162e1865bdd1b0aed8e275f7256d9c",
-    "lean4/WitnessedDifference/BeliefGameQuotient.lean": "7693ecc7e46717f9fbc2fe79e256754dd94356f40cfa53664ca1da1c011c9b4a",
-    "lean4/WitnessedDifference/CertifiedProgress.lean": "be612803b6c0c9df469384cf5c1d7bdffeb285f5545c8a21d87ead764378ea09"
+    "fm/lean/Math/WitnessedDifference/BeliefGameQuotient.lean": "7693ecc7e46717f9fbc2fe79e256754dd94356f40cfa53664ca1da1c011c9b4a",
+    "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean": "be612803b6c0c9df469384cf5c1d7bdffeb285f5545c8a21d87ead764378ea09"
   }
 }

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/IntegerDifferences.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/IntegerDifferences.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.IntegerDifferences",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/IntegerDifferences.replay-2026-11-24.json",
@@ -30,7 +30,7 @@
     {
       "content_sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
       "kind": "local_disk",
-      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "path": "fm/lean/LGGRPrimitiveDifference.lean",
       "role": "document_reference"
     }
   ],

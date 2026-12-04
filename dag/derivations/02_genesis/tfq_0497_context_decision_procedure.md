@@ -30,15 +30,15 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.classCount_eq_quotient_card`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.exhaustionTest_correct`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.holdsTwo_iff_classCount`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.mem_contexts`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.profile_eq_iff`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.uniform_rule_exhausted`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.witness_none_iff`](../../../lean4/GenesisContextDecision.lean)
-- [`lean4/GenesisContextDecision.lean::GenesisContextDecision.witness_sound`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.classCount_eq_quotient_card`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.exhaustionTest_correct`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.holdsTwo_iff_classCount`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.mem_contexts`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.profile_eq_iff`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.uniform_rule_exhausted`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.witness_none_iff`](../../../lean4/GenesisContextDecision.lean)
+- [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.witness_sound`](../../../lean4/GenesisContextDecision.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/context.rs::contexts`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/context.rs)

@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ComputationC6Tm0OutputFormOpen.lean`
+### Lean: `fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean`
 
-- file: [lean4/ComputationC6Tm0OutputFormOpen.lean](../../../../../../lean4/ComputationC6Tm0OutputFormOpen.lean)
+- file: [fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean](../../../../../../lean4/ComputationC6Tm0OutputFormOpen.lean)
 - sha256 (`bytes`): `df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c6-tm0-output-form-open_lean_replay.json (ComputationC6Tm0OutputFormOpen), receipt dag/derivations/evidence/lean_receipts/pr_368_review_replay.json (ComputationC6Tm0OutputFormOpen), record TFQ-1307
 - replay: `verified`

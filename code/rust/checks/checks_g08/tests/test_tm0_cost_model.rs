@@ -4,7 +4,7 @@
 //! `guardMultiTapeTM0`), explicit exponential clock (`expClockMultiTapeTM0`), and closed
 //! subcarrier compaction (`HYP-N1-M0` / `OWE-54` / `OWE-62` / `HYP-B1`).
 //!
-//! Executable witness companion for `lean4/OmegaCodex/WitnessedPackageComposition.lean` (Parts 9–15)
+//! Executable witness companion for `fm/lean/OmegaCodex/WitnessedPackageComposition.lean` (Parts 9–15)
 //! and `lean4/Computation/TuringRewriting.lean` (`runner`, `BlankEq`, `CfgEq`).
 //!
 //! Layer: operational specification (Rust simulation of the core Lean `TM0` and `MultiTapeTM0`
@@ -449,7 +449,7 @@ fn all_bool_inputs(max_len: usize) -> Vec<Vec<bool>> {
 fn tm0_cost_model_lean_anchors_present_and_clean() {
     let root = repo_root();
     let lean_src = std::fs::read_to_string(
-        root.join("lean4/OmegaCodex/WitnessedPackageComposition.lean"),
+        root.join("fm/lean/OmegaCodex/WitnessedPackageComposition.lean"),
     )
     .expect("read WitnessedPackageComposition.lean");
     let lean_code = strip_lean_comments(&lean_src);

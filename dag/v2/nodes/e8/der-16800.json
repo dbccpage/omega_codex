@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/FinitePauliSpread.lean",
+      "file": "fm/lean/Math/Reasoning/FinitePauliSpread.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FinitePauliSpread",
       "receipt_path": "dag/derivations/integration/grade_one_agent_1/FinitePauliSpread.json",

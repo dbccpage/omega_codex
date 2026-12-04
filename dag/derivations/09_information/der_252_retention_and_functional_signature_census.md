@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.SignatureCensus"
-lean_file: "lean4/WitnessedDifference/SignatureCensus.lean"
+lean_file: "fm/lean/WitnessedDifference/SignatureCensus.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_signature_census_verification.json"
 parents:
   - "OWE-01"
@@ -73,7 +73,7 @@ Step 4 (functional). `functional_necessary`: `FMatches q s t target b → fcrit 
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.SignatureCensus` in `lean4/WitnessedDifference/SignatureCensus.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_signature_census_verification.json`: the receipt records 29 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 8; none: 18; propext: 3. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.SignatureCensus` in `fm/lean/WitnessedDifference/SignatureCensus.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_signature_census_verification.json`: the receipt records 29 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 8; none: 18; propext: 3. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 29 theorems of the receipt are bound to this node.
 

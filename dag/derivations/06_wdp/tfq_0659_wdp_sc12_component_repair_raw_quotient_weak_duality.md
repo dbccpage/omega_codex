@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `98a4f914-bb86-54c5-9667-0d90da3440c0`  
 > **Parent Derivation(s)**: TFQ-0658  
-> **Lean 4 Correspondence**: `WitnessedDifference.ComponentRepair` (`lean4/WitnessedDifference/ComponentRepair.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ComponentRepair` (`fm/lean/Math/WitnessedDifference/ComponentRepair.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/component_repair.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ComponentRepair`
-- **Source File**: `lean4/WitnessedDifference/ComponentRepair.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ComponentRepair.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ComponentRepair.qabs_nonneg`

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldFiniteReconstruction.lean",
+  "artifact": "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldFiniteReconstruction.lean",
+      "path": "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean",
       "sha256": "53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688",
       "language": "Lean 4"
     },
@@ -29,7 +29,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldFiniteReconstruction.lean at sha256 53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean at sha256 53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -38,7 +38,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldFiniteReconstruction.lean",
+        "path": "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean",
         "sha256": "53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688"
       }
     ]
@@ -223,10 +223,59 @@
       "original_paths": [
         "lean4/Tfqm/WorldFiniteReconstruction.lean"
       ]
+    },
+    {
+      "bytes": 1453,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean\",\n    \"sha256\": \"53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldFiniteReconstruction\",\n  \"symbols\": [\n    \"Basis2\",\n    \"Preparation\",\n    \"TensorBasis\",\n    \"ImportSlot\",\n    \"probabilityCount\",\n    \"tensorPair\",\n    \"purificationAmplitude\",\n    \"absDiff\",\n    \"stateDistance\",\n    \"importPayload\",\n    \"FiniteReconstruction\",\n    \"smallestReconstruction\",\n    \"carrier_non_degenerate_invariant\",\n    \"falsification_degenerate_carrier\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean at sha256 53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean\",\n      \"sha256\": \"53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean",
+          "sha256": "53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldFiniteReconstruction",
+        "symbols": [
+          "Basis2",
+          "Preparation",
+          "TensorBasis",
+          "ImportSlot",
+          "probabilityCount",
+          "tensorPair",
+          "purificationAmplitude",
+          "absDiff",
+          "stateDistance",
+          "importPayload",
+          "FiniteReconstruction",
+          "smallestReconstruction",
+          "carrier_non_degenerate_invariant",
+          "falsification_degenerate_carrier",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean at sha256 53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean",
+            "sha256": "53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688"
+          }
+        ]
+      },
+      "sha256": "c973ebf107829fc605bd7dc5f1d2cecc9e6a12864ee28a451c9db603df92ac37"
     }
   ],
-  "current_contract": "11331fed501ebe2d21c6b687e14fade3a1ea2d20bbce1a5710c965c463d10eaf",
-  "current_scoring": "db838211863881988052eaaaf8fa0e8887b29035387db78b09c90af65fdce082",
+  "current_contract": "c973ebf107829fc605bd7dc5f1d2cecc9e6a12864ee28a451c9db603df92ac37",
+  "current_scoring": "9d007aa5645acf01f2d261327d0a6df78a594c15ff32b3be0f9c6b57b52ba587",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -442,6 +491,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldFiniteReconstruction.lean"
       ]
+    },
+    {
+      "bytes": 1179,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean\",\n    \"sha256\": \"53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 136,\n    \"size_bytes\": 4016,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean\",\n      \"sha256\": \"53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean",
+          "sha256": "53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 136,
+          "size_bytes": 4016,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WorldFiniteReconstruction.lean",
+            "sha256": "53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688"
+          }
+        ]
+      },
+      "sha256": "9d007aa5645acf01f2d261327d0a6df78a594c15ff32b3be0f9c6b57b52ba587"
     }
   ]
 }

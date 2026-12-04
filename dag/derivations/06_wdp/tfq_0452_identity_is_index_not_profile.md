@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `3faf6bec-8e88-51ff-a142-ac2a9644aba1`  
 > **Parent Derivation(s)**: TFQ-0451  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`lean4/WitnessedDifference/WdpBatch7.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`fm/lean/WitnessedDifference/WdpBatch7.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_and_sn.py` (`verify_identity_is_index_not_profile`)  
 
 ---
@@ -60,8 +60,8 @@ Construct distinct indices that share identical observation profiles.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch7`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch7.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch7Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch7.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch7.identity_is_index_not_profile_u0f`

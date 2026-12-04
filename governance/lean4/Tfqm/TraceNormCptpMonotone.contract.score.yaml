@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TraceNormCptpMonotone.lean",
+  "artifact": "fm/lean/TraceNormCptpMonotone.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TraceNormCptpMonotone.lean",
+      "path": "fm/lean/TraceNormCptpMonotone.lean",
       "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "prepare_apply"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TraceNormCptpMonotone.lean at sha256 76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364.",
+      "Source identity and static declaration census bound to fm/lean/TraceNormCptpMonotone.lean at sha256 76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TraceNormCptpMonotone.lean",
+        "path": "fm/lean/TraceNormCptpMonotone.lean",
         "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
       }
     ]
@@ -308,10 +308,104 @@
       "original_paths": [
         "lean4/Tfqm/TraceNormCptpMonotone.lean"
       ]
+    },
+    {
+      "bytes": 2346,
+      "original_paths": [
+        "fm/lean/TraceNormCptpMonotone.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/TraceNormCptpMonotone.lean\",\n    \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TraceNormCptpMonotone\",\n  \"symbols\": [\n    \"Herm0\",\n    \"herm0_zero\",\n    \"KrausChannel\",\n    \"apply\",\n    \"trace_apply\",\n    \"isHermitian_apply\",\n    \"herm0_apply\",\n    \"amplify\",\n    \"IsCompletelyPositive\",\n    \"amplify_apply\",\n    \"completelyPositive\",\n    \"NormFamily\",\n    \"NormFamily.CptpMonotone\",\n    \"NormFamily.N_zero\",\n    \"traceNorm\",\n    \"traceNorm_zero\",\n    \"vecMulVec_star_mul_mul_conjTranspose\",\n    \"conjTranspose_mul_self_vecMulVec_star\",\n    \"smul_mul_mul_conjTranspose_smul\",\n    \"conjTranspose_smul_mul_smul\",\n    \"e\",\n    \"star_e\",\n    \"star_e_dotProduct_e\",\n    \"star_e_dotProduct_mulVec\",\n    \"P\",\n    \"P_apply\",\n    \"sz\",\n    \"P_zero_add_P_one\",\n    \"sz_zero_zero\",\n    \"sz_one_one\",\n    \"sz_isHermitian\",\n    \"sz_trace\",\n    \"herm0_sz\",\n    \"sz_ne_zero\",\n    \"herm0_coe_smul_sz\",\n    \"u\",\n    \"Q\",\n    \"eigenvectorUnitary_apply_eq\",\n    \"sum_Q\",\n    \"star_u_dotProduct_u\",\n    \"sum_eigenvalues_smul_Q\",\n    \"star_u_dotProduct_mulVec\",\n    \"sum_eigenvalues_eq_zero\",\n    \"lab\",\n    \"pos\",\n    \"neg\",\n    \"tpos\",\n    \"pos_nonneg\",\n    \"neg_nonneg\",\n    \"eigenvalues_eq_pos_sub_neg\",\n    \"abs_eigenvalues_eq_pos_add_neg\",\n    \"sum_neg_eq_tpos\",\n    \"traceNorm_eq_two_tpos\",\n    \"tpos_nonneg\",\n    \"tpos_pos\",\n    \"measure\",\n    \"eigenvalues_smul_P_lab\",\n    \"measure_apply\",\n    \"prepare\",\n    \"prepare_apply\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/TraceNormCptpMonotone.lean at sha256 76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/TraceNormCptpMonotone.lean\",\n      \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/TraceNormCptpMonotone.lean",
+          "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TraceNormCptpMonotone",
+        "symbols": [
+          "Herm0",
+          "herm0_zero",
+          "KrausChannel",
+          "apply",
+          "trace_apply",
+          "isHermitian_apply",
+          "herm0_apply",
+          "amplify",
+          "IsCompletelyPositive",
+          "amplify_apply",
+          "completelyPositive",
+          "NormFamily",
+          "NormFamily.CptpMonotone",
+          "NormFamily.N_zero",
+          "traceNorm",
+          "traceNorm_zero",
+          "vecMulVec_star_mul_mul_conjTranspose",
+          "conjTranspose_mul_self_vecMulVec_star",
+          "smul_mul_mul_conjTranspose_smul",
+          "conjTranspose_smul_mul_smul",
+          "e",
+          "star_e",
+          "star_e_dotProduct_e",
+          "star_e_dotProduct_mulVec",
+          "P",
+          "P_apply",
+          "sz",
+          "P_zero_add_P_one",
+          "sz_zero_zero",
+          "sz_one_one",
+          "sz_isHermitian",
+          "sz_trace",
+          "herm0_sz",
+          "sz_ne_zero",
+          "herm0_coe_smul_sz",
+          "u",
+          "Q",
+          "eigenvectorUnitary_apply_eq",
+          "sum_Q",
+          "star_u_dotProduct_u",
+          "sum_eigenvalues_smul_Q",
+          "star_u_dotProduct_mulVec",
+          "sum_eigenvalues_eq_zero",
+          "lab",
+          "pos",
+          "neg",
+          "tpos",
+          "pos_nonneg",
+          "neg_nonneg",
+          "eigenvalues_eq_pos_sub_neg",
+          "abs_eigenvalues_eq_pos_add_neg",
+          "sum_neg_eq_tpos",
+          "traceNorm_eq_two_tpos",
+          "tpos_nonneg",
+          "tpos_pos",
+          "measure",
+          "eigenvalues_smul_P_lab",
+          "measure_apply",
+          "prepare",
+          "prepare_apply"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/TraceNormCptpMonotone.lean at sha256 76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/TraceNormCptpMonotone.lean",
+            "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+          }
+        ]
+      },
+      "sha256": "dcef08e5ad7ae4da1c779bf4ec3e49af362bacb86dc506fd13dda420fb766ebf"
     }
   ],
-  "current_contract": "0bc4091f912dcf31c1e34c042be7a2db0d125413b58bc4fc3bdb22ad7348621e",
-  "current_scoring": "7631609c13b2ad270e21c53d184d533f36b6ec313aa5160de6a20daaf586da31",
+  "current_contract": "dcef08e5ad7ae4da1c779bf4ec3e49af362bacb86dc506fd13dda420fb766ebf",
+  "current_scoring": "7af082dd825ff8fd0a2ae2144c2a0a7ae15c1e0a80b8abb89fcee07fd503dda2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -474,6 +568,57 @@
       "original_paths": [
         "lean4/Tfqm/TraceNormCptpMonotone.lean"
       ]
+    },
+    {
+      "bytes": 1153,
+      "original_paths": [
+        "fm/lean/TraceNormCptpMonotone.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/TraceNormCptpMonotone.lean\",\n    \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 508,\n    \"size_bytes\": 23390,\n    \"theorem_count\": 44,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 63\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/TraceNormCptpMonotone.lean\",\n      \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/TraceNormCptpMonotone.lean",
+          "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 508,
+          "size_bytes": 23390,
+          "theorem_count": 44,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 63
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/TraceNormCptpMonotone.lean",
+            "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+          }
+        ]
+      },
+      "sha256": "7af082dd825ff8fd0a2ae2144c2a0a7ae15c1e0a80b8abb89fcee07fd503dda2"
     }
   ]
 }

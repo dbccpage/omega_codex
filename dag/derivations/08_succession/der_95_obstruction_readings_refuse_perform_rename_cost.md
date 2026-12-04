@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.ObstructionReadings"
-lean_file: "lean4/WitnessedDifference/ObstructionReadings.lean"
+lean_file: "fm/lean/WitnessedDifference/ObstructionReadings.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json"
 parents:
   - "OWE-01"
@@ -130,7 +130,7 @@ the same terms as `cleared` in the other order and is not one change from `given
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ObstructionReadings` in `lean4/WitnessedDifference/ObstructionReadings.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json`: 83 theorems, axiom tally Quot.sound, propext: 73; none: 6; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.ObstructionReadings` in `fm/lean/WitnessedDifference/ObstructionReadings.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json`: 83 theorems, axiom tally Quot.sound, propext: 73; none: 6; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 83 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 
@@ -179,7 +179,7 @@ stated as failure of a named inequality on a named class.
   Attainment for every loop-free well-formed target is not carried; it is OWE-41.
   The OWE-41 paper (its §8) notes that `fewest_depends_on_listing` already gives a target,
   `clearedRev`, at which attainment as worded in OWE-41 fails on this list carrier. That
-  refutation is checked in Lean by the module `lean4/WitnessedDifference/Owe41Counterexample.lean`
+  refutation is checked in Lean by the module `fm/lean/WitnessedDifference/Owe41Counterexample.lean`
   (theorem `owe41_counterexample : ¬ ∃ n, Reach17 givenA clearedRev n ∧ n + 3 = costA clearedRev`,
   which imports this module and uses `fewest_depends_on_listing` and `Reach17.toReachAll`); it
   is not a by-hand computation. It refutes the `givenA` half of the original OWE-41 formulation

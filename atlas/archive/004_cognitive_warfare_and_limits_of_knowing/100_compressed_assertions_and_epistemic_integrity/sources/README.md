@@ -13,8 +13,8 @@ Cited by path and commit (neither modified nor mirrored destructively inside thi
 - `atlas/archive/codex/04_information.md` (`DER-153`, `DER-154`, `DER-160`)
 - `atlas/archive/codex/05_presentation.md` (`DER-39`, `DER-44`, `DER-118`, `DER-600`, `DER-700`, `DER-701`, `TFQ-0701`)
 - `atlas/archive/codex/10_the_ledger.md` (`DER-33`, `DER-56`, `DER-58`, `DER-123`, `DER-189`, `DER-190`, `DER-702`, `DER-703`, `TFQ-0684`)
-- `lean4/OmegaCodex/Presentation.lean` (`FinPresentation`, `SameOn`, `countTrue` lemmas)
-- `lean4/WitnessedDifference/FiberMinimaxAcceptor.lean` (`wholeFiber_sound`, `sound_iff_le_wholeFiber`, `verdict_ceiling`, `hitCount_eq_length`)
+- `fm/lean/Math/OmegaCodex/Presentation.lean` (`FinPresentation`, `SameOn`, `countTrue` lemmas)
+- `fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean` (`wholeFiber_sound`, `sound_iff_le_wholeFiber`, `verdict_ceiling`, `hitCount_eq_length`)
 
 ## Primary Referenced Cogwar Files
 

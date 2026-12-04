@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/RefinedMarkPairs.lean",
+      "file": "fm/lean/Math/WitnessedDifference/RefinedMarkPairs.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RefinedMarkPairs",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/RefinedMarkPairs.json",

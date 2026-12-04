@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-16207 (`BOXSUBDIVISION`). Finite census of `lean4/WitnessedDifference/BoxSubdivision.lean`. The Lean file is not changed. `locate_child`, `child_locate`, and `volume_conservation` stay the...",
+    "purpose": "DER-16207 (`BOXSUBDIVISION`). Finite census of `fm/lean/BoxSubdivision.lean`. The Lean file is not changed. `locate_child`, `child_locate`, and `volume_conservation` stay the...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "PARENT_LEVEL_MAX",
@@ -97,9 +97,61 @@
         ]
       },
       "sha256": "8da2de0db421be009869f11e978a7d58c478fc2a27bd62ecff609ba8ed7312c5"
+    },
+    {
+      "bytes": 1548,
+      "original_paths": [
+        "code/rust/src/spine/succession/box_subdivision.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/box_subdivision.rs\",\n    \"sha256\": \"075360276979622030d12645d1f4669c9a3bd1db140f7ef36ea0b322636adc00\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-box_subdivision.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16207 (`BOXSUBDIVISION`). Finite census of `fm/lean/BoxSubdivision.lean`. The Lean file is not changed. `locate_child`, `child_locate`, and `volume_conservation` stay the...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PARENT_LEVEL_MAX\",\n    \"VOLUME_EXPONENT_MAX\",\n    \"Coord\",\n    \"Cell\",\n    \"Octant\",\n    \"BoxCensus\",\n    \"level_bound\",\n    \"parent_in_census\",\n    \"octant_in_census\",\n    \"child_in_census\",\n    \"volume_exponent_in_census\",\n    \"split_axis\",\n    \"parent_axis\",\n    \"side\",\n    \"child\",\n    \"locate\",\n    \"volume_denominator\",\n    \"volume_conserves\",\n    \"integer_census\",\n    \"axis_bound\",\n    \"in_octant\",\n    \"box_subdivision_census\",\n    \"box_subdivision_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/box_subdivision.rs",
+          "sha256": "075360276979622030d12645d1f4669c9a3bd1db140f7ef36ea0b322636adc00"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-box_subdivision.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16207 (`BOXSUBDIVISION`). Finite census of `fm/lean/BoxSubdivision.lean`. The Lean file is not changed. `locate_child`, `child_locate`, and `volume_conservation` stay the...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PARENT_LEVEL_MAX",
+          "VOLUME_EXPONENT_MAX",
+          "Coord",
+          "Cell",
+          "Octant",
+          "BoxCensus",
+          "level_bound",
+          "parent_in_census",
+          "octant_in_census",
+          "child_in_census",
+          "volume_exponent_in_census",
+          "split_axis",
+          "parent_axis",
+          "side",
+          "child",
+          "locate",
+          "volume_denominator",
+          "volume_conserves",
+          "integer_census",
+          "axis_bound",
+          "in_octant",
+          "box_subdivision_census",
+          "box_subdivision_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "ecf56b92722c4500d1a1eaa067d96913b5ec5bc3cd45fb06d7fcd08ed57e3d28"
     }
   ],
-  "current_contract": "8da2de0db421be009869f11e978a7d58c478fc2a27bd62ecff609ba8ed7312c5",
+  "current_contract": "ecf56b92722c4500d1a1eaa067d96913b5ec5bc3cd45fb06d7fcd08ed57e3d28",
   "current_scoring": "3ecf0ab8857cd9d1014be9a0a6a619041946cf0863dc06a41623a8e2189003f4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

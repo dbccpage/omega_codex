@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ProjectiveFrameRigidity.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ProjectiveFrameRigidity.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ProjectiveFrameRigidity",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_projective_frame_rigidity_verification.json",

@@ -49,8 +49,8 @@ See also: `DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS`.
 
 ## Sources
 
-- Repository: `lean4/Entanglement.lean`
-- Repository: `lean4/DualWitness.lean`
+- Repository: `fm/lean/Math/QuantumInfo/Entanglement.lean`
+- Repository: `fm/lean/Math/QuantumInfo/DualWitness.lean`
 - Repository: `lean4/FrontierEntanglingPhase.lean`
 - Repository: `dag/derivations/evidence/lean_receipts/frontier_targets_lean_replay.json`
 

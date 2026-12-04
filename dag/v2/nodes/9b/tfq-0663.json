@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/DyadicCompactOpen.lean",
+      "file": "fm/lean/Math/WitnessedDifference/DyadicCompactOpen.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DyadicCompactOpen",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_compact_open_verification.json",

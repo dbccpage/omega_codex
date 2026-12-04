@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PrimitiveLiftCertificate.lean",
+  "artifact": "fm/lean/Tfqm/PrimitiveLiftCertificate.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PrimitiveLiftCertificate.lean",
+      "path": "fm/lean/Tfqm/PrimitiveLiftCertificate.lean",
       "sha256": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293",
       "language": "Lean 4"
     },
@@ -29,7 +29,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PrimitiveLiftCertificate.lean at sha256 73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveLiftCertificate.lean at sha256 73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -38,7 +38,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PrimitiveLiftCertificate.lean",
+        "path": "fm/lean/Tfqm/PrimitiveLiftCertificate.lean",
         "sha256": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293"
       }
     ]
@@ -223,10 +223,59 @@
       "original_paths": [
         "lean4/Tfqm/PrimitiveLiftCertificate.lean"
       ]
+    },
+    {
+      "bytes": 1649,
+      "original_paths": [
+        "fm/lean/Tfqm/PrimitiveLiftCertificate.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PrimitiveLiftCertificate.lean\",\n    \"sha256\": \"73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PrimitiveLiftCertificate\",\n  \"symbols\": [\n    \"LiftEvidence\",\n    \"LiftCertificate\",\n    \"HasLiftCertificate\",\n    \"toCandidate\",\n    \"liftCertificate_implies_source_obstruction\",\n    \"liftCertificate_implies_new_carrier\",\n    \"liftCertificate_implies_replay\",\n    \"liftCertificate_implies_residual_reduction\",\n    \"liftCertificate_implies_closure_preservation\",\n    \"liftCertificate_toCandidate_is_licensed\",\n    \"licensed_boolean_candidate_is_not_certificate\",\n    \"no_lift_certificate_without_replay\",\n    \"no_lift_certificate_without_reduction\",\n    \"no_lift_certificate_without_closure\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveLiftCertificate.lean at sha256 73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PrimitiveLiftCertificate.lean\",\n      \"sha256\": \"73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PrimitiveLiftCertificate.lean",
+          "sha256": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PrimitiveLiftCertificate",
+        "symbols": [
+          "LiftEvidence",
+          "LiftCertificate",
+          "HasLiftCertificate",
+          "toCandidate",
+          "liftCertificate_implies_source_obstruction",
+          "liftCertificate_implies_new_carrier",
+          "liftCertificate_implies_replay",
+          "liftCertificate_implies_residual_reduction",
+          "liftCertificate_implies_closure_preservation",
+          "liftCertificate_toCandidate_is_licensed",
+          "licensed_boolean_candidate_is_not_certificate",
+          "no_lift_certificate_without_replay",
+          "no_lift_certificate_without_reduction",
+          "no_lift_certificate_without_closure",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveLiftCertificate.lean at sha256 73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PrimitiveLiftCertificate.lean",
+            "sha256": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293"
+          }
+        ]
+      },
+      "sha256": "3ff4a33ed2e23f35986f3f96fb10be6b4ae7d9f2dc5b1473e865981eeaafa7ea"
     }
   ],
-  "current_contract": "3a564671c9a67bdb9601c837db5e3f665efd4db5037512aeca2f4ad2d59faf2b",
-  "current_scoring": "77785232408ea071c33fcb32f3cc08e204d1eb5a8ea6135f8a850b18fd4e4738",
+  "current_contract": "3ff4a33ed2e23f35986f3f96fb10be6b4ae7d9f2dc5b1473e865981eeaafa7ea",
+  "current_scoring": "7c4b4628c4325135e4735d7eef19ff5d8e08a973bda216fdc412a7a121b0f455",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -442,6 +491,57 @@
       "original_paths": [
         "lean4/Tfqm/PrimitiveLiftCertificate.lean"
       ]
+    },
+    {
+      "bytes": 1168,
+      "original_paths": [
+        "fm/lean/Tfqm/PrimitiveLiftCertificate.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PrimitiveLiftCertificate.lean\",\n    \"sha256\": \"73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 128,\n    \"size_bytes\": 3854,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PrimitiveLiftCertificate.lean\",\n      \"sha256\": \"73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PrimitiveLiftCertificate.lean",
+          "sha256": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 128,
+          "size_bytes": 3854,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PrimitiveLiftCertificate.lean",
+            "sha256": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293"
+          }
+        ]
+      },
+      "sha256": "7c4b4628c4325135e4735d7eef19ff5d8e08a973bda216fdc412a7a121b0f455"
     }
   ]
 }

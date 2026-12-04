@@ -39,7 +39,7 @@ In accordance with strict constructive principles:
   - `FiniteQcdColorWilsonLoops.lattice_dirac_doubling_recorded_as_explicit_obstruction_fence`
   - `FiniteQcdColorWilsonLoops.f002_continuum_qcd_remains_open_interface_fence`
   - `FiniteQcdColorWilsonLoops.tfq0011_finite_qcd_shadow_scope_ledger_fence`
-- `lean4/FiniteQM.lean`:
+- `fm/lean/FiniteQM.lean`:
   - `FiniteQM.su3_casimir_and_channel_identities`
   - `FiniteQM.su3_fierz_diagonal_and_offdiagonal_identities`
   - `FiniteQM.qcd_beta0_asymptotic_freedom_window`
@@ -65,6 +65,6 @@ In accordance with strict constructive principles:
 
 - **Atlas Lineage**: `F001.S000`, `F002`
 - **Primary Source Paths**:
-  - `lean4/FiniteQM.lean`
+  - `fm/lean/FiniteQM.lean`
   - `lean4/FiniteQcdColorWilsonLoops.lean`
   - `dag/derivations/17_finite_qcd/checks/tfq-0011.py`

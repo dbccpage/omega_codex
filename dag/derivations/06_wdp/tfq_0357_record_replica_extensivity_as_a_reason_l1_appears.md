@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `e539275b-9f8c-5840-8f4d-f4adab3eeb1b`  
 > **Parent Derivation(s)**: TFQ-0349  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`lean4/WitnessedDifference/WdpBatch5.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`fm/lean/WitnessedDifference/WdpBatch5.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_foundations.py` (`verify_replica_l1_vs_l2sq_additivity`)  
 
 ---
@@ -62,8 +62,8 @@ Establish disjoint replica additivity and degree-1 positive homogeneity separati
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch5`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch5.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch5Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch5.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch5Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch5.l1_and_l2sq_disjoint_replica_additive`

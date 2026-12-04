@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/BeliefGameQuotient.lean",
+      "file": "fm/lean/Math/WitnessedDifference/BeliefGameQuotient.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BeliefGameQuotient",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_belief_game_quotient_verification.json",

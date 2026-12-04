@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/PointedInitiality.lean",
+  "source": "fm/lean/PointedInitiality.lean",
   "source_sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
   "direct_imports": {},
   "import_closure": {},

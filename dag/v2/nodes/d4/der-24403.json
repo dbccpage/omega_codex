@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/EntropyReduction.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/EntropyReduction.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.EntropyReduction",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/EntropyReduction.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Definitions.lean",
+      "path": "fm/lean/Math/QuantumInfo/C750Definitions.lean",
       "role": "document_reference"
     }
   ],

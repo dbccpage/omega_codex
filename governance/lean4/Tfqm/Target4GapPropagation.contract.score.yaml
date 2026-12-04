@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Target4GapPropagation.lean",
+  "artifact": "fm/lean/Tfqm/Target4GapPropagation.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Target4GapPropagation.lean",
+      "path": "fm/lean/Tfqm/Target4GapPropagation.lean",
       "sha256": "dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c",
       "language": "Lean 4"
     },
@@ -39,7 +39,7 @@
       "target4_gap_propagation_grand_synthesis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Target4GapPropagation.lean at sha256 dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/Target4GapPropagation.lean at sha256 dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -48,7 +48,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Target4GapPropagation.lean",
+        "path": "fm/lean/Tfqm/Target4GapPropagation.lean",
         "sha256": "dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c"
       }
     ]
@@ -253,10 +253,69 @@
       "original_paths": [
         "lean4/Tfqm/Target4GapPropagation.lean"
       ]
+    },
+    {
+      "bytes": 1946,
+      "original_paths": [
+        "fm/lean/Tfqm/Target4GapPropagation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Target4GapPropagation.lean\",\n    \"sha256\": \"dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Target4GapPropagation\",\n  \"symbols\": [\n    \"delta_crit_frac\",\n    \"delta_crit_exact_ratio\",\n    \"certified_mesh_step_lt_crit\",\n    \"certified_erosion_eq_reduced\",\n    \"certified_base_gap_gt_erosion\",\n    \"certified_lower_margin_pos\",\n    \"certified_margin_equiv_reduced\",\n    \"eps_val\",\n    \"erosion_val\",\n    \"margin_val\",\n    \"margin_val_eq_reduced\",\n    \"margin_val_pos\",\n    \"CollarSliceFunctional\",\n    \"LocalLipschitzRecord\",\n    \"uniform_pointwise_gap_propagation\",\n    \"uniform_pointwise_gap_strictly_positive\",\n    \"CertifiedLipschitzBox\",\n    \"certified_box_uniform_margin\",\n    \"certified_box_strictly_positive\",\n    \"global_collar_partition_lipschitz_margin\",\n    \"global_collar_partition_strictly_positive\",\n    \"global_collar_uniform_extension_obstruction\",\n    \"concrete_collar_partition_cover_verified\",\n    \"concrete_collar_uniform_extension_obstruction\",\n    \"target4_gap_propagation_grand_synthesis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/Target4GapPropagation.lean at sha256 dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Target4GapPropagation.lean\",\n      \"sha256\": \"dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Target4GapPropagation.lean",
+          "sha256": "dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Target4GapPropagation",
+        "symbols": [
+          "delta_crit_frac",
+          "delta_crit_exact_ratio",
+          "certified_mesh_step_lt_crit",
+          "certified_erosion_eq_reduced",
+          "certified_base_gap_gt_erosion",
+          "certified_lower_margin_pos",
+          "certified_margin_equiv_reduced",
+          "eps_val",
+          "erosion_val",
+          "margin_val",
+          "margin_val_eq_reduced",
+          "margin_val_pos",
+          "CollarSliceFunctional",
+          "LocalLipschitzRecord",
+          "uniform_pointwise_gap_propagation",
+          "uniform_pointwise_gap_strictly_positive",
+          "CertifiedLipschitzBox",
+          "certified_box_uniform_margin",
+          "certified_box_strictly_positive",
+          "global_collar_partition_lipschitz_margin",
+          "global_collar_partition_strictly_positive",
+          "global_collar_uniform_extension_obstruction",
+          "concrete_collar_partition_cover_verified",
+          "concrete_collar_uniform_extension_obstruction",
+          "target4_gap_propagation_grand_synthesis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/Target4GapPropagation.lean at sha256 dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Target4GapPropagation.lean",
+            "sha256": "dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c"
+          }
+        ]
+      },
+      "sha256": "fcccd01f26cd0f408f4123b009544607b2be90fd8b0edbb23eb868a40fdf83e7"
     }
   ],
-  "current_contract": "319663d4f2d4eca22eccbd617e03db770598065c7d8cc82695f8609b3a3121c9",
-  "current_scoring": "8fc241972588a83fb3eda17065e283a8d98a6f5bdfaa4247057bc8b9a41741eb",
+  "current_contract": "fcccd01f26cd0f408f4123b009544607b2be90fd8b0edbb23eb868a40fdf83e7",
+  "current_scoring": "69829059614e0d9f56ee078e8ced3737f1057ba4ae3885c306760a8585a35899",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -472,6 +531,57 @@
       "original_paths": [
         "lean4/Tfqm/Target4GapPropagation.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Tfqm/Target4GapPropagation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Target4GapPropagation.lean\",\n    \"sha256\": \"dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 283,\n    \"size_bytes\": 13005,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Target4GapPropagation.lean\",\n      \"sha256\": \"dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Target4GapPropagation.lean",
+          "sha256": "dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 283,
+          "size_bytes": 13005,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Target4GapPropagation.lean",
+            "sha256": "dcdfd4881f2f6969da707205a3e846dbda7158fdb83a74edf779f519b0a6078c"
+          }
+        ]
+      },
+      "sha256": "69829059614e0d9f56ee078e8ced3737f1057ba4ae3885c306760a8585a35899"
     }
   ]
 }

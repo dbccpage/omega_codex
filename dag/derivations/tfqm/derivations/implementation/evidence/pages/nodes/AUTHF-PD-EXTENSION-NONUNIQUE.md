@@ -42,14 +42,14 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/AuthIncompleteness/PDModels.lean`
+### Lean: `fm/lean/Authorization/AuthIncompleteness/PDModels.lean`
 
-- file: [lean4/AuthIncompleteness/PDModels.lean](../../../../../../lean4/AuthIncompleteness/PDModels.lean)
+- file: [fm/lean/Authorization/AuthIncompleteness/PDModels.lean](../../../../../../lean4/AuthIncompleteness/PDModels.lean)
 - sha256 (`bytes`): `6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d`
 - cited in: node.lean, node.source, record TFQ-1359
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json) (module `AuthIncompleteness.PDModels`): recorded sha256 `6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/AuthIncompleteness/PDModels.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Authorization/AuthIncompleteness/PDModels.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|

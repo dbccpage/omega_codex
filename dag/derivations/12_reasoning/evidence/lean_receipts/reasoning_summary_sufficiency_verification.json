@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/SummarySufficiency.lean",
+  "source": "fm/lean/SummarySufficiency.lean",
   "source_sha256": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
   "direct_imports": {},
   "import_closure": {},

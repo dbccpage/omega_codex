@@ -1,6 +1,6 @@
 # DER-9319
 
-Eighteenth discharge. The Lean module is `lean4/WitnessedDifference/H3DischargeEighteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_eighteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs`.
+Eighteenth discharge. The Lean module is `fm/lean/WitnessedDifference/H3DischargeEighteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_eighteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs`.
 
 `letter_supply(3, 1, 25)` is `falling_product(25, 3) / 1`. The body multiplies `letters - offset` for `offset` in `0 .. n`. The same arithmetic was run on its own and returned 13800. The integration test calls `h3_close_seventeen_family::letter_supply` and checks that return value. The figure is the value of this function. It is not a Lean equation.
 

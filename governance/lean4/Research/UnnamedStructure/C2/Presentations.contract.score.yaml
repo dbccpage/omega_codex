@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
+  "artifact": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
+      "path": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
       "sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "maps_to_bool_iff_decidable"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C2/Presentations.lean at sha256 e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43.",
+      "Source identity and static declaration census bound to fm/lean/Research/UnnamedStructure/C2/Presentations.lean at sha256 e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,13 +32,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
+        "path": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
         "sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43"
       }
     ]
   },
-  "current_contract": "7ee57af9d0860ce6f43760f29db679535417ddf1939ef2d937bfb23972368b12",
-  "current_scoring": "a58a7aa65f1a23ce9603f772a3a1c93c09bb4c7781f7d85ec9fe8c48133da5a7",
+  "current_contract": "2a9b8697f96bdd29bd314878863ac51d1dd5d9563c4bf353a2c9eed9afc2f446",
+  "current_scoring": "9dc48cdd32d8fa7e2017250a750da7a96b5f657f8f3d952dea817dadda884e0c",
   "contract_history": [
     {
       "sha256": "1e6f95b20766530f9c898db8ed1b5bdad08adf87b0cbe270f61400d492c3b3b8",
@@ -125,6 +125,49 @@
       "original_paths": [
         "lean4/Research/UnnamedStructure/C2/Presentations.lean"
       ]
+    },
+    {
+      "bytes": 1350,
+      "original_paths": [
+        "fm/lean/Research/UnnamedStructure/C2/Presentations.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Research/UnnamedStructure/C2/Presentations.lean\",\n    \"sha256\": \"e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Research:UnnamedStructure:C2:Presentations\",\n  \"symbols\": [\n    \"bool_graph_iff_s2\",\n    \"free_single_orbit_is_involutive\",\n    \"labelAt\",\n    \"partnerOf\",\n    \"occurrenceAt\",\n    \"occurrence_independent\",\n    \"occurrence_roundtrips\",\n    \"into\",\n    \"maps_to_bool_iff_decidable\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Research/UnnamedStructure/C2/Presentations.lean at sha256 e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Research/UnnamedStructure/C2/Presentations.lean\",\n      \"sha256\": \"e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
+          "sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C2:Presentations",
+        "symbols": [
+          "bool_graph_iff_s2",
+          "free_single_orbit_is_involutive",
+          "labelAt",
+          "partnerOf",
+          "occurrenceAt",
+          "occurrence_independent",
+          "occurrence_roundtrips",
+          "into",
+          "maps_to_bool_iff_decidable"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Research/UnnamedStructure/C2/Presentations.lean at sha256 e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
+            "sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43"
+          }
+        ]
+      },
+      "sha256": "2a9b8697f96bdd29bd314878863ac51d1dd5d9563c4bf353a2c9eed9afc2f446"
     }
   ],
   "scoring_history": [
@@ -229,6 +272,57 @@
       "original_paths": [
         "lean4/Research/UnnamedStructure/C2/Presentations.lean"
       ]
+    },
+    {
+      "bytes": 1192,
+      "original_paths": [
+        "fm/lean/Research/UnnamedStructure/C2/Presentations.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Research/UnnamedStructure/C2/Presentations.lean\",\n    \"sha256\": \"e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 130,\n    \"size_bytes\": 5175,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Research/UnnamedStructure/C2/Presentations.lean\",\n      \"sha256\": \"e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
+          "sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 130,
+          "size_bytes": 5175,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Research/UnnamedStructure/C2/Presentations.lean",
+            "sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43"
+          }
+        ]
+      },
+      "sha256": "9dc48cdd32d8fa7e2017250a750da7a96b5f657f8f3d952dea817dadda884e0c"
     }
   ]
 }

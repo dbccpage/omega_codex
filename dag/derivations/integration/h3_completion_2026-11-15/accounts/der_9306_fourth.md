@@ -2,7 +2,7 @@
 
 Pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 
-Lean: `lean4/WitnessedDifference/H3DischargeFourth.lean`, namespace `WitnessedDifference.H3DischargeFourth`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeFourth.lean`, namespace `WitnessedDifference.H3DischargeFourth`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_fourth.rs` (`discharge_fourth`), test `code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs`.
 The Rust counts call `crate::h3_accounts::fourth_free`, `fourth_free_bra`, `fourth_ordered`, and `fourth_result_sum`. They do not rebuild a binomial word list.
 
@@ -14,7 +14,7 @@ Lower bound. Task: count free two-term writings at round `r` and compare them wi
 
 - witness: `closed_form_sum`, `ordered_index`, `ordered_sum_through_100`
 - status: witnessed for the round counts in paper D17: ordered `r + 1`, free `(r + 1) / 2 + 1`, bra-once `r / 2 + 1`, sum `r + 2`, and the ordered total through round 100 equal to `5151`
-- source paths: `paper/fourth/claim_ledger.md` D17; `paper/fourth/paper.md` D17; `lean4/WitnessedDifference/H3DischargeFourth.lean`
+- source paths: `paper/fourth/claim_ledger.md` D17; `paper/fourth/paper.md` D17; `fm/lean/WitnessedDifference/H3DischargeFourth.lean`
 
 Not restated, so the sequence half of D17 stays open: `C(i + j, i)` sequences to `(1 + i, j)`, `2^r` sequences in round `r`, and `2^101 - 1` across 100 rounds. Those are not proof lemmas of `closed_form_sum`.
 

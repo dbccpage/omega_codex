@@ -1,6 +1,6 @@
 //! Test civ slice 2 (DER-10604): identity across presentations.
 //!
-//! Rust twin of `lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`.
+//! Rust twin of `fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean`.
 //! A candidate identification maps participants of an earlier occurrence
 //! (`0..a`) to participants of a later one (`0..b`), partially. [`check`]
 //! returns the first listed term it breaks: partial injection, invariant key,

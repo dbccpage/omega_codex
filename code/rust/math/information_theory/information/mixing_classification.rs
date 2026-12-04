@@ -3,11 +3,11 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.MixingClassification`
-//!   (`lean4/WitnessedDifference/MixingClassification.lean`): `qf`, `KeepsAt`, `classification`,
+//!   (`fm/lean/MixingClassification.lean`): `qf`, `KeepsAt`, `classification`,
 //!   `nonneg_iff_psd`, `quarter_turn_iff`, `anisotropic_keeps`, `no_finite_test_suffices`,
 //!   `S17`, `qloc`, `s17_passes`, `s17_no_global_extension`.
 //! - `WitnessedDifference.WeightKeepingNotForced`
-//!   (`lean4/WitnessedDifference/WeightKeepingNotForced.lean`): `M`, `I`, `InC`, `InD`, `R1`,
+//!   (`fm/lean/Math/WitnessedDifference/WeightKeepingNotForced.lean`): `M`, `I`, `InC`, `InD`, `R1`,
 //!   `bijection`, `r1_additive`, `no_common_scale`.
 //!
 //! Legacy source: none. Milestone 3 (L1 to L2). Integers only, no floats. Rational forms are

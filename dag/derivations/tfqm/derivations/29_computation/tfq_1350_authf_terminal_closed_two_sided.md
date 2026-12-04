@@ -32,8 +32,8 @@ Case analysis on the three terminals; the first theorem is axiom-free and the se
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete`
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization`
 
 ### Rust Certifiers
 - *none*
@@ -55,5 +55,5 @@ Case analysis on the three terminals; the first theorem is axiom-free and the se
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/Terminal.lean:120-132`
-  - `lean4/AuthIncompleteness/Terminal.lean:139-151`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:120-132`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:139-151`

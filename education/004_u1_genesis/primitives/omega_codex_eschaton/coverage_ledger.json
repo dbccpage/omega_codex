@@ -85,19 +85,19 @@
     },
     {
       "repo": "omega_codex",
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "git_object": "f566c8c2a9008fee9abb88d6762da123b569f8be",
       "files": 1
     },
     {
       "repo": "omega_codex",
-      "path": "lean4/MirrorNonIdentification.lean",
+      "path": "fm/lean/MirrorNonIdentification.lean",
       "git_object": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
       "files": 1
     },
     {
       "repo": "omega_codex",
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "git_object": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
       "files": 1
     },
@@ -268,7 +268,7 @@
         "zero_trans",
         "named unary question"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "model_specialization",
       "decision": "Repackage the five observer fields at Type 0.",
       "disposition": "correspondence_verified",
@@ -320,7 +320,7 @@
         "zero_trans",
         "named unary question"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "source_equality",
       "decision": "Identical source after LF normalization. Raw Git blob identities recorded separately.",
       "disposition": "correspondence_verified",
@@ -367,7 +367,7 @@
         "zero_trans",
         "named unary question"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Use the same quotient and question. Factor uniqueness also identifies the two lifts.",
       "disposition": "correspondence_verified",
@@ -414,7 +414,7 @@
         "zero_trans",
         "named unary question"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "source_equality",
       "decision": "Identical source after LF normalization. Raw Git blob identities recorded separately.",
       "disposition": "correspondence_verified",
@@ -423,7 +423,7 @@
     {
       "repository": "omega_codex",
       "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
       "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "imports": [
@@ -462,7 +462,7 @@
         "S : Setoid α",
         "φ : α → γ"
       ],
-      "omega_owner": "lean4/ZeroEquivalence.lean",
+      "omega_owner": "fm/lean/Studies/ZeroEquivalence.lean",
       "correspondence": "model_specialization",
       "decision": "Instantiate the generic setoid theorems directly.",
       "disposition": "maintained_owner_reused",
@@ -471,7 +471,7 @@
     {
       "repository": "omega_codex",
       "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
       "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "imports": [
@@ -486,7 +486,7 @@
       "holds_on": [
         "two specified Boolean kernels"
       ],
-      "omega_owner": "lean4/ZeroEquivalence.lean",
+      "omega_owner": "fm/lean/Studies/ZeroEquivalence.lean",
       "correspondence": "counterexample",
       "decision": "Reuse the existing Boolean control.",
       "disposition": "maintained_owner_reused",
@@ -495,7 +495,7 @@
     {
       "repository": "omega_codex",
       "revision": "e1ac7ec990a62ed953c1c547dc8fd2e7405623cc",
-      "path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
       "git_blob": "57044308ff2dae0a89ef5027a8f7d636824229ce",
       "sha256_lf": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
       "imports": [
@@ -541,7 +541,7 @@
         "zero_trans",
         "named unary question"
       ],
-      "omega_owner": "lean4/ZeroEquivalence.lean",
+      "omega_owner": "fm/lean/Studies/ZeroEquivalence.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Compiler-checked bridge to the frozen statements.",
       "disposition": "correspondence_verified",
@@ -550,7 +550,7 @@
     {
       "repository": "omega_codex",
       "revision": "ba90e1b6f05001fe6905ec5cdd494f296fb8a014",
-      "path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/Observation.lean",
       "git_blob": "ef4f06cf4c055d471aba9d2b8809e51046b4cb65",
       "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
       "imports": [
@@ -641,7 +641,7 @@
         "three zero-equivalence laws",
         "specified unary question"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/Observation.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Recreate the selected observer interface and reporting constructor. The class type and projection wrap Lean core. The lift wraps unaryFactor and the two general proof steps specialize maintained ZeroEquivalence theorems. Recover pointwise profile equality from PreMssn. Repackage it as an observer and specialize native unary descent for indexed tasks.",
       "disposition": "reconstructed_in_omega",
@@ -652,7 +652,7 @@
     {
       "repository": "omega_codex",
       "revision": "035a70c87fe99ca5ad90b78598eaf83493ae7535",
-      "path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ObservationCompat.lean",
       "git_blob": "537eca83a62813a3b31c53c013f1baa839d0f6e2",
       "sha256_lf": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
       "imports": [
@@ -710,7 +710,7 @@
         "three zero-equivalence laws",
         "specified unary question"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObservationCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Check both translations and identify the setoid, projections, constancy, quotient lift and reporting constructor on frozen universes.",
       "disposition": "correspondence_verified",
@@ -762,7 +762,7 @@
         "named task",
         "two representatives for the collision control"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/Observation.lean",
       "correspondence": "model_specialization",
       "decision": "Capture SameProfile and the three task statements. The archived setoid, class type and projection correspond by reduction to the native constructions at profileObs. Remaining declarations, including pointed maps, are queued.",
       "disposition": "correspondence_verified",
@@ -773,7 +773,7 @@
     {
       "repository": "omega_codex",
       "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
-      "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "path": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "git_blob": "41bf7405c538cdf7297b8d7aa680689671283ebe",
       "sha256_lf": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
       "imports": [
@@ -834,7 +834,7 @@
         "domain of decoder as named",
         "finite list or supplied section where required"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Reconstruct the specified decoder domains and controls.",
       "disposition": "reconstructed_in_omega",
@@ -850,7 +850,7 @@
     {
       "repository": "omega_codex",
       "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
-      "path": "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/FactorDomainsCompat.lean",
       "git_blob": "1ed304e85ebcc9e2103c0139a8f4e321e35ae2e9",
       "sha256_lf": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
       "imports": [
@@ -876,7 +876,7 @@
         "domain of decoder as named",
         "finite list or supplied section where required"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Instantiate maintained results at the frozen Nat/list signatures.",
       "disposition": "correspondence_verified",
@@ -925,7 +925,7 @@
         "domain of decoder as named",
         "finite list or supplied section where required"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Compare the finite-list criterion and on/off-image controls in Nat; list order and the all-list criterion have separate stories.",
       "disposition": "correspondence_verified",
@@ -963,7 +963,7 @@
         "source membership witnesses",
         "Classical.choose in construction"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Recovered the arbitrary-image construction with its explicit choice and its separate uniqueness proof.",
       "disposition": "correspondence_verified",
@@ -978,7 +978,7 @@
     {
       "repository": "omega_codex",
       "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
-      "path": "lean4/RetentionAndRefusal.lean",
+      "path": "fm/lean/RetentionAndRefusal.lean",
       "git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623",
       "sha256_lf": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
       "imports": [
@@ -996,7 +996,7 @@
         "finite list",
         "fallback"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Supply the constructive finite-list existence theorem.",
       "disposition": "maintained_owner_reused",
@@ -1011,7 +1011,7 @@
     {
       "repository": "omega_codex",
       "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
-      "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "path": "fm/lean/Math/OmegaCodex/ReadoutDescent.lean",
       "git_blob": "facff9e7acd2a156bd0dbd0a418e939317d27f3f",
       "sha256_lf": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
       "imports": [
@@ -1032,7 +1032,7 @@
         "readout",
         "right inverse of report"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Supply the section-constructed factor and descend predicate.",
       "disposition": "maintained_owner_reused",
@@ -1047,7 +1047,7 @@
     {
       "repository": "omega_codex",
       "revision": "39e0088002f6df43205f412ab00167b8ba8831f1",
-      "path": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "path": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "git_blob": "70773cbab40b49ec4b0d0a84c5d812310beea2a5",
       "sha256_lf": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
       "imports": [
@@ -1108,7 +1108,7 @@
         "answer setoid for modular descent",
         "four input representatives for binary congruence"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Specializes the maintained unary, binary and pairing criteria. Pulls the Boolean collapse fixture from the Genesis archive, formalizes its subsingleton bound and demonstrates the own versus cross distinction.",
       "disposition": "reconstructed_in_omega",
@@ -1124,7 +1124,7 @@
     {
       "repository": "omega_codex",
       "revision": "39e0088002f6df43205f412ab00167b8ba8831f1",
-      "path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "git_blob": "9b29db8f341c4ab2a7d5412d1c9a03c789bec087",
       "sha256_lf": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
       "imports": [
@@ -1181,7 +1181,7 @@
         "frozen Type 0 observer",
         "zero preservation on live pairs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Instantiates four literal frozen signatures and constructs the three-card StageMaps counterexample with an inhabited live subset.",
       "disposition": "correspondence_verified",
@@ -1243,7 +1243,7 @@
         "supplied observer",
         "supplied output setoid where used"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Checked the archived comparison and four factorization statements at their literal signatures. Both copies have the same LF-normalized source digest.",
       "disposition": "correspondence_verified",
@@ -1304,7 +1304,7 @@
         "supplied observer",
         "supplied output setoid where used"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Checked the archived comparison and four factorization statements at their literal signatures. Both copies have the same LF-normalized source digest.",
       "disposition": "correspondence_verified",
@@ -1333,7 +1333,7 @@
         "frozen stage",
         "map list including identity"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "correspondence": "specialization",
       "decision": "Constructed the public StageMaps type with every field, including live-restricted zero_pres, in the compatibility target.",
       "disposition": "correspondence_verified",
@@ -1362,7 +1362,7 @@
         "frozen stage",
         "map list including identity"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "correspondence": "specialization",
       "decision": "Constructed the public StageMaps type with every field, including live-restricted zero_pres, in the compatibility target.",
       "disposition": "correspondence_verified",
@@ -1377,7 +1377,7 @@
     {
       "repository": "omega_codex",
       "revision": "39e0088002f6df43205f412ab00167b8ba8831f1",
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
       "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "imports": [
@@ -1401,7 +1401,7 @@
         "source setoid",
         "two component questions or a binary readout"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "correspondence": "specialization",
       "decision": "Specialized each named proof at obsSetoid O.",
       "disposition": "maintained_owner_reused",
@@ -1416,7 +1416,7 @@
     {
       "repository": "omega_codex",
       "revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1",
-      "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "path": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "git_blob": "039b929197852ff761f65e0022af8e56d516aaa3",
       "sha256_lf": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
       "imports": [
@@ -1578,7 +1578,7 @@
         "declared list of questions",
         "agreement on list members"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Reuses the signature owner and finite decoder, recovers missing archive proofs, and checks the named frozen signatures and function equality.",
       "disposition": "reconstructed_in_omega",
@@ -1593,7 +1593,7 @@
     {
       "repository": "omega_codex",
       "revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1",
-      "path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/RelativeCompressionCompat.lean",
       "git_blob": "48a3541114b16f671b566953f792626e013c938b",
       "sha256_lf": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
       "imports": [
@@ -1675,7 +1675,7 @@
         "declared list of questions",
         "agreement on list members"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/RelativeCompressionCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Reuses the signature owner and finite decoder, recovers missing archive proofs, and checks the named frozen signatures and function equality.",
       "disposition": "correspondence_verified",
@@ -1751,7 +1751,7 @@
         "declared list of questions",
         "agreement on list members"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
@@ -1826,7 +1826,7 @@
         "declared list of questions",
         "agreement on list members"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
@@ -1866,7 +1866,7 @@
         "declared list of questions",
         "agreement on list members"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
@@ -1906,7 +1906,7 @@
         "declared list of questions",
         "agreement on list members"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
@@ -1920,7 +1920,7 @@
     {
       "repository": "omega_codex",
       "revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1",
-      "path": "lean4/Reasoning/ObserverResolution.lean",
+      "path": "fm/lean/ObserverResolution.lean",
       "git_blob": "ce7b44d1e804525c3f876a6c86f32c249e65efc0",
       "sha256_lf": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
       "imports": [],
@@ -1963,7 +1963,7 @@
         "declared list of questions",
         "agreement on list members"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Reused the registered signature owner in an opt-in Lake library and checked the representative function on all inputs.",
       "disposition": "maintained_owner_reused",
@@ -1977,7 +1977,7 @@
     {
       "repository": "omega_codex",
       "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
-      "path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
       "git_blob": "9bb17b59ff8690c2dff70347b7eb8a836e5afa60",
       "sha256_lf": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
       "imports": [
@@ -2042,7 +2042,7 @@
         "designated related pair and irreflexivity for the inequality",
         "symmetry and cotransitivity for the complement result"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Reconstructs the loop, empty relation and collision controls and reuses the maintained inequality and isolated edge.",
       "disposition": "reconstructed_in_omega",
@@ -2057,7 +2057,7 @@
     {
       "repository": "omega_codex",
       "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
-      "path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "git_blob": "8a5378ef19b2035ecaeddce1a01eee12cc259280",
       "sha256_lf": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
       "imports": [
@@ -2103,7 +2103,7 @@
         "designated related pair and irreflexivity for the inequality",
         "symmetry and cotransitivity for the complement result"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Type-checks the selected legacy statements and identifies the pointed candidate and its noncollapse consequence.",
       "disposition": "correspondence_verified",
@@ -2156,7 +2156,7 @@
         "a supplied relation",
         "a Boolean input for the orientation comparison"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Checks the pointed inequality, two independence controls and collision verdict at the frozen signature.",
       "disposition": "correspondence_verified",
@@ -2208,7 +2208,7 @@
         "a supplied relation",
         "a Boolean input for the orientation comparison"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Checks the pointed inequality, two independence controls and collision verdict at the frozen signature.",
       "disposition": "correspondence_verified",
@@ -2254,7 +2254,7 @@
         "a setting with two designated points",
         "a term of A for noncollapse"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Identifies candidate A with a related pair and global irreflexivity and derives its one-point noncollapse consequence.",
       "disposition": "correspondence_verified",
@@ -2300,7 +2300,7 @@
         "a setting with two designated points",
         "a term of A for noncollapse"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Identifies candidate A with a related pair and global irreflexivity and derives its one-point noncollapse consequence.",
       "disposition": "correspondence_verified",
@@ -2346,7 +2346,7 @@
         "irreflexivity, symmetry and cotransitivity for the positive result",
         "the three-point isolated-edge counterexample"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Compares complement equivalence and the three-point obstruction, including all nine entries of the relation.",
       "disposition": "correspondence_verified",
@@ -2392,7 +2392,7 @@
         "irreflexivity, symmetry and cotransitivity for the positive result",
         "the three-point isolated-edge counterexample"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Compares complement equivalence and the three-point obstruction, including all nine entries of the relation.",
       "disposition": "correspondence_verified",
@@ -2406,7 +2406,7 @@
     {
       "repository": "omega_codex",
       "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "git_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
       "sha256_lf": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "imports": [],
@@ -2432,7 +2432,7 @@
         "a supplied relation and irreflexivity",
         "Boolean off-diagonal relation"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Uses the maintained inequality and the exact characterization of the Boolean off-diagonal relation.",
       "disposition": "maintained_owner_reused",
@@ -2446,7 +2446,7 @@
     {
       "repository": "omega_codex",
       "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
       "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "imports": [
@@ -2477,7 +2477,7 @@
       "holds_on": [
         "three-point carrier and the isolated reciprocal edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Uses the maintained obstruction quantifying over every setoid on this carrier.",
       "disposition": "maintained_owner_reused",
@@ -2491,7 +2491,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "git_blob": "2202ec13654ade6c6b2ce85bf90927c759db9a82",
       "sha256_lf": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
       "imports": [
@@ -2547,7 +2547,7 @@
         "inhabitance and pairwise orbit coverage for the Ends construction",
         "end maps and their interpretation for support"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Uses the maintained occurrence and initiality owners. Proves the occupied-orbit criterion and combines endpoint coverage with the triangle obstruction.",
       "disposition": "reconstructed_in_omega",
@@ -2562,7 +2562,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "git_blob": "0d21ed4a8e904679ad02ab0cc8c7fb66f3a5c868",
       "sha256_lf": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
       "imports": [
@@ -2618,7 +2618,7 @@
         "inhabitance and pairwise orbit coverage for the Ends construction",
         "end maps and their interpretation for support"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Transports pointed maps in both directions, characterizes the frozen flip extension, and specializes successful token replay to two recorded distinct ends.",
       "disposition": "correspondence_verified",
@@ -2666,7 +2666,7 @@
         "one related-pair term",
         "maps preserving both points and all edges"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Translates arbitrary objects and maps, preserving initiality in both directions.",
       "disposition": "correspondence_verified",
@@ -2713,7 +2713,7 @@
         "one related-pair term",
         "maps preserving both points and all edges"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Translates arbitrary objects and maps, preserving initiality in both directions.",
       "disposition": "correspondence_verified",
@@ -2757,7 +2757,7 @@
         "successful token replay from the specified empty state for the token result",
         "irreflexivity, swap invariance and an off-diagonal witness for the Boolean result"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "correspondence": "specialization",
       "decision": "Reuses the second-token theorem for a locally distinct recorded filling and reconstructs the swap-invariant classification.",
       "disposition": "correspondence_verified",
@@ -2801,7 +2801,7 @@
         "successful token replay from the specified empty state for the token result",
         "irreflexivity, swap invariance and an off-diagonal witness for the Boolean result"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "correspondence": "specialization",
       "decision": "Reuses the second-token theorem for a locally distinct recorded filling and reconstructs the swap-invariant classification.",
       "disposition": "correspondence_verified",
@@ -2845,7 +2845,7 @@
         "a carrier with a fixed-point-free involution",
         "an inhabitant and a pairwise orbit condition for Ends"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Checks why the old pairwise orbit condition needs inhabitance to give the maintained occupied orbit.",
       "disposition": "correspondence_verified",
@@ -2889,7 +2889,7 @@
         "a carrier with a fixed-point-free involution",
         "an inhabitant and a pairwise orbit condition for Ends"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Checks why the old pairwise orbit condition needs inhabitance to give the maintained occupied orbit.",
       "disposition": "correspondence_verified",
@@ -2903,7 +2903,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "path": "fm/lean/PointedInitiality.lean",
       "git_blob": "bef5c71d32de68c750777af74039049779e7886b",
       "sha256_lf": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
       "imports": [],
@@ -2937,7 +2937,7 @@
         "pointed witnessed relations",
         "maps preserving points and edges"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "correspondence": "specialization",
       "decision": "Uses the maintained category and unique-map proof.",
       "disposition": "maintained_owner_reused",
@@ -2951,7 +2951,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/WitnessedDifference/Beginning.lean",
+      "path": "fm/lean/WitnessedDifference/Beginning.lean",
       "git_blob": "c7cd48e49086e665b915dfad5d190a27884589a7",
       "sha256_lf": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
       "imports": [
@@ -2975,7 +2975,7 @@
         "supplied start and finish maps",
         "single occurrence for the specialization"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "correspondence": "specialization",
       "decision": "Specializes support to one occurrence and reuses its initiality.",
       "disposition": "maintained_owner_reused",
@@ -2989,7 +2989,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/WitnessedDifference/EdgeWithoutNodes.lean",
+      "path": "fm/lean/EdgeWithoutNodes.lean",
       "git_blob": "f1c0ff5e29a2c521e4e584af530d23e3614b3713",
       "sha256_lf": "465012b4306b211659e898c9d84be20f42e4cad575bd6c976ebb873e3e368f96",
       "imports": [
@@ -3005,7 +3005,7 @@
         "one occurrence index",
         "a proposed filling"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "correspondence": "specialization",
       "decision": "Reuses the impossibility of filling an occupied port in Empty.",
       "disposition": "maintained_owner_reused",
@@ -3019,7 +3019,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ExternalWitness.lean",
       "git_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
       "sha256_lf": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781",
       "imports": [
@@ -3043,7 +3043,7 @@
         "the stated licence laws",
         "irreflexivity of distinction"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "correspondence": "specialization",
       "decision": "Uses the two-site licence obstruction alongside pointed initiality.",
       "disposition": "maintained_owner_reused",
@@ -3057,7 +3057,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/WitnessedDifference/OccurrenceCoverage.lean",
+      "path": "fm/lean/WitnessedDifference/OccurrenceCoverage.lean",
       "git_blob": "2eda7de4d6f362398f2be19a54c93cf928ae7242",
       "sha256_lf": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
       "imports": [
@@ -3081,7 +3081,7 @@
         "three cyclic incidences",
         "local distinction of each pair"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "correspondence": "specialization",
       "decision": "Establishes full endpoint coverage for the existing triangle and reuses the coloring obstruction.",
       "disposition": "maintained_owner_reused",
@@ -3095,7 +3095,7 @@
     {
       "repository": "omega_codex",
       "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
-      "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+      "path": "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean",
       "git_blob": "d000dea95ebe4dc52ae1c681b148db5a8bbb6c49",
       "sha256_lf": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
       "imports": [
@@ -3112,7 +3112,7 @@
         "fixed-point-free involution",
         "inhabited exhaustive orbit"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "correspondence": "specialization",
       "decision": "Identifies the occupied-orbit structure that extends the frozen flip.",
       "disposition": "maintained_owner_reused",
@@ -3126,7 +3126,7 @@
     {
       "repository": "omega_codex",
       "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
-      "path": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ReportCollision.lean",
       "git_blob": "74ca5df4c8fd58736ae2cb4759cacc8ba3a3de76",
       "sha256_lf": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
       "imports": [
@@ -3168,7 +3168,7 @@
         "decidable report equality for the constructed two-case decoder",
         "declared history mode or chain radius for the finite instances"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollision.lean",
       "correspondence": "specialization",
       "decision": "Specializes the maintained two-assignment decoder and general collision obstruction. Characterizes when two strictly deep indices exist.",
       "disposition": "reconstructed_in_omega",
@@ -3183,7 +3183,7 @@
     {
       "repository": "omega_codex",
       "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
-      "path": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "git_blob": "50905f940ac09545f4e07e6f518e4f3c548c82f2",
       "sha256_lf": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
       "imports": [
@@ -3225,7 +3225,7 @@
         "decidable report equality for the constructed two-case decoder",
         "declared history mode or chain radius for the finite instances"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "specialization",
       "decision": "Binds the maintained criteria to the exact silent and counted records and the frozen chain profiles, restricting index recovery to the represented chain.",
       "disposition": "correspondence_verified",
@@ -3265,7 +3265,7 @@
       "holds_on": [
         "silent or fact replay of explicit token events"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Compares the actual complete silent records and the counted refusal discipline at the two selected histories.",
       "disposition": "correspondence_verified",
@@ -3304,7 +3304,7 @@
       "holds_on": [
         "silent or fact replay of explicit token events"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Compares the actual complete silent records and the counted refusal discipline at the two selected histories.",
       "disposition": "correspondence_verified",
@@ -3340,7 +3340,7 @@
         "one and two presentations of token zero for the silent collision",
         "the supplied reflective chain for position reports"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Uses the exact silent collision and the represented chain state.",
       "disposition": "correspondence_verified",
@@ -3376,7 +3376,7 @@
         "one and two presentations of token zero for the silent collision",
         "the supplied reflective chain for position reports"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Uses the exact silent collision and the represented chain state.",
       "disposition": "correspondence_verified",
@@ -3414,7 +3414,7 @@
         "the reflective chain numbered 0 through 5",
         "the declared neighbor profile"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Reuses the equality of the sealed depth-two reports at positions 2 and 3.",
       "disposition": "correspondence_verified",
@@ -3452,7 +3452,7 @@
         "the reflective chain numbered 0 through 5",
         "the declared neighbor profile"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Reuses the equality of the sealed depth-two reports at positions 2 and 3.",
       "disposition": "correspondence_verified",
@@ -3499,7 +3499,7 @@
         "represented positions",
         "two strict interior margins for the obstruction"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Uses the deep-pair collision to refute every on-chain position decoder on the stated bound.",
       "disposition": "correspondence_verified",
@@ -3546,7 +3546,7 @@
         "represented positions",
         "two strict interior margins for the obstruction"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
       "correspondence": "model_specialization",
       "decision": "Uses the deep-pair collision to refute every on-chain position decoder on the stated bound.",
       "disposition": "correspondence_verified",
@@ -3560,7 +3560,7 @@
     {
       "repository": "omega_codex",
       "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
-      "path": "lean4/MirrorNonIdentification.lean",
+      "path": "fm/lean/MirrorNonIdentification.lean",
       "git_blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
       "sha256_lf": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
       "imports": [
@@ -3596,7 +3596,7 @@
         "a supplied observation and task",
         "decidable equality only where the constructive decoder uses it"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollision.lean",
       "correspondence": "specialization",
       "decision": "Reuses the exact decidability and two-assignment terms of the mirror decoder.",
       "disposition": "maintained_owner_reused",
@@ -3610,7 +3610,7 @@
     {
       "repository": "omega_codex",
       "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
-      "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "path": "fm/lean/Math/OmegaCodex/ReadoutDescent.lean",
       "git_blob": "facff9e7acd2a156bd0dbd0a418e939317d27f3f",
       "sha256_lf": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
       "imports": [
@@ -3634,7 +3634,7 @@
         "a supplied observation and task",
         "decidable equality only where the constructive decoder uses it"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReportCollision.lean",
       "correspondence": "specialization",
       "decision": "Uses generic necessity to rule out deterministic factorization for colliding reports.",
       "disposition": "maintained_owner_reused",
@@ -3648,7 +3648,7 @@
     {
       "repository": "omega_codex",
       "revision": "885ffc4ed21781d9dae43dbadf487b6b889b5472",
-      "path": "lean4/OmegaCodexEschaton/StageRefinement.lean",
+      "path": "fm/lean/Math/InformationTheory/StageRefinement.lean",
       "git_blob": "58779ad8e326d494dbb4b3a0c0d6b9e8e0ec6a5e",
       "sha256_lf": "a790329118df28dc62c35aa772ff738decce230d1a9345df050199fcc093eaef",
       "imports": [
@@ -3724,7 +3724,7 @@
         "supplied observers on one carrier",
         "inclusion of fine zero pairs in coarse zero pairs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinement.lean",
+      "omega_owner": "fm/lean/Math/InformationTheory/StageRefinement.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Proves surjectivity, the exact reverse-refinement requirement and a two-section countermodel.",
       "disposition": "reconstructed_in_omega",
@@ -3739,7 +3739,7 @@
     {
       "repository": "omega_codex",
       "revision": "885ffc4ed21781d9dae43dbadf487b6b889b5472",
-      "path": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
       "git_blob": "9a7de7772e0e2db72c0d73398a87c97a1d7bb44f",
       "sha256_lf": "d9591951339326889e2c59f2cdfa8bcd6491aee8627ef7bf53aa5b8370592dc8",
       "imports": [
@@ -3771,7 +3771,7 @@
       "holds_on": [
         "literal frozen Stage, ClosureStep and setoids"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
       "correspondence": "specialization",
       "decision": "Compares the three gates, demanded pairs and quotient transport at the sealed signatures.",
       "disposition": "correspondence_verified",
@@ -3816,7 +3816,7 @@
         "supplied stage and observer",
         "demand, activity and off-diagonal fields when a closure step is supplied"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
       "correspondence": "specialization",
       "decision": "The stage adapter retains every field; demand obtains its two conclusions from separate fields.",
       "disposition": "correspondence_verified",
@@ -3860,7 +3860,7 @@
         "supplied stage and observer",
         "demand, activity and off-diagonal fields when a closure step is supplied"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
       "correspondence": "specialization",
       "decision": "The stage adapter retains every field; demand obtains its two conclusions from separate fields.",
       "disposition": "correspondence_verified",
@@ -3894,7 +3894,7 @@
       "holds_on": [
         "one carrier with nested setoid relations"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
       "correspondence": "specialization",
       "decision": "Compares the maintained observer transport to the original setoid transport on each quotient class.",
       "disposition": "correspondence_verified",
@@ -3928,7 +3928,7 @@
       "holds_on": [
         "one carrier with nested setoid relations"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
       "correspondence": "specialization",
       "decision": "Compares the maintained observer transport to the original setoid transport on each quotient class.",
       "disposition": "correspondence_verified",
@@ -3962,7 +3962,7 @@
         "one specified stage, closure step and original list of maps",
         "map preservation on live inputs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "correspondence": "source_equality",
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "correspondence_verified",
@@ -3976,7 +3976,7 @@
     {
       "repository": "omega_codex",
       "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
-      "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "git_blob": "dd032c880a3c3e4e75a54b13aec99685950ace30",
       "sha256_lf": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
       "imports": [
@@ -3996,7 +3996,7 @@
         "one specified stage, closure step and original list of maps",
         "map preservation on live inputs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "correspondence": "source_equality",
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "maintained_owner_reused",
@@ -4075,7 +4075,7 @@
         "one specified stage, closure step and original list of maps",
         "map preservation on live inputs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "correspondence": "source_equality",
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "correspondence_verified",
@@ -4089,7 +4089,7 @@
     {
       "repository": "omega_codex",
       "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
-      "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "git_blob": "dd032c880a3c3e4e75a54b13aec99685950ace30",
       "sha256_lf": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
       "imports": [
@@ -4153,7 +4153,7 @@
         "one specified stage, closure step and original list of maps",
         "map preservation on live inputs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "correspondence": "source_equality",
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "maintained_owner_reused",
@@ -4168,7 +4168,7 @@
     {
       "repository": "omega_codex",
       "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
-      "path": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "git_blob": "bc7c35aa57fd6cf22650351c2da09a15f072da50",
       "sha256_lf": "f1bce87d8fee2eeed1275cadce2f38720b6f0f1bb3469f8e24b2b16c452636a6",
       "imports": [
@@ -4222,7 +4222,7 @@
         "one specified stage, closure step and original list of maps",
         "map preservation on live inputs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "correspondence": "model_specialization",
       "decision": "Constructs a same-carrier repair and transports the old obstruction under the displayed live, action and observation conditions.",
       "disposition": "maintained_owner_reused",
@@ -4256,7 +4256,7 @@
       "holds_on": [
         "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "correspondence": "model_specialization",
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
@@ -4289,7 +4289,7 @@
       "holds_on": [
         "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "correspondence": "model_specialization",
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
@@ -4318,7 +4318,7 @@
       "holds_on": [
         "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "correspondence": "model_specialization",
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
@@ -4347,7 +4347,7 @@
       "holds_on": [
         "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "correspondence": "model_specialization",
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
@@ -4376,7 +4376,7 @@
       "holds_on": [
         "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "correspondence": "model_specialization",
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
@@ -4405,7 +4405,7 @@
       "holds_on": [
         "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "correspondence": "model_specialization",
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
@@ -4419,7 +4419,7 @@
     {
       "repository": "omega_codex",
       "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
-      "path": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "path": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "git_blob": "2611596d95f58260d7d9541226ad4374f00cd0ea",
       "sha256_lf": "6d884accf00f046666638f9b3b7149ce393a988706f74f924e7173467d6309e3",
       "imports": [
@@ -4486,7 +4486,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "model_specialization",
       "decision": "Binds each walk to the exact path action and compares section existence with faithful network descent.",
       "disposition": "maintained_owner_reused",
@@ -4501,7 +4501,7 @@
     {
       "repository": "omega_codex",
       "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
-      "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+      "path": "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean",
       "git_blob": "893289c14032f1fb5f6372564a01638bd42f1c3c",
       "sha256_lf": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
       "imports": [
@@ -4529,7 +4529,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "model_specialization",
       "decision": "Uses the specific four-label square walk and its moved and fixed ordered pairs.",
       "disposition": "maintained_owner_reused",
@@ -4543,7 +4543,7 @@
     {
       "repository": "omega_codex",
       "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
-      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "path": "fm/lean/FamilyClosureNaturality.lean",
       "git_blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
       "sha256_lf": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
       "imports": [],
@@ -4577,7 +4577,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "model_specialization",
       "decision": "Realizes both pair-map inverse equations at the frozen totalization signature.",
       "disposition": "maintained_owner_reused",
@@ -4622,7 +4622,7 @@
         "leftover bit",
         "specified projection and step"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "model_specialization",
       "decision": "Exhibits equal projections with different leftover bits to obstruct a total decoder.",
       "disposition": "maintained_owner_reused",
@@ -4663,7 +4663,7 @@
       "holds_on": [
         "specified World schema and common event history"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "The four named operational results factor through support for the given history.",
       "disposition": "correspondence_verified",
@@ -4704,7 +4704,7 @@
       "holds_on": [
         "specified World schema and common event history"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "The four named operational results factor through support for the given history.",
       "disposition": "correspondence_verified",
@@ -4742,7 +4742,7 @@
       "holds_on": [
         "specified World schema and support projection"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Distinguishes loss of the notes field from preservation of the four operational outputs.",
       "disposition": "correspondence_verified",
@@ -4780,7 +4780,7 @@
       "holds_on": [
         "specified World schema and support projection"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Distinguishes loss of the notes field from preservation of the four operational outputs.",
       "disposition": "correspondence_verified",
@@ -4815,7 +4815,7 @@
       "holds_on": [
         "two worlds agreeing on support with distinct notes"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "The enlarged support-and-notes report separates the pair.",
       "disposition": "correspondence_verified",
@@ -4850,7 +4850,7 @@
       "holds_on": [
         "two worlds agreeing on support with distinct notes"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "The enlarged support-and-notes report separates the pair.",
       "disposition": "correspondence_verified",
@@ -4888,7 +4888,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Fidelity path action uses the sealed bijections under composition and reversal.",
       "disposition": "correspondence_verified",
@@ -4926,7 +4926,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Fidelity path action uses the sealed bijections under composition and reversal.",
       "disposition": "correspondence_verified",
@@ -4968,7 +4968,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Constructs the exact scoped arrows and their two inverse proofs.",
       "disposition": "correspondence_verified",
@@ -5010,7 +5010,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Constructs the exact scoped arrows and their two inverse proofs.",
       "disposition": "correspondence_verified",
@@ -5056,7 +5056,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Transports a moved ordered pair into the archived obstruction to an injective network descent.",
       "disposition": "correspondence_verified",
@@ -5102,7 +5102,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Transports a moved ordered pair into the archived obstruction to an injective network descent.",
       "disposition": "correspondence_verified",
@@ -5136,7 +5136,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Each supplied observer edge gives a step in the generated index relation.",
       "disposition": "correspondence_verified",
@@ -5170,7 +5170,7 @@
         "declared heterogeneous observer family",
         "invertible pair transport on each declared edge"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/NetworkFidelity.lean",
       "correspondence": "specialization",
       "decision": "Each supplied observer edge gives a step in the generated index relation.",
       "disposition": "correspondence_verified",
@@ -5184,7 +5184,7 @@
     {
       "repository": "omega_codex",
       "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
-      "path": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "path": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "git_blob": "a72b651e326d5f4de53b78c00fd7bcdd05a8cc70",
       "sha256_lf": "9c4f626b1d68ea65f526146fd33ae33ddbdcdd80c60c85d87375e6fa08428246",
       "imports": [
@@ -5240,7 +5240,7 @@
         "opaque tokens, recorded instances and contexts",
         "demand status, budget and explicit resubmission policy"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "model_specialization",
       "decision": "Proves both lawful histories at the empty regime and derives scheduled counters from actual demand transitions.",
       "disposition": "maintained_owner_reused",
@@ -5284,7 +5284,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Uses the event grammar and contextual derivability judgments.",
       "disposition": "correspondence_verified",
@@ -5327,7 +5327,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Uses the event grammar and contextual derivability judgments.",
       "disposition": "correspondence_verified",
@@ -5368,7 +5368,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Empty stores and bare supplies determine the inert case.",
       "disposition": "correspondence_verified",
@@ -5409,7 +5409,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Empty stores and bare supplies determine the inert case.",
       "disposition": "correspondence_verified",
@@ -5442,7 +5442,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Hole substitution exposes mentions in recorded instances. The Ignition criterion specializes the result to a fresh datum.",
       "disposition": "correspondence_verified",
@@ -5475,7 +5475,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Hole substitution exposes mentions in recorded instances. The Ignition criterion specializes the result to a fresh datum.",
       "disposition": "correspondence_verified",
@@ -5508,7 +5508,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "A duplicate token erases to a bare supply under the actual erasure simulation.",
       "disposition": "correspondence_verified",
@@ -5541,7 +5541,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "A duplicate token erases to a bare supply under the actual erasure simulation.",
       "disposition": "correspondence_verified",
@@ -5578,7 +5578,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Setwise agreement of instance membership transports mentions and contextual collapse.",
       "disposition": "correspondence_verified",
@@ -5615,7 +5615,7 @@
       "holds_on": [
         "regime, event grammar and indicated membership or well-formedness conditions"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Setwise agreement of instance membership transports mentions and contextual collapse.",
       "disposition": "correspondence_verified",
@@ -5648,7 +5648,7 @@
       "holds_on": [
         "specified histories, tickets or local replay hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "Ignition imports its replay composition lemmas. This slice reuses the dependency and reviews replayE_suffix.",
       "disposition": "maintained_owner_reused",
@@ -5681,7 +5681,7 @@
       "holds_on": [
         "specified histories, tickets or local replay hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "source_equality",
       "decision": "Ignition imports its replay composition lemmas. This slice reuses the dependency and reviews replayE_suffix.",
       "disposition": "correspondence_verified",
@@ -5754,7 +5754,7 @@
       "holds_on": [
         "specified histories, tickets or local replay hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "The selected inertia, mention and block results bound the lesson. The constructed history permits growth under the stated Good invariant.",
       "disposition": "maintained_owner_reused",
@@ -5827,7 +5827,7 @@
       "holds_on": [
         "specified histories, tickets or local replay hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "source_equality",
       "decision": "The selected inertia, mention and block results bound the lesson. The constructed history permits growth under the stated Good invariant.",
       "disposition": "correspondence_verified",
@@ -5886,7 +5886,7 @@
       "holds_on": [
         "specified histories, tickets or local replay hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "specialization",
       "decision": "step_demand accepts one supplied ticket. run_budget is a separate recursion. The new drive_budget proof relates them for a given resubmission policy.",
       "disposition": "maintained_owner_reused",
@@ -5945,7 +5945,7 @@
       "holds_on": [
         "specified histories, tickets or local replay hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "correspondence": "source_equality",
       "decision": "step_demand accepts one supplied ticket. run_budget is a separate recursion. The new drive_budget proof relates them for a given resubmission policy.",
       "disposition": "correspondence_verified",
@@ -5959,7 +5959,7 @@
     {
       "repository": "omega_codex",
       "revision": "aa784f0cd682e96eb366c4511f7bcc6882565d40",
-      "path": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "git_blob": "e79f35581ca9a91d403598adfd94c7957179d725",
       "sha256_lf": "f2248177f266910e2d2cd474381cc69486e1d4e840aca2980f400d9cfa02ee57",
       "imports": [
@@ -6010,7 +6010,7 @@
         "all finite item deltas",
         "item count and new-form arity"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "model_specialization",
       "decision": "Proves a componentwise floor, explicit attainments, classification and round bound on their stated terms.",
       "disposition": "maintained_owner_reused",
@@ -6045,7 +6045,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Fresh mark supplies a response under well-formedness and prior separated requirements.",
       "disposition": "correspondence_verified",
@@ -6079,7 +6079,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Fresh mark supplies a response under well-formedness and prior separated requirements.",
       "disposition": "correspondence_verified",
@@ -6137,7 +6137,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Establishes the item floor, the unbounded positive-arity family in L and the two-item low-arity L classification.",
       "disposition": "correspondence_verified",
@@ -6195,7 +6195,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Establishes the item floor, the unbounded positive-arity family in L and the two-item low-arity L classification.",
       "disposition": "correspondence_verified",
@@ -6241,7 +6241,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Classifies F at the lowest two-component bill and rules out marking the outside datum.",
       "disposition": "correspondence_verified",
@@ -6287,7 +6287,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Classifies F at the lowest two-component bill and rules out marking the outside datum.",
       "disposition": "correspondence_verified",
@@ -6326,7 +6326,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Deletes rule items from a valid response to this separation task, with strictly fewer items when one was present.",
       "disposition": "correspondence_verified",
@@ -6365,7 +6365,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Deletes rule items from a valid response to this separation task, with strictly fewer items when one was present.",
       "disposition": "correspondence_verified",
@@ -6411,7 +6411,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Fresh successful rounds over a fixed datum count use distinct available pairs.",
       "disposition": "correspondence_verified",
@@ -6457,7 +6457,7 @@
       "holds_on": [
         "sealed item grammar, the indicated regime, task and price or closed-run hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "correspondence": "specialization",
       "decision": "Fresh successful rounds over a fixed datum count use distinct available pairs.",
       "disposition": "correspondence_verified",
@@ -6471,7 +6471,7 @@
     {
       "repository": "omega_codex",
       "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
-      "path": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "path": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "git_blob": "d5b0064dcca095e91f792aa611277c27075077fb",
       "sha256_lf": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
       "imports": [
@@ -6525,7 +6525,7 @@
         "finite shared colour alphabet and deep radius window",
         "each report factors through that window"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "model_specialization",
       "decision": "Exhibits one distinct pair of deep positions blind to all readers of that window.",
       "disposition": "maintained_owner_reused",
@@ -6540,7 +6540,7 @@
     {
       "repository": "omega_codex",
       "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
-      "path": "lean4/LocalStrategyCapacity.lean",
+      "path": "fm/lean/LocalStrategyCapacity.lean",
       "git_blob": "163d40a4efc97e965133098e1553170b43603b51",
       "sha256_lf": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
       "imports": [
@@ -6567,7 +6567,7 @@
       "holds_on": [
         "finite carrier bound and deep-window factorization"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Reuses the maintained reader-independent pair of equal windows and the deep-interior locality criterion.",
       "disposition": "maintained_owner_reused",
@@ -6605,7 +6605,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Functions on identified inputs agree.",
       "disposition": "correspondence_verified",
@@ -6643,7 +6643,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Functions on identified inputs agree.",
       "disposition": "correspondence_verified",
@@ -6676,7 +6676,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Bounds a strictly increasing bounded list of readings and counts unordered pairs.",
       "disposition": "correspondence_verified",
@@ -6709,7 +6709,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Bounds a strictly increasing bounded list of readings and counts unordered pairs.",
       "disposition": "correspondence_verified",
@@ -6742,7 +6742,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "A bijection transports supplied decidable counts; the constant renaming loses a distinction.",
       "disposition": "correspondence_verified",
@@ -6775,7 +6775,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "A bijection transports supplied decidable counts; the constant renaming loses a distinction.",
       "disposition": "correspondence_verified",
@@ -6808,7 +6808,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Counts on matched candidate lists transport. The least labelled eligible pair can change.",
       "disposition": "correspondence_verified",
@@ -6841,7 +6841,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Counts on matched candidate lists transport. The least labelled eligible pair can change.",
       "disposition": "correspondence_verified",
@@ -6872,7 +6872,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "B+1 bounded indices in B codes have a collision.",
       "disposition": "correspondence_verified",
@@ -6903,7 +6903,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "B+1 bounded indices in B codes have a collision.",
       "disposition": "correspondence_verified",
@@ -6941,7 +6941,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Global Nat-valued local readers collide beyond the colour-window threshold.",
       "disposition": "correspondence_verified",
@@ -6979,7 +6979,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Global Nat-valued local readers collide beyond the colour-window threshold.",
       "disposition": "correspondence_verified",
@@ -7020,7 +7020,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Supplied slots permit distinct witnesses, residuals and reversal operations.",
       "disposition": "correspondence_verified",
@@ -7061,7 +7061,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "Supplied slots permit distinct witnesses, residuals and reversal operations.",
       "disposition": "correspondence_verified",
@@ -7096,7 +7096,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`skew_not_relAssoc` supplies a relation where the two bracketings disagree. `noneCompose` lacks composites and `allCompose` can have several. Endpoint types and the composition relation are supplied.",
       "disposition": "correspondence_verified",
@@ -7131,7 +7131,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`skew_not_relAssoc` supplies a relation where the two bracketings disagree. `noneCompose` lacks composites and `allCompose` can have several. Endpoint types and the composition relation are supplied.",
       "disposition": "correspondence_verified",
@@ -7169,7 +7169,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`colObs` reuses the declared column reader in `ContactBridge`. Its zero relation identifies exactly the quotient classes and its difference descends on those classes.",
       "disposition": "correspondence_verified",
@@ -7207,7 +7207,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`colObs` reuses the declared column reader in `ContactBridge`. Its zero relation identifies exactly the quotient classes and its difference descends on those classes.",
       "disposition": "correspondence_verified",
@@ -7241,7 +7241,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`renameForms_gf` inverts a bounded form-index bijection. `renameForms_arity` transports the arity entry at the renamed index.",
       "disposition": "correspondence_verified",
@@ -7275,7 +7275,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`renameForms_gf` inverts a bounded form-index bijection. `renameForms_arity` transports the arity entry at the renamed index.",
       "disposition": "correspondence_verified",
@@ -7304,7 +7304,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`collapsed_renameDataForm` transports a contextual collapse judgment under explicit data and form actions.",
       "disposition": "correspondence_verified",
@@ -7333,7 +7333,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`collapsed_renameDataForm` transports a contextual collapse judgment under explicit data and form actions.",
       "disposition": "correspondence_verified",
@@ -7362,7 +7362,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`Iso.of_components` constructs the identity-map isomorphism from equal data and form fields, equal store memberships and ordered requirements. The proof is a Type-valued definition.",
       "disposition": "correspondence_verified",
@@ -7391,7 +7391,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`Iso.of_components` constructs the identity-map isomorphism from equal data and form fields, equal store memberships and ordered requirements. The proof is a Type-valued definition.",
       "disposition": "correspondence_verified",
@@ -7426,7 +7426,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`relabel_iso` realizes relabeling by bijections. `iso_of_relabel_eq` builds an isomorphism from exact equality after such relabelings and ordered requirements. A serialized key still needs its own bridge to those terms.",
       "disposition": "correspondence_verified",
@@ -7461,7 +7461,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "scope_comparison",
       "decision": "`relabel_iso` realizes relabeling by bijections. `iso_of_relabel_eq` builds an isomorphism from exact equality after such relabelings and ordered requirements. A serialized key still needs its own bridge to those terms.",
       "disposition": "correspondence_verified",
@@ -7490,7 +7490,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "`Iso.collapsed_transport` carries contextual collapse in both directions on bounded data. The S4.3 target imports and checks this theorem.",
       "disposition": "correspondence_verified",
@@ -7519,7 +7519,7 @@
       "holds_on": [
         "see the supplied indices, maps, decoder or witness in the cited declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "correspondence": "specialization",
       "decision": "`Iso.collapsed_transport` carries contextual collapse in both directions on bounded data. The S4.3 target imports and checks this theorem.",
       "disposition": "correspondence_verified",
@@ -7533,7 +7533,7 @@
     {
       "repository": "omega_codex",
       "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
-      "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "git_blob": "e84457b6010bc22c47d5391d73ebfb55a472f7e0",
       "sha256_lf": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
       "imports": [
@@ -7577,7 +7577,7 @@
         "menu membership in current state or live bounded-parent attachment",
         "replay from that state"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "model_specialization",
       "decision": "Counts four store lengths on every mixed trace and characterizes exact store preservation. Constructors are also individually compiler-audited.",
       "disposition": "maintained_owner_reused",
@@ -7609,7 +7609,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Directed D2 cannot equal an observer complement.",
       "disposition": "correspondence_verified",
@@ -7640,7 +7640,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Directed D2 cannot equal an observer complement.",
       "disposition": "correspondence_verified",
@@ -7694,7 +7694,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Four gates each carry a separate omission witness; the observation gates share a field.",
       "disposition": "correspondence_verified",
@@ -7748,7 +7748,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Four gates each carry a separate omission witness; the observation gates share a field.",
       "disposition": "correspondence_verified",
@@ -7785,7 +7785,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Identifies column zero with a declared view and a blocked readout with its quotient collision.",
       "disposition": "correspondence_verified",
@@ -7822,7 +7822,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Identifies column zero with a declared view and a blocked readout with its quotient collision.",
       "disposition": "correspondence_verified",
@@ -7857,7 +7857,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "A witnessed difference licenses the entry. The pre-retention state has an empty retained store.",
       "disposition": "correspondence_verified",
@@ -7892,7 +7892,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "A witnessed difference licenses the entry. The pre-retention state has an empty retained store.",
       "disposition": "correspondence_verified",
@@ -7929,7 +7929,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "On a declared quiescent state, protected retained pairs stay separated under every finite trace.",
       "disposition": "correspondence_verified",
@@ -7966,7 +7966,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "On a declared quiescent state, protected retained pairs stay separated under every finite trace.",
       "disposition": "correspondence_verified",
@@ -8007,7 +8007,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Existing parent plus live well-formed state suffices for the supplied four-event block. Equal event counts admit distinct tree shapes.",
       "disposition": "correspondence_verified",
@@ -8048,7 +8048,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Existing parent plus live well-formed state suffices for the supplied four-event block. Equal event counts admit distinct tree shapes.",
       "disposition": "correspondence_verified",
@@ -8093,7 +8093,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Observation-only funded blocks preserve four lists. A halted proposal does nothing; both blind-pair repairs preserve the carrier.",
       "disposition": "correspondence_verified",
@@ -8138,7 +8138,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "Observation-only funded blocks preserve four lists. A halted proposal does nothing; both blind-pair repairs preserve the carrier.",
       "disposition": "correspondence_verified",
@@ -8183,7 +8183,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "All-stage acceptance and quiescence belong to the separately programmed represented generator.",
       "disposition": "correspondence_verified",
@@ -8228,7 +8228,7 @@
       "holds_on": [
         "declared states, stores, observation convention and indicated source hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
       "correspondence": "specialization",
       "decision": "All-stage acceptance and quiescence belong to the separately programmed represented generator.",
       "disposition": "correspondence_verified",
@@ -8242,7 +8242,7 @@
     {
       "repository": "omega_codex",
       "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
-      "path": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "path": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "git_blob": "45789a4ebc170e7b67c16e271e09511b246c4097",
       "sha256_lf": "83839058f58818e1c1f1027d9e5565c13cd5a5e26d68fc7049415becbcf7d9ca",
       "imports": [
@@ -8301,7 +8301,7 @@
         "integer coefficients, pointwise addition and scaling",
         "declared readouts and integer potential costs"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "model_specialization",
       "decision": "Aggregates weighted double boundaries on the native staging and proves the exact shared-edge cost gap.",
       "disposition": "maintained_owner_reused",
@@ -8316,7 +8316,7 @@
     {
       "repository": "omega_codex",
       "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
-      "path": "lean4/OmegaCodex/Core.lean",
+      "path": "fm/lean/OmegaCodex/Core.lean",
       "git_blob": "3f6319b1d604333f21d450a51040dc6e8d725672",
       "sha256_lf": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182",
       "imports": [],
@@ -8341,7 +8341,7 @@
       "holds_on": [
         "supplied signed integer staging, cell arithmetic or graph and potential as in the declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Reuses the maintained arithmetic and finite graph owners.",
       "disposition": "maintained_owner_reused",
@@ -8355,7 +8355,7 @@
     {
       "repository": "omega_codex",
       "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
-      "path": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+      "path": "fm/lean/GeneralBoundaryCancellation.lean",
       "git_blob": "4e7405c51a611d6121f9b8c8b6eee24be1c5f24c",
       "sha256_lf": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
       "imports": [],
@@ -8384,7 +8384,7 @@
       "holds_on": [
         "supplied signed integer staging, cell arithmetic or graph and potential as in the declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Reuses the maintained arithmetic and finite graph owners.",
       "disposition": "maintained_owner_reused",
@@ -8398,7 +8398,7 @@
     {
       "repository": "omega_codex",
       "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
-      "path": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+      "path": "fm/lean/HarmonicResidualL1.lean",
       "git_blob": "9ed477f6a83d8c0abaffd4f92cf6da2665a27f13",
       "sha256_lf": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
       "imports": [],
@@ -8431,7 +8431,7 @@
       "holds_on": [
         "supplied signed integer staging, cell arithmetic or graph and potential as in the declaration"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Reuses the maintained arithmetic and finite graph owners.",
       "disposition": "maintained_owner_reused",
@@ -8468,7 +8468,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Two different triangle conventions pass the double-boundary check.",
       "disposition": "correspondence_verified",
@@ -8505,7 +8505,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Two different triangle conventions pass the double-boundary check.",
       "disposition": "correspondence_verified",
@@ -8554,7 +8554,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Supplies the list and sign operations and finite ladder computations.",
       "disposition": "correspondence_verified",
@@ -8603,7 +8603,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Supplies the list and sign operations and finite ladder computations.",
       "disposition": "correspondence_verified",
@@ -8640,7 +8640,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Renamings require hypotheses stronger than a cardinality or price coincidence.",
       "disposition": "correspondence_verified",
@@ -8677,7 +8677,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Renamings require hypotheses stronger than a cardinality or price coincidence.",
       "disposition": "correspondence_verified",
@@ -8714,7 +8714,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Proves the arbitrary list-cell identity and explicit altered-sign and repeated-label controls.",
       "disposition": "correspondence_verified",
@@ -8751,7 +8751,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Proves the arbitrary list-cell identity and explicit altered-sign and repeated-label controls.",
       "disposition": "correspondence_verified",
@@ -8800,7 +8800,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Positive totals support rational profile comparisons by cross multiplication. Integer readouts retain the sign-mixing obstruction.",
       "disposition": "correspondence_verified",
@@ -8849,7 +8849,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Positive totals support rational profile comparisons by cross multiplication. Integer readouts retain the sign-mixing obstruction.",
       "disposition": "correspondence_verified",
@@ -8882,7 +8882,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Counts the declared one-event signatures and identifies the unit funding event among internal menu events classified as environment-owned.",
       "disposition": "correspondence_verified",
@@ -8915,7 +8915,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Counts the declared one-event signatures and identifies the unit funding event among internal menu events classified as environment-owned.",
       "disposition": "correspondence_verified",
@@ -8952,7 +8952,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Rewriting preserves the final state universally but can distinguish extensionally equal budget-write sequences.",
       "disposition": "correspondence_verified",
@@ -8989,7 +8989,7 @@
       "holds_on": [
         "source event grammar, list operations, sign convention, costs or readout as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "correspondence": "specialization",
       "decision": "Rewriting preserves the final state universally but can distinguish extensionally equal budget-write sequences.",
       "disposition": "correspondence_verified",
@@ -9003,7 +9003,7 @@
     {
       "repository": "omega_codex",
       "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
-      "path": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "path": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "git_blob": "38d7e6b95ff3307993cebe4f682070300200b73f",
       "sha256_lf": "c97f371acd2242aff863aca5659ca4cd703902809c853f6c78f278c131ee2b6d",
       "imports": [
@@ -9042,7 +9042,7 @@
         "64 descriptions and their fixed evaluator",
         "supplied event list, schedule or local strategy hypotheses"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "model_specialization",
       "decision": "Builds two incompatible total extensions agreeing on every code and relates kernel evaluation to replay.",
       "disposition": "maintained_owner_reused",
@@ -9078,7 +9078,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Replay takes a supplied event list. Repeated events can preserve the endpoint.",
       "disposition": "correspondence_verified",
@@ -9113,7 +9113,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Replay takes a supplied event list. Repeated events can preserve the endpoint.",
       "disposition": "correspondence_verified",
@@ -9147,7 +9147,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Separates repair, extension and represented refusal.",
       "disposition": "correspondence_verified",
@@ -9181,7 +9181,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Separates repair, extension and represented refusal.",
       "disposition": "correspondence_verified",
@@ -9230,7 +9230,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "The 64 descriptions and the singleton tower policy have distinct roles.",
       "disposition": "correspondence_verified",
@@ -9279,7 +9279,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "The 64 descriptions and the singleton tower policy have distinct roles.",
       "disposition": "correspondence_verified",
@@ -9312,7 +9312,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Reachable agreement permits global nonuniqueness of strict simulations.",
       "disposition": "correspondence_verified",
@@ -9345,7 +9345,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Reachable agreement permits global nonuniqueness of strict simulations.",
       "disposition": "correspondence_verified",
@@ -9391,7 +9391,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "An indexed-world diagonal escapes a finite family; an extra optional code can take any supplied behaviour in a total interpreter.",
       "disposition": "correspondence_verified",
@@ -9437,7 +9437,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "An indexed-world diagonal escapes a finite family; an extra optional code can take any supplied behaviour in a total interpreter.",
       "disposition": "correspondence_verified",
@@ -9475,7 +9475,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Six concrete probes single out one member of the declared class.",
       "disposition": "correspondence_verified",
@@ -9513,7 +9513,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "Six concrete probes single out one member of the declared class.",
       "disposition": "correspondence_verified",
@@ -9546,7 +9546,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "A finite-alphabet local strategy cannot clear all chain lengths, and clearing is distinct from firing.",
       "disposition": "correspondence_verified",
@@ -9579,7 +9579,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "A finite-alphabet local strategy cannot clear all chain lengths, and clearing is distinct from firing.",
       "disposition": "correspondence_verified",
@@ -9624,7 +9624,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "The finite colour bound is uniform across chain length; fresh per-pair encodings leave this class.",
       "disposition": "correspondence_verified",
@@ -9669,7 +9669,7 @@
       "holds_on": [
         "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "correspondence": "specialization",
       "decision": "The finite colour bound is uniform across chain length; fresh per-pair encodings leave this class.",
       "disposition": "correspondence_verified",
@@ -9683,7 +9683,7 @@
     {
       "repository": "omega_codex",
       "revision": "e1634e516c6089e19ab80facf7cf6f7e625d0bdc",
-      "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ReadingFClasses.lean",
       "git_blob": "ae01971c029c7f933fc6375febf90ce1caf7df87",
       "sha256_lf": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d",
       "imports": [
@@ -9731,7 +9731,7 @@
       "holds_on": [
         "R2F, pair (1,2), full item grammar, item-only cost"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/ReadingFClasses.lean",
       "correspondence": "counterexample",
       "decision": "A ternary two-item valid output has no isomorphism into any of the five named outputs.",
       "disposition": "maintained_owner_reused",
@@ -9830,7 +9830,7 @@
     {
       "repository": "omega_codex",
       "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
-      "path": "lean4/OmegaCodexEschaton/SuccessionDuration.lean",
+      "path": "fm/lean/OmegaCodexEschaton/SuccessionDuration.lean",
       "git_blob": "02990664d90e7f97633774dcd5d7514a44085ad2",
       "sha256_lf": "5ec455bdefe1fd0d6b587b1848ea90eae7671ab8425daffc1a5e16118f662978",
       "imports": [
@@ -9854,7 +9854,7 @@
         "successful finite native replay from the given base",
         "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/SuccessionDuration.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/SuccessionDuration.lean",
       "correspondence": "extension",
       "decision": "The segment vector realizes the two endpoint totals. Its entries and tail can vary at fixed endpoints.",
       "disposition": "reconstructed_in_omega",
@@ -9869,7 +9869,7 @@
     {
       "repository": "omega_codex",
       "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
-      "path": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "path": "fm/lean/WitnessedDifference/RungRoundCounts.lean",
       "git_blob": "67514e6b49f1cefa14caf8ddffdfba73a18b4055",
       "sha256_lf": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8",
       "imports": [
@@ -9893,7 +9893,7 @@
         "successful finite native replay from the given base",
         "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
       ],
-      "omega_owner": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "omega_owner": "fm/lean/WitnessedDifference/RungRoundCounts.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "Counts changing rounds and proves that a request for the two existing data can force the entire rest count into the tail.",
       "disposition": "maintained_owner_reused",
@@ -9907,7 +9907,7 @@
     {
       "repository": "omega_codex",
       "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
-      "path": "lean4/WitnessedDifference/WdpBatch11.lean",
+      "path": "fm/lean/WitnessedDifference/WdpBatch11.lean",
       "git_blob": "1cc93f16c93b39a31bb40ad055752b00e93abf9f",
       "sha256_lf": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
       "imports": [
@@ -9927,7 +9927,7 @@
         "successful finite native replay from the given base",
         "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
       ],
-      "omega_owner": "lean4/WitnessedDifference/WdpBatch11.lean",
+      "omega_owner": "fm/lean/WitnessedDifference/WdpBatch11.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "The native gap fold and two successful histories with unequal gap vectors provide the counterexample.",
       "disposition": "maintained_owner_reused",
@@ -9941,7 +9941,7 @@
     {
       "repository": "omega_codex",
       "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
-      "path": "lean4/OmegaCodexEschaton/TransportObstruction.lean",
+      "path": "fm/lean/OmegaCodexEschaton/TransportObstruction.lean",
       "git_blob": "5b0ba9d3bd1fd33686f7c1971864d1df81790cfe",
       "sha256_lf": "f3a219241a7f0b0e315d0ce62e97693e436ccb93744c249badcd7d9ef58c2ba6",
       "imports": [
@@ -9975,7 +9975,7 @@
         "equality of outer products defines the observation classes",
         "one edge per nonidentity residual for each four-vertex potential"
       ],
-      "omega_owner": "lean4/OmegaCodexEschaton/TransportObstruction.lean",
+      "omega_owner": "fm/lean/OmegaCodexEschaton/TransportObstruction.lean",
       "correspondence": "extension",
       "decision": "Outer classes carry the boundary reading. Opposite face defects obstruct a combined section verdict. On the obstructed neutral-boundary class the least edge support is exactly one.",
       "disposition": "reconstructed_in_omega",
@@ -9990,7 +9990,7 @@
     {
       "repository": "omega_codex",
       "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
-      "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean",
       "git_blob": "f383b3a405889bf39bb7ca67da92f8c5723a4b26",
       "sha256_lf": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
       "imports": [
@@ -10023,7 +10023,7 @@
         "equality of outer products defines the observation classes",
         "one edge per nonidentity residual for each four-vertex potential"
       ],
-      "omega_owner": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "The maintained five-edge family supplies the two sections tests and the sharp repair criteria.",
       "disposition": "maintained_owner_reused",
@@ -10037,7 +10037,7 @@
     {
       "repository": "omega_codex",
       "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
-      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "path": "fm/lean/LGGRPrimitiveDifference.lean",
       "git_blob": "0a7a28933a985850992c4c739cec87d79f4e5a55",
       "sha256_lf": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
       "imports": [],
@@ -10052,7 +10052,7 @@
         "equality of outer products defines the observation classes",
         "one edge per nonidentity residual for each four-vertex potential"
       ],
-      "omega_owner": "lean4/LGGR/PrimitiveDifference.lean",
+      "omega_owner": "fm/lean/LGGRPrimitiveDifference.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "A separating pair in one observation class precludes a quotient decoder for the paired report.",
       "disposition": "maintained_owner_reused",
@@ -10066,7 +10066,7 @@
     {
       "repository": "omega_codex",
       "revision": "5cabc3b0af27c014ba83501fbcb241f73a84c90c",
-      "path": "lean4/WitnessedDifference/ObserverVisibility.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ObserverVisibility.lean",
       "git_blob": "2ae8a83e26716a689daf956fd70dd59381bad6a9",
       "sha256_lf": "c38a7ecec054bbfd3f151007077c1bb0b878fa65fb239bec61cf8acc5d55cd94",
       "imports": [],
@@ -10096,7 +10096,7 @@
         "supplied pointed carrier, faithful natural-valued gauge and contractive watcher",
         "three patches, three overlaps and the six directed edges of the scaled integer-pair fixture"
       ],
-      "omega_owner": "lean4/WitnessedDifference/ObserverVisibility.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/ObserverVisibility.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "The classroom example uses the maintained coordinate watcher. The formal result defeats every finite bound based only on its reading.",
       "disposition": "maintained_owner_reused",
@@ -10242,7 +10242,7 @@
     {
       "repository": "omega_codex",
       "revision": "b632294c2f784c4687796ae0e89e89a0bb67b3ed",
-      "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean",
       "git_blob": "62b91aafdc7ecfd91e0c898abb29f8f2af7e518c",
       "sha256_lf": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04",
       "imports": [
@@ -10270,7 +10270,7 @@
         "rational 1+1 plane, two null directions",
         "quadratic candidate class and reference (1,0) for uniqueness"
       ],
-      "omega_owner": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "Scale-two dilation and a non-invariant quartic separate the null and calibration tests.",
       "disposition": "maintained_owner_reused",
@@ -10284,7 +10284,7 @@
     {
       "repository": "omega_codex",
       "revision": "b632294c2f784c4687796ae0e89e89a0bb67b3ed",
-      "path": "lean4/WitnessedDifference/ClockComparison.lean",
+      "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
       "git_blob": "aec9631384dd44b9be18a00748debf31bc43babd",
       "sha256_lf": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621",
       "imports": [
@@ -10313,7 +10313,7 @@
       "holds_on": [
         "finite connected comparison graph, rational offsets, reversal negates offset"
       ],
-      "omega_owner": "lean4/WitnessedDifference/ClockComparison.lean",
+      "omega_owner": "fm/lean/WitnessedDifference/ClockComparison.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "Vanishing closed sums classify consistent clocks, whose potentials differ by a constant.",
       "disposition": "maintained_owner_reused",
@@ -10327,7 +10327,7 @@
     {
       "repository": "omega_codex",
       "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
-      "path": "lean4/WitnessedDifference/CabelloParity.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
       "git_blob": "2f9f52586c5e8bd10b4b1b410deb1f58d0cc6fb4",
       "sha256_lf": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741",
       "imports": [],
@@ -10348,7 +10348,7 @@
       "holds_on": [
         "one shared natural-number weight per ray on the supplied incidence table"
       ],
-      "omega_owner": "lean4/WitnessedDifference/CabelloParity.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "An odd total over contexts conflicts with two occurrences of every ray. The fixed partial table admits a valuation.",
       "disposition": "maintained_owner_reused",
@@ -10362,7 +10362,7 @@
     {
       "repository": "omega_codex",
       "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
-      "path": "lean4/WitnessedDifference/Interference.lean",
+      "path": "fm/lean/Math/WitnessedDifference/Interference.lean",
       "git_blob": "ef26703c642cedc426216f82ce459616c3b6a874",
       "sha256_lf": "98eb1f42ef6b2699fe57ef1b65025aba15b3033d7406db61a7933e905ff600fd",
       "imports": [
@@ -10381,7 +10381,7 @@
       "holds_on": [
         "integer-valued biadditive form on the supplied amplitude addition"
       ],
-      "omega_owner": "lean4/WitnessedDifference/Interference.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/Interference.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "Two-path cross terms survive while the three-path alternating sum vanishes.",
       "disposition": "maintained_owner_reused",
@@ -10395,7 +10395,7 @@
     {
       "repository": "omega_codex",
       "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
-      "path": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean",
       "git_blob": "30b4feb3f2f710d2d7b522709010f98bb2a3aeec",
       "sha256_lf": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
       "imports": [],
@@ -10412,7 +10412,7 @@
       "holds_on": [
         "finite square integer matrices, positive dimension and nonzero scalar for the obstruction"
       ],
-      "omega_owner": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "The zero trace of a commutator obstructs a nonzero scalar identity.",
       "disposition": "maintained_owner_reused",
@@ -10463,7 +10463,7 @@
     {
       "repository": "omega_codex",
       "revision": "96ce6da4699d3c7b25908a00ea27bb67ed0c32d4",
-      "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean",
       "git_blob": "62b91aafdc7ecfd91e0c898abb29f8f2af7e518c",
       "sha256_lf": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04",
       "imports": [
@@ -10482,7 +10482,7 @@
       "holds_on": [
         "supplied rational plane, quadratic constraint and unit calibration"
       ],
-      "omega_owner": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "Cone-equivalent presentations can disagree on an interval reading, so the named readout requires calibration.",
       "disposition": "maintained_owner_reused",
@@ -10496,7 +10496,7 @@
     {
       "repository": "omega_codex",
       "revision": "e1a27969dc91f1003fc0d07b05cd98801bf21e01",
-      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f",
       "sha256_lf": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
       "imports": [],
@@ -10531,7 +10531,7 @@
         "fixed-width Boolean tags",
         "supplied calibrated squared-amplitude reading"
       ],
-      "omega_owner": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "omega_owner": "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "correspondence": "maintained_owner_reused",
       "decision": "Coarse-report collision and matching one-bit upper and lower bounds on the finite spin lift.",
       "disposition": "maintained_owner_reused",
@@ -10868,7 +10868,7 @@
     "omega_index_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
     "additions": [
       {
-        "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+        "path": "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
         "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f",
         "dag": "DER-16579",
         "story": "S7.4"

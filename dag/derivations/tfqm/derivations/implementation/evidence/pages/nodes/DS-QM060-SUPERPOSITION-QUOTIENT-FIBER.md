@@ -46,9 +46,9 @@ Reuse of upstream theorem; no new derivation of the lift.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-0251 (shared)
 - replay: `verified`
@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/PhaseFiber.lean`
+### Lean: `fm/lean/Math/QuantumInfo/PhaseFiber.lean`
 
-- file: [lean4/PhaseFiber.lean](../../../../../../lean4/PhaseFiber.lean)
+- file: [fm/lean/Math/QuantumInfo/PhaseFiber.lean](../../../../../../lean4/PhaseFiber.lean)
 - sha256 (`bytes`): `ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300`
 - cited in: node.lean
 - replay: `verified`

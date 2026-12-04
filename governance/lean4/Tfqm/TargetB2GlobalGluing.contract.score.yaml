@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetB2GlobalGluing.lean",
+  "artifact": "fm/lean/Tfqm/TargetB2GlobalGluing.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetB2GlobalGluing.lean",
+      "path": "fm/lean/Tfqm/TargetB2GlobalGluing.lean",
       "sha256": "5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "path_holonomy_edge"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetB2GlobalGluing.lean at sha256 5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TargetB2GlobalGluing.lean at sha256 5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetB2GlobalGluing.lean",
+        "path": "fm/lean/Tfqm/TargetB2GlobalGluing.lean",
         "sha256": "5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f"
       }
     ]
@@ -362,10 +362,104 @@
       "original_paths": [
         "lean4/Tfqm/TargetB2GlobalGluing.lean"
       ]
+    },
+    {
+      "bytes": 2671,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetB2GlobalGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetB2GlobalGluing.lean\",\n    \"sha256\": \"5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetB2GlobalGluing\",\n  \"symbols\": [\n    \"circulation_gamma_threshold\",\n    \"global_min_margin_val\",\n    \"circulation_gamma_threshold_pos\",\n    \"global_min_margin_val_pos\",\n    \"circulation_gamma_matches_target_a10\",\n    \"global_min_margin_matches_target_a10\",\n    \"ModuliChart5\",\n    \"toFin5\",\n    \"ofFin5\",\n    \"ofFin5_toFin5\",\n    \"toFin5_ofFin5\",\n    \"ModuliPoint6\",\n    \"ModuliPoint6.toGlobalChartId\",\n    \"nerve1_bool\",\n    \"Nerve1\",\n    \"nerve1_refl\",\n    \"nerve1_symm\",\n    \"Nerve2\",\n    \"nerve2_cycle\",\n    \"deltoid_corner_nerve2\",\n    \"NerveFace2\",\n    \"deltoidCornerNerveFace\",\n    \"NerveFace2.cycle\",\n    \"tao_confluence_nerve2\",\n    \"taoConfluenceNerveFace\",\n    \"collarCoordsToNerveFace\",\n    \"collarWitnessToNerveFace\",\n    \"interfacePointToNerveFace\",\n    \"interfaceWitnessToNerveFace\",\n    \"collarBoxToNerveFace\",\n    \"collar_coords_maps_to_deltoid\",\n    \"collar_witness_maps_to_deltoid\",\n    \"interface_point_maps_to_deltoid\",\n    \"interface_witness_maps_to_deltoid\",\n    \"collar_box_maps_to_deltoid\",\n    \"collar_coords_nerve_vertices\",\n    \"Unitary6\",\n    \"Unitary6.id\",\n    \"Unitary6.mul\",\n    \"Unitary6.inv\",\n    \"Unitary6.Eq\",\n    \"unitary6_eq_refl\",\n    \"unitary6_eq_symm\",\n    \"unitary6_eq_trans\",\n    \"unitary6_mul_assoc\",\n    \"unitary6_one_mul\",\n    \"unitary6_mul_one\",\n    \"unitary6_inv_mul_self\",\n    \"unitary6_mul_inv_self\",\n    \"TransitionCocycleFamily\",\n    \"trivialCocycleFamily\",\n    \"cech_cocycle_condition\",\n    \"deltoid_corner_cech_cocycle\",\n    \"ModuliLoop\",\n    \"pathHolonomy\",\n    \"loopHolonomy\",\n    \"canonicalDeltoidLoop\",\n    \"path_holonomy_nil\",\n    \"path_holonomy_singleton\",\n    \"path_holonomy_edge\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TargetB2GlobalGluing.lean at sha256 5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetB2GlobalGluing.lean\",\n      \"sha256\": \"5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetB2GlobalGluing.lean",
+          "sha256": "5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetB2GlobalGluing",
+        "symbols": [
+          "circulation_gamma_threshold",
+          "global_min_margin_val",
+          "circulation_gamma_threshold_pos",
+          "global_min_margin_val_pos",
+          "circulation_gamma_matches_target_a10",
+          "global_min_margin_matches_target_a10",
+          "ModuliChart5",
+          "toFin5",
+          "ofFin5",
+          "ofFin5_toFin5",
+          "toFin5_ofFin5",
+          "ModuliPoint6",
+          "ModuliPoint6.toGlobalChartId",
+          "nerve1_bool",
+          "Nerve1",
+          "nerve1_refl",
+          "nerve1_symm",
+          "Nerve2",
+          "nerve2_cycle",
+          "deltoid_corner_nerve2",
+          "NerveFace2",
+          "deltoidCornerNerveFace",
+          "NerveFace2.cycle",
+          "tao_confluence_nerve2",
+          "taoConfluenceNerveFace",
+          "collarCoordsToNerveFace",
+          "collarWitnessToNerveFace",
+          "interfacePointToNerveFace",
+          "interfaceWitnessToNerveFace",
+          "collarBoxToNerveFace",
+          "collar_coords_maps_to_deltoid",
+          "collar_witness_maps_to_deltoid",
+          "interface_point_maps_to_deltoid",
+          "interface_witness_maps_to_deltoid",
+          "collar_box_maps_to_deltoid",
+          "collar_coords_nerve_vertices",
+          "Unitary6",
+          "Unitary6.id",
+          "Unitary6.mul",
+          "Unitary6.inv",
+          "Unitary6.Eq",
+          "unitary6_eq_refl",
+          "unitary6_eq_symm",
+          "unitary6_eq_trans",
+          "unitary6_mul_assoc",
+          "unitary6_one_mul",
+          "unitary6_mul_one",
+          "unitary6_inv_mul_self",
+          "unitary6_mul_inv_self",
+          "TransitionCocycleFamily",
+          "trivialCocycleFamily",
+          "cech_cocycle_condition",
+          "deltoid_corner_cech_cocycle",
+          "ModuliLoop",
+          "pathHolonomy",
+          "loopHolonomy",
+          "canonicalDeltoidLoop",
+          "path_holonomy_nil",
+          "path_holonomy_singleton",
+          "path_holonomy_edge"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TargetB2GlobalGluing.lean at sha256 5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetB2GlobalGluing.lean",
+            "sha256": "5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f"
+          }
+        ]
+      },
+      "sha256": "317d94dcbe7764191c1b4182ecac2a40d09b039815b35228277b5bc956309088"
     }
   ],
-  "current_contract": "28a1ff43f15cbaaeb92f40bd486a1c961ef54eb5d9f489091d9675c6c0acd9d8",
-  "current_scoring": "6611d922abd0d44a4fd6358d9c093fd896c73d6e48cf29834ed979778906f000",
+  "current_contract": "317d94dcbe7764191c1b4182ecac2a40d09b039815b35228277b5bc956309088",
+  "current_scoring": "c08fdd25f9667e7786f8e79a6db4616d315297ecc68b5d170b3bebfc0bca2a80",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -581,6 +675,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetB2GlobalGluing.lean"
       ]
+    },
+    {
+      "bytes": 1162,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetB2GlobalGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetB2GlobalGluing.lean\",\n    \"sha256\": \"5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 965,\n    \"size_bytes\": 42896,\n    \"theorem_count\": 60,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 106\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetB2GlobalGluing.lean\",\n      \"sha256\": \"5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetB2GlobalGluing.lean",
+          "sha256": "5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 965,
+          "size_bytes": 42896,
+          "theorem_count": 60,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 106
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetB2GlobalGluing.lean",
+            "sha256": "5171423e244665aa7c5fd39ddfc0f60398f4050cd07bf12455d122725ad5b74f"
+          }
+        ]
+      },
+      "sha256": "c08fdd25f9667e7786f8e79a6db4616d315297ecc68b5d170b3bebfc0bca2a80"
     }
   ]
 }

@@ -1008,7 +1008,7 @@ pub struct LeanRow {
     pub sha256: String,
     /// SHA-256 of the source after the build.
     pub sha256_after_build: String,
-    /// SHA-256 of `lean4/ClassicalActionWave.lean` when the module imports it (else absent).
+    /// SHA-256 of `fm/lean/Math/Analysis/ClassicalActionWave.lean` when the module imports it (else absent).
     pub imports_sha256: Option<String>,
     /// Compiler exit code of the module build.
     pub exit_code: i64,
@@ -1041,7 +1041,7 @@ pub struct LeanReceipt {
     pub rows: Vec<LeanRow>,
 }
 
-const LEAN_SOURCE_NOTE: &str = "code/rust/src/least_action_replay (direct lean compilation of lean4/ClassicalActionWave.lean and then each module of the table)";
+const LEAN_SOURCE_NOTE: &str = "code/rust/src/least_action_replay (direct lean compilation of fm/lean/Math/Analysis/ClassicalActionWave.lean and then each module of the table)";
 const LEAN_LIMITS: &str = "Lexical admission scan plus the compiler's own axiom report for the listed anchors only, against {propext, Classical.choice, Quot.sound}; no independent kernel replay. What each anchor states, and its limits, are in the per-package READMEs and claims files under dag/derivations/evidence/least_action/ and in dag/derivations/evidence/least_action/README.md.";
 
 impl LeanRow {
@@ -3202,7 +3202,7 @@ end VarietyGraph
     fn consistent_root(tag: &str) -> Result<(PathBuf, LeanReceipt), String> {
         let root = scratch_root(tag)?;
         let sha = put(&root, "lean4/VarietyFisher.lean", "import ClassicalActionWave\ntheorem t : True := trivial\n")?;
-        let base = put(&root, "lean4/ClassicalActionWave.lean", "theorem b : True := trivial\n")?;
+        let base = put(&root, "fm/lean/Math/Analysis/ClassicalActionWave.lean", "theorem b : True := trivial\n")?;
         let mut receipt = sample_receipt();
         for row in receipt.rows.iter_mut() {
             row.sha256 = sha.clone();
@@ -3376,19 +3376,19 @@ end VarietyGraph
         let (root, receipt) = consistent_root("importhash")?;
         let node = LEAN_NODES[0];
         assert_eq!(check_lean(&root, &[node]), Vec::new());
-        put(&root, "lean4/ClassicalActionWave.lean", "theorem b : True := by trivial\n")?;
+        put(&root, "fm/lean/Math/Analysis/ClassicalActionWave.lean", "theorem b : True := by trivial\n")?;
         assert!(only_stale(&check_lean(&root, &[node]), "ClassicalActionWave.lean hashes to"));
         let mut missing = receipt.clone();
         missing.rows.iter_mut().for_each(|r| r.imports_sha256 = None);
-        put(&root, "lean4/ClassicalActionWave.lean", "theorem b : True := trivial\n")?;
+        put(&root, "fm/lean/Math/Analysis/ClassicalActionWave.lean", "theorem b : True := trivial\n")?;
         rewrite(&root, &missing)?;
         assert!(only_stale(&check_lean(&root, &[node]), "ClassicalActionWave.lean hashes to"));
         let mut spurious = receipt;
         spurious.rows.iter_mut().for_each(|r| r.module = "VarietyGraph".to_string());
-        put(&root, "lean4/VarietyGraph.lean", "theorem g : True := trivial\n")?;
-        let sha = hash_file(&root.join("lean4/VarietyGraph.lean")).map_err(|e| e.to_string())?;
+        put(&root, "fm/lean/Math/Combinatorics/VarietyGraph.lean", "theorem g : True := trivial\n")?;
+        let sha = hash_file(&root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean")).map_err(|e| e.to_string())?;
         spurious.rows.iter_mut().for_each(|r| {
-            r.source = "lean4/VarietyGraph.lean".to_string();
+            r.source = "fm/lean/Math/Combinatorics/VarietyGraph.lean".to_string();
             r.sha256 = sha.clone();
             r.sha256_after_build = sha.clone();
         });
@@ -4148,7 +4148,7 @@ end VarietyGraph
         let (root, lean) = fake_root("receiptstate", "4.35.0")?;
         let options = Options { half: Half::Lean, ..fake_options(lean, &root) };
         run(&options).map_err(|f| format!("{f:?}"))?;
-        fs::write(root.join("lean4/VarietyGraph.lean"), "theorem t : True := by sorry\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "theorem t : True := by sorry\n").map_err(|e| e.to_string())?;
         let failure = run(&options).err().ok_or("expected a refusal")?;
         assert!(failure.lean_receipt_before && !failure.lean_receipt_after, "{failure:?}");
         assert!(closing_message(&options, &failure).contains("Lean receipt was withdrawn"));
@@ -4157,7 +4157,7 @@ end VarietyGraph
         assert!(closing_message(&options, &failure).contains("no Lean receipt exists"));
         // A receipt path that cannot be replaced or removed (a non-empty directory): the write fails
         // and so does the removal, which the files show and the message states.
-        fs::write(root.join("lean4/VarietyGraph.lean"), "theorem t : True := trivial\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "theorem t : True := trivial\n").map_err(|e| e.to_string())?;
         let receipt = root.join(LEAN_RECEIPT);
         fs::create_dir_all(receipt.join("keep")).map_err(|e| e.to_string())?;
         let failure = run(&options).err().ok_or("expected a refusal")?;
@@ -4294,11 +4294,11 @@ end VarietyGraph
         let options = Options { half: Half::Lean, ..fake_options(lean.clone(), &root) };
         let summary = run(&options).map_err(|f| format!("{f:?}"))?;
         assert_eq!(summary.len(), 1);
-        fs::write(root.join("lean4/VarietyGraph.lean"), "theorem t : True := by sorry\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "theorem t : True := by sorry\n").map_err(|e| e.to_string())?;
         let failure = run(&options).err().ok_or("expected a refusal")?;
         assert!(failure.lean_failed && !failure.rust_failed && failure.summary.is_empty(), "{failure:?}");
         // Check mode with both halves: the Lean receipt is gone (withdrawn above), no Rust record exists.
-        fs::write(root.join("lean4/VarietyGraph.lean"), "theorem t : True := trivial\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "theorem t : True := trivial\n").map_err(|e| e.to_string())?;
         run(&options).map_err(|f| format!("{f:?}"))?;
         let check = Options { check: true, half: Half::Both, ..fake_options(lean, &root) };
         let failure = run(&check).err().ok_or("expected a refusal")?;
@@ -4331,7 +4331,7 @@ end VarietyGraph
         for module in ["VarietyFisher", "ClassicalActionCounterexamples"] {
             fs::write(root.join(format!("lean4/{module}.lean")), "import ClassicalActionWave\ntheorem t : True := trivial\n").map_err(|e| e.to_string())?;
         }
-        fs::write(root.join("lean4/VarietyGraph.lean"), "theorem t : True := trivial\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "theorem t : True := trivial\n").map_err(|e| e.to_string())?;
         let script = format!(
             "#!/bin/sh\nD=$(dirname \"$0\")\n\
              if [ \"$1\" = --version ]; then echo 'Lean (version {version}, x86_64, commit c, Release)'; exit 0; fi\n\
@@ -4378,12 +4378,12 @@ end VarietyGraph
         assert_eq!(receipt.rows.len(), LEAN_NODES.len());
         assert!(root.join(LEAN_RECEIPT).is_file());
         assert_eq!(check_lean(&root, &LEAN_NODES), Vec::new());
-        let base = hash_file(&root.join("lean4/ClassicalActionWave.lean")).map_err(|e| e.to_string())?;
+        let base = hash_file(&root.join("fm/lean/Math/Analysis/ClassicalActionWave.lean")).map_err(|e| e.to_string())?;
         let importers: Vec<bool> = receipt.rows.iter().map(|r| r.imports_sha256.as_deref() == Some(base.as_str())).collect();
         assert_eq!(importers, vec![true, true, true, true, false, false]);
-        fs::write(root.join("lean4/VarietyGraph.lean"), "changed\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "changed\n").map_err(|e| e.to_string())?;
         assert_eq!(check_lean(&root, &LEAN_NODES).len(), 2);
-        fs::write(root.join("lean4/ClassicalActionWave.lean"), "theorem other : True := trivial\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Analysis/ClassicalActionWave.lean"), "theorem other : True := trivial\n").map_err(|e| e.to_string())?;
         assert!(check_lean(&root, &LEAN_NODES).len() >= 6);
         let _ = fs::remove_dir_all(&root);
         Ok(())
@@ -4395,14 +4395,14 @@ end VarietyGraph
         let (root, lean) = fake_root("refuse", "4.35.0")?;
         let options = fake_options(lean, &root);
         run_lean(&root, &options).map_err(|e| format!("{e:?}"))?;
-        fs::write(root.join("lean4/VarietyGraph.lean"), "theorem t : True := by sorry\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "theorem t : True := by sorry\n").map_err(|e| e.to_string())?;
         let errors = run_lean(&root, &options).err().ok_or("expected refusal")?;
         assert!(matches!(errors.as_slice(), [ReplayError::AdmissionHits { module, .. }] if module == "VarietyGraph"), "{errors:?}");
         assert!(!root.join(LEAN_RECEIPT).exists());
-        fs::write(root.join("lean4/VarietyGraph.lean"), "BREAK\n").map_err(|e| e.to_string())?;
+        fs::write(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean"), "BREAK\n").map_err(|e| e.to_string())?;
         let errors = run_lean(&root, &options).err().ok_or("expected refusal")?;
         assert!(matches!(errors.as_slice(), [ReplayError::CompileFailed { code: Some(1), .. }]), "{errors:?}");
-        fs::remove_file(root.join("lean4/VarietyGraph.lean")).map_err(|e| e.to_string())?;
+        fs::remove_file(root.join("fm/lean/Math/Combinatorics/VarietyGraph.lean")).map_err(|e| e.to_string())?;
         let errors = run_lean(&root, &options).err().ok_or("expected refusal")?;
         assert!(matches!(errors.as_slice(), [ReplayError::SourceMissing { .. }]), "{errors:?}");
         let _ = fs::remove_dir_all(&root);

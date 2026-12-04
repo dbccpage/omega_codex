@@ -3,7 +3,7 @@
     {
       "content_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean",
+      "path": "fm/lean/CoupledRelationalProjectors.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16437. Recovered claim (medium value): Stage 6: D3 x D3 five scaled sectors under factor swap with ranks (1,2,2,3,1), complete and orthogonal; (K(x)K)^2 = 9 on Pi00; R(x)R traces (0,1,0) on sym/alt sectors; antisymmetric singlet 2x2 minor 1 vs 0 for separable Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 318-358. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "415635b95c9b9cd01985f5a640c19b5e2a67869054cfab422a04c51c27c87f77",
+  "statement": "Discharged by DER-16437. Recovered claim (medium value): Stage 6: D3 x D3 five scaled sectors under factor swap with ranks (1,2,2,3,1), complete and orthogonal; (K(x)K)^2 = 9 on Pi00; R(x)R traces (0,1,0) on sym/alt sectors; antisymmetric singlet 2x2 minor 1 vs 0 for separable Read in fm/lean/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 318-358. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d2da05e58ffd1f8cc2ecbac0ab409286cc3e69ba49ff14049c405fbd9694f454",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

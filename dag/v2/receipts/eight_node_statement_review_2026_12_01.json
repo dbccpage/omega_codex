@@ -21,25 +21,25 @@
     ]
   },
   "evidence_sha256": {
-    "lean4/GradeTwo/RecoveredContracts.lean": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
+    "fm/lean/GradeTwo/RecoveredContracts.lean": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
     "dag/derivations/integration/grade2_agent2/RecoveredContracts.json": "bdf3f40e1e7a27f09ea25dddf2372a55c9e2c270d107bdbf7ea7e803d5e4c278",
     "dag/derivations/integration/grade2_agent2/README.md": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
     "dag/derivations/integration/grade2_agent2/contracts.md": "d461b927661a331002b2a959844b196e79d8eafcbd726208452f0b778d8e7578",
     "dag/derivations/integration/grade2_agent2/controller-fixtures.json": "6d29467c50a7a08231fc606ab1c2227df978bf1d2d92be28423c122f8c28100a",
     "dag/derivations/integration/grade2_agent2/legacy-fixtures.json": "4de52909ab68f9286cd4b2e35c0106657d50a1c6d14d0d4bfcf31ccb764e4983",
-    "lean4/Reasoning/GradeTwo/SourceResults.lean": "d67e374f84104e7c31ed7ce76dcbdc8c434aefa1896da73e47fea7520a4ac843",
+    "fm/lean/Reasoning/GradeTwo/SourceResults.lean": "d67e374f84104e7c31ed7ce76dcbdc8c434aefa1896da73e47fea7520a4ac843",
     "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json": "b6930b2992ebccad06f97184145b8135846d29c3f8bb10fb0a92011d2e014c6c",
     "dag/derivations/integration/grade_two_agent_5/README.md": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218"
   },
   "proof_modules": {
     "GradeTwo.RecoveredContracts": {
-      "source": "lean4/GradeTwo/RecoveredContracts.lean",
+      "source": "fm/lean/GradeTwo/RecoveredContracts.lean",
       "receipt": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
       "local_import_closure_size": 0,
       "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
     },
     "Reasoning.GradeTwo.SourceResults": {
-      "source": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+      "source": "fm/lean/Reasoning/GradeTwo/SourceResults.lean",
       "receipt": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
       "local_import_closure_size": 14,
       "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"

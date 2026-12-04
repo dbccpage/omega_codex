@@ -2,7 +2,7 @@
 //! the charged horizon.
 //!
 //! Lean module mirrored: `ReportGroundedImprovement`
-//! (`lean4/ReportGroundedImprovement.lean`): `Grounded`, `chain_dominates`,
+//! (`fm/lean/Math/Order/ReportGroundedImprovement.lean`): `Grounded`, `chain_dominates`,
 //! `report_collision`, `finite_carrier_bound`, `capReport`, `capDom`, `capDom_grounded`,
 //! `capDom_irrefl`, `capDom_trans`, `finite_carrier_bound_sharp`, `budget_horizon`,
 //! `charged_horizon`, `charged_horizon_sharp`, `carrier_binding_instance`,

@@ -30,7 +30,7 @@
         "dag_node_statuses": {
           "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY": "PROVED_LEAN"
         },
-        "source": "lean4/BornNormalization.lean",
+        "source": "fm/lean/Math/QuantumInfo/BornNormalization.lean",
         "sha256": "83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8",
         "sha256_after_build": "83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8",
         "source_unchanged_during_build": true,
@@ -85,7 +85,7 @@
           "L1-QM020-THM7-REPRESENTATION-CAPACITY": "PROVED_LEAN",
           "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED": "CONDITIONAL"
         },
-        "source": "lean4/BornRedundancy.lean",
+        "source": "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
         "sha256": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
         "sha256_after_build": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
         "source_unchanged_during_build": true,
@@ -271,7 +271,7 @@
         "dag_node_statuses": {
           "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
         },
-        "source": "lean4/FiniteWignerKernel.lean",
+        "source": "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean",
         "sha256": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814",
         "sha256_after_build": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814",
         "source_unchanged_during_build": true,
@@ -348,7 +348,7 @@
         "dag_node_statuses": {
           "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
         },
-        "source": "lean4/FiniteWignerSimilarity.lean",
+        "source": "fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean",
         "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
         "sha256_after_build": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
         "source_unchanged_during_build": true,
@@ -452,7 +452,7 @@
         "dag_node_statuses": {
           "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
         },
-        "source": "lean4/FiniteWignerTheorem.lean",
+        "source": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
         "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
         "sha256_after_build": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
         "source_unchanged_during_build": true,
@@ -588,7 +588,7 @@
         "dag_node_statuses": {
           "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
         },
-        "source": "lean4/ReversibilityGate.lean",
+        "source": "fm/lean/Math/LinearAlgebra/ReversibilityGate.lean",
         "sha256": "2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677",
         "sha256_after_build": "2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677",
         "source_unchanged_during_build": true,
@@ -657,7 +657,7 @@
         "dag_node_statuses": {
           "L1-IMP-HILBERT-INNER-PRODUCT": "CONDITIONAL"
         },
-        "source": "lean4/InnerProductAdmission.lean",
+        "source": "fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean",
         "sha256": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
         "sha256_after_build": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
         "source_unchanged_during_build": true,
@@ -704,7 +704,7 @@
         "dag_node_statuses": {
           "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
         },
-        "source": "lean4/PermutationUnitary.lean",
+        "source": "fm/lean/Math/LinearAlgebra/PermutationUnitary.lean",
         "sha256": "7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263",
         "sha256_after_build": "7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263",
         "source_unchanged_during_build": true,
@@ -837,7 +837,7 @@
           "L1-QM020-THM6-P1-SCOPE-FENCE": "PROVED_LEAN",
           "L1-QM122-BORN-PAIRING-NONUNIQUE": "PROVED_LEAN"
         },
-        "source": "lean4/BornPairingBoundary.lean",
+        "source": "fm/lean/Studies/BornPairingBoundary.lean",
         "sha256": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
         "sha256_after_build": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
         "source_unchanged_during_build": true,
@@ -1319,7 +1319,7 @@
           "L1-IMP-HILBERT-INNER-PRODUCT": "CONDITIONAL",
           "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL"
         },
-        "source": "lean4/SectorFormHermitian.lean",
+        "source": "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean",
         "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
         "sha256_after_build": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
         "source_unchanged_during_build": true,

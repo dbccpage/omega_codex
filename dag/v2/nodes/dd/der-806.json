@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/Research/UnnamedStructure/C3/ApartnessFibres.lean",
+      "file": "fm/lean/Research/UnnamedStructure/C3/ApartnessFibres.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C3.ApartnessFibres",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.replay-2026-11-24.json",

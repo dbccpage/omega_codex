@@ -18,7 +18,7 @@ Refuted for the printed, unrestricted reading by the Gaussian ensemble, checked 
 
 Lean:
 
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.schrodinger_iff_amplitude_flat`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.schrodinger_iff_amplitude_flat`
 
 Exact checks:
 

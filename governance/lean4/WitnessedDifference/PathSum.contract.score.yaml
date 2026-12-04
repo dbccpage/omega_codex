@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/PathSum.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/PathSum.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/PathSum.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
       "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PathSum.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/PathSum.lean",
+        "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
         "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/PathSum.lean (205 lines, 8153 bytes): 15 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/PathSum.lean (205 lines, 8153 bytes): 15 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -110,10 +110,68 @@
         ]
       },
       "sha256": "f7750c408bf3e9e697ce350b73ec58e5a21a470533e3a0cd92b21e839077e11f"
+    },
+    {
+      "bytes": 1459,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/PathSum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/PathSum.lean\",\n    \"sha256\": \"c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PathSum.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/PathSum.lean\",\n      \"sha256\": \"c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/PathSum.lean (205 lines, 8153 bytes): 15 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AmpCarrier\",\n    \"sum\",\n    \"sum_congr\",\n    \"sum_append\",\n    \"sum_map\",\n    \"mul_sum\",\n    \"sum_mul\",\n    \"sum_add\",\n    \"sum_zero\",\n    \"sum_swap\",\n    \"amp\",\n    \"amp_compose\",\n    \"Full\",\n    \"pathWeight\",\n    \"through\",\n    \"words\",\n    \"sum_flatMap\",\n    \"amp_eq_sum_over_paths\",\n    \"pathWeight_is_phase\",\n    \"intAmps\",\n    \"sq\",\n    \"signK\",\n    \"sign_two_step\",\n    \"sign_single_sum_zero\",\n    \"sign_linear_cancels\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
+          "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PathSum.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
+            "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/PathSum.lean (205 lines, 8153 bytes): 15 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AmpCarrier",
+          "sum",
+          "sum_congr",
+          "sum_append",
+          "sum_map",
+          "mul_sum",
+          "sum_mul",
+          "sum_add",
+          "sum_zero",
+          "sum_swap",
+          "amp",
+          "amp_compose",
+          "Full",
+          "pathWeight",
+          "through",
+          "words",
+          "sum_flatMap",
+          "amp_eq_sum_over_paths",
+          "pathWeight_is_phase",
+          "intAmps",
+          "sq",
+          "signK",
+          "sign_two_step",
+          "sign_single_sum_zero",
+          "sign_linear_cancels"
+        ]
+      },
+      "sha256": "743bcb89e12ea3971b142a87fd2e804f943fc167e242d1ac62d81b78fab5ca58"
     }
   ],
-  "current_contract": "f7750c408bf3e9e697ce350b73ec58e5a21a470533e3a0cd92b21e839077e11f",
-  "current_scoring": "da2aa3785356c25438e92e7ce9bce26fde0e4d3effe85431ad47dd84db2a279c",
+  "current_contract": "743bcb89e12ea3971b142a87fd2e804f943fc167e242d1ac62d81b78fab5ca58",
+  "current_scoring": "26af81b31c94b566a690436ced5da90351516f354754a78edf424bef457064cc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -167,6 +225,56 @@
         "score_token": null
       },
       "sha256": "da2aa3785356c25438e92e7ce9bce26fde0e4d3effe85431ad47dd84db2a279c"
+    },
+    {
+      "bytes": 1028,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/PathSum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/PathSum.lean\",\n    \"sha256\": \"c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/PathSum.lean\",\n      \"sha256\": \"c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 205,\n    \"size_bytes\": 8153,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 15\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
+          "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
+            "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 205,
+          "size_bytes": 8153,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 15
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "26af81b31c94b566a690436ced5da90351516f354754a78edf424bef457064cc"
     }
   ]
 }

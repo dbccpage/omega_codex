@@ -10,7 +10,7 @@ Locality replay hashes the unified Lieb–Robinson derivation only through the
 progress snapshot. It hashes
 `wdp_research_sources/code/gate_e_exact_counterexample.py`,
 `code/trotter_characteristic_polynomials.py`, and
-`lean4/WitnessedDifference/CARResponseWitness.lean` directly. The archive
+`fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean` directly. The archive
 `bytes/` tree keeps the imported directory names, including
 `bytes/g3_g4_meron_field_theorems/`. The older directory
 `docs/source_archive/locality_and_smearing/` holds the original submitted
@@ -23,7 +23,7 @@ Canonical destinations:
 - Accepted L1–L4 proofs: Appendix V.
 - Accepted T1–T4 proofs and the Gate E boundary: Appendix W.
 - Executable checkers: `code/observer_completion/distinct_image.py`, `code/observer_completion/distinct_replay.py`, and the added functions in `code/toric_code_observer_completion.py`.
-- Lean encoding: `lean4/WitnessedDifference/DistinctImageCompletion.lean` and `ToricSyndromeCorrespondence.lean`.
+- Lean encoding: `fm/lean/ProofChecks/WitnessedDifference/DistinctImageCompletion.lean` and `ToricSyndromeCorrespondence.lean`.
 
 The Gate E receipt bytes in this archive match the live receipt. They were copied, not regenerated. `gate_e_exact_counterexample.py` was not executed.
 

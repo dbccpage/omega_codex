@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+  "artifact": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
       "sha256": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIOneBitReconstruction.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
         "sha256": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LggrIOneBitReconstruction.lean (189 lines, 10332 bytes): 23 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean (189 lines, 10332 bytes): 23 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -122,10 +122,74 @@
         ]
       },
       "sha256": "6dfac880dcdfec5db1782b06fc15b958925c18ade963304a63b16592fc9e2ea3"
+    },
+    {
+      "bytes": 2287,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean\",\n    \"sha256\": \"1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrIOneBitReconstruction.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean\",\n      \"sha256\": \"1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean (189 lines, 10332 bytes): 23 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"defectPacketWithLocal\",\n    \"defectPacketWithGlobal\",\n    \"defect_packet_with_local_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_packet_with_global_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_packet_plus_local_determines_global\",\n    \"defect_packet_plus_global_determines_local\",\n    \"defect_packet_with_local_factors_through_diagnostic_dashboard\",\n    \"defect_packet_with_global_factors_through_diagnostic_dashboard\",\n    \"E14_defect_packet_plus_local_determines_global\",\n    \"omegaPacketWithLocal\",\n    \"omegaPacketWithGlobal\",\n    \"source_local_pair\",\n    \"source_global_pair\",\n    \"omega_packet_plus_local_determines_global\",\n    \"omega_packet_plus_global_determines_local\",\n    \"omega_local_pair_iff_diagnostic\",\n    \"omega_global_pair_iff_diagnostic\",\n    \"sourceLocalFactor\",\n    \"sourceGlobalFactor\",\n    \"omegaLocalFactor\",\n    \"omegaGlobalFactor\",\n    \"source_local_factor_mk\",\n    \"source_global_factor_mk\",\n    \"omega_local_factor_mk\",\n    \"omega_global_factor_mk\",\n    \"local_factor_correspondence\",\n    \"global_factor_correspondence\",\n    \"source_local_factor_unique\",\n    \"source_global_factor_unique\",\n    \"source_local_factor_via_omega\",\n    \"source_global_factor_via_omega\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
+          "sha256": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIOneBitReconstruction.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
+            "sha256": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean (189 lines, 10332 bytes): 23 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "defectPacketWithLocal",
+          "defectPacketWithGlobal",
+          "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_plus_local_determines_global",
+          "defect_packet_plus_global_determines_local",
+          "defect_packet_with_local_factors_through_diagnostic_dashboard",
+          "defect_packet_with_global_factors_through_diagnostic_dashboard",
+          "E14_defect_packet_plus_local_determines_global",
+          "omegaPacketWithLocal",
+          "omegaPacketWithGlobal",
+          "source_local_pair",
+          "source_global_pair",
+          "omega_packet_plus_local_determines_global",
+          "omega_packet_plus_global_determines_local",
+          "omega_local_pair_iff_diagnostic",
+          "omega_global_pair_iff_diagnostic",
+          "sourceLocalFactor",
+          "sourceGlobalFactor",
+          "omegaLocalFactor",
+          "omegaGlobalFactor",
+          "source_local_factor_mk",
+          "source_global_factor_mk",
+          "omega_local_factor_mk",
+          "omega_global_factor_mk",
+          "local_factor_correspondence",
+          "global_factor_correspondence",
+          "source_local_factor_unique",
+          "source_global_factor_unique",
+          "source_local_factor_via_omega",
+          "source_global_factor_via_omega"
+        ]
+      },
+      "sha256": "e1768a71dc47a69e252c7385423740ab3e246d1868aac329e6a65fd62311c188"
     }
   ],
-  "current_contract": "6dfac880dcdfec5db1782b06fc15b958925c18ade963304a63b16592fc9e2ea3",
-  "current_scoring": "6879596fd185e7dea9f493d10d320cc064961c5835e8fa8d14cbe343ef056b3b",
+  "current_contract": "e1768a71dc47a69e252c7385423740ab3e246d1868aac329e6a65fd62311c188",
+  "current_scoring": "2dde7b7980a0d17fa7a01a51ea08d7d32bfcef8c4e0f957f1393fe4e3e322321",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -179,6 +243,56 @@
         "score_token": null
       },
       "sha256": "6879596fd185e7dea9f493d10d320cc064961c5835e8fa8d14cbe343ef056b3b"
+    },
+    {
+      "bytes": 1055,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean\",\n    \"sha256\": \"1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean\",\n      \"sha256\": \"1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 189,\n    \"size_bytes\": 10332,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 23\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
+          "sha256": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
+            "sha256": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 189,
+          "size_bytes": 10332,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 23
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2dde7b7980a0d17fa7a01a51ea08d7d32bfcef8c4e0f957f1393fe4e3e322321"
     }
   ]
 }

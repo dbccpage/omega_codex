@@ -8,7 +8,7 @@ The Rust test `normalised_multiplicities` checks reduced rational pairs returned
 
 ```powershell
 lake build +WitnessedDifference.MultiplicityNormalization:olean
-lake env lean lean4/WitnessedDifference/MultiplicityNormalization.lean
+lake env lean fm/lean/Math/WitnessedDifference/MultiplicityNormalization.lean
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --lib normalised_multiplicities
 ```
 

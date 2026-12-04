@@ -28,10 +28,10 @@ Each is rfl on a concrete list. The source manifest records mutation sensitivity
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected`
 
 ### Rust Certifiers
 - *none*
@@ -53,7 +53,7 @@ Each is rfl on a concrete list. The source manifest records mutation sensitivity
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/TokenCode.lean:138-140`
-  - `lean4/AuthIncompleteness/TokenCode.lean:143-145`
-  - `lean4/AuthIncompleteness/TokenCode.lean:148-150`
-  - `lean4/AuthIncompleteness/TokenCode.lean:153-155`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:138-140`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:143-145`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:148-150`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:153-155`

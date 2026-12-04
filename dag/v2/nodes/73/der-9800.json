@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/Kernel.lean",
+      "file": "fm/lean/Math/BookedPhase/Kernel.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.Kernel",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/kernel/evidence/lean.json",
@@ -107,8 +107,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/Kernel.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound.) The exact signed phase sum amp of a Boolean phase presentation (affine support rows over F2, a Z4 multilinear phase, valued in Z[i]) splits over a booked prefix of k coordinates into 2^k restricted sums, infeasible branches kept as exact zeros (branch_decomposition). A single-pass syntactic certificate bookedAQ makes every branch affine-quadratic (bookedAQ_sound), so any evaluator exact on AQ presentations returns amp from exactly 2^k calls on presentations no larger than the input (kernel, kernel_wf), with CCZ, controlled-S, zero-support and cancellation fixtures. This is the standard branch-on-the-non-Clifford-variables decomposition of a sum over paths. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "9e55cbef0bdfc5969c64fb0307108387fedd008886efdd5eb8e5edae741b2170",
+  "statement": "In fm/lean/Math/BookedPhase/Kernel.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound.) The exact signed phase sum amp of a Boolean phase presentation (affine support rows over F2, a Z4 multilinear phase, valued in Z[i]) splits over a booked prefix of k coordinates into 2^k restricted sums, infeasible branches kept as exact zeros (branch_decomposition). A single-pass syntactic certificate bookedAQ makes every branch affine-quadratic (bookedAQ_sound), so any evaluator exact on AQ presentations returns amp from exactly 2^k calls on presentations no larger than the input (kernel, kernel_wf), with CCZ, controlled-S, zero-support and cancellation fixtures. This is the standard branch-on-the-non-Clifford-variables decomposition of a sum over paths. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "7af63f0cc9c06525b87d6064925e71e7ee6b54b96a112b0db0726752a9d45801",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

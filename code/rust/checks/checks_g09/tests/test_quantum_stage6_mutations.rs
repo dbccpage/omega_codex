@@ -1,9 +1,9 @@
 //! Statement mutations across the four Stage 6 Lean modules (`DER-14600`, `DER-14601`,
 //! `DER-14602`, `DER-14603`) that must fail to compile:
-//! - `lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean`
-//! - `lean4/WitnessedDifference/BornReadoutCharacterization.lean`
-//! - `lean4/WitnessedDifference/QuadraticPathHolonomy.lean`
-//! - `lean4/WitnessedDifference/ClassicalZeroClassRetract.lean`
+//! - `fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean`
+//! - `fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean`
+//! - `fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean`
+//! - `fm/lean/Math/WitnessedDifference/ClassicalZeroClassRetract.lean`
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false. All four unmutated modules are compiled first as
@@ -15,22 +15,22 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const INNER_SEP_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+    "fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
     "InnerSeparabilityCountermodelMutant.lean",
 );
 
 const BORN_CHAR_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+    "fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
     "BornReadoutCharacterizationMutant.lean",
 );
 
 const QUAD_HOLONOMY_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+    "fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
     "QuadraticPathHolonomyMutant.lean",
 );
 
 const CLASSICAL_RETRACT_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+    "fm/lean/Math/WitnessedDifference/ClassicalZeroClassRetract.lean",
     "ClassicalZeroClassRetractMutant.lean",
 );
 

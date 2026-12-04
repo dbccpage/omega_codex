@@ -45,9 +45,9 @@ H059 (13 theorems); GAP-F001-S000-011 PRICED_CONTINUUM_INTERFACE
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: record TFQ-0276 (shared)
 - replay: `verified`
@@ -55,9 +55,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 - counts toward the grade: no
 
-### Lean: `lean4/RationalSector.lean`
+### Lean: `fm/lean/Math/QuantumInfo/RationalSector.lean`
 
-- file: [lean4/RationalSector.lean](../../../../../../lean4/RationalSector.lean)
+- file: [fm/lean/Math/QuantumInfo/RationalSector.lean](../../../../../../lean4/RationalSector.lean)
 - sha256 (`bytes`): `60a60ca5bb7130f1e6f972532eeadb7f0ccb0dd4dac17b307c32201c566d8d6b`
 - cited in: node.lean
 - replay: `verified`

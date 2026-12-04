@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/AgentFour/RecordFacts.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/AgentFour/RecordFacts.lean",
   "source_sha256": "58bf5b773bc0826268b08c0a70e412598ded30fa7fc25c887e148b0d19b70197",
   "direct_imports": {},
   "import_closure": {},

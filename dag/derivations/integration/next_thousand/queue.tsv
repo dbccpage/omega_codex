@@ -65,7 +65,7 @@ position	snapshot_packet	worker_packet	target	group	inputs	status	owner	dag_line
 64	2	2	OWE-8031	NONE	DER-117	open		121379	dag/derivations/cw_migration/der_10563_synthetic_trials.md		Seeded labels, sealed hashes, and host clocks stay unformalized
 65	2	2	OWE-8032	NONE	DER-10576	open		123519	dag/derivations/cw_migration/source/weighted_profile_defect/README.md		Five core-Rat Lean files of the source are not carried
 66	2	2	OWE-8033	NONE	DER-10517	open		123547	dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json		Rust port of three Python replays of the source, checked by crate tests
-67	2	2	OWE-8034	NONE	DER-209	open		123592	lean4/CognitiveWarfare/Source/Institution.lean		Institution Lean module builds but has no receipt
+67	2	2	OWE-8034	NONE	DER-209	open		123592	fm/lean/CognitiveWarfare/Source/Institution.lean		Institution Lean module builds but has no receipt
 68	2	2	OWE-8035	NONE	DER-10603	open		123492	dag/derivations/test_civ/der_10603_witness_independence.md		Test civ: a step budget of size always suffices
 69	2	2	OWE-8036	NONE	DER-10604	open		127205	dag/derivations/test_civ/der_10604_identity_across_presentations.md		Which identity keys and update relations a civ adopts, and the evidence that supports an update
 70	2		OWE-8108	NONE	DER-16002	verified	DER-16600	134570	dag/derivations/lggr/der_16001_lggr_atlas_integration.md		LGGR General finite decoder-or-collision theorem in Lean

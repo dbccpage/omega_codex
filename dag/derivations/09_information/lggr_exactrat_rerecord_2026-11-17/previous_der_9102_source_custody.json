@@ -58,7 +58,7 @@
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
       "sha256_lf": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3"
     },
     {

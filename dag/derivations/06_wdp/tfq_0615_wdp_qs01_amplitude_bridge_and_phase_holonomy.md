@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `8a64920f-630b-5e6f-9fdd-aff9e89895af`  
 > **Parent Derivation(s)**: TFQ-0590  
-> **Lean 4 Correspondence**: `WitnessedDifference.AmplitudeBridge` (`lean4/WitnessedDifference/AmplitudeBridge.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.AmplitudeBridge` (`fm/lean/AmplitudeBridge.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/amplitude_bridge.py`  
 
 ---
@@ -63,7 +63,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.AmplitudeBridge`
-- **Source File**: `lean4/WitnessedDifference/AmplitudeBridge.lean`
+- **Source File**: `fm/lean/AmplitudeBridge.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant`

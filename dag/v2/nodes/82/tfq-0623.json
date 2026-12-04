@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/RationalUnitaryReachability.lean",
+      "file": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RationalUnitaryReachability",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_rational_unitary_reachability_verification.json",

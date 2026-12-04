@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `440caa5a-1a04-5cb7-b6ad-eaed33d9b11f`  
 > **Parent Derivation(s)**: TFQ-0665  
-> **Lean 4 Correspondence**: `WitnessedDifference.DistinctImageCompletion` (`lean4/WitnessedDifference/DistinctImageCompletion.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.DistinctImageCompletion` (`fm/lean/ProofChecks/WitnessedDifference/DistinctImageCompletion.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/distinct_image.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DistinctImageCompletion`
-- **Source File**: `lean4/WitnessedDifference/DistinctImageCompletion.lean`
+- **Source File**: `fm/lean/ProofChecks/WitnessedDifference/DistinctImageCompletion.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.DistinctImageCompletion.both_rows_leave_only_zero`

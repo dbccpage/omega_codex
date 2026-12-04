@@ -65,7 +65,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.DaggerObserverPairing (16 t
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.DaggerObserverPairing`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.DaggerObserverPairing` (`lean4/WitnessedDifference/DaggerObserverPairing.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/dagger_pairing.py`.
+Establish and check the invariant declarations in `WitnessedDifference.DaggerObserverPairing` (`fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/dagger_pairing.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.DaggerObserverPairing` (`16` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/dagger_pairing.py` within the declared finite discrete model.
@@ -79,7 +79,7 @@ Establish and check the invariant declarations in `WitnessedDifference.DaggerObs
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DaggerObserverPairing`
-- **Source File**: `lean4/WitnessedDifference/DaggerObserverPairing.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_dagger_observer_pairing_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

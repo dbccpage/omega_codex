@@ -64,7 +64,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Covered, typed, by FoundationalBridges.no_self_authorization (TFQ-0554) and Observer.acceptance_does_not_entail_authority (TFQ-0589)."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Same constructor-level zero-authority fact as Omega FoundationalBridges.no_self_authorization (TFQ-0554)."

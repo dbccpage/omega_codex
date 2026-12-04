@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/Remaining/LabelledGraphs.lean",
+      "file": "fm/lean/Math/Reasoning/GradeOne/Remaining/LabelledGraphs.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.LabelledGraphs",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/LabelledGraphs.json",

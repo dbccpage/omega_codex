@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Engine-facing Claim/Terms/Receipt gate and local non-lying solver benchmark (`DER-13005`, `OWE-11000`). Mirrors `lean4/Reasoning/ClaimTerms.lean`, `SummarySufficiency.lean`, `ContextualInconsi...",
+    "purpose": "Engine-facing Claim/Terms/Receipt gate and local non-lying solver benchmark (`DER-13005`, `OWE-11000`). Mirrors `fm/lean/Reasoning/ClaimTerms.lean`, `SummarySufficiency.lean`, `ContextualInconsi...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "NodeBucket",
@@ -69,9 +69,47 @@
         ]
       },
       "sha256": "a40387dfb676a05f00c288c7d663b356a16ff70d5671b9a3445c0c2706a85f44"
+    },
+    {
+      "bytes": 1282,
+      "original_paths": [
+        "code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs\",\n    \"sha256\": \"a9e1ff06928aad62eb379d65d7fcce3dc7aaf5889dd745c4fce4ac56569ae7be\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-omega_solvers_terms_gate_bench.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Engine-facing Claim/Terms/Receipt gate and local non-lying solver benchmark (`DER-13005`, `OWE-11000`). Mirrors `fm/lean/Reasoning/ClaimTerms.lean`, `SummarySufficiency.lean`, `ContextualInconsi...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"NodeBucket\",\n    \"Terms\",\n    \"Receipt\",\n    \"Claim\",\n    \"GateRefusal\",\n    \"sha256_hex\",\n    \"verify_claim_terms_and_receipts\",\n    \"evaluate_guarded_query\",\n    \"code\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs",
+          "sha256": "a9e1ff06928aad62eb379d65d7fcce3dc7aaf5889dd745c4fce4ac56569ae7be"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-omega_solvers_terms_gate_bench.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Engine-facing Claim/Terms/Receipt gate and local non-lying solver benchmark (`DER-13005`, `OWE-11000`). Mirrors `fm/lean/Reasoning/ClaimTerms.lean`, `SummarySufficiency.lean`, `ContextualInconsi...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "NodeBucket",
+          "Terms",
+          "Receipt",
+          "Claim",
+          "GateRefusal",
+          "sha256_hex",
+          "verify_claim_terms_and_receipts",
+          "evaluate_guarded_query",
+          "code"
+        ]
+      },
+      "sha256": "3827901eefc5848ea8bab10124146bd727124d6b05a264bd212bcbda82dcdfac"
     }
   ],
-  "current_contract": "a40387dfb676a05f00c288c7d663b356a16ff70d5671b9a3445c0c2706a85f44",
+  "current_contract": "3827901eefc5848ea8bab10124146bd727124d6b05a264bd212bcbda82dcdfac",
   "current_scoring": "6e8eefc309963dabcf2cc089602dbbd4ff4943adb448d0f9ae25ee1ddd693702",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

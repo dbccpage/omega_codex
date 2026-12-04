@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16388. Recovered claim (medium value): recover_H2c: on all-locally-green samples, LRGR=0, PGD=0, NGD=EGD and EGD = length - global passes (propext, Quot.sound) Read in dag/derivations/09_information/lggr_detector_recovery/execution/first-replay.txt (sha256 885065ba0468), axiom audit list. A check exists (lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean:LggrDetectorRecovery.recover_H2c) but no node states this result. Also stated in: dag/derivations/09_information/lggr_detector_recovery/execution/proof.txt; dag/derivations/09_information/lggr_detector_recovery/execution/recovery-third.log.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+  "statement": "Discharged by DER-16388. Recovered claim (medium value): recover_H2c: on all-locally-green samples, LRGR=0, PGD=0, NGD=EGD and EGD = length - global passes (propext, Quot.sound) Read in dag/derivations/09_information/lggr_detector_recovery/execution/first-replay.txt (sha256 885065ba0468), axiom audit list. A check exists (fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean:LggrDetectorRecovery.recover_H2c) but no node states this result. Also stated in: dag/derivations/09_information/lggr_detector_recovery/execution/proof.txt; dag/derivations/09_information/lggr_detector_recovery/execution/recovery-third.log.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "60e6a8be0998635431f9c2bb77cf781521fc141fafbf08735c51afb455078475",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -78,92 +78,92 @@ srcDir = "fm/lean/Math"
 
 [[lean_lib]]
 name = "PrimitiveDifference"
-srcDir = "lean4"
+srcDir = "fm/lean"
 
 [[lean_lib]]
 name = "AutoPHiddenChordCensus"
-srcDir = "lean4/AutoP"
+srcDir = "fm/lean/ProofChecks/AutoP"
 
 [[lean_lib]]
 name = "AutoPFiniteCore"
-srcDir = "lean4/AutoP"
+srcDir = "fm/lean/AutoP"
 roots = ["AutoPFinite.Values", "AutoPFinite.Relations", "AutoPFinite.Core", "AutoPFinite.Boundary", "AutoPFinite.Semantics", "AutoPFiniteCore"]
 
 [[lean_lib]]
 name = "AtpuC5Circuit"
-srcDir = "lean4/Atpu"
+srcDir = "fm/lean/Atpu"
 
 [[lean_exe]]
 name = "AtpuC5Census"
 root = "AtpuC5Census"
-srcDir = "lean4/Atpu"
+srcDir = "fm/lean/Atpu"
 
 # Test transport uses Lean's JSON implementation; it is outside the proof library.
 # The S3 gate builds +AutoPFiniteCensus:olean and runs it with `lean --run`.
 [[lean_exe]]
 name = "AutoPFiniteCensus"
 root = "AutoPFiniteCensus"
-srcDir = "lean4/AutoP"
+srcDir = "fm/lean/AutoP"
 
 [[lean_lib]]
 name = "MirrorNonIdentification"
-srcDir = "lean4"
+srcDir = "fm/lean"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
-srcDir = "lean4"
+srcDir = "fm/lean"
 
 [[lean_lib]]
 name = "IncidenceLabelExchange"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Combinatorics"
 
 [[lean_lib]]
 name = "LinkCensus"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Combinatorics"
 
 [[lean_lib]]
 name = "TaggedCarrier"
-srcDir = "lean4"
+srcDir = "fm/lean/ProofChecks"
 
 [[lean_lib]]
 name = "IncidenceBudgets"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Combinatorics"
 
 [[lean_lib]]
 name = "IncidenceGraphBudgets"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Combinatorics"
 
 [[lean_lib]]
 name = "ZeroEquivalence"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "TorsorAndOperations"
-srcDir = "lean4"
+srcDir = "fm/lean"
 
 [[lean_lib]]
 name = "MinimalSeparation"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "RetentionAndRefusal"
-srcDir = "lean4"
+srcDir = "fm/lean"
 
 [[lean_lib]]
 name = "LocalGlobalObstruction"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Algebra"
 
 [[lean_lib]]
 name = "InternalMetatheory"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "ProfilePreorderAndGenerator"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "OccurrenceLadder"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "UnnamedStructureC2"
@@ -783,7 +783,7 @@ roots = [
 
 [[lean_lib]]
 name = "AdmissionReplay"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "ProjectionObstructionCAQDMath"
@@ -828,43 +828,43 @@ roots = [
 # Legacy integration wave 1 (19L57G1@217130a); core only, no Mathlib.
 [[lean_lib]]
 name = "RequirementChannel"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "AdmissionAcyclicity"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
 [[lean_lib]]
 name = "LocalStrategyCapacity"
-srcDir = "lean4"
+srcDir = "fm/lean"
 
 [[lean_lib]]
 name = "RuleCoverageBlindness"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "Regime4Renaming"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 [[lean_lib]]
 name = "HornSoundnessTransfer"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Logic"
 
 # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
 [[lean_lib]]
 name = "PricedObservation"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/InformationTheory"
 
 # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
 [[lean_lib]]
 name = "InterpreterVerdict"
-srcDir = "lean4"
+srcDir = "fm/lean/Studies"
 
 # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
 [[lean_lib]]
 name = "ReportGroundedImprovement"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Order"
 
 [[lean_lib]]
 name = "FiniteToContinuum"
@@ -973,7 +973,7 @@ roots = [
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
 [[lean_lib]]
 name = "SideRecordMinimum"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/InformationTheory"
 
 # Codex spine rung 5 (DER-600) + package composition (HYP-A-M2); core only.
 [[lean_lib]]
@@ -1072,7 +1072,7 @@ roots = [
 # (booked_phase_round0@87784a4). Known results; core only, axioms within propext and Quot.sound.
 [[lean_lib]]
 name = "BookedPhase"
-srcDir = "lean4"
+srcDir = "fm/lean/Math"
 roots = [
   "BookedPhase.Kernel",
   "BookedPhase.AQEval",
@@ -1099,7 +1099,7 @@ roots = [
 # Known results recovered from the ledger; core only.
 [[lean_lib]]
 name = "CheapPhases"
-srcDir = "lean4"
+srcDir = "fm/lean/Math"
 roots = [
   "CheapPhases.CliffordFromBookedPhases",
   "CheapPhases.SymplecticPresentation",
@@ -1111,7 +1111,7 @@ roots = [
 # Simplex normal forms retirement m9: boundary-quotient slice and the external BQNF port; core only.
 [[lean_lib]]
 name = "SnfRetirement"
-srcDir = "lean4"
+srcDir = "fm/lean/Math"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf", "SnfRetirement.SixNf", "SnfRetirement.SixNfDomains"]
 
 # Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
@@ -1185,7 +1185,7 @@ defaultFacets = ["extraDep"]
 
 [[lean_lib]]
 name = "PhaseKernelsCore"
-srcDir = "lean4"
+srcDir = "fm/lean/Math"
 roots = [
   "PhaseKernels.QuadraticMassKeeping",
   "PhaseKernels.GaussNorm",
@@ -1221,19 +1221,19 @@ roots = [
 
 [[lean_lib]]
 name = "TfqmTensorShift"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Tensor"
 
 [[lean_lib]]
 name = "VarietyGraph"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Combinatorics"
 
 [[lean_lib]]
 name = "ClassicalActionWave"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/Analysis"
 
 [[lean_lib]]
 name = "RaveraDfmTree"
-srcDir = "lean4"
+srcDir = "fm/lean/Math/LinearAlgebra"
 
 [[lean_lib]]
 name = "RecoveryRegime"
@@ -1291,12 +1291,12 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveryExactRat"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"
+srcDir = "fm/lean/Math/Algebra"
 roots = ["ExactRat", "ExactRat.Basic", "ExactRat.Laws", "ExactRat.Linear", "ExactRat.Poly"]
 
 [[lean_lib]]
 name = "RecoveryRefinedSums"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"
+srcDir = "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"
 roots = ["RefinedSums"]
 
 [[lean_lib]]
@@ -1306,19 +1306,19 @@ roots = ["ProtectedRewrite", "ConcretePromptRewrite", "ConcreteHintDPO", "GateId
 
 [[lean_lib]]
 name = "RationalForest"
-srcDir = "lean4/DerivationSources/N06Wdp/LggrCochainRecovery"
+srcDir = "fm/lean/Math/AlgebraicTopology"
 
 [[lean_lib]]
 name = "MinimaxRecovery"
-srcDir = "lean4/DerivationSources/N09Information/LggrMinimaxRecovery"
+srcDir = "fm/lean/Studies/N09Information/LggrMinimaxRecovery"
 
 [[lean_lib]]
 name = "Diagonalization"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1"
+srcDir = "fm/lean/Math/Computability"
 
 [[lean_lib]]
 name = "ObserverHierarchySources"
-srcDir = "lean4/DerivationSources/Integration/Shortlist44/Observer"
+srcDir = "fm/lean/Math/InformationTheory"
 roots = [
   "ObserverHierarchy",
   "SeparationCapacity"
@@ -1346,7 +1346,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredHigherCategories"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory"
+srcDir = "fm/lean/Math/CategoryTheory"
 roots = [
   "Bicategory",
   "DGCategory",
@@ -1371,7 +1371,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredMeasurementTables"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"
+srcDir = "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"
 roots = [
   "ClassOperations",
   "ClosedFaces",
@@ -1389,27 +1389,27 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredCycleCochains"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology"
+srcDir = "fm/lean/Math/AlgebraicTopology"
 roots = ["L1cT03WeakDuality", "L1cGeneralCertificate", "L1cT01Attainment", "L1cT02QuotientNorm", "L1cLpCochains", "L1cLpStrictUniqueness"]
 
 [[lean_lib]]
 name = "RecoveredFiniteAuthority"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4"
+srcDir = "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4"
 roots = ["FiniteAuthority"]
 
 [[lean_lib]]
 name = "RecoveredDegreeSeparation"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4"
+srcDir = "fm/lean/Math/AlgebraicTopology"
 roots = ["DegreeSeparation"]
 
 [[lean_lib]]
 name = "RecoveredProposal"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4"
+srcDir = "fm/lean/Math/AlgebraicTopology"
 roots = ["Proposal"]
 
 [[lean_lib]]
 name = "RecoveredResidualNonCreation"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4"
+srcDir = "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4"
 roots = ["ResidualNonCreation"]
 
 [[lean_lib]]
@@ -1436,22 +1436,22 @@ roots = [
 
 [[lean_lib]]
 name = "CompositionalAssurance"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["CompositionalAssurance.AgentComposition"]
 
 [[lean_lib]]
 name = "EschatonObsDescent"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ObsDescentBridge"]
 
 [[lean_lib]]
 name = "EschatonObservation"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.Observation"]
 
 [[lean_lib]]
 name = "EschatonObservationCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ObservationCompat"]
 
 [[lean_lib]]
@@ -1461,7 +1461,7 @@ roots = ["OmegaCodexEschaton.FactorDomains"]
 
 [[lean_lib]]
 name = "EschatonFactorDomainsCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.FactorDomainsCompat"]
 
 [[lean_lib]]
@@ -1471,7 +1471,7 @@ roots = ["OmegaCodexEschaton.ObserverPairs"]
 
 [[lean_lib]]
 name = "EschatonObserverPairsCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ObserverPairsCompat"]
 
 [[lean_lib]]
@@ -1486,17 +1486,17 @@ roots = ["OmegaCodexEschaton.RelativeCompression"]
 
 [[lean_lib]]
 name = "EschatonRelativeCompressionCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.RelativeCompressionCompat"]
 
 [[lean_lib]]
 name = "EschatonPrimitiveWitness"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.PrimitiveWitness"]
 
 [[lean_lib]]
 name = "EschatonPrimitiveWitnessCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.PrimitiveWitnessCompat"]
 
 [[lean_lib]]
@@ -1506,17 +1506,17 @@ roots = ["WitnessedDifference.EdgeWithoutNodes"]
 
 [[lean_lib]]
 name = "EschatonPointedOccurrence"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.PointedOccurrence"]
 
 [[lean_lib]]
 name = "EschatonPointedOccurrenceCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.PointedOccurrenceCompat"]
 
 [[lean_lib]]
 name = "EschatonReportCollision"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ReportCollision"]
 
 [[lean_lib]]
@@ -1526,7 +1526,7 @@ roots = ["Derivation.SeparationCapacity"]
 
 [[lean_lib]]
 name = "EschatonReportCollisionCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ReportCollisionCompat"]
 
 [[lean_lib]]
@@ -1536,17 +1536,17 @@ roots = ["OmegaCodexEschaton.StageRefinement"]
 
 [[lean_lib]]
 name = "EschatonStageRefinementCompat"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.StageRefinementCompat"]
 
 [[lean_lib]]
 name = "EschatonThreePointMapInvalidation"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ThreePointMapInvalidation"]
 
 [[lean_lib]]
 name = "EschatonClosureContinuation"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ClosureContinuation"]
 
 [[lean_lib]]
@@ -1561,7 +1561,7 @@ roots = ["Derivation.EndogenousFidelityGenerator"]
 
 [[lean_lib]]
 name = "EschatonNetworkFidelity"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.NetworkFidelity"]
 
 [[lean_lib]]
@@ -1581,7 +1581,7 @@ roots = ["Derivation.MinimalityF"]
 
 [[lean_lib]]
 name = "EschatonResponsePrices"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.ResponsePrices"]
 
 [[lean_lib]]
@@ -1606,7 +1606,7 @@ roots = ["Derivation.ObserverInventory"]
 
 [[lean_lib]]
 name = "EschatonWindowCapacity"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.WindowCapacity"]
 
 [[lean_lib]]
@@ -1616,7 +1616,7 @@ roots = ["Derivation.Horizon"]
 
 [[lean_lib]]
 name = "EschatonPassageAttachment"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.PassageAttachment"]
 
 [[lean_lib]]
@@ -1641,7 +1641,7 @@ roots = ["Derivation.WeightProfile"]
 
 [[lean_lib]]
 name = "EschatonBoundaryWeights"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.BoundaryWeights"]
 
 [[lean_lib]]
@@ -1661,17 +1661,17 @@ roots = ["Derivation.G1Class"]
 
 [[lean_lib]]
 name = "EschatonInterpreterLimits"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.InterpreterLimits"]
 
 [[lean_lib]]
 name = "EschatonSuccessionDuration"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.SuccessionDuration"]
 
 [[lean_lib]]
 name = "EschatonTransportObstruction"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = ["OmegaCodexEschaton.TransportObstruction"]
 
 [[lean_lib]]

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean",
   "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
   "direct_imports": {},
   "import_closure": {},

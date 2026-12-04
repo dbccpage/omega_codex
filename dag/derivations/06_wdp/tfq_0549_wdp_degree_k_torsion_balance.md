@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `efae4646-2dbd-5c7a-8e23-071f2c56783b`  
 > **Parent Derivation(s)**: TFQ-0004  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch2` (`lean4/WitnessedDifference/WdpBatch2.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch2` (`fm/lean/Math/WitnessedDifference/WdpBatch2.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/cochains.py` (`check_nilpotence_d2_d1`)  
 
 ---
@@ -62,8 +62,8 @@ Verify $d_2 \circ d_1 = 0$ on tetrahedra, divergence conservation on finite grap
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch2`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch2.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch2Rep.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/WdpBatch2.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch2Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch2.tetrahedron_d2_d1_zero`

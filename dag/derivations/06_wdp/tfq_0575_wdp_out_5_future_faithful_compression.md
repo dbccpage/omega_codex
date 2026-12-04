@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `73e9b748-1b3a-5df1-b9b8-cb8026d4f889`  
 > **Parent Derivation(s)**: TFQ-0574  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`lean4/WitnessedDifference/WdpBatch3.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`fm/lean/WitnessedDifference/WdpBatch3.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/rejection_and_compression.py` (`reconstruct_clipped_signed_counts`)  
 
 ---
@@ -61,8 +61,8 @@ Establish uniqueness of clipped signed counts for $T \le 2h$ and construct the s
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch3`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch3.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch3Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch3.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch3Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch3.clippedAt_eq_self_of_sum_le`

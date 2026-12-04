@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/GenesisConstruction.lean",
+      "file": "fm/lean/WitnessedDifference/GenesisConstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GenesisConstruction",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_construction_verification.json",

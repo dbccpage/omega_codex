@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CabelloParity.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CabelloParity.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
       "sha256": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CabelloParity.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CabelloParity.lean",
+        "path": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
         "sha256": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CabelloParity.lean (357 lines, 15003 bytes): 16 theorems/lemmas, 20 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/CabelloParity.lean (357 lines, 15003 bytes): 16 theorems/lemmas, 20 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -136,10 +136,81 @@
         ]
       },
       "sha256": "764ba4741745b396ea36479fb84833dccb3cb585d32f09ada28c1bbcdb11b824"
+    },
+    {
+      "bytes": 1831,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CabelloParity.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CabelloParity.lean\",\n    \"sha256\": \"f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CabelloParity.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CabelloParity.lean\",\n      \"sha256\": \"f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/CabelloParity.lean (357 lines, 15003 bytes): 16 theorems/lemmas, 20 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Vec4\",\n    \"dot\",\n    \"rayList\",\n    \"ray\",\n    \"Tetrad\",\n    \"context\",\n    \"Tetrad.Orthogonal\",\n    \"Tetrad.Distinct\",\n    \"Tetrad.hits\",\n    \"Tetrad.sum\",\n    \"finSum\",\n    \"degree\",\n    \"totalSum\",\n    \"raySum\",\n    \"contexts_distinct\",\n    \"all_contexts_orthogonal\",\n    \"all_rays_degree_two\",\n    \"finSum_congr\",\n    \"finSum_add\",\n    \"finSum_mul_left\",\n    \"finSum_zero\",\n    \"finSum_single\",\n    \"tetrad_sum_eq\",\n    \"double_count\",\n    \"total_eq_twice_ray_sum\",\n    \"cabello_valuation_obstruction\",\n    \"droppedContext\",\n    \"dropped_context_breaks_degree\",\n    \"droppedWitness\",\n    \"dropped_context_valuation\",\n    \"recoord\",\n    \"neg\",\n    \"h020RayList\",\n    \"h020Ray\",\n    \"h020IndexList\",\n    \"h020Index\",\n    \"h020_reconciliation\",\n    \"h020Index_injective\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
+          "sha256": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CabelloParity.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
+            "sha256": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/CabelloParity.lean (357 lines, 15003 bytes): 16 theorems/lemmas, 20 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Vec4",
+          "dot",
+          "rayList",
+          "ray",
+          "Tetrad",
+          "context",
+          "Tetrad.Orthogonal",
+          "Tetrad.Distinct",
+          "Tetrad.hits",
+          "Tetrad.sum",
+          "finSum",
+          "degree",
+          "totalSum",
+          "raySum",
+          "contexts_distinct",
+          "all_contexts_orthogonal",
+          "all_rays_degree_two",
+          "finSum_congr",
+          "finSum_add",
+          "finSum_mul_left",
+          "finSum_zero",
+          "finSum_single",
+          "tetrad_sum_eq",
+          "double_count",
+          "total_eq_twice_ray_sum",
+          "cabello_valuation_obstruction",
+          "droppedContext",
+          "dropped_context_breaks_degree",
+          "droppedWitness",
+          "dropped_context_valuation",
+          "recoord",
+          "neg",
+          "h020RayList",
+          "h020Ray",
+          "h020IndexList",
+          "h020Index",
+          "h020_reconciliation",
+          "h020Index_injective"
+        ]
+      },
+      "sha256": "81b1c48484503516c953aea1e24703d4c331917e4edd23bc2061bb2fa58cc0f1"
     }
   ],
-  "current_contract": "764ba4741745b396ea36479fb84833dccb3cb585d32f09ada28c1bbcdb11b824",
-  "current_scoring": "fa3fd7604d07e8343293f5f98d7397be51bde6a2c648f053dd4e6fb578cff67c",
+  "current_contract": "81b1c48484503516c953aea1e24703d4c331917e4edd23bc2061bb2fa58cc0f1",
+  "current_scoring": "2154f8d3728cea71b1d82894ef60df9aec1a232d17776b807f5d05bdeba410a1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -193,6 +264,56 @@
         "score_token": null
       },
       "sha256": "fa3fd7604d07e8343293f5f98d7397be51bde6a2c648f053dd4e6fb578cff67c"
+    },
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CabelloParity.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CabelloParity.lean\",\n    \"sha256\": \"f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CabelloParity.lean\",\n      \"sha256\": \"f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 20,\n    \"line_count\": 357,\n    \"size_bytes\": 15003,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 16\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
+          "sha256": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
+            "sha256": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 20,
+          "line_count": 357,
+          "size_bytes": 15003,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 16
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2154f8d3728cea71b1d82894ef60df9aec1a232d17776b807f5d05bdeba410a1"
     }
   ]
 }

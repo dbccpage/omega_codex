@@ -30,7 +30,7 @@
         "dag_node_statuses": {
           "L1-GS000-EDGEWISE-L1": "PROVED_LEAN"
         },
-        "source": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
+        "source": "fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
         "sha256": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
         "sha256_after_build": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
         "source_unchanged_during_build": true,
@@ -563,7 +563,7 @@
         "dag_node_statuses": {
           "L1-FRAMEWORK-KKT-CERT": "PROVED_LEAN"
         },
-        "source": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
+        "source": "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
         "sha256": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
         "sha256_after_build": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
         "source_unchanged_during_build": true,

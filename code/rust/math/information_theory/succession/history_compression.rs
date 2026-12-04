@@ -1,7 +1,7 @@
 //! DER-31 (WDP-GENERATIVE-HISTORY-COMPRESSION).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/GenerativeHistoryCompression.lean` (`Path.nil_comp`,
+//! `fm/lean/GenerativeHistoryCompression.lean` (`Path.nil_comp`,
 //! `Path.comp_nil`, `Path.comp_assoc`, `replay_transitionEvents`, `transitionEvents_comp`,
 //! `Path.fold_comp`, `contextEq_refl/symm/trans`, `contextEq_preserves_question`,
 //! `contextEq_prefix`, `contextEq_suffix`, `compressed_left_identity`,

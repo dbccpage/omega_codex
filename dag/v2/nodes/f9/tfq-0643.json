@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PresentationDuality.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PresentationDuality.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PresentationDuality",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_presentation_duality_verification.json",

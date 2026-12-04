@@ -7,7 +7,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrICancellation"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrICancellation.lean",
+        "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
         "LggrD4Mutant.lean",
     )
 };
@@ -78,7 +78,7 @@ fn d4_source_correspondence_and_custody() {
             .replace("\r\n", "\n")
     };
     let source = norm(m["definition_source"].as_str().unwrap());
-    let target = norm("lean4/WitnessedDifference/LggrICancellation.lean");
+    let target = norm("fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean");
     let published = source[source.find("def cancellationDeltaNeg").unwrap()
         ..source.find("theorem cancellation_negative_delta").unwrap()]
         .trim();

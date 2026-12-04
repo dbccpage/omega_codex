@@ -770,7 +770,7 @@ Every derivation step is backed by an exact verification triad spanning Python n
 - **Verification Triad:**
   * **Python:** [`code/python/tests/fsp/integration/test_foliated_fracton_2gauge_defects.py::test_hinge_sign_elimination`](code/python/tests/fsp/integration/test_foliated_fracton_2gauge_defects.py)
   * **Rust:** [`code/rust/tests/foliated_fracton_lineon_test.rs`](code/rust/tests/foliated_fracton_lineon_test.rs)
-  * **Lean 4:** [`lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order`](lean4/FoliatedFracton2Gauge.lean)
+  * **Lean 4:** [`fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order`](fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean)
 
 
 ### Stage 14: Grand Synthesis: The Unified Theory of the Finite Fermion Sign Problem

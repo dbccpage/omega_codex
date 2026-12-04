@@ -38,8 +38,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Building on the tetrahedral Bianchi identity, OBL-R03 cochain-curvature vs. Regge-deficit split, and combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) in DER-53 (lean4/WitnessedDifference/DiscreteGaussBonnet.lean), couple dynamical edge-length assignments on 3D/4D triangulations to form a discrete Regge-Barbero-Immirzi variational action.",
-  "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+  "statement": "Building on the tetrahedral Bianchi identity, OBL-R03 cochain-curvature vs. Regge-deficit split, and combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) in DER-53 (fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean), couple dynamical edge-length assignments on 3D/4D triangulations to form a discrete Regge-Barbero-Immirzi variational action.",
+  "statement_sha256": "53ab388f66b6a92cedbbdc1ed0c0665dd4a6d10b69efd8bfa8c2fc74a93bbdc4",
   "status_detail": "PLANNED_STAGE",
   "subjects": [
     {

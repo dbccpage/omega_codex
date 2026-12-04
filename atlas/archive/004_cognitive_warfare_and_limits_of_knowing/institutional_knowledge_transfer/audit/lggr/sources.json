@@ -3676,7 +3676,7 @@
   "inspected_native_correspondences": [
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 478,
       "claim_id": "IK-CLM-0102",
       "registered_dag_id": "DER-162",
@@ -3688,7 +3688,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 485,
       "claim_id": "IK-CLM-0102",
       "registered_dag_id": "DER-162",
@@ -3700,7 +3700,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 507,
       "claim_id": "IK-CLM-0103",
       "registered_dag_id": "DER-162",
@@ -3712,7 +3712,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 527,
       "claim_id": "IK-CLM-0103",
       "registered_dag_id": "DER-162",
@@ -3724,7 +3724,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.key4_exact",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 547,
       "claim_id": "IK-CLM-0103",
       "registered_dag_id": "DER-162",
@@ -3736,7 +3736,7 @@
     },
     {
       "name": "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp",
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "line": 202,
       "claim_id": "IK-CLM-0104",
       "registered_dag_id": "DER-153",
@@ -3748,7 +3748,7 @@
     },
     {
       "name": "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision",
-      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "line": 215,
       "claim_id": "IK-CLM-0104",
       "registered_dag_id": "DER-153",
@@ -3760,7 +3760,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 622,
       "claim_id": "IK-CLM-0108",
       "registered_dag_id": "DER-162",
@@ -3772,7 +3772,7 @@
     },
     {
       "name": "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect",
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "line": 641,
       "claim_id": "IK-CLM-0108",
       "registered_dag_id": "DER-162",

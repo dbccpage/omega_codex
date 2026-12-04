@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/RaveraDfmFiniteToContinuum.lean`
+### Lean: `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean`
 
-- file: [lean4/RaveraDfmFiniteToContinuum.lean](../../../../../../lean4/RaveraDfmFiniteToContinuum.lean)
+- file: [fm/lean/Studies/RaveraDfmFiniteToContinuum.lean](../../../../../../lean4/RaveraDfmFiniteToContinuum.lean)
 - sha256 (`bytes`): `70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf`
 - cited in: node.lean, node.source, record TFQ-1126
 - replay: `verified`

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Research/UnnamedStructure/C1/Yardstick.lean",
+  "artifact": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Research/UnnamedStructure/C1/Yardstick.lean",
+      "path": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
       "sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08",
       "language": "Lean 4"
     },
@@ -59,7 +59,7 @@
       "u0_scope"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C1/Yardstick.lean at sha256 ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08.",
+      "Source identity and static declaration census bound to fm/lean/Research/UnnamedStructure/C1/Yardstick.lean at sha256 ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -68,13 +68,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Research/UnnamedStructure/C1/Yardstick.lean",
+        "path": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
         "sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08"
       }
     ]
   },
-  "current_contract": "d470fe24657c91a14c1b411d8ae3270fbb35c37a92dbfd7f40eeb74ebef99eed",
-  "current_scoring": "9d68a8672ee3d614c6b1c6b562479a964987f010dbc72b29507e409adc1d092a",
+  "current_contract": "4ecb98067e38cd5be09cbc41016b323d55ac325c58ee4027b8d6db8094a354d8",
+  "current_scoring": "f29af89f247c1083e3427768020d237457803a7d93cadaf209cce423bfc64d47",
   "contract_history": [
     {
       "sha256": "53f8e8acb50c262babbd59bda8092fdb89abfd8bb1a903bce3c9ab2f9265ab9e",
@@ -233,6 +233,85 @@
       "original_paths": [
         "lean4/Research/UnnamedStructure/C1/Yardstick.lean"
       ]
+    },
+    {
+      "bytes": 2014,
+      "original_paths": [
+        "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Research/UnnamedStructure/C1/Yardstick.lean\",\n    \"sha256\": \"ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Research:UnnamedStructure:C1:Yardstick\",\n  \"symbols\": [\n    \"Bill\",\n    \"PointedQuiver\",\n    \"PointedQuiver.toPtdRel\",\n    \"QuiverBill\",\n    \"PointedBill\",\n    \"U0\",\n    \"UnpointedBill\",\n    \"U0.rel\",\n    \"inhabitedU0\",\n    \"boolU0\",\n    \"localBill\",\n    \"Local\",\n    \"local_iff_initial\",\n    \"reverse\",\n    \"thin\",\n    \"symmetrize\",\n    \"product\",\n    \"Housing\",\n    \"Build\",\n    \"Interprets\",\n    \"ArbitraryInterprets\",\n    \"arbitrary_collapse\",\n    \"interpretation_preorder\",\n    \"build_invariants\",\n    \"trivialBill\",\n    \"Trivial\",\n    \"Nontrivial\",\n    \"Atom\",\n    \"grammar_does_not_collapse\",\n    \"oneOcc_nontrivial\",\n    \"spareBill\",\n    \"spare\",\n    \"oneOcc_not_atom\",\n    \"spareBill_rehousing\",\n    \"NoContainer\",\n    \"oneQuiver\",\n    \"oneOcc_no_container\",\n    \"injection_adds_unoccupied\",\n    \"oneOcc_local\",\n    \"beginningBill_not_local\",\n    \"NoOrder\",\n    \"oneOcc_not_noOrder\",\n    \"Reflective\",\n    \"oneOcc_reflective_bool\",\n    \"u0_scope\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Research/UnnamedStructure/C1/Yardstick.lean at sha256 ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Research/UnnamedStructure/C1/Yardstick.lean\",\n      \"sha256\": \"ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
+          "sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C1:Yardstick",
+        "symbols": [
+          "Bill",
+          "PointedQuiver",
+          "PointedQuiver.toPtdRel",
+          "QuiverBill",
+          "PointedBill",
+          "U0",
+          "UnpointedBill",
+          "U0.rel",
+          "inhabitedU0",
+          "boolU0",
+          "localBill",
+          "Local",
+          "local_iff_initial",
+          "reverse",
+          "thin",
+          "symmetrize",
+          "product",
+          "Housing",
+          "Build",
+          "Interprets",
+          "ArbitraryInterprets",
+          "arbitrary_collapse",
+          "interpretation_preorder",
+          "build_invariants",
+          "trivialBill",
+          "Trivial",
+          "Nontrivial",
+          "Atom",
+          "grammar_does_not_collapse",
+          "oneOcc_nontrivial",
+          "spareBill",
+          "spare",
+          "oneOcc_not_atom",
+          "spareBill_rehousing",
+          "NoContainer",
+          "oneQuiver",
+          "oneOcc_no_container",
+          "injection_adds_unoccupied",
+          "oneOcc_local",
+          "beginningBill_not_local",
+          "NoOrder",
+          "oneOcc_not_noOrder",
+          "Reflective",
+          "oneOcc_reflective_bool",
+          "u0_scope"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Research/UnnamedStructure/C1/Yardstick.lean at sha256 ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
+            "sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08"
+          }
+        ]
+      },
+      "sha256": "4ecb98067e38cd5be09cbc41016b323d55ac325c58ee4027b8d6db8094a354d8"
     }
   ],
   "scoring_history": [
@@ -337,6 +416,57 @@
       "original_paths": [
         "lean4/Research/UnnamedStructure/C1/Yardstick.lean"
       ]
+    },
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Research/UnnamedStructure/C1/Yardstick.lean\",\n    \"sha256\": \"ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 333,\n    \"size_bytes\": 13854,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Research/UnnamedStructure/C1/Yardstick.lean\",\n      \"sha256\": \"ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
+          "sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 333,
+          "size_bytes": 13854,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
+            "sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08"
+          }
+        ]
+      },
+      "sha256": "f29af89f247c1083e3427768020d237457803a7d93cadaf209cce423bfc64d47"
     }
   ]
 }

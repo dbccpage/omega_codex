@@ -28,10 +28,10 @@ lin_not_goesToZero: for 1 <= a and 0 < p the sequence a^k*p is bounded below by 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcConcatenation.lean::lin_not_goesToZero`
-- `lean4/QcConcatenation.lean::lin_closed`
-- `lean4/QcConcatenation.lean::pairCount_mono`
-- `lean4/QcConcatenation.lean::threshold_decreases_with_repair`
+- `fm/lean/Math/Computation/QcConcatenation.lean::lin_not_goesToZero`
+- `fm/lean/Math/Computation/QcConcatenation.lean::lin_closed`
+- `fm/lean/Math/Computation/QcConcatenation.lean::pairCount_mono`
+- `fm/lean/Math/Computation/QcConcatenation.lean::threshold_decreases_with_repair`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::linear_level`

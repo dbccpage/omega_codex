@@ -3,7 +3,7 @@
     {
       "content_sha256": "1da9a426a8285ad612f032f69a4ea567608575da76f661d98875cb915069c18c",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherNaturalTransformation.lean",
+      "path": "fm/lean/Math/CategoryTheory/HigherNaturalTransformation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24498. Recovered claim (low value): Identity strict 2-natural transformation exists on any strict 2-category (Strict2NatTrans.id) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherNaturalTransformation.lean (sha256 1da9a426a828), lines 83-88. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "6537dc982f38a768923bfc89c52e329969bebd90e176958bfa6ebe51f7d81fe5",
+  "statement": "Discharged by DER-24498. Recovered claim (low value): Identity strict 2-natural transformation exists on any strict 2-category (Strict2NatTrans.id) Read in fm/lean/Math/CategoryTheory/HigherNaturalTransformation.lean (sha256 1da9a426a828), lines 83-88. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5409b4c9cfe83eaa8997d10e121207dc5c6be3964905bc610b6182061e1fdbe3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -45,9 +45,9 @@ P8-C3 single-table local rank-1 decomposition, P8-C6 16-vertex deterministic CHS
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ContextualityObstruction.lean`
+### Lean: `fm/lean/Math/Algebra/ContextualityObstruction.lean`
 
-- file: [lean4/ContextualityObstruction.lean](../../../../../../lean4/ContextualityObstruction.lean)
+- file: [fm/lean/Math/Algebra/ContextualityObstruction.lean](../../../../../../lean4/ContextualityObstruction.lean)
 - sha256 (`bytes`): `712a6a817e5b6991910e8e6ed1a394997262e62b71fc89908426866e60773627`
 - cited in: node.lean
 - replay: `verified`
@@ -60,9 +60,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-0259 (shared)
 - replay: `verified`

@@ -160,7 +160,7 @@ Paths are relative to the monograph package
 | `WDP-CH12-P01` | Typing proposition | P; C | narrower than the row: `WitnessedDifference.AcceptedObservation.status_ne_refuse`, `.status_ne_reject`, and `WitnessedDifference.acceptance_does_not_entail_authority` | `observation.py`, tested by `test_observation_measurement.py` and `test_mutation_recovery.py` | `040_observation_to_measurement.ipynb` |
 
 **Lean scope.** The Lean `ObservationReceipt` (in
-`lean4/WitnessedDifference/Observer.lean`) holds an observer packet with
+`fm/lean/WitnessedDifference/Observer.lean`) holds an observer packet with
 presentation, memory, and evaluator, a world, the report it presents, the
 stored trace, and the evaluator status, with equations tying them together. It
 has no separate interaction or typed-witness field. Its status type

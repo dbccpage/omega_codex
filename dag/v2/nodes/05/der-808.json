@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/Research/UnnamedStructure/C4/HalfExchangeExtension.lean",
+      "file": "fm/lean/Research/UnnamedStructure/C4/HalfExchangeExtension.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C4.HalfExchangeExtension",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.replay-2026-11-24.json",

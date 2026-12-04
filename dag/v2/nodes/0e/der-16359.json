@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/ReadyFollowup.lean",
+      "file": "fm/lean/Math/Reasoning/ReadyFollowup.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ReadyFollowup",
       "receipt_path": "dag/derivations/integration/ready_intake_25/evidence/ReadyFollowup.json",

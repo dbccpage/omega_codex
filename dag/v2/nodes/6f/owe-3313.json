@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16398. Recovered claim (medium value): AtpuC5Circuit.flat_iff_some_labels: both face outputs zero iff some vertex labels theta have h_e = d0 theta e for all five edges Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), flat_iff_some_labels. A check exists (lean4/Atpu/AtpuC5Circuit.lean:flat_iff_some_labels) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7790ee45928f6cc4db73f1c0ab77f4da15de300a31fb0ee24ac54047c1290255",
+  "statement": "Discharged by DER-16398. Recovered claim (medium value): AtpuC5Circuit.flat_iff_some_labels: both face outputs zero iff some vertex labels theta have h_e = d0 theta e for all five edges Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), flat_iff_some_labels. A check exists (fm/lean/Atpu/AtpuC5Circuit.lean:flat_iff_some_labels) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "59ad8802b6a96e255c1acf4982c91a771cc391f17ccd3f8469e910061af88375",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

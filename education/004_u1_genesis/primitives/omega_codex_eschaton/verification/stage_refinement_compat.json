@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/StageRefinementCompat.lean"
+      "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean"
     ]
   ],
   "exit_codes": [
@@ -19,12 +19,12 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/StageRefinementCompat.lean": "d9591951339326889e2c59f2cdfa8bcd6491aee8627ef7bf53aa5b8370592dc8",
-    "lean4/OmegaCodexEschaton/StageRefinement.lean": "a790329118df28dc62c35aa772ff738decce230d1a9345df050199fcc093eaef",
-    "lean4/OmegaCodexEschaton/Observation.lean": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/OmegaCodexEschaton/ObservationCompat.lean": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+    "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean": "d9591951339326889e2c59f2cdfa8bcd6491aee8627ef7bf53aa5b8370592dc8",
+    "fm/lean/Math/InformationTheory/StageRefinement.lean": "a790329118df28dc62c35aa772ff738decce230d1a9345df050199fcc093eaef",
+    "fm/lean/OmegaCodexEschaton/Observation.lean": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "fm/lean/OmegaCodexEschaton/ObservationCompat.lean": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/DiffInterface.lean": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Compression.lean": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ComparisonPropagation.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ComparisonPropagation.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean",
       "sha256": "a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ComparisonPropagation.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ComparisonPropagation.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean",
         "sha256": "a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ComparisonPropagation.lean (767 lines, 32813 bytes): 71 theorems/lemmas, 27 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean (767 lines, 32813 bytes): 71 theorems/lemmas, 27 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "775c225a27f905fc05f68194968d70c232b40ea3f2727807b2ca901a6f49666a"
+    },
+    {
+      "bytes": 2279,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean\",\n    \"sha256\": \"a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ComparisonPropagation.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean\",\n      \"sha256\": \"a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean (767 lines, 32813 bytes): 71 theorems/lemmas, 27 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"affine_nonnegative_forall_forces_zero\",\n    \"Combo\",\n    \"pair\",\n    \"scale\",\n    \"push\",\n    \"KernelPSD\",\n    \"Symmetric\",\n    \"row\",\n    \"pair_cons\",\n    \"row_cons\",\n    \"pair_append_left\",\n    \"fold_append\",\n    \"pair_append_right\",\n    \"pair_scale_left\",\n    \"fold_scale\",\n    \"pair_scale_right\",\n    \"pair_single_left\",\n    \"pair_single_symm\",\n    \"pair_symm\",\n    \"null_pairing\",\n    \"fold_push\",\n    \"pair_push\",\n    \"iterate\",\n    \"iterate_invariant\",\n    \"propagation_all_iterates\",\n    \"finite_sum_reference\",\n    \"Radical\",\n    \"radical_iff_zero_quadratic\",\n    \"reportSetoid\",\n    \"H\",\n    \"classOf\",\n    \"zero\",\n    \"class_eq_iff\",\n    \"add\",\n    \"smul\",\n    \"form\",\n    \"class_zero_iff\",\n    \"form_positive\",\n    \"form_definite\",\n    \"difference\",\n    \"pair_difference\",\n    \"push_difference\",\n    \"push_respects\",\n    \"action\",\n    \"action_isometric\",\n    \"action_injective\",\n    \"action_add\",\n    \"action_smul\",\n    \"add_assoc\",\n    \"add_comm\",\n    \"add_zero\",\n    \"add_neg\",\n    \"smul_one\",\n    \"smul_mul\",\n    \"smul_add\",\n    \"add_smul\",\n    \"form_symmetric\",\n    \"form_add\",\n    \"form_smul\",\n    \"sumOn\",\n    \"sumFin\",\n    \"sumOn_cons\",\n    \"sumOn_add\",\n    \"sumOn_mul\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean",
+          "sha256": "a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ComparisonPropagation.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean",
+            "sha256": "a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean (767 lines, 32813 bytes): 71 theorems/lemmas, 27 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "affine_nonnegative_forall_forces_zero",
+          "Combo",
+          "pair",
+          "scale",
+          "push",
+          "KernelPSD",
+          "Symmetric",
+          "row",
+          "pair_cons",
+          "row_cons",
+          "pair_append_left",
+          "fold_append",
+          "pair_append_right",
+          "pair_scale_left",
+          "fold_scale",
+          "pair_scale_right",
+          "pair_single_left",
+          "pair_single_symm",
+          "pair_symm",
+          "null_pairing",
+          "fold_push",
+          "pair_push",
+          "iterate",
+          "iterate_invariant",
+          "propagation_all_iterates",
+          "finite_sum_reference",
+          "Radical",
+          "radical_iff_zero_quadratic",
+          "reportSetoid",
+          "H",
+          "classOf",
+          "zero",
+          "class_eq_iff",
+          "add",
+          "smul",
+          "form",
+          "class_zero_iff",
+          "form_positive",
+          "form_definite",
+          "difference",
+          "pair_difference",
+          "push_difference",
+          "push_respects",
+          "action",
+          "action_isometric",
+          "action_injective",
+          "action_add",
+          "action_smul",
+          "add_assoc",
+          "add_comm",
+          "add_zero",
+          "add_neg",
+          "smul_one",
+          "smul_mul",
+          "smul_add",
+          "add_smul",
+          "form_symmetric",
+          "form_add",
+          "form_smul",
+          "sumOn",
+          "sumFin",
+          "sumOn_cons",
+          "sumOn_add",
+          "sumOn_mul"
+        ]
+      },
+      "sha256": "1047f4f32d1fa0982644a39e7517de44f87bc0378ad416547020eed4a28bb32e"
     }
   ],
-  "current_contract": "775c225a27f905fc05f68194968d70c232b40ea3f2727807b2ca901a6f49666a",
-  "current_scoring": "2fa534354aa36d7aeb58163d1efaa220e4f246cfc43447f9ca27674ce09da4f0",
+  "current_contract": "1047f4f32d1fa0982644a39e7517de44f87bc0378ad416547020eed4a28bb32e",
+  "current_scoring": "8a883e6a10ee88e1985eefd92248686a81a660498858e2732832a19c2c3ea055",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "2fa534354aa36d7aeb58163d1efaa220e4f246cfc43447f9ca27674ce09da4f0"
+    },
+    {
+      "bytes": 1058,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean\",\n    \"sha256\": \"a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean\",\n      \"sha256\": \"a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 27,\n    \"line_count\": 767,\n    \"size_bytes\": 32813,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 71\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean",
+          "sha256": "a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean",
+            "sha256": "a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 27,
+          "line_count": 767,
+          "size_bytes": 32813,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 71
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "8a883e6a10ee88e1985eefd92248686a81a660498858e2732832a19c2c3ea055"
     }
   ]
 }

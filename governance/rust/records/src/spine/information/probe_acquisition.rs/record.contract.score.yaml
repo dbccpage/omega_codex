@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-122, DER-171. Probe acquisition: the exact n(n-1)/2 worst-case cost. Lean module mirrored: `WitnessedDifference.ProbeAcquisition` (`lean4/WitnessedDifference/ProbeAcquisition.lean`): `runP...",
+    "purpose": "DER-122, DER-171. Probe acquisition: the exact n(n-1)/2 worst-case cost. Lean module mirrored: `WitnessedDifference.ProbeAcquisition` (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`): `runP...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Entry",
@@ -107,9 +107,66 @@
         ]
       },
       "sha256": "1ba68dff013028b8125bd3dff93ed1290f9e257f62754ab9ab5c9d672c0b5312"
+    },
+    {
+      "bytes": 1674,
+      "original_paths": [
+        "code/rust/src/spine/information/probe_acquisition.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/probe_acquisition.rs\",\n    \"sha256\": \"a48a4e3010c3a7751f8b9b09d99182a2855d81891641394aebd60c07385f189c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-probe_acquisition.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-122, DER-171. Probe acquisition: the exact n(n-1)/2 worst-case cost. Lean module mirrored: `WitnessedDifference.ProbeAcquisition` (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`): `runP...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Entry\",\n    \"Transcript\",\n    \"answer\",\n    \"run_p\",\n    \"asked\",\n    \"merge_act\",\n    \"all_pairs\",\n    \"uncovered_pair\",\n    \"scripted\",\n    \"same_t\",\n    \"sharp\",\n    \"lower_bound_witness\",\n    \"promised_count\",\n    \"partitions\",\n    \"class_count\",\n    \"game_value\",\n    \"family\",\n    \"go\",\n    \"val\",\n    \"all_pairs_length\",\n    \"lower_bound_on_scripted_protocols\",\n    \"lower_bound_instance\",\n    \"complete_table_acquires\",\n    \"fixed_family_cheap\",\n    \"promised_count_refuted\",\n    \"census_all_partitions\",\n    \"census_exactly_and_at_most\",\n    \"empty_transcript_fixes_nothing\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/probe_acquisition.rs",
+          "sha256": "a48a4e3010c3a7751f8b9b09d99182a2855d81891641394aebd60c07385f189c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-probe_acquisition.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-122, DER-171. Probe acquisition: the exact n(n-1)/2 worst-case cost. Lean module mirrored: `WitnessedDifference.ProbeAcquisition` (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`): `runP...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Entry",
+          "Transcript",
+          "answer",
+          "run_p",
+          "asked",
+          "merge_act",
+          "all_pairs",
+          "uncovered_pair",
+          "scripted",
+          "same_t",
+          "sharp",
+          "lower_bound_witness",
+          "promised_count",
+          "partitions",
+          "class_count",
+          "game_value",
+          "family",
+          "go",
+          "val",
+          "all_pairs_length",
+          "lower_bound_on_scripted_protocols",
+          "lower_bound_instance",
+          "complete_table_acquires",
+          "fixed_family_cheap",
+          "promised_count_refuted",
+          "census_all_partitions",
+          "census_exactly_and_at_most",
+          "empty_transcript_fixes_nothing"
+        ]
+      },
+      "sha256": "4fa69d9fda2d302d7383e1146fa257338b2b77a7e6bff3edf79726724978f1cf"
     }
   ],
-  "current_contract": "1ba68dff013028b8125bd3dff93ed1290f9e257f62754ab9ab5c9d672c0b5312",
+  "current_contract": "4fa69d9fda2d302d7383e1146fa257338b2b77a7e6bff3edf79726724978f1cf",
   "current_scoring": "3aed4f7ed0e97f216ad6ca81544c4d6687511d545fc525cc2a71925cccc43227",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

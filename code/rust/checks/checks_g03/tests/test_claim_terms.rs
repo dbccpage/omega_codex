@@ -3,7 +3,7 @@
 //! Each case builds claims, splices them into the canonical DAG and runs the full
 //! validator (`checks_g03::validate::validate_dag_data`). The differential test compares
 //! the one-claim terms check `local_terms_ok` (the Rust mirror of Lean `nodeOk` in
-//! `lean4/Reasoning/ClaimTerms.lean`) with the validator on a family of mutations.
+//! `fm/lean/Reasoning/ClaimTerms.lean`) with the validator on a family of mutations.
 
 use checks_g03::claim_terms::{
     admit, admit_with_links, local_terms_ok, receipts_current, required_links, Bucket, Claim, Link, Receipt,

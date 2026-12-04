@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_finite_commutator_trace_verification.json": "11dca64b361662483d91ef0c1ac07839e4e7bbbd828de6c3ed0fdc74147bbbd5",
-    "lean4/WitnessedDifference/FiniteCommutatorTrace.lean": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
+    "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
     "tests/test_finite_commutator_trace_mutations.py": "1f81d224d56adf74f9af734fe20bc9181ef0549cd8450e5346fd5dc6f8ddcc51"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -3,7 +3,7 @@
     {
       "content_sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24612. Recovered claim (low value): |p(v2)| <= sum of two edge values for gauge-fixed p Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean (sha256 510146e6686f), potential_v2_le_edge_sum. A check exists (l1_native_cohomology/l1c_t01_attainment.lean:potential_v2_le_edge_sum) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "57815154347fcd5dd4110671676dd37452eafea67bf8fb5f9e8944206b032586",
+  "statement": "Discharged by DER-24612. Recovered claim (low value): |p(v2)| <= sum of two edge values for gauge-fixed p Read in fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean (sha256 510146e6686f), potential_v2_le_edge_sum. A check exists (l1_native_cohomology/l1c_t01_attainment.lean:potential_v2_le_edge_sum) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2ca83c297aabbb59ad19b5f4d6594032b1ad171b4cc518c31de13a9624d0ae37",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

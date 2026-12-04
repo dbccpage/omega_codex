@@ -35,12 +35,12 @@ bits_injective compares testBit on indices below 2^k; dec1_enc recovers the lett
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::decode_encode`
-- `lean4/GenesisComputation.lean::encodeWord_injective`
-- `lean4/GenesisComputation.lean::encodeMarks_injective`
-- `lean4/GenesisComputation.lean::encodeMarks_append`
-- `lean4/GenesisComputation.lean::decodeMarks_encodeMarks`
-- `lean4/GenesisComputation.lean::bits_injective`
+- `fm/lean/Studies/GenesisComputation.lean::decode_encode`
+- `fm/lean/Studies/GenesisComputation.lean::encodeWord_injective`
+- `fm/lean/Studies/GenesisComputation.lean::encodeMarks_injective`
+- `fm/lean/Studies/GenesisComputation.lean::encodeMarks_append`
+- `fm/lean/Studies/GenesisComputation.lean::decodeMarks_encodeMarks`
+- `fm/lean/Studies/GenesisComputation.lean::bits_injective`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::encode_binary`
@@ -66,4 +66,4 @@ bits_injective compares testBit on indices below 2^k; dec1_enc recovers the lett
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:136-141`
-  - `lean4/GenesisComputation.lean:1022-1030`
+  - `fm/lean/Studies/GenesisComputation.lean:1022-1030`

@@ -2,7 +2,7 @@
 //! moves, and three ways to write one term.
 //!
 //! Lean module mirrored: `WitnessedDifference.DiscreteFisher`
-//! (`lean4/WitnessedDifference/DiscreteFisher.lean`): `pair`, `energy`, `bump`, `amp_step`,
+//! (`fm/lean/Math/WitnessedDifference/DiscreteFisher.lean`): `pair`, `energy`, `bump`, `amp_step`,
 //! `first_order_zero_iff`, `amp_step_min`, `amp_step_min_strict`, `amp_step_not_flat`,
 //! `rho_step`, `energy_bump`, `mid_exact`, `forward_split`, `forward_defect_positive`,
 //! `forward_defect_negative`, `mean_split`, `mean_le`.

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+  "artifact": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+      "path": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
       "sha256": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3",
       "language": "Lean 4"
     },
@@ -62,7 +62,7 @@
       "only_P"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/CheapPhases/CliffordFromBookedPhases.lean at sha256 9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3.",
+      "Source identity and static declaration census bound to fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean at sha256 9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -71,13 +71,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+        "path": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
         "sha256": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3"
       }
     ]
   },
-  "current_contract": "d9d38f0daec18e45816edfaa8074a359aa3efa291842854d933c6e939d624ac8",
-  "current_scoring": "6fca406bab8cad644f167a06848c19cde05b49cc120d39345f8b193568e3ac74",
+  "current_contract": "53e9e0b6b6f93d52832340ed917ba7c9bbdeee3690d7b2374e9577083bdfd9e3",
+  "current_scoring": "d81efe6ec068ab9e4f0f428e92ffba3b6435dec7cf3839807c5ade73511e1c69",
   "contract_history": [
     {
       "sha256": "d9d38f0daec18e45816edfaa8074a359aa3efa291842854d933c6e939d624ac8",
@@ -160,6 +160,88 @@
       "original_paths": [
         "lean4/CheapPhases/CliffordFromBookedPhases.lean"
       ]
+    },
+    {
+      "bytes": 1984,
+      "original_paths": [
+        "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean\",\n    \"sha256\": \"9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CheapPhases:CliffordFromBookedPhases\",\n  \"symbols\": [\n    \"Gen\",\n    \"pGate\",\n    \"zGate\",\n    \"two\",\n    \"four\",\n    \"id2\",\n    \"zeta8H\",\n    \"pvp_eq_zeta8_hadamard\",\n    \"zeta8_hadamard_square\",\n    \"genMat\",\n    \"halveG\",\n    \"evenG\",\n    \"halve\",\n    \"evenM\",\n    \"mul2\",\n    \"isZero\",\n    \"unitFor\",\n    \"canon\",\n    \"evalWord\",\n    \"stepWith\",\n    \"closureWith\",\n    \"clWith\",\n    \"clifford\",\n    \"clifford_card\",\n    \"clifford_closed\",\n    \"clifford_words\",\n    \"clifford_unitary\",\n    \"propB\",\n    \"pairsDistinct\",\n    \"clifford_not_proportional\",\n    \"g\",\n    \"rays\",\n    \"parB\",\n    \"rayIndex\",\n    \"rayPerm\",\n    \"pointing_rays_distinct\",\n    \"clifford_permutes_pointing_rays\",\n    \"clifford_faithful_on_rays\",\n    \"pointing_orbit_is_six\",\n    \"stepRaw\",\n    \"closureRaw\",\n    \"clifford_raw_card\",\n    \"genHalfTurn\",\n    \"genSwap\",\n    \"drop_quarter_turn\",\n    \"drop_half_swap\",\n    \"only_V\",\n    \"only_P\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean at sha256 9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean\",\n      \"sha256\": \"9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
+          "sha256": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CheapPhases:CliffordFromBookedPhases",
+        "symbols": [
+          "Gen",
+          "pGate",
+          "zGate",
+          "two",
+          "four",
+          "id2",
+          "zeta8H",
+          "pvp_eq_zeta8_hadamard",
+          "zeta8_hadamard_square",
+          "genMat",
+          "halveG",
+          "evenG",
+          "halve",
+          "evenM",
+          "mul2",
+          "isZero",
+          "unitFor",
+          "canon",
+          "evalWord",
+          "stepWith",
+          "closureWith",
+          "clWith",
+          "clifford",
+          "clifford_card",
+          "clifford_closed",
+          "clifford_words",
+          "clifford_unitary",
+          "propB",
+          "pairsDistinct",
+          "clifford_not_proportional",
+          "g",
+          "rays",
+          "parB",
+          "rayIndex",
+          "rayPerm",
+          "pointing_rays_distinct",
+          "clifford_permutes_pointing_rays",
+          "clifford_faithful_on_rays",
+          "pointing_orbit_is_six",
+          "stepRaw",
+          "closureRaw",
+          "clifford_raw_card",
+          "genHalfTurn",
+          "genSwap",
+          "drop_quarter_turn",
+          "drop_half_swap",
+          "only_V",
+          "only_P"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean at sha256 9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
+            "sha256": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3"
+          }
+        ]
+      },
+      "sha256": "53e9e0b6b6f93d52832340ed917ba7c9bbdeee3690d7b2374e9577083bdfd9e3"
     }
   ],
   "scoring_history": [
@@ -213,6 +295,57 @@
       "original_paths": [
         "lean4/CheapPhases/CliffordFromBookedPhases.lean"
       ]
+    },
+    {
+      "bytes": 1192,
+      "original_paths": [
+        "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean\",\n    \"sha256\": \"9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 198,\n    \"size_bytes\": 9814,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 48\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean\",\n      \"sha256\": \"9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
+          "sha256": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 198,
+          "size_bytes": 9814,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 48
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
+            "sha256": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3"
+          }
+        ]
+      },
+      "sha256": "d81efe6ec068ab9e4f0f428e92ffba3b6435dec7cf3839807c5ade73511e1c69"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ResidualDensityBridge.lean",
+  "artifact": "fm/lean/Math/Tfqm/ResidualDensityBridge.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ResidualDensityBridge.lean",
+      "path": "fm/lean/Math/Tfqm/ResidualDensityBridge.lean",
       "sha256": "f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f",
       "language": "Lean 4"
     },
@@ -58,7 +58,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ResidualDensityBridge.lean at sha256 f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ResidualDensityBridge.lean at sha256 f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -67,7 +67,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ResidualDensityBridge.lean",
+        "path": "fm/lean/Math/Tfqm/ResidualDensityBridge.lean",
         "sha256": "f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f"
       }
     ]
@@ -310,10 +310,88 @@
       "original_paths": [
         "lean4/Tfqm/ResidualDensityBridge.lean"
       ]
+    },
+    {
+      "bytes": 3208,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ResidualDensityBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ResidualDensityBridge.lean\",\n    \"sha256\": \"f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ResidualDensityBridge\",\n  \"symbols\": [\n    \"QuotientCompatible\",\n    \"FactorsThroughResidual\",\n    \"QuotientCompatibleMod\",\n    \"FactorsThroughResidualMod\",\n    \"quotientCompatible_iff_factorsThroughResidual\",\n    \"quotientCompatibleMod_iff_factorsThroughResidualMod\",\n    \"quotientCompatibleMod_preserved_by_coarser_output\",\n    \"factorsThroughResidualMod_preserved_by_coarser_output\",\n    \"quotientCompatible_pair\",\n    \"factorsThroughResidual_pair\",\n    \"factorsThroughResidual_pair_iff_component_factors\",\n    \"pair_no_factor_of_left_not_factor\",\n    \"pair_no_factor_of_right_not_factor\",\n    \"factorsThroughResidual_triple_iff_component_factors\",\n    \"triple_no_factor_of_left_not_factor\",\n    \"triple_no_factor_of_middle_not_factor\",\n    \"triple_no_factor_of_right_not_factor\",\n    \"quotientCompatibleMod_pair\",\n    \"factorsThroughResidualMod_pair\",\n    \"factorsThroughResidualMod_pair_iff_component_factors\",\n    \"pair_mod_no_factor_of_left_not_factor\",\n    \"pair_mod_no_factor_of_right_not_factor\",\n    \"factorsThroughResidualMod_triple_iff_component_factors\",\n    \"triple_mod_no_factor_of_left_not_factor\",\n    \"triple_mod_no_factor_of_middle_not_factor\",\n    \"triple_mod_no_factor_of_right_not_factor\",\n    \"quotientCompatible_postprocess\",\n    \"factorsThroughResidual_postprocess\",\n    \"quotientCompatibleMod_postprocess\",\n    \"factorsThroughResidualMod_postprocess\",\n    \"GlobalJointRed\",\n    \"density_factor_not_joint_factor_of_hidden_witness\",\n    \"marginal_factor_not_joint_factor_of_hidden_witness\",\n    \"density_diagnostic_not_authority_certificate\",\n    \"local_pair_factor_not_joint_factor_of_hidden_witness\",\n    \"diagnostic_readout_factor_not_joint_factor_of_hidden_witness\",\n    \"density_factor_not_hidden_readout_factor_of_witness\",\n    \"density_mod_factor_not_joint_mod_factor_of_hidden_witness\",\n    \"density_mod_diagnostic_not_authority_certificate\",\n    \"local_pair_mod_factor_not_joint_mod_factor_of_hidden_witness\",\n    \"local_pair_mod_diagnostic_not_authority_certificate\",\n    \"diagnostic_readout_mod_factor_not_joint_mod_factor_of_hidden_witness\",\n    \"density_mod_factor_not_hidden_readout_mod_factor_of_witness\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ResidualDensityBridge.lean at sha256 f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ResidualDensityBridge.lean\",\n      \"sha256\": \"f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ResidualDensityBridge.lean",
+          "sha256": "f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ResidualDensityBridge",
+        "symbols": [
+          "QuotientCompatible",
+          "FactorsThroughResidual",
+          "QuotientCompatibleMod",
+          "FactorsThroughResidualMod",
+          "quotientCompatible_iff_factorsThroughResidual",
+          "quotientCompatibleMod_iff_factorsThroughResidualMod",
+          "quotientCompatibleMod_preserved_by_coarser_output",
+          "factorsThroughResidualMod_preserved_by_coarser_output",
+          "quotientCompatible_pair",
+          "factorsThroughResidual_pair",
+          "factorsThroughResidual_pair_iff_component_factors",
+          "pair_no_factor_of_left_not_factor",
+          "pair_no_factor_of_right_not_factor",
+          "factorsThroughResidual_triple_iff_component_factors",
+          "triple_no_factor_of_left_not_factor",
+          "triple_no_factor_of_middle_not_factor",
+          "triple_no_factor_of_right_not_factor",
+          "quotientCompatibleMod_pair",
+          "factorsThroughResidualMod_pair",
+          "factorsThroughResidualMod_pair_iff_component_factors",
+          "pair_mod_no_factor_of_left_not_factor",
+          "pair_mod_no_factor_of_right_not_factor",
+          "factorsThroughResidualMod_triple_iff_component_factors",
+          "triple_mod_no_factor_of_left_not_factor",
+          "triple_mod_no_factor_of_middle_not_factor",
+          "triple_mod_no_factor_of_right_not_factor",
+          "quotientCompatible_postprocess",
+          "factorsThroughResidual_postprocess",
+          "quotientCompatibleMod_postprocess",
+          "factorsThroughResidualMod_postprocess",
+          "GlobalJointRed",
+          "density_factor_not_joint_factor_of_hidden_witness",
+          "marginal_factor_not_joint_factor_of_hidden_witness",
+          "density_diagnostic_not_authority_certificate",
+          "local_pair_factor_not_joint_factor_of_hidden_witness",
+          "diagnostic_readout_factor_not_joint_factor_of_hidden_witness",
+          "density_factor_not_hidden_readout_factor_of_witness",
+          "density_mod_factor_not_joint_mod_factor_of_hidden_witness",
+          "density_mod_diagnostic_not_authority_certificate",
+          "local_pair_mod_factor_not_joint_mod_factor_of_hidden_witness",
+          "local_pair_mod_diagnostic_not_authority_certificate",
+          "diagnostic_readout_mod_factor_not_joint_mod_factor_of_hidden_witness",
+          "density_mod_factor_not_hidden_readout_mod_factor_of_witness",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ResidualDensityBridge.lean at sha256 f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ResidualDensityBridge.lean",
+            "sha256": "f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f"
+          }
+        ]
+      },
+      "sha256": "65b9d3c3c691f085922d6dbd575da66067fef4e847c68646a53cd40a58798a7f"
     }
   ],
-  "current_contract": "53d5a0e9a83e6f71fbfb7c3cbf457c5bd911058bf09d3e0e210dd49f94f0be62",
-  "current_scoring": "8f962023499c9e42b3c9c1ce09e939438461654f92afd79e95eacdf848b797a3",
+  "current_contract": "65b9d3c3c691f085922d6dbd575da66067fef4e847c68646a53cd40a58798a7f",
+  "current_scoring": "6809af70a4f362ee83ddd2255dfd4086170a6b9648e29918b3f80663e3fa197c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -529,6 +607,57 @@
       "original_paths": [
         "lean4/Tfqm/ResidualDensityBridge.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ResidualDensityBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ResidualDensityBridge.lean\",\n    \"sha256\": \"f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 742,\n    \"size_bytes\": 36012,\n    \"theorem_count\": 38,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 44\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ResidualDensityBridge.lean\",\n      \"sha256\": \"f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ResidualDensityBridge.lean",
+          "sha256": "f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 742,
+          "size_bytes": 36012,
+          "theorem_count": 38,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 44
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ResidualDensityBridge.lean",
+            "sha256": "f1ccaaa5bba01b605c335ed2a3a5721ed07cb7f25762a639b154a7555503db0f"
+          }
+        ]
+      },
+      "sha256": "6809af70a4f362ee83ddd2255dfd4086170a6b9648e29918b3f80663e3fa197c"
     }
   ]
 }

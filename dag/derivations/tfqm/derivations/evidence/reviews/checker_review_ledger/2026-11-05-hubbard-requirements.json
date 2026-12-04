@@ -330,7 +330,7 @@
   },
   "origins": [
     {
-      "path": "lean4/FermionSignHubbardProtected.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean",
       "sha256": "365483617d0e2261ff3450ab9e5a891e0c51a8bc2ee69bfecbb702d00544f2e9"
     },
     {

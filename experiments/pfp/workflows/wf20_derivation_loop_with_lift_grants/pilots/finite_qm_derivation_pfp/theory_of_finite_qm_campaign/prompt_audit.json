@@ -1908,7 +1908,7 @@
           "original_ref": "lean4/quantum_mechanics/DualWitness.lean::DualWitness",
           "availability": "local",
           "symbol": "DualWitness",
-          "path": "lean4/DualWitness.lean",
+          "path": "fm/lean/Math/QuantumInfo/DualWitness.lean",
           "repository": "this_repository",
           "sha256": "b69a5a5b0f7e69541787915ccd48e7b29b687e04a54d838b556936e034e7f7f7",
           "declaration_status": "symbol_not_found",

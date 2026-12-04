@@ -3,7 +3,7 @@
     {
       "content_sha256": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/PlanarTree.lean",
+      "path": "fm/lean/Math/CategoryTheory/PlanarTree.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24565. Recovered claim (low value): Controls: two slots of the same colour have distinct indices 0 and 1; nullary substitution shifts the other slot to index 0. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/PlanarTree.lean (sha256 fcc2a3d5a2f5), Controls.*. A check exists (woland/PlanarTree.lean:Controls.repeated_colour_does_not_identify_slots) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "02d888d4230066e287a2c3efacfc9fbb54c1c78b783f2e8385c6d14c89584e11",
+  "statement": "Discharged by DER-24565. Recovered claim (low value): Controls: two slots of the same colour have distinct indices 0 and 1; nullary substitution shifts the other slot to index 0. Read in fm/lean/Math/CategoryTheory/PlanarTree.lean (sha256 fcc2a3d5a2f5), Controls.*. A check exists (woland/PlanarTree.lean:Controls.repeated_colour_does_not_identify_slots) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "68237f2be3daafc404e3e9c85de917946d64b3c1a9e3a948cc827b6fa4dc6e8a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

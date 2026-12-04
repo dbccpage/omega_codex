@@ -35,18 +35,18 @@ Closed Fin equalities beh00 through beh21 depend on propext. The Bool bits id0, 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ComputabilityRiceTheoremImport.lean::beh00`
-- `lean4/ComputabilityRiceTheoremImport.lean::beh01`
-- `lean4/ComputabilityRiceTheoremImport.lean::beh10`
-- `lean4/ComputabilityRiceTheoremImport.lean::beh11`
-- `lean4/ComputabilityRiceTheoremImport.lean::beh20`
-- `lean4/ComputabilityRiceTheoremImport.lean::beh21`
-- `lean4/ComputabilityRiceTheoremImport.lean::id0`
-- `lean4/ComputabilityRiceTheoremImport.lean::id1`
-- `lean4/ComputabilityRiceTheoremImport.lean::id2`
-- `lean4/ComputabilityRiceTheoremImport.lean::z0`
-- `lean4/ComputabilityRiceTheoremImport.lean::z1`
-- `lean4/ComputabilityRiceTheoremImport.lean::z2`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh00`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh01`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh10`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh11`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh20`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh21`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id0`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id1`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id2`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z0`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z1`
+- `fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z2`
 
 ### Rust Certifiers
 - *none*

@@ -55,14 +55,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-44` (`WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/OriginalGenesisObserver.lean, formalizes the six-field observer signature (initial, update, profile, context, Grammar, terminal) over unbounded finite-word histories (history_update_empty, history_update_append, history_update_snoc, history_extension_unique), shows that the typed-layer adapter recovers exact source fields without inventing missing evaluator or policy layers (original_adapter_recovers_exact_source_fields, original_adapter_preserves_all_histories, original_adapter_does_not_invent_missing_layers), establishes the exact StateContextCompatible iff characterization for context descent to the constructive reachable-memory quotient Reachable (reach_presentation_onto, unique_reachable_context_adapter_iff), and shows that O1Criterion and O2Criterion depend only on (initial, update, profile, context) and are invariant under grammar/terminal replacement together with parity-observer O1/O2 witnesses and countermodels.
+In fm/lean/WitnessedDifference/OriginalGenesisObserver.lean, formalizes the six-field observer signature (initial, update, profile, context, Grammar, terminal) over unbounded finite-word histories (history_update_empty, history_update_append, history_update_snoc, history_extension_unique), shows that the typed-layer adapter recovers exact source fields without inventing missing evaluator or policy layers (original_adapter_recovers_exact_source_fields, original_adapter_preserves_all_histories, original_adapter_does_not_invent_missing_layers), establishes the exact StateContextCompatible iff characterization for context descent to the constructive reachable-memory quotient Reachable (reach_presentation_onto, unique_reachable_context_adapter_iff), and shows that O1Criterion and O2Criterion depend only on (initial, update, profile, context) and are invariant under grammar/terminal replacement together with parity-observer O1/O2 witnesses and countermodels.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `M2_indexed_context_family`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.OriginalGenesisObserver`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.OriginalGenesisObserver` (`lean4/WitnessedDifference/OriginalGenesisObserver.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/original_observer.py`.
+Establish and check the invariant declarations in `WitnessedDifference.OriginalGenesisObserver` (`fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/original_observer.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.OriginalGenesisObserver` (`18` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/original_observer.py` within the declared finite discrete model.
@@ -76,7 +76,7 @@ Establish and check the invariant declarations in `WitnessedDifference.OriginalG
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.OriginalGenesisObserver`
-- **Source File**: `lean4/WitnessedDifference/OriginalGenesisObserver.lean`
+- **Source File**: `fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_original_genesis_observer_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

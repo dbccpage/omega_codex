@@ -20,7 +20,7 @@ ledger_rows:
   - "N30"
   - "N32"
 lean_module: "WitnessedDifference.BinaryVisibility"
-lean_file: "lean4/WitnessedDifference/BinaryVisibility.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean"
 receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_binary_visibility_verification.json"
 lean_theorems:
   - "binary_getD"
@@ -75,7 +75,7 @@ Node `DER-140` (`L57-BINARY-VISIBILITY-ROWS-COLUMNS`), bucket `DERIVED`, status 
 
 The statement field of the node in `dag/derivation_dag.json`, verbatim:
 
-> In lean4/WitnessedDifference/BinaryVisibility.lean (core-only reconstruction of 19L57G1@217130a:research/setting_translation/lean/Visible.lean; layer formal distinction): for a RungRegime all of whose forms have arity two, the well-formed contexts are the self-instance, row and column shapes (slots_two_iff, wfCtx_binary, wfCtx_row, wfCtx_column); two data are separable iff some form's self-instance, row at an admitted datum or column at an admitted datum differs (visible_of_separable, separable_of_visible, separable_iff_visible), collapsed iff not visible (collapsed_iff_not_visible), and on admitted data the self clause is redundant (iff_gap, rows_columns_of_self, visible_iff_rows_columns). A link derivable with the self-instance at the second endpoint not derivable separates the pair in both orders (A_separable, A_separable_rev, bothLinks_separable); the constant relation and the empty relation on two points leave the pair collapsed (everyPair_collapsed, noPair_collapsed, witness_alone_invisible). Negative fixtures: regimes with a unary or ternary form that are separable but not visible (unary_form_not_visible, ternary_form_not_visible) show the arity hypothesis needed; visible_needs_admitted and visible_needs_admitted_rev show the admitted-data hypothesis needed. Minima: none stated. Admissions without a catalog key, named in the module: chosen carrier RungRegime on Nat data, the Binary hypothesis, chosen two-point regimes. Differences from the source: exhibits stated on regimes, not on the legacy encoded setting. OPEN/OWED: Magnification-dependent engine minima, encoding of finite settings.
+> In fm/lean/Math/WitnessedDifference/BinaryVisibility.lean (core-only reconstruction of 19L57G1@217130a:research/setting_translation/lean/Visible.lean; layer formal distinction): for a RungRegime all of whose forms have arity two, the well-formed contexts are the self-instance, row and column shapes (slots_two_iff, wfCtx_binary, wfCtx_row, wfCtx_column); two data are separable iff some form's self-instance, row at an admitted datum or column at an admitted datum differs (visible_of_separable, separable_of_visible, separable_iff_visible), collapsed iff not visible (collapsed_iff_not_visible), and on admitted data the self clause is redundant (iff_gap, rows_columns_of_self, visible_iff_rows_columns). A link derivable with the self-instance at the second endpoint not derivable separates the pair in both orders (A_separable, A_separable_rev, bothLinks_separable); the constant relation and the empty relation on two points leave the pair collapsed (everyPair_collapsed, noPair_collapsed, witness_alone_invisible). Negative fixtures: regimes with a unary or ternary form that are separable but not visible (unary_form_not_visible, ternary_form_not_visible) show the arity hypothesis needed; visible_needs_admitted and visible_needs_admitted_rev show the admitted-data hypothesis needed. Minima: none stated. Admissions without a catalog key, named in the module: chosen carrier RungRegime on Nat data, the Binary hypothesis, chosen two-point regimes. Differences from the source: exhibits stated on regimes, not on the legacy encoded setting. OPEN/OWED: Magnification-dependent engine minima, encoding of finite settings.
 
 ### 1.3 What is supplied
 
@@ -122,7 +122,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.BinaryVisibility`, file `lean4/WitnessedDifference/BinaryVisibility.lean`.
+- **Module**: `WitnessedDifference.BinaryVisibility`, file `fm/lean/Math/WitnessedDifference/BinaryVisibility.lean`.
 - **Imports**: `WitnessedDifference.RungIso`. No Mathlib.
 - **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_binary_visibility_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032` (equal to the SHA-256 of the file when this paper was written).

@@ -293,7 +293,7 @@ fn guarded_query_numerals() {
 #[test]
 fn guarded_query_axioms_and_node_ids() {
     let root = repo_root();
-    let lean_rel = Path::new("lean4/CognitiveWarfare/GuardedQuery.lean");
+    let lean_rel = Path::new("fm/lean/CognitiveWarfare/GuardedQuery.lean");
     let source = fs::read_to_string(root.join(lean_rel)).expect("lean source");
     for bad in ["sorry", "Classical.choice", "omega", "native_decide", "sorryAx"] {
         assert!(!word_has(bad, &source), "forbidden token {bad}");

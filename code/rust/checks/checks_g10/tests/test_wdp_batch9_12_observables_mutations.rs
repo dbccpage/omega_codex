@@ -14,7 +14,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/WdpBatch9.lean", "lean4/WitnessedDifference/WdpBatch12.lean"],
+    sources: &["fm/lean/WitnessedDifference/WdpBatch9.lean", "fm/lean/WitnessedDifference/WdpBatch12.lean"],
     mutant_file: "WdpBatchObservableMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

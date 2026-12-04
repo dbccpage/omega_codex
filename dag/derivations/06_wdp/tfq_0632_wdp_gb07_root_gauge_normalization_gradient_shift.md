@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `c13f2889-7712-5a8d-9548-e2afb46f90eb`  
 > **Parent Derivation(s)**: TFQ-0631  
-> **Lean 4 Correspondence**: `WitnessedDifference.RootGaugeNormalization` (`lean4/WitnessedDifference/RootGaugeNormalization.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.RootGaugeNormalization` (`fm/lean/WitnessedDifference/RootGaugeNormalization.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/root_gauge.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RootGaugeNormalization`
-- **Source File**: `lean4/WitnessedDifference/RootGaugeNormalization.lean`
+- **Source File**: `fm/lean/WitnessedDifference/RootGaugeNormalization.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.RootGaugeNormalization.potential_at_root`

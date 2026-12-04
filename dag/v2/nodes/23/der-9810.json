@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/Invariance.lean",
+      "file": "fm/lean/Math/BookedPhase/Invariance.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.Invariance",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/invariance/evidence/lean.json",
@@ -79,8 +79,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/Invariance.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Invariance.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.MinTwoCCZ (DER-9809).) For an invertible affine substitution M with inverse M prime, a phase is bookable with k forms exactly when its pullback is (booking_invariant). Invariance of rank measures under change of basis is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "11b29f16f7233931b1ce4167a4dcf9ee5316527919a42bf6460e6b7c70d3c26d",
+  "statement": "In fm/lean/Math/BookedPhase/Invariance.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Invariance.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.MinTwoCCZ (DER-9809).) For an invertible affine substitution M with inverse M prime, a phase is bookable with k forms exactly when its pullback is (booking_invariant). Invariance of rank measures under change of basis is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "3fcdfd74a5eca3fb1e64dd93da192dd36de5a924d7ea1107351c807f20988acf",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

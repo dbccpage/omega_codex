@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/GaugeCostDistance.lean",
+  "artifact": "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/GaugeCostDistance.lean",
+      "path": "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
       "sha256": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GaugeCostDistance.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/GaugeCostDistance.lean",
+        "path": "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
         "sha256": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/GaugeCostDistance.lean (2069 lines, 104779 bytes): 181 theorems/lemmas, 25 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/GaugeCostDistance.lean (2069 lines, 104779 bytes): 181 theorems/lemmas, 25 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "d18be67ca6341e65d68c4bdccf57fef838bc36652bccc4be339885ffdfa8fea1"
+    },
+    {
+      "bytes": 2276,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/GaugeCostDistance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/GaugeCostDistance.lean\",\n    \"sha256\": \"f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/GaugeCostDistance.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/GaugeCostDistance.lean\",\n      \"sha256\": \"f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/GaugeCostDistance.lean (2069 lines, 104779 bytes): 181 theorems/lemmas, 25 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"count_map_injOn\",\n    \"count_map_inj\",\n    \"map_del_injOn\",\n    \"mem_of_mem_together\",\n    \"plainSt_wf\",\n    \"wf_cons\",\n    \"plain_pair_perm\",\n    \"phi_le_of_reach_empty\",\n    \"reach_size_parity\",\n    \"plain_map_inj\",\n    \"Gen\",\n    \"Gen.closure_le\",\n    \"Gen.same\",\n    \"gen_pair\",\n    \"gen_strip\",\n    \"gen_plain\",\n    \"gen_iff_same\",\n    \"Gen.wf_iff\",\n    \"swap\",\n    \"plain_swap\",\n    \"swap_swap\",\n    \"count_swap\",\n    \"excess_swap\",\n    \"phi_swap\",\n    \"same_swap\",\n    \"same_swap_iff\",\n    \"swap_wf\",\n    \"swap_remove\",\n    \"swap_identify\",\n    \"step_swap\",\n    \"reach_swap\",\n    \"IsRw\",\n    \"IsRw.id\",\n    \"IsRw.symm\",\n    \"IsRw.inj\",\n    \"rename\",\n    \"mapT_cancel\",\n    \"mapT_inj\",\n    \"plain_rename\",\n    \"rename_wf\",\n    \"phi_rename\",\n    \"same_rename\",\n    \"count_mapT_injOn\",\n    \"excess_rename\",\n    \"excess_rename_inv\",\n    \"SameW\",\n    \"map_eq_self\",\n    \"rename_id\",\n    \"rename_rename\",\n    \"sameW_of_same\",\n    \"fewest_changes_every_writing\",\n    \"raiseAtoms\",\n    \"raise\",\n    \"raiseN\",\n    \"raiseTo\",\n    \"raiseAtoms_same\",\n    \"raiseAtoms_other\",\n    \"count_raiseAtoms_r\",\n    \"count_raiseAtoms_s\",\n    \"excess_raise\",\n    \"raiseN_n\",\n    \"raiseTo_n\",\n    \"excess_raiseN\",\n    \"ite_lt_succ\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
+          "sha256": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GaugeCostDistance.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
+            "sha256": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/GaugeCostDistance.lean (2069 lines, 104779 bytes): 181 theorems/lemmas, 25 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "count_map_injOn",
+          "count_map_inj",
+          "map_del_injOn",
+          "mem_of_mem_together",
+          "plainSt_wf",
+          "wf_cons",
+          "plain_pair_perm",
+          "phi_le_of_reach_empty",
+          "reach_size_parity",
+          "plain_map_inj",
+          "Gen",
+          "Gen.closure_le",
+          "Gen.same",
+          "gen_pair",
+          "gen_strip",
+          "gen_plain",
+          "gen_iff_same",
+          "Gen.wf_iff",
+          "swap",
+          "plain_swap",
+          "swap_swap",
+          "count_swap",
+          "excess_swap",
+          "phi_swap",
+          "same_swap",
+          "same_swap_iff",
+          "swap_wf",
+          "swap_remove",
+          "swap_identify",
+          "step_swap",
+          "reach_swap",
+          "IsRw",
+          "IsRw.id",
+          "IsRw.symm",
+          "IsRw.inj",
+          "rename",
+          "mapT_cancel",
+          "mapT_inj",
+          "plain_rename",
+          "rename_wf",
+          "phi_rename",
+          "same_rename",
+          "count_mapT_injOn",
+          "excess_rename",
+          "excess_rename_inv",
+          "SameW",
+          "map_eq_self",
+          "rename_id",
+          "rename_rename",
+          "sameW_of_same",
+          "fewest_changes_every_writing",
+          "raiseAtoms",
+          "raise",
+          "raiseN",
+          "raiseTo",
+          "raiseAtoms_same",
+          "raiseAtoms_other",
+          "count_raiseAtoms_r",
+          "count_raiseAtoms_s",
+          "excess_raise",
+          "raiseN_n",
+          "raiseTo_n",
+          "excess_raiseN",
+          "ite_lt_succ"
+        ]
+      },
+      "sha256": "4bff0d0678dc094633c20aa415574228ed050e5e2df2e9e65f200ad625f989e7"
     }
   ],
-  "current_contract": "d18be67ca6341e65d68c4bdccf57fef838bc36652bccc4be339885ffdfa8fea1",
-  "current_scoring": "08acce946bb6128ac23d169466df8e35053222a44c4609546946bc8ede7b947f",
+  "current_contract": "4bff0d0678dc094633c20aa415574228ed050e5e2df2e9e65f200ad625f989e7",
+  "current_scoring": "eac03932de2f600a7e8e8ea248a9f13f185dc9c5f34d1c1f20d50d6ed59c8a0a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "08acce946bb6128ac23d169466df8e35053222a44c4609546946bc8ede7b947f"
+    },
+    {
+      "bytes": 1043,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/GaugeCostDistance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/GaugeCostDistance.lean\",\n    \"sha256\": \"f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/GaugeCostDistance.lean\",\n      \"sha256\": \"f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 25,\n    \"line_count\": 2069,\n    \"size_bytes\": 104779,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 181\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
+          "sha256": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
+            "sha256": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 25,
+          "line_count": 2069,
+          "size_bytes": 104779,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 181
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "eac03932de2f600a7e8e8ea248a9f13f185dc9c5f34d1c1f20d50d6ed59c8a0a"
     }
   ]
 }

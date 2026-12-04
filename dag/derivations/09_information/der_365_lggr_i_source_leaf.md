@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.LggrIFiveTraceSource"
-lean_file: "lean4/WitnessedDifference/LggrIFiveTraceSource.lean"
+lean_file: "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean"
 receipt: "dag/derivations/09_information/der_364/evidence/lean_source.json"
 parents:
   - "OWE-01"
@@ -25,7 +25,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 This support node registers all seven declarations in the standalone source
 `01_local_green_counterexample.lean`, preserved byte for byte at
-`lean4/WitnessedDifference/LggrIFiveTraceSource.lean`. Its source revision is
+`fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean`. Its source revision is
 LGGR `5a132051a6ca5f44eed0d3e72c964d524b04208f`. Source SHA-256 is
 `33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb`.
 

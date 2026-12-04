@@ -48,9 +48,9 @@ Sector-form selection kernel-checked in dag/derivations/evidence/results/L1-IMP-
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -63,9 +63,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/InnerProductAdmission.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean`
 
-- file: [lean4/InnerProductAdmission.lean](../../../../../../lean4/InnerProductAdmission.lean)
+- file: [fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean](../../../../../../lean4/InnerProductAdmission.lean)
 - sha256 (`bytes`): `8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e`
 - cited in: node.lean
 - replay: `verified`
@@ -79,9 +79,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/SectorFormHermitian.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean`
 
-- file: [lean4/SectorFormHermitian.lean](../../../../../../lean4/SectorFormHermitian.lean)
+- file: [fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean](../../../../../../lean4/SectorFormHermitian.lean)
 - sha256 (`bytes`): `0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1`
 - cited in: node.lean
 - replay: `verified`

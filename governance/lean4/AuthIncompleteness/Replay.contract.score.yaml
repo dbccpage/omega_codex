@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/AuthIncompleteness/Replay.lean",
+  "artifact": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/AuthIncompleteness/Replay.lean",
+      "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
       "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
       "language": "Lean 4"
     },
@@ -47,7 +47,7 @@
       "terminal_policy_is_not_selected_by_verification"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/AuthIncompleteness/Replay.lean at sha256 5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362.",
+      "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/Replay.lean at sha256 5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -56,13 +56,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/AuthIncompleteness/Replay.lean",
+        "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
         "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362"
       }
     ]
   },
-  "current_contract": "381d5a177d0167f3ee87ac44719ae6b86a364f6921228fb80bb91f7d9002ffcd",
-  "current_scoring": "b85aee9a747e40ba6481bd31175d8cde494f167ab77ef4e3239415e7bd538e56",
+  "current_contract": "eb623a9bd4df96758d7efd39c876d504188425050ea21441884420932dbcc400",
+  "current_scoring": "f80b7118672f6ee34e66fdff4e857479cd094703b2f6c127daa59d5a824ec760",
   "contract_history": [
     {
       "sha256": "f2de254b806c1a97418acb8dfca97278df8d63919f65251ea3f05f4507fb692f",
@@ -191,6 +191,73 @@
       "original_paths": [
         "lean4/AuthIncompleteness/Replay.lean"
       ]
+    },
+    {
+      "bytes": 2085,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/Replay.lean\",\n    \"sha256\": \"5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AuthIncompleteness:Replay\",\n  \"symbols\": [\n    \"Version\",\n    \"CheckerTag\",\n    \"ContractTag\",\n    \"TerminalPolicy\",\n    \"TrustRoot\",\n    \"Submission\",\n    \"Verification\",\n    \"Terminal\",\n    \"checkerResult\",\n    \"contractValid\",\n    \"bindingsMatch\",\n    \"verify\",\n    \"terminalize\",\n    \"ReplayReceipt\",\n    \"issueReceipt\",\n    \"ReplayStatus\",\n    \"replay\",\n    \"authorizeTrueRoot\",\n    \"openTrueRoot\",\n    \"validSubmission\",\n    \"invalidSelfPassingSubmission\",\n    \"checkerTamperedSubmission\",\n    \"contractVersionTamperedSubmission\",\n    \"schemaVersionTamperedSubmission\",\n    \"trusted_checker_matches_true_contract\",\n    \"self_pass_cannot_authorize_invalid_content\",\n    \"checker_substitution_is_binding_rejected\",\n    \"contract_version_substitution_is_binding_rejected\",\n    \"schema_version_substitution_is_binding_rejected\",\n    \"issued_receipt_replays_exact_submission\",\n    \"replay_rejects_payload_substitution\",\n    \"replayed_status_requires_bound_submission\",\n    \"terminal_policy_is_not_selected_by_verification\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/Replay.lean at sha256 5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/Replay.lean\",\n      \"sha256\": \"5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
+          "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:Replay",
+        "symbols": [
+          "Version",
+          "CheckerTag",
+          "ContractTag",
+          "TerminalPolicy",
+          "TrustRoot",
+          "Submission",
+          "Verification",
+          "Terminal",
+          "checkerResult",
+          "contractValid",
+          "bindingsMatch",
+          "verify",
+          "terminalize",
+          "ReplayReceipt",
+          "issueReceipt",
+          "ReplayStatus",
+          "replay",
+          "authorizeTrueRoot",
+          "openTrueRoot",
+          "validSubmission",
+          "invalidSelfPassingSubmission",
+          "checkerTamperedSubmission",
+          "contractVersionTamperedSubmission",
+          "schemaVersionTamperedSubmission",
+          "trusted_checker_matches_true_contract",
+          "self_pass_cannot_authorize_invalid_content",
+          "checker_substitution_is_binding_rejected",
+          "contract_version_substitution_is_binding_rejected",
+          "schema_version_substitution_is_binding_rejected",
+          "issued_receipt_replays_exact_submission",
+          "replay_rejects_payload_substitution",
+          "replayed_status_requires_bound_submission",
+          "terminal_policy_is_not_selected_by_verification"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Authorization/AuthIncompleteness/Replay.lean at sha256 5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
+            "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362"
+          }
+        ]
+      },
+      "sha256": "eb623a9bd4df96758d7efd39c876d504188425050ea21441884420932dbcc400"
     }
   ],
   "scoring_history": [
@@ -289,6 +356,57 @@
       "original_paths": [
         "lean4/AuthIncompleteness/Replay.lean"
       ]
+    },
+    {
+      "bytes": 1188,
+      "original_paths": [
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Authorization/AuthIncompleteness/Replay.lean\",\n    \"sha256\": \"5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 301,\n    \"size_bytes\": 10642,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Authorization/AuthIncompleteness/Replay.lean\",\n      \"sha256\": \"5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
+          "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 301,
+          "size_bytes": 10642,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
+            "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362"
+          }
+        ]
+      },
+      "sha256": "f80b7118672f6ee34e66fdff4e857479cd094703b2f6c127daa59d5a824ec760"
     }
   ],
   "legacy_paths": {

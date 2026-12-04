@@ -64,14 +64,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-54` (`WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/FiniteWindowObstruction.lean, constructs the Classical.choice-free Lean-core port of CochainWindow and WdpDegree1Window: establishes repair invariance of closure, exactness-implies-closure, constructive three-sector trichotomy (Exact, ActiveClosureFailure, ClosedResidual), and survival of active closure failure across all 0-cochain repairs (add_zero, neg_add, closure_repair_invariant, exact_implies_closed, exact_not_active, sector_trichotomy, active_closure_survives_every_repair), characterizes degree-1 quotient descent of d1 to Q1Int iff forall a, d1 (d0 a) = 0 with explicit countermodels when d1 o d0 != 0 (kappa_descends_iff, kappa_mk, kappa_eq_zero_iff, kappa_not_defined_instance, representatives_disagree_instance), verifies quotient-defect IsPhi shift invariance, uniqueness, zero-characterization, and nonnegativity (isPhi_shift, isPhi_unique, isPhi_zero_iff, isPhi_nonneg), and establishes unique three-class diagnostic classification Diag from (phi, gam) together with the filled-triangle witness Phi1 = 2, Gamma2 = 2 (diag_unique, diag_eq_exact_iff, diag_eq_closed_iff, diag_eq_active_iff, ne_zero_iff_pos, ratio_class, tri_phi, tri_gamma2).
+In fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean, constructs the Classical.choice-free Lean-core port of CochainWindow and WdpDegree1Window: establishes repair invariance of closure, exactness-implies-closure, constructive three-sector trichotomy (Exact, ActiveClosureFailure, ClosedResidual), and survival of active closure failure across all 0-cochain repairs (add_zero, neg_add, closure_repair_invariant, exact_implies_closed, exact_not_active, sector_trichotomy, active_closure_survives_every_repair), characterizes degree-1 quotient descent of d1 to Q1Int iff forall a, d1 (d0 a) = 0 with explicit countermodels when d1 o d0 != 0 (kappa_descends_iff, kappa_mk, kappa_eq_zero_iff, kappa_not_defined_instance, representatives_disagree_instance), verifies quotient-defect IsPhi shift invariance, uniqueness, zero-characterization, and nonnegativity (isPhi_shift, isPhi_unique, isPhi_zero_iff, isPhi_nonneg), and establishes unique three-class diagnostic classification Diag from (phi, gam) together with the filled-triangle witness Phi1 = 2, Gamma2 = 2 (diag_unique, diag_eq_exact_iff, diag_eq_closed_iff, diag_eq_active_iff, ne_zero_iff_pos, ratio_class, tri_phi, tri_gamma2).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.FiniteWindowObstruction`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.FiniteWindowObstruction` (`lean4/WitnessedDifference/FiniteWindowObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/discrete_gauge_and_topology.py`.
+Establish and check the invariant declarations in `WitnessedDifference.FiniteWindowObstruction` (`fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/discrete_gauge_and_topology.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.FiniteWindowObstruction` (`24` checked declaration(s)) and the executable checks in `code/python/src/wdp/discrete_gauge_and_topology.py` within the declared finite discrete model.
@@ -85,7 +85,7 @@ Establish and check the invariant declarations in `WitnessedDifference.FiniteWin
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteWindowObstruction`
-- **Source File**: `lean4/WitnessedDifference/FiniteWindowObstruction.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_window_obstruction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

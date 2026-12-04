@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/QcRepairQueue.lean",
+  "artifact": "fm/lean/Math/Computation/QcRepairQueue.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/QcRepairQueue.lean",
+      "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
       "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "budget_exhausted"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/QcRepairQueue.lean at sha256 8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267.",
+      "Source identity and static declaration census bound to fm/lean/Math/Computation/QcRepairQueue.lean at sha256 8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,13 +36,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/QcRepairQueue.lean",
+        "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
         "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267"
       }
     ]
   },
-  "current_contract": "a7a15cf4f09ed9605beb42ddb5367997fd5c03e556750787d1ad5d43c8f03235",
-  "current_scoring": "604aa7e296b5ccf37d35b37f9e86ced76209fbd84d0fc46d8374086b6bcfe487",
+  "current_contract": "6b9cdc2b3c50c709fcf1e3f31f7c6afe729fed789903736f534de678153bcb96",
+  "current_scoring": "4f86d57171dc555dcabbb69ae08aeea533065ba0041abfcd8c28902dc046aae9",
   "contract_history": [
     {
       "sha256": "e4c36ceeb4a17a78e39e5502ee389fe16f13fad0447d5047360603553f6d4564",
@@ -170,6 +170,53 @@
       "original_paths": [
         "lean4/QcRepairQueue.lean"
       ]
+    },
+    {
+      "bytes": 1385,
+      "original_paths": [
+        "fm/lean/Math/Computation/QcRepairQueue.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Computation/QcRepairQueue.lean\",\n    \"sha256\": \"8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:QcRepairQueue\",\n  \"symbols\": [\n    \"backlog\",\n    \"drift\",\n    \"backlog_nonneg\",\n    \"backlog_le_initial\",\n    \"backlog_linear\",\n    \"BacklogBounded\",\n    \"backlog_bounded_iff\",\n    \"no_bounded_backlog_if_unit_gain\",\n    \"capacity_threshold\",\n    \"fresh_supply_threshold\",\n    \"no_supply_linear_growth\",\n    \"rounds_le_budget\",\n    \"budget_exhausted\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Computation/QcRepairQueue.lean at sha256 8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Computation/QcRepairQueue.lean\",\n      \"sha256\": \"8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
+          "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:QcRepairQueue",
+        "symbols": [
+          "backlog",
+          "drift",
+          "backlog_nonneg",
+          "backlog_le_initial",
+          "backlog_linear",
+          "BacklogBounded",
+          "backlog_bounded_iff",
+          "no_bounded_backlog_if_unit_gain",
+          "capacity_threshold",
+          "fresh_supply_threshold",
+          "no_supply_linear_growth",
+          "rounds_le_budget",
+          "budget_exhausted"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Computation/QcRepairQueue.lean at sha256 8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
+            "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267"
+          }
+        ]
+      },
+      "sha256": "6b9cdc2b3c50c709fcf1e3f31f7c6afe729fed789903736f534de678153bcb96"
     }
   ],
   "scoring_history": [
@@ -313,6 +360,57 @@
       "original_paths": [
         "lean4/QcRepairQueue.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/Math/Computation/QcRepairQueue.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Computation/QcRepairQueue.lean\",\n    \"sha256\": \"8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 131,\n    \"size_bytes\": 6296,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Computation/QcRepairQueue.lean\",\n      \"sha256\": \"8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
+          "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 131,
+          "size_bytes": 6296,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
+            "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267"
+          }
+        ]
+      },
+      "sha256": "4f86d57171dc555dcabbb69ae08aeea533065ba0041abfcd8c28902dc046aae9"
     }
   ],
   "legacy_paths": {

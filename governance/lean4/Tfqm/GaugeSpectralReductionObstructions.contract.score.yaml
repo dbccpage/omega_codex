@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeSpectralReductionObstructions.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeSpectralReductionObstructions.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean",
       "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "inverse_sqrt_exponent_not_claimed_suppression"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeSpectralReductionObstructions.lean at sha256 0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean at sha256 0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeSpectralReductionObstructions.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean",
         "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82"
       }
     ]
@@ -221,10 +221,53 @@
       "original_paths": [
         "lean4/Tfqm/GaugeSpectralReductionObstructions.lean"
       ]
+    },
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean\",\n    \"sha256\": \"0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeSpectralReductionObstructions\",\n  \"symbols\": [\n    \"no_surjective_nonnegative_pullback\",\n    \"lorentzPlane\",\n    \"lorentz_negative_direction\",\n    \"no_lorentz_plane_quotient\",\n    \"positive_eigenvector_not_plus_zero\",\n    \"claimed_minmax_bound_insufficient\",\n    \"claimed_dimension_exceeds_two_at_every_positive_level\",\n    \"inverse_sqrt_determinant_exponent\",\n    \"inverse_sqrt_exponent_not_claimed_suppression\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean at sha256 0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean\",\n      \"sha256\": \"0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean",
+          "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeSpectralReductionObstructions",
+        "symbols": [
+          "no_surjective_nonnegative_pullback",
+          "lorentzPlane",
+          "lorentz_negative_direction",
+          "no_lorentz_plane_quotient",
+          "positive_eigenvector_not_plus_zero",
+          "claimed_minmax_bound_insufficient",
+          "claimed_dimension_exceeds_two_at_every_positive_level",
+          "inverse_sqrt_determinant_exponent",
+          "inverse_sqrt_exponent_not_claimed_suppression"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean at sha256 0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean",
+            "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82"
+          }
+        ]
+      },
+      "sha256": "df5988ee1fa160514b4f34ffe242b5ad551240ba71c517248bc41e84714b0e82"
     }
   ],
-  "current_contract": "5c9bcd4515de7670da17e400a83cb03096bb30febed647539def4f5eeb52a7bf",
-  "current_scoring": "a002d307a208001b110783dd34731eb7941b96f966854c34fa814ff1932441b9",
+  "current_contract": "df5988ee1fa160514b4f34ffe242b5ad551240ba71c517248bc41e84714b0e82",
+  "current_scoring": "dcc2b009fce6cd5c35769638a0fbab587c9f0b53b5ce2455e04b553d47269674",
   "history_order": "Append order; first review record.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -446,6 +489,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeSpectralReductionObstructions.lean"
       ]
+    },
+    {
+      "bytes": 1209,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean\",\n    \"sha256\": \"0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 85,\n    \"size_bytes\": 3704,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean\",\n      \"sha256\": \"0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean",
+          "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 85,
+          "size_bytes": 3704,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeSpectralReductionObstructions.lean",
+            "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82"
+          }
+        ]
+      },
+      "sha256": "dcc2b009fce6cd5c35769638a0fbab587c9f0b53b5ce2455e04b553d47269674"
     }
   ]
 }

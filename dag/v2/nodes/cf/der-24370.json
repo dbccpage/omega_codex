@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/FiniteNormalFormObligations.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/FiniteNormalFormObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteNormalFormObligations",
       "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.replay-2026-11-24.json",
@@ -27,7 +27,7 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean",
+      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
       "role": "document_reference"
     }
   ],

@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/SourceReadouts.lean",
+  "source": "fm/lean/Reasoning/SourceReadouts.lean",
   "source_sha256": "9c1e0798b29f7abbf706291a45ed76be4689b1a9864969d28d5411ae35cbc681",
   "direct_imports": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Erasure.lean": "1e49d258a52b7b42f2649ef91a0b3ee0686b3a2bb4c727db06098400755e801e",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean": "e2fd0328bc499897f8615e92e5e3c0acce581b04c62fb7386deae680d28a8552",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/NoOutsideFidelity.lean": "8aad2ea37d9804b1ea4cf3f737aa674a35e1754584e41b329c6784e9ef363aab",
-    "lean4/QuotientFiber.lean": "8ed781915448a59c6e03cdeb631853c83056ead151694877ee12e535026c5890",
-    "lean4/Tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
-    "lean4/Tfqm/Mub4GaloisFieldContextuality.lean": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
-    "lean4/Tfqm/PregenesisWdpPhiWellDefinedL1Duality.lean": "cd7f4e4e6124de5b4cbf24d392371e953ca23b74d7b28d877e14df0559d06a17"
+    "fm/lean/Math/QuantumInfo/QuotientFiber.lean": "8ed781915448a59c6e03cdeb631853c83056ead151694877ee12e535026c5890",
+    "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+    "fm/lean/MUB/Mub4GaloisFieldContextuality.lean": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+    "fm/lean/Math/Tfqm/PregenesisWdpPhiWellDefinedL1Duality.lean": "cd7f4e4e6124de5b4cbf24d392371e953ca23b74d7b28d877e14df0559d06a17"
   },
   "import_closure": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
@@ -41,12 +41,12 @@
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Refusal.lean": "fa2ce279dee5083385fbcb87781800c834061520db121803f69ae0da51bee532",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RefusalFrontier.lean": "a9be4e9273923134ae0bbba3689e57ff28c3fb3b6806bd90e4482ffb7fe77e65",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Represented.lean": "3933ec8d68dca7d010a2e12f71c7cb79b00dddddd7b71aefbcc0124599a5a843",
-    "lean4/GaussIntKernel.lean": "a69328ae095b07a576f818b4eb4f19aef93ad9090840d44258f31566ad67d1ce",
-    "lean4/PhaseBlindPresentation.lean": "f939ff1d2348e7d38654b12c3d6629d075f4af754f2cffc2cdd277228f89cd2c",
-    "lean4/QuotientFiber.lean": "8ed781915448a59c6e03cdeb631853c83056ead151694877ee12e535026c5890",
-    "lean4/Tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
-    "lean4/Tfqm/Mub4GaloisFieldContextuality.lean": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
-    "lean4/Tfqm/PregenesisWdpPhiWellDefinedL1Duality.lean": "cd7f4e4e6124de5b4cbf24d392371e953ca23b74d7b28d877e14df0559d06a17"
+    "fm/lean/Math/NumberTheory/GaussIntKernel.lean": "a69328ae095b07a576f818b4eb4f19aef93ad9090840d44258f31566ad67d1ce",
+    "fm/lean/Math/QuantumInfo/PhaseBlindPresentation.lean": "f939ff1d2348e7d38654b12c3d6629d075f4af754f2cffc2cdd277228f89cd2c",
+    "fm/lean/Math/QuantumInfo/QuotientFiber.lean": "8ed781915448a59c6e03cdeb631853c83056ead151694877ee12e535026c5890",
+    "fm/lean/Math/Tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+    "fm/lean/MUB/Mub4GaloisFieldContextuality.lean": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+    "fm/lean/Math/Tfqm/PregenesisWdpPhiWellDefinedL1Duality.lean": "cd7f4e4e6124de5b4cbf24d392371e953ca23b74d7b28d877e14df0559d06a17"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

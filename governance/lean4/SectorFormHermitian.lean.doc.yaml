@@ -1,5 +1,5 @@
 schema_id: finite-qm.code-companion.v1
-subject: lean4/SectorFormHermitian.lean
+subject: fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean
 source_sha256: 78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc
 authority_effect: None
 purpose: The same selection over the Gaussian rationals with the Hermitian readout; sector additivity

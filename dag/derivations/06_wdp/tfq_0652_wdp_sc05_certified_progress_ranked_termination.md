@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `a88520a1-c03c-5932-9ee4-b2f91285b1b3`  
 > **Parent Derivation(s)**: TFQ-0651  
-> **Lean 4 Correspondence**: `WitnessedDifference.CertifiedProgress` (`lean4/WitnessedDifference/CertifiedProgress.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.CertifiedProgress` (`fm/lean/Math/WitnessedDifference/CertifiedProgress.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/certified_progress.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.CertifiedProgress`
-- **Source File**: `lean4/WitnessedDifference/CertifiedProgress.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/CertifiedProgress.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.CertifiedProgress.reach_target`

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-40, TFQ-0677 — `lean4/WitnessedDifference/ContextReflection.lean`. Mirrors `System`, `Hom`, `Congruent`, `identity`, `compose`, `Closure`, `reflection`, `unit`, `factor`, `reflectHom`, and...",
+    "purpose": "DER-40, TFQ-0677 — `fm/lean/Math/WitnessedDifference/ContextReflection.lean`. Mirrors `System`, `Hom`, `Congruent`, `identity`, `compose`, `Closure`, `reflection`, `unit`, `factor`, `reflectHom`, and...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "ContextSystem",
@@ -87,9 +87,56 @@
         ]
       },
       "sha256": "2b9202ca28223cae21d40191cd67a6fa0ac3096f7f6fda64cfbcd6cb62eb7a1b"
+    },
+    {
+      "bytes": 1391,
+      "original_paths": [
+        "code/rust/src/presentation/observers/reflection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/reflection.rs\",\n    \"sha256\": \"63ba0bd43a68fef00be7d3b0aaf5f457d0636cb2b3ce2e4405848ff1dae663b7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-observers-reflection.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-40, TFQ-0677 — `fm/lean/Math/WitnessedDifference/ContextReflection.lean`. Mirrors `System`, `Hom`, `Congruent`, `identity`, `compose`, `Closure`, `reflection`, `unit`, `factor`, `reflectHom`, and...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ContextSystem\",\n    \"is_hom\",\n    \"identity\",\n    \"compose\",\n    \"factor\",\n    \"reflect_hom\",\n    \"reflects\",\n    \"reflecting_completion\",\n    \"countermodel\",\n    \"new\",\n    \"states\",\n    \"contexts\",\n    \"labels\",\n    \"act\",\n    \"related\",\n    \"obstruction\",\n    \"is_congruent\",\n    \"reflection\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/reflection.rs",
+          "sha256": "63ba0bd43a68fef00be7d3b0aaf5f457d0636cb2b3ce2e4405848ff1dae663b7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-reflection.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-40, TFQ-0677 — `fm/lean/Math/WitnessedDifference/ContextReflection.lean`. Mirrors `System`, `Hom`, `Congruent`, `identity`, `compose`, `Closure`, `reflection`, `unit`, `factor`, `reflectHom`, and...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ContextSystem",
+          "is_hom",
+          "identity",
+          "compose",
+          "factor",
+          "reflect_hom",
+          "reflects",
+          "reflecting_completion",
+          "countermodel",
+          "new",
+          "states",
+          "contexts",
+          "labels",
+          "act",
+          "related",
+          "obstruction",
+          "is_congruent",
+          "reflection"
+        ]
+      },
+      "sha256": "bff9f051ef1a7a5f4b1d0fe5375fb384609ea32c9772f4ebe2a4779f0d71fd88"
     }
   ],
-  "current_contract": "2b9202ca28223cae21d40191cd67a6fa0ac3096f7f6fda64cfbcd6cb62eb7a1b",
+  "current_contract": "bff9f051ef1a7a5f4b1d0fe5375fb384609ea32c9772f4ebe2a4779f0d71fd88",
   "current_scoring": "934c3968f551119def97b49353681491e2e7c102d703192241bc19eeebdee0b5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

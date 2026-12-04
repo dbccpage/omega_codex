@@ -5,7 +5,7 @@
   "sources": [
     {
       "label": "Fixed numeric model and Lean shift results",
-      "path": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+      "path": "fm/lean/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
       "start_line": 9,
       "end_line": 42,
       "sha256": "a1fe5f314beeda7847ce8297f7014b80bda2570658eef62732f6d124a90f2457"

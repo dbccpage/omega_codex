@@ -30,7 +30,7 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 use checks_g09::textscan::located_errors;
 
-const HARNESS: Harness = Harness { lean_path: false, ..Harness::new("lean4/WitnessedDifference/DiscreteFisher.lean", "DiscreteFisherMutant.lean") };
+const HARNESS: Harness = Harness { lean_path: false, ..Harness::new("fm/lean/Math/WitnessedDifference/DiscreteFisher.lean", "DiscreteFisherMutant.lean") };
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

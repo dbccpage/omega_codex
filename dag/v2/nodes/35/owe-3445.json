@@ -3,7 +3,7 @@
     {
       "content_sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16498. Recovered claim (medium value): Two C3 instances with equal Phi1 but gamma2 readout none vs some 1 (degree separation) Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean (sha256 b0e9523436f1), c3_degree_separation_instance. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:c3_degree_separation_instance) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "06ed2beda8057c836c11cb52439697556e6e7838bf25bf34608f21092d8cadb1",
+  "statement": "Discharged by DER-16498. Recovered claim (medium value): Two C3 instances with equal Phi1 but gamma2 readout none vs some 1 (degree separation) Read in fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean (sha256 b0e9523436f1), c3_degree_separation_instance. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:c3_degree_separation_instance) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "04c57617b9242e9eb7b35bc768047b27afc3e7af98ecb95104e1ca7470a9e0f7",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

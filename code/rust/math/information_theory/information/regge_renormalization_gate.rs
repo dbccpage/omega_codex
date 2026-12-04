@@ -1,5 +1,5 @@
 //! Exact rational oracle for Path 5 (`DER-16578`),
-//! mirroring `lean4/WitnessedDifference/ReggeRenormalizationGate.lean`.
+//! mirroring `fm/lean/WitnessedDifference/ReggeRenormalizationGate.lean`.
 //!
 //! Pairs exact dyadic discrete Ricci recovery (`R_0 + C_reg / 4^n`) and
 //! Schwarz-lantern / torus-cap negative controls against finite `ReggeSqLinkPres`

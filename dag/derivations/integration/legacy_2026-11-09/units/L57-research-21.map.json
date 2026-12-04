@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:StakeMenuRule,StakeObservable,primaryObservable"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:StakeMenuRule,StakeObservable,primaryObservable"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega encodes the same nine-rule menu; but its primaryObservable mislabels E7 and E9 (see errors)."
@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:checkedInvariantOnRectangle"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:checkedInvariantOnRectangle"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega records the same six CHECKED rows as a Bool constant; source is the finite evidence behind it."
@@ -49,7 +49,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:readsPairOrbit"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:readsPairOrbit"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "OPEN status may be stale: second_engine (L57-research-19 eng-stakes-carried) reports E3/E4 carried; DAG should record E6 alone open."
@@ -65,7 +65,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung4_uniform_transport_and_nonuniform_escape,chainStake"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:rung4_uniform_transport_and_nonuniform_escape,chainStake"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already exhibits index-reading stake escape with chainStake/indexReader12Stake; concrete regime-56 witness adds little."
@@ -95,7 +95,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:generatesBothDemandKinds"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:generatesBothDemandKinds"
    },
    "verdict": "DUPLICATE",
    "reason": "Same fact encoded as a Bool in Omega."
@@ -112,7 +112,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:rung2b_stake_menu_no_member_both_invariant_and_two_kinded,DeclaredRemainingInput"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:rung2b_stake_menu_no_member_both_invariant_and_two_kinded,DeclaredRemainingInput"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega theorem states exactly this over its Bool encoding; scope (menu+rectangle) should stay explicit."
@@ -268,7 +268,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:stepRung_change_eq_elems_diff (one step); WdpBatch9.lean:replayRung_elems_le (inequality only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:stepRung_change_eq_elems_diff (one step); WdpBatch9.lean:replayRung_elems_le (inequality only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the single-step identity and monotonicity but not the exact multi-step count; kernel is identical to RungRegime/stepRung."
@@ -296,7 +296,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels (concrete equalities only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels (concrete equalities only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega states the witness equalities but not the universally quantified non-definability; two short proofs."
@@ -310,7 +310,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same gap: Omega has the witness, not the negated existence statement."
@@ -324,7 +324,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:admittingCount_le_everyCount"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:admittingCount_le_everyCount"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only admitting <= every; multi-step changes <= admitting is missing."
@@ -355,7 +355,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungRegime,RungEvent,stepRung,replayRung,baseR2L,baseR2F"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:RungRegime,RungEvent,stepRung,replayRung,baseR2L,baseR2F"
    },
    "verdict": "DUPLICATE",
    "reason": "Step and regime are field-for-field identical to Omega's RungRegime port."
@@ -369,7 +369,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:size_iso,sameComponentCounts (surrogate, not the sealed Iso)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:size_iso,sameComponentCounts (surrogate, not the sealed Iso)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Omega's rung8 proves size invariance only for equal component counts; true Iso version remains OWED."
@@ -386,7 +386,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:Iso4 (Regime4, no rules); lean4/WitnessedDifference/WdpBatch10.lean:permPreservesInstsBool (S3 proxy)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:Iso4 (Regime4, no rules); fm/lean/WitnessedDifference/WdpBatch10.lean:permPreservesInstsBool (S3 proxy)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has no Iso on RungRegime; prerequisite shared with L57-research-19 GenesisIsoTransport slice."
@@ -435,7 +435,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (admitInst only, S3 count)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (admitInst only, S3 count)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega covers instance kind via counts; rule and requirement witnesses and real Iso objects missing."
@@ -449,7 +449,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:stepRung_eq_or_elems_succ; WdpBatch9.lean:replayRung_elems_le"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:stepRung_eq_or_elems_succ; WdpBatch9.lean:replayRung_elems_le"
    },
    "verdict": "DUPLICATE",
    "reason": "Step law and monotonicity are in Omega; exact count and regime no_return go with the succession slice."
@@ -480,7 +480,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter (sameComponentCounts surrogate)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter (sameComponentCounts surrogate)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "OWED item; Omega rung8 needs an honest scope note or a real Iso proof (requires clean regimes)."
@@ -497,7 +497,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (k=2 only); ObserverResolution.lean:pigeonhole_resolution_limit"
+    "ref": "fm/lean/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (k=2 only); ObserverResolution.lean:pigeonhole_resolution_limit"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Generalises Omega's Bool-only autonomous-orbit exhaustion used in OWE-07 to every finite k."
@@ -514,7 +514,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion (different, diagonal mechanism)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion (different, diagonal mechanism)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Short corollary; gives a capacity floor for internal witnessing, distinct from DER-17's diagonal."
@@ -580,7 +580,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:Clos (no bounded-word criterion)"
+    "ref": "fm/lean/TorsorAndOperations.lean:Clos (no bounded-word criterion)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Self-contained decidability of closure-irreducibility on finite carriers; Omega has Clos but no bound."
@@ -597,7 +597,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false (decision by context enumeration only)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false (decision by context enumeration only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Structural separability criterion Omega lacks; high value for formal distinction vs collapse."
@@ -701,7 +701,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/RungSuccessionCount.lean",
+    "fm/lean/WitnessedDifference/RungSuccessionCount.lean",
     "docs/wdp_rung_succession_count_verification.json"
    ],
    "dag_attach": [
@@ -725,7 +725,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/BinaryVisibility.lean",
+    "fm/lean/Math/WitnessedDifference/BinaryVisibility.lean",
     "docs/wdp_binary_visibility_verification.json"
    ],
    "dag_attach": [
@@ -751,7 +751,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/RungAutomorphismMeet.lean"
+    "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean"
    ],
    "dag_attach": [
     "DER-72"
@@ -829,7 +829,7 @@
    "target_paths": [
     "dag/derivation_dag.json (OWED nodes for Z-1, R1-X, X)",
     "dag/derivations/06_wdp/",
-    "lean4/WitnessedDifference/WdpBatch9.lean (primaryObservable doc fix)"
+    "fm/lean/WitnessedDifference/WdpBatch9.lean (primaryObservable doc fix)"
    ],
    "dag_attach": [
     "DER-50",

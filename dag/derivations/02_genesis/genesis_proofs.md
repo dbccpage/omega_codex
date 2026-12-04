@@ -403,9 +403,9 @@ Reading L (the inscription $\langle\rangle$ supplied but not admitted) and readi
 Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`,
 `fm/lean/U1/Archive/Tfqm/Imported/GenesisPrimitives/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_filter_supply`,
 `fm/lean/U1/Archive/Tfqm/Imported/GenesisPrimitives/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_supply_only`.
-The array and source representations of `lean4/Tfqm/GenesisReplayRefinement.lean` restate
+The array and source representations of `fm/lean/Tfqm/GenesisReplayRefinement.lean` restate
 these for the engine's five-field encoding (for example
-`lean4/Tfqm/GenesisReplayRefinement.lean::GenesisReplayRefinement.array_supply_erasure`);
+`fm/lean/Tfqm/GenesisReplayRefinement.lean::GenesisReplayRefinement.array_supply_erasure`);
 refinement of the Python and Rust programs is not claimed.
 
 ### 3.2 Collapse without instances
@@ -880,8 +880,8 @@ that alters the names, and it maps equal names to equal names. $\square$
 Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::fewest_changes_A`,
 `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::reach_by_edits`,
 `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Cost.lean::Reach.names_stay_merged`. The wire and source
-refinements of `lean4/Tfqm/GenesisOngoingRefinement.lean` (for example
-`lean4/Tfqm/GenesisOngoingRefinement.lean::GenesisOngoingRefinement.costA_exact`)
+refinements of `fm/lean/Tfqm/GenesisOngoingRefinement.lean` (for example
+`fm/lean/Tfqm/GenesisOngoingRefinement.lean::GenesisOngoingRefinement.costA_exact`)
 restate the bounds for the engine encoding.
 
 ### 4.3 Every finite legal state is reachable
@@ -1136,11 +1136,11 @@ Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/SnCarrier.lean::BasePre
 `fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::sectionLift_injective`,
 `fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::retraction_stage_strict`,
 `fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::inImage_iff`,
-`lean4/Tfqm/SnCarrierPfp.lean::card_image_sectionLift`,
-`lean4/Tfqm/SnCarrierPfp.lean::table_ne_base_stage_two`,
-`lean4/Tfqm/SnCarrierPfp.lean::table_eq_base_stage_one_iff`,
-`lean4/Tfqm/SnCarrierPfp.lean::unrestricted_lift_not_injective`,
-`lean4/Tfqm/SnCarrierPfp.lean::refusal_token_round_trip_changes_input`.
+`fm/lean/Tfqm/SnCarrierPfp.lean::card_image_sectionLift`,
+`fm/lean/Tfqm/SnCarrierPfp.lean::table_ne_base_stage_two`,
+`fm/lean/Tfqm/SnCarrierPfp.lean::table_eq_base_stage_one_iff`,
+`fm/lean/Tfqm/SnCarrierPfp.lean::unrestricted_lift_not_injective`,
+`fm/lean/Tfqm/SnCarrierPfp.lean::refusal_token_round_trip_changes_input`.
 
 ### 5.2 The obligation monoid
 
@@ -1163,8 +1163,8 @@ The Lean covers the three-counter trace homomorphism and the cost floor, for a c
 source's event table. That Genesis events or S(n) maps carry obligation vectors as monoid
 morphisms is not established.
 
-Lean: `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append`,
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor`.
+Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append`,
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor`.
 
 ### 5.3 The complex balancing map as a representation quotient
 
@@ -1250,16 +1250,16 @@ So an $\ell^1$ minimizer need not be unique and need not be the harmonic residua
 also defines a categorical adjunction; the pair $d_0,d_0^{\mathsf T}$ is not one, and nothing here
 is claimed about adjunctions.
 
-Lean: `lean4/Tfqm/WeightedL1Duality.lean::weighted_l1_strong_duality`,
-`lean4/Tfqm/WeightedL1Duality.lean::e08_rational`,
-`lean4/Tfqm/WeightedL1Duality.lean::lp_strong_duality`,
-`lean4/Tfqm/WeightedL1Duality.lean::farkas`,
-`lean4/Tfqm/WeightedL1Duality.lean::certificate_optimal`,
-`lean4/Tfqm/WeightedL1Duality.lean::cyc_optimum`,
-`lean4/Tfqm/WeightedL1Duality.lean::cyc_residuals_differ`,
-`lean4/Tfqm/WeightedL1Duality.lean::cyc_harmonic`,
-`lean4/Tfqm/WeightedL1Duality.lean::adjunctionCochain_not_cycD_transpose`.
-`lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean::general_finite_certificate_optimality`
+Lean: `fm/lean/Math/Tfqm/WeightedL1Duality.lean::weighted_l1_strong_duality`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::e08_rational`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::lp_strong_duality`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::farkas`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::certificate_optimal`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::cyc_optimum`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::cyc_residuals_differ`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::cyc_harmonic`,
+`fm/lean/Math/Tfqm/WeightedL1Duality.lean::adjunctionCochain_not_cycD_transpose`.
+`fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean::general_finite_certificate_optimality`
 states the certificate over integer lists, with an arbitrary coboundary map in place of $d_0$.
 
 ### 6.3 The exact sequence of the closure charge
@@ -1322,8 +1322,8 @@ needs deleted cells, lowered weights, or a changed $d_0$ or cochain. The Lean de
 sum inequality for lists of natural numbers and a definitional equality for the 2-cell; the
 statement above is the written argument.
 
-Lean: `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone`,
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1`.
+Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone`,
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1`.
 
 ### 6.5 The filled triangle
 

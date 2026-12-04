@@ -3,7 +3,7 @@
     {
       "content_sha256": "ce9554012ab905acc827cf58f7c4487724e54096bc6e1f2dfb7f953887e43f93",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Reduction.lean",
+      "path": "fm/lean/Math/QuantumInfo/C750Reduction.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24405. Recovered claim (low value): If every reduced numerator G_i = D b_i - sum_j w_j a_ji vanishes, the assembled log-prime linear form is identically zero; if one is nonzero it is nonvanishing (reduction_theorem_vanishing, reduction_theorem_nonvanishing) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Reduction.lean (sha256 ce9554012ab9), lines 75-98. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d40e379d35bc8af9b5acc1d97672bd9d66da34aa8cba3325779362bcb6943707",
+  "statement": "Discharged by DER-24405. Recovered claim (low value): If every reduced numerator G_i = D b_i - sum_j w_j a_ji vanishes, the assembled log-prime linear form is identically zero; if one is nonzero it is nonvanishing (reduction_theorem_vanishing, reduction_theorem_nonvanishing) Read in fm/lean/Math/QuantumInfo/C750Reduction.lean (sha256 ce9554012ab9), lines 75-98. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b416dfd7413d509eb1bb64813b158ff6d974b6626e0d421a3489e0e1321a8287",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `e07825b0-673c-5407-9d3d-b0bc3a2ee05b`  
 > **Parent Derivation(s)**: TFQ-0619  
-> **Lean 4 Correspondence**: `WitnessedDifference.Interference` (`lean4/WitnessedDifference/Interference.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Interference` (`fm/lean/Math/WitnessedDifference/Interference.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/interference.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Interference`
-- **Source File**: `lean4/WitnessedDifference/Interference.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/Interference.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Interference.sorkin_I2_cross`
