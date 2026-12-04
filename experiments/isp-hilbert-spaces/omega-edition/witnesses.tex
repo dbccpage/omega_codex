@@ -1,0 +1,119 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
+\hypersetup{pdftitle={Which witness survives the projection?},pdfauthor={Omega Codex}}
+\pdftrailerid{}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\sourcepaper}{\href{https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.tex}{Anthropic manuscript, Theorem 1.1 and Section 5}}
+\newcommand{\seedrecord}{\href{https://github.com/dbccpage/omega_codex/tree/c87014885f19b9dc58bb6dc002e092697d6e3e0a/experiments/mub_derivations/kits/seed-2312-fixed-cap}{seed graphs and replay}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.48em}
+\begin{document}
+{\small\textsc{Omega Codex \enspace/\enspace Editorial addendum}}\par
+{\LARGE\bfseries Which witness survives the projection?}\par
+{\large Orbit depth in the invariant subspace problem and forced rays in dimension six}
+
+Jeremy Carroll's $S(n)$ question asks how much of a presentation one must retain to answer
+a particular question. Here two questions about Hilbert spaces have different answers.
+For the operator in the accompanying paper, how many powers of $T$ must we inspect
+before a given direction becomes visible? For two candidate mutually unbiased bases,
+when can we discard all but one ray from each and still rule the pair out?
+
+\section*{How late can an orbit first meet a direction?}
+Let $T$ be the bounded operator on the infinite-dimensional complex Hilbert space
+$\ell^2$ in Theorem~1.1 of the accompanying Anthropic paper. Its only closed invariant
+subspaces are $0$ and $\ell^2$. Fix $\xi\ne0$. Write $W_{-1}=0$ and
+$W_j=\operatorname{span}\{\xi,T\xi,\ldots,T^j\xi\}$ for $j\ge0$.
+The finite report at depth $j$ consists of the coefficients
+$\ip{T^i\xi}{\zeta}$ for $0\le i\le j$. We count powers by their exponent.
+
+\textbf{Proposition.} For each $\zeta\ne0$ the first nonzero coefficient occurs at
+a finite depth $h_T(\xi,\zeta)$. For every fixed $\xi\ne0$ these first depths
+attain every integer $r\ge0$.
+
+\textit{Proof.} The closure of $\bigcup_j W_j$ contains $\xi$ and is invariant
+under $T$, by continuity and $TW_j\subseteq W_{j+1}$. It is therefore all of
+$\ell^2$. A vector orthogonal to every $T^j\xi$ must be zero. This proves existence
+of a first depth. To prescribe it, let $P$ be the orthogonal projection onto
+$W_{r-1}$ and take
+\[
+             \zeta_r=(I-P)T^r\xi .
+\]
+For $r=0$ this is $\xi$. For $r>0$, if $T^r\xi\in W_{r-1}$ then $T$ maps
+each generator of $W_{r-1}$ back into it. This gives a nonzero, finite-dimensional,
+closed invariant subspace, proper since $\ell^2$ is infinite-dimensional. Thus
+$\zeta_r\ne0$. Its first $r$ coefficients vanish by orthogonality, and the next
+is $\ip{T^r\xi}{\zeta_r}=\|\zeta_r\|^2>0$. \hfill$\square$
+
+Consequently $\dim W_j=j+1$, and any fixed cutoff misses a direction even when
+$\xi$ is fixed. The same statement holds if the allowed tests are polynomials of
+degree at most $j$, since their values on $\xi$ fill $W_j$. This is a bound for
+that specified class of observations.
+
+The original proof constructs its witness in Section~5. At least half of the
+finite paths are simultaneously good for the two projected vectors. Their chosen
+operators give an average real coefficient at least $\mu/2$, with zero assigned
+on the other paths. Splitting and the limit estimates preserve a positive coefficient
+for a polynomial in $T$. The depth proposition above is a consequence of the
+resulting invariant-subspace theorem. The accompanying Lean development covers
+the upstream theorem. \sourcepaper.
+
+\newpage
+\section*{When does one ray from each basis suffice?}
+Fix a reference pair of mutually unbiased orthonormal bases in $\mathbb C^6$.
+A completion is a third basis unbiased to both. Suppose a fixed set $K$ of rays
+meets every completion, and any two unit representatives from $K$ have squared
+overlap strictly greater than $1/6$. From two proposed completions choose one
+ray in $K$ from each. That pair violates the required overlap $1/6$. Here $K$
+is fixed before the bases, while the two rays may differ.
+
+Carroll's one-page note, reproduced on the next page, verifies these terms for
+seeds 2312, 2343 and 2206 using the Cárdenes Wuttig--Tindall whole-seed enclosures.
+For their common enlarged box the lower bound is $2413658641/12745506816>1/6$.
+The archived enlarged-box graph on seed 1912 has 1,461 outside six-cliques.
+Its edges allow possible orthogonality, so those cliques leave the forced-hit
+question undecided. \seedrecord.
+
+\textbf{Carroll's parity obstruction.} For the standard coordinate and Fourier bases of
+$\mathbb C^6$, even a set $K$ chosen specifically for this reference pair cannot
+satisfy both terms. Three explicit completions suffice to prove it.
+
+Index coordinates by $t\in\mathbb Z/6$. Put $z=(1-\sqrt3)/2+i\sqrt{\sqrt3/2}$,
+$\eta=e^{2\pi i/3}$, and use the unimodular sequence
+\[
+ b=(1,iz,-z,-i,-\bar z,i\bar z),\qquad
+ x_{j,k}(t)=6^{-1/2}\eta^{jt}b_{t-k}
+ \quad (j=0,1,2,\ k\in\mathbb Z/6).
+\]
+Write $A_m(r)=\big|\sum_{t=0}^5\eta^{mt}\overline{b_t}b_{t-r}/6\big|^2$.
+Substitution, using $z\bar z=1$, $z+\bar z=1-\sqrt3$ and
+$\eta=(-1+i\sqrt3)/2$, gives
+\[
+\begin{array}{c|cccc}
+ &r=0&r=\pm1&r=\pm2&r=3\\ \hline
+ A_0(r)&1&0&0&0\\
+ A_{\pm1}(r)&0&\sqrt3/6&1-\sqrt3/2&2\sqrt3/3-1 .
+\end{array}
+\]
+For example, $A_1(0)=0$ since $|b_t|=1$ and $1+\eta+\eta^2=0$.
+The first row gives orthonormality of each $B_j=\{x_{j,k}: k\in\mathbb Z/6\}$.
+Each ray is flat in coordinates. To see Fourier flatness, expand
+$|\sum_t b_t e^{-2\pi i\ell t/6}|^2$ by shift difference. Only the zero-shift
+autocorrelation survives, giving $6$ at every frequency $\ell$. Translations
+change Fourier phases and modulations permute frequencies, so all three $B_j$
+complete the reference pair.
+
+For $j\ne j'$, the squared overlap of $x_{j,k}$ and $x_{j',k'}$ is
+$A_{j'-j}(k'-k)$. If $k,k'$ have the same parity, this is $0$ or
+$1-\sqrt3/2<1/6$. Any choice of one ray from each of the three bases repeats
+a parity. Hence no set of pairwise squared overlap $>1/6$ meets all three.
+This rules out extending the one-page argument to Fourier by changing the
+shape of $K$. Other methods of excluding a quartet remain possible.
+
+{\small For the dimension-six Fourier sequences see Bengtsson et al.,
+\href{https://doi.org/10.1063/1.2716990}{\textit{Mutually unbiased bases and Hadamard matrices of order six}}.
+The exact overlap table and the orbit-depth corollary are derived in this addendum.}
+\end{document}
