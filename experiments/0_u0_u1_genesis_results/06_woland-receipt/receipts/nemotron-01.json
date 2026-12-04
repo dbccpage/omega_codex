@@ -1,0 +1,32 @@
+{
+  "prompt": "06_woland-receipt",
+  "provider": "integrate.api.nvidia.com",
+  "requested_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "reasoning_effort": null,
+  "mode": "chat_stream",
+  "max_output_tokens": 16384,
+  "prompt_sha256": "086374555dd0a848640e7196f0afa691fa403286504559153b45e5b160c5ee3d",
+  "request_sha256": "f25a88ff494b50e8b7ae0592f7f56a5ffd55fed7b95359cb1ce5f45c61a3eed2",
+  "started_utc": "2026-12-04T22:58:07.347826+00:00",
+  "state": "completed",
+  "response_id": "chatcmpl-96161dd8-e96d-44f8-b9c7-9f1428008b2d",
+  "finish_reason": "stop",
+  "stream_done": true,
+  "usage": {
+    "prompt_tokens": 12049,
+    "completion_tokens": 6275,
+    "total_tokens": 18324,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3757
+    }
+  },
+  "returned_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "provider_status": "completed",
+  "answer_file": "nemotron.md",
+  "answer_bytes": 8539,
+  "answer_sha256": "56eabe05a2abe15f3771a9b94ed7cd740c1d43bde807117333428d32b0ad5f7a",
+  "finished_utc": "2026-12-04T22:59:39.180653+00:00"
+}
