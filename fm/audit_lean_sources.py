@@ -928,6 +928,20 @@ def check_nested_sources(package: Path) -> None:
         for source in lake_sources(isolated, libs).values():
             rel = source.resolve().relative_to(isolated.resolve())
             registered.add(Path(isolated.name) / rel)
+    bridge = package / "MUBFullBridge"
+    bridge_manifest = bridge / "lakefile.toml"
+    if bridge_manifest.is_file():
+        libs = tomllib.loads(bridge_manifest.read_text(encoding="utf-8"))["lean_lib"]
+        for name, source in lake_sources(bridge, libs).items():
+            path = source.resolve()
+            if path.is_relative_to(bridge.resolve()):
+                registered.add(path.relative_to(package.resolve()))
+            elif name not in mub_sources or path != mub_sources[name].resolve():
+                raise ValueError(f"Unregistered shared MUB bridge source: {name} -> {source}")
+        # This helper is invoked with lake env lean --run.
+        parity = Path("MUBFullBridge/tools/check_matrix_parity.lean")
+        if (package / parity).is_file():
+            registered.add(parity)
     mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)
