@@ -350,7 +350,7 @@ mod tests {
             .ancestors()
             .nth(4)
             .expect("repo root")
-            .join("experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits")
+            .join("experiments/mub_derivations/kits/one-equator-three-axes/kits")
     }
 
     #[test]

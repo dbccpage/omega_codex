@@ -59,7 +59,7 @@ The IO exporter also passed elaboration. No whole-package build is claimed.
 ## Native artifact and its boundary
 
 The compressed artifact is
-[`bounded_quartet_coefficients_20261011.jsonl.gz`](../artifacts/bounded_quartet_coefficients_20261011.jsonl.gz).
+[`bounded_quartet_coefficients_20261011.jsonl.gz`](https://github.com/dbccpage/anomalon/blob/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/bounded_quartet_coefficients_20261011.jsonl.gz).
 Its decompressed JSON-lines stream contains a domain header, the determinant
 norm-square polynomial, all 396 equations in order, and a completion record.
 Coefficients are normalized rational strings; each monomial is a sorted

@@ -700,7 +700,7 @@ mod tests {
     #[test]
     fn deposited_witness_member_has_the_recorded_digest() {
         let path = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(
-            "../../../../experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/proofs/T1-center-proof.zip",
+            "../../../../experiments/mub_derivations/kits/one-equator-three-axes/proofs/T1-center-proof.zip",
         );
         let bytes = std::fs::read(&path).unwrap_or_else(|err| panic!("read {}: {err}", path.display()));
         let digest = zip_member_sha256(&bytes, "input/mub6_t1_exact_attainment.py").expect("member");

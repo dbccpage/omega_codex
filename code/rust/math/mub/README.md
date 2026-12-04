@@ -36,7 +36,7 @@ The [paper](../../../../experiments/mub_derivations/paper.md) explains the mathe
 
 ## Replaying the deposited certificates
 
-The Rust modules adapt Noah Erlwein’s verification software and proof data. The December package identifies his software under Apache-2.0 and his explanatory text under CC BY 4.0. The fixed-pair and v1.3 inputs carry their published notices. [December attribution and licenses](../../../../experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/LICENSE.md) · [v1.3 deposit](https://doi.org/10.5281/zenodo.24637309)
+The Rust modules adapt Noah Erlwein’s verification software and proof data. The December package identifies his software under Apache-2.0 and his explanatory text under CC BY 4.0. The fixed-pair and v1.3 inputs carry their published notices. [December attribution and licenses](../../../../experiments/mub_derivations/kits/one-equator-three-axes/LICENSE.md) · [v1.3 deposit](https://doi.org/10.5281/zenodo.24637309)
 
 From the repository root, hydrate `kits/family-minimum.zip` and run the optimized crate tests. For the additional wall test, set `MUB_V13_ZIP` to the downloaded `mub6-wall-artifacts-v1.3.zip` and `MUB_V1_EVIDENCE` to the extracted `public-export/evidence` directory inside its `baseline/mub6-wall-artifacts-v1.zip`. The test checks the published input digests. The Lean comparison generates and checks 36 exact rational equalities against the four component certificates.
 

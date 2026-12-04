@@ -376,13 +376,13 @@
     {
       "id": "REFAC-01",
       "kind": "refactoring",
-      "status": "READY_FOR_CODEX",
+      "status": "COMPLETE",
       "claim_ids": [],
       "title": "Decompose and eliminate 0_mub_invariant_systems, 1_mub_omega_extension, and 2_mub_invariant_systems_20261201 into clean topical mub_derivations subdirectories",
       "holds_on": [
         "Preserved SHA-256 provenance map and explicit Noah Erlwein (Apache-2.0 / CC BY 4.0) + Jeremy H. Carroll attribution"
       ],
-      "evidence_paths": [],
+      "evidence_paths": ["experiments/mub_derivations/inventory/check_decomposition_bijection.py", "experiments/mub_derivations/monograph_disposition.jsonl", "experiments/mub_derivations/archive/source_manifest.tsv"],
       "depends_on": ["REFAC-00"]
     },
     {
