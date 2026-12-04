@@ -30694,6 +30694,8 @@ experiments/mub_derivations/code/python/d10/d10_symmetry_characterize.py	experim
 experiments/mub_derivations/code/python/exceptional.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/family_bounds.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/family_disk.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/finite_bridge.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/jaswal_a2.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/mub_invariant_systems.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/product_ceilings.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/published_ratios.py	experiments		no-direct-reference		
