@@ -8,6 +8,7 @@ import sys
 
 import center_locus
 import exceptional
+import family_bounds
 import product_ceilings
 import quadrant
 
@@ -234,6 +235,12 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
+    if arguments[:1] == ["family-archive-sample"] and len(arguments) <= 2:
+        return family_bounds.sample(*arguments[1:])
+    if arguments[:2] == ["family-bounds", "--mode"] and len(arguments) in (3, 4):
+        modes = {"boundary": family_bounds.boundary, "maximum": family_bounds.maximum, "minimum": family_bounds.minimum}
+        if arguments[2] in modes:
+            return modes[arguments[2]](*arguments[3:])
     if arguments and arguments[0] == "tao-cross-ratios" and len(arguments) in (1, 2):
         return exceptional.cross_ratios(*arguments[1:])
     if arguments == ["balanced-words"]:

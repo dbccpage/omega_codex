@@ -25,6 +25,7 @@
 mod boundary;
 mod chart;
 mod fixed_int;
+pub mod sample;
 mod gram;
 mod maximum;
 mod minimum;

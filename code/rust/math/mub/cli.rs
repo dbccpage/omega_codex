@@ -576,6 +576,8 @@ pub fn replay(job: &str, rest: &[String]) -> Result<Option<Value>, String> {
         ("published-ratios", rest) => run_published_ratios(rest),
         ("t1-center-gram", rest) => run_t1_center_gram(rest),
         ("isolated-locus", rest) => run_isolated_locus(rest),
+        ("family-archive-sample", []) => crate::family_bounds::sample::replay(&default_verif_pkg_dir()?.join("kits")),
+        ("family-archive-sample", [dir]) => crate::family_bounds::sample::replay(Path::new(dir)),
         ("family-bounds", rest) => run_family_bounds(rest),
         ("quaternionic-obstructions", rest) => run_quaternionic_obstructions(rest),
         ("quaternionic-v-eq-iu-interval", rest) => run_quaternionic_v_eq_iu_interval(rest),
