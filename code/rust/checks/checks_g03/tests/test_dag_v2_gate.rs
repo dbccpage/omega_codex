@@ -1892,7 +1892,7 @@ fn p1_2_and_p2_6_matched_requires_sha256_and_7_joint_parents_pass() {
 }
 
 #[test]
-fn rust_receipt_resolves_recorded_move_chains_and_rejects_changed_bytes() {
+fn rust_receipt_rejects_a_path_bound_only_by_retired_move_ledgers() {
     let (mut mem, opts) = base_memory_fixture();
     let old = "code/rust/src/checks/checks_g03/tests/test_move.rs";
     let middle = "code/rust/src/reviewed/checks_g03/tests/test_move.rs";
@@ -1924,23 +1924,19 @@ fn rust_receipt_resolves_recorded_move_chains_and_rejects_changed_bytes() {
         bound_sha256: None, correspondence_status: None,
     });
     put_node(&mut mem, &node);
-    assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
-    mem.insert_repo_text(current, "// changed witness\n");
     assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::RustReceiptValid));
 }
 
 #[test]
 fn receipt_relocation_maps_reject_cycles_and_unsafe_destinations() {
-    for target in ["../outside.rs", "code/rust/src/cycle.rs"] {
+    let source = "lean4/Old.lean";
+    let middle = "fm/lean/Middle.lean";
+    for moves in [
+        serde_json::json!({source: "../outside.lean"}),
+        serde_json::json!({source: middle, middle: source}),
+    ] {
         let (mut mem, opts) = base_memory_fixture();
-        let source = "code/rust/src/cycle.rs";
-        let destination = if target == source { "code/rust/middle.rs" } else { target };
-        let mut rows = serde_json::json!({"source": source, "target": destination}).to_string();
-        if target == source {
-            rows.push('\n');
-            rows.push_str(&serde_json::json!({"source": destination, "target": source}).to_string());
-        }
-        mem.insert_repo_text("code/rust/physics_inventory/flattening_map.jsonl", rows);
+        mem.insert_repo_text("dag/derivations/lean_receipt_relocations.json", moves.to_string());
         assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::SchemaValid));
     }
 }

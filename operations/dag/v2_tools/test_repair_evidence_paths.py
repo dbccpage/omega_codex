@@ -15,13 +15,9 @@ def _retry_fixture(root, *, missing_later=False):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8")
 
-    inventory = root / "code/rust/physics_inventory"
-    inventory.mkdir(parents=True)
-    (inventory / "relocation_map.jsonl").write_text(
-        '\n'.join(json.dumps({"from": f"old/{letter}.txt", "to": f"current/{letter}.txt"}) for letter in "ab") + "\n",
-        encoding="utf-8",
-    )
-    (inventory / "flattening_map.jsonl").write_text("", encoding="utf-8")
+    directories = root / "code/rust/math/directory_moves.tsv"
+    directories.parent.mkdir(parents=True)
+    directories.write_text("previous_directory\tcurrent_directory\nold\tcurrent\n", encoding="utf-8")
     (root / "current").mkdir()
     (root / "current/a.txt").write_bytes(b"changed A source\n")
     if not missing_later:
@@ -40,7 +36,7 @@ def _retry_fixture(root, *, missing_later=False):
     put("dag/v2/manifest.json", {"snapshot_seq": 7, "migrated_from_v1_sha256": hashlib.sha256((root / "dag/derivation_dag.json").read_bytes()).hexdigest()})
     (root / "dag/v2/receipts").mkdir()
     subprocess.run(["git", "init", "-q", str(root)], check=True)
-    subprocess.run(["git", "-C", str(root), "add", "--", "dag", "code/rust/physics_inventory", "current"], check=True)
+    subprocess.run(["git", "-C", str(root), "add", "--", "dag", "code/rust/math/directory_moves.tsv", "current"], check=True)
     subprocess.run(["git", "-C", str(root), "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
                     "commit", "--no-gpg-sign", "-qm", "Original repair inputs"], check=True)
     paths = ["dag/derivation_dag.json", "dag/build_dag_inputs.json", "dag/v2/manifest.json",

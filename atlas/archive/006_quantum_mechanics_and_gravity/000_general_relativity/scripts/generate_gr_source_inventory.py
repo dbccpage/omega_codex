@@ -11,7 +11,7 @@ from pathlib import Path
 EXPERIMENT = Path(__file__).resolve().parents[1]
 REPO = EXPERIMENT.parents[3]
 TRIAGE = EXPERIMENT / "SOURCE_TRIAGE_2026-11-28.md"
-DEFAULT_OUTPUT = REPO / "code/rust/physics_inventory/gr_source_inventory_2026-11-28.md"
+DEFAULT_OUTPUT = EXPERIMENT / "gr_source_inventory_2026-11-28.md"
 
 
 def inventory_text() -> str:
