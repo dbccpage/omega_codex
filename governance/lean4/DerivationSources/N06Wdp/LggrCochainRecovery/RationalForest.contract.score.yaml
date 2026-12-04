@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean",
+  "artifact": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
       "sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc",
       "language": "Lean 4"
     },
@@ -21,7 +21,7 @@
       "rational_forest_exact"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean at sha256 3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc.",
+      "Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/RationalForest.lean at sha256 3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -30,13 +30,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean",
+        "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
         "sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc"
       }
     ]
   },
-  "current_contract": "809bd22c1996ea3cb7a2082b1ce457ff42fa99743f21cfd42104ce3a9c6e7f93",
-  "current_scoring": "58ff546002fbe85915571a7975218e46bd0cbc0de04113702e28445c7cb35fdc",
+  "current_contract": "30de6872a7f96be31312979405d637782fecfd7ef70ac63b8bf4bb52ac735b33",
+  "current_scoring": "08166095b368718af01a2fd7a2bd70a2965fd4fd9378819f5148ccdb1580c795",
   "contract_history": [
     {
       "sha256": "3d0f236b2173a7c92c2a33fa26a2e997a1e36c274709436209d1c9824e44802b",
@@ -119,6 +119,47 @@
       "original_paths": [
         "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean"
       ]
+    },
+    {
+      "bytes": 1249,
+      "original_paths": [
+        "fm/lean/Math/AlgebraicTopology/RationalForest.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/AlgebraicTopology/RationalForest.lean\",\n    \"sha256\": \"3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N06Wdp:LggrCochainRecovery:RationalForest\",\n  \"symbols\": [\n    \"Edge\",\n    \"shape\",\n    \"encode\",\n    \"peelB\",\n    \"peelB_iff\",\n    \"shape_encode\",\n    \"rational_forest_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/RationalForest.lean at sha256 3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/AlgebraicTopology/RationalForest.lean\",\n      \"sha256\": \"3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
+          "sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N06Wdp:LggrCochainRecovery:RationalForest",
+        "symbols": [
+          "Edge",
+          "shape",
+          "encode",
+          "peelB",
+          "peelB_iff",
+          "shape_encode",
+          "rational_forest_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/RationalForest.lean at sha256 3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
+            "sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc"
+          }
+        ]
+      },
+      "sha256": "30de6872a7f96be31312979405d637782fecfd7ef70ac63b8bf4bb52ac735b33"
     }
   ],
   "scoring_history": [
@@ -223,6 +264,57 @@
       "original_paths": [
         "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean"
       ]
+    },
+    {
+      "bytes": 1181,
+      "original_paths": [
+        "fm/lean/Math/AlgebraicTopology/RationalForest.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/AlgebraicTopology/RationalForest.lean\",\n    \"sha256\": \"3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 61,\n    \"size_bytes\": 2725,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/AlgebraicTopology/RationalForest.lean\",\n      \"sha256\": \"3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
+          "sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 61,
+          "size_bytes": 2725,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
+            "sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc"
+          }
+        ]
+      },
+      "sha256": "08166095b368718af01a2fd7a2bd70a2965fd4fd9378819f5148ccdb1580c795"
     }
   ]
 }

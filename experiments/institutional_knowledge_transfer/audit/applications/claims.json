@@ -64,12 +64,12 @@
     "lean_declarations": [
       {
         "name": "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
         "line": 214
       },
       {
         "name": "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "path": "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean",
         "line": 220
       }
     ],
@@ -115,7 +115,7 @@
     "lean_declarations": [
       {
         "name": "SideRecordMinimum.side_bits_iff",
-        "path": "lean4/SideRecordMinimum.lean",
+        "path": "fm/lean/Math/InformationTheory/SideRecordMinimum.lean",
         "line": 344
       }
     ],
@@ -276,7 +276,7 @@
     "lean_declarations": [
       {
         "name": "Papers004to008.rule30_futures",
-        "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
         "line": 55
       }
     ],
@@ -369,7 +369,7 @@
       },
       {
         "name": "Papers004to008.no_shared_reading",
-        "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers004to008.lean",
         "line": 216
       }
     ],
@@ -411,7 +411,7 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.postprocess_cannot_create_decoder",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 42
       }
     ],
@@ -458,7 +458,7 @@
       },
       {
         "name": "Papers009to014.rehearsal_misses_transfer",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 389
       }
     ],
@@ -500,12 +500,12 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.three_copies_agree_and_miss",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 442
       },
       {
         "name": "Papers009to014.shared_ancestry_same_kernel",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 415
       }
     ],
@@ -584,7 +584,7 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.masks_differ_only_at_world_one",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 569
       }
     ],
@@ -628,12 +628,12 @@
     "lean_declarations": [
       {
         "name": "Papers009to014.reported_does_not_entail_finding",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 654
       },
       {
         "name": "Papers009to014.finding_does_not_entail_authorization",
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
         "line": 658
       }
     ],

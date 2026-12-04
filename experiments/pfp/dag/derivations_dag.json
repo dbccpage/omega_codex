@@ -6384,7 +6384,7 @@
       "claim": "PrimitiveDifference proves quotient factorization exactly when the supplied operation or invariant respects the supplied zero-equivalence relation, and explicitly exhibits failure without congruence.",
       "evidence": [
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             13,
@@ -6393,7 +6393,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             67,
@@ -6402,7 +6402,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             265,
@@ -6411,7 +6411,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             297,
@@ -6420,7 +6420,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             532,
@@ -48548,9 +48548,9 @@
       "assessment_scope": "Evidence for the linked scoped claim; full-file review tracked separately."
     },
     {
-      "id": "SOURCE:lean4/PrimitiveDifference.lean",
+      "id": "SOURCE:fm/lean/PrimitiveDifference.lean",
       "kind": "pinned_source_file",
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
       "assessment_scope": "Evidence for the linked scoped claim; full-file review tracked separately."
     },
@@ -87291,11 +87291,11 @@
       }
     },
     {
-      "from": "SOURCE:lean4/PrimitiveDifference.lean",
+      "from": "SOURCE:fm/lean/PrimitiveDifference.lean",
       "to": "LCF-C5",
       "kind": "source_evidence_not_automatic_proof",
       "citation": {
-        "path": "lean4/PrimitiveDifference.lean",
+        "path": "fm/lean/PrimitiveDifference.lean",
         "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
         "lines": [
           13,
@@ -87305,11 +87305,11 @@
       }
     },
     {
-      "from": "SOURCE:lean4/PrimitiveDifference.lean",
+      "from": "SOURCE:fm/lean/PrimitiveDifference.lean",
       "to": "LCF-C5",
       "kind": "source_evidence_not_automatic_proof",
       "citation": {
-        "path": "lean4/PrimitiveDifference.lean",
+        "path": "fm/lean/PrimitiveDifference.lean",
         "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
         "lines": [
           67,
@@ -87319,11 +87319,11 @@
       }
     },
     {
-      "from": "SOURCE:lean4/PrimitiveDifference.lean",
+      "from": "SOURCE:fm/lean/PrimitiveDifference.lean",
       "to": "LCF-C5",
       "kind": "source_evidence_not_automatic_proof",
       "citation": {
-        "path": "lean4/PrimitiveDifference.lean",
+        "path": "fm/lean/PrimitiveDifference.lean",
         "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
         "lines": [
           265,
@@ -87333,11 +87333,11 @@
       }
     },
     {
-      "from": "SOURCE:lean4/PrimitiveDifference.lean",
+      "from": "SOURCE:fm/lean/PrimitiveDifference.lean",
       "to": "LCF-C5",
       "kind": "source_evidence_not_automatic_proof",
       "citation": {
-        "path": "lean4/PrimitiveDifference.lean",
+        "path": "fm/lean/PrimitiveDifference.lean",
         "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
         "lines": [
           297,
@@ -87347,11 +87347,11 @@
       }
     },
     {
-      "from": "SOURCE:lean4/PrimitiveDifference.lean",
+      "from": "SOURCE:fm/lean/PrimitiveDifference.lean",
       "to": "LCF-C5",
       "kind": "source_evidence_not_automatic_proof",
       "citation": {
-        "path": "lean4/PrimitiveDifference.lean",
+        "path": "fm/lean/PrimitiveDifference.lean",
         "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
         "lines": [
           532,

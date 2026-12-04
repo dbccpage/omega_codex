@@ -9,7 +9,7 @@
     "ordered_two_trace_weight_pairs": 1600
   },
   "source_sha256_lf": {
-    "lean4/WitnessedDifference/LggrICancellation.lean": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
+    "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
     "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
     "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs": "047af8bb77de76e52e30995a8bcddc5a5ef8dc1ec5def97f7ea0fadb8262bade",
     "dag/derivations/09_information/der_9104/evidence/D4Oracle.lean": "fa746680120b44a620f7982b1a9ac6c733c418de218c37f4d326e049b2343787",

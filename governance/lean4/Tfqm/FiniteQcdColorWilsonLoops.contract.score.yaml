@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+  "artifact": "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+      "path": "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean",
       "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c",
       "language": "Lean 4"
     },
@@ -45,7 +45,7 @@
       "tfq0011_finite_qcd_shadow_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FiniteQcdColorWilsonLoops.lean at sha256 8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean at sha256 8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -54,7 +54,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+        "path": "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean",
         "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
       }
     ]
@@ -279,10 +279,75 @@
       "original_paths": [
         "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean"
       ]
+    },
+    {
+      "bytes": 2269,
+      "original_paths": [
+        "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FiniteQcdColorWilsonLoops\",\n  \"symbols\": [\n    \"casimirFund\",\n    \"casimirAdj\",\n    \"channelSinglet\",\n    \"channelOctet\",\n    \"channelSextet\",\n    \"channelAntitriplet\",\n    \"su3_color_casimir_and_fierz_channel_identities\",\n    \"wilsonArea\",\n    \"wilsonPerim\",\n    \"wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti\",\n    \"qcdBeta0\",\n    \"qcdBeta1\",\n    \"qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks\",\n    \"naiveDiracDoublerCount\",\n    \"naive_lattice_dirac_doubling_obstruction_and_wilson_lift\",\n    \"nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge\",\n    \"ArtifactArithmeticKind\",\n    \"authorizesFiniteStatement\",\n    \"exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence\",\n    \"ContinuumConfinementStatus\",\n    \"evaluateFiniteWilsonBeta0ConfinementRelation\",\n    \"finite_wilson_beta0_control_not_continuum_confinement_fence\",\n    \"DiracDoublingStatus\",\n    \"repoDiracDoublingPolicy\",\n    \"lattice_dirac_doubling_recorded_as_explicit_obstruction_fence\",\n    \"F002ContinuumQcdStatus\",\n    \"f002ContinuumQcdStatus\",\n    \"f002_continuum_qcd_remains_open_interface_fence\",\n    \"Tfq0011ScopeLedger\",\n    \"tfq0011RepoLedger\",\n    \"tfq0011_finite_qcd_shadow_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean at sha256 8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n      \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FiniteQcdColorWilsonLoops",
+        "symbols": [
+          "casimirFund",
+          "casimirAdj",
+          "channelSinglet",
+          "channelOctet",
+          "channelSextet",
+          "channelAntitriplet",
+          "su3_color_casimir_and_fierz_channel_identities",
+          "wilsonArea",
+          "wilsonPerim",
+          "wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti",
+          "qcdBeta0",
+          "qcdBeta1",
+          "qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks",
+          "naiveDiracDoublerCount",
+          "naive_lattice_dirac_doubling_obstruction_and_wilson_lift",
+          "nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge",
+          "ArtifactArithmeticKind",
+          "authorizesFiniteStatement",
+          "exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence",
+          "ContinuumConfinementStatus",
+          "evaluateFiniteWilsonBeta0ConfinementRelation",
+          "finite_wilson_beta0_control_not_continuum_confinement_fence",
+          "DiracDoublingStatus",
+          "repoDiracDoublingPolicy",
+          "lattice_dirac_doubling_recorded_as_explicit_obstruction_fence",
+          "F002ContinuumQcdStatus",
+          "f002ContinuumQcdStatus",
+          "f002_continuum_qcd_remains_open_interface_fence",
+          "Tfq0011ScopeLedger",
+          "tfq0011RepoLedger",
+          "tfq0011_finite_qcd_shadow_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean at sha256 8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean",
+            "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+          }
+        ]
+      },
+      "sha256": "d01388085904f24df6f55eed225566d4bf85bb1de0a095f90286b09ff8075dcb"
     }
   ],
-  "current_contract": "a62eb940563e5fa774119663887edafa9ab3e81404c6ec0c273486aa6fb096f6",
-  "current_scoring": "7c374776278a08eeddf3a6b5bcdf346236ea31cc2e6ef8d03a8b2864da012aa5",
+  "current_contract": "d01388085904f24df6f55eed225566d4bf85bb1de0a095f90286b09ff8075dcb",
+  "current_scoring": "69a94f40b878abd8ecbd24a350a13d6a6f915df69351191b54e715d829882735",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0011-registration": "bbf3848c7279dd9f1538264737a15f952f553308655298ad69a8dccf21897cca",
@@ -537,6 +602,57 @@
       "original_paths": [
         "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 255,\n    \"size_bytes\": 12954,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n      \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 255,
+          "size_bytes": 12954,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/FiniteQcdColorWilsonLoops.lean",
+            "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+          }
+        ]
+      },
+      "sha256": "69a94f40b878abd8ecbd24a350a13d6a6f915df69351191b54e715d829882735"
     }
   ]
 }

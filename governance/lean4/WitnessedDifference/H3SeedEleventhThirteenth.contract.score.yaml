@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+  "artifact": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+      "path": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
       "sha256": "875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedEleventhThirteenth.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+        "path": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
         "sha256": "875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean (1263 lines, 48678 bytes): 97 theorems/lemmas, 40 defs/abbrevs, 11 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean (1263 lines, 48678 bytes): 97 theorems/lemmas, 40 defs/abbrevs, 11 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "287e79bafe4bba029c7c4104a2d765a27191cc68a1214ff20f3a364649932c58"
+    },
+    {
+      "bytes": 2254,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean\",\n    \"sha256\": \"875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/H3SeedEleventhThirteenth.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean\",\n      \"sha256\": \"875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean (1263 lines, 48678 bytes): 97 theorems/lemmas, 40 defs/abbrevs, 11 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Rel\",\n    \"Rel.other\",\n    \"Rel.other_other\",\n    \"Rel.r_ne_s\",\n    \"Rel.s_ne_r\",\n    \"Rel.other_ne\",\n    \"Atom\",\n    \"Atom.mapRel\",\n    \"Atom.mapT\",\n    \"mapRel_mapT\",\n    \"Atom.mapRel_inj\",\n    \"count\",\n    \"count_nil\",\n    \"mem_of_count_pos\",\n    \"length_pos_of_mem\",\n    \"St\",\n    \"mult\",\n    \"St.size\",\n    \"St.WF\",\n    \"St.addTerm\",\n    \"St.add\",\n    \"del\",\n    \"length_del\",\n    \"St.remove\",\n    \"glue\",\n    \"glue_lt\",\n    \"St.identify\",\n    \"St.swap\",\n    \"empty\",\n    \"empty_size\",\n    \"empty_wf\",\n    \"Step\",\n    \"Reach\",\n    \"Reach.trans\",\n    \"Step.size_step\",\n    \"Reach.size_le\",\n    \"mem_of_mem_del\",\n    \"Step.wf\",\n    \"Reach.wf\",\n    \"reach_terms\",\n    \"reach_atoms\",\n    \"fewest_changes\",\n    \"result_iff\",\n    \"first_change_adds_term\",\n    \"injOn\",\n    \"determinesRel\",\n    \"determines\",\n    \"coarser\",\n    \"apart\",\n    \"collide\",\n    \"twoTerms\",\n    \"oneTerm\",\n    \"twoBetween\",\n    \"Labeled\",\n    \"Labeled.size\",\n    \"inj_determines\",\n    \"coarser_of_not_determines\",\n    \"no_third_rel\",\n    \"writing_not_assertion\",\n    \"twoBetween_M_r_01\",\n    \"twoBetween_M_r_00\",\n    \"twoBetween_M_s\",\n    \"twoBetween_wf\",\n    \"twoBetween_not_determines_r\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+          "sha256": "875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedEleventhThirteenth.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+            "sha256": "875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean (1263 lines, 48678 bytes): 97 theorems/lemmas, 40 defs/abbrevs, 11 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Rel",
+          "Rel.other",
+          "Rel.other_other",
+          "Rel.r_ne_s",
+          "Rel.s_ne_r",
+          "Rel.other_ne",
+          "Atom",
+          "Atom.mapRel",
+          "Atom.mapT",
+          "mapRel_mapT",
+          "Atom.mapRel_inj",
+          "count",
+          "count_nil",
+          "mem_of_count_pos",
+          "length_pos_of_mem",
+          "St",
+          "mult",
+          "St.size",
+          "St.WF",
+          "St.addTerm",
+          "St.add",
+          "del",
+          "length_del",
+          "St.remove",
+          "glue",
+          "glue_lt",
+          "St.identify",
+          "St.swap",
+          "empty",
+          "empty_size",
+          "empty_wf",
+          "Step",
+          "Reach",
+          "Reach.trans",
+          "Step.size_step",
+          "Reach.size_le",
+          "mem_of_mem_del",
+          "Step.wf",
+          "Reach.wf",
+          "reach_terms",
+          "reach_atoms",
+          "fewest_changes",
+          "result_iff",
+          "first_change_adds_term",
+          "injOn",
+          "determinesRel",
+          "determines",
+          "coarser",
+          "apart",
+          "collide",
+          "twoTerms",
+          "oneTerm",
+          "twoBetween",
+          "Labeled",
+          "Labeled.size",
+          "inj_determines",
+          "coarser_of_not_determines",
+          "no_third_rel",
+          "writing_not_assertion",
+          "twoBetween_M_r_01",
+          "twoBetween_M_r_00",
+          "twoBetween_M_s",
+          "twoBetween_wf",
+          "twoBetween_not_determines_r"
+        ]
+      },
+      "sha256": "3c3d4f9851757de2f1dd7f286f43c6ecf9b22a4541d043d18ff7baa1f4c0c82a"
     }
   ],
-  "current_contract": "287e79bafe4bba029c7c4104a2d765a27191cc68a1214ff20f3a364649932c58",
-  "current_scoring": "c3d3c19151fb9bfe0fd0621c920882dee1a1b25e1643dfa83c3616263e0db44c",
+  "current_contract": "3c3d4f9851757de2f1dd7f286f43c6ecf9b22a4541d043d18ff7baa1f4c0c82a",
+  "current_scoring": "aebe5cee81c444b909a00c48ff79269636d574cccefaf294720bf733015d285a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "c3d3c19151fb9bfe0fd0621c920882dee1a1b25e1643dfa83c3616263e0db44c"
+    },
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean\",\n    \"sha256\": \"875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean\",\n      \"sha256\": \"875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 40,\n    \"line_count\": 1263,\n    \"size_bytes\": 48678,\n    \"sorry_count\": 0,\n    \"struct_count\": 11,\n    \"theorem_count\": 97\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+          "sha256": "875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+            "sha256": "875526c68e3bf040023857813fe9cc2537d424f42738a40f5f4f76ac62b2196d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 40,
+          "line_count": 1263,
+          "size_bytes": 48678,
+          "sorry_count": 0,
+          "struct_count": 11,
+          "theorem_count": 97
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "aebe5cee81c444b909a00c48ff79269636d574cccefaf294720bf733015d285a"
     }
   ]
 }

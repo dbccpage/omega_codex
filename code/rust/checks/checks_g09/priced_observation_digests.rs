@@ -16,7 +16,7 @@ use codex_check_common::{repo_root, sha256_hex};
 use std::process::Command;
 
 pub const MODULE: &str = "PricedObservation";
-pub const SOURCE: &str = "lean4/PricedObservation.lean";
+pub const SOURCE: &str = "fm/lean/Math/InformationTheory/PricedObservation.lean";
 pub const TABLE: &str = "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statement_digests.json";
 pub const MARK: &str = "@@DECL ";
 pub const KINDS: [&str; 5] = ["theorem", "def", "abbrev", "structure", "inductive"];

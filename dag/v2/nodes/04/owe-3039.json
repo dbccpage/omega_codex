@@ -3,7 +3,7 @@
     {
       "content_sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+      "path": "fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16325. Recovered claim (high value): Substitution on the quotient is equivariant under the composite block action (TypedExternal.compose_action, quotientSubstitute_action). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean (sha256 8710d95814ef), quotientSubstitute_action. A check exists (woland/SymmetricGateQuotient.lean:quotientSubstitute_action) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3e87f16f2ab028c077b29d1ba9bd8f2ec75822556dd2b0dfa92d0e23a4e679a2",
+  "statement": "Discharged by DER-16325. Recovered claim (high value): Substitution on the quotient is equivariant under the composite block action (TypedExternal.compose_action, quotientSubstitute_action). Read in fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean (sha256 8710d95814ef), quotientSubstitute_action. A check exists (woland/SymmetricGateQuotient.lean:quotientSubstitute_action) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "55c5616bff73f3684e258a84121c6c2dae60d254840dc1d5762f909fb99a8b45",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

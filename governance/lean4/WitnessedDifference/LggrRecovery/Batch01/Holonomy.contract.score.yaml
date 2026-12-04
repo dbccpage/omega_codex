@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+      "path": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
       "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+        "path": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
         "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean (172 lines, 5827 bytes): 12 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean (172 lines, 5827 bytes): 12 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -90,10 +90,58 @@
         ]
       },
       "sha256": "8ed713da8d36d02438af3aaed1a139f0505e2b8128cafb0ac57e2d5574bbf5f0"
+    },
+    {
+      "bytes": 1468,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean\",\n    \"sha256\": \"4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean\",\n      \"sha256\": \"4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean (172 lines, 5827 bytes): 12 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"absInt\",\n    \"sumInt\",\n    \"coboundary\",\n    \"sumInt_replicate_zero\",\n    \"sum_coboundary\",\n    \"closed_walk_coboundary_zero\",\n    \"absInt_of_nonneg\",\n    \"zip_zero_pad\",\n    \"positive_tolerances_admit_nonzero_field\",\n    \"absInt_nonneg\",\n    \"abs_add\",\n    \"abs_sum_le\",\n    \"tolerance_sum_bound\",\n    \"sumInt_nonneg\",\n    \"tolerance_bound_sharp\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+          "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+            "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean (172 lines, 5827 bytes): 12 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "absInt",
+          "sumInt",
+          "coboundary",
+          "sumInt_replicate_zero",
+          "sum_coboundary",
+          "closed_walk_coboundary_zero",
+          "absInt_of_nonneg",
+          "zip_zero_pad",
+          "positive_tolerances_admit_nonzero_field",
+          "absInt_nonneg",
+          "abs_add",
+          "abs_sum_le",
+          "tolerance_sum_bound",
+          "sumInt_nonneg",
+          "tolerance_bound_sharp"
+        ]
+      },
+      "sha256": "23374dfc1287ce32b7bd77be63eb532e1208b6933345f3a270682acce247a28e"
     }
   ],
-  "current_contract": "8ed713da8d36d02438af3aaed1a139f0505e2b8128cafb0ac57e2d5574bbf5f0",
-  "current_scoring": "2e8106ad91fb124e9f9526086ac8a4be62684518cfa9d446e36e94554986dfb8",
+  "current_contract": "23374dfc1287ce32b7bd77be63eb532e1208b6933345f3a270682acce247a28e",
+  "current_scoring": "62bcc2fd8dc185d595fa3596d795fff99c9de20ff57a4baf0e97641545490904",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -147,6 +195,56 @@
         "score_token": null
       },
       "sha256": "2e8106ad91fb124e9f9526086ac8a4be62684518cfa9d446e36e94554986dfb8"
+    },
+    {
+      "bytes": 1072,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean\",\n    \"sha256\": \"4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean\",\n      \"sha256\": \"4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 172,\n    \"size_bytes\": 5827,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+          "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+            "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 172,
+          "size_bytes": 5827,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "62bcc2fd8dc185d595fa3596d795fff99c9de20ff57a4baf0e97641545490904"
     }
   ]
 }

@@ -24,7 +24,7 @@
     }
   ],
   "application": {
-    "path": "lean4/CompositionalAssurance/AgentComposition.lean",
+    "path": "fm/lean/CompositionalAssurance/AgentComposition.lean",
     "sha256": "63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535"
   },
   "checks": [

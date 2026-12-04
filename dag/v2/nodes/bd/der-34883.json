@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+      "file": "fm/lean/Reasoning/GradeTwoAgentSix.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwoAgentSix",
       "receipt_path": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",

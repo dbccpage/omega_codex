@@ -34,8 +34,8 @@ Both declarations use Mat2Rat with eta_2 = diag(1, -1); they establish the boost
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one`
-- `lean4/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance`
 
 ### Rust Certifiers
 - *none*
@@ -58,4 +58,4 @@ Both declarations use Mat2Rat with eta_2 = diag(1, -1); they establish the boost
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:241-249`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:334-363`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:334-363`

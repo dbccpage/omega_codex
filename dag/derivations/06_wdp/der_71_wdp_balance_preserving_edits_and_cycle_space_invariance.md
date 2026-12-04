@@ -54,7 +54,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.BalancePreservingEdits (10 
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.BalancePreservingEdits`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.BalancePreservingEdits` (`lean4/WitnessedDifference/BalancePreservingEdits.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/balance_edits.py`.
+Establish and check the invariant declarations in `WitnessedDifference.BalancePreservingEdits` (`fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/balance_edits.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.BalancePreservingEdits` (`10` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/balance_edits.py` within the declared finite discrete model.
@@ -68,7 +68,7 @@ Establish and check the invariant declarations in `WitnessedDifference.BalancePr
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.BalancePreservingEdits`
-- **Source File**: `lean4/WitnessedDifference/BalancePreservingEdits.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_balance_preserving_edits_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

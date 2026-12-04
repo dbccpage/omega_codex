@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
+      "file": "fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
       "receipt_path": "dag/derivations/test_civ/evidence/lean_receipts/identity_across_presentations_verification.json",

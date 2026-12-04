@@ -31,8 +31,8 @@ paper s1.3 finite Weyl construction from an anchored seed; clock/shift commutant
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/WeylCommutant.lean::clock_shift_commutant_scalar`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
+- `fm/lean/Math/LinearAlgebra/WeylCommutant.lean::clock_shift_commutant_scalar`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
 
 ### Rust Certifiers
 - `external:sha256:cab5191a6b4532d9a2998e185a6e8a23eb54ad0425d560fd0ee2dbe8b33e0d44::certify_schrodinger_irreducibility`

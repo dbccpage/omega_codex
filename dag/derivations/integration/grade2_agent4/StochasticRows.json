@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+  "source": "fm/lean/Math/Reasoning/GradeTwo/StochasticRows.lean",
   "source_sha256": "8e22aa111f6725905252dbc4d760b2612fe865553bbf9918313cf9263e00c41c",
   "direct_imports": {},
   "import_closure": {},

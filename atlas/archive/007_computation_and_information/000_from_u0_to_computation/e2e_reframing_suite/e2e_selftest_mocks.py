@@ -709,7 +709,7 @@ def _stage_mock_pass_repo(
         "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper_claim_ledger.md",
         "fm/lean/Math/Computation/SignedSumCount.lean",
         "fm/lean/Math/Computation/StandardTapeClasses.lean",
-        "lean4/OmegaCodex/WitnessedPackageComposition.lean",
+        "fm/lean/OmegaCodex/WitnessedPackageComposition.lean",
         "dag/v2/nodes/dd/der-193.json",
         "dag/v2/nodes/a4/owe-51.json",
         "dag/derivations/29_computation/der_191_poly_time_classes.md",

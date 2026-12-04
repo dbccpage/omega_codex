@@ -64,7 +64,7 @@ flowchart TB
 | Upstream Artifact (`pfp@7f3eb7d`) | Primary Target Pillar(s) | Migration Role |
 |---|---|---|
 | `lean4/OperationTreeFold.lean` | `operads/` | Reconcile into `operads/lean4/` Day-2/Day-5 `OperadPlan` fold proofs. |
-| `lean4/PrimitiveDifference.lean`, `TypedPacketShadow.lean`, `ShadowBoundary.lean`, `FidelityAdequacy.lean` | `workflows/`, `eis/` | Reconcile into `workflows/lean4/` and `eis/lean4/` core-only Lean `4.33.0` slices (avoiding any `Mathlib` or axiom drift). |
+| `fm/lean/PrimitiveDifference.lean`, `TypedPacketShadow.lean`, `ShadowBoundary.lean`, `FidelityAdequacy.lean` | `workflows/`, `eis/` | Reconcile into `workflows/lean4/` and `eis/lean4/` core-only Lean `4.33.0` slices (avoiding any `Mathlib` or axiom drift). |
 | `lean4/FunnelCompressionClosure.lean`, `LiftPatchSemantics.lean`, `TowerZeta.lean`, `SLevel.lean`, `Sweeper.lean`, `RemainingClaimClosure.lean` | `workflows/`, `pciv/` | Audit exact assumptions in `axiom_report.txt` before reconstructing standalone `import Init` counterparts. |
 | `pfp_core/operad_pipe.py`, `operad_ledger.py`, `normalize.py` | `operads/`, `workflows/` | Split: tree/normalization contracts stay in `operads/`; append-only ledger/pipeline runner moves to `workflows/`. |
 | `pfp_core/immune_host.py`, `immunity.py` | `eis/` | Core input for `eis/` fail-closed `ImmuneScreenPort` and host-gate adapter. |

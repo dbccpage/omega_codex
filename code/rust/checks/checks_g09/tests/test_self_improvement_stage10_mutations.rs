@@ -67,12 +67,12 @@ impl Drop for SourceBackupGuard {
 }
 
 const SUAG_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean",
+    "fm/lean/WitnessedDifference/SelfUpdateAdoptionGate.lean",
     "SelfUpdateAdoptionGateMutant.lean",
 );
 
 const RCAR_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/ReachCheckerAsReach.lean",
+    "fm/lean/WitnessedDifference/ReachCheckerAsReach.lean",
     "ReachCheckerAsReachMutant.lean",
 );
 

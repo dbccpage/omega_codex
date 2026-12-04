@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/AgentFour/ConstructiveMatrices.lean",
+  "artifact": "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/AgentFour/ConstructiveMatrices.lean",
+      "path": "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean",
       "sha256": "e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/ConstructiveMatrices.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/AgentFour/ConstructiveMatrices.lean",
+        "path": "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean",
         "sha256": "e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/AgentFour/ConstructiveMatrices.lean (120 lines, 5094 bytes): 7 theorems/lemmas, 32 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean (120 lines, 5094 bytes): 7 theorems/lemmas, 32 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -138,10 +138,82 @@
         ]
       },
       "sha256": "56ae85a91a673460b3bbeebc4ba992bec6359555587eb464eb27ece983a50255"
+    },
+    {
+      "bytes": 1638,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean\",\n    \"sha256\": \"e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/ConstructiveMatrices.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean\",\n      \"sha256\": \"e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean (120 lines, 5094 bytes): 7 theorems/lemmas, 32 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Gauss\",\n    \"add\",\n    \"neg\",\n    \"mul\",\n    \"conj\",\n    \"size\",\n    \"Matrix\",\n    \"dot\",\n    \"mm\",\n    \"adj\",\n    \"scale\",\n    \"plus\",\n    \"det\",\n    \"z0\",\n    \"z1\",\n    \"zi\",\n    \"ident\",\n    \"proj\",\n    \"sigmaX\",\n    \"sigmaZ\",\n    \"euler\",\n    \"euler_determinant\",\n    \"beam\",\n    \"mix\",\n    \"interferometer\",\n    \"diagonalProbe\",\n    \"measure\",\n    \"traceR\",\n    \"sequential_measurements\",\n    \"rowOK\",\n    \"markov_rows\",\n    \"conjugate_norm\",\n    \"d0\",\n    \"d1\",\n    \"h1\",\n    \"h2\",\n    \"pairSum\",\n    \"homotopy_quotient\",\n    \"determinant_scaling\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean",
+          "sha256": "e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/ConstructiveMatrices.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean",
+            "sha256": "e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean (120 lines, 5094 bytes): 7 theorems/lemmas, 32 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Gauss",
+          "add",
+          "neg",
+          "mul",
+          "conj",
+          "size",
+          "Matrix",
+          "dot",
+          "mm",
+          "adj",
+          "scale",
+          "plus",
+          "det",
+          "z0",
+          "z1",
+          "zi",
+          "ident",
+          "proj",
+          "sigmaX",
+          "sigmaZ",
+          "euler",
+          "euler_determinant",
+          "beam",
+          "mix",
+          "interferometer",
+          "diagonalProbe",
+          "measure",
+          "traceR",
+          "sequential_measurements",
+          "rowOK",
+          "markov_rows",
+          "conjugate_norm",
+          "d0",
+          "d1",
+          "h1",
+          "h2",
+          "pairSum",
+          "homotopy_quotient",
+          "determinant_scaling"
+        ]
+      },
+      "sha256": "9142748391a3db90f8dce7a5449275b397262a31fe0d25b87c9fc75f5e74936d"
     }
   ],
-  "current_contract": "56ae85a91a673460b3bbeebc4ba992bec6359555587eb464eb27ece983a50255",
-  "current_scoring": "2abd21d2348beaac320a2aeb22dec13fb046de950f00315114a471224e4b2919",
+  "current_contract": "9142748391a3db90f8dce7a5449275b397262a31fe0d25b87c9fc75f5e74936d",
+  "current_scoring": "781b9941ba97cf9b98bb91647c75cfb01ee5a544dcd9c47588073e9e297878e5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -195,6 +267,56 @@
         "score_token": null
       },
       "sha256": "2abd21d2348beaac320a2aeb22dec13fb046de950f00315114a471224e4b2919"
+    },
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean\",\n    \"sha256\": \"e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean\",\n      \"sha256\": \"e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 32,\n    \"line_count\": 120,\n    \"size_bytes\": 5094,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean",
+          "sha256": "e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/AgentFour/ConstructiveMatrices.lean",
+            "sha256": "e68c9aea0dc6d0dca5375f7541a72ee4e65ad8d7a76018be1fbab864ac24c64f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 32,
+          "line_count": 120,
+          "size_bytes": 5094,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "781b9941ba97cf9b98bb91647c75cfb01ee5a544dcd9c47588073e9e297878e5"
     }
   ]
 }

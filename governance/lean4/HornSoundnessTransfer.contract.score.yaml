@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/HornSoundnessTransfer.lean",
+  "artifact": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/HornSoundnessTransfer.lean",
+      "path": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
       "sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5",
       "language": "Lean 4"
     },
@@ -57,7 +57,7 @@
       "bool_converse_fixture"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/HornSoundnessTransfer.lean at sha256 11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5.",
+      "Source identity and static declaration census bound to fm/lean/Math/Logic/HornSoundnessTransfer.lean at sha256 11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -66,13 +66,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/HornSoundnessTransfer.lean",
+        "path": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
         "sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5"
       }
     ]
   },
-  "current_contract": "b4b3db199829951634845e920cc8085f2c54e7820e7d9b2130e6191ab3345d1f",
-  "current_scoring": "ae0b03b5c57d5c8e8fe2d6ca2f2cb61a4d86199e0ac0a06cab7c5f982bd7f638",
+  "current_contract": "af012091187feaa8b8692dbe5eb1d7836551dfd82f83d627df98cd35e36ab4f9",
+  "current_scoring": "c15d29fa9a64e68e4776d21422b869e18d23ba24c073f83820b1e9ec2b433774",
   "contract_history": [
     {
       "sha256": "b4b3db199829951634845e920cc8085f2c54e7820e7d9b2130e6191ab3345d1f",
@@ -150,6 +150,83 @@
       "original_paths": [
         "lean4/HornSoundnessTransfer.lean"
       ]
+    },
+    {
+      "bytes": 2316,
+      "original_paths": [
+        "fm/lean/Math/Logic/HornSoundnessTransfer.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Logic/HornSoundnessTransfer.lean\",\n    \"sha256\": \"11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:HornSoundnessTransfer\",\n  \"symbols\": [\n    \"used.\",\n    \"Atom\",\n    \"Head\",\n    \"Clause\",\n    \"ClauseSet\",\n    \"Atom.eval\",\n    \"Head.eval\",\n    \"ClauseHolds\",\n    \"Holds\",\n    \"ClausePure\",\n    \"Pure\",\n    \"HasFalsumClause\",\n    \"full\",\n    \"Transfers\",\n    \"TransfersAbovePoint\",\n    \"EntailsIrrefl\",\n    \"irreflClause\",\n    \"forcesSingleton\",\n    \"diagonal_atoms\",\n    \"head_true_on_full\",\n    \"full_models_of_no_falsum\",\n    \"xx_clause_holds_iff\",\n    \"has_falsum_entails_irrefl\",\n    \"transfers_iff_entails_irrefl\",\n    \"transfers_iff_has_falsum\",\n    \"entails_irrefl_iff_has_falsum\",\n    \"atom_head_does_not_transfer\",\n    \"transfer_fixtures\",\n    \"pure_one_point_full_implies_two_point_full\",\n    \"pure_above_point_iff_has_falsum\",\n    \"pure_above_point_iff_entails_irrefl\",\n    \"pure_above_point_fixtures\",\n    \"forcesSingleton_holds_iff\",\n    \"forces_singleton_irrefl_of_two_points\",\n    \"transfers_above_point_of_entails_forces_singleton\",\n    \"forces_singleton_transfers_above_point\",\n    \"forces_singleton_not_entails_irrefl\",\n    \"forces_singleton_not_pure\",\n    \"forces_singleton_countermodel\",\n    \"forcesSingleton_holds_iff_of_decidableEq\",\n    \"transfers_above_point_iff\",\n    \"transfers_above_point_imp_entails_forces_singleton\",\n    \"bool_converse_fixture\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Logic/HornSoundnessTransfer.lean at sha256 11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Logic/HornSoundnessTransfer.lean\",\n      \"sha256\": \"11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
+          "sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:HornSoundnessTransfer",
+        "symbols": [
+          "used.",
+          "Atom",
+          "Head",
+          "Clause",
+          "ClauseSet",
+          "Atom.eval",
+          "Head.eval",
+          "ClauseHolds",
+          "Holds",
+          "ClausePure",
+          "Pure",
+          "HasFalsumClause",
+          "full",
+          "Transfers",
+          "TransfersAbovePoint",
+          "EntailsIrrefl",
+          "irreflClause",
+          "forcesSingleton",
+          "diagonal_atoms",
+          "head_true_on_full",
+          "full_models_of_no_falsum",
+          "xx_clause_holds_iff",
+          "has_falsum_entails_irrefl",
+          "transfers_iff_entails_irrefl",
+          "transfers_iff_has_falsum",
+          "entails_irrefl_iff_has_falsum",
+          "atom_head_does_not_transfer",
+          "transfer_fixtures",
+          "pure_one_point_full_implies_two_point_full",
+          "pure_above_point_iff_has_falsum",
+          "pure_above_point_iff_entails_irrefl",
+          "pure_above_point_fixtures",
+          "forcesSingleton_holds_iff",
+          "forces_singleton_irrefl_of_two_points",
+          "transfers_above_point_of_entails_forces_singleton",
+          "forces_singleton_transfers_above_point",
+          "forces_singleton_not_entails_irrefl",
+          "forces_singleton_not_pure",
+          "forces_singleton_countermodel",
+          "forcesSingleton_holds_iff_of_decidableEq",
+          "transfers_above_point_iff",
+          "transfers_above_point_imp_entails_forces_singleton",
+          "bool_converse_fixture"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Logic/HornSoundnessTransfer.lean at sha256 11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
+            "sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5"
+          }
+        ]
+      },
+      "sha256": "af012091187feaa8b8692dbe5eb1d7836551dfd82f83d627df98cd35e36ab4f9"
     }
   ],
   "scoring_history": [
@@ -203,6 +280,57 @@
       "original_paths": [
         "lean4/HornSoundnessTransfer.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Math/Logic/HornSoundnessTransfer.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Logic/HornSoundnessTransfer.lean\",\n    \"sha256\": \"11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 453,\n    \"size_bytes\": 22111,\n    \"theorem_count\": 25,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 43\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Logic/HornSoundnessTransfer.lean\",\n      \"sha256\": \"11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
+          "sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 453,
+          "size_bytes": 22111,
+          "theorem_count": 25,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 43
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
+            "sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5"
+          }
+        ]
+      },
+      "sha256": "c15d29fa9a64e68e4776d21422b869e18d23ba24c073f83820b1e9ec2b433774"
     }
   ]
 }

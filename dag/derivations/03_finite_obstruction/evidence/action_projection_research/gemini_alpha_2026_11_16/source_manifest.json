@@ -19,13 +19,13 @@
   "inspected_sources": [
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/OmegaCodex/Recovery.lean",
+      "path": "fm/lean/Math/OmegaCodex/Recovery.lean",
       "sha256": "b8a5d83d66b31b76c718564b572f16885d066bd9ccae2c78d82f1a2f6de615af",
       "bytes": 14872
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/OmegaCodex/Bridge.lean",
+      "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
       "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f",
       "bytes": 20077
     },
@@ -37,55 +37,55 @@
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+      "path": "fm/lean/Math/WitnessedDifference/RelativePhaseWitness.lean",
       "sha256": "c7816aab7bf8b387e0a11416264aa94bfde5dbf9662d048c1ea97bb510b5dbb8",
       "bytes": 14353
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+      "path": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
       "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2",
       "bytes": 35950
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/RelativePhasePairing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/RelativePhasePairing.lean",
       "sha256": "fa1fa05cd5bf9dff23a727c60f311035d020e2333b5f9184563d5c0a6b6b3393",
       "bytes": 4812
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SectorCapacity.lean",
       "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934",
       "bytes": 7706
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/ResolvedRepairCapacity.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ResolvedRepairCapacity.lean",
       "sha256": "58e3d860055bcc19abab4f669f3c1133d806f61a2e30d8d278f15390db57adac",
       "bytes": 6530
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/SignedBellReconstruction.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SignedBellReconstruction.lean",
       "sha256": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826",
       "bytes": 9744
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/NoisyTriangleMarginals.lean",
+      "path": "fm/lean/Math/WitnessedDifference/NoisyTriangleMarginals.lean",
       "sha256": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
       "bytes": 5299
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/WitnessedDifference/BellFragmentBoundary.lean",
+      "path": "fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean",
       "sha256": "ece58c4dcf81d44656a291e7cea864adec62aae01d48a6041204378e812c84b0",
       "bytes": 3462
     },
     {
       "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
-      "path": "lean4/CHSHNormAdmission.lean",
+      "path": "fm/lean/CHSHNormAdmission.lean",
       "sha256": "3e0df03c41166afe952ff5770d9ec72d6a0353fe3d9709a07c34cb0494b9d9fd",
       "bytes": 10163
     },
@@ -116,7 +116,7 @@
     {
       "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
       "revision": "5938a7b5790900f4282162386898efcaea62b5b3",
-      "path": "lean4/CHSHNormAdmission.lean",
+      "path": "fm/lean/CHSHNormAdmission.lean",
       "sha256": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700"
     },
     {

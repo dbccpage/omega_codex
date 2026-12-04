@@ -1,6 +1,6 @@
 //! DER-16207 (`BOXSUBDIVISION`).
 //!
-//! Finite census of `lean4/WitnessedDifference/BoxSubdivision.lean`.
+//! Finite census of `fm/lean/BoxSubdivision.lean`.
 //! The Lean file is not changed. `locate_child`, `child_locate`, and
 //! `volume_conservation` stay there. This census does not range over every
 //! level. It does not state a smooth metric or a continuum limit.

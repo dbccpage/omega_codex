@@ -106,7 +106,7 @@
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #345 finite example; retain L3D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/Z4ModuleOperatorAlgebra.lean": {
+    "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean": {
       "sha256": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #346 finite example; retain L3D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -176,12 +176,12 @@
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #359 finite example; retain L2D and the documented open/conditional broad target. No general L4 qualification is claimed."
     },
-    "lean4/MajoranaOpenLindbladTransferEnvelope.lean": {
+    "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean": {
       "sha256": "155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #360 finite example; retain L2D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/MajoranaOpenEvidenceAdequacy.lean": {
+    "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean": {
       "sha256": "e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #361 finite example; retain L2D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -211,32 +211,32 @@
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #366 finite example; retain L3D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputationC2Step3NotWordStep.lean": {
+    "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean": {
       "sha256": "5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #367 finite example; retain L2D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputationC6Tm0OutputFormOpen.lean": {
+    "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean": {
       "sha256": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #368 finite example; retain L2D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputationC7FixedTargetOpen.lean": {
+    "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean": {
       "sha256": "35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #369 finite example; retain L2D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputationC8MinimalityFence.lean": {
+    "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean": {
       "sha256": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #370 finite example; retain L1D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputabilityDtm2InputRequestPlanned.lean": {
+    "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean": {
       "sha256": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #371 finite example; retain L1D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/CarrierAdmissionGate.lean": {
+    "fm/lean/Studies/CarrierAdmissionGate.lean": {
       "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
       "category": "finite_proof_example",
       "reason": "User-authorized on 2026-10-25: reviewed PR #372 finite example; retain L1D and the documented open/conditional broad target. No general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -251,22 +251,22 @@
       "sha256": "515389319bd41d8a4ed33375efafc1e42654552641b45a82430d30614b9bde4c",
       "reason": "User-authorized on 2026-10-25: additional reviewed PR #373 natural-number arithmetic slice; retain L3D and CONDITIONAL status. No continuous-time Stone theorem or general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/WittenPairing.lean": {
+    "fm/lean/Math/MathematicalPhysics/WittenPairing.lean": {
       "category": "finite_proof_example",
       "sha256": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
       "reason": "User-authorized on 2026-10-25: one of the five exact campaign pins approved in the reply \"Approve these five exact pins\". Retain honest L3D and original node status. Pairing is supplied by the shared spectral list; this does not derive that pairing from an arbitrary supercharge, spectral decomposition on a Hilbert space, the analytic exponential trace, or the ground-energy theorem. The full imported Witten-index statement remains open here. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/KitaevSectorBlock.lean": {
+    "fm/lean/Math/FermionSign/KitaevSectorBlock.lean": {
       "category": "finite_proof_example",
       "sha256": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
       "reason": "User-authorized on 2026-10-25: one of the five exact campaign pins approved in the reply \"Approve these five exact pins\". Retain honest L3D and original node status. This is one exact gauge-controlled hopping block. No honeycomb lattice, all plaquette operators, physical gauge projection, global flux-sector sum or sign-free sampling theorem is constructed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/LaughlinRootAmbiguity.lean": {
+    "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean": {
       "category": "finite_proof_example",
       "sha256": "aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9",
       "reason": "User-authorized on 2026-10-25: one of the five exact campaign pins approved in the reply \"Approve these five exact pins\". Retain honest L3D and original node status. The statistical exchange phase of Laughlin quasiholes requires the wavefunction, adiabatic transport and Berry connection, plus a branch/continuity convention. The algebraic non-uniqueness does not refute the Arovas-Schrieffer-Wilczek result. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ReportFiberDescent.lean": {
+    "fm/lean/Math/InformationTheory/ReportFiberDescent.lean": {
       "category": "finite_proof_example",
       "sha256": "10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237",
       "reason": "User-authorized on 2026-10-25: one of the five exact campaign pins approved in the reply \"Approve these five exact pins\". Retain honest L3D and original node status. The maps are declared. The result constructs no evaluator, permission grantor or physical authenticity test. The decoder is classical/noncomputable in general. Unused reports require no default value, and the empty case is included. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -291,22 +291,22 @@
       "sha256": "cd7f4e4e6124de5b4cbf24d392371e953ca23b74d7b28d877e14df0559d06a17",
       "reason": "User-authorized on 2026-10-25 after exact-source review of PR #377. Retain honest L3D and unchanged node status. Named assumptions and original broad obligations remain explicit; no general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/MajoranaLegacyCarrierRetraction.lean": {
+    "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean": {
       "category": "finite_proof_example",
       "sha256": "81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06",
       "reason": "User-authorized on 2026-10-25 after exact-source review of PR #382. Retain honest L2D and unchanged node status. Named assumptions and original broad obligations remain explicit; no general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputationC3NoFixedBound.lean": {
+    "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean": {
       "category": "finite_proof_example",
       "sha256": "3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12",
       "reason": "User-authorized on 2026-10-25 after exact-source review of PR #383. Retain honest L1D and unchanged node status. Named assumptions and original broad obligations remain explicit; no general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputationC7EncodedInstanceReduction.lean": {
+    "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean": {
       "category": "finite_proof_example",
       "sha256": "c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284",
       "reason": "User-authorized on 2026-10-25 after exact-source review of PR #384. Retain honest L2D and unchanged node status. Named assumptions and original broad obligations remain explicit; no general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/NoisyComputationViabilityCertificate.lean": {
+    "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean": {
       "category": "finite_proof_example",
       "sha256": "c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e",
       "reason": "User-authorized on 2026-10-25 after exact-source review of PR #385. Retain honest L2D and unchanged node status. Named assumptions and original broad obligations remain explicit; no general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -321,17 +321,17 @@
       "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e",
       "reason": "User-authorized on 2026-10-25 after exact-source review of PR #387. Retain honest L2D and unchanged node status. Named assumptions and original broad obligations remain explicit; no general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/L1MinkowskiSquareExpansion.lean": {
+    "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean": {
       "category": "finite_proof_example",
       "sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
       "reason": "User-authorized on 2026-10-25 after exact-source review of PR #388. Retain honest L3D and unchanged node status. Named assumptions and original broad obligations remain explicit; no general L4 qualification is claimed. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComplexFieldImport.lean": {
+    "fm/lean/Math/Algebra/ComplexFieldImport.lean": {
       "category": "finite_proof_example",
       "sha256": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
       "reason": "User-authorized exact source for reviewed PR #390. Retain honest L3D and IMPORTED_ASSUMPTION. This Gaussian-integer obstruction does not derive a complete complex field or a general spectral theorem. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/CircleU1Import.lean": {
+    "fm/lean/Math/GroupTheory/CircleU1Import.lean": {
       "category": "finite_proof_example",
       "sha256": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
       "reason": "User-authorized exact source for reviewed PR #391. Retain honest L1D and IMPORTED_ASSUMPTION. These sign, pair and cycle examples do not derive U(1), continuity or a circle selector. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -341,12 +341,12 @@
       "sha256": "e7f9d80c2edcf7fa3b94ae44f0a345c42ad37a37d91ad0c09c2b34a0c4b96514",
       "reason": "User-authorized exact source for reviewed PR #392. Retain honest L1D and CONDITIONAL. Fixed integer ceiling arithmetic only; no Rust receipt replay, refusal behavior, duality or broad target closure. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/BfCocycleObstruction.lean": {
+    "fm/lean/Math/Algebra/BfCocycleObstruction.lean": {
       "category": "finite_proof_example",
       "sha256": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#396 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/SignedTriangleSwitching.lean": {
+    "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean": {
       "category": "finite_proof_example",
       "sha256": "4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#397 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -356,12 +356,12 @@
       "sha256": "3a3d58657a3f1ce6a385da5e3afe1e74bbce3eb37257582f8359e197e9388fda",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#398 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ReggeFiniteAction.lean": {
+    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean": {
       "category": "finite_proof_example",
       "sha256": "86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#399 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ConstraintKernelProjector.lean": {
+    "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean": {
       "category": "finite_proof_example",
       "sha256": "daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#400 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -376,12 +376,12 @@
       "sha256": "c7b1a08231d1dc7417cf9b12e6f76b13f24c5dfb0e6e0aa0126e3f27d2bf8be6",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#394 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/GleasonImport.lean": {
+    "fm/lean/ProofChecks/GleasonImport.lean": {
       "category": "finite_proof_example",
       "sha256": "1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#395 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/MajoranaCosetWeightImport.lean": {
+    "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean": {
       "category": "finite_proof_example",
       "sha256": "4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#402 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -391,17 +391,17 @@
       "sha256": "ea58fdf4e63eb852f70a055f047a8ba8712236346847b1fa45582e5879731246",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#403 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/CptpClassImport.lean": {
+    "fm/lean/Math/QuantumInfo/CptpClassImport.lean": {
       "category": "finite_proof_example",
       "sha256": "41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#404 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ContinuousTimeImport.lean": {
+    "fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean": {
       "category": "finite_proof_example",
       "sha256": "0e012ae91f849150a046474fd241229c1fa78fc5dec8d71bfc000944fe90b68d",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#405 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ContinuumHilbertImport.lean": {
+    "fm/lean/ProofChecks/ContinuumHilbertImport.lean": {
       "category": "finite_proof_example",
       "sha256": "9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#406 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -431,12 +431,12 @@
       "sha256": "b864a81a1b53f2fbd8c94d77ee31217f7b487fec0470f158d1c79c9388422b14",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#411 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/KitaevChainImport.lean": {
+    "fm/lean/ProofChecks/KitaevChainImport.lean": {
       "category": "finite_proof_example",
       "sha256": "1a3b19e68a5eabbcc2e289a60aaa9f0ca22d0bf5ce93d4800d69a5813998b36f",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#412 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/FermionSignThetaTermComplexWeight.lean": {
+    "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean": {
       "category": "finite_proof_example",
       "sha256": "8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#413 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -451,17 +451,17 @@
       "sha256": "da0dd58b707e3ad0db825db42f1c1ccc92fbe7ee699cd14f74ebe2a800722ad4",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#415 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ThresholdTheoremImport.lean": {
+    "fm/lean/ProofChecks/ThresholdTheoremImport.lean": {
       "category": "finite_proof_example",
       "sha256": "b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#416 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/NoisyReversibleLimitsImport.lean": {
+    "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean": {
       "category": "finite_proof_example",
       "sha256": "69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#417 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/ComputabilityRiceTheoremImport.lean": {
+    "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean": {
       "category": "finite_proof_example",
       "sha256": "1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#418 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -476,7 +476,7 @@
       "sha256": "be968a778d98f66735c626d11be80db87270f5e7a4b4c79bc5b7cd9221e9e612",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#420 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/FiniteGroupPachner.lean": {
+    "fm/lean/Math/Algebra/FiniteGroupPachner.lean": {
       "category": "finite_proof_example",
       "sha256": "2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e",
       "reason": "Human authorized reviewed exact-hash finite-proof exceptions on 2026-10-26. PR#421 source and narrowed statement independently reviewed; retain honest completed L1-L3/D score, named assumptions and original open obligations. No runtime or general L4 exception. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -576,7 +576,7 @@
       "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef",
       "reason": "Explicit user approval: \"Approve these two exact pins\", for PRs #433\u2013#434. This PR applies only lean4/CampaignLqgProjectiveLimit.lean from that set; retain L3D and OPEN. Authorization: governance/approvals/approved_pr_434_continuum_exception_2026_10_26.json. The alphabet, discrete topology, product measurable structure, compatible finite probability laws and full-mass constraint premises are supplied. Physical LQG or complex spin-foam amplitudes are not shown to satisfy them. No triangulation refinement, manifold, semiclassical geometry, Einstein dynamics or physical cosmological constant is derived; the original node and physical routes remain OPEN/GAP. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/L1U1SelectorOtherSegment.lean": {
+    "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean": {
       "category": "finite_proof_example",
       "sha256": "e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430",
       "reason": "Explicit user reply: \"Approve these two exact pins\", for repaired PRs #435 and #439. This PR applies only lean4/CampaignL1U1SelectorOtherSegment.lean at honest L2D; original target OPEN. Authorization: governance/approvals/approved_pr435_exact_pin_20261026.json. Only the explicit modulo-7 carrier and its stated operations are covered. The Nat subtraction encoding agrees with integer subtraction only on the bounded residue domain. Selection of C or U(1), general prime or ring classification, cyclotomic fields, completion and continuity remain open; the older Gaussian-rational torsion result is retained separately. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -586,7 +586,7 @@
       "sha256": "13ecb8c5157328f1c4ab916d0ad64e2d8a8830c238262aa9d119e267c1948d0a",
       "reason": "Explicit user reply: \"Approve these two exact pins\", for repaired PRs #435 and #439. This PR applies only lean4/CampaignOpsLeanGap.lean at honest L1D; original target OPEN. Authorization: governance/approvals/approved_pr439_exact_pin_20261026.json. This one parity box does not establish the listed global-section/NCF equivalences, strong-contextuality criterion, Vorobev theorem, no-signalling coboundary equivalence, rational normalization or Rust Scenario refinement. The Lean sixteen lemma is arithmetic, not a type-cardinality theorem. The original OPS obligation remains OPEN. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/L1OrthogonalAdditivity.lean": {
+    "fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean": {
       "category": "finite_proof_example",
       "sha256": "d1efcb6a16253d9069632c564b0c5afdb7490adb5f5d6262a80653394e1f7555",
       "reason": "Explicit user reply: \"Approve this exact pin\", for reviewed PR #440; retain L2D and CONDITIONAL. Authorization: governance/approvals/approved_pr440_exact_pin_20261026.json. One nonsymmetric coefficient matrix; no Gram-matrix or arbitrary orthogonal-frame/projection-measure theorem. General sector additivity remains supplied. Entrywise off-diagonal zero needs symmetry (and in the Hermitian setting the stated real/imaginary sector hypotheses). Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
@@ -621,12 +621,12 @@
       "sha256": "5523235f3c108519dc4d758ae660a6d3a603b07b18febe5b3e1d43717c0a69de",
       "reason": "The maintainer requested that every open PR be reviewed, repaired and merged on 2026-10-26. Authorization: governance/approvals/approved_pr451_exact_pins_20261026.json. Retain L2D and OPEN: this is a finite natural-number cubic calculation, not a tetron-homology derivation. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/L1SignedPermutationGauge.lean": {
+    "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean": {
       "category": "finite_proof_example",
       "sha256": "e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65",
       "reason": "The maintainer requested that every open PR be reviewed, repaired and merged on 2026-10-26. Authorization: governance/approvals/approved_pr453_exact_pins_20261026.json. Retain L2D and OPEN: this is the two-coordinate signed-permutation shadow, not a general gauge classification. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."
     },
-    "lean4/L1ReplicaScale.lean": {
+    "fm/lean/Math/Analysis/L1ReplicaScale.lean": {
       "category": "finite_proof_example",
       "sha256": "1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82",
       "reason": "The maintainer requested that every open PR be reviewed, repaired and merged on 2026-10-26. Authorization: governance/approvals/approved_pr455_exact_pins_20261026.json. Retain L2D and OPEN: this is finite Nat replica arithmetic, not a derivation of replica extensivity or l1 selection. Path and digest rebound on 2026-10-27 after the maintainer-authorized module rename (lean4/RENAMES.json); score unchanged."

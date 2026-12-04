@@ -1,5 +1,5 @@
 //! Exact verification tests for `omega_codex_kernels::spine::information::operational_inner_splitting`
-//! (`DER-12308`, mirroring `lean4/WitnessedDifference/OperationalInnerSplitting.lean`).
+//! (`DER-12308`, mirroring `fm/lean/Math/WitnessedDifference/OperationalInnerSplitting.lean`).
 
 use num_rational::Ratio;
 use omega_codex_kernels::spine::information::inner_bookkeeping::{

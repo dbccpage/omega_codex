@@ -34,11 +34,11 @@ Step.map and Reach.map are by induction on the reach; Step.exists_of_map shows a
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::Step.map`
-- `lean4/GenesisComputation.lean::Reach.map`
-- `lean4/GenesisComputation.lean::Reach.of_map`
-- `lean4/GenesisComputation.lean::Step.exists_of_map`
-- `lean4/GenesisComputation.lean::Reach.exists_of_map`
+- `fm/lean/Studies/GenesisComputation.lean::Step.map`
+- `fm/lean/Studies/GenesisComputation.lean::Reach.map`
+- `fm/lean/Studies/GenesisComputation.lean::Reach.of_map`
+- `fm/lean/Studies/GenesisComputation.lean::Step.exists_of_map`
+- `fm/lean/Studies/GenesisComputation.lean::Reach.exists_of_map`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::map_marks`
@@ -62,4 +62,4 @@ Step.map and Reach.map are by induction on the reach; Step.exists_of_map shows a
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:68-74`
-  - `lean4/GenesisComputation.lean:308-348`
+  - `fm/lean/Studies/GenesisComputation.lean:308-348`

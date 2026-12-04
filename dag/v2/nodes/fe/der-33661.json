@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/CycleSumSlots.lean",
+      "file": "fm/lean/Math/Reasoning/CycleSumSlots.lean",
       "kind": "lean_decl",
       "module": "Reasoning.CycleSumSlots",
       "receipt_path": "dag/derivations/integration/agent2_grade_two_first20/CycleSumSlots.json",

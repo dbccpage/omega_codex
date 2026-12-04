@@ -204,7 +204,7 @@
       "transfer": "source and historical package"
     },
     {
-      "path": "lean4/BfCocycleObstruction.lean",
+      "path": "fm/lean/Math/Algebra/BfCocycleObstruction.lean",
       "stage_citations": [
         {
           "id": "FSP-BF-2GROUP-SIGN-CLAIM",
@@ -253,7 +253,7 @@
       "companion": "lean4/BfCocycleObstruction.contract.score.yaml"
     },
     {
-      "path": "lean4/ConstraintKernelProjector.lean",
+      "path": "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean",
       "stage_citations": [
         {
           "id": "FSP-DISCRETE-WDW-CONSTRAINT",
@@ -317,7 +317,7 @@
       "companion": "lean4/ConstraintKernelProjector.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignHubbardProtected.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean",
       "stage_citations": [
         {
           "id": "FSP-HUBBARD-PROTECTED-REPRESENTATIONS",
@@ -362,7 +362,7 @@
       "companion": "lean4/FermionSignHubbardProtected.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignImaginaryMuRealDet.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
       "stage_citations": [
         {
           "id": "FSP-IMAGINARY-MU-REAL-DET",
@@ -416,7 +416,7 @@
       "companion": "lean4/FermionSignImaginaryMuRealDet.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignLatticeAnomalyInflow.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean",
       "stage_citations": [
         {
           "id": "FSP-LATTICE-ANOMALY-INFLOW",
@@ -476,7 +476,7 @@
       "companion": "lean4/FermionSignLatticeAnomalyInflow.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignLatticeWessZuminoSusy.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean",
       "stage_citations": [
         {
           "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
@@ -635,7 +635,7 @@
       "companion": "lean4/FermionSignLatticeWessZuminoSusy.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignQcdChemicalPotentialDet.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean",
       "stage_citations": [
         {
           "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
@@ -749,7 +749,7 @@
       "companion": "lean4/FermionSignQcdChemicalPotentialDet.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignSu2AdjointRealDet.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean",
       "stage_citations": [
         {
           "id": "FSP-SU2-ADJOINT-REAL-DET",
@@ -857,7 +857,7 @@
       "companion": "lean4/FermionSignSu2AdjointRealDet.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignThetaTermComplexWeight.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean",
       "stage_citations": [
         {
           "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
@@ -999,7 +999,7 @@
       "companion": "lean4/FermionSignThetaTermComplexWeight.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignU1WilsonAction.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean",
       "stage_citations": [
         {
           "id": "FSP-U1-WILSON-ACTION",
@@ -1078,7 +1078,7 @@
       "companion": "lean4/FermionSignU1WilsonAction.contract.score.yaml"
     },
     {
-      "path": "lean4/FermionSignWilsonDiracGamma5.lean",
+      "path": "fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean",
       "stage_citations": [],
       "receipts": [
         {
@@ -1108,7 +1108,7 @@
       "companion": "lean4/FermionSignWilsonDiracGamma5.contract.score.yaml"
     },
     {
-      "path": "lean4/FiniteGroupPachner.lean",
+      "path": "fm/lean/Math/Algebra/FiniteGroupPachner.lean",
       "stage_citations": [
         {
           "id": "FSP-PACHNER-INVARIANCE-CLAIM",
@@ -1209,7 +1209,7 @@
       "companion": "lean4/FiniteGroupPachner.contract.score.yaml"
     },
     {
-      "path": "lean4/FoliatedFracton2Gauge.lean",
+      "path": "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean",
       "stage_citations": [
         {
           "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
@@ -1290,7 +1290,7 @@
       "companion": "lean4/FoliatedFracton2Gauge.contract.score.yaml"
     },
     {
-      "path": "lean4/FQCD/StrongCouplingAreaLaw.lean",
+      "path": "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean",
       "stage_citations": [
         {
           "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
@@ -1337,7 +1337,7 @@
       "companion": "lean4/FQCD/StrongCouplingAreaLaw.contract.score.yaml"
     },
     {
-      "path": "lean4/KitaevSectorBlock.lean",
+      "path": "fm/lean/Math/FermionSign/KitaevSectorBlock.lean",
       "stage_citations": [
         {
           "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
@@ -1391,7 +1391,7 @@
       "companion": "lean4/KitaevSectorBlock.contract.score.yaml"
     },
     {
-      "path": "lean4/LaughlinRootAmbiguity.lean",
+      "path": "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean",
       "stage_citations": [
         {
           "id": "FSP-LAUGHLIN-EXCHANGE-PHASE",
@@ -1425,7 +1425,7 @@
       "companion": "lean4/LaughlinRootAmbiguity.contract.score.yaml"
     },
     {
-      "path": "lean4/MajoranaCliffordParity.lean",
+      "path": "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean",
       "stage_citations": [
         {
           "id": "FSP-MAJORANA-CLIFFORD-PARITY",
@@ -1483,7 +1483,7 @@
       "companion": "lean4/MajoranaCliffordParity.contract.score.yaml"
     },
     {
-      "path": "lean4/MeronCharacter.lean",
+      "path": "fm/lean/Math/FermionSign/MeronCharacter.lean",
       "stage_citations": [
         {
           "id": "FSP-MERON-CHARACTER-CANCELLATION",
@@ -1509,7 +1509,7 @@
       "companion": "lean4/MeronCharacter.contract.score.yaml"
     },
     {
-      "path": "lean4/ReggeFiniteAction.lean",
+      "path": "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean",
       "stage_citations": [
         {
           "id": "FSP-REGGE-DEFICIT-ACTION",
@@ -1559,7 +1559,7 @@
       "companion": "lean4/ReggeFiniteAction.contract.score.yaml"
     },
     {
-      "path": "lean4/SignedTriangleSwitching.lean",
+      "path": "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean",
       "stage_citations": [
         {
           "id": "FSP-COBORDISM-INTRINSIC-SIGN",
@@ -1613,7 +1613,7 @@
       "companion": "lean4/SignedTriangleSwitching.contract.score.yaml"
     },
     {
-      "path": "lean4/SwitchingNormalForm.lean",
+      "path": "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean",
       "stage_citations": [
         {
           "id": "FSP-SWITCHING-NORMAL-FORM",
@@ -1656,7 +1656,7 @@
       "companion": "lean4/SwitchingNormalForm.contract.score.yaml"
     },
     {
-      "path": "lean4/WittenPairing.lean",
+      "path": "fm/lean/Math/MathematicalPhysics/WittenPairing.lean",
       "stage_citations": [
         {
           "id": "FSP-WITTEN-INDEX-INVARIANCE",

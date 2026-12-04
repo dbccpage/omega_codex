@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/ProjectorSectors.lean",
+  "source": "fm/lean/Reasoning/ProjectorSectors.lean",
   "source_sha256": "ee9a4dd9cf6be9b67cf2f437af166bbf9070da5d763f0e3a8344b3f31a09120f",
   "direct_imports": {
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",

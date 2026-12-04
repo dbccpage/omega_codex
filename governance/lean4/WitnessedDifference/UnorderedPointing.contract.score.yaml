@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/UnorderedPointing.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/UnorderedPointing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
       "sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/UnorderedPointing.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/UnorderedPointing.lean",
+        "path": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
         "sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/UnorderedPointing.lean (100 lines, 4339 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/UnorderedPointing.lean (100 lines, 4339 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -76,10 +76,51 @@
         ]
       },
       "sha256": "331d8a639a85231d5f465643a94a94a08756acb614522326f62ed1c8a41bdcc3"
+    },
+    {
+      "bytes": 1250,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/UnorderedPointing.lean\",\n    \"sha256\": \"efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/UnorderedPointing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/UnorderedPointing.lean\",\n      \"sha256\": \"efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/UnorderedPointing.lean (100 lines, 4339 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"UHom\",\n    \"uhom_ext\",\n    \"not_ne_self\",\n    \"no_initial_unordered\",\n    \"uhom_ordered_of_oneway\",\n    \"d2_initial_unordered_oneway\",\n    \"s2_id_ne_swap\",\n    \"d2_swap_not_uhom\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
+          "sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/UnorderedPointing.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
+            "sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/UnorderedPointing.lean (100 lines, 4339 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "UHom",
+          "uhom_ext",
+          "not_ne_self",
+          "no_initial_unordered",
+          "uhom_ordered_of_oneway",
+          "d2_initial_unordered_oneway",
+          "s2_id_ne_swap",
+          "d2_swap_not_uhom"
+        ]
+      },
+      "sha256": "697d5141e19e81922fb21722ece0b7d528e82e62c30e50339cf0e99d27bed9d3"
     }
   ],
-  "current_contract": "331d8a639a85231d5f465643a94a94a08756acb614522326f62ed1c8a41bdcc3",
-  "current_scoring": "8e7b2017f07ea4a9b7f9c78bdf25f467051c9c931de01fbdc3e2b5c550cf0fb2",
+  "current_contract": "697d5141e19e81922fb21722ece0b7d528e82e62c30e50339cf0e99d27bed9d3",
+  "current_scoring": "18a239342efe6697b9c99aa337598cd7eb0a6d6d5ff6456eda7f6a6e14df86f2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -133,6 +174,56 @@
         "score_token": null
       },
       "sha256": "8e7b2017f07ea4a9b7f9c78bdf25f467051c9c931de01fbdc3e2b5c550cf0fb2"
+    },
+    {
+      "bytes": 1047,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/UnorderedPointing.lean\",\n    \"sha256\": \"efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/UnorderedPointing.lean\",\n      \"sha256\": \"efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 100,\n    \"size_bytes\": 4339,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
+          "sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
+            "sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 100,
+          "size_bytes": 4339,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "18a239342efe6697b9c99aa337598cd7eb0a6d6d5ff6456eda7f6a6e14df86f2"
     }
   ]
 }

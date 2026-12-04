@@ -35,7 +35,7 @@ Lean-compiled; axioms propext, Quot.sound
 
 ### Lean 4 Theorems
 - `lean4/HilbertWalkGleasonFin.lean::finite_gauss_matrix_algebra`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/matrix_recovery.rs::verify_t17_rank_and_deficiency`

@@ -20,7 +20,7 @@
       {
         "module": "LaughlinRootAmbiguity",
         "dag_node": "FSP-LAUGHLIN-EXCHANGE-PHASE",
-        "source": "lean4/LaughlinRootAmbiguity.lean",
+        "source": "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean",
         "sha256": "aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9",
         "sha256_after_build": "aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9",
         "source_unchanged_during_build": true,

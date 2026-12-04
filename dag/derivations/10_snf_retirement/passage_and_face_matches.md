@@ -20,10 +20,10 @@ Run from the repository root using its pinned Lean 4.33.0. A clean output direct
 out=$(mktemp -d)
 mkdir -p "$out/WitnessedDifference" "$out/SnfRetirement"
 export LEAN_PATH="$out"
-lean -o "$out/PrimitiveDifference.olean" lean4/PrimitiveDifference.lean
-lean -o "$out/WitnessedDifference/PrimitivePassage.olean" lean4/WitnessedDifference/PrimitivePassage.lean
-lean -o "$out/SnfRetirement/BqnfSlice.olean" lean4/SnfRetirement/BqnfSlice.lean
-lean lean4/DerivationSources/N10SnfRetirement/PassageAndFaceContracts.lean
+lean -o "$out/PrimitiveDifference.olean" fm/lean/PrimitiveDifference.lean
+lean -o "$out/WitnessedDifference/PrimitivePassage.olean" fm/lean/WitnessedDifference/PrimitivePassage.lean
+lean -o "$out/SnfRetirement/BqnfSlice.olean" fm/lean/Math/SnfRetirement/BqnfSlice.lean
+lean fm/lean/ProofChecks/DerivationSources/N10SnfRetirement/PassageAndFaceContracts.lean
 ```
 
 Each of the five contract theorems uses `propext` and `Quot.sound` in the pinned toolchain. The three finite counterexamples reduce by `decide`.

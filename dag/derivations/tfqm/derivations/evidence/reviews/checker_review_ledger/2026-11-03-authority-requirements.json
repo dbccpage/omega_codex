@@ -8,7 +8,7 @@
     "checks/independent/auth-dtm2-input-request-planned.py": {
       "role": "Bounded request-envelope codec with immutable framing value object, explicit token/length budgets and Railway decoding",
       "profile": "Exact",
-      "origin": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+      "origin": "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean",
       "cost": "At most 4096 encoded tokens, each at most 4096 bits. Snapshot admission, encoding and decoding take O(n) token operations/storage, with no iteration proportional to fuel and no evaluator. Header/fuel/machine length occupy three tokens; combined payload is at most 4093.",
       "groups": [
         {
@@ -97,7 +97,7 @@
     "checks/independent/auth-rice-theorem-import.py": {
       "role": "Finite semantics aggregate with validated immutable behavior tables, stable behavioral quotients and checked descent of Boolean code predicates",
       "profile": "Exact",
-      "origin": "lean4/ComputabilityRiceTheoremImport.lean",
+      "origin": "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean",
       "cost": "At most 64 code rows and 32 carrier points; at most 2048 small integer entries. Admission and identity comparisons cost O(c*n). Stable grouping uses expected O(c*n) tuple hashing and O(c*n) storage, with a bounded O(c*c*n) worst case for hash collisions. Property descent costs O(c) after grouping. No infinite-language quantification or evaluation is implemented.",
       "groups": [
         {
@@ -220,7 +220,7 @@
     "checks/independent/authf-carrier-admission-gate.py": {
       "role": "Source-bound direct-candidate ceiling verifier with schema/identity admission, immutable status value object, bounded JSON lifecycle and Railway verification",
       "profile": "Non-Numeric",
-      "origin": "lean4/CarrierAdmissionGate.lean",
+      "origin": "fm/lean/Studies/CarrierAdmissionGate.lean",
       "cost": "Reads at most 1 MiB plus one overflow byte exactly once and scans O(bytes) with constant scanner state. JSON is bounded to 128 nested containers before parsing; candidate selection visits at most 64 entries. File handles close before record verification. SHA-256 binds the same bytes parsed, not a later file reread.",
       "groups": [
         {

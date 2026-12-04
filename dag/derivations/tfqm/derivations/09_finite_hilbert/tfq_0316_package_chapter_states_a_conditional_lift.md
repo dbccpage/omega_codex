@@ -26,8 +26,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/FiniteDensity.lean`](../../lean4/)
-- [`lean4/DualWitness.lean`](../../lean4/)
+- [`fm/lean/Math/QuantumInfo/FiniteDensity.lean`](../../lean4/)
+- [`fm/lean/Math/QuantumInfo/DualWitness.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers
 *Computational witness tracked under `theory_of_finite_qm` crate.*

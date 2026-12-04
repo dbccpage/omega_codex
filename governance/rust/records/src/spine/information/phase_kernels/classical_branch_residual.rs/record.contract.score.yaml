@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-11514 (`OWE-3012..3018`). Classical-branch residual and Madelung identity over `Q(i)[[x]]`. Mirrors `lean4/PhaseKernels/ClassicalBranchResidual.lean`: - exact formal power series over `Q(i...",
+    "purpose": "DER-11514 (`OWE-3012..3018`). Classical-branch residual and Madelung identity over `Q(i)[[x]]`. Mirrors `fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean`: - exact formal power series over `Q(i...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "rat_i64",
@@ -83,9 +83,54 @@
         ]
       },
       "sha256": "5e92163c78ed5a8ccbb957a0f2ecaea9bf3e8b3c8cd980ccc51574a4ede30cd0"
+    },
+    {
+      "bytes": 1400,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs\",\n    \"sha256\": \"8c7f5512fa50fce973caaee6bd1bf8ac455ca2fdd78918e21ae901ad7efa77cd\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-classical_branch_residual.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11514 (`OWE-3012..3018`). Classical-branch residual and Madelung identity over `Q(i)[[x]]`. Mirrors `fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean`: - exact formal power series over `Q(i...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rat_i64\",\n    \"rat_frac\",\n    \"qi_real\",\n    \"qi_imag\",\n    \"TruncSeriesQi\",\n    \"gauss_series\",\n    \"stationary_schrod_residual\",\n    \"local_dirichlet\",\n    \"discrete_laplacian\",\n    \"zero\",\n    \"constant\",\n    \"add\",\n    \"sub\",\n    \"scale\",\n    \"mul\",\n    \"deriv\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs",
+          "sha256": "8c7f5512fa50fce973caaee6bd1bf8ac455ca2fdd78918e21ae901ad7efa77cd"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-classical_branch_residual.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11514 (`OWE-3012..3018`). Classical-branch residual and Madelung identity over `Q(i)[[x]]`. Mirrors `fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean`: - exact formal power series over `Q(i...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rat_i64",
+          "rat_frac",
+          "qi_real",
+          "qi_imag",
+          "TruncSeriesQi",
+          "gauss_series",
+          "stationary_schrod_residual",
+          "local_dirichlet",
+          "discrete_laplacian",
+          "zero",
+          "constant",
+          "add",
+          "sub",
+          "scale",
+          "mul",
+          "deriv"
+        ]
+      },
+      "sha256": "31f4efb7cbfe6465fbea0d45f8bb55ec542ec4c1c7343036bb4b87ca1cc1b68f"
     }
   ],
-  "current_contract": "5e92163c78ed5a8ccbb957a0f2ecaea9bf3e8b3c8cd980ccc51574a4ede30cd0",
+  "current_contract": "31f4efb7cbfe6465fbea0d45f8bb55ec542ec4c1c7343036bb4b87ca1cc1b68f",
   "current_scoring": "3871c0715dd4f41b2d7f739d8506a533f39ea358b8eb325307c6160c38e0bf15",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -10,7 +10,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/FamilyClosureNaturality.lean", "FamilyClosureNaturalityMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/FamilyClosureNaturality.lean", "FamilyClosureNaturalityMutant.lean");
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

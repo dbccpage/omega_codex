@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Target3NormalizedTriples.lean",
+  "artifact": "fm/lean/Tfqm/Target3NormalizedTriples.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Target3NormalizedTriples.lean",
+      "path": "fm/lean/Tfqm/Target3NormalizedTriples.lean",
       "sha256": "24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0",
       "language": "Lean 4"
     },
@@ -31,7 +31,7 @@
       "target_3_regular_corner_grand_synthesis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Target3NormalizedTriples.lean at sha256 24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/Target3NormalizedTriples.lean at sha256 24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -40,7 +40,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Target3NormalizedTriples.lean",
+        "path": "fm/lean/Tfqm/Target3NormalizedTriples.lean",
         "sha256": "24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0"
       }
     ]
@@ -229,10 +229,61 @@
       "original_paths": [
         "lean4/Tfqm/Target3NormalizedTriples.lean"
       ]
+    },
+    {
+      "bytes": 1687,
+      "original_paths": [
+        "fm/lean/Tfqm/Target3NormalizedTriples.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Target3NormalizedTriples.lean\",\n    \"sha256\": \"24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Target3NormalizedTriples\",\n  \"symbols\": [\n    \"ConcreteNormalizedTriple\",\n    \"normalized_triple_identity_base\",\n    \"transition_scaling_integer_receipt\",\n    \"extractSubmatrix3\",\n    \"extractCanonicalCorner\",\n    \"extractCornerParameters\",\n    \"corner_param_extraction_identity\",\n    \"corner_matrix_det_eq_poly\",\n    \"regular_chart_iff_det_nonzero\",\n    \"regular_chart_isolates_zero_denominator\",\n    \"CornerSingularCondition\",\n    \"regular_chart_iff_not_singular\",\n    \"ColumnPhasePreservesCHM\",\n    \"ColumnPhasesPreserveTransition\",\n    \"RegularCornerTripleWitness\",\n    \"make_regular_corner_witness\",\n    \"target_3_regular_corner_grand_synthesis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/Target3NormalizedTriples.lean at sha256 24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Target3NormalizedTriples.lean\",\n      \"sha256\": \"24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Target3NormalizedTriples.lean",
+          "sha256": "24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Target3NormalizedTriples",
+        "symbols": [
+          "ConcreteNormalizedTriple",
+          "normalized_triple_identity_base",
+          "transition_scaling_integer_receipt",
+          "extractSubmatrix3",
+          "extractCanonicalCorner",
+          "extractCornerParameters",
+          "corner_param_extraction_identity",
+          "corner_matrix_det_eq_poly",
+          "regular_chart_iff_det_nonzero",
+          "regular_chart_isolates_zero_denominator",
+          "CornerSingularCondition",
+          "regular_chart_iff_not_singular",
+          "ColumnPhasePreservesCHM",
+          "ColumnPhasesPreserveTransition",
+          "RegularCornerTripleWitness",
+          "make_regular_corner_witness",
+          "target_3_regular_corner_grand_synthesis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/Target3NormalizedTriples.lean at sha256 24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Target3NormalizedTriples.lean",
+            "sha256": "24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0"
+          }
+        ]
+      },
+      "sha256": "467136f026944f6a3cd8d8523ec26e0e6a03e6facba0276fac7f69f1707526eb"
     }
   ],
-  "current_contract": "32ae21f3d4630c6bcfb00ff03d23e9a6fade736e9319f9f72dc8bc7a2b0eae7b",
-  "current_scoring": "9d66f8c1e30ad35df089205ca68402d8ad53915506fbf5671d05aa0dc400a35e",
+  "current_contract": "467136f026944f6a3cd8d8523ec26e0e6a03e6facba0276fac7f69f1707526eb",
+  "current_scoring": "7fe29c47697add5f0f1343db22f30cf8a6723d1aa0828d666dda67eaea8445f5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -448,6 +499,57 @@
       "original_paths": [
         "lean4/Tfqm/Target3NormalizedTriples.lean"
       ]
+    },
+    {
+      "bytes": 1167,
+      "original_paths": [
+        "fm/lean/Tfqm/Target3NormalizedTriples.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Target3NormalizedTriples.lean\",\n    \"sha256\": \"24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 220,\n    \"size_bytes\": 8598,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 17\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Target3NormalizedTriples.lean\",\n      \"sha256\": \"24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Target3NormalizedTriples.lean",
+          "sha256": "24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 220,
+          "size_bytes": 8598,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 17
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Target3NormalizedTriples.lean",
+            "sha256": "24f68df922155cc6f8ea73d22c88e6658b361a608da53dacb609101bcab430c0"
+          }
+        ]
+      },
+      "sha256": "7fe29c47697add5f0f1343db22f30cf8a6723d1aa0828d666dda67eaea8445f5"
     }
   ]
 }

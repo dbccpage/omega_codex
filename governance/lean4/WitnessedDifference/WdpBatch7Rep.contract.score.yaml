@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/WdpBatch7Rep.lean",
+  "artifact": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/WdpBatch7Rep.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean",
       "sha256": "d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WdpBatch7Rep.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/WdpBatch7Rep.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean",
         "sha256": "d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/WdpBatch7Rep.lean (19 lines, 1039 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean (19 lines, 1039 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -58,10 +58,42 @@
         "symbols": []
       },
       "sha256": "d4f6a5b49d1a075340935301e0bca56b8406d415768460fb8af6a8fff680dbc9"
+    },
+    {
+      "bytes": 1063,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean\",\n    \"sha256\": \"d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/WdpBatch7Rep.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean\",\n      \"sha256\": \"d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean (19 lines, 1039 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean",
+          "sha256": "d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WdpBatch7Rep.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean",
+            "sha256": "d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean (19 lines, 1039 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "037b199a2863a7a497b2151b4fbc7a6b3d0601de4be9be28ca84965f49f83e38"
     }
   ],
-  "current_contract": "d4f6a5b49d1a075340935301e0bca56b8406d415768460fb8af6a8fff680dbc9",
-  "current_scoring": "439979d3b74ec280480d5ab0b9868fd84b597f13b653da5b561a04734b6d4cb7",
+  "current_contract": "037b199a2863a7a497b2151b4fbc7a6b3d0601de4be9be28ca84965f49f83e38",
+  "current_scoring": "6d25962f55208529c51c0edcb1fde5e68b514bee05138e8dc3eb87b7092ba6a4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -115,6 +147,56 @@
         "score_token": null
       },
       "sha256": "439979d3b74ec280480d5ab0b9868fd84b597f13b653da5b561a04734b6d4cb7"
+    },
+    {
+      "bytes": 1050,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean\",\n    \"sha256\": \"d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean\",\n      \"sha256\": \"d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 19,\n    \"size_bytes\": 1039,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean",
+          "sha256": "d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean",
+            "sha256": "d0f2f4b1d759578cf4522e6cc260545e7a63442cf9916762147ce1a6548c668d"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 19,
+          "size_bytes": 1039,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "6d25962f55208529c51c0edcb1fde5e68b514bee05138e8dc3eb87b7092ba6a4"
     }
   ]
 }

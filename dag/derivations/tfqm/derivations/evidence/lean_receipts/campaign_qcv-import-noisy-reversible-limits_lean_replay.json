@@ -20,7 +20,7 @@
       {
         "module": "NoisyReversibleLimitsImport",
         "dag_node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
-        "source": "lean4/NoisyReversibleLimitsImport.lean",
+        "source": "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean",
         "sha256": "69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e",
         "sha256_after_build": "69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e",
         "source_unchanged_during_build": true,

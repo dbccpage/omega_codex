@@ -10,7 +10,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/AdjointProbing.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/AdjointProbing.lean";
 const STEM: &str = "AdjointProbing";
 
 /// (label, original text, mutated text)

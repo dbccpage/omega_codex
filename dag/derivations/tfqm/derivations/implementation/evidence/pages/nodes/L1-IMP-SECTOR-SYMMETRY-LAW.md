@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/L1SectorSymmetry.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean`
 
-- file: [lean4/L1SectorSymmetry.lean](../../../../../../lean4/L1SectorSymmetry.lean)
+- file: [fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean](../../../../../../lean4/L1SectorSymmetry.lean)
 - sha256 (`bytes`): `0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json (L1SectorSymmetry), record TFQ-1001
 - replay: `verified`
@@ -137,9 +137,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/PermutationUnitary.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/PermutationUnitary.lean`
 
-- file: [lean4/PermutationUnitary.lean](../../../../../../lean4/PermutationUnitary.lean)
+- file: [fm/lean/Math/LinearAlgebra/PermutationUnitary.lean](../../../../../../lean4/PermutationUnitary.lean)
 - sha256 (`bytes`): `7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263`
 - cited in: node.lean, node.source, record TFQ-1001
 - replay: `verified`
@@ -152,9 +152,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/SectorFormHermitian.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean`
 
-- file: [lean4/SectorFormHermitian.lean](../../../../../../lean4/SectorFormHermitian.lean)
+- file: [fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean](../../../../../../lean4/SectorFormHermitian.lean)
 - sha256 (`bytes`): `0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1`
 - cited in: node.lean, record TFQ-1001
 - replay: `verified`

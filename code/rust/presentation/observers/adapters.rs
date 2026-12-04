@@ -5,7 +5,7 @@ use super::finite::{factor_through, fiber_constant, Res};
 use std::collections::BTreeMap;
 
 // ---------------------------------------------------------------------------
-// DER-59, TFQ-0638 — `lean4/WitnessedDifference/ObserverAdapterCompleteness.lean`.
+// DER-59, TFQ-0638 — `fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean`.
 // Mirrors `FiberConstant`, `PartialFiberMatch`, `JointImage`,
 // `jointCompletion`, and `unique_factorization_iff`, `tuple_map_onto`,
 // `mapped_partial_eq_iff`, `adapted_undefined_iff`,
@@ -171,7 +171,7 @@ pub fn admitted_recovery<V: Ord + Clone, L: Eq + Clone>(
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0636 — `lean4/WitnessedDifference/LegacyObserverAdapters.lean`.
+// TFQ-0636 — `fm/lean/WitnessedDifference/LegacyObserverAdapters.lean`.
 // Mirrors `MemoryPacket`, `staticMemory`, `togglingMemory`, `eraseUpdates`,
 // and `repair_invariance_iff_annihilates`, `erased_packets_identical`,
 // `actual_packets_distinct`, `no_recovery_after_update_erasure`,
@@ -291,7 +291,7 @@ pub fn reaccess(
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0637 — `lean4/WitnessedDifference/PolicyObserverAdapter.lean`.
+// TFQ-0637 — `fm/lean/WitnessedDifference/PolicyObserverAdapter.lean`.
 // Mirrors `LowerBound`, `IsInfimum`, `directedComparison`, and
 // `lowerBound_reindex_iff`, `infimum_reindex_iff`, `infimum_unique`,
 // `gauge_evaluation_invariant`, `status_requires_declared_terminalizer`,

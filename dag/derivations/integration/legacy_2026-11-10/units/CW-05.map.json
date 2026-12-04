@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the image-restricted, choice-free form (DER-11, TFQ-0626); same as CW-00/query-iff-fiber-constant."
@@ -52,7 +52,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
    },
    "verdict": "DUPLICATE",
    "reason": "Concrete instance of the equal-report/opposite-decision lemma; worth only as a named fixture (slice 3)."
@@ -86,7 +86,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
    },
    "verdict": "REFERENCE",
    "reason": "Holds by rfl from the chosen definitions; Omega's separation lemma plus registry L57-research-00/scoped-sound-authorization cover the content."
@@ -222,7 +222,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/OccurrenceLadder.lean:bit_cuts_incomparable"
+    "ref": "fm/lean/Studies/OccurrenceLadder.lean:bit_cuts_incomparable"
    },
    "verdict": "DUPLICATE",
    "reason": "Parity not determined by either bit is Omega's bit_cuts_incomparable; task-switch reading is CW-00/task-switch-retention-option-value."
@@ -238,7 +238,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/OccurrenceLadder.lean:constant_readout_witnesses_nothing"
+    "ref": "fm/lean/Studies/OccurrenceLadder.lean:constant_readout_witnesses_nothing"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves a constant readout witnesses no nontrivial distinction."
@@ -255,7 +255,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as CW-00/forward-transcript-nonidentifiability."
@@ -388,7 +388,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
    },
    "verdict": "DUPLICATE",
    "reason": "Standard descent fact; Omega has it choice-free."
@@ -422,7 +422,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:declared_run_iff_replay (replay), evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:declared_run_iff_replay (replay), evaluation_does_not_determine_authorization"
    },
    "verdict": "REFERENCE",
    "reason": "Engineering harness; formal content already in Omega; hash-chain truncation is CW-02/ledger-truncation-invisible."
@@ -507,7 +507,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_residual_lower_bound,tri_residual_at_witness"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_residual_lower_bound,tri_residual_at_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Exactly Omega's triangle dual-certificate lower bound and witness."
@@ -524,7 +524,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:scaledHadamard (gate only, no collision lemma)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:scaledHadamard (gate only, no collision lemma)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Integer form (1,1),(1,-1) under scaledHadamard gives (2,0),(0,2): a phase-loss report collision Omega lacks; 2-3 decide lemmas."
@@ -637,7 +637,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ActionSufficiency.lean",
+    "fm/lean/Math/WitnessedDifference/ActionSufficiency.lean",
     "docs/wdp_action_sufficiency_verification.json",
     "dag node NEW-A01"
    ],
@@ -729,7 +729,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (append) or PhaseLossCollision.lean"
+    "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (append) or PhaseLossCollision.lean"
    ],
    "dag_attach": [
     "IMG-04"

@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (rules only erase separations; no bit-level blindness lemma)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separableWithRules_implies_separable4 (rules only erase separations; no bit-level blindness lemma)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the one-direction rule-erasure bridge but no exact statement of where rules erase it; state it over derivableWithRules/plug4."
@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (converse not refuted in Omega)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separableWithRules_implies_separable4 (converse not refuted in Omega)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Gives the missing countermodel to the converse of separableWithRules_implies_separable4 on a concrete Regime4."
@@ -150,7 +150,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:quotient_refinement_from_one, regimeRefinementRun4_round_bound (DER-08, DER-24)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:quotient_refinement_from_one, regimeRefinementRun4_round_bound (DER-08, DER-24)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same bound m <= n - 1 from 1 <= c0 and strict growth under a carrier cap, already in Omega via QuotRefRun."
@@ -166,7 +166,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ContextReflection.lean (DER-40 unconditional refinement failure countermodels)"
+    "ref": "fm/lean/Math/WitnessedDifference/ContextReflection.lean (DER-40 unconditional refinement failure countermodels)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Same theme as DER-40 refinement-failure countermodels; note as a scope boundary on block-count monotonicity."
@@ -182,7 +182,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts, no_insts_no_separation4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_of_no_insts, no_insts_no_separation4"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves no instances implies collapse for every well-formed context."
@@ -199,7 +199,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit, grammar_observer_not_finest"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit, grammar_observer_not_finest"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "The OPEN pigeonhole is dischargeable now: encode a length-w Bool signature into Fin (2^w) and apply Omega's pigeonhole_resolution_limit."
@@ -215,7 +215,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_of_no_insts"
    },
    "verdict": "DUPLICATE",
    "reason": "Direct consequence of collapsed4_of_no_insts."
@@ -280,7 +280,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:replay_eq_applyDelta, composed_events, accepted_iff_history (DER-33); applyDelta4 is List.foldlM"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:replay_eq_applyDelta, composed_events, accepted_iff_history (DER-33); applyDelta4 is List.foldlM"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's applyDelta4 is a monadic left fold with history composition already proved (DER-33)."
@@ -296,7 +296,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:composed_events; WitnessedDifference/GenerativeHistoryCompression.lean Path.comp (DER-31)"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:composed_events; WitnessedDifference/GenerativeHistoryCompression.lean Path.comp (DER-31)"
    },
    "verdict": "DUPLICATE",
    "reason": "Path composition/decomposition already in Omega's free path category; no requested-cardinality content."
@@ -359,7 +359,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:regimeRefinementRun4_round_bound; WitnessedDifference/WdpBatch7.lean:closure_round_bound_allPairs"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:regimeRefinementRun4_round_bound; WitnessedDifference/WdpBatch7.lean:closure_round_bound_allPairs"
    },
    "verdict": "DUPLICATE",
    "reason": "Round bounds already in Omega; other items are legacy re-exports adding no proof."
@@ -391,7 +391,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:presentation_inequality_without_class_inequality; lean4/MirrorNonIdentification.lean:presentation_difference_does_not_descend"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:presentation_inequality_without_class_inequality; fm/lean/MirrorNonIdentification.lean:presentation_difference_does_not_descend"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already exhibits presentation difference without class difference on its own carriers."
@@ -407,7 +407,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:observer_kernel_preorder"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:observer_kernel_preorder"
    },
    "verdict": "SKIP",
    "reason": "Observer refinement preorder duplicated; the rest is toy and reachability_not_cost never uses Reachable."
@@ -440,7 +440,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean:grothendieck_extension (DER-60); core Int"
+    "ref": "fm/lean/AdditiveTensorCompletion.lean:grothendieck_extension (DER-60); core Int"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has a general Grothendieck completion with universal property; ring structure on Z is core Int."
@@ -457,7 +457,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "Lean core Rat (used in lean4/WitnessedDifference/AmplitudeBridge.lean)"
+    "ref": "Lean core Rat (used in fm/lean/AmplitudeBridge.lean)"
    },
    "verdict": "SKIP",
    "reason": "Incomplete reconstruction of Q; Omega uses core Rat."
@@ -489,7 +489,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean:alternativeLift_unique, evalList_append (commutative version)"
+    "ref": "fm/lean/AdditiveTensorCompletion.lean:alternativeLift_unique, evalList_append (commutative version)"
    },
    "verdict": "REFERENCE",
    "reason": "Non-commutative analogue of Omega's free commutative monoid lift; no current DAG consumer."
@@ -505,7 +505,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:factor_unique_of_surjective (DER-43)"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:factor_unique_of_surjective (DER-43)"
    },
    "verdict": "DUPLICATE",
    "reason": "Unique factorization through a surjective presentation already in Omega Descent."
@@ -522,7 +522,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean:evalSigned_add_pair (free abelian group)"
+    "ref": "fm/lean/AdditiveTensorCompletion.lean:evalSigned_add_pair (free abelian group)"
    },
    "verdict": "SKIP",
    "reason": "Fragment of a free-module universal property; Omega's signed completion covers the Z case properly."
@@ -539,7 +539,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/RuleCoverageBlindness.lean",
+    "fm/lean/Studies/RuleCoverageBlindness.lean",
     "docs/rule_coverage_blindness_verification.json",
     "dag node addition (DERIVED) extending DER-06"
    ],
@@ -585,7 +585,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/AdmissionReplay.lean (append section) or lean4/AdmissionIrreversibility.lean"
+    "fm/lean/Studies/AdmissionReplay.lean (append section) or lean4/AdmissionIrreversibility.lean"
    ],
    "dag_attach": [
     "DER-33",

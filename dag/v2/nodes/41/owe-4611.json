@@ -3,7 +3,7 @@
     {
       "content_sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24611. Recovered claim (low value): |p(v1)| <= |edge0 value| for gauge-fixed p Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean (sha256 510146e6686f), potential_v1_le_edge0. A check exists (l1_native_cohomology/l1c_t01_attainment.lean:potential_v1_le_edge0) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3b2af6c026d56aa8cc4971e09a1b0fbebd38c5a8d95d0cfaf847437044154272",
+  "statement": "Discharged by DER-24611. Recovered claim (low value): |p(v1)| <= |edge0 value| for gauge-fixed p Read in fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean (sha256 510146e6686f), potential_v1_le_edge0. A check exists (l1_native_cohomology/l1c_t01_attainment.lean:potential_v1_le_edge0) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fb9705d957752c6cdaa28444dbdeb44c2eae5390bb9459126928ebfd364fb860",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

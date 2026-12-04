@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:FactorsOn (definition only; no family/exceeds result)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:FactorsOn (definition only; no family/exceeds result)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Exact characterization of joint-over-member knowledge is absent from Omega; FactorsOn exists to build on."
@@ -116,7 +116,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:stabilization_horizon_le_card_sub_b0 (DER-34)"
+    "ref": "fm/lean/FiniteDistinction.lean:stabilization_horizon_le_card_sub_b0 (DER-34)"
    },
    "verdict": "DUPLICATE",
    "reason": "Counting core is DER-34 pigeonhole; only the knows-inert corollary is new and can ride in the institution slice."
@@ -132,7 +132,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:sharp_chain_general_witness"
+    "ref": "fm/lean/FiniteDistinction.lean:sharp_chain_general_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Tightness already witnessed in DER-34 sharp chain."
@@ -165,7 +165,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization (related, different statement)"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization (related, different statement)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Keeps formal determination distinct from correspondence; Omega has only the evaluation/authorization split."
@@ -198,7 +198,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Same content as Omega's no-post-processing-decoder result on equal reports."
@@ -246,7 +246,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Related but distinct direction (authorization vs correctness); one decl alongside determination_not_truth."
@@ -297,7 +297,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:allPairsCount (count only); DER-08 explicit_pair_round_bound (upper, non-adaptive)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:allPairsCount (count only); DER-08 explicit_pair_round_bound (upper, non-adaptive)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Adaptive adversary lower bound with exact match; Omega has only the n(n-1)/2 count/upper bound."
@@ -458,7 +458,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Doc-ledger synthesis; cite in a DAG derivation write-up."
@@ -475,7 +475,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "DER-02 (C2 torsor, S2Bool automorphism group) ; lean4/PrimitiveDifference.lean:nontrivial_output_action"
+    "ref": "DER-02 (C2 torsor, S2Bool automorphism group) ; fm/lean/PrimitiveDifference.lean:nontrivial_output_action"
    },
    "verdict": "DUPLICATE",
    "reason": "Free C2 action on two points is DER-02; character dichotomy is a trivial addition."
@@ -525,7 +525,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70 additive admission counting)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean (DER-70 additive admission counting)"
    },
    "verdict": "DUPLICATE",
    "reason": "Additive counting over concatenation is DER-70 / List.count_append."
@@ -609,7 +609,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean (DER-59 section-backed readout factorization)"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean (DER-59 section-backed readout factorization)"
    },
    "verdict": "REFERENCE",
    "reason": "Tied to frozen 19L57G1 types; Omega DER-59 covers section-backed factorization."
@@ -716,7 +716,7 @@
     "OWE-07"
    ],
    "depends_on_omega": [
-    "lean4/RetentionAndRefusal.lean (FactorsOn)"
+    "fm/lean/RetentionAndRefusal.lean (FactorsOn)"
    ],
    "est_decls": 35,
    "value": "high",
@@ -743,7 +743,7 @@
     "DER-69"
    ],
    "depends_on_omega": [
-    "lean4/RetentionAndRefusal.lean"
+    "fm/lean/RetentionAndRefusal.lean"
    ],
    "est_decls": 30,
    "value": "high",
@@ -762,14 +762,14 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ScopedAuthorization.lean"
+    "fm/lean/WitnessedDifference/ScopedAuthorization.lean"
    ],
    "dag_attach": [
     "DER-82"
    ],
    "depends_on_omega": [
     "lean4/WitnessedDifference/InstitutionKnowledge.lean (slice 2)",
-    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean"
+    "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean"
    ],
    "est_decls": 25,
    "value": "medium",

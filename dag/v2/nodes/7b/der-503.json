@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/Owe41Counterexample.lean",
+      "file": "fm/lean/WitnessedDifference/Owe41Counterexample.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Owe41Counterexample",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_owe41_counterexample_verification.json",
@@ -70,8 +70,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.",
-  "statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+  "statement": "In fm/lean/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.",
+  "statement_sha256": "25015f2f6e8be6b244484d7658fe0842bb73faca05e99dcd5e0ceaf85c108edb",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

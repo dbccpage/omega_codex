@@ -716,13 +716,13 @@
     },
     "modules": {
       "WitnessedDifference.AdditiveTensorCompletion": {
-        "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+        "path": "fm/lean/AdditiveTensorCompletion.lean",
         "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
         "explicit_imports": [],
         "implicit_init": true
       },
       "WitnessedDifference.DaggerObserverPairing": {
-        "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+        "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
         "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
         "explicit_imports": [
           "WitnessedDifference.AdditiveTensorCompletion"
@@ -730,7 +730,7 @@
         "implicit_init": true
       },
       "WitnessedDifference.FiniteHermitianization": {
-        "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+        "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
         "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
         "explicit_imports": [
           "WitnessedDifference.DaggerObserverPairing"

@@ -26,7 +26,7 @@ For all `1 ≤ N ≤ n`, let `A(n, N)` be the actors `p : Nat → Nat` that have
 
     N(N − 1)/2 + (n − N)(N − 1),
 
-which is `promisedCount n N` of `lean4/WitnessedDifference/ProbeAcquisition.lean`. Both halves are owed: an upper bound from a protocol that compares each new point with one representative of each known class, and a lower bound from an adversary.
+which is `promisedCount n N` of `fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`. Both halves are owed: an upper bound from a protocol that compares each new point with one representative of each known class, and a lower bound from an adversary.
 
 In the same row the node also owes: the "exactly `N` classes" family has the same count for every `N < n`.
 
@@ -82,4 +82,4 @@ Recorded in the node: 19L57G1 at revision `217130a`, `research/actor_institution
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-None found. `promisedCount`, `acquisition_cost_exact`, `lower_bound` and `promised_count_refuted` are declared in `lean4/WitnessedDifference/ProbeAcquisition.lean`, and the definition of `promisedCount` there is the formula of the node. The DER-171 run made for its paper reproduces the 21-cell agreement the node cites.
+None found. `promisedCount`, `acquisition_cost_exact`, `lower_bound` and `promised_count_refuted` are declared in `fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`, and the definition of `promisedCount` there is the formula of the node. The DER-171 run made for its paper reproduces the 21-cell agreement the node cites.

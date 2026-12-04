@@ -11,7 +11,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/SinkTotalisedDynamics.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/SinkTotalisedDynamics.lean";
 const STEM: &str = "SinkTotalisedDynamics";
 
 /// (label, original text, mutated text)

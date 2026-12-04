@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:amp_gauge (Int phase cochains only)"
+    "ref": "fm/lean/AmplitudeBridge.lean:amp_gauge (Int phase cochains only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's walk gauge law is Int-only; a nonabelian covariance lemma is missing (cf. registry L57-research-13/re-presentation-invariance, INTEGRATE_LEAN)."
@@ -119,7 +119,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (DER-91)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean (DER-91)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's DER-91 proves signed boundary cancellation generally; this is one decided fixture."
@@ -257,7 +257,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:born_projector_mass_partition"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:born_projector_mass_partition"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already proves projector mass partition; the restatement's non-forcing caveat matches TFQ-0579 Born nonselection."
@@ -289,7 +289,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteProcessComposition.lean:unitary_mass_preserving"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean:unitary_mass_preserving"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already has unitary mass preservation; the shear row-sampling countermodel is a one-line ledger note."
@@ -322,7 +322,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/TrotterCharPoly.lean (DER-49 char poly identity)"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean (DER-49 char poly identity)"
    },
    "verdict": "REFERENCE",
    "reason": "Arithmetic verified (-19/250000 correct); Omega has char-poly machinery in DER-49."
@@ -472,7 +472,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
+    "ref": "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
    },
    "verdict": "REFERENCE",
    "reason": "Own negative (state-reading not kept: both states share genesis core) is an identification instance; nothing new for Omega."
@@ -722,7 +722,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+    "fm/lean/Math/WitnessedDifference/WalkTransportCovariance.lean",
     "docs/walk_transport_covariance_verification.json",
     "dag node DER-95 (proposed)"
    ],

@@ -3,7 +3,7 @@
     {
       "content_sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean",
+      "path": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24495. Recovered claim (low value): The identity map on any bicategory is a pseudofunctor with identity compositors and unitors, satisfying associator and unitor coherence (Pseudofunctor.id) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean (sha256 ce048f51b0fd), lines 91-118. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3a6aa6be9aa52817ca7fc6a6ab8de129ee30695df4af7280a9b6f2afc0f13fac",
+  "statement": "Discharged by DER-24495. Recovered claim (low value): The identity map on any bicategory is a pseudofunctor with identity compositors and unitors, satisfying associator and unitor coherence (Pseudofunctor.id) Read in fm/lean/Math/CategoryTheory/HigherFunctor.lean (sha256 ce048f51b0fd), lines 91-118. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "20a07f4a9cc21689874742d1f2c299c4069e0c1289ffa580da8130e55d3685d1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

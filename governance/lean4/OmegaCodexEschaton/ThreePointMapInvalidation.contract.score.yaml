@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+  "artifact": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
       "language": "Lean 4"
     },
@@ -48,7 +48,7 @@
     },
     "evidence": [
       {
-        "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+        "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
         "sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99"
       },
       {
@@ -63,8 +63,8 @@
       "DiffInterface.ThreePoint.no_same_list_stageMaps"
     ]
   },
-  "current_contract": "9433875fe5d6aa73013133a95eb3bf2a1217def53f5c097bbe3c36c3eb724988",
-  "current_scoring": "9fb6ca50d71fa3b9bef2840531e6ea5b169468b59d856bb451b2b6d5889aec33",
+  "current_contract": "c355a8495547ac5f4babcd6a5ab60b96f05c1f42b1b692092039182ddcbf268a",
+  "current_scoring": "5cae7bbb551f704c553e4f3e90affdbeb7dde6b16ea86281993d090f3c226ee1",
   "contract_history": [
     {
       "sha256": "fed7b8c79fde9491924e28248ba4bca9d8e952cf6130b7e5c6dabb8ac0f9949a",
@@ -203,6 +203,75 @@
       "original_paths": [
         "governance/lean4/OmegaCodexEschaton/ThreePointMapInvalidation.contract.score.yaml#u1-education-relocation"
       ]
+    },
+    {
+      "bytes": 2618,
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/ThreePointMapInvalidation.contract.score.yaml#u1-education-relocation"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean\",\n    \"sha256\": \"769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:OmegaCodexEschaton:ThreePointMapInvalidation\",\n  \"purpose\": \"Characterize preservation of an existing stage map list and test it on a three-point closure.\",\n  \"symbols\": [\n    \"DiffInterface.ClosureStep.PreservesMaps\",\n    \"DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps\",\n    \"DiffInterface.ThreePoint.oldView\",\n    \"DiffInterface.ThreePoint.newView\",\n    \"DiffInterface.ThreePoint.g\",\n    \"DiffInterface.ThreePoint.D\",\n    \"DiffInterface.ThreePoint.S\",\n    \"DiffInterface.ThreePoint.G\",\n    \"DiffInterface.ThreePoint.C\",\n    \"DiffInterface.ThreePoint.no_active_after\",\n    \"DiffInterface.ThreePoint.g_mem\",\n    \"DiffInterface.ThreePoint.g_zero_pres_counterexample\",\n    \"DiffInterface.ThreePoint.not_preservesMaps\",\n    \"DiffInterface.ThreePoint.no_same_list_stageMaps\",\n    \"DiffInterface.ThreePoint.eq_of_preserves_g_and_separates\"\n  ],\n  \"owned_invariants\": [\n    \"A new StageMaps with the same list exists exactly when PreservesMaps holds. The example clears every active obstruction but g sends a live zero pair to a separated pair.\"\n  ],\n  \"boundaries\": [\n    \"Use the frozen stage and closure definitions. The finite witness uses the supplied demand, new observer and particular map g.\"\n  ],\n  \"verification\": {\n    \"lake_target\": \"EschatonThreePointMapInvalidation\",\n    \"toolchain\": \"leanprover/lean4:v4.33.0\",\n    \"receipt\": \"education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json\",\n    \"reported_declarations\": 15,\n    \"axioms_in_report\": [\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"recorded_lakefile_revision\": \"8683a9af324b3aa66b777c04a430ebbadafb9a61\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean\",\n      \"sha256\": \"769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99\"\n    },\n    {\n      \"path\": \"education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json\",\n      \"sha256\": \"8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85\"\n    }\n  ],\n  \"invariant_symbols\": [\n    \"DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps\",\n    \"DiffInterface.ThreePoint.no_active_after\",\n    \"DiffInterface.ThreePoint.g_zero_pres_counterexample\",\n    \"DiffInterface.ThreePoint.no_same_list_stageMaps\"\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+          "sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:OmegaCodexEschaton:ThreePointMapInvalidation",
+        "purpose": "Characterize preservation of an existing stage map list and test it on a three-point closure.",
+        "symbols": [
+          "DiffInterface.ClosureStep.PreservesMaps",
+          "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",
+          "DiffInterface.ThreePoint.oldView",
+          "DiffInterface.ThreePoint.newView",
+          "DiffInterface.ThreePoint.g",
+          "DiffInterface.ThreePoint.D",
+          "DiffInterface.ThreePoint.S",
+          "DiffInterface.ThreePoint.G",
+          "DiffInterface.ThreePoint.C",
+          "DiffInterface.ThreePoint.no_active_after",
+          "DiffInterface.ThreePoint.g_mem",
+          "DiffInterface.ThreePoint.g_zero_pres_counterexample",
+          "DiffInterface.ThreePoint.not_preservesMaps",
+          "DiffInterface.ThreePoint.no_same_list_stageMaps",
+          "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates"
+        ],
+        "owned_invariants": [
+          "A new StageMaps with the same list exists exactly when PreservesMaps holds. The example clears every active obstruction but g sends a live zero pair to a separated pair."
+        ],
+        "boundaries": [
+          "Use the frozen stage and closure definitions. The finite witness uses the supplied demand, new observer and particular map g."
+        ],
+        "verification": {
+          "lake_target": "EschatonThreePointMapInvalidation",
+          "toolchain": "leanprover/lean4:v4.33.0",
+          "receipt": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+          "reported_declarations": 15,
+          "axioms_in_report": [
+            "Quot.sound",
+            "propext"
+          ],
+          "recorded_lakefile_revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61"
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+            "sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99"
+          },
+          {
+            "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+            "sha256": "8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85"
+          }
+        ],
+        "invariant_symbols": [
+          "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",
+          "DiffInterface.ThreePoint.no_active_after",
+          "DiffInterface.ThreePoint.g_zero_pres_counterexample",
+          "DiffInterface.ThreePoint.no_same_list_stageMaps"
+        ]
+      },
+      "sha256": "c355a8495547ac5f4babcd6a5ab60b96f05c1f42b1b692092039182ddcbf268a"
     }
   ],
   "scoring_history": [
@@ -331,6 +400,69 @@
       "original_paths": [
         "governance/lean4/OmegaCodexEschaton/ThreePointMapInvalidation.contract.score.yaml#u1-education-relocation"
       ]
+    },
+    {
+      "bytes": 2308,
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/ThreePointMapInvalidation.contract.score.yaml#u1-education-relocation"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean\",\n    \"sha256\": \"769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L3C\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-29T01:35:11+00:00\",\n  \"rubric\": {\n    \"repository\": \"dbccpage/anomalon\",\n    \"revision\": \"4532a8de494b0dacfd39342045ce8ad9b0998682\",\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"assessment_basis\": {\n    \"level\": \"Bounded research result. Characterize preservation of an existing stage map list and test it on a three-point closure.\",\n    \"G1\": \"The contract names the source, reported declarations, scope and compiler receipt.\",\n    \"G2\": \"A new StageMaps with the same list exists exactly when PreservesMaps holds. The example clears every active obstruction but g sends a live zero pair to a separated pair.\",\n    \"G3\": \"The recorded kernel dependency reports stay within the project trust set.\",\n    \"G4\": \"The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.\",\n    \"G5\": \"The module has 1 direct imports and 15 reported declarations. Review covered the proof and adapter structure at this module boundary.\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean\",\n      \"sha256\": \"769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99\"\n    },\n    {\n      \"path\": \"education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json\",\n      \"sha256\": \"8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0\"\n    },\n    {\n      \"path\": \"code/rust/governance/score.rs\",\n      \"sha256\": \"58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+          "sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "C"
+        },
+        "composite_grade": "C",
+        "score_token": "L3C",
+        "is_complete": true,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-29T01:35:11+00:00",
+        "rubric": {
+          "repository": "dbccpage/anomalon",
+          "revision": "4532a8de494b0dacfd39342045ce8ad9b0998682",
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "assessment_basis": {
+          "level": "Bounded research result. Characterize preservation of an existing stage map list and test it on a three-point closure.",
+          "G1": "The contract names the source, reported declarations, scope and compiler receipt.",
+          "G2": "A new StageMaps with the same list exists exactly when PreservesMaps holds. The example clears every active obstruction but g sends a live zero pair to a separated pair.",
+          "G3": "The recorded kernel dependency reports stay within the project trust set.",
+          "G4": "The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.",
+          "G5": "The module has 1 direct imports and 15 reported declarations. Review covered the proof and adapter structure at this module boundary."
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+            "sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99"
+          },
+          {
+            "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+            "sha256": "8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0"
+          },
+          {
+            "path": "code/rust/governance/score.rs",
+            "sha256": "58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6"
+          }
+        ]
+      },
+      "sha256": "5cae7bbb551f704c553e4f3e90affdbeb7dde6b16ea86281993d090f3c226ee1"
     }
   ]
 }

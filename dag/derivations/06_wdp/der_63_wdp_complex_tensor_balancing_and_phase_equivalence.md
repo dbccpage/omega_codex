@@ -58,7 +58,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.ComplexTensorBalancing (14 
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ComplexTensorBalancing`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ComplexTensorBalancing` (`lean4/WitnessedDifference/ComplexTensorBalancing.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/complex_balancing.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ComplexTensorBalancing` (`fm/lean/ComplexTensorBalancing.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/complex_balancing.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ComplexTensorBalancing` (`14` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/complex_balancing.py` within the declared finite discrete model.
@@ -72,7 +72,7 @@ Establish and check the invariant declarations in `WitnessedDifference.ComplexTe
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ComplexTensorBalancing`
-- **Source File**: `lean4/WitnessedDifference/ComplexTensorBalancing.lean`
+- **Source File**: `fm/lean/ComplexTensorBalancing.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_complex_tensor_balancing_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

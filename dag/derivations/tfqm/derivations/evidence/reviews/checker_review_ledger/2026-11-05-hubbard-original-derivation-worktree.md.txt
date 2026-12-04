@@ -44,7 +44,7 @@ With the field-dependent prefactor $C(s) = h^{-\sum_{i,t} s_{i,t}} > 0$, the tot
 $$W(s) = C(s) \, [d(s)]^2 \ge 0.$$
 This nonnegativity holds for any lattice graph $G$ (including frustrated or non-bipartite graphs such as triangles) and at any chemical potential $\mu$ / fugacity $z$.
 
-In Lean 4 (`lean4/FermionSignHubbardProtected.lean`), this is formalized as `attractive_pairing_sq_nonneg` and `attractive_weight_nonneg`.
+In Lean 4 (`fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean`), this is formalized as `attractive_pairing_sq_nonneg` and `attractive_weight_nonneg`.
 
 ### 2.2 Half-Filled Bipartite Hypothesis (Repulsive Particle-Hole Protection)
 In the repulsive Hubbard model ($U > 0$) at half filling ($\mu = 0$, so $z = 1$) on a bipartite graph $G$ (with bipartition $V = A \cup B$):

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/StoneVonNeumannObstruction.lean",
+  "artifact": "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/StoneVonNeumannObstruction.lean",
+      "path": "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean",
       "sha256": "4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d",
       "language": "Lean 4"
     },
@@ -47,7 +47,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/StoneVonNeumannObstruction.lean at sha256 4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean at sha256 4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -56,7 +56,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/StoneVonNeumannObstruction.lean",
+        "path": "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean",
         "sha256": "4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d"
       }
     ]
@@ -277,10 +277,77 @@
       "original_paths": [
         "lean4/Tfqm/StoneVonNeumannObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1640,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean\",\n    \"sha256\": \"4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:StoneVonNeumannObstruction\",\n  \"symbols\": [\n    \"Mat2\",\n    \"tr2\",\n    \"mul2\",\n    \"sub2\",\n    \"comm2\",\n    \"tr_comm2_vanishes\",\n    \"Mat3\",\n    \"tr3\",\n    \"mul3\",\n    \"sub3\",\n    \"comm3\",\n    \"tr_comm3_vanishes\",\n    \"eye3\",\n    \"tr_eye3_nonzero\",\n    \"finite_heisenberg_obstruction\",\n    \"Eisenstein\",\n    \"ez\",\n    \"eone\",\n    \"eomega\",\n    \"eomega2\",\n    \"eadd\",\n    \"esub\",\n    \"emul\",\n    \"Mat3E\",\n    \"mul3E\",\n    \"smul3E\",\n    \"X_shift3\",\n    \"Z_clock3\",\n    \"discrete_weyl_commutation\",\n    \"eye3E\",\n    \"x_cubed_is_identity\",\n    \"z_cubed_is_identity\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean at sha256 4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean\",\n      \"sha256\": \"4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean",
+          "sha256": "4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:StoneVonNeumannObstruction",
+        "symbols": [
+          "Mat2",
+          "tr2",
+          "mul2",
+          "sub2",
+          "comm2",
+          "tr_comm2_vanishes",
+          "Mat3",
+          "tr3",
+          "mul3",
+          "sub3",
+          "comm3",
+          "tr_comm3_vanishes",
+          "eye3",
+          "tr_eye3_nonzero",
+          "finite_heisenberg_obstruction",
+          "Eisenstein",
+          "ez",
+          "eone",
+          "eomega",
+          "eomega2",
+          "eadd",
+          "esub",
+          "emul",
+          "Mat3E",
+          "mul3E",
+          "smul3E",
+          "X_shift3",
+          "Z_clock3",
+          "discrete_weyl_commutation",
+          "eye3E",
+          "x_cubed_is_identity",
+          "z_cubed_is_identity",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean at sha256 4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean",
+            "sha256": "4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d"
+          }
+        ]
+      },
+      "sha256": "ff719ef19ab4755e7f32e5a8fceed3f7d41944a8c5f3535313f0efe79479ac93"
     }
   ],
-  "current_contract": "eda9b940caf07326cbc3f9ab358a8d95f034590fcf05d1deba36361720c2b9b1",
-  "current_scoring": "4bdd5addc5294e1fbd46a482cf819a3446101005d870130f442a6b930a0b193a",
+  "current_contract": "ff719ef19ab4755e7f32e5a8fceed3f7d41944a8c5f3535313f0efe79479ac93",
+  "current_scoring": "44588693504dc07ac902ddbfe42dc6293cdd49abb6b8d752b2313d07f7162ae0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -496,6 +563,57 @@
       "original_paths": [
         "lean4/Tfqm/StoneVonNeumannObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1181,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean\",\n    \"sha256\": \"4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 185,\n    \"size_bytes\": 5645,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean\",\n      \"sha256\": \"4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean",
+          "sha256": "4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 185,
+          "size_bytes": 5645,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/StoneVonNeumannObstruction.lean",
+            "sha256": "4b2e2e6a43891e56467612f81c5b845bd81fa67ec906ac4daecb1df9d37fae9d"
+          }
+        ]
+      },
+      "sha256": "44588693504dc07ac902ddbfe42dc6293cdd49abb6b8d752b2313d07f7162ae0"
     }
   ]
 }

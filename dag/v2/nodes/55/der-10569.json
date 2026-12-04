@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+      "file": "fm/lean/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ObserverEditionFixtures",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/observer_edition_fixtures_verification.json",

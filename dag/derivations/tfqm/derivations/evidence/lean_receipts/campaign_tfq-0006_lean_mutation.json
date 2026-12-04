@@ -1,7 +1,7 @@
 {
   "schema_version": "campaign_lean_mutation.v1",
   "node_id": "TFQ-0006",
-  "lean_file": "lean4/GaussianMatrixRecoveryLift.lean",
+  "lean_file": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
   "sha256": "3ad56ac5794c83c7dff9128db0356ab5ca69cfff1738d3cfff481f826b9359ce",
   "lean_mutation": {
     "total": 6,

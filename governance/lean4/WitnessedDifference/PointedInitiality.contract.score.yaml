@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/PointedInitiality.lean",
+  "artifact": "fm/lean/PointedInitiality.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "path": "fm/lean/PointedInitiality.lean",
       "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PointedInitiality.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/PointedInitiality.lean",
+        "path": "fm/lean/PointedInitiality.lean",
         "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/PointedInitiality.lean (369 lines, 17574 bytes): 24 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/PointedInitiality.lean (369 lines, 17574 bytes): 24 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -138,10 +138,82 @@
         ]
       },
       "sha256": "dcf3360754982519ddfbcd4c2770d960478809610c4cccbc665ad14d28ca67ed"
+    },
+    {
+      "bytes": 1808,
+      "original_paths": [
+        "fm/lean/PointedInitiality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/PointedInitiality.lean\",\n    \"sha256\": \"24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PointedInitiality.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/PointedInitiality.lean\",\n      \"sha256\": \"24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/PointedInitiality.lean (369 lines, 17574 bytes): 24 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PtdRel\",\n    \"Hom\",\n    \"hom_ext\",\n    \"idH\",\n    \"comp\",\n    \"Initial\",\n    \"WeaklyInitial\",\n    \"D2\",\n    \"S2\",\n    \"d2\",\n    \"s2\",\n    \"loop\",\n    \"wideObj\",\n    \"Irrefl\",\n    \"d2_initial\",\n    \"initial_unique\",\n    \"initial_unique_endo\",\n    \"d2_unique_endo\",\n    \"d2_map_not_injective_into_loop\",\n    \"d2_map_injective\",\n    \"s2_no_hom_to_d2\",\n    \"s2_not_initial\",\n    \"wideHomA\",\n    \"wideHomB\",\n    \"wideHomA_ne_wideHomB\",\n    \"larger_not_initial\",\n    \"wideObj_succ_two_distinct\",\n    \"pointed_rigid\",\n    \"swap_preserves_s2\",\n    \"swap_not_hom_s2\",\n    \"initial_carrier_bool\",\n    \"initial_toBool_unique\",\n    \"initial_a_ne_b\",\n    \"initial_edge_iff\",\n    \"wideObj_zero_initial\",\n    \"wideObj_zero_morphisms_equal\",\n    \"wideObj_initial_iff\",\n    \"wideObj_irrefl\",\n    \"ptd_on_every_larger_carrier\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/PointedInitiality.lean",
+          "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PointedInitiality.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/PointedInitiality.lean",
+            "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/PointedInitiality.lean (369 lines, 17574 bytes): 24 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PtdRel",
+          "Hom",
+          "hom_ext",
+          "idH",
+          "comp",
+          "Initial",
+          "WeaklyInitial",
+          "D2",
+          "S2",
+          "d2",
+          "s2",
+          "loop",
+          "wideObj",
+          "Irrefl",
+          "d2_initial",
+          "initial_unique",
+          "initial_unique_endo",
+          "d2_unique_endo",
+          "d2_map_not_injective_into_loop",
+          "d2_map_injective",
+          "s2_no_hom_to_d2",
+          "s2_not_initial",
+          "wideHomA",
+          "wideHomB",
+          "wideHomA_ne_wideHomB",
+          "larger_not_initial",
+          "wideObj_succ_two_distinct",
+          "pointed_rigid",
+          "swap_preserves_s2",
+          "swap_not_hom_s2",
+          "initial_carrier_bool",
+          "initial_toBool_unique",
+          "initial_a_ne_b",
+          "initial_edge_iff",
+          "wideObj_zero_initial",
+          "wideObj_zero_morphisms_equal",
+          "wideObj_initial_iff",
+          "wideObj_irrefl",
+          "ptd_on_every_larger_carrier"
+        ]
+      },
+      "sha256": "8c6b9a37f6f6cab0c59d983f60a4977b94acc231251ef5534a7ca764e5f16ec1"
     }
   ],
-  "current_contract": "dcf3360754982519ddfbcd4c2770d960478809610c4cccbc665ad14d28ca67ed",
-  "current_scoring": "47cc9af1f0f8ad6185b918c11599ce082386ad765b27f5295c689077b2a7c247",
+  "current_contract": "8c6b9a37f6f6cab0c59d983f60a4977b94acc231251ef5534a7ca764e5f16ec1",
+  "current_scoring": "0d1c01e5eda4ced9b16434f8be9eb740aed805a0a5e3f8dec820fc04a7752215",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -195,6 +267,56 @@
         "score_token": null
       },
       "sha256": "47cc9af1f0f8ad6185b918c11599ce082386ad765b27f5295c689077b2a7c247"
+    },
+    {
+      "bytes": 1000,
+      "original_paths": [
+        "fm/lean/PointedInitiality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/PointedInitiality.lean\",\n    \"sha256\": \"24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/PointedInitiality.lean\",\n      \"sha256\": \"24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 369,\n    \"size_bytes\": 17574,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 24\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/PointedInitiality.lean",
+          "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/PointedInitiality.lean",
+            "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 369,
+          "size_bytes": 17574,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 24
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0d1c01e5eda4ced9b16434f8be9eb740aed805a0a5e3f8dec820fc04a7752215"
     }
   ]
 }

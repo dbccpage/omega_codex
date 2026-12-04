@@ -14,7 +14,7 @@ recorded outputs are in this repository:
 both files with the kernel-join functions of `code/rust/src/presentation/observers/kernels.rs`,
 the Rust mirror of DER-158, and compares field by field. Every field agrees.
 
-`lean4/WitnessedDifference/ObserverCensus.lean` (core only, no imports, axioms within propext,
+`fm/lean/Math/WitnessedDifference/ObserverCensus.lean` (core only, no imports, axioms within propext,
 9 theorems, each closed by `decide`) carries the census table of §2 and the equivalence on every
 listed pair:
 

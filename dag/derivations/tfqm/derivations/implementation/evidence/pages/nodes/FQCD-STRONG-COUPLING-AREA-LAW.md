@@ -45,15 +45,15 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FQCD/StrongCouplingAreaLaw.lean`
+### Lean: `fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean`
 
-- file: [lean4/FQCD/StrongCouplingAreaLaw.lean](../../../../../../lean4/FQCD/StrongCouplingAreaLaw.lean)
+- file: [fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean](../../../../../../lean4/FQCD/StrongCouplingAreaLaw.lean)
 - sha256 (`bytes`): `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json (FQCD.StrongCouplingAreaLaw), record TFQ-1052
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1050_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-1050_lean_replay.json) (module `FQCD.StrongCouplingAreaLaw`): recorded sha256 `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json) (module `FQCD.StrongCouplingAreaLaw`): recorded sha256 `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/FQCD/StrongCouplingAreaLaw.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|

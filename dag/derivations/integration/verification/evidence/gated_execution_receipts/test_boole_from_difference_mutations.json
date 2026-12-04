@@ -34,7 +34,7 @@
     "code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs": "1b4b31f1914bfe0ec347be8b7450fa80368f7b71da72ade9a7ad0daa3819cbea",
     "dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json": "07c6158bb9082705f41ab762c478a218a040eedd908e57adf922086e29884f4d",
     "lean4/Computation/BooleFromDifference.lean": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

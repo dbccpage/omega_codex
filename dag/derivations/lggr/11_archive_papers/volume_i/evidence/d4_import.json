@@ -205,7 +205,7 @@
         "status": "modified"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
         "sha": "d222e335015f748652d1496ec2df502393f381e2",
         "status": "added"
       },
@@ -227,7 +227,7 @@
     ],
     "preserved_source_raw_hashes": [
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
         "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
         "expected": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
         "match": true

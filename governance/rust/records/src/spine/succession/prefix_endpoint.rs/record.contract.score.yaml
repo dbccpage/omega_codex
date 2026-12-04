@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-208 (WDP-PREFIX-ENDPOINT-ADMISSIBILITY). Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`, `prefix_implies_endpoint`,...",
+    "purpose": "DER-208 (WDP-PREFIX-ENDPOINT-ADMISSIBILITY). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`, `prefix_implies_endpoint`,...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "endpoint",
@@ -83,9 +83,54 @@
         ]
       },
       "sha256": "1729c9fddd063e5ac593cfcdab36d71fd7826c820dacdf6a1dd3cbe6ded89763"
+    },
+    {
+      "bytes": 1525,
+      "original_paths": [
+        "code/rust/src/spine/succession/prefix_endpoint.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/prefix_endpoint.rs\",\n    \"sha256\": \"da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-prefix_endpoint.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-208 (WDP-PREFIX-ENDPOINT-ADMISSIBILITY). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`, `prefix_implies_endpoint`,...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"endpoint\",\n    \"endpoint_bounded\",\n    \"prefix_bounded\",\n    \"steps_bounded\",\n    \"checkpoint_bounded\",\n    \"unsigned_report\",\n    \"signed_report\",\n    \"ramp\",\n    \"tri_exact\",\n    \"chord_drop\",\n    \"histories\",\n    \"decided_fixtures\",\n    \"prefix_and_endpoint_laws_on_all_short_histories\",\n    \"signed_report_decides_the_endpoint_query_and_unsigned_does_not\",\n    \"ramp_attains_the_step_bound\",\n    \"chord_drop_has_no_left_inverse_on_a_box\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+          "sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-prefix_endpoint.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-208 (WDP-PREFIX-ENDPOINT-ADMISSIBILITY). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean` (`endpoint_mem`, `prefix_implies_endpoint`,...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "endpoint",
+          "endpoint_bounded",
+          "prefix_bounded",
+          "steps_bounded",
+          "checkpoint_bounded",
+          "unsigned_report",
+          "signed_report",
+          "ramp",
+          "tri_exact",
+          "chord_drop",
+          "histories",
+          "decided_fixtures",
+          "prefix_and_endpoint_laws_on_all_short_histories",
+          "signed_report_decides_the_endpoint_query_and_unsigned_does_not",
+          "ramp_attains_the_step_bound",
+          "chord_drop_has_no_left_inverse_on_a_box"
+        ]
+      },
+      "sha256": "1c9c7d89ea0ef5a2f7b961784c417c6b0d01929c871861e69c5492af386f3b73"
     }
   ],
-  "current_contract": "1729c9fddd063e5ac593cfcdab36d71fd7826c820dacdf6a1dd3cbe6ded89763",
+  "current_contract": "1c9c7d89ea0ef5a2f7b961784c417c6b0d01929c871861e69c5492af386f3b73",
   "current_scoring": "98d194eb832918ab87d277a8b44596d11b85e48a9c4d5833ed20512208561686",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/T7PiLocalization.lean",
+  "artifact": "fm/lean/Tfqm/T7PiLocalization.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/T7PiLocalization.lean",
+      "path": "fm/lean/Tfqm/T7PiLocalization.lean",
       "sha256": "3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46",
       "language": "Lean 4"
     },
@@ -26,7 +26,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/T7PiLocalization.lean at sha256 3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/T7PiLocalization.lean at sha256 3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -35,7 +35,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/T7PiLocalization.lean",
+        "path": "fm/lean/Tfqm/T7PiLocalization.lean",
         "sha256": "3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46"
       }
     ]
@@ -170,10 +170,56 @@
       "original_paths": [
         "lean4/Tfqm/T7PiLocalization.lean"
       ]
+    },
+    {
+      "bytes": 1382,
+      "original_paths": [
+        "fm/lean/Tfqm/T7PiLocalization.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/T7PiLocalization.lean\",\n    \"sha256\": \"3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:T7PiLocalization\",\n  \"symbols\": [\n    \"phi1\",\n    \"periodPairing\",\n    \"finite_pairing_is_one\",\n    \"phi1_is_three\",\n    \"pairing_is_not_phi1_times_anything_about_pi\",\n    \"ScopeBoundary\",\n    \"scopeBoundary\",\n    \"scope_boundary_refuses_kills\",\n    \"three_turns_close\",\n    \"proper_subperiod_open\",\n    \"no_integer_multiple_of_phi1_is_the_pairing\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/T7PiLocalization.lean at sha256 3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/T7PiLocalization.lean\",\n      \"sha256\": \"3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/T7PiLocalization.lean",
+          "sha256": "3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:T7PiLocalization",
+        "symbols": [
+          "phi1",
+          "periodPairing",
+          "finite_pairing_is_one",
+          "phi1_is_three",
+          "pairing_is_not_phi1_times_anything_about_pi",
+          "ScopeBoundary",
+          "scopeBoundary",
+          "scope_boundary_refuses_kills",
+          "three_turns_close",
+          "proper_subperiod_open",
+          "no_integer_multiple_of_phi1_is_the_pairing",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/T7PiLocalization.lean at sha256 3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/T7PiLocalization.lean",
+            "sha256": "3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46"
+          }
+        ]
+      },
+      "sha256": "17d3a81040ce5125d5505a441c26d69facd9df8a88a0e69f3b7dc9f11ea3ec55"
     }
   ],
-  "current_contract": "a174fe72b5597b764534ef85740b5758330452a5c30609188704c9d4e2a8df83",
-  "current_scoring": "ebdfdda58c0f71b7b7275d7da813288f6e9bcee937fb7f824e30eb3dbad9168c",
+  "current_contract": "17d3a81040ce5125d5505a441c26d69facd9df8a88a0e69f3b7dc9f11ea3ec55",
+  "current_scoring": "f7837c744e7976b8e309908e30129e3d65db0aebb4e7952145fc5dea10d50d50",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -330,6 +376,57 @@
       "original_paths": [
         "lean4/Tfqm/T7PiLocalization.lean"
       ]
+    },
+    {
+      "bytes": 1150,
+      "original_paths": [
+        "fm/lean/Tfqm/T7PiLocalization.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/T7PiLocalization.lean\",\n    \"sha256\": \"3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 63,\n    \"size_bytes\": 1774,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 12\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/T7PiLocalization.lean\",\n      \"sha256\": \"3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/T7PiLocalization.lean",
+          "sha256": "3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 63,
+          "size_bytes": 1774,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 12
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/T7PiLocalization.lean",
+            "sha256": "3483d21d591864472e1a31bae141ebf0a81036ab70ebfe0c1361ec11d4072e46"
+          }
+        ]
+      },
+      "sha256": "f7837c744e7976b8e309908e30129e3d65db0aebb4e7952145fc5dea10d50d50"
     }
   ]
 }

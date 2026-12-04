@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `38fc9b45-ab2a-5ad0-a960-041d06596531`  
 > **Parent Derivation(s)**: TFQ-0546  
-> **Lean 4 Correspondence**: `WitnessedDifference.Obstruction` (`lean4/WitnessedDifference/Obstruction.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Obstruction` (`fm/lean/Math/WitnessedDifference/Obstruction.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch04_cochains_quotients.py` (`solve_triangle_circulation_certificate`)  
 
 ---
@@ -60,7 +60,7 @@ Produce exact rational dual witness achieving zero duality gap.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Obstruction`
-- **Source File**: `lean4/WitnessedDifference/Obstruction.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/Obstruction.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Obstruction.filled_triangle_signature`

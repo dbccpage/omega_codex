@@ -65,7 +65,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch12 (18 theorems, ze
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.WdpBatch12`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.WdpBatch12` (`lean4/WitnessedDifference/WdpBatch12.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
+Establish and check the invariant declarations in `WitnessedDifference.WdpBatch12` (`fm/lean/WitnessedDifference/WdpBatch12.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.WdpBatch12` (`18` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py` within the declared finite discrete model.
@@ -79,7 +79,7 @@ Establish and check the invariant declarations in `WitnessedDifference.WdpBatch1
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch12`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch12.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch12.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch12_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

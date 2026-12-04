@@ -7,11 +7,11 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.WitnessedIdentityGroupoid`
-//!   (`lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/WitnessedIdentityGroupoid.lean`)
 //! - `WitnessedDifference.ReadoutPathDescent`
-//!   (`lean4/WitnessedDifference/ReadoutPathDescent.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean`)
 //! - `WitnessedDifference.WitnessedUnivalencePrice`
-//!   (`lean4/WitnessedDifference/WitnessedUnivalencePrice.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean`)
 //!
 //! Legacy source: none. Integers only where finite carrier sizes, indices, or
 //! census counts are checked, zero floats, 100% checked arithmetic and `try_from`

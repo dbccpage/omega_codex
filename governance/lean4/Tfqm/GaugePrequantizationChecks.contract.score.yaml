@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugePrequantizationChecks.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugePrequantizationChecks.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean",
       "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
       "language": "Lean 4"
     },
@@ -53,7 +53,7 @@
       "variance_values"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugePrequantizationChecks.lean at sha256 0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean at sha256 0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -62,7 +62,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugePrequantizationChecks.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean",
         "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42"
       }
     ]
@@ -348,10 +348,83 @@
       "original_paths": [
         "lean4/Tfqm/GaugePrequantizationChecks.lean"
       ]
+    },
+    {
+      "bytes": 1999,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean\",\n    \"sha256\": \"0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugePrequantizationChecks\",\n  \"symbols\": [\n    \"Poly\",\n    \"q\",\n    \"p\",\n    \"poisson\",\n    \"prequantum\",\n    \"poisson_q_p\",\n    \"poisson_skew\",\n    \"poisson_leibniz\",\n    \"poisson_jacobi\",\n    \"prequantum_add\",\n    \"prequantum_scalar\",\n    \"prequantum_one\",\n    \"prequantum_q\",\n    \"prequantum_p\",\n    \"prequantum_commutator\",\n    \"prequantum_dirac\",\n    \"canonical_pair_commutator\",\n    \"dirac_condition_iff\",\n    \"nablaQ\",\n    \"nablaP\",\n    \"nablaHamiltonian\",\n    \"connection_curvature\",\n    \"connection_to_prequantum\",\n    \"flat_connection_curvature\",\n    \"polarized_position\",\n    \"polarized_momentum\",\n    \"position_preserves_polarization\",\n    \"momentum_preserves_polarization\",\n    \"Two\",\n    \"observableA\",\n    \"observableB\",\n    \"state\",\n    \"expectation\",\n    \"variance\",\n    \"observables_hermitian\",\n    \"state_normalized\",\n    \"nonzero_commutator\",\n    \"commutator_expectation_zero\",\n    \"variance_values\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean at sha256 0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean\",\n      \"sha256\": \"0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean",
+          "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugePrequantizationChecks",
+        "symbols": [
+          "Poly",
+          "q",
+          "p",
+          "poisson",
+          "prequantum",
+          "poisson_q_p",
+          "poisson_skew",
+          "poisson_leibniz",
+          "poisson_jacobi",
+          "prequantum_add",
+          "prequantum_scalar",
+          "prequantum_one",
+          "prequantum_q",
+          "prequantum_p",
+          "prequantum_commutator",
+          "prequantum_dirac",
+          "canonical_pair_commutator",
+          "dirac_condition_iff",
+          "nablaQ",
+          "nablaP",
+          "nablaHamiltonian",
+          "connection_curvature",
+          "connection_to_prequantum",
+          "flat_connection_curvature",
+          "polarized_position",
+          "polarized_momentum",
+          "position_preserves_polarization",
+          "momentum_preserves_polarization",
+          "Two",
+          "observableA",
+          "observableB",
+          "state",
+          "expectation",
+          "variance",
+          "observables_hermitian",
+          "state_normalized",
+          "nonzero_commutator",
+          "commutator_expectation_zero",
+          "variance_values"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean at sha256 0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean",
+            "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42"
+          }
+        ]
+      },
+      "sha256": "aa5b74bee77ca88c5f7b2579725beac2012b830c0bdc0cdc17eb79cd5134bdc0"
     }
   ],
-  "current_contract": "5e2a92c9c96fee17d8ec7c7dbe4c59bf23a68587934f73932604a2701bbe3a15",
-  "current_scoring": "180db5ff360b8f015c9e71790ab4a898bb1288106941cd9071e44fd16970b85c",
+  "current_contract": "aa5b74bee77ca88c5f7b2579725beac2012b830c0bdc0cdc17eb79cd5134bdc0",
+  "current_scoring": "29fedd786bb007ae299f6aad3f5fd8774598269c32a2f2836041e9fdce17e182",
   "history_order": "Append order; earlier records preserved.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -574,6 +647,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugePrequantizationChecks.lean"
       ]
+    },
+    {
+      "bytes": 1196,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean\",\n    \"sha256\": \"0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 220,\n    \"size_bytes\": 8989,\n    \"theorem_count\": 25,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean\",\n      \"sha256\": \"0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean",
+          "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 220,
+          "size_bytes": 8989,
+          "theorem_count": 25,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugePrequantizationChecks.lean",
+            "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42"
+          }
+        ]
+      },
+      "sha256": "29fedd786bb007ae299f6aad3f5fd8774598269c32a2f2836041e9fdce17e182"
     }
   ]
 }

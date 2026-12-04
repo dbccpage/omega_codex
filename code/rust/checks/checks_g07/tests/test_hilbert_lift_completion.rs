@@ -1,4 +1,4 @@
-//! Exact mirror of `lean4/WitnessedDifference/HilbertLiftCompletion.lean`: zero padding is an
+//! Exact mirror of `fm/lean/Math/WitnessedDifference/HilbertLiftCompletion.lean`: zero padding is an
 //! isometric directed system, finite Cauchy-Schwarz (with the Lagrange identity), Bessel-type
 //! truncation, the norm chain sup² ≤ ℓ²² ≤ ℓ¹², and the harmonic witness (ℓ²-Cauchy with modulus
 //! k ↦ k + 1, not ℓ¹-Cauchy). All arithmetic is exact `BigRational`; index arithmetic is checked

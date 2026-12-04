@@ -3,7 +3,7 @@
     {
       "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16322. Recovered claim (high value): A term projects to bottom iff it is rejected, and two unrejected terms are identified iff equal (project_eq_bottom_iff, project_eq_project_iff). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), project_eq_bottom_iff, project_eq_project_iff. A check exists (woland/GateIdeal.lean:project_eq_project_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "2eeb8888c24fc90d606e968e27948d5a703c88212707b7d9b534fcc59a64c12c",
+  "statement": "Discharged by DER-16322. Recovered claim (high value): A term projects to bottom iff it is rejected, and two unrejected terms are identified iff equal (project_eq_bottom_iff, project_eq_project_iff). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), project_eq_bottom_iff, project_eq_project_iff. A check exists (woland/GateIdeal.lean:project_eq_project_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ebf258aeb043ac32abd1cd0089f7671e62d083e7ebb563af6cac5164425ce247",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

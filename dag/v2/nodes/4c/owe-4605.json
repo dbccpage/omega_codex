@@ -3,7 +3,7 @@
     {
       "content_sha256": "ae451509bf440bc42bacb8ae9ffbed80becfc05862f8e1addfd86113ed25bb72",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cLpCochains.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24605. Recovered claim (low value): Lp defect of a 3-cochain is nonnegative Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean (sha256 0597160e3a41), lp_defect_nonneg. A check exists (l1_native_cohomology/l1c_lp_cochains.lean:lp_defect_nonneg) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "28ad7d8b7a2d9c1363c1b181c356b4c5d93bf6cd9776f84aed5fc9bf46f39976",
+  "statement": "Discharged by DER-24605. Recovered claim (low value): Lp defect of a 3-cochain is nonnegative Read in fm/lean/Math/AlgebraicTopology/L1cLpCochains.lean (sha256 0597160e3a41), lp_defect_nonneg. A check exists (l1_native_cohomology/l1c_lp_cochains.lean:lp_defect_nonneg) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ad41aad34d2837109d8e49fd88e13979af5daf8460e4bc1b1af1582038a2b09e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

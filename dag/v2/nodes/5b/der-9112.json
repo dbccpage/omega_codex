@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "file": "fm/lean/WitnessedDifference/LggrISignedBalance.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrISignedBalance",
       "receipt_path": "dag/derivations/09_information/der_9112/evidence/lean.json",

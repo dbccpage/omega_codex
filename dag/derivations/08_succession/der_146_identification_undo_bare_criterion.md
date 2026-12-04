@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.IdentificationUndo"
-lean_file: "lean4/WitnessedDifference/IdentificationUndo.lean"
+lean_file: "fm/lean/WitnessedDifference/IdentificationUndo.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json"
 parents:
   - "DER-99"
@@ -95,7 +95,7 @@ right side fails, so `u != v` is needed).
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.IdentificationUndo` in `lean4/WitnessedDifference/IdentificationUndo.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json`: 33 theorems, axiom tally Quot.sound, propext: 25; none: 6; propext: 2. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.IdentificationUndo` in `fm/lean/WitnessedDifference/IdentificationUndo.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json`: 33 theorems, axiom tally Quot.sound, propext: 25; none: 6; propext: 2. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 33 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

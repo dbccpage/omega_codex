@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FlatMomentProjectorExtraction.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FlatMomentProjectorExtraction.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean",
       "sha256": "46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc",
       "language": "Lean 4"
     },
@@ -47,7 +47,7 @@
       "concrete_moment_extraction_inputs"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FlatMomentProjectorExtraction.lean at sha256 46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean at sha256 46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -56,7 +56,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FlatMomentProjectorExtraction.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean",
         "sha256": "46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc"
       }
     ]
@@ -233,10 +233,77 @@
       "original_paths": [
         "lean4/Tfqm/FlatMomentProjectorExtraction.lean"
       ]
+    },
+    {
+      "bytes": 1970,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean\",\n    \"sha256\": \"46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FlatMomentProjectorExtraction\",\n  \"symbols\": [\n    \"shift_ker_le\",\n    \"shift_cross\",\n    \"extractedOperator\",\n    \"extractedOperator_apply\",\n    \"range_adjoint_zero\",\n    \"shift_fixed\",\n    \"extractedOperator_idempotent\",\n    \"flat_gram_range\",\n    \"gram_pullback\",\n    \"gram_pairing\",\n    \"gram_pairing_single\",\n    \"extractedOperator_symmetric\",\n    \"extract_of_positive_flat\",\n    \"extract_family_of_positive_flat\",\n    \"One\",\n    \"Two\",\n    \"wordShift\",\n    \"wordShift_preserves\",\n    \"selector\",\n    \"selector_gram\",\n    \"selector_column\",\n    \"wordMomentTwo\",\n    \"wordMomentOne\",\n    \"wordMoment_principal\",\n    \"ContextualProjection\",\n    \"wordMoment_projection_relation\",\n    \"wordState\",\n    \"extractionState\",\n    \"wordState_coordinates\",\n    \"wordState_representation\",\n    \"extract_word_projectors\",\n    \"concrete_contextual_projection\",\n    \"concrete_moment_extraction_inputs\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean at sha256 46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean\",\n      \"sha256\": \"46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean",
+          "sha256": "46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FlatMomentProjectorExtraction",
+        "symbols": [
+          "shift_ker_le",
+          "shift_cross",
+          "extractedOperator",
+          "extractedOperator_apply",
+          "range_adjoint_zero",
+          "shift_fixed",
+          "extractedOperator_idempotent",
+          "flat_gram_range",
+          "gram_pullback",
+          "gram_pairing",
+          "gram_pairing_single",
+          "extractedOperator_symmetric",
+          "extract_of_positive_flat",
+          "extract_family_of_positive_flat",
+          "One",
+          "Two",
+          "wordShift",
+          "wordShift_preserves",
+          "selector",
+          "selector_gram",
+          "selector_column",
+          "wordMomentTwo",
+          "wordMomentOne",
+          "wordMoment_principal",
+          "ContextualProjection",
+          "wordMoment_projection_relation",
+          "wordState",
+          "extractionState",
+          "wordState_coordinates",
+          "wordState_representation",
+          "extract_word_projectors",
+          "concrete_contextual_projection",
+          "concrete_moment_extraction_inputs"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean at sha256 46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean",
+            "sha256": "46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc"
+          }
+        ]
+      },
+      "sha256": "abf0ad33ae8c045fc6d59db289f7fb9a32b098bccfd44b0dd02d6fee997463a9"
     }
   ],
-  "current_contract": "8fb44ccc5fbfb6eca19c83bef6c31b227db51c4a995975a00173921d4a7fabd9",
-  "current_scoring": "c1db6e9df9117bd321eecb1b3ebdcd1819761bc845b2434aaf94e9a380768d77",
+  "current_contract": "abf0ad33ae8c045fc6d59db289f7fb9a32b098bccfd44b0dd02d6fee997463a9",
+  "current_scoring": "e2efe7881def684450cc276ffce98bd34c20d9536832f72e6da4d59491c5b85f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -393,6 +460,57 @@
       "original_paths": [
         "lean4/Tfqm/FlatMomentProjectorExtraction.lean"
       ]
+    },
+    {
+      "bytes": 1197,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean\",\n    \"sha256\": \"46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 433,\n    \"size_bytes\": 21793,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean\",\n      \"sha256\": \"46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean",
+          "sha256": "46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 433,
+          "size_bytes": 21793,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/FlatMomentProjectorExtraction.lean",
+            "sha256": "46a1f2c66be5cc14899da49af63a0c3ae7d41a79260dbda333016f7e60e0c6fc"
+          }
+        ]
+      },
+      "sha256": "e2efe7881def684450cc276ffce98bd34c20d9536832f72e6da4d59491c5b85f"
     }
   ]
 }

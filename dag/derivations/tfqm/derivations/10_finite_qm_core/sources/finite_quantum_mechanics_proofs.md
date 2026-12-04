@@ -52,7 +52,7 @@ first-coordinate projection $\{0,1\}^2\to\{0,1\}$, are therefore not identified.
 The content is the quotient construction only: $Z$ and $\pi$ are inputs, and no field, norm or
 inner product is produced.
 
-Lean: `lean4/PrimitiveDifference.lean::zeroRel_equivalence`,
+Lean: `fm/lean/PrimitiveDifference.lean::zeroRel_equivalence`,
 `lean4/FinitePresentedCarrier.lean::sameReport_iff`,
 `lean4/FinitePresentedCarrier.lean::presented_carrier_separates`.
 
@@ -76,9 +76,9 @@ So the phase-blind fibre contains relative phases, not only global ones. Enumera
 a declared finite unit group; describing the fibre as an orbit of a group action on several
 reports is not part of this result.
 
-Lean: `lean4/PhaseFiber.lean::phasePD_zeroRel_iff`,
-`lean4/PhaseFiber.lean::relative_phase_in_fiber`,
-`lean4/HilbertWalkPhaseBlindPresentation.lean::weight_nonneg`.
+Lean: `fm/lean/Math/QuantumInfo/PhaseFiber.lean::phasePD_zeroRel_iff`,
+`fm/lean/Math/QuantumInfo/PhaseFiber.lean::relative_phase_in_fiber`,
+`fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean::weight_nonneg`.
 
 ### 1.3 Interference does not descend to the phase-blind quotient
 
@@ -104,14 +104,14 @@ With $\psi_1=(1,1)$ and $\psi_2=(1,-1)$ from §1.2, $r(\psi_1)=(4,0)\neq(0,4)=r(
 Relative phase is thus invisible to $w$ and visible after a non-diagonal operation. The second
 context $H$ is supplied, not derived.
 
-Lean: `lean4/InterferenceNonDescent.lean::no_descent_through_fiber`,
-`lean4/InterferenceNonDescent.lean::mix_separates` (the witnesses $\psi_1,\psi_2$);
-`lean4/PhaseBlindFiber.lean::PhaseBlindFiber.readout_total`,
-`lean4/PhaseBlindFiber.lean::PhaseBlindFiber.readout_interference`,
-`lean4/PhaseBlindFiber.lean::PhaseBlindFiber.fiber_changes_readout`,
-`lean4/PhaseBlindFiber.lean::PhaseBlindFiber.descends_when_zero_sector`,
-`lean4/PhaseBlindFiber.lean::PhaseBlindFiber.descends_when_second_zero` and
-`lean4/PhaseBlindFiber.lean::PhaseBlindFiber.phase_blind_fiber_interference` ((i)–(iii) over a
+Lean: `fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean::no_descent_through_fiber`,
+`fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean::mix_separates` (the witnesses $\psi_1,\psi_2$);
+`fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean::PhaseBlindFiber.readout_total`,
+`fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean::PhaseBlindFiber.readout_interference`,
+`fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean::PhaseBlindFiber.fiber_changes_readout`,
+`fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean::PhaseBlindFiber.descends_when_zero_sector`,
+`fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean::PhaseBlindFiber.descends_when_second_zero` and
+`fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean::PhaseBlindFiber.phase_blind_fiber_interference` ((i)–(iii) over a
 local copy of $\mathbb Z[i]$). Complex amplitudes, normalized states and more than two sectors
 are not covered.
 
@@ -138,8 +138,8 @@ a vector with nonzero populations to population $0$, as $1\cdot1+1\cdot(-1)=0$ s
 concerns integer populations; a normalized or projective version needs its own carrier and is not
 claimed here.
 
-Lean: `lean4/BornRedundancy.lean::descent_compatible_iff_row_sparse` proves the theorem for
-$n=2$. `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity`
+Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean::descent_compatible_iff_row_sparse` proves the theorem for
+$n=2$. `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity`
 checks the two identities used above for arbitrary integers: the cross term $4ab$ and the
 row-sparse direction $(au)^2=(av)^2$ when $u^2=v^2$.
 
@@ -160,9 +160,9 @@ directly: a normalized weight vector is a canonical representative of its ray, n
 ray criterion needs positive totals. A nonzero total is not enough: $N(-w)=N(w)$, but $-w=cw$
 only for $c=-1$.
 
-Lean: `lean4/BornRedundancy.lean::listSum_normalize`,
-`lean4/BornRedundancy.lean::normalize_idempotent`,
-`lean4/BornRedundancy.lean::ray_quotient_classification`.
+Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean::listSum_normalize`,
+`fm/lean/Math/QuantumInfo/BornRedundancy.lean::normalize_idempotent`,
+`fm/lean/Math/QuantumInfo/BornRedundancy.lean::ray_quotient_classification`.
 
 ### 1.6 The $\ell^1$ additivity defect
 
@@ -179,8 +179,8 @@ every term is zero. $\square$
 
 On disjoint supports every $x_iy_i$ is $0$, so the defect vanishes there for any signs.
 
-Lean: `lean4/BornRedundancy.lean::D1_zero_iff_same_sign` and
-`lean4/BornRedundancy.lean::D1_zero_iff_mul_nonneg` state the scalar case over $\mathbb Z$. The
+Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean::D1_zero_iff_same_sign` and
+`fm/lean/Math/QuantumInfo/BornRedundancy.lean::D1_zero_iff_mul_nonneg` state the scalar case over $\mathbb Z$. The
 vector sum is not in Lean.
 
 ### 1.7 Linear maps on Gaussian report vectors are Gaussian matrices
@@ -239,11 +239,11 @@ $N_0$ alone, which conjugation fixes. $\square$
 
 This is not a classification of all readouts or of the positive cone of rational readouts.
 
-Lean: `lean4/FiniteQM.lean::qzeta12_rational_readout_cone_and_galois_selection` checks (ii) and
-the values $R_{1,1}(v_\pm)=11,3$. `lean4/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
+Lean: `fm/lean/FiniteQM.lean::qzeta12_rational_readout_cone_and_galois_selection` checks (ii) and
+the values $R_{1,1}(v_\pm)=11,3$. `fm/lean/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
 checks that the quartic rule disagrees with the quadratic one on the context $(3/5,4/5)$ and that a
 trace-one symmetric matrix with negative determinant gives a negative weight. Part (i) is checked
-in Lean at $a=b=c=1$ (`lean4/FiniteQM.lean::sym_deg4_sorkin_i3_at_unit_triple`); the general
+in Lean at $a=b=c=1$ (`fm/lean/FiniteQM.lean::sym_deg4_sorkin_i3_at_unit_triple`); the general
 identity is the argument above.
 
 ### 2.2 The power rule on a Pythagorean context selects $p=2$
@@ -259,9 +259,9 @@ The orthonormal context $\{(3/5,4/5),(-4/5,3/5)\}$ is real and rational, so a po
 $|c|^p$ that is to give a probability distribution on it must have $p=2$. The power family and the
 context are supplied; this is not a uniqueness theorem for readouts in general.
 
-Lean: `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
+Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
 checks $3^p+4^p=5^p$ for $p=2$ and its failure for $p=1,3,4,5,6$.
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent`
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent`
 checks the analogous selection $1^{2k}+1^{2k}=2^k\iff k=1$ on the context $(1,1)/\sqrt2$. The
 statement for real $p$ is the monotonicity argument above; Lean does not check it.
 
@@ -349,7 +349,7 @@ only norm family contracted by every CPTP map, in every dimension, is not claime
 
 Lean: `lean4/TraceZeroDuality.lean::trace_zero_duality_gap_zero` checks (i) for diagonal $2\times2$
 integer $L$, with the factor 2 absorbed into the scaling.
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction`
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction`
 checks (ii) for real integer $a,b$ in the squared form $a^2\le a^2+b^2$.
 
 ### 2.6 CPTP monotonicity selects the trace norm
@@ -420,9 +420,9 @@ $s_k\in[-2,2]$: $|\sum_kw_ks_k|\le2\sum_kw_k$. The converse (a common joint law 
 CHSH inequalities hold, Fine's theorem) is not proved here over the rationals. A physical
 conclusion needs locality and setting independence in addition.
 
-Lean: `lean4/QuantumCorrelation.lean::classical_chsh_bound`,
+Lean: `fm/lean/Math/QuantumInfo/QuantumCorrelation.lean::classical_chsh_bound`,
 `lean4/EverettForkingTree.lean::chsh_classical_bound`,
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_bell_classical_joint_extension_convex_bound`.
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_bell_classical_joint_extension_convex_bound`.
 
 ### 3.2 A rational quantum model with $S=14/5$
 
@@ -443,10 +443,10 @@ $|S|\le2$. $\square$
 All entries are rational; $14/5<2\sqrt2$, so this is not the Tsirelson value. The state, the
 tensor product and the Born pairing are supplied.
 
-Lean: `lean4/QuantumCorrelation.lean::q1_violates_classical_bound` checks the scaled value
+Lean: `fm/lean/Math/QuantumInfo/QuantumCorrelation.lean::q1_violates_classical_bound` checks the scaled value
 $70>50$ for the vectors scaled by 5. `lean4/EverettForkingTree.lean::chsh_pythagorean_quantum_value`
 checks the same value for a second presentation.
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_bell_rational_violation_14_5_no_joint_law`
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_bell_rational_violation_14_5_no_joint_law`
 checks that no natural-weighted list of deterministic values with total weight 25 sums to 70.
 
 ### 3.3 Tsirelson's bound and its attainment over $\mathbb Q(\sqrt2)$
@@ -475,7 +475,7 @@ $\mathbb Q(\zeta_8)\subset\mathbb Q(\zeta_{24})$, the construction lives in the 
 Observables beyond the four supplied ones, the tensor structure and the Born pairing are not
 derived.
 
-Lean: `lean4/QuantumCorrelation.lean::q2_tsirelson_attainment` checks (ii) in
+Lean: `fm/lean/Math/QuantumInfo/QuantumCorrelation.lean::q2_tsirelson_attainment` checks (ii) in
 $\mathbb Z[\sqrt2]$ (the scaled sum is $0+8\sqrt2$).
 `lean4/ContextualityThresholds.lean::conductor_24_contains_sqrt2` records that the conductor of
 $\mathbb Q(\sqrt2)$ divides 24. The operator identity (i) is the computation above; the DAG
@@ -503,9 +503,9 @@ In (ii) and (iii) the local constraints are satisfiable context by context and f
 parity class is the obstruction. Rank computations of the incidence matrices, and any equivalence
 with sheaf cohomology in general, are separate statements.
 
-Lean: `lean4/ContextualityObstruction.lean::differential_squares_to_zero`,
-`lean4/ContextualityObstruction.lean::x1_has_no_global_section`,
-`lean4/DualWitness.lean::mermin_peres_parity_obstruction`.
+Lean: `fm/lean/Math/Algebra/ContextualityObstruction.lean::differential_squares_to_zero`,
+`fm/lean/Math/Algebra/ContextualityObstruction.lean::x1_has_no_global_section`,
+`fm/lean/Math/QuantumInfo/DualWitness.lean::mermin_peres_parity_obstruction`.
 
 ---
 
@@ -530,7 +530,7 @@ $K$ is needed.
 
 Lean: `lean4/ContinuumLiftBoundary.lean::wintner_wielandt_dim2_obstruction` proves the
 proposition for $2\times2$ integer matrices; `lean4/WeylCcrResidual.lean::tr_comm2_vanishes` and
-`lean4/FiniteQM.lean::weyl_heisenberg_finite_trace_obstruction` check the trace identity for
+`fm/lean/FiniteQM.lean::weyl_heisenberg_finite_trace_obstruction` check the trace identity for
 $2\times2$ matrices. The general $n$ is the argument above.
 
 ### 4.2 The Pythagorean rotation has infinite order
@@ -594,8 +594,8 @@ The global weight of the coherent sum differs from the sum of local weights by e
 interference term. Phase-class descent of this term to a $U(1)$ cohomology class is not part of
 the statement.
 
-Lean: `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning`,
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality`.
+Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning`,
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality`.
 
 ### 4.5 Branch counting reproduces only rational weights
 
@@ -614,9 +614,9 @@ $\frac1D\mathbb Z$. $\square$
 Counting branches therefore reproduces the Born rule exactly on rational-weight sectors and fails
 on sectors with irrational weights such as these. Reading branch counts as probabilities is an interpretive input.
 
-Lean: `lean4/RationalSector.lean::rational_finegraining_exists`,
-`lean4/RationalSector.lean::conductors_with_real_q_yield_rational_finegraining`,
-`lean4/RationalSector.lean::witness_poly_has_no_candidate_rational_root` (the four candidate
+Lean: `fm/lean/Math/QuantumInfo/RationalSector.lean::rational_finegraining_exists`,
+`fm/lean/Math/QuantumInfo/RationalSector.lean::conductors_with_real_q_yield_rational_finegraining`,
+`fm/lean/Math/QuantumInfo/RationalSector.lean::witness_poly_has_no_candidate_rational_root` (the four candidate
 values, cleared of denominators).
 
 ---
@@ -641,11 +641,11 @@ Baker's theorem enters (iii) as a cited result; in Lean it is a hypothesis of th
 integer identity $(p+q)^2=p^2+q^2+2pq$ gives the corresponding Rényi-2 statement for a
 two-level spectrum $(p,q)/(p+q)$: the purity deficit $2pq$ vanishes iff $p=0$ or $q=0$.
 
-Lean: `lean4/EntropyDichotomy.lean::entropy_zero_iff_pure`,
-`lean4/EntropyDichotomy.lean::mixed_entropy_positive`,
-`lean4/EntropyPurity.lean::mixed_entropy_is_transcendental` (with Baker as the hypothesis
+Lean: `fm/lean/Math/Probability/EntropyDichotomy.lean::entropy_zero_iff_pure`,
+`fm/lean/Math/Probability/EntropyDichotomy.lean::mixed_entropy_positive`,
+`fm/lean/Math/Probability/EntropyPurity.lean::mixed_entropy_is_transcendental` (with Baker as the hypothesis
 `BakerHypothesis`),
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census`.
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census`.
 
 ---
 
@@ -802,9 +802,9 @@ matrices, so it is $0$ or $K^d$. $\square$
 
 The statement is finite and exact; nothing is claimed in infinite dimension.
 
-Lean: `lean4/WeylCommutant.lean::clock_shift_commutant_scalar` proves (ii) for any $n+1$, any field
+Lean: `fm/lean/Math/LinearAlgebra/WeylCommutant.lean::clock_shift_commutant_scalar` proves (ii) for any $n+1$, any field
 and any distinct clock eigenvalues.
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
 checks the $2\times2$ case of (ii): $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ commutes with $Z$ and $X$
 iff $b=c=0$ and $a=d$. Parts (i) and (iii) are the computations above; the DAG records the $d=3$
 case as an exact computation.
@@ -838,7 +838,7 @@ the interior vertices cancel and those at the common ends cancel between $p_1$ a
 So the sign group cannot carry a phase whose square is nontrivial, while $\mathbb Z[i]^\times$ and
 $\mu_3$ can.
 
-Lean: `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_transport_n_torsion_and_sign_separation`
+Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_transport_n_torsion_and_sign_separation`
 (gauge invariance of triangle holonomy modulo $N$, written additively),
 `lean4/HilbertWalkCircle.lean::sign_fails_connectedness_shadow` (iii),
 `lean4/U1SelectorBoundary.lean::u1_selector_boundary` (the selector is not derived, and the
@@ -890,9 +890,9 @@ $\sigma(\sum\beta_i^2)=\sum\sigma(\beta_i)^2\ge0$. $\square$
 Positivity checked at one real place is not total positivity; a sum-of-squares certificate is.
 Frame additivity on finitely many rays also does not give positivity (§2.4 (ii)).
 
-Lean: `lean4/FiniteQM.lean::busch_ic_povm_vs_polyhedral_frame_cone` (traces, determinants, Bloch
+Lean: `fm/lean/FiniteQM.lean::busch_ic_povm_vs_polyhedral_frame_cone` (traces, determinants, Bloch
 sums and the reconstruction determinant),
-`lean4/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity` (ii),
+`fm/lean/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity` (ii),
 `lean4/EffectFrameBusch.lean::two_mul_half`.
 
 ### 8.5 The helium variational bound
@@ -914,9 +914,9 @@ Finally $-\frac{729}{256}<-\frac{704}{256}=-\frac{11}4$. $\square$
 
 The orbital integrals ($T$, $\frac58Z$) are the standard hydrogenic values and are taken as input.
 
-Lean: `lean4/FiniteQM.lean::helium_kellner_variational_bound_and_virial_identity` (the identities
+Lean: `fm/lean/FiniteQM.lean::helium_kellner_variational_bound_and_virial_identity` (the identities
 above for every rational $Z$, and a four-term Hylleraas value below $E(Z^\ast)$),
-`lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_qm207_231_finite_map_controls_master_certificate`.
+`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_qm207_231_finite_map_controls_master_certificate`.
 
 ### 8.6 Carrier state-effect pairing and complementary effect additivity
 
@@ -941,10 +941,10 @@ This records the diagonal state-effect pairing on $\mathbb Q(i)^N$ together with
 Sorkin and Pythagorean context checks bundled in the Stage 10 gate; off-diagonal POVM effects and
 continuum Hilbert space completion require additional structure beyond this carrier.
 
-Lean: `lean4/FiniteQM.lean::FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate`,
-`lean4/FiniteQM.lean::FiniteQM.carrierEffectPairing_unitEffect_eq_normSq`,
-`lean4/FiniteQM.lean::FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq`,
-`lean4/FiniteQM.lean::FiniteQM.carrierNormSq_scale_eq`.
+Lean: `fm/lean/FiniteQM.lean::FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate`,
+`fm/lean/FiniteQM.lean::FiniteQM.carrierEffectPairing_unitEffect_eq_normSq`,
+`fm/lean/FiniteQM.lean::FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq`,
+`fm/lean/FiniteQM.lean::FiniteQM.carrierNormSq_scale_eq`.
 
 ### 8.7 Discrete Cayley step, Kraus trace identity, and Schrödinger–Heisenberg duality
 
@@ -980,9 +980,9 @@ This records the discrete rational step, two-branch Kraus dephasing, Schrödinge
 conjugation duality, and commutator derivation laws on $M_2(\mathbb Q)$; continuous-time Stone
 generators and continuum path-integral limits are not claimed on the finite carrier.
 
-Lean: `lean4/FiniteQM.lean::FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate`,
-`lean4/FiniteQM.lean::FiniteQM.cayley_planar_step_norm_preserving`,
-`lean4/FiniteQM.lean::FiniteQM.kraus_two_branch_trace_and_heisenberg_duality`,
-`lean4/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation`,
-`lean4/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge`.
+Lean: `fm/lean/FiniteQM.lean::FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate`,
+`fm/lean/FiniteQM.lean::FiniteQM.cayley_planar_step_norm_preserving`,
+`fm/lean/FiniteQM.lean::FiniteQM.kraus_two_branch_trace_and_heisenberg_duality`,
+`fm/lean/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation`,
+`fm/lean/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge`.
 

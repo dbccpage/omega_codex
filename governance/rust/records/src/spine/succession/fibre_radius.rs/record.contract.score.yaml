@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-16205 (`FIBRERADIUS`). Finite census of `lean4/WitnessedDifference/FibreRadius.lean`. The Lean file is not changed. `positive_obstructs`, `centre_fits`, `radius_lower`, and `finite_fibre_m...",
+    "purpose": "DER-16205 (`FIBRERADIUS`). Finite census of `fm/lean/Math/WitnessedDifference/FibreRadius.lean`. The Lean file is not changed. `positive_obstructs`, `centre_fits`, `radius_lower`, and `finite_fibre_m...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "TABLE_LEN_MAX",
@@ -87,9 +87,56 @@
         ]
       },
       "sha256": "3ff85c986f7603d0b23509a796d0e1ce69f4c0344622ac5985afc923abe0ca61"
+    },
+    {
+      "bytes": 1464,
+      "original_paths": [
+        "code/rust/src/spine/succession/fibre_radius.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/fibre_radius.rs\",\n    \"sha256\": \"06ed526e52ab58879dd4afba937b1b157e648aae02aacd97fabcfedd97760033\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-fibre_radius.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16205 (`FIBRERADIUS`). Finite census of `fm/lean/Math/WitnessedDifference/FibreRadius.lean`. The Lean file is not changed. `positive_obstructs`, `centre_fits`, `radius_lower`, and `finite_fibre_m...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"TABLE_LEN_MAX\",\n    \"RATIONAL_WEIGHTS\",\n    \"FibreCensus\",\n    \"TableAssess\",\n    \"least_and_greatest\",\n    \"centre\",\n    \"radius\",\n    \"fits\",\n    \"extremes_uncovered\",\n    \"assess\",\n    \"largest_radius\",\n    \"rational_census\",\n    \"rational_weight_in_census\",\n    \"table_in_census\",\n    \"half\",\n    \"record\",\n    \"fibre_radius_census\",\n    \"fibre_radius_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/fibre_radius.rs",
+          "sha256": "06ed526e52ab58879dd4afba937b1b157e648aae02aacd97fabcfedd97760033"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-fibre_radius.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16205 (`FIBRERADIUS`). Finite census of `fm/lean/Math/WitnessedDifference/FibreRadius.lean`. The Lean file is not changed. `positive_obstructs`, `centre_fits`, `radius_lower`, and `finite_fibre_m...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TABLE_LEN_MAX",
+          "RATIONAL_WEIGHTS",
+          "FibreCensus",
+          "TableAssess",
+          "least_and_greatest",
+          "centre",
+          "radius",
+          "fits",
+          "extremes_uncovered",
+          "assess",
+          "largest_radius",
+          "rational_census",
+          "rational_weight_in_census",
+          "table_in_census",
+          "half",
+          "record",
+          "fibre_radius_census",
+          "fibre_radius_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "44f4a2675b776bac17e60f084142657fb5ae0bfe6b92e503db8333fb2f72c773"
     }
   ],
-  "current_contract": "3ff85c986f7603d0b23509a796d0e1ce69f4c0344622ac5985afc923abe0ca61",
+  "current_contract": "44f4a2675b776bac17e60f084142657fb5ae0bfe6b92e503db8333fb2f72c773",
   "current_scoring": "5fafaa184ec0f423f98a0a53a966f3626fb437815f3efee952b20b51653606f0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

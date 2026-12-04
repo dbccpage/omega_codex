@@ -32,9 +32,9 @@ ComputationC6Tm0OutputFormOpen records one blank-cell writer and the constant ev
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank`
-- `lean4/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns`
-- `lean4/ComputationC6Tm0OutputFormOpen.lean::constAgrees`
+- `fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank`
+- `fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns`
+- `fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::constAgrees`
 
 ### Rust Certifiers
 - *none*

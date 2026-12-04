@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/RetentionAndRefusal.lean",
+      "file": "fm/lean/RetentionAndRefusal.lean",
       "kind": "lean_decl",
       "module": "RetentionAndRefusal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
@@ -24,13 +24,13 @@
     {
       "content_sha256": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "path": "fm/lean/Math/InformationTheory/FactorDomains.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/FactorDomainsCompat.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -74,13 +74,13 @@
     {
       "content_sha256": "04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "ca9d4ff9d672e6a414cf51d7cac47b3401353d320a1179f5e32320c5630868ee",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean",
       "role": "document_reference"
     },
     {

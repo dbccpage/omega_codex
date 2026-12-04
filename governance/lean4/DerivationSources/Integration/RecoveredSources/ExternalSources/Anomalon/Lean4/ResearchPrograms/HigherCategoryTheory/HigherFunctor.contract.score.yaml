@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean",
+  "artifact": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean",
+      "path": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
       "sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea",
       "language": "Lean 4"
     },
@@ -17,7 +17,7 @@
       "id"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean at sha256 ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea.",
+      "Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/HigherFunctor.lean at sha256 ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -26,13 +26,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean",
+        "path": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
         "sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea"
       }
     ]
   },
-  "current_contract": "2b95f28e0da5ac42d615a547b6160ff041f6497e92c9e004ae7dfdf1576f49d6",
-  "current_scoring": "648a93a74cb8cc69f0f51d21229da1954edbc9f40af88b6f85e2f5e66db7fea9",
+  "current_contract": "edb979fa59130e02083550bef5a0cd365698d4500cce18b73c66306cf618e195",
+  "current_scoring": "e6111e263ee410833fffebe4f320eeff528b749a924136918bcb746d965f9cf0",
   "contract_history": [
     {
       "sha256": "ae5a13cb485467003fdca932011aedda8fec32142656ad88bb7af7af58489055",
@@ -107,6 +107,43 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean"
       ]
+    },
+    {
+      "bytes": 1236,
+      "original_paths": [
+        "fm/lean/Math/CategoryTheory/HigherFunctor.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CategoryTheory/HigherFunctor.lean\",\n    \"sha256\": \"ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:HigherFunctor\",\n  \"symbols\": [\n    \"Pseudofunctor\",\n    \"IsStrict\",\n    \"id\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/HigherFunctor.lean at sha256 ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CategoryTheory/HigherFunctor.lean\",\n      \"sha256\": \"ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
+          "sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:HigherFunctor",
+        "symbols": [
+          "Pseudofunctor",
+          "IsStrict",
+          "id"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/CategoryTheory/HigherFunctor.lean at sha256 ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
+            "sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea"
+          }
+        ]
+      },
+      "sha256": "edb979fa59130e02083550bef5a0cd365698d4500cce18b73c66306cf618e195"
     }
   ],
   "scoring_history": [
@@ -211,6 +248,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean"
       ]
+    },
+    {
+      "bytes": 1174,
+      "original_paths": [
+        "fm/lean/Math/CategoryTheory/HigherFunctor.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/CategoryTheory/HigherFunctor.lean\",\n    \"sha256\": \"ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 122,\n    \"size_bytes\": 5646,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 3\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/CategoryTheory/HigherFunctor.lean\",\n      \"sha256\": \"ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
+          "sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 122,
+          "size_bytes": 5646,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 3
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/CategoryTheory/HigherFunctor.lean",
+            "sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea"
+          }
+        ]
+      },
+      "sha256": "e6111e263ee410833fffebe4f320eeff528b749a924136918bcb746d965f9cf0"
     }
   ]
 }

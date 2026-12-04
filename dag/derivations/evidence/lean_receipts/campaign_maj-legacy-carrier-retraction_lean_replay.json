@@ -20,7 +20,7 @@
       {
         "module": "MajoranaLegacyCarrierRetraction",
         "dag_node": "MAJ-LEGACY-CARRIER-RETRACTION",
-        "source": "lean4/MajoranaLegacyCarrierRetraction.lean",
+        "source": "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean",
         "sha256": "81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06",
         "sha256_after_build": "81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06",
         "source_unchanged_during_build": true,
@@ -139,7 +139,7 @@
         {
           "module": "MajoranaLegacyCarrierRetraction",
           "dag_node": "MAJ-LEGACY-CARRIER-RETRACTION",
-          "source": "lean4/MajoranaLegacyCarrierRetraction.lean",
+          "source": "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean",
           "sha256": "36efdd4ee153a69c519b7e42ec12364ce21dff737faf0d5545b11efcf3eb76d9",
           "sha256_after_build": "36efdd4ee153a69c519b7e42ec12364ce21dff737faf0d5545b11efcf3eb76d9",
           "source_unchanged_during_build": true,

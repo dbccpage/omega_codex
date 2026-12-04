@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/LocalGlobalObstruction.lean",
+  "artifact": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/LocalGlobalObstruction.lean",
+      "path": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
       "sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
       "language": "Lean 4"
     },
@@ -95,7 +95,7 @@
       "triangle_l1_strong_duality_attained"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/LocalGlobalObstruction.lean at sha256 cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d.",
+      "Source identity and static declaration census bound to fm/lean/Math/Algebra/LocalGlobalObstruction.lean at sha256 cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -104,13 +104,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/LocalGlobalObstruction.lean",
+        "path": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
         "sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d"
       }
     ]
   },
-  "current_contract": "4cca3332f86d6eefa218f7d0fc1176c0bb9db23fbb63a67eb0d44c1905570b18",
-  "current_scoring": "6f30abda93f5ba8f7855e84250f889c7f3cb69be73d96fd7a54bfd7503614af6",
+  "current_contract": "83a453b3f3638a23193aae4f309818385055baba937fef14d1f57ddbcc64a8c8",
+  "current_scoring": "28d2048872d4e76a49666a62d671f60be2562990e7f75ab63fbaa9252cb0a464",
   "contract_history": [
     {
       "sha256": "4cca3332f86d6eefa218f7d0fc1176c0bb9db23fbb63a67eb0d44c1905570b18",
@@ -226,6 +226,121 @@
       "original_paths": [
         "lean4/LocalGlobalObstruction.lean"
       ]
+    },
+    {
+      "bytes": 3454,
+      "original_paths": [
+        "fm/lean/Math/Algebra/LocalGlobalObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Algebra/LocalGlobalObstruction.lean\",\n    \"sha256\": \"cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:LocalGlobalObstruction\",\n  \"symbols\": [\n    \"Cochain0F2\",\n    \"Cochain1F2\",\n    \"d0UnsignedF2\",\n    \"d1UnsignedF2\",\n    \"oq02_unsigned_f2_complex_holds\",\n    \"Cochain0Int\",\n    \"Cochain1Int\",\n    \"d0UnsignedInt\",\n    \"d1UnsignedInt\",\n    \"oq02_unsigned_int_complex_fails\",\n    \"d0SignedInt\",\n    \"d1SignedCycInt\",\n    \"d1SignedFlipInt\",\n    \"oq02_signed_cyc_int_complex_holds\",\n    \"oq02_signed_flip_int_complex_fails\",\n    \"vortex1\",\n    \"oq02_vortex_not_in_im_d0\",\n    \"normL1\",\n    \"oq02_vortex_l1_defect_pos\",\n    \"d0CyclicInt\",\n    \"d1CyclicInt\",\n    \"cycToSimp\",\n    \"rt04_cyclic_to_simplicial_intertwines\",\n    \"Tet1Int\",\n    \"Tet2Int\",\n    \"d1TetSigned\",\n    \"d2TetSigned\",\n    \"d1TetUnsigned\",\n    \"d2TetUnsigned\",\n    \"boundary_cancellation_tet_signed\",\n    \"boundary_cancellation_tet_unsigned_fails\",\n    \"Weight3\",\n    \"Cochain3\",\n    \"validRepair\",\n    \"weightedL1\",\n    \"wAsym1\",\n    \"wAsym2\",\n    \"basis1\",\n    \"basis2\",\n    \"rotEdge\",\n    \"rotEdge_preserves_validRepair\",\n    \"oq07_weights_not_forced_without_symmetry\",\n    \"oq07_transitive_symmetry_forces_equal_weights\",\n    \"swapEdge23\",\n    \"rt11_non_transitive_swap23_allows_unequal_weights\",\n    \"AdmissiblePair\",\n    \"FixedPair\",\n    \"NaturalSection\",\n    \"fixed_pair_of_natural_section\",\n    \"natural_section_exists_iff_fixed_pair\",\n    \"rt07_carrier_fixed_point_insufficient_fin3\",\n    \"selection_is_possible_naturality_is_not\",\n    \"untwisted_triangle_glues_uniquely\",\n    \"twisted_triangle_pairwise_solvable_no_global\",\n    \"faithful_network_descent_forces_trivial_loops\",\n    \"swapEdge12\",\n    \"basis3\",\n    \"swap23_invariant_iff_orbit_constant\",\n    \"swap23_invariant_cost_decomposition\",\n    \"swap12_invariant_iff_orbit_constant\",\n    \"three_edge_symmetry_weight_hierarchy\",\n    \"weightedL1Gen\",\n    \"unweightedL1Gen\",\n    \"unitCochain\",\n    \"iterEdge\",\n    \"weightedL1Gen_unitCochain_Zero_of_ge\",\n    \"weightedL1Gen_unitCochain\",\n    \"symmetry_forces_step_equal_weights_general\",\n    \"symmetry_forces_orbit_equal_weights_general\",\n    \"uniform_weights_factor_l1_general\",\n    \"transitive_action_forces_uniform_weights_general\",\n    \"primTriangleF2\",\n    \"triangle_f2_exact_iff\",\n    \"primTriangleInt\",\n    \"triangle_int_exact_iff\",\n    \"primTet1Int\",\n    \"tet_int_exact_iff\",\n    \"residualCochain1Int\",\n    \"d1SignedCycInt_residual_invariant\",\n    \"triangle_l1_weak_duality_bound\",\n    \"triangle_l1_strong_duality_attained\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Algebra/LocalGlobalObstruction.lean at sha256 cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Algebra/LocalGlobalObstruction.lean\",\n      \"sha256\": \"cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
+          "sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:LocalGlobalObstruction",
+        "symbols": [
+          "Cochain0F2",
+          "Cochain1F2",
+          "d0UnsignedF2",
+          "d1UnsignedF2",
+          "oq02_unsigned_f2_complex_holds",
+          "Cochain0Int",
+          "Cochain1Int",
+          "d0UnsignedInt",
+          "d1UnsignedInt",
+          "oq02_unsigned_int_complex_fails",
+          "d0SignedInt",
+          "d1SignedCycInt",
+          "d1SignedFlipInt",
+          "oq02_signed_cyc_int_complex_holds",
+          "oq02_signed_flip_int_complex_fails",
+          "vortex1",
+          "oq02_vortex_not_in_im_d0",
+          "normL1",
+          "oq02_vortex_l1_defect_pos",
+          "d0CyclicInt",
+          "d1CyclicInt",
+          "cycToSimp",
+          "rt04_cyclic_to_simplicial_intertwines",
+          "Tet1Int",
+          "Tet2Int",
+          "d1TetSigned",
+          "d2TetSigned",
+          "d1TetUnsigned",
+          "d2TetUnsigned",
+          "boundary_cancellation_tet_signed",
+          "boundary_cancellation_tet_unsigned_fails",
+          "Weight3",
+          "Cochain3",
+          "validRepair",
+          "weightedL1",
+          "wAsym1",
+          "wAsym2",
+          "basis1",
+          "basis2",
+          "rotEdge",
+          "rotEdge_preserves_validRepair",
+          "oq07_weights_not_forced_without_symmetry",
+          "oq07_transitive_symmetry_forces_equal_weights",
+          "swapEdge23",
+          "rt11_non_transitive_swap23_allows_unequal_weights",
+          "AdmissiblePair",
+          "FixedPair",
+          "NaturalSection",
+          "fixed_pair_of_natural_section",
+          "natural_section_exists_iff_fixed_pair",
+          "rt07_carrier_fixed_point_insufficient_fin3",
+          "selection_is_possible_naturality_is_not",
+          "untwisted_triangle_glues_uniquely",
+          "twisted_triangle_pairwise_solvable_no_global",
+          "faithful_network_descent_forces_trivial_loops",
+          "swapEdge12",
+          "basis3",
+          "swap23_invariant_iff_orbit_constant",
+          "swap23_invariant_cost_decomposition",
+          "swap12_invariant_iff_orbit_constant",
+          "three_edge_symmetry_weight_hierarchy",
+          "weightedL1Gen",
+          "unweightedL1Gen",
+          "unitCochain",
+          "iterEdge",
+          "weightedL1Gen_unitCochain_Zero_of_ge",
+          "weightedL1Gen_unitCochain",
+          "symmetry_forces_step_equal_weights_general",
+          "symmetry_forces_orbit_equal_weights_general",
+          "uniform_weights_factor_l1_general",
+          "transitive_action_forces_uniform_weights_general",
+          "primTriangleF2",
+          "triangle_f2_exact_iff",
+          "primTriangleInt",
+          "triangle_int_exact_iff",
+          "primTet1Int",
+          "tet_int_exact_iff",
+          "residualCochain1Int",
+          "d1SignedCycInt_residual_invariant",
+          "triangle_l1_weak_duality_bound",
+          "triangle_l1_strong_duality_attained"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Algebra/LocalGlobalObstruction.lean at sha256 cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
+            "sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d"
+          }
+        ]
+      },
+      "sha256": "83a453b3f3638a23193aae4f309818385055baba937fef14d1f57ddbcc64a8c8"
     }
   ],
   "scoring_history": [
@@ -279,6 +394,57 @@
       "original_paths": [
         "lean4/LocalGlobalObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1181,
+      "original_paths": [
+        "fm/lean/Math/Algebra/LocalGlobalObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Algebra/LocalGlobalObstruction.lean\",\n    \"sha256\": \"cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 677,\n    \"size_bytes\": 27666,\n    \"theorem_count\": 36,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 81\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Algebra/LocalGlobalObstruction.lean\",\n      \"sha256\": \"cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
+          "sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 677,
+          "size_bytes": 27666,
+          "theorem_count": 36,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 81
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean",
+            "sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d"
+          }
+        ]
+      },
+      "sha256": "28d2048872d4e76a49666a62d671f60be2562990e7f75ab63fbaa9252cb0a464"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/DirectedStability.lean",
+  "source": "fm/lean/Reasoning/DirectedStability.lean",
   "source_sha256": "e748f19fb89efb5397736528a752e1c9e51a1e6b0e73421917b3291e417d49a1",
   "direct_imports": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/StableContent.lean": "ae97d8cde6afaab02342ed330feda252a459fe611644452bfe6cf8c675cb1499"

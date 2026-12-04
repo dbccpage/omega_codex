@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Su3GribovDiamond.lean",
+  "artifact": "fm/lean/Tfqm/Su3GribovDiamond.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Su3GribovDiamond.lean",
+      "path": "fm/lean/Tfqm/Su3GribovDiamond.lean",
       "sha256": "11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c",
       "language": "Lean 4"
     },
@@ -44,7 +44,7 @@
       "tfq0042_gribov_diamond_and_title_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Su3GribovDiamond.lean at sha256 11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/Su3GribovDiamond.lean at sha256 11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -53,7 +53,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Su3GribovDiamond.lean",
+        "path": "fm/lean/Tfqm/Su3GribovDiamond.lean",
         "sha256": "11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c"
       }
     ]
@@ -276,10 +276,74 @@
       "original_paths": [
         "lean4/Tfqm/Su3GribovDiamond.lean"
       ]
+    },
+    {
+      "bytes": 2114,
+      "original_paths": [
+        "fm/lean/Tfqm/Su3GribovDiamond.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Su3GribovDiamond.lean\",\n    \"sha256\": \"11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Su3GribovDiamond\",\n  \"symbols\": [\n    \"diamond_graph_betti_and_spanning_tree_count\",\n    \"Mat3Rat\",\n    \"mat3Mul\",\n    \"block01Swap\",\n    \"block12Swap\",\n    \"su3_block_links_nonabelian_commutator_witness\",\n    \"pythagorean_qi_block_unitarity_and_det_one\",\n    \"Mat2Rat\",\n    \"mat2Id\",\n    \"mat2Mul\",\n    \"treeLinkU01\",\n    \"treeLinkU01Inv\",\n    \"treeLinkU12\",\n    \"treeLinkU12Inv\",\n    \"matrix_spanning_tree_dressing_neutralizes_tree_links\",\n    \"su3_diagonal_klein_four_landau_gribov_64_copies\",\n    \"LinkRepresentationDescriptor\",\n    \"finiteQmLeanScalarShadow\",\n    \"raveraDiamondMatrixControl\",\n    \"lean_finite_qm_rational_shadow_vs_matrix_link_scope_separation\",\n    \"TitleAuditStatus\",\n    \"evaluateContinuumModuleTitle\",\n    \"continuum_module_title_is_not_bridge_theorem_fence\",\n    \"GribovDiamondPythonStatus\",\n    \"repoGribovDiamondPythonStatus\",\n    \"missing_006_finite_qm_python_twin_and_independent_replay_fence\",\n    \"gribov_diamond_control_does_not_derive_continuum_qcd_fence\",\n    \"Tfq0042ScopeLedger\",\n    \"tfq0042RepoLedger\",\n    \"tfq0042_gribov_diamond_and_title_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/Su3GribovDiamond.lean at sha256 11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Su3GribovDiamond.lean\",\n      \"sha256\": \"11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Su3GribovDiamond.lean",
+          "sha256": "11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Su3GribovDiamond",
+        "symbols": [
+          "diamond_graph_betti_and_spanning_tree_count",
+          "Mat3Rat",
+          "mat3Mul",
+          "block01Swap",
+          "block12Swap",
+          "su3_block_links_nonabelian_commutator_witness",
+          "pythagorean_qi_block_unitarity_and_det_one",
+          "Mat2Rat",
+          "mat2Id",
+          "mat2Mul",
+          "treeLinkU01",
+          "treeLinkU01Inv",
+          "treeLinkU12",
+          "treeLinkU12Inv",
+          "matrix_spanning_tree_dressing_neutralizes_tree_links",
+          "su3_diagonal_klein_four_landau_gribov_64_copies",
+          "LinkRepresentationDescriptor",
+          "finiteQmLeanScalarShadow",
+          "raveraDiamondMatrixControl",
+          "lean_finite_qm_rational_shadow_vs_matrix_link_scope_separation",
+          "TitleAuditStatus",
+          "evaluateContinuumModuleTitle",
+          "continuum_module_title_is_not_bridge_theorem_fence",
+          "GribovDiamondPythonStatus",
+          "repoGribovDiamondPythonStatus",
+          "missing_006_finite_qm_python_twin_and_independent_replay_fence",
+          "gribov_diamond_control_does_not_derive_continuum_qcd_fence",
+          "Tfq0042ScopeLedger",
+          "tfq0042RepoLedger",
+          "tfq0042_gribov_diamond_and_title_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/Su3GribovDiamond.lean at sha256 11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Su3GribovDiamond.lean",
+            "sha256": "11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c"
+          }
+        ]
+      },
+      "sha256": "7330b7ebc8f17b44bd57cfeed5e65d9fcd6ac6585da6b34805b09f02a23267ca"
     }
   ],
-  "current_contract": "9167fd2691e13f39e392cded71db0a78ccefeb22b0a618f49bc9c3cbb57053c3",
-  "current_scoring": "0ed8d9c8ec9b3c979e972b211f867972d78eea678de562069050a2dd1f5f17f9",
+  "current_contract": "7330b7ebc8f17b44bd57cfeed5e65d9fcd6ac6585da6b34805b09f02a23267ca",
+  "current_scoring": "2fc748046a409aeb16e593d3b8e0b43df35d4d8100fe62f11720c52c36f434bd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0042-registration": "6f22a95cf2ab6e0a72ea7d8f42cc9b17a5072a00338355e0097712ef1549f649",
@@ -534,6 +598,57 @@
       "original_paths": [
         "lean4/Tfqm/Su3GribovDiamond.lean"
       ]
+    },
+    {
+      "bytes": 1153,
+      "original_paths": [
+        "fm/lean/Tfqm/Su3GribovDiamond.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Su3GribovDiamond.lean\",\n    \"sha256\": \"11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 265,\n    \"size_bytes\": 12659,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 30\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Su3GribovDiamond.lean\",\n      \"sha256\": \"11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Su3GribovDiamond.lean",
+          "sha256": "11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 265,
+          "size_bytes": 12659,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 30
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Su3GribovDiamond.lean",
+            "sha256": "11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c"
+          }
+        ]
+      },
+      "sha256": "2fc748046a409aeb16e593d3b8e0b43df35d4d8100fe62f11720c52c36f434bd"
     }
   ]
 }

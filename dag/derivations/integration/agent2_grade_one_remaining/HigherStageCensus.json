@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/HigherStageCensus.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/HigherStageCensus.lean",
   "source_sha256": "a6411a7bb50a8b769076bc7a7bc1375faf24f90f9260ff5067ed3a96d230b5e4",
   "direct_imports": {},
   "import_closure": {},

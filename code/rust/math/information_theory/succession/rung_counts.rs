@@ -2,7 +2,7 @@
 //! (L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/WitnessedDifference/RungRoundCounts.lean`: `tally_cons`, `tally_cons_none`,
+//! * `fm/lean/WitnessedDifference/RungRoundCounts.lean`: `tally_cons`, `tally_cons_none`,
 //!   `step_parts`, `step_kinds`, `growths_counted`, `rest_counted`,
 //!   `changes_eq_growths_add_rest`, `elems_eq_base_add_changes`, `tally_append`,
 //!   `still_of_no_changes`, `growths_rest_from_regimes`, `changingCount_eq_changes`,
@@ -11,13 +11,13 @@
 //!   `tail_needs_empty_base_naming`, `naming_bound_attained`, `no_return_needs_change`,
 //!   `recurrence_applies`, `counts_of_class_instance`, `counts_of_class_applies`,
 //!   `Ext.step`, `Ext.replay` (the count clauses).
-//! * `lean4/WitnessedDifference/RungSuccessionCount.lean`: `changingCount_eq_size_diff`,
+//! * `fm/lean/WitnessedDifference/RungSuccessionCount.lean`: `changingCount_eq_size_diff`,
 //!   `changes_eq_size_sub`, `changes_path_free`, `changes_from_genesis`, `changeW_supply`,
 //!   `changeW_le_admitting`, `changes_le_admitting`, `changes_le_admitting_le_every`,
 //!   `every_not_given_base`, `admitting_not_given_base`, `changing_not_of_regime`,
 //!   `no_return`, `law_fixture`, `order_fixture`, `no_return_instance`, `stutter_returns`.
 //!   `RungRegime`, `RungEvent`, `stepRung`, `replayRung`, `rungElems` are those of
-//!   `lean4/WitnessedDifference/WdpBatch9.lean`; `everyCount`, `admittingCount` those of
+//!   `fm/lean/WitnessedDifference/WdpBatch9.lean`; `everyCount`, `admittingCount` those of
 //!   `WdpBatch11.lean`.
 //!
 //! Not mirrored: the statements about regimes related by a `RungIso.Iso`

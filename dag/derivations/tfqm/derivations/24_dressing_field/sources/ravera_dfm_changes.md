@@ -2,8 +2,8 @@
 
 ## v0.2.1 (October 2026) — Review Remediation & Scope Alignment
 
-- **Lean 4 & Code Parity Upgrades (`lean4/RaveraDfmFiniteToContinuum.lean`, `rust/ravera_dfm_finite_to_continuum.rs`, `code/ravera_dfm_dossier_replay.py`):**
-  - Extended `lean4/RaveraDfmFiniteToContinuum.lean` to 16 zero-`sorry` theorems over `Rat`:
+- **Lean 4 & Code Parity Upgrades (`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean`, `rust/ravera_dfm_finite_to_continuum.rs`, `code/ravera_dfm_dossier_replay.py`):**
+  - Extended `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean` to 16 zero-`sorry` theorems over `Rat`:
     * Added `spanning_tree_nonabelian_mat2_factorization` proving non-Abelian $2 \times 2$ matrix spanning-tree and chord reconstruction $U_{(x,y)} = g_x W_c g_y^{-1}$ with non-commuting link variables.
     * Added `sm_anomaly_polynomials_general_nc` proving the polynomial factorizations $6 A_{\mathrm{grav}}(N_c) = 6(N_c - 3)$ and $36 A_{Y^3}(N_c) = 9(N_c - 3)(N_c + 3)$ for arbitrary integer $N_c$.
     * Upgraded `su3_diagonal_klein_four_landau_gribov_copies` with the explicit negative Faddeev–Popov quadratic form witness `fp_hessian_plane (-1) (-1) = -2 < 0`.
@@ -14,7 +14,7 @@
 ## v0.2.0 (October 2026)
 
 - **Self-Contained Local Code & Formalization Bundle:**
-  - Added standalone Lean 4 package under `lean4/` (`lean4/RaveraDfmFiniteToContinuum.lean`, `lean4/lakefile.lean`, `lean4/lean-toolchain`) with zero-sorry theorems over `Rat`.
+  - Added standalone Lean 4 package under `lean4/` (`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean`, `lean4/lakefile.lean`, `lean4/lean-toolchain`) with zero-sorry theorems over `Rat`.
   - Added local Rust verification module at `rust/ravera_dfm_finite_to_continuum.rs`.
   - Rewrote `code/ravera_dfm_dossier_replay.py` as a 100% self-contained exact-rational Python module (`fractions.Fraction`) implementing all nine pillars with zero external/parent imports.
   - Stripped all internal project codes and external repository paths from the manuscript and documentation so every citation references local package files.

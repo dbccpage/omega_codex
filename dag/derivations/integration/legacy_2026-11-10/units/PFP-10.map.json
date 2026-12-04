@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CabelloParity.lean (DER-94, nearest; 18-ray KS parity, not GHZ)"
+    "ref": "fm/lean/Math/WitnessedDifference/CabelloParity.lean (DER-94, nearest; 18-ray KS parity, not GHZ)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega core Lean has Cabello parity and CHSH/PR box but no GHZ-Mermin parity table; a 64-assignment decide no-go is tiny and exact."
@@ -491,7 +491,7 @@
     "DER-94"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/CabelloParity.lean"
+    "fm/lean/Math/WitnessedDifference/CabelloParity.lean"
    ],
    "est_decls": 6,
    "value": "medium",

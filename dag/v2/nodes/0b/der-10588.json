@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
+      "file": "fm/lean/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/certified_guarded_transition_planner_verification.json",

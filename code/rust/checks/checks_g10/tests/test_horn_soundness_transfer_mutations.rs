@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/HornSoundnessTransfer.lean"],
+    sources: &["fm/lean/Math/Logic/HornSoundnessTransfer.lean"],
     mutant_file: "HornSoundnessTransferMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

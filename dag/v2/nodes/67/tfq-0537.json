@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PointedRelation.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PointedRelation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PointedRelation",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointed_relation_verification.json",

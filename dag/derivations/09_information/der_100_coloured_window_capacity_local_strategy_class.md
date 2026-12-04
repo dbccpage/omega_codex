@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "LocalStrategyCapacity"
-lean_file: "lean4/LocalStrategyCapacity.lean"
+lean_file: "fm/lean/LocalStrategyCapacity.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json"
 parents:
   - "OWE-01"
@@ -73,7 +73,7 @@ Step 7 (negative fixtures). `colour_bound_needed`: at the threshold, a window-lo
 
 ## §3. Lean Correspondence
 
-Module `LocalStrategyCapacity` in `lean4/LocalStrategyCapacity.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json`: the receipt records 45 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 42; none: 2; propext: 1. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `LocalStrategyCapacity` in `fm/lean/LocalStrategyCapacity.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json`: the receipt records 45 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 42; none: 2; propext: 1. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 45 theorems of the receipt are bound to this node.
 

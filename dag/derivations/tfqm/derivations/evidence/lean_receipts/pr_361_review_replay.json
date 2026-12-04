@@ -8,13 +8,13 @@
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "mathlib_source_sha": null,
-    "command": "lean lean4/MajoranaOpenEvidenceAdequacy.lean",
+    "command": "lean fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean",
     "cwd": ".",
     "results": [
       {
         "module": "MajoranaOpenEvidenceAdequacy",
         "dag_node": "MAJ-OPEN-EVIDENCE-ADEQUACY",
-        "source": "lean4/MajoranaOpenEvidenceAdequacy.lean",
+        "source": "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean",
         "sha256": "e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64",
         "sha256_after_build": "e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64",
         "source_unchanged_during_build": true,

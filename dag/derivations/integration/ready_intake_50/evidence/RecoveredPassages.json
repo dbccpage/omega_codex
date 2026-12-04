@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/RecoveredPassages.lean",
+  "source": "fm/lean/Reasoning/RecoveredPassages.lean",
   "source_sha256": "a121e07b91d419a478f4a373796c1ca17eec5c5d6e38b30f15fd4d9d2f395bc2",
   "direct_imports": {
     "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",

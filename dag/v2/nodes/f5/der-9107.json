@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "file": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrILocalDashboard",
       "receipt_path": "dag/derivations/09_information/der_9107/evidence/lean.json",

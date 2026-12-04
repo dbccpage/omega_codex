@@ -32,7 +32,7 @@ Audited against the full texts of arXiv:1707.06036 (pp. 1-4) and arXiv:1707.0605
 ## Connections to this repository
 
 - Route `FRO-R-CT-MARLETTO-VEDRAL-2017-SOURCE` (`RECORD_PARENT`) from `DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS`: Reading-order link to the repository's entanglement-witness soundness node.
-- DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS is a proved soundness statement for separating functionals relative to a declared finite product family; its Lean files are lean4/Entanglement.lean and lean4/DualWitness.lean.
+- DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS is a proved soundness statement for separating functionals relative to a declared finite product family; its Lean files are fm/lean/Math/QuantumInfo/Entanglement.lean and lean4/DualWitness.lean.
 
 See also: `TFQ-0084`.
 
@@ -44,8 +44,8 @@ See also: `TFQ-0084`.
 
 - `external:arXiv:1707.06036`: C. Marletto and V. Vedral, "Gravitationally-induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity", arXiv:1707.06036 (2017); Phys. Rev. Lett. 119, 240402 (2017).
 - `external:arXiv:1707.06050`: S. Bose, A. Mazumdar, G. W. Morley, H. Ulbricht, M. Toros, M. Paternostro, A. Geraci, P. Barker, M. S. Kim and G. Milburn, "A Spin Entanglement Witness for Quantum Gravity", arXiv:1707.06050 (2017); Phys. Rev. Lett. 119, 240401 (2017).
-- Repository: `lean4/Entanglement.lean`
-- Repository: `lean4/DualWitness.lean`
+- Repository: `fm/lean/Math/QuantumInfo/Entanglement.lean`
+- Repository: `fm/lean/Math/QuantumInfo/DualWitness.lean`
 
 ## Downstream derivations
 

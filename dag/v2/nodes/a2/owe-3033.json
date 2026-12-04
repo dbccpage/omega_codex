@@ -3,7 +3,7 @@
     {
       "content_sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16319. Recovered claim (high value): Disjoint splice interchange: splicing at two distinct slots in either order agrees (splice_disjoint). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_disjoint. A check exists (woland/ExplicitGraftLaws.lean:splice_disjoint) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "918e2af3698a47b7cd9daf1b445aeefd320fad8ff7b2ffcda9b58caa00b56808",
+  "statement": "Discharged by DER-16319. Recovered claim (high value): Disjoint splice interchange: splicing at two distinct slots in either order agrees (splice_disjoint). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_disjoint. A check exists (woland/ExplicitGraftLaws.lean:splice_disjoint) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a5d6b9ec0b8c8f43afad89886c4bc205176f3be94fc6606ff2c44709d5578d70",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

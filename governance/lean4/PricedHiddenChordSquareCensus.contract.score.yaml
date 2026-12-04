@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/PricedHiddenChordSquareCensus.lean",
+  "artifact": "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/PricedHiddenChordSquareCensus.lean",
+      "path": "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean",
       "sha256": "9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576",
       "language": "Lean 4"
     },
@@ -15,7 +15,7 @@
       "main"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/PricedHiddenChordSquareCensus.lean at sha256 9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean at sha256 9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -24,13 +24,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/PricedHiddenChordSquareCensus.lean",
+        "path": "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean",
         "sha256": "9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576"
       }
     ]
   },
-  "current_contract": "e2f29078f36a6d0142a1087f1591b5120b5e5e7e0b2a883bad33d7daee258f5b",
-  "current_scoring": "a784dccc3c630fe0dc65c0c4504d308b4c34bae0f83ac550251c5d722fbbf6c6",
+  "current_contract": "d046c096996d3261bb2d3b1ab4bcb6ef628e0a51ef87556730d3407ab0d2ef00",
+  "current_scoring": "01e0b95420bc80f661a9505014c400cff8c5931b7fd7f69ae973970c747e7673",
   "contract_history": [
     {
       "sha256": "e2f29078f36a6d0142a1087f1591b5120b5e5e7e0b2a883bad33d7daee258f5b",
@@ -66,6 +66,41 @@
       "original_paths": [
         "lean4/PricedHiddenChordSquareCensus.lean"
       ]
+    },
+    {
+      "bytes": 1125,
+      "original_paths": [
+        "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean\",\n    \"sha256\": \"9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:PricedHiddenChordSquareCensus\",\n  \"symbols\": [\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean at sha256 9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean\",\n      \"sha256\": \"9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean",
+          "sha256": "9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:PricedHiddenChordSquareCensus",
+        "symbols": [
+          "main"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean at sha256 9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean",
+            "sha256": "9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576"
+          }
+        ]
+      },
+      "sha256": "d046c096996d3261bb2d3b1ab4bcb6ef628e0a51ef87556730d3407ab0d2ef00"
     }
   ],
   "scoring_history": [
@@ -119,6 +154,57 @@
       "original_paths": [
         "lean4/PricedHiddenChordSquareCensus.lean"
       ]
+    },
+    {
+      "bytes": 1188,
+      "original_paths": [
+        "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean\",\n    \"sha256\": \"9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 14,\n    \"size_bytes\": 650,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean\",\n      \"sha256\": \"9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean",
+          "sha256": "9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 14,
+          "size_bytes": 650,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean",
+            "sha256": "9f76de4728d62a94a316a4ffab38ccf3bd93dcc4f4e6079e24bb9db2c1d9d576"
+          }
+        ]
+      },
+      "sha256": "01e0b95420bc80f661a9505014c400cff8c5931b7fd7f69ae973970c747e7673"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "base_commit": "c60083738f8ac35ddf85a890563cd84e41aa1dfd",
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "sources_sha256": {
-    "lean4/CognitiveWarfare/ObserverCompletion.lean": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
-    "lean4/CognitiveWarfare/BenchmarkWarrant.lean": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
-    "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+    "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+    "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+    "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
     "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
     "dag/derivations/integration/verification/lean_receipt_modules.json": "a67967b448b3ebaeb698c3f6ca81604be39befd9367df15e374a91dfa7e621b6",
     "dag/derivation_dag.json": "49e5aa720c87c201e883422c05652039580944a9f3f46b14768a3b330c6059bc",
@@ -103,7 +103,7 @@
         "lake",
         "env",
         "lean",
-        "lean4/CognitiveWarfare/ObserverCompletion.lean"
+        "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean"
       ],
       "started_utc": "2026-11-20T05:55:49.061Z",
       "finished_utc": "2026-11-20T05:55:52.281Z",
@@ -118,7 +118,7 @@
         "lake",
         "env",
         "lean",
-        "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+        "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean"
       ],
       "started_utc": "2026-11-20T05:55:52.282Z",
       "finished_utc": "2026-11-20T05:55:54.752Z",

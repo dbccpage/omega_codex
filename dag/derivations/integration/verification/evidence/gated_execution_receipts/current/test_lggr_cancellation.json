@@ -33,9 +33,9 @@
   "bound_sha256": {
     "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs": "b43f83367f286d847be6a36cab6ee8be4f9a42a96673bcbe03103b3b0afc7673",
     "dag/derivations/09_information/der_9104/evidence/lean.json": "7b6ac8cf0cfd48a0c946c612d7a0856b96b5db12ebb041aa8bfed4030f87d0f6",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
-    "lean4/WitnessedDifference/LggrICancellation.lean": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
-    "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"
+    "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
+    "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

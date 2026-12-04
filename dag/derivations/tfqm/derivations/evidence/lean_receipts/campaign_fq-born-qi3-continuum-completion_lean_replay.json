@@ -26,7 +26,7 @@
       {
         "module": "BornGaussianParallelogramRigidity",
         "dag_node": "FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY",
-        "source": "lean4/BornGaussianParallelogramRigidity.lean",
+        "source": "fm/lean/BornGaussianParallelogramRigidity.lean",
         "sha256": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2",
         "sha256_after_build": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2",
         "source_unchanged_during_build": true,
@@ -182,7 +182,7 @@
       {
         "module": "GleasonGaussianBridge",
         "dag_node": "FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY",
-        "source": "lean4/GleasonGaussianBridge.lean",
+        "source": "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
         "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
         "sha256_after_build": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
         "source_unchanged_during_build": true,
@@ -254,7 +254,7 @@
       {
         "module": "GleasonBornCompletion",
         "dag_node": "FQ-BORN-QI3-CONTINUUM-COMPLETION",
-        "source": "lean4/GleasonBornCompletion.lean",
+        "source": "fm/lean/GleasonBornCompletion.lean",
         "sha256": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646",
         "sha256_after_build": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646",
         "source_unchanged_during_build": true,
@@ -332,7 +332,7 @@
     ],
     "modules": [
       {
-        "path": "lean4/BornGaussianParallelogramRigidity.lean",
+        "path": "fm/lean/BornGaussianParallelogramRigidity.lean",
         "sha256": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2",
         "namespace": "BornFinite.GaussianTomography",
         "sorry_count": 0,
@@ -447,7 +447,7 @@
         "axiom_audit_note": "Main theorems listed here; every named declaration of the module has a #print axioms report recorded through dag/research/gleason_lean_audit.json, and none uses an axiom outside propext, Classical.choice, Quot.sound."
       },
       {
-        "path": "lean4/GleasonGaussianBridge.lean",
+        "path": "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
         "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
         "namespace": "BornFinite.GleasonBridge",
         "sorry_count": 0,
@@ -502,7 +502,7 @@
         "axiom_audit_note": "Main theorems listed here; every named declaration of the module has a #print axioms report recorded through dag/research/gleason_lean_audit.json, and none uses an axiom outside propext, Classical.choice, Quot.sound."
       },
       {
-        "path": "lean4/GleasonBornCompletion.lean",
+        "path": "fm/lean/GleasonBornCompletion.lean",
         "sha256": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646",
         "namespace": "BornFinite.BornCompletion",
         "sorry_count": 0,

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+  "source": "fm/lean/Math/Reasoning/FiniteGaugeIdentities.lean",
   "source_sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621",
   "direct_imports": {},
   "import_closure": {},

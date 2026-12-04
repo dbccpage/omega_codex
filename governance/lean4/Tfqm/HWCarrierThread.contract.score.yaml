@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HWCarrierThread.lean",
+  "artifact": "fm/lean/Tfqm/HWCarrierThread.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HWCarrierThread.lean",
+      "path": "fm/lean/Tfqm/HWCarrierThread.lean",
       "sha256": "2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65",
       "language": "Lean 4"
     },
@@ -29,7 +29,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HWCarrierThread.lean at sha256 2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/HWCarrierThread.lean at sha256 2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -38,7 +38,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HWCarrierThread.lean",
+        "path": "fm/lean/Tfqm/HWCarrierThread.lean",
         "sha256": "2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65"
       }
     ]
@@ -223,10 +223,59 @@
       "original_paths": [
         "lean4/Tfqm/HWCarrierThread.lean"
       ]
+    },
+    {
+      "bytes": 1495,
+      "original_paths": [
+        "fm/lean/Tfqm/HWCarrierThread.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HWCarrierThread.lean\",\n    \"sha256\": \"2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HWCarrierThread\",\n  \"symbols\": [\n    \"reports\",\n    \"reports_are_the_bool_labels\",\n    \"superposition_is_the_phase_blind_fiber\",\n    \"mixing_leftover_on_these_reports\",\n    \"entanglement_needs_a_tensor_host\",\n    \"alongPres\",\n    \"of_mem_filter\",\n    \"same_report_same_amplitude\",\n    \"phaseBlind_alongPres\",\n    \"push_alongPres_eq_fiber_sum\",\n    \"boolFixture_fiber\",\n    \"rsum_two_const\",\n    \"push_alongPres_scale_two\",\n    \"one_carrier_through_mixing_leftover\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/HWCarrierThread.lean at sha256 2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HWCarrierThread.lean\",\n      \"sha256\": \"2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HWCarrierThread.lean",
+          "sha256": "2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HWCarrierThread",
+        "symbols": [
+          "reports",
+          "reports_are_the_bool_labels",
+          "superposition_is_the_phase_blind_fiber",
+          "mixing_leftover_on_these_reports",
+          "entanglement_needs_a_tensor_host",
+          "alongPres",
+          "of_mem_filter",
+          "same_report_same_amplitude",
+          "phaseBlind_alongPres",
+          "push_alongPres_eq_fiber_sum",
+          "boolFixture_fiber",
+          "rsum_two_const",
+          "push_alongPres_scale_two",
+          "one_carrier_through_mixing_leftover",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/HWCarrierThread.lean at sha256 2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HWCarrierThread.lean",
+            "sha256": "2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65"
+          }
+        ]
+      },
+      "sha256": "977d619a58c011e020dad96edbd8ff8fc3365b717262a4cac0661fd256140a48"
     }
   ],
-  "current_contract": "731d13eb94b45e9dfba843f8f33c08b5ef3eae1f9c8ed252aa528b104bcce868",
-  "current_scoring": "d5abf1d81578fec9f3c65500c751429474072913d1459d2df0ea7634e91c7a27",
+  "current_contract": "977d619a58c011e020dad96edbd8ff8fc3365b717262a4cac0661fd256140a48",
+  "current_scoring": "23c876b20e290339ecafe46955b3bfec72773785398f3638e1d9d09511fc4fdc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -442,6 +491,57 @@
       "original_paths": [
         "lean4/Tfqm/HWCarrierThread.lean"
       ]
+    },
+    {
+      "bytes": 1150,
+      "original_paths": [
+        "fm/lean/Tfqm/HWCarrierThread.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HWCarrierThread.lean\",\n    \"sha256\": \"2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 160,\n    \"size_bytes\": 5349,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HWCarrierThread.lean\",\n      \"sha256\": \"2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HWCarrierThread.lean",
+          "sha256": "2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 160,
+          "size_bytes": 5349,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HWCarrierThread.lean",
+            "sha256": "2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65"
+          }
+        ]
+      },
+      "sha256": "23c876b20e290339ecafe46955b3bfec72773785398f3638e1d9d09511fc4fdc"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ClockComparison.lean",
+  "artifact": "fm/lean/WitnessedDifference/ClockComparison.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ClockComparison.lean",
+      "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
       "sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClockComparison.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ClockComparison.lean",
+        "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
         "sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ClockComparison.lean (306 lines, 13584 bytes): 28 theorems/lemmas, 10 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/ClockComparison.lean (306 lines, 13584 bytes): 28 theorems/lemmas, 10 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -144,10 +144,85 @@
         ]
       },
       "sha256": "6249384695e96621e562a54fefa7ea9c3c27e9e52eb9cb114d1a215b5f86c5aa"
+    },
+    {
+      "bytes": 2090,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ClockComparison.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ClockComparison.lean\",\n    \"sha256\": \"ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ClockComparison.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ClockComparison.lean\",\n      \"sha256\": \"ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/ClockComparison.lean (306 lines, 13584 bytes): 28 theorems/lemmas, 10 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ClockPresentation\",\n    \"tick_retained\",\n    \"Tick\",\n    \"Tick.readout_advances\",\n    \"EventMatch\",\n    \"EventMatch.offset\",\n    \"sub_add_cancel\",\n    \"add_sub_cancel\",\n    \"neg_sub\",\n    \"add_right_cancel\",\n    \"rat_add_right_comm\",\n    \"EventMatch.equalized_iff\",\n    \"rat_telescope\",\n    \"Graph\",\n    \"Graph.Walk\",\n    \"Graph.sum\",\n    \"Graph.RootWalks\",\n    \"Graph.Potential\",\n    \"matched_readouts_iff_potential\",\n    \"sum_append\",\n    \"Graph.reverseWalk\",\n    \"sum_reverse\",\n    \"sum_of_potential\",\n    \"potential_iff_closed_sums_zero\",\n    \"select_fin_walks\",\n    \"finite_connected_potential_iff\",\n    \"nonzero_cycle_obstructs\",\n    \"potentials_differ_by_constant\",\n    \"add_differences\",\n    \"Graph.shiftOrigin\",\n    \"origin_shift_of_readouts\",\n    \"potential_add_constant\",\n    \"sum_shiftOrigin\",\n    \"closed_sum_shiftOrigin\",\n    \"potential_shiftOrigin\",\n    \"exactness_shiftOrigin_iff\",\n    \"triangleWeight\",\n    \"triangle\",\n    \"triangleWalk\",\n    \"triangle_cycle_sum\",\n    \"each_pair_satisfiable\",\n    \"triangle_inconsistent\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
+          "sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClockComparison.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
+            "sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/ClockComparison.lean (306 lines, 13584 bytes): 28 theorems/lemmas, 10 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClockPresentation",
+          "tick_retained",
+          "Tick",
+          "Tick.readout_advances",
+          "EventMatch",
+          "EventMatch.offset",
+          "sub_add_cancel",
+          "add_sub_cancel",
+          "neg_sub",
+          "add_right_cancel",
+          "rat_add_right_comm",
+          "EventMatch.equalized_iff",
+          "rat_telescope",
+          "Graph",
+          "Graph.Walk",
+          "Graph.sum",
+          "Graph.RootWalks",
+          "Graph.Potential",
+          "matched_readouts_iff_potential",
+          "sum_append",
+          "Graph.reverseWalk",
+          "sum_reverse",
+          "sum_of_potential",
+          "potential_iff_closed_sums_zero",
+          "select_fin_walks",
+          "finite_connected_potential_iff",
+          "nonzero_cycle_obstructs",
+          "potentials_differ_by_constant",
+          "add_differences",
+          "Graph.shiftOrigin",
+          "origin_shift_of_readouts",
+          "potential_add_constant",
+          "sum_shiftOrigin",
+          "closed_sum_shiftOrigin",
+          "potential_shiftOrigin",
+          "exactness_shiftOrigin_iff",
+          "triangleWeight",
+          "triangle",
+          "triangleWalk",
+          "triangle_cycle_sum",
+          "each_pair_satisfiable",
+          "triangle_inconsistent"
+        ]
+      },
+      "sha256": "414fc36984de1a1ea1558935be75c7b5cb69b603d85a8fec09ae42f648bf6487"
     }
   ],
-  "current_contract": "6249384695e96621e562a54fefa7ea9c3c27e9e52eb9cb114d1a215b5f86c5aa",
-  "current_scoring": "80cc5b02ee33aefa99505af2dc1e419ea3c2e18ecbd333a3564f1004ac545884",
+  "current_contract": "414fc36984de1a1ea1558935be75c7b5cb69b603d85a8fec09ae42f648bf6487",
+  "current_scoring": "b9f31ca70e4869dc3363557d4bc5d550b2518fd080f3833056eb151690c9902b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -201,6 +276,56 @@
         "score_token": null
       },
       "sha256": "80cc5b02ee33aefa99505af2dc1e419ea3c2e18ecbd333a3564f1004ac545884"
+    },
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ClockComparison.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ClockComparison.lean\",\n    \"sha256\": \"ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ClockComparison.lean\",\n      \"sha256\": \"ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 10,\n    \"line_count\": 306,\n    \"size_bytes\": 13584,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 28\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
+          "sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ClockComparison.lean",
+            "sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 10,
+          "line_count": 306,
+          "size_bytes": 13584,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 28
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b9f31ca70e4869dc3363557d4bc5d550b2518fd080f3833056eb151690c9902b"
     }
   ]
 }

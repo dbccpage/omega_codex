@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TerminalPriceList.lean",
+  "artifact": "fm/lean/Tfqm/TerminalPriceList.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TerminalPriceList.lean",
+      "path": "fm/lean/Tfqm/TerminalPriceList.lean",
       "sha256": "8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6",
       "language": "Lean 4"
     },
@@ -30,7 +30,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TerminalPriceList.lean at sha256 8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TerminalPriceList.lean at sha256 8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -39,7 +39,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TerminalPriceList.lean",
+        "path": "fm/lean/Tfqm/TerminalPriceList.lean",
         "sha256": "8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6"
       }
     ]
@@ -226,10 +226,60 @@
       "original_paths": [
         "lean4/Tfqm/TerminalPriceList.lean"
       ]
+    },
+    {
+      "bytes": 1443,
+      "original_paths": [
+        "fm/lean/Tfqm/TerminalPriceList.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TerminalPriceList.lean\",\n    \"sha256\": \"8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TerminalPriceList\",\n  \"symbols\": [\n    \"DeclarationId\",\n    \"declarations\",\n    \"declarationName\",\n    \"declaration_count_is_six\",\n    \"inventory_contains_each_id\",\n    \"no_entry_named_born_rule\",\n    \"EvidenceState\",\n    \"good\",\n    \"bad\",\n    \"label_collision\",\n    \"different_evidence\",\n    \"verification_does_not_descend_to_label\",\n    \"Outcome\",\n    \"evaluate\",\n    \"verified_requires_present_success\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TerminalPriceList.lean at sha256 8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TerminalPriceList.lean\",\n      \"sha256\": \"8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TerminalPriceList.lean",
+          "sha256": "8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TerminalPriceList",
+        "symbols": [
+          "DeclarationId",
+          "declarations",
+          "declarationName",
+          "declaration_count_is_six",
+          "inventory_contains_each_id",
+          "no_entry_named_born_rule",
+          "EvidenceState",
+          "good",
+          "bad",
+          "label_collision",
+          "different_evidence",
+          "verification_does_not_descend_to_label",
+          "Outcome",
+          "evaluate",
+          "verified_requires_present_success",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TerminalPriceList.lean at sha256 8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TerminalPriceList.lean",
+            "sha256": "8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6"
+          }
+        ]
+      },
+      "sha256": "bec9b808ad609f2d9956b522da7e6dd065ec0b8313f840083aae9dc0ff2b3b7f"
     }
   ],
-  "current_contract": "20a651ad8dcb793856b866746203c1dc4e05f43b5b4c54759fe8d02462559d72",
-  "current_scoring": "3d8ffeff28d035686045117a57629896fd4da439dce7d423b3233a43f88d6739",
+  "current_contract": "bec9b808ad609f2d9956b522da7e6dd065ec0b8313f840083aae9dc0ff2b3b7f",
+  "current_scoring": "f9f768e55919d2b5c785515bf78e331b238eb6e772ab063d454b618be233681f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -445,6 +495,57 @@
       "original_paths": [
         "lean4/Tfqm/TerminalPriceList.lean"
       ]
+    },
+    {
+      "bytes": 1152,
+      "original_paths": [
+        "fm/lean/Tfqm/TerminalPriceList.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TerminalPriceList.lean\",\n    \"sha256\": \"8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 73,\n    \"size_bytes\": 2729,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TerminalPriceList.lean\",\n      \"sha256\": \"8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TerminalPriceList.lean",
+          "sha256": "8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 73,
+          "size_bytes": 2729,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TerminalPriceList.lean",
+            "sha256": "8f9651e4e05e6e3559bcb82498b2f634a450e38ec103bb52f598e0b8199122d6"
+          }
+        ]
+      },
+      "sha256": "f9f768e55919d2b5c785515bf78e331b238eb6e772ab063d454b618be233681f"
     }
   ]
 }

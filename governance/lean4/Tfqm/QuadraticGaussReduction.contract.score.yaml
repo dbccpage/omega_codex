@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/QuadraticGaussReduction.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/QuadraticGaussReduction.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean",
       "sha256": "d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "quadraticGauss_complex_normSq"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/QuadraticGaussReduction.lean at sha256 d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean at sha256 d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,7 +31,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/QuadraticGaussReduction.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean",
         "sha256": "d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd"
       }
     ]
@@ -158,10 +158,52 @@
       "original_paths": [
         "lean4/Tfqm/QuadraticGaussReduction.lean"
       ]
+    },
+    {
+      "bytes": 1393,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean\",\n    \"sha256\": \"d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:QuadraticGaussReduction\",\n  \"symbols\": [\n    \"quadraticGaussSum\",\n    \"quadratic_phase_complete_square\",\n    \"quadraticGaussSum_complete_square\",\n    \"quadratic_phase_difference_uv\",\n    \"oddCharTwoLinearEquiv\",\n    \"quadratic_phase_difference_uv_equiv\",\n    \"quadraticGauss_autocorrelation_sum\",\n    \"quadraticGauss_complex_normSq\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean at sha256 d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean\",\n      \"sha256\": \"d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean",
+          "sha256": "d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:QuadraticGaussReduction",
+        "symbols": [
+          "quadraticGaussSum",
+          "quadratic_phase_complete_square",
+          "quadraticGaussSum_complete_square",
+          "quadratic_phase_difference_uv",
+          "oddCharTwoLinearEquiv",
+          "quadratic_phase_difference_uv_equiv",
+          "quadraticGauss_autocorrelation_sum",
+          "quadraticGauss_complex_normSq"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean at sha256 d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean",
+            "sha256": "d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd"
+          }
+        ]
+      },
+      "sha256": "02d71374f4da421ffdcd036e565429184459fbf39ad69432a4e18b0b971c6dbf"
     }
   ],
-  "current_contract": "0788fef02907ef6341d4a6aba4d119953091efa9a61fcd8ce90604c888c64f7b",
-  "current_scoring": "0e5b3ec1fa16971a7d5f48ae9566ed4fdf44627729ca2aab78b7cc255c776d82",
+  "current_contract": "02d71374f4da421ffdcd036e565429184459fbf39ad69432a4e18b0b971c6dbf",
+  "current_scoring": "b46a1889903b73b2032c57a08fa97f5e96557256f4a8542626c5063dd0cb40ec",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -318,6 +360,57 @@
       "original_paths": [
         "lean4/Tfqm/QuadraticGaussReduction.lean"
       ]
+    },
+    {
+      "bytes": 1182,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean\",\n    \"sha256\": \"d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 186,\n    \"size_bytes\": 7007,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean\",\n      \"sha256\": \"d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean",
+          "sha256": "d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 186,
+          "size_bytes": 7007,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/QuadraticGaussReduction.lean",
+            "sha256": "d42a857965af91fbe7f468048f85527b3d25ccd2d848500659c01dbdcb2b52bd"
+          }
+        ]
+      },
+      "sha256": "b46a1889903b73b2032c57a08fa97f5e96557256f4a8542626c5063dd0cb40ec"
     }
   ]
 }

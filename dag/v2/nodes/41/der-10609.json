@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "file": "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.BenchmarkWarrant",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/benchmark_warrant_verification.json",

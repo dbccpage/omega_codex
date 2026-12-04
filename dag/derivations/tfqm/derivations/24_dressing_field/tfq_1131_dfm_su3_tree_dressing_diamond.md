@@ -40,7 +40,7 @@ spanning_tree_dfm_eliminates_gribov_copies works in the commutative group of non
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::spanning_tree_dfm_eliminates_gribov_copies`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::spanning_tree_dfm_eliminates_gribov_copies`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_su3_spanning_tree_vs_landau_gribov_control`
@@ -64,4 +64,4 @@ spanning_tree_dfm_eliminates_gribov_copies works in the commutative group of non
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:228-230`
   - `code/rust/src/ravera_dfm/lib.rs`
-  - `lean4/RaveraDfmFiniteToContinuum.lean:267-279`
+  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:267-279`

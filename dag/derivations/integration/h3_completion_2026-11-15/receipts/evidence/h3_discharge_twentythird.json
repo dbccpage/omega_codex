@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
+  "source": "fm/lean/WitnessedDifference/H3DischargeTwentythird.lean",
   "source_sha256": "8c79ca4c8fe11de761ce92682217e3c33c417eb5cd8e991f7a521ad8b9357f35",
   "direct_imports": {},
   "import_closure": {},

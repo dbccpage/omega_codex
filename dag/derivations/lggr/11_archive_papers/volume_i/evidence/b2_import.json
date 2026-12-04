@@ -167,15 +167,15 @@
       "sha": "98224f8c10f9b51150b1f7ddf7af249eb5931406"
     },
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "sha": "a612efe5fb9f423d639cfdef57da96ff2e238238"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
       "sha": "8afa176873b5210eb9766fd8bf2dcb130344e560"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha": "5db6939dd37a872c14a017bdc67f56adaccff80d"
     }
   ],
@@ -215,8 +215,8 @@
     "docs/rust_kernels_verification.json",
     "docs/rust_kernels_verification_history/pr107_pre_b2_manifest.json",
     "lakefile.toml",
-    "lean4/WitnessedDifference/LggrIFiveTrace.lean",
-    "lean4/WitnessedDifference/LggrIFiveTraceSource.lean"
+    "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
+    "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean"
   ],
   "remote_tree_truncated": false,
   "mismatches": [],

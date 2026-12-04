@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ExactProgressQuotient.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ExactProgressQuotient.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean",
       "sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ExactProgressQuotient.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ExactProgressQuotient.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean",
         "sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ExactProgressQuotient.lean (116 lines, 6141 bytes): 7 theorems/lemmas, 2 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean (116 lines, 6141 bytes): 7 theorems/lemmas, 2 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -80,10 +80,53 @@
         ]
       },
       "sha256": "d4e42ed309c0f5809dbaf2f17fc9fb59da97b8a2ddbade4afb751af943e31e6b"
+    },
+    {
+      "bytes": 1372,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean\",\n    \"sha256\": \"41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ExactProgressQuotient.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean\",\n      \"sha256\": \"41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean (116 lines, 6141 bytes): 7 theorems/lemmas, 2 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FiberExact\",\n    \"quotient\",\n    \"fiber_laws_construct_exact\",\n    \"exact_implies_fiber_laws\",\n    \"exact_quotient_exists_iff\",\n    \"exact_preserves_all_budgets\",\n    \"reportSeed\",\n    \"stabilized_reports_preserved\",\n    \"coarsest_reported_refinement\",\n    \"reported_refinement_fixed\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean",
+          "sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ExactProgressQuotient.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean",
+            "sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean (116 lines, 6141 bytes): 7 theorems/lemmas, 2 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FiberExact",
+          "quotient",
+          "fiber_laws_construct_exact",
+          "exact_implies_fiber_laws",
+          "exact_quotient_exists_iff",
+          "exact_preserves_all_budgets",
+          "reportSeed",
+          "stabilized_reports_preserved",
+          "coarsest_reported_refinement",
+          "reported_refinement_fixed"
+        ]
+      },
+      "sha256": "0eb35f6f7765ed7fce297b825c3499a7f761d43b1298ca01747366edb59a62ca"
     }
   ],
-  "current_contract": "d4e42ed309c0f5809dbaf2f17fc9fb59da97b8a2ddbade4afb751af943e31e6b",
-  "current_scoring": "f20b8a219471508d5bc7b84b02f75b547a13bf9cbf64e940310c2d4c421390ea",
+  "current_contract": "0eb35f6f7765ed7fce297b825c3499a7f761d43b1298ca01747366edb59a62ca",
+  "current_scoring": "8649b45f036782b9598e00871e3263d14f60b3769f1d24c269f77870d655dc37",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -137,6 +180,56 @@
         "score_token": null
       },
       "sha256": "f20b8a219471508d5bc7b84b02f75b547a13bf9cbf64e940310c2d4c421390ea"
+    },
+    {
+      "bytes": 1055,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean\",\n    \"sha256\": \"41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean\",\n      \"sha256\": \"41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 116,\n    \"size_bytes\": 6141,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean",
+          "sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean",
+            "sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 116,
+          "size_bytes": 6141,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "8649b45f036782b9598e00871e3263d14f60b3769f1d24c269f77870d655dc37"
     }
   ]
 }

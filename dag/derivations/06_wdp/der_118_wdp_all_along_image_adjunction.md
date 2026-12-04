@@ -53,7 +53,7 @@ This derivation manuscript records the formal statement, the Lean 4.33.0 corresp
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
 
-> In lean4/WitnessedDifference/UniversalImageDescent.lean (core-only reconstruction of LGGR@0b026fa:papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean, mirrored byte for byte in PFP@8050c66; layer: formal distinction, an order-theoretic statement about predicates along a given report map q, with no authority or institutional reading): the all-along image allAlong q A y := forall x, q x = y -> A x is right adjoint to pullback along q (allAlong_adjunction), is sound (allAlong_sound), and is the greatest sound predicate on Y (allAlong_maximal, allAlong_greatest_sound); exact descent allAlong q A (q x) <-> A x holds for all x exactly when A is PropFiberConstant (allAlong_exact_iff), which for Bool-valued reports agrees with Descent.FiberConstant (propFiberConstant_iff_descent); allAlong along r o q equals allAlong along r of allAlong along q (allAlong_comp) and distributes over conjunction (allAlong_and). All Iff forms are axiom-free. Negative fixtures: off the image of q the predicate holds vacuously even when A holds nowhere, so it says nothing about reports no state produces (allAlong_off_image, offImage_vacuous); a mixed fibre defeats exact descent (mixed_fiber_exact_fails; the general mixed-fibre obstruction is cited from ZeroEquivalence.unary_no_factor_of_witness, not restated); the disjunction analogue of allAlong_and is false (disjunction_not_distributed). Differences from the source: renamed definitions, universe-polymorphic types, own proofs, composition stated in the opposite direction; function-equality forms left out because they need funext and propext. Admissions: Prop-valued predicates with no decidability, the report map q is given, Lean core as host. OPEN/OWED: equality forms of the composition law; the existential left adjoint.
+> In fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean (core-only reconstruction of LGGR@0b026fa:papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean, mirrored byte for byte in PFP@8050c66; layer: formal distinction, an order-theoretic statement about predicates along a given report map q, with no authority or institutional reading): the all-along image allAlong q A y := forall x, q x = y -> A x is right adjoint to pullback along q (allAlong_adjunction), is sound (allAlong_sound), and is the greatest sound predicate on Y (allAlong_maximal, allAlong_greatest_sound); exact descent allAlong q A (q x) <-> A x holds for all x exactly when A is PropFiberConstant (allAlong_exact_iff), which for Bool-valued reports agrees with Descent.FiberConstant (propFiberConstant_iff_descent); allAlong along r o q equals allAlong along r of allAlong along q (allAlong_comp) and distributes over conjunction (allAlong_and). All Iff forms are axiom-free. Negative fixtures: off the image of q the predicate holds vacuously even when A holds nowhere, so it says nothing about reports no state produces (allAlong_off_image, offImage_vacuous); a mixed fibre defeats exact descent (mixed_fiber_exact_fails; the general mixed-fibre obstruction is cited from ZeroEquivalence.unary_no_factor_of_witness, not restated); the disjunction analogue of allAlong_and is false (disjunction_not_distributed). Differences from the source: renamed definitions, universe-polymorphic types, own proofs, composition stated in the opposite direction; function-equality forms left out because they need funext and propext. Admissions: Prop-valued predicates with no decidability, the report map q is given, Lean core as host. OPEN/OWED: equality forms of the composition law; the existential left adjoint.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
@@ -61,7 +61,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: Arbitrary types `X : Type u`, `Y : Type v`, `Z : Type w`. Fixtures: `onePoint : Unit → Bool` and `collapse : Bool → Unit`.
 
 ### 1.4 Governing Obligation
-Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`lean4/WitnessedDifference/UniversalImageDescent.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Formal distinction, as named in the Lean header and the node statement. The mixed-fibre obstruction in general form is cited from `ZeroEquivalence.unary_no_factor_of_witness` and is not restated here; what is carried is its effect on `allAlong` in one fixture. Not an operational specification and not a performed witnessing.
@@ -77,13 +77,13 @@ Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`lean4/Witn
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.UniversalImageDescent`
-- **Source File**: `lean4/WitnessedDifference/UniversalImageDescent.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d`)
-- **Direct imports recorded in the receipt**: `lean4/WitnessedDifference/Descent.lean`
+- **Direct imports recorded in the receipt**: `fm/lean/Math/WitnessedDifference/Descent.lean`
 - **Legacy source and differences**: LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, `papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean`; the Lean header records that the PFP file at revision `8050c66900899771766f33e8f5fdd200b7dd9120` is a byte-identical mirror. Differences recorded there: renamed definitions (`all_q` to `allAlong`, `FiberConstant` to `PropFiberConstant`), universe-polymorphic types, own proofs, the composition law stated in the opposite direction, and no authority reading kept.
 
 ### 2.2 Primary Declarations & Theorems
-Main statements, quoted from `lean4/WitnessedDifference/UniversalImageDescent.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
+Main statements, quoted from `fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
 
 ```lean
 def allAlong {X : Type u} {Y : Type v} (q : X → Y) (A : X → Prop) (y : Y) : Prop :=
@@ -142,7 +142,7 @@ No numeric computation occurs. There is no refusal path in the module; a predica
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `lean4/WitnessedDifference/UniversalImageDescent.lean`, by any axiom appearing in the census of these twelve theorems (the receipt records none), or by one of the mutations of §4.2 compiling.
+The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`, by any axiom appearing in the census of these twelve theorems (the receipt records none), or by one of the mutations of §4.2 compiling.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 - `offImage_vacuous`: with `onePoint : Unit → Bool` and the predicate that holds nowhere, `allAlong` holds at the report `false`, which no state produces, and fails at `true`.

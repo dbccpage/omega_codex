@@ -39,7 +39,7 @@ Exact list prefix-suffix reconstruction and additive step-weight homomorphism ac
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.History`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.History` (`lean4/WitnessedDifference/History.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch17_weighted_histories.py`.
+Establish and check the invariant declarations in `WitnessedDifference.History` (`fm/lean/Math/WitnessedDifference/History.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch17_weighted_histories.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.History` (`2` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch17_weighted_histories.py` within the declared finite discrete model.
@@ -53,7 +53,7 @@ Establish and check the invariant declarations in `WitnessedDifference.History` 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.History`
-- **Source File**: `lean4/WitnessedDifference/History.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/History.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_history_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

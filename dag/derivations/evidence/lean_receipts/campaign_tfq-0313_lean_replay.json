@@ -23,7 +23,7 @@
       {
         "module": "Z4ModuleOperatorAlgebra",
         "dag_node": "TFQ-0313",
-        "source": "lean4/Z4ModuleOperatorAlgebra.lean",
+        "source": "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean",
         "sha256": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
         "sha256_after_build": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
         "source_unchanged_during_build": true,

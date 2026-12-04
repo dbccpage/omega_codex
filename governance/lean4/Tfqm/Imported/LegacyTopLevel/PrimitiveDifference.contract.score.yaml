@@ -1,19 +1,19 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
+  "artifact": "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
+      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
       "sha256": "4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a",
       "language": "Lean 4"
     },
     "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:PrimitiveDifference",
     "symbols": [],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean at sha256 4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean at sha256 4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -22,7 +22,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
+        "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
         "sha256": "4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a"
       }
     ]
@@ -136,10 +136,43 @@
       "original_paths": [
         "lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 1151,
+      "original_paths": [
+        "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean\",\n    \"sha256\": \"4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:PrimitiveDifference\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean at sha256 4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean\",\n      \"sha256\": \"4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
+          "sha256": "4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:PrimitiveDifference",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean at sha256 4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
+            "sha256": "4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a"
+          }
+        ]
+      },
+      "sha256": "1d25508efbf26f8a56787c02356e4f801df07b66f688ec423be94c2158c51bc1"
     }
   ],
-  "current_contract": "152cbbe9c5b7f881920156535685bed98c548dd9f9f0544b07da1beb3f391a21",
-  "current_scoring": "624e8854edc84ef8fafc68c7868641d68943facbf6e769b9e815c8e5ba8ee127",
+  "current_contract": "1d25508efbf26f8a56787c02356e4f801df07b66f688ec423be94c2158c51bc1",
+  "current_scoring": "1c9be3857374f40ad3b4ef37964a8bb4e5bd116f1143dbe198ce2d84d1c08ce4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -297,6 +330,57 @@
       "original_paths": [
         "lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 1200,
+      "original_paths": [
+        "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean\",\n    \"sha256\": \"4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1,\n    \"size_bytes\": 34,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean\",\n      \"sha256\": \"4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
+          "sha256": "4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1,
+          "size_bytes": 34,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean",
+            "sha256": "4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a"
+          }
+        ]
+      },
+      "sha256": "1c9be3857374f40ad3b4ef37964a8bb4e5bd116f1143dbe198ce2d84d1c08ce4"
     }
   ]
 }

@@ -94,14 +94,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-86` (`OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED`) within stage `01_pregenesis`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/OccurrenceLadder.lean: separates asserted difference, irreflexive difference, readout separation, recorded occurrence, and retained observable consequence across the EvModel witness schema, LogState reread dynamics, and ReceiptState event-time receipts. Establishes that possible witnessing reduces to irreflexivity via the identity readout (irrefl_iff_possibly_witnessed), per-pair weak decidability or locatedness suffices for constructive cotransitivity of readout apartness while cotransitivity of the identity readout on Prop is equivalent to weak excluded middle (apart_isApart_of_ne_dec, apart_isApart_of_located, id_readout_on_prop_isApart_iff_wem), occurrence is not decodable from (W, Q) and readout-only runs record nothing (occurrence_not_decodable_from_W_Q, second_occurrence_not_decodable_from_W_Q, readout_only_run_records_nothing), current separation under reread persists iff the new readout preserves separation on logged pairs (observable_retained_under_reread_iff, guarded_run_retains_observable), and event-time receipts persist across all subsequent runs while separating from present-day observability in both directions (witnessedAt_persists, observableNow_ne_witnessedAt, witnessedAt_ne_observableNow).
+In fm/lean/Studies/OccurrenceLadder.lean: separates asserted difference, irreflexive difference, readout separation, recorded occurrence, and retained observable consequence across the EvModel witness schema, LogState reread dynamics, and ReceiptState event-time receipts. Establishes that possible witnessing reduces to irreflexivity via the identity readout (irrefl_iff_possibly_witnessed), per-pair weak decidability or locatedness suffices for constructive cotransitivity of readout apartness while cotransitivity of the identity readout on Prop is equivalent to weak excluded middle (apart_isApart_of_ne_dec, apart_isApart_of_located, id_readout_on_prop_isApart_iff_wem), occurrence is not decodable from (W, Q) and readout-only runs record nothing (occurrence_not_decodable_from_W_Q, second_occurrence_not_decodable_from_W_Q, readout_only_run_records_nothing), current separation under reread persists iff the new readout preserves separation on logged pairs (observable_retained_under_reread_iff, guarded_run_retains_observable), and event-time receipts persist across all subsequent runs while separating from present-day observability in both directions (witnessedAt_persists, observableNow_ne_witnessedAt, witnessedAt_ne_observableNow).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S4_retention_state_bit`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `OccurrenceLadder`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `OccurrenceLadder` (`lean4/OccurrenceLadder.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+Establish and check the invariant declarations in `OccurrenceLadder` (`fm/lean/Studies/OccurrenceLadder.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `OccurrenceLadder` (`54` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
@@ -115,7 +115,7 @@ Establish and check the invariant declarations in `OccurrenceLadder` (`lean4/Occ
 
 ### 2.1 Lean 4 Module
 - **Module**: `OccurrenceLadder`
-- **Source File**: `lean4/OccurrenceLadder.lean`
+- **Source File**: `fm/lean/Studies/OccurrenceLadder.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

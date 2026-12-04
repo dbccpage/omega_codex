@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/GradeTwo/TypedQuery.lean",
+  "source": "fm/lean/GradeTwo/TypedQuery.lean",
   "source_sha256": "5136fe8ca87b1650e8472a2c8aef1c49fd6a80caf38cc5ba812f019ac49c9c6c",
   "direct_imports": {},
   "import_closure": {},

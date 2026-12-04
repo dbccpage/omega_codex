@@ -117,18 +117,18 @@ $repoDocsToInclude = @(
   @{ rel = "dag/derivations/12_reasoning/der_13002_report_descent.md"; lang = "markdown" },
   @{ rel = "dag/derivations/12_reasoning/der_13004_report_closure.md"; lang = "markdown" },
   @{ rel = "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"; lang = "markdown" },
-  @{ rel = "lean4/CognitiveWarfare/Source/InstitutionsCore.lean"; lang = "lean" },
-  @{ rel = "lean4/CognitiveWarfare/Source/Institution.lean"; lang = "lean" },
-  @{ rel = "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean"; lang = "lean" },
-  @{ rel = "lean4/CognitiveWarfare/Source/InquiryBoundary.lean"; lang = "lean" },
-  @{ rel = "lean4/CognitiveWarfare/Source/CheckedArchive.lean"; lang = "lean" },
-  @{ rel = "lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean"; lang = "lean" },
-  @{ rel = "lean4/CognitiveWarfare/Papers009to014.lean"; lang = "lean" },
-  @{ rel = "lean4/Reasoning/ClaimTerms.lean"; lang = "lean" },
-  @{ rel = "lean4/Reasoning/ObservationIdentity.lean"; lang = "lean" },
-  @{ rel = "lean4/Reasoning/ReportDescent.lean"; lang = "lean" },
-  @{ rel = "lean4/Reasoning/ReportClosure.lean"; lang = "lean" },
-  @{ rel = "lean4/Reasoning/SummarySufficiency.lean"; lang = "lean" },
+  @{ rel = "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean"; lang = "lean" },
+  @{ rel = "fm/lean/CognitiveWarfare/Source/Institution.lean"; lang = "lean" },
+  @{ rel = "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean"; lang = "lean" },
+  @{ rel = "fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean"; lang = "lean" },
+  @{ rel = "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean"; lang = "lean" },
+  @{ rel = "fm/lean/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean"; lang = "lean" },
+  @{ rel = "fm/lean/CognitiveWarfare/Papers009to014.lean"; lang = "lean" },
+  @{ rel = "fm/lean/Reasoning/ClaimTerms.lean"; lang = "lean" },
+  @{ rel = "fm/lean/ObservationIdentity.lean"; lang = "lean" },
+  @{ rel = "fm/lean/ReportDescent.lean"; lang = "lean" },
+  @{ rel = "fm/lean/Math/Reasoning/ReportClosure.lean"; lang = "lean" },
+  @{ rel = "fm/lean/SummarySufficiency.lean"; lang = "lean" },
   @{ rel = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean"; lang = "lean" },
   @{ rel = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean"; lang = "lean" }
 )
@@ -191,7 +191,7 @@ $omittedList = @(
   [ordered]@{
     source = "omega_codex@40baab7b"
     path = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/100_.../lean/WarrantAndDeception.lean & 110_.../lean/SituatedInquiry.lean"
-    reason = "Core definitions/theorems already delivered verbatim in lean4/CognitiveWarfare/Papers009to014.lean (and snapshots preserved in  for Round 2 audit)."
+    reason = "Core definitions/theorems already delivered verbatim in fm/lean/CognitiveWarfare/Papers009to014.lean (and snapshots preserved in  for Round 2 audit)."
   },
   [ordered]@{
     source = "omega_codex@40baab7b"

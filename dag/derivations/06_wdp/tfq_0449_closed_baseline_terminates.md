@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `7e838afc-09e9-550d-92f3-040a0cea91c5`  
 > **Parent Derivation(s)**: TFQ-0383  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`lean4/WitnessedDifference/WdpBatch8.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`fm/lean/WitnessedDifference/WdpBatch8.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_and_sn.py` (`closed_baseline_tree_census`)  
 
 ---
@@ -60,8 +60,8 @@ Perform tree census of branches L and F and establish termination under closed b
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch8`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch8.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch8Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch8.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch8Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch8.closed_baseline_reading_l_and_f_tree_census`

@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:grammar_resolution_bound"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:grammar_resolution_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Bounded-codomain observer; Omega's grammar_resolution_bound already states report-capacity bound generically."
@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:fin_collision_of_lt"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:fin_collision_of_lt"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement as fin_collision_of_lt / pigeonhole_resolution_limit."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean (DER-26 2^k memory capacity scaling)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean (DER-26 2^k memory capacity scaling)"
    },
    "verdict": "REFERENCE",
    "reason": "Arithmetic on a chosen family; Omega DER-26 already carries 2^k capacity scaling."
@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
    },
    "verdict": "DUPLICATE",
    "reason": "Pigeonhole instance relabelled 'diagonalization'; Omega pigeonhole_resolution_limit subsumes it."
@@ -266,7 +266,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op"
    },
    "verdict": "DUPLICATE",
    "reason": "Same history-level supply no-op on RungRegime."
@@ -284,7 +284,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts (insts = [] case only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts (insts = [] case only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the no-instances special case; exact unmentioned characterization is new."
@@ -316,7 +316,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replay_admitDatum_growth (insts = [] collapse only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:replay_admitDatum_growth (insts = [] collapse only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "General-r version (with instances) not in Omega; pairs with grow_demand_iff."
@@ -384,7 +384,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (DER-43 kernel-inclusion descent)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean (DER-43 kernel-inclusion descent)"
    },
    "verdict": "REFERENCE",
    "reason": "Instance of generic kernel-descent failure already in DER-43; carrier-specific only."
@@ -400,7 +400,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append"
    },
    "verdict": "DUPLICATE",
    "reason": "Immediate corollary of replay_append; Omega index_is_not_a_function_of_the_reached_regime covers the dual point."
@@ -482,7 +482,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean:least_closed_region"
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean:least_closed_region"
    },
    "verdict": "REFERENCE",
    "reason": "Standard finite-closure fixpoint under a supplied loop; Omega has generic least-closed result."
@@ -548,7 +548,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has joint-fiber determination but not the seat-count form needed for robustness."
@@ -667,7 +667,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObserverRedundancy.lean",
+    "fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean",
     "docs/observer_redundancy_verification.json",
     "dag node addition DER-83"
    ],
@@ -677,8 +677,8 @@
     "TFQ-0553"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/ObserverResolution.lean",
-    "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean"
+    "fm/lean/Math/WitnessedDifference/ObserverResolution.lean",
+    "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean"
    ],
    "est_decls": 22,
    "value": "high",
@@ -702,8 +702,8 @@
     "OWE-04"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/WdpBatch9.lean",
-    "lean4/WitnessedDifference/WdpBatch10.lean"
+    "fm/lean/WitnessedDifference/WdpBatch9.lean",
+    "fm/lean/WitnessedDifference/WdpBatch10.lean"
    ],
    "est_decls": 12,
    "value": "medium",
@@ -725,7 +725,7 @@
     "OWE-04"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/WdpBatch9.lean"
+    "fm/lean/WitnessedDifference/WdpBatch9.lean"
    ],
    "est_decls": 6,
    "value": "medium",
@@ -770,13 +770,13 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObserverRedundancy.lean (section Ballot)"
+    "fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean (section Ballot)"
    ],
    "dag_attach": [
     "DER-43"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/ObserverResolution.lean"
+    "fm/lean/Math/WitnessedDifference/ObserverResolution.lean"
    ],
    "est_decls": 9,
    "value": "low",

@@ -49,7 +49,7 @@ Constructs the 4-element pair space Bool x Bool with diagonal S2Bool action diag
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `TorsorAndOperations`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `TorsorAndOperations` (`lean4/TorsorAndOperations.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+Establish and check the invariant declarations in `TorsorAndOperations` (`fm/lean/TorsorAndOperations.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `TorsorAndOperations` (`6` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
@@ -63,7 +63,7 @@ Establish and check the invariant declarations in `TorsorAndOperations` (`lean4/
 
 ### 2.1 Lean 4 Module
 - **Module**: `TorsorAndOperations`
-- **Source File**: `lean4/TorsorAndOperations.lean`
+- **Source File**: `fm/lean/TorsorAndOperations.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

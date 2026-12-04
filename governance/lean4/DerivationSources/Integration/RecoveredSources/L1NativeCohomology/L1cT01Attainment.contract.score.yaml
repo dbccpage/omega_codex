@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean",
+  "artifact": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
       "sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
       "language": "Lean 4"
     },
@@ -21,7 +21,7 @@
       "l1c_t01_coercivity_bound"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean at sha256 efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f.",
+      "Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean at sha256 efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -30,13 +30,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean",
+        "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
         "sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f"
       }
     ]
   },
-  "current_contract": "7df72e1da447acdf89c2d78342e93a617fc36c616bea5967e3a42e17a9946a09",
-  "current_scoring": "81b9b2f4c38cb921fc9818901d7e8cdbadfc3998ba1dc1c621019fec468aa535",
+  "current_contract": "2e82f32051ce9c6a009933b2b313b421e726f7532ce392e770dd4b2cc63440d6",
+  "current_scoring": "1f9a3abcb23764d8bcdb722900077ebd980f680031629c75499adde296cdae44",
   "contract_history": [
     {
       "sha256": "074244d2f90a5c02d0a3e09b2df6fbcc90ba29b2a017f3d1f6d8a256cbe1ad62",
@@ -119,6 +119,47 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean"
       ]
+    },
+    {
+      "bytes": 1369,
+      "original_paths": [
+        "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean\",\n    \"sha256\": \"efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:L1NativeCohomology:L1cT01Attainment\",\n  \"symbols\": [\n    \"is_gauge_fixed\",\n    \"gauge_fixed_kernel_trivial\",\n    \"potential_v1_le_edge0\",\n    \"potential_v2_le_edge_sum\",\n    \"nat_coercivity_vertex1\",\n    \"nat_coercivity_vertex2\",\n    \"l1c_t01_coercivity_bound\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean at sha256 efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean\",\n      \"sha256\": \"efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
+          "sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:L1NativeCohomology:L1cT01Attainment",
+        "symbols": [
+          "is_gauge_fixed",
+          "gauge_fixed_kernel_trivial",
+          "potential_v1_le_edge0",
+          "potential_v2_le_edge_sum",
+          "nat_coercivity_vertex1",
+          "nat_coercivity_vertex2",
+          "l1c_t01_coercivity_bound"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean at sha256 efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
+            "sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f"
+          }
+        ]
+      },
+      "sha256": "2e82f32051ce9c6a009933b2b313b421e726f7532ce392e770dd4b2cc63440d6"
     }
   ],
   "scoring_history": [
@@ -223,6 +264,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean"
       ]
+    },
+    {
+      "bytes": 1186,
+      "original_paths": [
+        "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean\",\n    \"sha256\": \"efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 100,\n    \"size_bytes\": 4815,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean\",\n      \"sha256\": \"efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
+          "sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 100,
+          "size_bytes": 4815,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean",
+            "sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f"
+          }
+        ]
+      },
+      "sha256": "1f9a3abcb23764d8bcdb722900077ebd980f680031629c75499adde296cdae44"
     }
   ]
 }

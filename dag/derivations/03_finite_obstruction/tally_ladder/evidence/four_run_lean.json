@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+  "source": "fm/lean/Math/WitnessedDifference/TallyLadderFourRun.lean",
   "source_sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e",
   "direct_imports": {
-    "lean4/WitnessedDifference/TallyLadder.lean": "0625e28bbe20a1f852668deb06c6ff1863c5c0df8bfa66ebcb2c85dd5e699450"
+    "fm/lean/Math/WitnessedDifference/TallyLadder.lean": "0625e28bbe20a1f852668deb06c6ff1863c5c0df8bfa66ebcb2c85dd5e699450"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/TallyLadder.lean": "0625e28bbe20a1f852668deb06c6ff1863c5c0df8bfa66ebcb2c85dd5e699450"
+    "fm/lean/Math/WitnessedDifference/TallyLadder.lean": "0625e28bbe20a1f852668deb06c6ff1863c5c0df8bfa66ebcb2c85dd5e699450"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

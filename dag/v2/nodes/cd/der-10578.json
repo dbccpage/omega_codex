@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean",
+      "file": "fm/lean/Math/CognitiveWarfare/Source/ContextGraphBoundary.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ContextGraphBoundary",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/context_graph_boundary_verification.json",

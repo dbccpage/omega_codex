@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean",
+      "file": "fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteConstraintRepresentation",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_constraint_representation_verification.json",

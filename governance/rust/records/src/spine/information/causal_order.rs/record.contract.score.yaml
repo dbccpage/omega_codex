@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Causal order, boost invariance of the forward cone, and spacelike non-transitivity (`DER-12610`). Mirrors `lean4/WitnessedDifference/CausalOrder.lean`: - finite strict posets and bounded step...",
+    "purpose": "Causal order, boost invariance of the forward cone, and spacelike non-transitivity (`DER-12610`). Mirrors `fm/lean/Math/WitnessedDifference/CausalOrder.lean`: - finite strict posets and bounded step...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Event",
@@ -75,9 +75,50 @@
         ]
       },
       "sha256": "b6d979e0f077dec17892ee84efaf92eaed5fac1564441b4b03a82e9abdaf9863"
+    },
+    {
+      "bytes": 1312,
+      "original_paths": [
+        "code/rust/src/spine/information/causal_order.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/causal_order.rs\",\n    \"sha256\": \"1bb4979e4bc61aba8bc4e42c1f063dbbfab18b3a07681ba6167250c141b0a1df\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-causal_order.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Causal order, boost invariance of the forward cone, and spacelike non-transitivity (`DER-12610`). Mirrors `fm/lean/Math/WitnessedDifference/CausalOrder.lean`: - finite strict posets and bounded step...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Event\",\n    \"rat_i64\",\n    \"rat_frac\",\n    \"reach_in\",\n    \"is_strict_poset\",\n    \"squared_interval\",\n    \"is_normalized_orthochronous_boost\",\n    \"apply_boost\",\n    \"timelike_lt\",\n    \"spacelike\",\n    \"assert_square_rel\",\n    \"rec\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/causal_order.rs",
+          "sha256": "1bb4979e4bc61aba8bc4e42c1f063dbbfab18b3a07681ba6167250c141b0a1df"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-causal_order.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Causal order, boost invariance of the forward cone, and spacelike non-transitivity (`DER-12610`). Mirrors `fm/lean/Math/WitnessedDifference/CausalOrder.lean`: - finite strict posets and bounded step...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Event",
+          "rat_i64",
+          "rat_frac",
+          "reach_in",
+          "is_strict_poset",
+          "squared_interval",
+          "is_normalized_orthochronous_boost",
+          "apply_boost",
+          "timelike_lt",
+          "spacelike",
+          "assert_square_rel",
+          "rec"
+        ]
+      },
+      "sha256": "9730a3c4806338eb6e04ec37811f99e8c19846b7eb62f2bb94c05e62067bf562"
     }
   ],
-  "current_contract": "b6d979e0f077dec17892ee84efaf92eaed5fac1564441b4b03a82e9abdaf9863",
+  "current_contract": "9730a3c4806338eb6e04ec37811f99e8c19846b7eb62f2bb94c05e62067bf562",
   "current_scoring": "d3dff15c3debbbdee5eb242a3a4d97edc25f0a796700d88be009e2db86f62250",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

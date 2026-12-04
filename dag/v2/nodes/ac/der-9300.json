@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+      "file": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedEleventhThirteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_eleventh_thirteenth.json",

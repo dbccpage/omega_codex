@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-16209 (`BLOCHDECAY`). Finite census of `lean4/WitnessedDifference/BlochDecay.lean`. The Lean file is not changed. `turn_length`, `step_dist`, `history_dist`, `pauli_square`, `attenuation_b...",
+    "purpose": "DER-16209 (`BLOCHDECAY`). Finite census of `fm/lean/Math/WitnessedDifference/BlochDecay.lean`. The Lean file is not changed. `turn_length`, `step_dist`, `history_dist`, `pauli_square`, `attenuation_b...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "HISTORY_LEN_MAX",
@@ -165,9 +165,95 @@
         ]
       },
       "sha256": "25cab389dd2ed5977af17f1ab310e1f40c5f9382a0fb56f03b0fec9584427b6f"
+    },
+    {
+      "bytes": 2264,
+      "original_paths": [
+        "code/rust/src/spine/succession/bloch_decay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/bloch_decay.rs\",\n    \"sha256\": \"b2ce937e860c62915a1076177cd2209b4f94fbcec2ca95bd081693a237947a6a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-bloch_decay.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16209 (`BLOCHDECAY`). Finite census of `fm/lean/Math/WitnessedDifference/BlochDecay.lean`. The Lean file is not changed. `turn_length`, `step_dist`, `history_dist`, `pauli_square`, `attenuation_b...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"HISTORY_LEN_MAX\",\n    \"EXPONENT_MAX\",\n    \"FRAME_COUNT\",\n    \"COORDINATES\",\n    \"V\",\n    \"Frame\",\n    \"Event\",\n    \"Gaussian\",\n    \"BlochCensus\",\n    \"census_frames\",\n    \"census_factors\",\n    \"coordinate_in_census\",\n    \"vector_in_census\",\n    \"factor_in_census\",\n    \"frame_in_census\",\n    \"dot\",\n    \"scale\",\n    \"add\",\n    \"diff\",\n    \"dist_sq\",\n    \"frame_orthonormal\",\n    \"turn\",\n    \"step\",\n    \"history\",\n    \"attenuation\",\n    \"cmul\",\n    \"cadd\",\n    \"pauli\",\n    \"npow\",\n    \"turn_length_holds\",\n    \"from_coords\",\n    \"axis\",\n    \"neg\",\n    \"reciprocal_one_plus\",\n    \"step_dist_holds\",\n    \"history_dist_holds\",\n    \"pauli_entries_held\",\n    \"pauli_square_holds\",\n    \"decay_le_inv_holds\",\n    \"attenuation_bound_holds\",\n    \"turn_row_in_census\",\n    \"step_row_in_census\",\n    \"history_row_in_census\",\n    \"decay_row_in_census\",\n    \"attenuation_row_in_census\",\n    \"census_vectors\",\n    \"factors_from\",\n    \"each_history\",\n    \"histories_through_len\",\n    \"turn_class_rows\",\n    \"step_class_rows\",\n    \"history_class_rows\",\n    \"decay_class_rows\",\n    \"attenuation_class_rows\",\n    \"rational_census\",\n    \"bloch_decay_census\",\n    \"bloch_decay_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/bloch_decay.rs",
+          "sha256": "b2ce937e860c62915a1076177cd2209b4f94fbcec2ca95bd081693a237947a6a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-bloch_decay.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16209 (`BLOCHDECAY`). Finite census of `fm/lean/Math/WitnessedDifference/BlochDecay.lean`. The Lean file is not changed. `turn_length`, `step_dist`, `history_dist`, `pauli_square`, `attenuation_b...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "HISTORY_LEN_MAX",
+          "EXPONENT_MAX",
+          "FRAME_COUNT",
+          "COORDINATES",
+          "V",
+          "Frame",
+          "Event",
+          "Gaussian",
+          "BlochCensus",
+          "census_frames",
+          "census_factors",
+          "coordinate_in_census",
+          "vector_in_census",
+          "factor_in_census",
+          "frame_in_census",
+          "dot",
+          "scale",
+          "add",
+          "diff",
+          "dist_sq",
+          "frame_orthonormal",
+          "turn",
+          "step",
+          "history",
+          "attenuation",
+          "cmul",
+          "cadd",
+          "pauli",
+          "npow",
+          "turn_length_holds",
+          "from_coords",
+          "axis",
+          "neg",
+          "reciprocal_one_plus",
+          "step_dist_holds",
+          "history_dist_holds",
+          "pauli_entries_held",
+          "pauli_square_holds",
+          "decay_le_inv_holds",
+          "attenuation_bound_holds",
+          "turn_row_in_census",
+          "step_row_in_census",
+          "history_row_in_census",
+          "decay_row_in_census",
+          "attenuation_row_in_census",
+          "census_vectors",
+          "factors_from",
+          "each_history",
+          "histories_through_len",
+          "turn_class_rows",
+          "step_class_rows",
+          "history_class_rows",
+          "decay_class_rows",
+          "attenuation_class_rows",
+          "rational_census",
+          "bloch_decay_census",
+          "bloch_decay_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "ead7b9b1110bc5cfccb29cc299b6fc38c00df989d75c9ead9f8fb931ea493de3"
     }
   ],
-  "current_contract": "25cab389dd2ed5977af17f1ab310e1f40c5f9382a0fb56f03b0fec9584427b6f",
+  "current_contract": "ead7b9b1110bc5cfccb29cc299b6fc38c00df989d75c9ead9f8fb931ea493de3",
   "current_scoring": "cf79fc2b926b00e8cb231c9e37410749adb90a0fc5220eece345b8b558e50737",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

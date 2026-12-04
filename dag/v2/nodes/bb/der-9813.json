@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/Choi.lean",
+      "file": "fm/lean/Math/BookedPhase/Choi.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.Choi",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/choi/evidence/lean.json",
@@ -86,8 +86,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/Choi.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Choi.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.CircEquiv (DER-9812).) The Choi-style inner product of two Clifford circuits, summed over all basis inputs, is one AQ evaluation (choiInner_correct). This is the stabilizer/Choi test, which is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "89bf5e5a022a7425430c80a9eedbee1e74ab7e328846be055eebfc8b356c0c48",
+  "statement": "In fm/lean/Math/BookedPhase/Choi.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Choi.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.CircEquiv (DER-9812).) The Choi-style inner product of two Clifford circuits, summed over all basis inputs, is one AQ evaluation (choiInner_correct). This is the stabilizer/Choi test, which is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "f2d29a2d09266a548f3171ab2f46c41ae212078ce3e00306af4730c25dfcf5ee",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Exact mirror of `lean4/WitnessedDifference/BornNormalizationLaws.lean` (QM-020 Theorems 1, 2a, 7 and the 2026-10-20 supplement), checked exhaustively on small instances with negative controls.",
+    "purpose": "Exact mirror of `fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean` (QM-020 Theorems 1, 2a, 7 and the 2026-10-20 supplement), checked exhaustively on small instances with negative controls.",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -113,9 +113,69 @@
         ]
       },
       "sha256": "f417c8072072f6ad328393ee6924663534c1bf62150c3e4fa9bd6d9fde06521e"
+    },
+    {
+      "bytes": 1931,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/tests/test_born_normalization_laws.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/tests/test_born_normalization_laws.rs\",\n    \"sha256\": \"e41bcb95abfa857ad227474961fd4014505b08c448edf78edb9ee1c620899177\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_born_normalization_laws.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact mirror of `fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean` (QM-020 Theorems 1, 2a, 7 and the 2026-10-20 supplement), checked exhaustively on small instances with negative controls.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"q\",\n    \"qi\",\n    \"normalize\",\n    \"all_weight_vectors\",\n    \"theorem1_normalization_laws_hold_exhaustively\",\n    \"theorem1_negative_controls\",\n    \"coord_defect\",\n    \"opposite_signs\",\n    \"l1_defect\",\n    \"power_sum\",\n    \"all_pair_lists\",\n    \"theorem2a_defect_is_local_and_detects_sign_cancellation\",\n    \"theorem2a_power_identity_and_strict_step\",\n    \"normalize_pair\",\n    \"dist2\",\n    \"mixing\",\n    \"theorem7_parametric_formulas_hold_exactly\",\n    \"theorem7_negative_controls\",\n    \"gmul\",\n    \"gadd\",\n    \"gconj\",\n    \"matrix\",\n    \"trace_product\",\n    \"frob\",\n    \"rank_one\",\n    \"inner\",\n    \"herm_grid\",\n    \"representing_weight\",\n    \"supplement_frobenius_is_the_trace_and_represents_linear_functionals\",\n    \"supplement_rank_one_pairing_is_the_squared_inner_product\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/tests/test_born_normalization_laws.rs",
+          "sha256": "e41bcb95abfa857ad227474961fd4014505b08c448edf78edb9ee1c620899177"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_born_normalization_laws.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact mirror of `fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean` (QM-020 Theorems 1, 2a, 7 and the 2026-10-20 supplement), checked exhaustively on small instances with negative controls.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "q",
+          "qi",
+          "normalize",
+          "all_weight_vectors",
+          "theorem1_normalization_laws_hold_exhaustively",
+          "theorem1_negative_controls",
+          "coord_defect",
+          "opposite_signs",
+          "l1_defect",
+          "power_sum",
+          "all_pair_lists",
+          "theorem2a_defect_is_local_and_detects_sign_cancellation",
+          "theorem2a_power_identity_and_strict_step",
+          "normalize_pair",
+          "dist2",
+          "mixing",
+          "theorem7_parametric_formulas_hold_exactly",
+          "theorem7_negative_controls",
+          "gmul",
+          "gadd",
+          "gconj",
+          "matrix",
+          "trace_product",
+          "frob",
+          "rank_one",
+          "inner",
+          "herm_grid",
+          "representing_weight",
+          "supplement_frobenius_is_the_trace_and_represents_linear_functionals",
+          "supplement_rank_one_pairing_is_the_squared_inner_product"
+        ]
+      },
+      "sha256": "6bef13b8ed2545c5461a6f0124787bc694fda77019d14784e856bb75edf752f9"
     }
   ],
-  "current_contract": "f417c8072072f6ad328393ee6924663534c1bf62150c3e4fa9bd6d9fde06521e",
+  "current_contract": "6bef13b8ed2545c5461a6f0124787bc694fda77019d14784e856bb75edf752f9",
   "current_scoring": "d8b94e938e2bc608566ec91a45abd0a5cf62c6799350b5ca54ea936410ba3e90",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

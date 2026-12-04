@@ -1,14 +1,14 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/DecoderMinimax.lean",
+  "source": "fm/lean/Math/WitnessedDifference/DecoderMinimax.lean",
   "source_sha256": "7b34d6c8b73f10098258942a1b2bd30dbb29ec5c8e1e1d8568693a39d74634ea",
   "direct_imports": {
-    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+    "fm/lean/Math/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+    "fm/lean/Math/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

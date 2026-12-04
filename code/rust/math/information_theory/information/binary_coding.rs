@@ -7,7 +7,7 @@
 //! `encWord_injective`, `width_zero_collapses`.
 //!
 //! Legacy source: new, no legacy Rust source. The Lean module is a core-only reconstruction
-//! of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d `lean4/GenesisComputation.lean`
+//! of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d `fm/lean/Studies/GenesisComputation.lean`
 //! (COMP-C8 `codeWidth`). The legacy Rust
 //! `theory_of_finite_quantum_mechanics/code/rust/src/wdp/genesis_computation.rs`
 //! (e45ed2e133920aa3790af8c5e072ee9829898490) was inspected and holds packet admission

@@ -3,7 +3,7 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24594. Recovered claim (low value): Fixtures: the 2-point system is LGGR with a split; a 3-point fully related system is not LGGR (two_point_lggr, three_point_not_lggr). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), two_point_lggr, three_point_not_lggr. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:two_point_lggr) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "1c6906002cd367e69c3338ba44866fdf76212b5e72ed941371401231f9c6f11f",
+  "statement": "Discharged by DER-24594. Recovered claim (low value): Fixtures: the 2-point system is LGGR with a split; a 3-point fully related system is not LGGR (two_point_lggr, three_point_not_lggr). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), two_point_lggr, three_point_not_lggr. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:two_point_lggr) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "30b1b230e7bfd342a9be7eb565ef598084cb128291e40766d24e32fb8746ef8d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

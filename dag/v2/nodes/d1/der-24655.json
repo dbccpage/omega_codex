@@ -11,7 +11,7 @@
     {
       "content_sha256": "203e3585bad881b22d922c2307d36f7a5415c959af43222f6760a65c8a6eca47",
       "kind": "local_disk",
-      "path": "lean4/Reasoning/GradeOne/OriginalRationalGates.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/OriginalRationalGates.lean",
       "role": "document_reference"
     },
     {

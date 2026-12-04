@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained; lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained; fm/lean/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-30 proves weak and strong L1 duality on the triangle for every h; this is one instance."
@@ -35,7 +35,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound; lean4/WitnessedDifference/FiniteWindowObstruction.lean:exact_implies_closed"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound; fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:exact_implies_closed"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Correct. Omega has it only on the triangle (norm 1) and qualitatively; a tetrahedron/general finite Int version with explicit column-sum constant is new."
@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:ratio_class"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:ratio_class"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-54 ratio_class gives the cleared-denominator ratio; Omega diag maps phi=0 to exact without refusing gam>0, which PFP would flag."
@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-54 sector_trichotomy is the three-sector version; splitting exact into zero/nonzero is trivial."
@@ -83,7 +83,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Omega isPhi_shift already proves the shift invariance that refutes the rule; record as a corrected claim, not code."
@@ -116,7 +116,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_int_exact_iff; tet_int_exact_iff"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_int_exact_iff; tet_int_exact_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-30 proves ker d1=im d0 on the filled triangle and tetrahedron, the acyclic instances."
@@ -150,7 +150,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Set-level counterpart already proved (decoder exists iff fiber-constant); linear case is a specialisation."
@@ -164,7 +164,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound"
    },
    "verdict": "REFERENCE",
    "reason": "Correct hygiene rule; Omega already separates residualCochain1Int norm from the minimum."
@@ -181,7 +181,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant (fiber part only)"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant (fiber part only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Fiber-constancy is in Omega; the right adjoint forall_q, its maximality and conjunction law are absent (grep Lawvere/forall_q: none). Core-only, ~5 decls."
@@ -197,7 +197,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Omega's certificate uses the correct direction; note the PFP misstatement in the claim ledger."
@@ -213,7 +213,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:kappa_not_defined_instance"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:kappa_not_defined_instance"
    },
    "verdict": "REFERENCE",
    "reason": "Omega shows d1 fails to descend when d1 d0!=0; the LP certificate form is unproved prose without a checked instance."
@@ -293,7 +293,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:half_slope_window; lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+    "ref": "fm/lean/ComponentQuantum.lean:half_slope_window; lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the half-slope window and the 48 g^2 jet bound."
@@ -341,7 +341,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves holonomy invariance under coboundaries for all Int data."
@@ -389,7 +389,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as Omega's collision characterisation of non-fiber-constancy."

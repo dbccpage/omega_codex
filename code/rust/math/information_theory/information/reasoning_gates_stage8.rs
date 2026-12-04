@@ -9,11 +9,11 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.EngineReasoningGates`
-//!   (`lean4/WitnessedDifference/EngineReasoningGates.lean`)
+//!   (`fm/lean/WitnessedDifference/EngineReasoningGates.lean`)
 //! - `WitnessedDifference.TranscriptEvaluatorConverse`
-//!   (`lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean`)
+//!   (`fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean`)
 //! - `WitnessedDifference.UnaryCheckConverse`
-//!   (`lean4/WitnessedDifference/UnaryCheckConverse.lean`)
+//!   (`fm/lean/WitnessedDifference/UnaryCheckConverse.lean`)
 //!
 //! Legacy source: none. Integers only; zero floats; 100 percent checked arithmetic,
 //! bounds-checked slice access, `try_from` width conversions, and structured

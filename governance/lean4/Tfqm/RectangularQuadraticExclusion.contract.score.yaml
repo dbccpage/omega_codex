@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/RectangularQuadraticExclusion.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/RectangularQuadraticExclusion.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean",
       "sha256": "e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf",
       "language": "Lean 4"
     },
@@ -53,7 +53,7 @@
       "strict_example_has_no_root"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/RectangularQuadraticExclusion.lean at sha256 e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean at sha256 e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -62,7 +62,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/RectangularQuadraticExclusion.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean",
         "sha256": "e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf"
       }
     ]
@@ -251,10 +251,83 @@
       "original_paths": [
         "lean4/Tfqm/RectangularQuadraticExclusion.lean"
       ]
+    },
+    {
+      "bytes": 2066,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean\",\n    \"sha256\": \"e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:RectangularQuadraticExclusion\",\n  \"symbols\": [\n    \"midpoint\",\n    \"termDerivative\",\n    \"termGradient\",\n    \"point_contains\",\n    \"zero_contains\",\n    \"midpoint_enclosed\",\n    \"term_derivative_enclosed\",\n    \"sum_indicator\",\n    \"term_secant_identity\",\n    \"term_derivative_polynomial\",\n    \"listDerivative\",\n    \"listGradient\",\n    \"list_derivative_polynomial\",\n    \"list_derivative_enclosed\",\n    \"list_secant_identity\",\n    \"sumBounds\",\n    \"sum_enclosed\",\n    \"delta\",\n    \"image\",\n    \"root_identity\",\n    \"root_in_image\",\n    \"disjoint\",\n    \"disjoint_sound\",\n    \"exclusionCheck\",\n    \"exclusion_sound\",\n    \"exampleRows\",\n    \"exampleBox\",\n    \"exampleCenter\",\n    \"examplePreconditioner\",\n    \"example_residual_intervals_unresolved\",\n    \"example_check_excludes\",\n    \"example_has_no_zero\",\n    \"touchingBox\",\n    \"touching_check_retains\",\n    \"inconsistentRows\",\n    \"inconsistentPreconditioner\",\n    \"unitBox\",\n    \"strict_inclusion_example\",\n    \"strict_example_has_no_root\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean at sha256 e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean\",\n      \"sha256\": \"e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean",
+          "sha256": "e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:RectangularQuadraticExclusion",
+        "symbols": [
+          "midpoint",
+          "termDerivative",
+          "termGradient",
+          "point_contains",
+          "zero_contains",
+          "midpoint_enclosed",
+          "term_derivative_enclosed",
+          "sum_indicator",
+          "term_secant_identity",
+          "term_derivative_polynomial",
+          "listDerivative",
+          "listGradient",
+          "list_derivative_polynomial",
+          "list_derivative_enclosed",
+          "list_secant_identity",
+          "sumBounds",
+          "sum_enclosed",
+          "delta",
+          "image",
+          "root_identity",
+          "root_in_image",
+          "disjoint",
+          "disjoint_sound",
+          "exclusionCheck",
+          "exclusion_sound",
+          "exampleRows",
+          "exampleBox",
+          "exampleCenter",
+          "examplePreconditioner",
+          "example_residual_intervals_unresolved",
+          "example_check_excludes",
+          "example_has_no_zero",
+          "touchingBox",
+          "touching_check_retains",
+          "inconsistentRows",
+          "inconsistentPreconditioner",
+          "unitBox",
+          "strict_inclusion_example",
+          "strict_example_has_no_root"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean at sha256 e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean",
+            "sha256": "e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf"
+          }
+        ]
+      },
+      "sha256": "fef273a9c10753c2bbb3c3cf630af3388b257da939c41d5c6e0661a21333243f"
     }
   ],
-  "current_contract": "4d5bc38289f986af74b3381193718ea9e310ae0c88e08587a504c1423d0dcc88",
-  "current_scoring": "7b221dad2c077e93518ac7565179c0964014d28f040d4baed44a4a993b863632",
+  "current_contract": "fef273a9c10753c2bbb3c3cf630af3388b257da939c41d5c6e0661a21333243f",
+  "current_scoring": "15f62a538e7b58f62d3790404e5249d583b2c4d6b8b84ff5e2a36f6dceff623b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -411,6 +484,57 @@
       "original_paths": [
         "lean4/Tfqm/RectangularQuadraticExclusion.lean"
       ]
+    },
+    {
+      "bytes": 1197,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean\",\n    \"sha256\": \"e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 322,\n    \"size_bytes\": 14767,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean\",\n      \"sha256\": \"e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean",
+          "sha256": "e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 322,
+          "size_bytes": 14767,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/RectangularQuadraticExclusion.lean",
+            "sha256": "e7723f9114caacc35e8ada60c9b8295edf87c094b86ec83612c4916d4a98fccf"
+          }
+        ]
+      },
+      "sha256": "15f62a538e7b58f62d3790404e5249d583b2c4d6b8b84ff5e2a36f6dceff623b"
     }
   ]
 }

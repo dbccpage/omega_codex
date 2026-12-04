@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "TFQ-0696 (WDP-STANDALONE-REJECTION-REUSE) and TFQ-0574 (PGW-WDP-OUT-4-REJECTION-RULE-REUSE). Lean modules mirrored on finite instances: * `lean4/WitnessedDifference/RejectionReuse.lean`: `g10_...",
+    "purpose": "TFQ-0696 (WDP-STANDALONE-REJECTION-REUSE) and TFQ-0574 (PGW-WDP-OUT-4-REJECTION-RULE-REUSE). Lean modules mirrored on finite instances: * `fm/lean/WitnessedDifference/RejectionReuse.lean`: `g10_...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Point",
@@ -93,9 +93,59 @@
         ]
       },
       "sha256": "b180e469381a859c94dc84402b252ce37bbf68e7b28ad5a0c03aa07cfbacc7ce"
+    },
+    {
+      "bytes": 1500,
+      "original_paths": [
+        "code/rust/src/spine/succession/rejection_reuse.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/rejection_reuse.rs\",\n    \"sha256\": \"13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-rejection_reuse.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"TFQ-0696 (WDP-STANDALONE-REJECTION-REUSE) and TFQ-0574 (PGW-WDP-OUT-4-REJECTION-RULE-REUSE). Lean modules mirrored on finite instances: * `fm/lean/WitnessedDifference/RejectionReuse.lean`: `g10_...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Point\",\n    \"c0\",\n    \"f01\",\n    \"g10_int\",\n    \"f12\",\n    \"g21\",\n    \"encode2\",\n    \"decode2\",\n    \"carrier0\",\n    \"c1\",\n    \"c2\",\n    \"good0\",\n    \"good1\",\n    \"bare2\",\n    \"guarded2\",\n    \"boxed\",\n    \"retraction_chain\",\n    \"image_carriers_and_validity\",\n    \"finite_soundness_and_coverage_over_every_rule_set\",\n    \"safe_union_and_guard_coverage_on_a_four_point_carrier\",\n    \"scan_formulas_thresholds_and_fixtures\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/rejection_reuse.rs",
+          "sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-rejection_reuse.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "TFQ-0696 (WDP-STANDALONE-REJECTION-REUSE) and TFQ-0574 (PGW-WDP-OUT-4-REJECTION-RULE-REUSE). Lean modules mirrored on finite instances: * `fm/lean/WitnessedDifference/RejectionReuse.lean`: `g10_...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Point",
+          "c0",
+          "f01",
+          "g10_int",
+          "f12",
+          "g21",
+          "encode2",
+          "decode2",
+          "carrier0",
+          "c1",
+          "c2",
+          "good0",
+          "good1",
+          "bare2",
+          "guarded2",
+          "boxed",
+          "retraction_chain",
+          "image_carriers_and_validity",
+          "finite_soundness_and_coverage_over_every_rule_set",
+          "safe_union_and_guard_coverage_on_a_four_point_carrier",
+          "scan_formulas_thresholds_and_fixtures"
+        ]
+      },
+      "sha256": "2617cc9906e8a1cc8d81df45bb82806bd573bc02b2ca9ab42645e968b771cec3"
     }
   ],
-  "current_contract": "b180e469381a859c94dc84402b252ce37bbf68e7b28ad5a0c03aa07cfbacc7ce",
+  "current_contract": "2617cc9906e8a1cc8d81df45bb82806bd573bc02b2ca9ab42645e968b771cec3",
   "current_scoring": "96ff5bcd7b3c60f95037f6a9d814e79a20fa1dea1e9af2d0e16b24e7d3a33e75",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

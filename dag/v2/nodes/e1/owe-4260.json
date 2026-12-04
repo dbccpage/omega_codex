@@ -40,8 +40,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24260. Recovered claim (low value): Circuit receipt: seven authored statements unchanged (5 axiom-free, 1 propext, 1 propext+Quot.sound) plus generated TSV equality Read in dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md (sha256 080e0bf0784f), Checks and exact scope. A check exists (lean4/Atpu/AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+  "statement": "Discharged by DER-24260. Recovered claim (low value): Circuit receipt: seven authored statements unchanged (5 axiom-free, 1 propext, 1 propext+Quot.sound) plus generated TSV equality Read in dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md (sha256 080e0bf0784f), Checks and exact scope. A check exists (fm/lean/Atpu/AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "727a4bace070290c3af2d61c5a893acdcc17f45eade8c35e1f7344fe187c2fcf",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

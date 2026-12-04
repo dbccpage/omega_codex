@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+      "path": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
       "sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GuardedScheduleTopology.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+        "path": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
         "sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/GuardedScheduleTopology.lean (428 lines, 19628 bytes): 37 theorems/lemmas, 6 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean (428 lines, 19628 bytes): 37 theorems/lemmas, 6 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -132,10 +132,79 @@
         ]
       },
       "sha256": "331a6304d559c78b767ebd577e26bf156aaf97aee182650d96f9124bd396c48c"
+    },
+    {
+      "bytes": 2193,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean\",\n    \"sha256\": \"1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/GuardedScheduleTopology.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean\",\n      \"sha256\": \"1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean (428 lines, 19628 bytes): 37 theorems/lemmas, 6 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"starts\",\n    \"finishes\",\n    \"PrefixSafe\",\n    \"prefixSafe_nil\",\n    \"prefixSafe_start\",\n    \"prefixSafe_finish\",\n    \"replay_iff_prefixSafe\",\n    \"replay_exists_iff_prefixSafe\",\n    \"prefixSafe_of_total_starts_le\",\n    \"startsFirst\",\n    \"startsFirst_perm\",\n    \"all_refinements_safe_iff\",\n    \"all_refinements_replay_iff\",\n    \"block_capacity_iff\",\n    \"EarlyFinish\",\n    \"earlyFinish_starts_positive\",\n    \"earlyFinish_start\",\n    \"earlyFinish_finish\",\n    \"maximal_capacity_safe_iff\",\n    \"maximal_capacity_replay_iff\",\n    \"taggedStartsFirst\",\n    \"taggedStartsFirst_perm\",\n    \"starts_of_start_filter\",\n    \"finishes_of_start_filter\",\n    \"tagged_all_refinements_replay_iff\",\n    \"tagged_refinement_endpoint\",\n    \"ConstraintPath\",\n    \"rank_increases_on_path\",\n    \"strict_rank_excludes_cycle\",\n    \"endpoint_constraints_exclude_cycle\",\n    \"endpoint_inequality_on_path\",\n    \"active_tasks_are_incomparable\",\n    \"strict_rank_constructs_endpoints\",\n    \"injective_rank_intervals_disjoint\",\n    \"early_finish_does_not_suffice_at_lower_capacity\",\n    \"empty_replay_does_not_validate_source\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
+          "sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GuardedScheduleTopology.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
+            "sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean (428 lines, 19628 bytes): 37 theorems/lemmas, 6 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "starts",
+          "finishes",
+          "PrefixSafe",
+          "prefixSafe_nil",
+          "prefixSafe_start",
+          "prefixSafe_finish",
+          "replay_iff_prefixSafe",
+          "replay_exists_iff_prefixSafe",
+          "prefixSafe_of_total_starts_le",
+          "startsFirst",
+          "startsFirst_perm",
+          "all_refinements_safe_iff",
+          "all_refinements_replay_iff",
+          "block_capacity_iff",
+          "EarlyFinish",
+          "earlyFinish_starts_positive",
+          "earlyFinish_start",
+          "earlyFinish_finish",
+          "maximal_capacity_safe_iff",
+          "maximal_capacity_replay_iff",
+          "taggedStartsFirst",
+          "taggedStartsFirst_perm",
+          "starts_of_start_filter",
+          "finishes_of_start_filter",
+          "tagged_all_refinements_replay_iff",
+          "tagged_refinement_endpoint",
+          "ConstraintPath",
+          "rank_increases_on_path",
+          "strict_rank_excludes_cycle",
+          "endpoint_constraints_exclude_cycle",
+          "endpoint_inequality_on_path",
+          "active_tasks_are_incomparable",
+          "strict_rank_constructs_endpoints",
+          "injective_rank_intervals_disjoint",
+          "early_finish_does_not_suffice_at_lower_capacity",
+          "empty_replay_does_not_validate_source"
+        ]
+      },
+      "sha256": "6982cc04cb80bfb55ae662b810cd2fedf2c849e062d0a41815893b6fb0114e0e"
     }
   ],
-  "current_contract": "331a6304d559c78b767ebd577e26bf156aaf97aee182650d96f9124bd396c48c",
-  "current_scoring": "d88dbb5bf72896fc1311d9b5abfafe5a662547f71344994ab4960e45474ea76e",
+  "current_contract": "6982cc04cb80bfb55ae662b810cd2fedf2c849e062d0a41815893b6fb0114e0e",
+  "current_scoring": "a98cf02d6e816d744dece438ebb0e04c44e0e9aa3a30b1bfc0b26e7bb0358be8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -189,6 +258,56 @@
         "score_token": null
       },
       "sha256": "d88dbb5bf72896fc1311d9b5abfafe5a662547f71344994ab4960e45474ea76e"
+    },
+    {
+      "bytes": 1061,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean\",\n    \"sha256\": \"1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean\",\n      \"sha256\": \"1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 428,\n    \"size_bytes\": 19628,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 37\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
+          "sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
+            "sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 428,
+          "size_bytes": 19628,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 37
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a98cf02d6e816d744dece438ebb0e04c44e0e9aa3a30b1bfc0b26e7bb0358be8"
     }
   ]
 }

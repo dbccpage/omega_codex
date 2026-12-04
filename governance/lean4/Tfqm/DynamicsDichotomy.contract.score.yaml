@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DynamicsDichotomy.lean",
+  "artifact": "fm/lean/Tfqm/DynamicsDichotomy.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DynamicsDichotomy.lean",
+      "path": "fm/lean/Tfqm/DynamicsDichotomy.lean",
       "sha256": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a",
       "language": "Lean 4"
     },
@@ -30,7 +30,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DynamicsDichotomy.lean at sha256 05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/DynamicsDichotomy.lean at sha256 05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -39,7 +39,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DynamicsDichotomy.lean",
+        "path": "fm/lean/Tfqm/DynamicsDichotomy.lean",
         "sha256": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a"
       }
     ]
@@ -226,10 +226,60 @@
       "original_paths": [
         "lean4/Tfqm/DynamicsDichotomy.lean"
       ]
+    },
+    {
+      "bytes": 1548,
+      "original_paths": [
+        "fm/lean/Tfqm/DynamicsDichotomy.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/DynamicsDichotomy.lean\",\n    \"sha256\": \"05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DynamicsDichotomy\",\n  \"symbols\": [\n    \"pythPower\",\n    \"HasPythResidue\",\n    \"pythPower_zero_residue\",\n    \"pythPower_step_residue\",\n    \"pythPower_has_residue\",\n    \"pythPower_im_ne_zero\",\n    \"Matrix2x2IsIdentity\",\n    \"pythagorean_rotation_power_ne_identity\",\n    \"pythagorean_rotation_order_infinite\",\n    \"TorsionPhase\",\n    \"GeneratorBranchSelection\",\n    \"periodic_generator_price\",\n    \"aperiodic_closure_price\",\n    \"periodic_sector_requires_declaration\",\n    \"aperiodic_sector_closure_no_declaration\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/DynamicsDichotomy.lean at sha256 05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/DynamicsDichotomy.lean\",\n      \"sha256\": \"05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/DynamicsDichotomy.lean",
+          "sha256": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DynamicsDichotomy",
+        "symbols": [
+          "pythPower",
+          "HasPythResidue",
+          "pythPower_zero_residue",
+          "pythPower_step_residue",
+          "pythPower_has_residue",
+          "pythPower_im_ne_zero",
+          "Matrix2x2IsIdentity",
+          "pythagorean_rotation_power_ne_identity",
+          "pythagorean_rotation_order_infinite",
+          "TorsionPhase",
+          "GeneratorBranchSelection",
+          "periodic_generator_price",
+          "aperiodic_closure_price",
+          "periodic_sector_requires_declaration",
+          "aperiodic_sector_closure_no_declaration",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/DynamicsDichotomy.lean at sha256 05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/DynamicsDichotomy.lean",
+            "sha256": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a"
+          }
+        ]
+      },
+      "sha256": "c668dc75c401c555c6f0a7519ea4b24982505d51bddcf18b2ffbb1a0caaa6110"
     }
   ],
-  "current_contract": "5275066ecd4a5649012aad0f199cdc48cba0a3236cadaa86f1fccbcbe0533cfc",
-  "current_scoring": "610d36601d57b27d314008c9f3490c7e7ca09170595900cc8b9dc4bb872907b2",
+  "current_contract": "c668dc75c401c555c6f0a7519ea4b24982505d51bddcf18b2ffbb1a0caaa6110",
+  "current_scoring": "ebf398e87939003131aff43ba14a4b7f1e4572ea5cf632ebcb9e06e42b4df843",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -445,6 +495,57 @@
       "original_paths": [
         "lean4/Tfqm/DynamicsDichotomy.lean"
       ]
+    },
+    {
+      "bytes": 1152,
+      "original_paths": [
+        "fm/lean/Tfqm/DynamicsDichotomy.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/DynamicsDichotomy.lean\",\n    \"sha256\": \"05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 92,\n    \"size_bytes\": 2965,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/DynamicsDichotomy.lean\",\n      \"sha256\": \"05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/DynamicsDichotomy.lean",
+          "sha256": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 92,
+          "size_bytes": 2965,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/DynamicsDichotomy.lean",
+            "sha256": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a"
+          }
+        ]
+      },
+      "sha256": "ebf398e87939003131aff43ba14a4b7f1e4572ea5cf632ebcb9e06e42b4df843"
     }
   ]
 }

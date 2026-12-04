@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs": "44294c2b826abb5d1653132bc5501c031e45474d1ef5c9bb39ebf8c8e8354061",
     "dag/derivations/03_finite_obstruction/tally_ladder/lean.json": "a330d79db8c51f5f02a0aa45dcf0a55c13c3375700ab6b403246b5c9a7b9b9e7",
-    "lean4/WitnessedDifference/TallyLadder.lean": "0625e28bbe20a1f852668deb06c6ff1863c5c0df8bfa66ebcb2c85dd5e699450"
+    "fm/lean/Math/WitnessedDifference/TallyLadder.lean": "0625e28bbe20a1f852668deb06c6ff1863c5c0df8bfa66ebcb2c85dd5e699450"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

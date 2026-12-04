@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+      "file": "fm/lean/CognitiveWarfare/Paper001Contextual.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Paper001Contextual",
       "receipt_path": "dag/derivations/cw_migration/evidence/paper001_contextual_verification.json",

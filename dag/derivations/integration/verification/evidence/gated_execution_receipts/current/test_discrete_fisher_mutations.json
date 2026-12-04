@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/src/checks/checks_g09/tests/test_discrete_fisher_mutations.rs": "bd6cdeea83e65a0c5d53b9770ae005c73ce23cd570cff3dee1360738280a3d54",
     "dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json": "d9b561d3d927f4e9cfb46c15fcc16ca0f8dabe0488e5c75797a7f0d66787cbac",
-    "lean4/WitnessedDifference/DiscreteFisher.lean": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+    "fm/lean/Math/WitnessedDifference/DiscreteFisher.lean": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

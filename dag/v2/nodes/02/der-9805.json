@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/CCZCompiler.lean",
+      "file": "fm/lean/Math/BookedPhase/CCZCompiler.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.CCZCompiler",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/ccz_compiler/evidence/lean.json",
@@ -89,8 +89,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/CCZCompiler.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/CCZCompiler.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AffineBook (DER-9804).) Clifford+CCZ circuits compile to path sums with cubic terms whose booked evaluation equals the brute-force run from the zero state (ccz_amplitude), and the booking has exactly one form per CCZ gate (ccz_book_count), so the cost is at most 2^#CCZ evaluator calls. Simulation cost exponential in the number of non-Clifford gates is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "995cf26504e974313e1e32aa7942adf63a29c7779b349be8913087cad9fd14aa",
+  "statement": "In fm/lean/Math/BookedPhase/CCZCompiler.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/CCZCompiler.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AffineBook (DER-9804).) Clifford+CCZ circuits compile to path sums with cubic terms whose booked evaluation equals the brute-force run from the zero state (ccz_amplitude), and the booking has exactly one form per CCZ gate (ccz_book_count), so the cost is at most 2^#CCZ evaluator calls. Simulation cost exponential in the number of non-Clifford gates is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "af17c29e6ee1dfba1b9dbe4777df60ace4a952cd5b0089d8bf220b3548177a04",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -3,7 +3,7 @@
 //! `OWE-15`), and phase-coupled mixing orientation check.
 //!
 //! Lean module mirrored: `WitnessedDifference.OperationalInnerSplitting`
-//! (`lean4/WitnessedDifference/OperationalInnerSplitting.lean`):
+//! (`fm/lean/Math/WitnessedDifference/OperationalInnerSplitting.lean`):
 //! `inner_disjoint_additive_iff_split`, `der11040_full_incompatible_with_outer_mixing`,
 //! `par1_unit_split_polar_identity`, `rat_archimedean_linear_escape`,
 //! `qForm_probeIndep_iff_bilin_zero`, `qForm_reciprocal`, `five_way_operational_equivalence`,

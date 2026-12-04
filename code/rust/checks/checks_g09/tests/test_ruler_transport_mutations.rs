@@ -50,7 +50,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/WitnessedDifference/RulerTransport.lean", "RulerTransportMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/RulerTransport.lean", "RulerTransportMutant.lean") }
 }
 
 #[test]

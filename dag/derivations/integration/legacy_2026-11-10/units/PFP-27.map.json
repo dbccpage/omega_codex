@@ -53,7 +53,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Scoped empirical adequacy certificate (task, families, CP bound) for a detector ledger; its Lean core (defect on triangle not exact) is already in Omega."
@@ -183,7 +183,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:filled_rational_betti (Betti only, no Hodge)"
+    "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:filled_rational_betti (Betti only, no Hodge)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has no Laplacian/Hodge decl; triangle version is reconstructible core-only over Int scaled by 3."
@@ -199,7 +199,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves (1,1,1): d0* = 0 yet cyclic sum 3 forces residual >= 3."
@@ -231,7 +231,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (X,Z only)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (X,Z only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "sigma_x sigma_y sigma_x = -sigma_y over Gaussian integers is decide-level; extends Omega's Pauli facts."
@@ -262,7 +262,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:unitary_and_scaled_hadamard_certificates"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:unitary_and_scaled_hadamard_certificates"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has a scaled Hadamard but not this Mach-Zehnder dark-port fixture; Int-scaled (factor 2) version is decide-level."
@@ -355,7 +355,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:kleene_not_confluent"
+    "ref": "fm/lean/LocalToGlobalConfluence.lean:kleene_not_confluent"
    },
    "verdict": "REFERENCE",
    "reason": "Omega's Kleene countermodel is stronger (locally confluent, not confluent)."
@@ -403,7 +403,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (Nat measure only; DER-18)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return (Nat measure only; DER-18)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has Nat strict-measure no-return but not the delta-drop count bound or the dyadic non-arrival countermodel."
@@ -431,7 +431,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
    },
    "verdict": "REFERENCE",
    "reason": "Additive part is already Omega's obstruction calculus."
@@ -510,7 +510,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:matching_certificate_optimal (sound weak duality; judge bug is in code)"
+    "ref": "fm/lean/EmpiricalRepair.lean:matching_certificate_optimal (sound weak duality; judge bug is in code)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Unsound dual-certificate judge in practice; record next to Omega's weak-duality decls as a check-the-feasibility warning."
@@ -580,7 +580,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/DetectorCarrierCollapse.lean",
+    "fm/lean/Math/WitnessedDifference/DetectorCarrierCollapse.lean",
     "docs/detector_carrier_collapse_verification.json"
    ],
    "dag_attach": [

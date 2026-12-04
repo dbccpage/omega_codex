@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FiberMinimaxAcceptor"
-lean_file: "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_fiber_minimax_acceptor_verification.json"
 parents:
   - "OWE-01"
@@ -64,7 +64,7 @@ Step 6 (online). `addObs_spread_mono`: `spread b ≤ spread (addObs b t)`. `trac
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.FiberMinimaxAcceptor` in `lean4/WitnessedDifference/FiberMinimaxAcceptor.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_fiber_minimax_acceptor_verification.json`: the receipt records 35 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 17; none: 18. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.FiberMinimaxAcceptor` in `fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_fiber_minimax_acceptor_verification.json`: the receipt records 35 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 17; none: 18. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 35 theorems of the receipt are bound to this node.
 
@@ -105,7 +105,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node and the module header: a core-only reconstruction from the statements. Sources: the CW repository at revision `15df75f8c153e30a7f5902447fef7e310ed10b2d`, `papers/001_contextual_prediction_and_self_certification/lean4/{MindContracts,EmbeddedQuantitative}.lean` and `papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean`; LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, `lean4/{LggrVII,LggrVIII}.lean`. Consulted source, at the same CW revision `15df75f8c153e30a7f5902447fef7e310ed10b2d`: `papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean`, declaration `fiber_soundness_is_maximal`. It is listed under that CW revision in the module header of `lean4/WitnessedDifference/FiberMinimaxAcceptor.lean`; the DAG statement does not list it. The CW files use Mathlib, `Real` and classical logic. The module imports `WitnessedDifference.ComponentReports`.
+Recorded in the node and the module header: a core-only reconstruction from the statements. Sources: the CW repository at revision `15df75f8c153e30a7f5902447fef7e310ed10b2d`, `papers/001_contextual_prediction_and_self_certification/lean4/{MindContracts,EmbeddedQuantitative}.lean` and `papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean`; LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, `lean4/{LggrVII,LggrVIII}.lean`. Consulted source, at the same CW revision `15df75f8c153e30a7f5902447fef7e310ed10b2d`: `papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean`, declaration `fiber_soundness_is_maximal`. It is listed under that CW revision in the module header of `fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean`; the DAG statement does not list it. The CW files use Mathlib, `Real` and classical logic. The module imports `WitnessedDifference.ComponentReports`.
 
 Differences from the sources, as recorded: `Int` at scale 2 in place of `Real`; the unused disjointness hypothesis of the source's two-pair theorem is dropped from the hit count; `k` pairs in place of two; deterministic recursion only; the source's comparison of minimax values under refinement is carried as a transfer of decoder error profiles with no infimum; `attained_fiber_minimax` is per fibre with a supplied attaining pair.
 

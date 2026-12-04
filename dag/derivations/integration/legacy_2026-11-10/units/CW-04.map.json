@@ -49,7 +49,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy, equal_report_opposite_decision_no_decoder, postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy, equal_report_opposite_decision_no_decoder, postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the image-section form and collision/postprocessing lemmas; also WitnessedReasoning.report_collision, Descent.function_descends_iff_fiber_constant."
@@ -66,7 +66,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
+    "ref": "fm/lean/BehavioralQuotient.lean:behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
    },
    "verdict": "DUPLICATE",
    "reason": "Exact match (BehavioralEq); also FiniteDistinction.rInfinity_coarsest_congruence. Matches CW-01/future-eq-coarsest-stable."
@@ -82,7 +82,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:greatest_invariant_relation (R := kernel of memory)"
+    "ref": "fm/lean/BehavioralQuotient.lean:greatest_invariant_relation (R := kernel of memory)"
    },
    "verdict": "DUPLICATE",
    "reason": "One-line instance of greatest_invariant_relation; same as CW-01/implemented-memory-preserves-future."
@@ -98,7 +98,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's diagonal obstruction (IMG-10) subsumes this Bool fact; the scoping prose belongs in the CW-01 overclaim ledger."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only)"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only)"
    },
    "verdict": "REFERENCE",
    "reason": "Same as CW-02/fiber-minimax-radius (Lean in paper 001); integrate there."
@@ -150,7 +150,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word"
+    "ref": "fm/lean/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has the Lean witness-word statement; Python checker adds nothing a slice needs."
@@ -167,7 +167,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:comparison_surjective"
+    "ref": "fm/lean/BehavioralQuotient.lean:comparison_surjective"
    },
    "verdict": "REFERENCE",
    "reason": "Same as CW-02/future-classes-require-memory; cardinality step via ProfilePreorderAndGenerator.pigeonhole_inj_le."
@@ -270,7 +270,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:strict_refinement_count_lower_bound"
+    "ref": "fm/lean/FiniteDistinction.lean:strict_refinement_count_lower_bound"
    },
    "verdict": "REFERENCE",
    "reason": "Correct finite-prefix event count; same content as CW-01/prefix-spending-invariant (interleaved_lift_event_bound); integrate there."
@@ -607,7 +607,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global (triangle)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global (triangle)"
    },
    "verdict": "REFERENCE",
    "reason": "Supplied v0.1 of the paper mapped in CW-02 (side-bit-minimum INTEGRATE_LEAN, triangle DUPLICATE); no new statement."

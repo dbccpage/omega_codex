@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/LawfulDiagonal.lean"],
+    sources: &["fm/lean/WitnessedDifference/LawfulDiagonal.lean"],
     mutant_file: "LawfulDiagonalMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

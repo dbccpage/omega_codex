@@ -220,7 +220,7 @@ Hermetic executable reference: `code/functional_classification.py`, with
 `code/unit_tests/test_functional_classification.py`. The Python retention witness
 uses unary pair-orbit replay through at most `|M|²` pair states; it does not claim
 to implement the production arbitrary-alphabet Moore quotient. Universal lemmas:
-`lean4/WitnessedDifference/FunctionalClassification.lean`. Its 11 checked theorems
+`fm/lean/Math/WitnessedDifference/FunctionalClassification.lean`. Its 11 checked theorems
 prove linking, stability transfer, calibrated-link transfer, inherited blind
 spots, recognized injectivity, behavioral minimality, inactive behavior, and
 singleton consequences. Two case-splitting lemmas use standard Lean

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ModuliReduction.lean",
+  "artifact": "fm/lean/Tfqm/ModuliReduction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ModuliReduction.lean",
+      "path": "fm/lean/Tfqm/ModuliReduction.lean",
       "sha256": "2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2",
       "language": "Lean 4"
     },
@@ -40,7 +40,7 @@
       "moduli_reduction_from_sdp_certificate"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ModuliReduction.lean at sha256 2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/ModuliReduction.lean at sha256 2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -49,7 +49,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ModuliReduction.lean",
+        "path": "fm/lean/Tfqm/ModuliReduction.lean",
         "sha256": "2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2"
       }
     ]
@@ -256,10 +256,70 @@
       "original_paths": [
         "lean4/Tfqm/ModuliReduction.lean"
       ]
+    },
+    {
+      "bytes": 2025,
+      "original_paths": [
+        "fm/lean/Tfqm/ModuliReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ModuliReduction.lean\",\n    \"sha256\": \"2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ModuliReduction\",\n  \"symbols\": [\n    \"OrbitCatalogExhaustive\",\n    \"TransitionHadamardProperty\",\n    \"pair_moduli_coverage_of_orbit_catalog\",\n    \"moduli_coverage_of_orbit_catalog\",\n    \"GaugeInvariantClassMembership\",\n    \"g1_of_orbit_catalog\",\n    \"concrete_moduli_to_covered_class_bridge\",\n    \"catalog_entries_land_in_covered_classes\",\n    \"G2_Variety\",\n    \"g2_iff_variety\",\n    \"g2_variety_of_wall_and_transport\",\n    \"HasCurvatureCertificate\",\n    \"no_fourth_basis_of_curvature_certificate\",\n    \"CurvatureWallCertifiedAtlas\",\n    \"wall_certified_of_curvature_atlas\",\n    \"InGaugeOrbit\",\n    \"variety_empty_of_gauge_orbit\",\n    \"not_iff_not_to_iff\",\n    \"transport_invariance_of_gauge_classes\",\n    \"moduli_reduction_theorem\",\n    \"moduli_reduction_via_zerorel_variety\",\n    \"moduli_reduction_from_curvature_and_transport\",\n    \"moduli_reduction_grand_synthesis\",\n    \"moduli_reduction_under_transition_hypothesis\",\n    \"moduli_reduction_via_quad_incompatibility\",\n    \"moduli_reduction_from_sdp_certificate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/ModuliReduction.lean at sha256 2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ModuliReduction.lean\",\n      \"sha256\": \"2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ModuliReduction.lean",
+          "sha256": "2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ModuliReduction",
+        "symbols": [
+          "OrbitCatalogExhaustive",
+          "TransitionHadamardProperty",
+          "pair_moduli_coverage_of_orbit_catalog",
+          "moduli_coverage_of_orbit_catalog",
+          "GaugeInvariantClassMembership",
+          "g1_of_orbit_catalog",
+          "concrete_moduli_to_covered_class_bridge",
+          "catalog_entries_land_in_covered_classes",
+          "G2_Variety",
+          "g2_iff_variety",
+          "g2_variety_of_wall_and_transport",
+          "HasCurvatureCertificate",
+          "no_fourth_basis_of_curvature_certificate",
+          "CurvatureWallCertifiedAtlas",
+          "wall_certified_of_curvature_atlas",
+          "InGaugeOrbit",
+          "variety_empty_of_gauge_orbit",
+          "not_iff_not_to_iff",
+          "transport_invariance_of_gauge_classes",
+          "moduli_reduction_theorem",
+          "moduli_reduction_via_zerorel_variety",
+          "moduli_reduction_from_curvature_and_transport",
+          "moduli_reduction_grand_synthesis",
+          "moduli_reduction_under_transition_hypothesis",
+          "moduli_reduction_via_quad_incompatibility",
+          "moduli_reduction_from_sdp_certificate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/ModuliReduction.lean at sha256 2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ModuliReduction.lean",
+            "sha256": "2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2"
+          }
+        ]
+      },
+      "sha256": "30a75b58307960d5a026413484b4a6599ba2a1ac0fc998f9ff14622a84394258"
     }
   ],
-  "current_contract": "c46d3fa9f650f5a9ee51d2956331ddd91a68f1d8b398e7bd260ab44de9f40cde",
-  "current_scoring": "9dfdef0179bb814a7626d578fc93590d91053377823d7536e4eec447bb5e5c57",
+  "current_contract": "30a75b58307960d5a026413484b4a6599ba2a1ac0fc998f9ff14622a84394258",
+  "current_scoring": "052a935ce179ce4ab87164bb50e6bb8183fbd99249fdf8341b1b5fc88d161ef3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -475,6 +535,57 @@
       "original_paths": [
         "lean4/Tfqm/ModuliReduction.lean"
       ]
+    },
+    {
+      "bytes": 1151,
+      "original_paths": [
+        "fm/lean/Tfqm/ModuliReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ModuliReduction.lean\",\n    \"sha256\": \"2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 334,\n    \"size_bytes\": 14420,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ModuliReduction.lean\",\n      \"sha256\": \"2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ModuliReduction.lean",
+          "sha256": "2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 334,
+          "size_bytes": 14420,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ModuliReduction.lean",
+            "sha256": "2e53ac2e1e706cfb21e00f39c5357b9052796515e23179c7eec6ea8ac2d016c2"
+          }
+        ]
+      },
+      "sha256": "052a935ce179ce4ab87164bb50e6bb8183fbd99249fdf8341b1b5fc88d161ef3"
     }
   ]
 }

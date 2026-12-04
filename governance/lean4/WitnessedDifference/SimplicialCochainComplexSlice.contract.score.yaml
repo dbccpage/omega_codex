@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
       "sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SimplicialCochainComplexSlice.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+        "path": "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
         "sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean (760 lines, 34851 bytes): 59 theorems/lemmas, 30 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean (760 lines, 34851 bytes): 59 theorems/lemmas, 30 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "c42c94aa476cca616297fb3455c6c37705b3f17839885f37145b70b141c164e3"
+    },
+    {
+      "bytes": 2623,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean\",\n    \"sha256\": \"d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SimplicialCochainComplexSlice.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean\",\n      \"sha256\": \"d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean (760 lines, 34851 bytes): 59 theorems/lemmas, 30 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"liftUpper\",\n    \"castLower\",\n    \"deleteSlot\",\n    \"deleteSlot_comm\",\n    \"SCochain\",\n    \"altSign\",\n    \"altSign_succ\",\n    \"finSum\",\n    \"finSum_succ\",\n    \"finSum_2\",\n    \"finSum_3\",\n    \"finSum_4\",\n    \"finSum_5\",\n    \"finSum_zero\",\n    \"finSum_add\",\n    \"finSum_sub\",\n    \"finSum_mul_left\",\n    \"triangle_cancel\",\n    \"sCoboundary\",\n    \"sign_pair_cancel\",\n    \"altSign_pm1\",\n    \"sCoboundary_comp_zero\",\n    \"IsSCocycle\",\n    \"IsSCoboundary\",\n    \"sCoboundary_is_cocycle\",\n    \"prependVertex\",\n    \"deleteSlot_zero_prependVertex\",\n    \"deleteSlot_succ_prependVertex\",\n    \"coneAntiderivative\",\n    \"sCoboundary_cone_homotopy\",\n    \"full_simplex_cocycle_exact_iff\",\n    \"degree5_cochain_slice_exact_iff\",\n    \"sim0\",\n    \"sim1\",\n    \"sim2\",\n    \"sim3\",\n    \"sim4\",\n    \"deleteSlot_sim1_0\",\n    \"deleteSlot_sim1_1\",\n    \"deleteSlot_sim2_0\",\n    \"deleteSlot_sim2_1\",\n    \"deleteSlot_sim2_2\",\n    \"deleteSlot_sim3_0\",\n    \"deleteSlot_sim3_1\",\n    \"deleteSlot_sim3_2\",\n    \"deleteSlot_sim3_3\",\n    \"deleteSlot_sim4_0\",\n    \"deleteSlot_sim4_1\",\n    \"deleteSlot_sim4_2\",\n    \"deleteSlot_sim4_3\",\n    \"deleteSlot_sim4_4\",\n    \"sCochain0OfGraph\",\n    \"linkSimplex\",\n    \"sCoboundary0_matches_graph_d0\",\n    \"tet1OfSCochain\",\n    \"tet2OfSCochain\",\n    \"sCoboundary_1_sim2\",\n    \"sCoboundary_2_sim3\",\n    \"sCoboundary1_matches_tet_d1\",\n    \"sCoboundary2_tet_eq_neg_bianchiCharge\",\n    \"hollow_tet_monopole_not_sCoboundary1\",\n    \"pent2OfSCochain\",\n    \"pent3OfSCochain\",\n    \"sCoboundary2_matches_pent_d2\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+          "sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SimplicialCochainComplexSlice.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+            "sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean (760 lines, 34851 bytes): 59 theorems/lemmas, 30 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "liftUpper",
+          "castLower",
+          "deleteSlot",
+          "deleteSlot_comm",
+          "SCochain",
+          "altSign",
+          "altSign_succ",
+          "finSum",
+          "finSum_succ",
+          "finSum_2",
+          "finSum_3",
+          "finSum_4",
+          "finSum_5",
+          "finSum_zero",
+          "finSum_add",
+          "finSum_sub",
+          "finSum_mul_left",
+          "triangle_cancel",
+          "sCoboundary",
+          "sign_pair_cancel",
+          "altSign_pm1",
+          "sCoboundary_comp_zero",
+          "IsSCocycle",
+          "IsSCoboundary",
+          "sCoboundary_is_cocycle",
+          "prependVertex",
+          "deleteSlot_zero_prependVertex",
+          "deleteSlot_succ_prependVertex",
+          "coneAntiderivative",
+          "sCoboundary_cone_homotopy",
+          "full_simplex_cocycle_exact_iff",
+          "degree5_cochain_slice_exact_iff",
+          "sim0",
+          "sim1",
+          "sim2",
+          "sim3",
+          "sim4",
+          "deleteSlot_sim1_0",
+          "deleteSlot_sim1_1",
+          "deleteSlot_sim2_0",
+          "deleteSlot_sim2_1",
+          "deleteSlot_sim2_2",
+          "deleteSlot_sim3_0",
+          "deleteSlot_sim3_1",
+          "deleteSlot_sim3_2",
+          "deleteSlot_sim3_3",
+          "deleteSlot_sim4_0",
+          "deleteSlot_sim4_1",
+          "deleteSlot_sim4_2",
+          "deleteSlot_sim4_3",
+          "deleteSlot_sim4_4",
+          "sCochain0OfGraph",
+          "linkSimplex",
+          "sCoboundary0_matches_graph_d0",
+          "tet1OfSCochain",
+          "tet2OfSCochain",
+          "sCoboundary_1_sim2",
+          "sCoboundary_2_sim3",
+          "sCoboundary1_matches_tet_d1",
+          "sCoboundary2_tet_eq_neg_bianchiCharge",
+          "hollow_tet_monopole_not_sCoboundary1",
+          "pent2OfSCochain",
+          "pent3OfSCochain",
+          "sCoboundary2_matches_pent_d2"
+        ]
+      },
+      "sha256": "e461f3de69acfcaeb743f296b085fd132e817648ccd79b99aed0845ff587fb9c"
     }
   ],
-  "current_contract": "c42c94aa476cca616297fb3455c6c37705b3f17839885f37145b70b141c164e3",
-  "current_scoring": "7716da630c5a5f81fb98206e85d4be144f7dffa5df79017aa086f345c06f474d",
+  "current_contract": "e461f3de69acfcaeb743f296b085fd132e817648ccd79b99aed0845ff587fb9c",
+  "current_scoring": "f8b848fc6d71402596a9e6172838339b8bf2fdf8ce68bb417cd186dec50748d8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "7716da630c5a5f81fb98206e85d4be144f7dffa5df79017aa086f345c06f474d"
+    },
+    {
+      "bytes": 1074,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean\",\n    \"sha256\": \"d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean\",\n      \"sha256\": \"d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 30,\n    \"line_count\": 760,\n    \"size_bytes\": 34851,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 59\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+          "sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+            "sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 30,
+          "line_count": 760,
+          "size_bytes": 34851,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 59
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f8b848fc6d71402596a9e6172838339b8bf2fdf8ce68bb417cd186dec50748d8"
     }
   ]
 }

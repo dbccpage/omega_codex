@@ -31,9 +31,9 @@ The conclusion False is derived from NoTotalDecider by exhibiting the acceptance
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff`
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete`
-- `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete`
+- `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization`
 
 ### Rust Certifiers
 - *none*
@@ -55,6 +55,6 @@ The conclusion False is derived from NoTotalDecider by exhibiting the acceptance
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/Terminal.lean:80-84`
-  - `lean4/AuthIncompleteness/Terminal.lean:88-101`
-  - `lean4/AuthIncompleteness/Terminal.lean:106-116`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:80-84`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:88-101`
+  - `fm/lean/Authorization/AuthIncompleteness/Terminal.lean:106-116`

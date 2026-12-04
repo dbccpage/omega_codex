@@ -43,7 +43,7 @@ Necessary and sufficient fiber-compatibility conditions for transferring observe
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.TransferLaws`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.TransferLaws` (`lean4/WitnessedDifference/TransferLaws.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
+Establish and check the invariant declarations in `WitnessedDifference.TransferLaws` (`fm/lean/WitnessedDifference/TransferLaws.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.TransferLaws` (`6` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py` within the declared finite discrete model.
@@ -57,7 +57,7 @@ Establish and check the invariant declarations in `WitnessedDifference.TransferL
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.TransferLaws`
-- **Source File**: `lean4/WitnessedDifference/TransferLaws.lean`
+- **Source File**: `fm/lean/WitnessedDifference/TransferLaws.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_transfer_laws_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

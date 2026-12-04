@@ -99,7 +99,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.AdditiveTensorCompletion (5
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.AdditiveTensorCompletion`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.AdditiveTensorCompletion` (`lean4/WitnessedDifference/AdditiveTensorCompletion.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/additive_tensor.py`.
+Establish and check the invariant declarations in `WitnessedDifference.AdditiveTensorCompletion` (`fm/lean/AdditiveTensorCompletion.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/additive_tensor.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.AdditiveTensorCompletion` (`54` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/additive_tensor.py` within the declared finite discrete model.
@@ -113,7 +113,7 @@ Establish and check the invariant declarations in `WitnessedDifference.AdditiveT
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.AdditiveTensorCompletion`
-- **Source File**: `lean4/WitnessedDifference/AdditiveTensorCompletion.lean`
+- **Source File**: `fm/lean/AdditiveTensorCompletion.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_additive_tensor_completion_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

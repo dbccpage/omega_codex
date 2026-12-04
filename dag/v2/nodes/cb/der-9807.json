@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/Round6.lean",
+      "file": "fm/lean/Math/BookedPhase/Round6.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.Round6",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/round6/evidence/lean.json",
@@ -72,8 +72,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/Round6.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Round6.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.SupportAware (DER-9806).) For the elementary symmetric cubic e3 on four variables, one affine booking suffices while coordinate booking needs two (e3_affine_k1, e3_coordinate_k2), with amp e3 = 8. The gap between linear-form and coordinate measures is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "84affae211df786c24e11f98d76783155cb00cab25a46a8243e025c65bb8d98a",
+  "statement": "In fm/lean/Math/BookedPhase/Round6.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Round6.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.SupportAware (DER-9806).) For the elementary symmetric cubic e3 on four variables, one affine booking suffices while coordinate booking needs two (e3_affine_k1, e3_coordinate_k2), with amp e3 = 8. The gap between linear-form and coordinate measures is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "50fb693261038b5673c69045a4de2066d790161625a53fe4b3b4c44fd18d80e5",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -31,7 +31,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/MorphismClasses.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/MorphismClasses.lean";
 const STEM: &str = "MorphismClasses";
 
 /// (label, original text, mutated text)

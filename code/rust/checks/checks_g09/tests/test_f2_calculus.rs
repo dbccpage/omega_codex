@@ -3,8 +3,8 @@
 mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on,Harness,Mutation};
 use codex_check_common::repo_root;
-const L: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("lean4/WitnessedDifference/LocalCalculus.lean","LocalCalculusMutant.lean")};
-const A: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("lean4/WitnessedDifference/ActivationScore.lean","ActivationScoreMutant.lean")};
+const L: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("fm/lean/Math/WitnessedDifference/LocalCalculus.lean","LocalCalculusMutant.lean")};
+const A: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("fm/lean/Math/WitnessedDifference/ActivationScore.lean","ActivationScoreMutant.lean")};
 const LM: &[Mutation]=&[
 ("wrong_product_rule","a (v*g a+f a*w)","a (v*g a-f a*w)"),
 ("nonpunctured_limit","∀ h, h ≠ 0 → mag h < d", "∀ h, mag h < d"),
@@ -133,7 +133,7 @@ fn table()->String {
  let fresh=root.join(".lake/f2-comparison.tsv"); std::fs::write(&fresh,&good).unwrap();
  let run=|text:&str| {
  std::fs::write(&fresh,text).unwrap();
- let r=std::process::Command::new("lake").args(["env","lean","--run","lean4/DerivationSources/N09Information/Der9126/Evidence/CalculusOracle.lean"]).arg(&fresh).current_dir(&root).output().unwrap();
+ let r=std::process::Command::new("lake").args(["env","lean","--run","fm/lean/ProofChecks/DerivationSources/N09Information/Der9126/Evidence/CalculusOracle.lean"]).arg(&fresh).current_dir(&root).output().unwrap();
  (r.status.success(),format!("{}{}",String::from_utf8_lossy(&r.stdout),String::from_utf8_lossy(&r.stderr)))
  };
  let r=run(&good);assert!(r.0,"{}",r.1); assert_eq!(r.1.trim(),"F2 VERIFIED: 48 rows; positive and negative nonzero increments");

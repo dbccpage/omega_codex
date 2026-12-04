@@ -128,7 +128,7 @@ pub fn check_proof(request: &ProofRequest, root: &Path, timeout: Duration) -> Pr
     if !registered || !request.premises.is_empty() {
         return result;
     }
-    let source = root.join("lean4/CognitiveWarfare/Source/Institution.lean");
+    let source = root.join("fm/lean/CognitiveWarfare/Source/Institution.lean");
     let Ok(bytes) = fs::read(&source) else {
         result.status = ProofStatus::NotEvaluated;
         result.reason = "proof source unavailable";

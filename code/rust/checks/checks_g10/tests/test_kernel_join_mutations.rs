@@ -12,7 +12,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/KernelJoin.lean"],
+    sources: &["fm/lean/Math/WitnessedDifference/KernelJoin.lean"],
     mutant_file: "KernelJoinMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

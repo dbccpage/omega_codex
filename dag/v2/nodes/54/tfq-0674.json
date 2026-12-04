@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FiniteRouting.lean",
+      "file": "fm/lean/Math/WitnessedDifference/FiniteRouting.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteRouting",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_routing_verification.json",

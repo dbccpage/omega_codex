@@ -1,6 +1,6 @@
 # DER-9320
 
-Nineteenth discharge. The Lean module is `lean4/WitnessedDifference/H3DischargeNineteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_nineteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs`.
+Nineteenth discharge. The Lean module is `fm/lean/WitnessedDifference/H3DischargeNineteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_nineteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs`.
 
 `side_partial_eq` is the image of the three-term state with pair `(0, 2)` under the rewrite that writes `1` for `0`. The image has three terms and pair `(1, 2)`. `rewrite_keeps_three` is that image's term count, `n = 3`.
 

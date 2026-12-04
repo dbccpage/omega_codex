@@ -56,14 +56,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-36` (`WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/RetentionChoices.lean, establishes Cartesian independence of retention packet fields (every_packet_reassembles, independently_combined_projections), all-word forward compatibility as the greatest forward-compatible relation (word_compatible_is_forward_compatible, greatest_forward_relation, word_compatible_reflexive, word_compatible_symmetric, comparison_transitive_implies_word_compatible_transitive), the exact transitivity criterion for equivalence quotient formation (word_compatible_equivalence_iff_transitive), necessary and sufficient constant-on-classes condition for raw readout descent (raw_readout_descends_iff), fixed-point-free output symmetry refutation of invariant readouts (fixed_point_free_output_symmetry_refutes_readout), forward approximation stabilization (word_compatible_below_every_approximation, approximation_respects_reports, stabilized_approximation_iff_word_compatible), and the 3-report nontransitive tolerance countermodel under identity updates (run_identity, identity_updates_word_compatible_iff, declared_tolerance_reflexive_symmetric, static_tolerance_nontransitive_countermodel).
+In fm/lean/Math/WitnessedDifference/RetentionChoices.lean, establishes Cartesian independence of retention packet fields (every_packet_reassembles, independently_combined_projections), all-word forward compatibility as the greatest forward-compatible relation (word_compatible_is_forward_compatible, greatest_forward_relation, word_compatible_reflexive, word_compatible_symmetric, comparison_transitive_implies_word_compatible_transitive), the exact transitivity criterion for equivalence quotient formation (word_compatible_equivalence_iff_transitive), necessary and sufficient constant-on-classes condition for raw readout descent (raw_readout_descends_iff), fixed-point-free output symmetry refutation of invariant readouts (fixed_point_free_output_symmetry_refutes_readout), forward approximation stabilization (word_compatible_below_every_approximation, approximation_respects_reports, stabilized_approximation_iff_word_compatible), and the 3-report nontransitive tolerance countermodel under identity updates (run_identity, identity_updates_word_compatible_iff, declared_tolerance_reflexive_symmetric, static_tolerance_nontransitive_countermodel).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.RetentionChoices`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.RetentionChoices` (`lean4/WitnessedDifference/RetentionChoices.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/retention_choices.py`.
+Establish and check the invariant declarations in `WitnessedDifference.RetentionChoices` (`fm/lean/Math/WitnessedDifference/RetentionChoices.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/retention_choices.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.RetentionChoices` (`17` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/retention_choices.py` within the declared finite discrete model.
@@ -77,7 +77,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Retention
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RetentionChoices`
-- **Source File**: `lean4/WitnessedDifference/RetentionChoices.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/RetentionChoices.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_retention_choices_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

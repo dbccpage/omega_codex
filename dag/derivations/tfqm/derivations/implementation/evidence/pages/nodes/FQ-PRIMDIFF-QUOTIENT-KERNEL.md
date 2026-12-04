@@ -62,9 +62,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/PrimitiveDifference.lean`
+### Lean: `fm/lean/PrimitiveDifference.lean`
 
-- file: [lean4/PrimitiveDifference.lean](../../../../../../lean4/PrimitiveDifference.lean)
+- file: [fm/lean/PrimitiveDifference.lean](../../../../../../lean4/PrimitiveDifference.lean)
 - sha256 (`bytes`): `f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4`
 - cited in: node.lean, record TFQ-1007
 - replay: `verified`

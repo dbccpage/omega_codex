@@ -291,7 +291,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition",
       "location": "tfqm",
-      "path": "lean4/DerivationDagQMClosure.lean",
+      "path": "fm/lean/DerivationDagQMClosure.lean",
       "declaration_line": 1257,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -413,7 +413,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation",
       "location": "tfqm",
-      "path": "lean4/DerivationDagQMClosure.lean",
+      "path": "fm/lean/DerivationDagQMClosure.lean",
       "declaration_line": 1320,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -425,7 +425,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure",
       "location": "tfqm",
-      "path": "lean4/DerivationDagQMClosure.lean",
+      "path": "fm/lean/DerivationDagQMClosure.lean",
       "declaration_line": 1327,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -518,7 +518,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor",
       "location": "tfqm",
-      "path": "lean4/DerivationDagQMClosure.lean",
+      "path": "fm/lean/DerivationDagQMClosure.lean",
       "declaration_line": 52,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -529,7 +529,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation",
       "location": "tfqm",
-      "path": "lean4/DerivationDagQMClosure.lean",
+      "path": "fm/lean/DerivationDagQMClosure.lean",
       "declaration_line": 1111,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -540,7 +540,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.traceObligation_append",
       "location": "tfqm",
-      "path": "lean4/DerivationDagQMClosure.lean",
+      "path": "fm/lean/DerivationDagQMClosure.lean",
       "declaration_line": 39,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -1221,7 +1221,7 @@
       "receipt_blob": "43446612adc46254780a2ba3cc31f0780189d531",
       "source_sha256": "325cb7b3dd05bf6b4c4f5081935af36bbddc9493b7404f2bb3cce46bc0e32fc5",
       "import_closure_sha256": {
-        "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+        "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
       },
       "toolchain": "leanprover/lean4:v4.33.0",
       "previously_reported_axioms": {
@@ -1243,7 +1243,7 @@
       "receipt_blob": "08c8e342eda97368e3e0bdb3b7d09034fbdb7243",
       "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
       "import_closure_sha256": {
-        "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+        "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
       },
       "toolchain": "leanprover/lean4:v4.33.0",
       "previously_reported_axioms": {

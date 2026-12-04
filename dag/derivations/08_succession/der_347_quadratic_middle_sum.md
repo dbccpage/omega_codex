@@ -7,7 +7,7 @@ spine_rung: 3
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.QuadraticPathSum"
-lean_file: "lean4/WitnessedDifference/QuadraticPathSum.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/QuadraticPathSum.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_quadratic_path_sum_verification.json"
 parents:
   - "OWE-01"

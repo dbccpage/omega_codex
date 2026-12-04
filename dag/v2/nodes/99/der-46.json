@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PrimitiveContextFloor.lean",
+      "file": "fm/lean/WitnessedDifference/PrimitiveContextFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PrimitiveContextFloor",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_context_floor_verification.json",
@@ -108,8 +108,8 @@
   ],
   "revision": 5,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/PrimitiveContextFloor.lean, establishes the primitive context floor showing that without an admitted context family a static readout cannot separate states within an observation fiber, whereas admitting a separating context step refines the observation kernel and preserves guarded non-collapse.",
-  "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+  "statement": "In fm/lean/WitnessedDifference/PrimitiveContextFloor.lean, establishes the primitive context floor showing that without an admitted context family a static readout cannot separate states within an observation fiber, whereas admitting a separating context step refines the observation kernel and preserves guarded non-collapse.",
+  "statement_sha256": "01f52733946e1de00ef7dbb4b4bec0b2099fb22622d79c015101aa444ea14a70",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

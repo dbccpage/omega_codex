@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/AffineBook.lean",
+      "file": "fm/lean/Math/BookedPhase/AffineBook.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.AffineBook",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/affine_book/evidence/lean.json",
@@ -79,8 +79,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/AffineBook.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/AffineBook.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Clifford (DER-9802).) Booking a list of affine forms over F2 (rows) in place of coordinates evaluates cubic-over-quadratic presentations exactly (bookedEvalCQ_correct), with hidden and shared CCZ fixtures. Booking by linear forms corresponds to the known linear-rank or strength measure. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "09b3a5a26cfcbee4a3c4c26b4ff1e41fb99cc5947c95c231299412fefb4d16e9",
+  "statement": "In fm/lean/Math/BookedPhase/AffineBook.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/AffineBook.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Clifford (DER-9802).) Booking a list of affine forms over F2 (rows) in place of coordinates evaluates cubic-over-quadratic presentations exactly (bookedEvalCQ_correct), with hidden and shared CCZ fixtures. Booking by linear forms corresponds to the known linear-rank or strength measure. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "9fb958bf5191ff081d67080032b7af1e846a20f3730d174d995a565da1f8fac1",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

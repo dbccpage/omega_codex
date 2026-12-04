@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/SmallGroupTables.lean",
+  "source": "fm/lean/Math/Reasoning/SmallGroupTables.lean",
   "source_sha256": "9a6f291e1fe14ad6c670581f2eaed087ba9b392e48ea466b5ec22e8376d0c965",
   "direct_imports": {},
   "import_closure": {},

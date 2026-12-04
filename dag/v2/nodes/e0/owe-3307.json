@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16395. Recovered claim (medium value): execute_success_typed: a successful closed core execution has the expression type and its erased result satisfies ValueTyped Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Core.lean:execute_success_typed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a8200ed5b38706f64b2323408ef28fb1aa4c2997a3545cab321d71ddda91543e",
+  "statement": "Discharged by DER-16395. Recovered claim (medium value): execute_success_typed: a successful closed core execution has the expression type and its erased result satisfies ValueTyped Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (fm/lean/AutoP/AutoPFinite/Core.lean:execute_success_typed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "72bd2a1564422b0efc7e6864d6f2ac2d0a154d46997e89e6e847ecff801d2ec3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

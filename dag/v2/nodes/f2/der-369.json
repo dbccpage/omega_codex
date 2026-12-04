@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/WitnessedDifference/WolandSuccessorRecheck.lean",
+      "file": "fm/lean/WitnessedDifference/WolandSuccessorRecheck.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandSuccessorRecheck",
       "receipt_path": "dag/derivations/06_wdp/woland_successor_recheck/evidence/lean_receipts/woland_successor_recheck_verification.json",

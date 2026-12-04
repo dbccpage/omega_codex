@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `f83790e3-ffe1-5a7e-be51-843b5f8776ec`  
 > **Parent Derivation(s)**: TFQ-0645  
-> **Lean 4 Correspondence**: `WitnessedDifference.LocalObservationCompletion` (`lean4/WitnessedDifference/LocalObservationCompletion.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.LocalObservationCompletion` (`fm/lean/Math/WitnessedDifference/LocalObservationCompletion.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/local_observation.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.LocalObservationCompletion`
-- **Source File**: `lean4/WitnessedDifference/LocalObservationCompletion.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/LocalObservationCompletion.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.LocalObservationCompletion.decoder_iff`

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GlyphRenamingExtension.lean",
+      "file": "fm/lean/Math/Reasoning/GlyphRenamingExtension.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GlyphRenamingExtension",
       "receipt_path": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",

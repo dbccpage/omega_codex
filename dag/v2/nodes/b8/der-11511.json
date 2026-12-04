@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/PlaceQuadraticCalculus.lean",
+      "file": "fm/lean/Math/PhaseKernels/PlaceQuadraticCalculus.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.PlaceQuadraticCalculus",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/place_quadratic_calculus/evidence/lean.json",
@@ -79,8 +79,8 @@
   ],
   "revision": 4,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/PlaceQuadraticCalculus.lean, classifies mass-keeping for general degree-two place-indexed exponents e(y, x) = alpha(y) x^2 + beta(y) x y + gamma(y) y^2 + delta(y) x + eps(y) y + zeta(y) - v(x) over Z/p at every odd prime p: distinct rows pair to zero iff alpha(y) == alpha(0) mod p and y -> beta(y) y + delta(y) mod p is a bijection of Z/p, admitting non-uniform cross-couplings such as beta = [0, 1, 1] at p = 3. Self-composition iterates and the Lean p = 5 census remain open in OWE-9502.",
-  "statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+  "statement": "In fm/lean/Math/PhaseKernels/PlaceQuadraticCalculus.lean, classifies mass-keeping for general degree-two place-indexed exponents e(y, x) = alpha(y) x^2 + beta(y) x y + gamma(y) y^2 + delta(y) x + eps(y) y + zeta(y) - v(x) over Z/p at every odd prime p: distinct rows pair to zero iff alpha(y) == alpha(0) mod p and y -> beta(y) y + delta(y) mod p is a bijection of Z/p, admitting non-uniform cross-couplings such as beta = [0, 1, 1] at p = 3. Self-composition iterates and the Lean p = 5 census remain open in OWE-9502.",
+  "statement_sha256": "9ae19c37442085730e59f5aeb6b3dabab9d6819844c064e83d1ed5e56d01ea87",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

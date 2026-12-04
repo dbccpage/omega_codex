@@ -4,7 +4,7 @@
   "checked_at": "2026-10-23",
   "dag_node": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
   "record_id": "TFQ-1201",
-  "lean_file": "lean4/FermionSignQcdChemicalPotentialDet.lean",
+  "lean_file": "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean",
   "lean_file_sha256": "cc12ac8e2f4a2fca8a4f408053d346ed18306fcd015ca1d44d023025468237eb",
   "total_mutants": 6,
   "killed_mutants": 6,
@@ -53,6 +53,6 @@
       "diagnostic_excerpt": "<stdin>:316:45: error: Type mismatch: After simplification, term"
     }
   ],
-  "source": "lean4/FermionSignQcdChemicalPotentialDet.lean",
+  "source": "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean",
   "source_sha256": "cc12ac8e2f4a2fca8a4f408053d346ed18306fcd015ca1d44d023025468237eb"
 }

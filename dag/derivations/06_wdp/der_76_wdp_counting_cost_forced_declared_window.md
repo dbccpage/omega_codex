@@ -51,7 +51,7 @@ Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slic
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.CountingCost`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.CountingCost` (`lean4/WitnessedDifference/CountingCost.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
+Establish and check the invariant declarations in `WitnessedDifference.CountingCost` (`fm/lean/CountingCost.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.CountingCost` (`6` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch08_multiplicity_weight.py` within the declared finite discrete model.
@@ -65,7 +65,7 @@ Establish and check the invariant declarations in `WitnessedDifference.CountingC
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.CountingCost`
-- **Source File**: `lean4/WitnessedDifference/CountingCost.lean`
+- **Source File**: `fm/lean/CountingCost.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

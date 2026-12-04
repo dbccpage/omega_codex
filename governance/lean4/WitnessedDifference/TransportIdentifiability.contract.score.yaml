@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+      "path": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",
       "sha256": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TransportIdentifiability.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+        "path": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",
         "sha256": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/TransportIdentifiability.lean (329 lines, 13446 bytes): 38 theorems/lemmas, 15 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean (329 lines, 13446 bytes): 38 theorems/lemmas, 15 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -170,10 +170,98 @@
         ]
       },
       "sha256": "b9d0c74d475e3770cd7133c21dd25fc77036e552186488a2e1f85d50a8015919"
+    },
+    {
+      "bytes": 2422,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean\",\n    \"sha256\": \"266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/TransportIdentifiability.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean\",\n      \"sha256\": \"266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean (329 lines, 13446 bytes): 38 theorems/lemmas, 15 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Scalar\",\n    \"Rotation\",\n    \"rotation_ext\",\n    \"identity\",\n    \"multiply\",\n    \"inverse\",\n    \"multiply_assoc\",\n    \"multiply_comm\",\n    \"identity_multiply\",\n    \"multiply_identity\",\n    \"inverse_inverse\",\n    \"inverse_multiply\",\n    \"inverse_identity\",\n    \"multiply_inverse\",\n    \"inverse_left\",\n    \"multiply_right_cancel\",\n    \"naturalPower\",\n    \"integerPower\",\n    \"power_zero\",\n    \"power_one\",\n    \"power_step\",\n    \"recurrence_unique\",\n    \"power_add\",\n    \"Transport\",\n    \"fromGenerator\",\n    \"generator_freedom\",\n    \"generator_determines_transport\",\n    \"same_generator_same_transport\",\n    \"transport_reverse\",\n    \"relative_transport\",\n    \"relative_two_three\",\n    \"plus\",\n    \"minus\",\n    \"other\",\n    \"first\",\n    \"second\",\n    \"calibrated_branches\",\n    \"signed_component_resolves\",\n    \"both_components_determine_transport\",\n    \"power_inverse\",\n    \"all_first_readings_equal\",\n    \"second_readings_differ\",\n    \"no_first_history_decoder\",\n    \"fixed_records_different_overlap\",\n    \"diamond_obstruction\",\n    \"IsSO2\",\n    \"so2_classification\",\n    \"equality_comparison_iff_identity\",\n    \"pairing\",\n    \"readout\",\n    \"calibrated_readouts\",\n    \"overlap_is_relative_first\",\n    \"proper_frame_preserves_generator\",\n    \"passive_reflection_preserves_readout\",\n    \"calibration_predicts_square_cube\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",
+          "sha256": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TransportIdentifiability.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",
+            "sha256": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean (329 lines, 13446 bytes): 38 theorems/lemmas, 15 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Scalar",
+          "Rotation",
+          "rotation_ext",
+          "identity",
+          "multiply",
+          "inverse",
+          "multiply_assoc",
+          "multiply_comm",
+          "identity_multiply",
+          "multiply_identity",
+          "inverse_inverse",
+          "inverse_multiply",
+          "inverse_identity",
+          "multiply_inverse",
+          "inverse_left",
+          "multiply_right_cancel",
+          "naturalPower",
+          "integerPower",
+          "power_zero",
+          "power_one",
+          "power_step",
+          "recurrence_unique",
+          "power_add",
+          "Transport",
+          "fromGenerator",
+          "generator_freedom",
+          "generator_determines_transport",
+          "same_generator_same_transport",
+          "transport_reverse",
+          "relative_transport",
+          "relative_two_three",
+          "plus",
+          "minus",
+          "other",
+          "first",
+          "second",
+          "calibrated_branches",
+          "signed_component_resolves",
+          "both_components_determine_transport",
+          "power_inverse",
+          "all_first_readings_equal",
+          "second_readings_differ",
+          "no_first_history_decoder",
+          "fixed_records_different_overlap",
+          "diamond_obstruction",
+          "IsSO2",
+          "so2_classification",
+          "equality_comparison_iff_identity",
+          "pairing",
+          "readout",
+          "calibrated_readouts",
+          "overlap_is_relative_first",
+          "proper_frame_preserves_generator",
+          "passive_reflection_preserves_readout",
+          "calibration_predicts_square_cube"
+        ]
+      },
+      "sha256": "fb6dc1dd950826b42469ce524307a8f8bebb6eeb9698285da94ebc35b844d7dc"
     }
   ],
-  "current_contract": "b9d0c74d475e3770cd7133c21dd25fc77036e552186488a2e1f85d50a8015919",
-  "current_scoring": "a4e91f3c7576792e49c8581d115a27492882070a8057840e342083c0fd2132a4",
+  "current_contract": "fb6dc1dd950826b42469ce524307a8f8bebb6eeb9698285da94ebc35b844d7dc",
+  "current_scoring": "704fa91b90c8b54557f7472eea413ae8750e72bcfe55b720da030e555808872f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -227,6 +315,56 @@
         "score_token": null
       },
       "sha256": "a4e91f3c7576792e49c8581d115a27492882070a8057840e342083c0fd2132a4"
+    },
+    {
+      "bytes": 1064,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean\",\n    \"sha256\": \"266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean\",\n      \"sha256\": \"266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 15,\n    \"line_count\": 329,\n    \"size_bytes\": 13446,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 38\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",
+          "sha256": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",
+            "sha256": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 15,
+          "line_count": 329,
+          "size_bytes": 13446,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 38
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "704fa91b90c8b54557f7472eea413ae8750e72bcfe55b720da030e555808872f"
     }
   ]
 }

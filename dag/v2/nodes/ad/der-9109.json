@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LggrINormalForms.lean",
+      "file": "fm/lean/WitnessedDifference/LggrINormalForms.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrINormalForms",
       "receipt_path": "dag/derivations/09_information/der_9109/evidence/lean.json",

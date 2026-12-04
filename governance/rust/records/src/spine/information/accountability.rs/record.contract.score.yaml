@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-349. Mirror of `lean4/WitnessedDifference/AccountabilityInstances.lean`: the verdict of one report class, the response a correct responder gives on it, the five states of an obligation, an...",
+    "purpose": "DER-349. Mirror of `fm/lean/WitnessedDifference/AccountabilityInstances.lean`: the verdict of one report class, the response a correct responder gives on it, the five states of an obligation, an...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Verdict",
@@ -107,9 +107,66 @@
         ]
       },
       "sha256": "583db1c975fad2c5ad3243d5f996c239ccf8f57c8cd9028d9b8e24b4672d6f10"
+    },
+    {
+      "bytes": 1761,
+      "original_paths": [
+        "code/rust/src/spine/information/accountability.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/accountability.rs\",\n    \"sha256\": \"decf0252e59a00e11985fc722cda87be3c3c59623ecbdd9c474de571e540f764\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-accountability.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-349. Mirror of `fm/lean/WitnessedDifference/AccountabilityInstances.lean`: the verdict of one report class, the response a correct responder gives on it, the five states of an obligation, an...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Verdict\",\n    \"class_verdict\",\n    \"Response\",\n    \"correct_response\",\n    \"Resolution\",\n    \"RESOLUTIONS\",\n    \"establishes\",\n    \"closed\",\n    \"certifiable\",\n    \"Authority\",\n    \"Block\",\n    \"Terminal\",\n    \"terminal\",\n    \"Owed\",\n    \"HandoffFault\",\n    \"handoff\",\n    \"lamp\",\n    \"needed\",\n    \"lamp_verdict\",\n    \"lamp_fixture_has_one_correct_responder\",\n    \"exactly_one_of_nine_responders_is_correct\",\n    \"empty_class_is_not_supported\",\n    \"witness_can_need_three_presentations\",\n    \"only_discharge_establishes\",\n    \"no_promotion_on_all_chains_of_four\",\n    \"supported_evaluation_is_not_enough\",\n    \"closed_count_summary_loses_what_is_established\",\n    \"handoff_rules\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/accountability.rs",
+          "sha256": "decf0252e59a00e11985fc722cda87be3c3c59623ecbdd9c474de571e540f764"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-accountability.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-349. Mirror of `fm/lean/WitnessedDifference/AccountabilityInstances.lean`: the verdict of one report class, the response a correct responder gives on it, the five states of an obligation, an...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Verdict",
+          "class_verdict",
+          "Response",
+          "correct_response",
+          "Resolution",
+          "RESOLUTIONS",
+          "establishes",
+          "closed",
+          "certifiable",
+          "Authority",
+          "Block",
+          "Terminal",
+          "terminal",
+          "Owed",
+          "HandoffFault",
+          "handoff",
+          "lamp",
+          "needed",
+          "lamp_verdict",
+          "lamp_fixture_has_one_correct_responder",
+          "exactly_one_of_nine_responders_is_correct",
+          "empty_class_is_not_supported",
+          "witness_can_need_three_presentations",
+          "only_discharge_establishes",
+          "no_promotion_on_all_chains_of_four",
+          "supported_evaluation_is_not_enough",
+          "closed_count_summary_loses_what_is_established",
+          "handoff_rules"
+        ]
+      },
+      "sha256": "29b0c0577ac394914c14d69e44fb94b83f733309cbc5dbfe85637448ba8c8c28"
     }
   ],
-  "current_contract": "583db1c975fad2c5ad3243d5f996c239ccf8f57c8cd9028d9b8e24b4672d6f10",
+  "current_contract": "29b0c0577ac394914c14d69e44fb94b83f733309cbc5dbfe85637448ba8c8c28",
   "current_scoring": "aee5b4494d502ddd90572f76db3127f361030f86a922bb2e102a074e78782669",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

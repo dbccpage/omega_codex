@@ -19,7 +19,7 @@
       {
         "module": "SignedTriangleSwitching",
         "dag_node": "FSP-COBORDISM-INTRINSIC-SIGN",
-        "source": "lean4/SignedTriangleSwitching.lean",
+        "source": "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean",
         "sha256": "4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8",
         "sha256_after_build": "4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8",
         "source_unchanged_during_build": true,
@@ -112,7 +112,7 @@
       "lakefile": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"SignedTriangleSwitching\"\n",
       "lean_toolchain": "leanprover/lean4:v4.35.0\n",
       "source_copy": {
-        "from": "lean4/SignedTriangleSwitching.lean",
+        "from": "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean",
         "to": "SignedTriangleSwitching.lean",
         "sha256": "dee0cbf7bf415fd8202e0668f45757288dbf4bbce05aba16e8aaffd080ab57c1"
       }

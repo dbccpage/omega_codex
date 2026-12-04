@@ -1,18 +1,18 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/CycleGaugeBounds.lean",
+  "source": "fm/lean/Math/Reasoning/CycleGaugeBounds.lean",
   "source_sha256": "09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0",
   "direct_imports": {
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT02QuotientNorm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e"
+    "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
+    "fm/lean/Math/AlgebraicTopology/L1cT02QuotientNorm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e"
   },
   "import_closure": {
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean": "0597160e3a4140b1e88dedbaa3f935b18ced813b6fbfdf2c4c3ae8e9e56be51f",
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean": "510146e6686f820a5aa536497d8de080b5995744ff6798a6f1047d118442ecdc",
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT02QuotientNorm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e",
-    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT03WeakDuality.lean": "e224ec2cbb86e04e5273fe4cc0c878ebc318b0f47bbaca9766db3ef79ace78db"
+    "fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
+    "fm/lean/Math/AlgebraicTopology/L1cLpCochains.lean": "0597160e3a4140b1e88dedbaa3f935b18ced813b6fbfdf2c4c3ae8e9e56be51f",
+    "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
+    "fm/lean/Math/AlgebraicTopology/L1cT01Attainment.lean": "510146e6686f820a5aa536497d8de080b5995744ff6798a6f1047d118442ecdc",
+    "fm/lean/Math/AlgebraicTopology/L1cT02QuotientNorm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e",
+    "fm/lean/Math/AlgebraicTopology/L1cT03WeakDuality.lean": "e224ec2cbb86e04e5273fe4cc0c878ebc318b0f47bbaca9766db3ef79ace78db"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

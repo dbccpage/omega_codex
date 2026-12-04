@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+  "artifact": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+      "path": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
       "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
       "language": "Lean 4"
     },
@@ -51,7 +51,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Mub4GaloisFieldContextuality.lean at sha256 c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c.",
+      "Source identity and static declaration census bound to fm/lean/MUB/Mub4GaloisFieldContextuality.lean at sha256 c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -60,7 +60,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+        "path": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
         "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
       }
     ]
@@ -289,10 +289,81 @@
       "original_paths": [
         "lean4/Tfqm/Mub4GaloisFieldContextuality.lean"
       ]
+    },
+    {
+      "bytes": 2011,
+      "original_paths": [
+        "fm/lean/MUB/Mub4GaloisFieldContextuality.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/MUB/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Mub4GaloisFieldContextuality\",\n  \"symbols\": [\n    \"scaled_overlap_d4\",\n    \"mub4_orthonormal_diag\",\n    \"mub4_orthogonal_01\",\n    \"mub4_orthogonal_02\",\n    \"mub4_orthogonal_03\",\n    \"mub4_orthogonal_12\",\n    \"mub4_orthogonal_23\",\n    \"mub4_cross_overlap\",\n    \"num_bases_d4\",\n    \"dim_d4\",\n    \"total_projectors_d4\",\n    \"reconstructed_trace_is_one\",\n    \"valuation_purity_d4\",\n    \"valuation_purity_eval\",\n    \"max_physical_purity\",\n    \"mub4_non_psd_reconstruction_obstruction\",\n    \"clifton_kent_d4_purity_obstruction\",\n    \"mub4_purity_deficit\",\n    \"clifton_kent_d4_purity_deficit\",\n    \"Pauli2\",\n    \"spInner\",\n    \"line0\",\n    \"line1\",\n    \"line2\",\n    \"line3\",\n    \"line4\",\n    \"line_lengths\",\n    \"line0_is_isotropic\",\n    \"line1_is_isotropic\",\n    \"line2_is_isotropic\",\n    \"line3_is_isotropic\",\n    \"line4_is_isotropic\",\n    \"all15Paulis\",\n    \"all15_paulis_length\",\n    \"all15_paulis_nodup\",\n    \"five_mub_isotropic_lines_partition\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/MUB/Mub4GaloisFieldContextuality.lean at sha256 c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/MUB/Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Mub4GaloisFieldContextuality",
+        "symbols": [
+          "scaled_overlap_d4",
+          "mub4_orthonormal_diag",
+          "mub4_orthogonal_01",
+          "mub4_orthogonal_02",
+          "mub4_orthogonal_03",
+          "mub4_orthogonal_12",
+          "mub4_orthogonal_23",
+          "mub4_cross_overlap",
+          "num_bases_d4",
+          "dim_d4",
+          "total_projectors_d4",
+          "reconstructed_trace_is_one",
+          "valuation_purity_d4",
+          "valuation_purity_eval",
+          "max_physical_purity",
+          "mub4_non_psd_reconstruction_obstruction",
+          "clifton_kent_d4_purity_obstruction",
+          "mub4_purity_deficit",
+          "clifton_kent_d4_purity_deficit",
+          "Pauli2",
+          "spInner",
+          "line0",
+          "line1",
+          "line2",
+          "line3",
+          "line4",
+          "line_lengths",
+          "line0_is_isotropic",
+          "line1_is_isotropic",
+          "line2_is_isotropic",
+          "line3_is_isotropic",
+          "line4_is_isotropic",
+          "all15Paulis",
+          "all15_paulis_length",
+          "all15_paulis_nodup",
+          "five_mub_isotropic_lines_partition",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/MUB/Mub4GaloisFieldContextuality.lean at sha256 c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
+            "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+          }
+        ]
+      },
+      "sha256": "03350fab3861ecb6aaa351fe69defac00156a2ab8be738000e39a74a4258c71a"
     }
   ],
-  "current_contract": "2c8bc2853a1601040ef05c52af3bed57e5a6dcb7658bdedef75ce8fe0cf63866",
-  "current_scoring": "6ba8b9bb427e6c0dbf318ba24d5422751ea097b507347cd3f5da306c879a35bb",
+  "current_contract": "03350fab3861ecb6aaa351fe69defac00156a2ab8be738000e39a74a4258c71a",
+  "current_scoring": "1d01cce1f2a0abed55d049d21e2aa21bd249cd7b1ad68ea42473e8a43d5deb05",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -508,6 +579,57 @@
       "original_paths": [
         "lean4/Tfqm/Mub4GaloisFieldContextuality.lean"
       ]
+    },
+    {
+      "bytes": 1174,
+      "original_paths": [
+        "fm/lean/MUB/Mub4GaloisFieldContextuality.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/MUB/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 173,\n    \"size_bytes\": 5861,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/MUB/Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 173,
+          "size_bytes": 5861,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
+            "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+          }
+        ]
+      },
+      "sha256": "1d01cce1f2a0abed55d049d21e2aa21bd249cd7b1ad68ea42473e8a43d5deb05"
     }
   ]
 }

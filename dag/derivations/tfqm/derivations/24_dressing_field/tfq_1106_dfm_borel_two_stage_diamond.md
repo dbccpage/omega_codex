@@ -41,7 +41,7 @@ The Python check uses one tree, one artificial and one substantial connection an
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization`
+- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization`
 
 ### Rust Certifiers
 - *none*

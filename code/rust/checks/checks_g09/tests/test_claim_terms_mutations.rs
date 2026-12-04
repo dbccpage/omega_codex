@@ -48,7 +48,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/Reasoning/ClaimTerms.lean", "ClaimTermsMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Reasoning/ClaimTerms.lean", "ClaimTermsMutant.lean") }
 }
 
 #[test]

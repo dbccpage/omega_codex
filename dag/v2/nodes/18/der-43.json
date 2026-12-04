@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ObserverDescent.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ObserverDescent",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_descent_verification.json",
@@ -99,8 +99,8 @@
   ],
   "revision": 4,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/ObserverDescent.lean, the cover sheaf condition is equivalent to existence plus separation of glued sections (sheaf_iff_existence_and_separated); with an explicit owner selector supplying the cover, compatible local sections have a pointwise union that restricts to each section and is the unique glued report (union_restricts, glued_report_unique); a constrained target family admits a glue exactly when that union is admissible (constrained_glue_iff_union_admissible); a Bool countermodel has compatible sections and no global glue satisfying the equality constraint, so compatibility does not force admissibility (equality_constraint_countermodel_compatible, equality_constraint_countermodel_no_global).",
-  "statement_sha256": "b42d6c9a9d699944147a06df618f2f52e11e07a35eecd4c0f2717a04ec275796",
+  "statement": "In fm/lean/Math/WitnessedDifference/ObserverDescent.lean, the cover sheaf condition is equivalent to existence plus separation of glued sections (sheaf_iff_existence_and_separated); with an explicit owner selector supplying the cover, compatible local sections have a pointwise union that restricts to each section and is the unique glued report (union_restricts, glued_report_unique); a constrained target family admits a glue exactly when that union is admissible (constrained_glue_iff_union_admissible); a Bool countermodel has compatible sections and no global glue satisfying the equality constraint, so compatibility does not force admissibility (equality_constraint_countermodel_compatible, equality_constraint_countermodel_no_global).",
+  "statement_sha256": "9680fbe675e8f6f6271de093214506f3a9d463af63ad194ec57920b801b01617",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

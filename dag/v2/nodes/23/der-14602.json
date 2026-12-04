@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+      "file": "fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.QuadraticPathHolonomy",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_quadratic_path_holonomy_verification.json",
@@ -86,8 +86,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/QuadraticPathHolonomy.lean (formal distinction and algebraic bridge; imports WitnessedDifference.QuadraticPathSum and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound; stakes no generic sign-problem claim and no numerical turn-scale constant): defines walkPhase C z turnLen G gamma := iph C z turnLen (Walk.tally gamma) over any PhaseCarrier A, establishing multiplicative concatenation transport (walkPhase_nil, walkPhase_append), endpoint-only phase dependence whenever classOf G G.w = zeroClass G (walkPhase_exact_indep), relative interference phase between coterminal walks via closed-loop tally gamma1 * gamma2^{-1} (relative_phase_eq_loop_tally), and closed-loop phase invariance across cohomologous 1-cochains (loop_phase_cohomologous_eq). Instantiates quadDiamondGraph a (4 places, 4 links, compCount = 1, cycle rank k = 1) with chord coordinate 2 * a (quadDiamond_compCount, quadDiamond_h1_coord, quadDiamond_h1_nonzero, quadDiamond_exact_iff_a_zero) and identifies the m-branch walk-phase sum on quadMiddleGraph m a x0 x2 with QuadraticPathSum.quadratic_middle_sum_general (midBranchWalk_tally, quadMiddleGraph_sum_eq_quadratic_middle_sum_general). Integer-only Rust replay computes Stage 5 H^1(G; Z) cycle ranks across quadDiamondGraph, quadMiddleGraph, and T-step lattice graphs over Z/n (n = 3, 4, 5, T = 2, 3: b1 = 10, 16, 21, 33, 36, 56) alongside cyclotomic middle sums.",
-  "statement_sha256": "6eb0fc717621e5fb3a077664ed19dd001e1241754eeec9cc39cb3cda73200cb1",
+  "statement": "In fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean (formal distinction and algebraic bridge; imports WitnessedDifference.QuadraticPathSum and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound; stakes no generic sign-problem claim and no numerical turn-scale constant): defines walkPhase C z turnLen G gamma := iph C z turnLen (Walk.tally gamma) over any PhaseCarrier A, establishing multiplicative concatenation transport (walkPhase_nil, walkPhase_append), endpoint-only phase dependence whenever classOf G G.w = zeroClass G (walkPhase_exact_indep), relative interference phase between coterminal walks via closed-loop tally gamma1 * gamma2^{-1} (relative_phase_eq_loop_tally), and closed-loop phase invariance across cohomologous 1-cochains (loop_phase_cohomologous_eq). Instantiates quadDiamondGraph a (4 places, 4 links, compCount = 1, cycle rank k = 1) with chord coordinate 2 * a (quadDiamond_compCount, quadDiamond_h1_coord, quadDiamond_h1_nonzero, quadDiamond_exact_iff_a_zero) and identifies the m-branch walk-phase sum on quadMiddleGraph m a x0 x2 with QuadraticPathSum.quadratic_middle_sum_general (midBranchWalk_tally, quadMiddleGraph_sum_eq_quadratic_middle_sum_general). Integer-only Rust replay computes Stage 5 H^1(G; Z) cycle ranks across quadDiamondGraph, quadMiddleGraph, and T-step lattice graphs over Z/n (n = 3, 4, 5, T = 2, 3: b1 = 10, 16, 21, 33, 36, 56) alongside cyclotomic middle sums.",
+  "statement_sha256": "c75269b4157cdfdd943505edaae675c76fbe9cf768316a4647d418d07578b56e",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

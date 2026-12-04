@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/AdsReggeAreaRtGap.lean",
+  "artifact": "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/AdsReggeAreaRtGap.lean",
+      "path": "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean",
       "sha256": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3",
       "language": "Lean 4"
     },
@@ -46,7 +46,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/AdsReggeAreaRtGap.lean at sha256 378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean at sha256 378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -55,7 +55,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/AdsReggeAreaRtGap.lean",
+        "path": "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean",
         "sha256": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3"
       }
     ]
@@ -284,10 +284,76 @@
       "original_paths": [
         "lean4/Tfqm/AdsReggeAreaRtGap.lean"
       ]
+    },
+    {
+      "bytes": 2232,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean\",\n    \"sha256\": \"378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:AdsReggeAreaRtGap\",\n  \"symbols\": [\n    \"pentatopeVertexCount\",\n    \"pentatopeEdgeCount\",\n    \"pentatopeHingeCount\",\n    \"pentatopeRightHingeCount\",\n    \"pentatopeEquilateralHingeCount\",\n    \"pentatopeFacetCount\",\n    \"s4CubeBoundaryPentatopeCount\",\n    \"happyTensorCount\",\n    \"happyInternalBondCount\",\n    \"happyBoundaryLegCount\",\n    \"happyProperIntervalCount\",\n    \"simplicial_regge_vs_happy_network_carrier_counts\",\n    \"countIntervalsWithMincut\",\n    \"happy_mincut_value_distribution_380\",\n    \"rightHingeAreaSq\",\n    \"equilateralHingeAreaSq\",\n    \"pentatopeTotalAreaSq\",\n    \"no_uniform_hinge_to_bond_unit_dictionary\",\n    \"linearAreaSubdivisionSum\",\n    \"sqAreaSubdivisionSum\",\n    \"sqAreaSubdivisionDefect\",\n    \"linear_area_subdivision_invariant\",\n    \"sq_area_subdivision_scales_inv_m\",\n    \"sq_area_subdivision_defect_formula\",\n    \"sq_area_subdivision_defect_pos\",\n    \"midpoint_and_barycentric_subdivision_witnesses\",\n    \"uniformDefectReggeAction\",\n    \"regge_wdw_flat_vs_curved_dichotomy\",\n    \"regge_action_linear_in_holonomy_defect\",\n    \"regge_curvature_variation_vs_happy_subregion_variation\",\n    \"no_fixed_background_regge_function_matches_all_subregion_cuts\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean at sha256 378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean\",\n      \"sha256\": \"378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean",
+          "sha256": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:AdsReggeAreaRtGap",
+        "symbols": [
+          "pentatopeVertexCount",
+          "pentatopeEdgeCount",
+          "pentatopeHingeCount",
+          "pentatopeRightHingeCount",
+          "pentatopeEquilateralHingeCount",
+          "pentatopeFacetCount",
+          "s4CubeBoundaryPentatopeCount",
+          "happyTensorCount",
+          "happyInternalBondCount",
+          "happyBoundaryLegCount",
+          "happyProperIntervalCount",
+          "simplicial_regge_vs_happy_network_carrier_counts",
+          "countIntervalsWithMincut",
+          "happy_mincut_value_distribution_380",
+          "rightHingeAreaSq",
+          "equilateralHingeAreaSq",
+          "pentatopeTotalAreaSq",
+          "no_uniform_hinge_to_bond_unit_dictionary",
+          "linearAreaSubdivisionSum",
+          "sqAreaSubdivisionSum",
+          "sqAreaSubdivisionDefect",
+          "linear_area_subdivision_invariant",
+          "sq_area_subdivision_scales_inv_m",
+          "sq_area_subdivision_defect_formula",
+          "sq_area_subdivision_defect_pos",
+          "midpoint_and_barycentric_subdivision_witnesses",
+          "uniformDefectReggeAction",
+          "regge_wdw_flat_vs_curved_dichotomy",
+          "regge_action_linear_in_holonomy_defect",
+          "regge_curvature_variation_vs_happy_subregion_variation",
+          "no_fixed_background_regge_function_matches_all_subregion_cuts",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean at sha256 378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean",
+            "sha256": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3"
+          }
+        ]
+      },
+      "sha256": "5175707c177690717ce08ec3dba279381ef67a9eb01f287ae192b50a567b5883"
     }
   ],
-  "current_contract": "fd25bb12e7659934d4664c26086ee83e4a0e047b24b77a0022452552c5ae17bd",
-  "current_scoring": "6c3bc59bc41ad26cffe1db4ab8ed9c373bbcf3324522117d78eacba57d9e1adb",
+  "current_contract": "5175707c177690717ce08ec3dba279381ef67a9eb01f287ae192b50a567b5883",
+  "current_scoring": "033464923674abe11eba6d6c2a9e06cd2d1577b5628c555d68edf3643b19aea2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-ads-regge-area-registration": "1a040b57eb027b02af117379324c42b46388e99a9d26e076e7b3513af1992167",
@@ -542,6 +608,57 @@
       "original_paths": [
         "lean4/Tfqm/AdsReggeAreaRtGap.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean\",\n    \"sha256\": \"378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 304,\n    \"size_bytes\": 16871,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 32\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean\",\n      \"sha256\": \"378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean",
+          "sha256": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 304,
+          "size_bytes": 16871,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 32
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/AdsReggeAreaRtGap.lean",
+            "sha256": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3"
+          }
+        ]
+      },
+      "sha256": "033464923674abe11eba6d6c2a9e06cd2d1577b5628c555d68edf3643b19aea2"
     }
   ]
 }

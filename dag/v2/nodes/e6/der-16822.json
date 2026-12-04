@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOneRetained.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOneRetained.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOneRetained",
       "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",
@@ -19,7 +19,7 @@
     {
       "content_sha256": "9c4f626b1d68ea65f526146fd33ae33ddbdcdd80c60c85d87375e6fa08428246",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "path": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
       "role": "secondary_lean_source"
     },
     {

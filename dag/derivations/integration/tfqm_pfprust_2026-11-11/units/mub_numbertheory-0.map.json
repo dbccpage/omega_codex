@@ -10,7 +10,7 @@
    "seen": "Exact usize arithmetic mod p. PFP tests the partition for p in {2,3,5,7}. TFQM weyl_systems tests only p=5. TFQM mub_configurations tests p=2,3,5. The code checks only commutation and disjointness: no eigenvector is built, so unbiasedness is not computed. I did not run the tests.",
    "sources": ["PFP:code/rust/core_combinatorics/src/weyl_systems.rs:93", "PFP:code/rust/core_combinatorics/src/weyl_systems.rs:58", "TFQM:code/rust/src/combinatorics/weyl_systems.rs:125", "TFQM:code/rust/src/combinatorics/weyl_systems.rs:153", "TFQM:code/rust/src/combinatorics/mub_configurations.rs:131"],
    "best_copy": "PFP:code/rust/core_combinatorics/src/weyl_systems.rs",
-   "omega_counterpart": {"kind": "partial", "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (DER-62)", "gap": "DER-62 has only the p=2 Pauli/MUB(2) facts. Main has no odd-prime phase space, symplectic form, or ray partition. IMG-05 is still PLANNED_STAGE."},
+   "omega_counterpart": {"kind": "partial", "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (DER-62)", "gap": "DER-62 has only the p=2 Pauli/MUB(2) facts. Main has no odd-prime phase space, symplectic form, or ray partition. IMG-05 is still PLANNED_STAGE."},
    "verdict": "INTEGRATE_LEAN",
    "reason": "This is the combinatorial half of T13, and it is a finite statement on Fin p x Fin p. The PFP copy tests more primes. The TFQM copy adds the counting certificate. Together with the Gauss-sum check below and the legacy d=3 Cyclo3 bases, it gives T13 its odd-prime layer over DER-62.",
    "slice": "T13", "owner": "this plan",

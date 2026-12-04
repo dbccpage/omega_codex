@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
       "sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ChshRepairFloor.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
         "sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ChshRepairFloor.lean (861 lines, 40230 bytes): 70 theorems/lemmas, 45 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean (861 lines, 40230 bytes): 70 theorems/lemmas, 45 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "84bc899356e250b47afe89b35e17c7d839aeb531c663c04adfce646b552d3149"
+    },
+    {
+      "bytes": 2119,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean\",\n    \"sha256\": \"816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ChshRepairFloor.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean\",\n      \"sha256\": \"816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean (861 lines, 40230 bytes): 70 theorems/lemmas, 45 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"xb\",\n    \"yb\",\n    \"ab\",\n    \"bb\",\n    \"sgn\",\n    \"coeffB\",\n    \"coeff\",\n    \"score\",\n    \"absI\",\n    \"l1\",\n    \"Assign\",\n    \"alice\",\n    \"bob\",\n    \"agree\",\n    \"ind\",\n    \"toGlobal\",\n    \"K\",\n    \"toGlobal_pm1\",\n    \"score_point\",\n    \"marg\",\n    \"total\",\n    \"xb_mod\",\n    \"yb_mod\",\n    \"ab_mod\",\n    \"bb_mod\",\n    \"coeff_mod\",\n    \"agree_mod\",\n    \"marg_mod\",\n    \"score_cons\",\n    \"mixture_bound\",\n    \"coeff_pm1\",\n    \"term_le\",\n    \"score_sub\",\n    \"score_lipschitz\",\n    \"l1_nonneg\",\n    \"l1_self\",\n    \"IsLocal\",\n    \"local_score_bound\",\n    \"repair_floor\",\n    \"uncertain_floor\",\n    \"uncertainty_excludes\",\n    \"allAssign\",\n    \"ctxTotal\",\n    \"ind_ctx\",\n    \"local_context_total\",\n    \"prBox\",\n    \"prBox_score\",\n    \"prBox_not_local\",\n    \"floor_needs_local\",\n    \"scaleT\",\n    \"score_scale\",\n    \"isoT\",\n    \"iso_score\",\n    \"halfMix\",\n    \"marg_map_const\",\n    \"total_map_const\",\n    \"halfMix_total\",\n    \"halfMix_marg\",\n    \"halfLocal\",\n    \"halfLocal_local\",\n    \"marg_append\",\n    \"total_append\",\n    \"uniform_marg\",\n    \"diagAssign\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
+          "sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ChshRepairFloor.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
+            "sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean (861 lines, 40230 bytes): 70 theorems/lemmas, 45 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "xb",
+          "yb",
+          "ab",
+          "bb",
+          "sgn",
+          "coeffB",
+          "coeff",
+          "score",
+          "absI",
+          "l1",
+          "Assign",
+          "alice",
+          "bob",
+          "agree",
+          "ind",
+          "toGlobal",
+          "K",
+          "toGlobal_pm1",
+          "score_point",
+          "marg",
+          "total",
+          "xb_mod",
+          "yb_mod",
+          "ab_mod",
+          "bb_mod",
+          "coeff_mod",
+          "agree_mod",
+          "marg_mod",
+          "score_cons",
+          "mixture_bound",
+          "coeff_pm1",
+          "term_le",
+          "score_sub",
+          "score_lipschitz",
+          "l1_nonneg",
+          "l1_self",
+          "IsLocal",
+          "local_score_bound",
+          "repair_floor",
+          "uncertain_floor",
+          "uncertainty_excludes",
+          "allAssign",
+          "ctxTotal",
+          "ind_ctx",
+          "local_context_total",
+          "prBox",
+          "prBox_score",
+          "prBox_not_local",
+          "floor_needs_local",
+          "scaleT",
+          "score_scale",
+          "isoT",
+          "iso_score",
+          "halfMix",
+          "marg_map_const",
+          "total_map_const",
+          "halfMix_total",
+          "halfMix_marg",
+          "halfLocal",
+          "halfLocal_local",
+          "marg_append",
+          "total_append",
+          "uniform_marg",
+          "diagAssign"
+        ]
+      },
+      "sha256": "e5da9da2cbc5f788c5abf478a589a7b1835bcccd4bca3d3ce56ae52108e454da"
     }
   ],
-  "current_contract": "84bc899356e250b47afe89b35e17c7d839aeb531c663c04adfce646b552d3149",
-  "current_scoring": "6f65ceace408889c6e72965231eccfeb8f3ffd2b92c9943ce34c234e355a169a",
+  "current_contract": "e5da9da2cbc5f788c5abf478a589a7b1835bcccd4bca3d3ce56ae52108e454da",
+  "current_scoring": "80cdae1511c044a3e77bc668ba05704d8119c2ac06fd8b9ce0d6ebaccce55076",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "6f65ceace408889c6e72965231eccfeb8f3ffd2b92c9943ce34c234e355a169a"
+    },
+    {
+      "bytes": 1046,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean\",\n    \"sha256\": \"816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean\",\n      \"sha256\": \"816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 45,\n    \"line_count\": 861,\n    \"size_bytes\": 40230,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 70\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
+          "sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
+            "sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 45,
+          "line_count": 861,
+          "size_bytes": 40230,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 70
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "80cdae1511c044a3e77bc668ba05704d8119c2ac06fd8b9ce0d6ebaccce55076"
     }
   ]
 }

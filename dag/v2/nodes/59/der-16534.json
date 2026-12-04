@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "file": "fm/lean/Reasoning/RecoveredStructures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RecoveredStructures",
       "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
@@ -19,13 +19,13 @@
     {
       "content_sha256": "f2248177f266910e2d2cd474381cc69486e1d4e840aca2980f400d9cfa02ee57",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
       "role": "secondary_lean_source"
     },
     {
       "kind": "local_disk",
       "role": "secondary_lean_source",
-      "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ReadingFClasses.lean",
       "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d"
     },
     {
@@ -37,7 +37,7 @@
     {
       "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
       "role": "document_reference"
     },
     {

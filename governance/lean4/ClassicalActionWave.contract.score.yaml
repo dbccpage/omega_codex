@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/ClassicalActionWave.lean",
+  "artifact": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/ClassicalActionWave.lean",
+      "path": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
       "sha256": "832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925",
       "language": "Lean 4"
     },
@@ -20,7 +20,7 @@
       "branch_sum_solves_iff"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/ClassicalActionWave.lean at sha256 832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925.",
+      "Source identity and static declaration census bound to fm/lean/Math/Analysis/ClassicalActionWave.lean at sha256 832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -29,13 +29,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/ClassicalActionWave.lean",
+        "path": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
         "sha256": "832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925"
       }
     ]
   },
-  "current_contract": "93e09bf140b30f5f0ecbb138e0b8404600f83f7108729c88e477d743e2095457",
-  "current_scoring": "cfe05d5e6eaabc0904164ae2812d3334fcd1657dfbf19ff63ce945bd6b09e36c",
+  "current_contract": "d71f687db0e1a471123c052d8c437206a976a64844ac7eab3c88c9344db1d503",
+  "current_scoring": "8e33aa582d732c6e1e15d1e4d70907f65c207d6f487217f3816de3c17bc94da7",
   "contract_history": [
     {
       "sha256": "93e09bf140b30f5f0ecbb138e0b8404600f83f7108729c88e477d743e2095457",
@@ -76,6 +76,46 @@
       "original_paths": [
         "lean4/ClassicalActionWave.lean"
       ]
+    },
+    {
+      "bytes": 1218,
+      "original_paths": [
+        "fm/lean/Math/Analysis/ClassicalActionWave.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Analysis/ClassicalActionWave.lean\",\n    \"sha256\": \"832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ClassicalActionWave\",\n  \"symbols\": [\n    \"Derivation\",\n    \"schrodingerResidual\",\n    \"residual_add\",\n    \"residual_sum\",\n    \"branch_sum_solves\",\n    \"branch_sum_solves_iff\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Analysis/ClassicalActionWave.lean at sha256 832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Analysis/ClassicalActionWave.lean\",\n      \"sha256\": \"832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
+          "sha256": "832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ClassicalActionWave",
+        "symbols": [
+          "Derivation",
+          "schrodingerResidual",
+          "residual_add",
+          "residual_sum",
+          "branch_sum_solves",
+          "branch_sum_solves_iff"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Analysis/ClassicalActionWave.lean at sha256 832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
+            "sha256": "832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925"
+          }
+        ]
+      },
+      "sha256": "d71f687db0e1a471123c052d8c437206a976a64844ac7eab3c88c9344db1d503"
     }
   ],
   "scoring_history": [
@@ -129,6 +169,57 @@
       "original_paths": [
         "lean4/ClassicalActionWave.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Math/Analysis/ClassicalActionWave.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Analysis/ClassicalActionWave.lean\",\n    \"sha256\": \"832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 84,\n    \"size_bytes\": 3857,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 6\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Analysis/ClassicalActionWave.lean\",\n      \"sha256\": \"832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
+          "sha256": "832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 84,
+          "size_bytes": 3857,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 6
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
+            "sha256": "832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925"
+          }
+        ]
+      },
+      "sha256": "8e33aa582d732c6e1e15d1e4d70907f65c207d6f487217f3816de3c17bc94da7"
     }
   ]
 }

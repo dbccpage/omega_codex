@@ -49,7 +49,7 @@ On a fixed finite carrier of size n (r.data = n fixed), any QuotRefRun sequence 
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `MinimalSeparation`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `MinimalSeparation` (`lean4/MinimalSeparation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+Establish and check the invariant declarations in `MinimalSeparation` (`fm/lean/Studies/MinimalSeparation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `MinimalSeparation` (`7` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
@@ -63,7 +63,7 @@ Establish and check the invariant declarations in `MinimalSeparation` (`lean4/Mi
 
 ### 2.1 Lean 4 Module
 - **Module**: `MinimalSeparation`
-- **Source File**: `lean4/MinimalSeparation.lean`
+- **Source File**: `fm/lean/Studies/MinimalSeparation.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

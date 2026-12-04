@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+      "file": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GuardedScheduleTopology",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_schedule_topology_verification.json",

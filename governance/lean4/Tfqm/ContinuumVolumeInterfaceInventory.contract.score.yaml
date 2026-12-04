@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ContinuumVolumeInterfaceInventory.lean",
+  "artifact": "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ContinuumVolumeInterfaceInventory.lean",
+      "path": "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean",
       "sha256": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c",
       "language": "Lean 4"
     },
@@ -37,7 +37,7 @@
       "tfq0039_f002_s001_open_bridge_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ContinuumVolumeInterfaceInventory.lean at sha256 ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean at sha256 ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -46,7 +46,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ContinuumVolumeInterfaceInventory.lean",
+        "path": "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean",
         "sha256": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c"
       }
     ]
@@ -255,10 +255,67 @@
       "original_paths": [
         "lean4/Tfqm/ContinuumVolumeInterfaceInventory.lean"
       ]
+    },
+    {
+      "bytes": 2158,
+      "original_paths": [
+        "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean\",\n    \"sha256\": \"ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ContinuumVolumeInterfaceInventory\",\n  \"symbols\": [\n    \"qcdBeta0Times16Pi2\",\n    \"strongCouplingTension\",\n    \"freeTorusDoublerCount\",\n    \"wilsonLiftedDoublerCount\",\n    \"finite_qcd_control_exact_rational_summary\",\n    \"finiteCyclicCharacterCount\",\n    \"finite_cyclic_dual_order_equals_lattice_period\",\n    \"ShelfInventoryRecord\",\n    \"f002S000Inventory\",\n    \"f002S001BridgeShelf\",\n    \"f002_s001_empty_book_list_and_open_bridge_gap\",\n    \"pontryagin_dual_of_free_z_requires_unpaid_continuum_circle_fence\",\n    \"FiniteToContinuumQcdBridgeState\",\n    \"continuumQcdDerived\",\n    \"repoQcdBridgeState\",\n    \"finite_qcd_controls_do_not_discharge_continuum_qcd_exit_fence\",\n    \"one_loop_beta0_polynomial_not_nonperturbative_continuum_mass_gap_fence\",\n    \"strong_coupling_plaquette_ratio_breaks_down_in_weak_coupling_continuum_limit_fence\",\n    \"wilson_torus_doubler_count_not_continuum_chiral_fermion_measure_fence\",\n    \"topological_anyon_catalog_not_continuum_su3_confining_vacuum_fence\",\n    \"Tfq0039ScopeLedger\",\n    \"tfq0039RepoLedger\",\n    \"tfq0039_f002_s001_open_bridge_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean at sha256 ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean\",\n      \"sha256\": \"ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean",
+          "sha256": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ContinuumVolumeInterfaceInventory",
+        "symbols": [
+          "qcdBeta0Times16Pi2",
+          "strongCouplingTension",
+          "freeTorusDoublerCount",
+          "wilsonLiftedDoublerCount",
+          "finite_qcd_control_exact_rational_summary",
+          "finiteCyclicCharacterCount",
+          "finite_cyclic_dual_order_equals_lattice_period",
+          "ShelfInventoryRecord",
+          "f002S000Inventory",
+          "f002S001BridgeShelf",
+          "f002_s001_empty_book_list_and_open_bridge_gap",
+          "pontryagin_dual_of_free_z_requires_unpaid_continuum_circle_fence",
+          "FiniteToContinuumQcdBridgeState",
+          "continuumQcdDerived",
+          "repoQcdBridgeState",
+          "finite_qcd_controls_do_not_discharge_continuum_qcd_exit_fence",
+          "one_loop_beta0_polynomial_not_nonperturbative_continuum_mass_gap_fence",
+          "strong_coupling_plaquette_ratio_breaks_down_in_weak_coupling_continuum_limit_fence",
+          "wilson_torus_doubler_count_not_continuum_chiral_fermion_measure_fence",
+          "topological_anyon_catalog_not_continuum_su3_confining_vacuum_fence",
+          "Tfq0039ScopeLedger",
+          "tfq0039RepoLedger",
+          "tfq0039_f002_s001_open_bridge_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean at sha256 ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean",
+            "sha256": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c"
+          }
+        ]
+      },
+      "sha256": "6fb144758680fa3d1220952839570e23794fcf2817e2f695a4203effa5d46c9b"
     }
   ],
-  "current_contract": "8f48f7f8858776d5906e71c1efded011ebbbc8c96835a30cce8f7347dd5b3708",
-  "current_scoring": "9fec6185145b55b70a56aae5d8d94c4d954fd3ede5be0ad497e278046b92bb46",
+  "current_contract": "6fb144758680fa3d1220952839570e23794fcf2817e2f695a4203effa5d46c9b",
+  "current_scoring": "31bc9609bfe88882bbccda556880ff3e7d45f0ccf0d5fee78c64a3ca3ef21f16",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0039-registration": "48e96e933924e423bcd8e03f19bb0c90b2d2412f5fb9fe07c6caff6110d54c1e",
@@ -513,6 +570,57 @@
       "original_paths": [
         "lean4/Tfqm/ContinuumVolumeInterfaceInventory.lean"
       ]
+    },
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean\",\n    \"sha256\": \"ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 251,\n    \"size_bytes\": 13203,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean\",\n      \"sha256\": \"ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean",
+          "sha256": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 251,
+          "size_bytes": 13203,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ContinuumVolumeInterfaceInventory.lean",
+            "sha256": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c"
+          }
+        ]
+      },
+      "sha256": "31bc9609bfe88882bbccda556880ff3e7d45f0ccf0d5fee78c64a3ca3ef21f16"
     }
   ]
 }

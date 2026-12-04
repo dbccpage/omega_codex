@@ -55,7 +55,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.SelfReferenceBridges (10 th
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.SelfReferenceBridges`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.SelfReferenceBridges` (`lean4/WitnessedDifference/SelfReferenceBridges.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/self_reference.py`.
+Establish and check the invariant declarations in `WitnessedDifference.SelfReferenceBridges` (`fm/lean/WitnessedDifference/SelfReferenceBridges.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/self_reference.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.SelfReferenceBridges` (`10` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/self_reference.py` within the declared finite discrete model.
@@ -69,7 +69,7 @@ Establish and check the invariant declarations in `WitnessedDifference.SelfRefer
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.SelfReferenceBridges`
-- **Source File**: `lean4/WitnessedDifference/SelfReferenceBridges.lean`
+- **Source File**: `fm/lean/WitnessedDifference/SelfReferenceBridges.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_self_reference_bridges_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

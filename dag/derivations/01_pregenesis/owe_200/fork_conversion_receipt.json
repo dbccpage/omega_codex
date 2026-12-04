@@ -11,7 +11,7 @@
   },
   "toolchain": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "modules": {
-    "lean4/Owe200/ForkQuotient.lean": {
+    "fm/lean/Math/Owe200/ForkQuotient.lean": {
       "sha256": "9721bff8f9a50c26572875dcde6418a209ba8fcdfa6e59a163a26563fde6bfbd",
       "reported_axioms": {
         "ForkQuotient.closure_map": [],
@@ -26,7 +26,7 @@
         "ForkQuotient.no_left_only_classifier": []
       }
     },
-    "lean4/Owe200/ForkQuotientConversion.lean": {
+    "fm/lean/Math/Owe200/ForkQuotientConversion.lean": {
       "sha256": "4ca5d4734dbcf8e508e16d437aa5895a86da0f4d562d9f1e6a42d332166a5969",
       "reported_axioms": {
         "Owe200.ForkConversion.kernelConversion": [],
@@ -43,7 +43,7 @@
         "Owe200.ForkConversion.decode_natural": []
       }
     },
-    "lean4/Owe200/ForkIdentityElimination.lean": {
+    "fm/lean/Math/Owe200/ForkIdentityElimination.lean": {
       "sha256": "c46c0841d1f49c67e05730b02d26a782174b0fd18caaa8c0c60c43014165c6ad",
       "reported_axioms": {
         "Owe200.ForkIdentity.diagonal_projection": [],

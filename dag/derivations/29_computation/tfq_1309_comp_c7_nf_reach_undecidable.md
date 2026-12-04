@@ -42,11 +42,11 @@ reach_irreducible_iff and nfReach_iff combine halts_iff of C5 with the TM0 halti
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompUniv.lean::reach_irreducible_iff`
-- `lean4/GenesisCompUniv.lean::reach_irreducible_not_computable`
-- `lean4/GenesisCompUniv.lean::nfReach_iff`
-- `lean4/GenesisCompUniv.lean::nfReach_not_computable`
-- `lean4/GenesisCompUniv.lean::startWord_rep`
+- `fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_iff`
+- `fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_not_computable`
+- `fm/lean/Studies/GenesisCompUniv.lean::nfReach_iff`
+- `fm/lean/Studies/GenesisCompUniv.lean::nfReach_not_computable`
+- `fm/lean/Studies/GenesisCompUniv.lean::startWord_rep`
 
 ### Rust Certifiers
 - *none*
@@ -70,5 +70,5 @@ reach_irreducible_iff and nfReach_iff combine halts_iff of C5 with the TM0 halti
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:129-134`
-  - `lean4/GenesisCompUniv.lean:207-221`
-  - `lean4/GenesisCompUniv.lean:315-329`
+  - `fm/lean/Studies/GenesisCompUniv.lean:207-221`
+  - `fm/lean/Studies/GenesisCompUniv.lean:315-329`

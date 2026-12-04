@@ -52,14 +52,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-40` (`WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/ContextReflection.lean, establishes context-word observation kernel properties and append/empty laws (run_empty, run_append, context_kernel_refl, context_kernel_symm, context_kernel_trans, empty_word_kernel_iff_observation), monotone kernel refinement under word-set enlargement and closure under identity/all-words (enlarged_words_refine_kernel, empty_included_refines_observation, all_words_kernel_invariant), pair-resolution counting and horizon budget lower bounds, and explicit countermodels to unconditional strict refinement when contexts are constant or collapsing (constant_context_collapses_pairs, identity_only_no_strict_refinement, single_step_separation_witness, multi_step_horizon_lower_bound, reflection_requires_separating_context).
+In fm/lean/Math/WitnessedDifference/ContextReflection.lean, establishes context-word observation kernel properties and append/empty laws (run_empty, run_append, context_kernel_refl, context_kernel_symm, context_kernel_trans, empty_word_kernel_iff_observation), monotone kernel refinement under word-set enlargement and closure under identity/all-words (enlarged_words_refine_kernel, empty_included_refines_observation, all_words_kernel_invariant), pair-resolution counting and horizon budget lower bounds, and explicit countermodels to unconditional strict refinement when contexts are constant or collapsing (constant_context_collapses_pairs, identity_only_no_strict_refinement, single_step_separation_witness, multi_step_horizon_lower_bound, reflection_requires_separating_context).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ContextReflection`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ContextReflection` (`lean4/WitnessedDifference/ContextReflection.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/context_reflection.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ContextReflection` (`fm/lean/Math/WitnessedDifference/ContextReflection.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/context_reflection.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ContextReflection` (`14` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/context_reflection.py` within the declared finite discrete model.
@@ -73,7 +73,7 @@ Establish and check the invariant declarations in `WitnessedDifference.ContextRe
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ContextReflection`
-- **Source File**: `lean4/WitnessedDifference/ContextReflection.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ContextReflection.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_context_reflection_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

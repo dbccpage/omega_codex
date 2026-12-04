@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FiniteWindowObstruction.lean",
+      "file": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteWindowObstruction",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_window_obstruction_verification.json",
@@ -123,8 +123,8 @@
   ],
   "revision": 4,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/FiniteWindowObstruction.lean, constructs the Classical.choice-free Lean-core port of CochainWindow and WdpDegree1Window: establishes repair invariance of closure, exactness-implies-closure, constructive three-sector trichotomy (Exact, ActiveClosureFailure, ClosedResidual), and survival of active closure failure across all 0-cochain repairs (add_zero, neg_add, closure_repair_invariant, exact_implies_closed, exact_not_active, sector_trichotomy, active_closure_survives_every_repair), characterizes degree-1 quotient descent of d1 to Q1Int iff forall a, d1 (d0 a) = 0 with explicit countermodels when d1 o d0 != 0 (kappa_descends_iff, kappa_mk, kappa_eq_zero_iff, kappa_not_defined_instance, representatives_disagree_instance), verifies quotient-defect IsPhi shift invariance, uniqueness, zero-characterization, and nonnegativity (isPhi_shift, isPhi_unique, isPhi_zero_iff, isPhi_nonneg), and establishes unique three-class diagnostic classification Diag from (phi, gam) together with the filled-triangle witness Phi1 = 2, Gamma2 = 2 (diag_unique, diag_eq_exact_iff, diag_eq_closed_iff, diag_eq_active_iff, ne_zero_iff_pos, ratio_class, tri_phi, tri_gamma2).",
-  "statement_sha256": "9ecc839d3acdddd8b7e5c168fa67a6b4bd1ed203f17e9d3544d99114979efe20",
+  "statement": "In fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean, constructs the Classical.choice-free Lean-core port of CochainWindow and WdpDegree1Window: establishes repair invariance of closure, exactness-implies-closure, constructive three-sector trichotomy (Exact, ActiveClosureFailure, ClosedResidual), and survival of active closure failure across all 0-cochain repairs (add_zero, neg_add, closure_repair_invariant, exact_implies_closed, exact_not_active, sector_trichotomy, active_closure_survives_every_repair), characterizes degree-1 quotient descent of d1 to Q1Int iff forall a, d1 (d0 a) = 0 with explicit countermodels when d1 o d0 != 0 (kappa_descends_iff, kappa_mk, kappa_eq_zero_iff, kappa_not_defined_instance, representatives_disagree_instance), verifies quotient-defect IsPhi shift invariance, uniqueness, zero-characterization, and nonnegativity (isPhi_shift, isPhi_unique, isPhi_zero_iff, isPhi_nonneg), and establishes unique three-class diagnostic classification Diag from (phi, gam) together with the filled-triangle witness Phi1 = 2, Gamma2 = 2 (diag_unique, diag_eq_exact_iff, diag_eq_closed_iff, diag_eq_active_iff, ne_zero_iff_pos, ratio_class, tri_phi, tri_gamma2).",
+  "statement_sha256": "75a3e0557d08ec2a2f53900ef5e62ec5186a2555e729e854eb81b23620bb4a21",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

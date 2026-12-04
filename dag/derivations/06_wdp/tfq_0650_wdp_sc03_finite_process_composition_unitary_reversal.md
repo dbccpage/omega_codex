@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `19d41d8c-a5e8-5435-86ea-a85ab8d150ed`  
 > **Parent Derivation(s)**: TFQ-0649  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteProcessComposition` (`lean4/WitnessedDifference/FiniteProcessComposition.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteProcessComposition` (`fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/process_comp.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteProcessComposition`
-- **Source File**: `lean4/WitnessedDifference/FiniteProcessComposition.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FiniteProcessComposition.mdagger_involutive`

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/OperationalAxiomSelection.lean",
+  "artifact": "fm/lean/Tfqm/OperationalAxiomSelection.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/OperationalAxiomSelection.lean",
+      "path": "fm/lean/Tfqm/OperationalAxiomSelection.lean",
       "sha256": "6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b",
       "language": "Lean 4"
     },
@@ -30,7 +30,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/OperationalAxiomSelection.lean at sha256 6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/OperationalAxiomSelection.lean at sha256 6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -39,7 +39,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/OperationalAxiomSelection.lean",
+        "path": "fm/lean/Tfqm/OperationalAxiomSelection.lean",
         "sha256": "6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b"
       }
     ]
@@ -226,10 +226,60 @@
       "original_paths": [
         "lean4/Tfqm/OperationalAxiomSelection.lean"
       ]
+    },
+    {
+      "bytes": 1595,
+      "original_paths": [
+        "fm/lean/Tfqm/OperationalAxiomSelection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/OperationalAxiomSelection.lean\",\n    \"sha256\": \"6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:OperationalAxiomSelection\",\n  \"symbols\": [\n    \"classical_dim\",\n    \"complex_dim\",\n    \"real_dim\",\n    \"quaternionic_dim\",\n    \"classical_dimension_product_identity\",\n    \"complex_dimension_product_identity\",\n    \"real_quantum_fails_local_tomography_d2\",\n    \"quaternionic_fails_local_tomography_d2\",\n    \"FiniteRivalTheory\",\n    \"declared_local_tomography\",\n    \"declared_purification\",\n    \"declared_table_selects_complex_row\",\n    \"DilationDerivationStatus\",\n    \"naimark_status\",\n    \"naimark_does_not_derive_born_unconditionally\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/OperationalAxiomSelection.lean at sha256 6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/OperationalAxiomSelection.lean\",\n      \"sha256\": \"6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/OperationalAxiomSelection.lean",
+          "sha256": "6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:OperationalAxiomSelection",
+        "symbols": [
+          "classical_dim",
+          "complex_dim",
+          "real_dim",
+          "quaternionic_dim",
+          "classical_dimension_product_identity",
+          "complex_dimension_product_identity",
+          "real_quantum_fails_local_tomography_d2",
+          "quaternionic_fails_local_tomography_d2",
+          "FiniteRivalTheory",
+          "declared_local_tomography",
+          "declared_purification",
+          "declared_table_selects_complex_row",
+          "DilationDerivationStatus",
+          "naimark_status",
+          "naimark_does_not_derive_born_unconditionally",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/OperationalAxiomSelection.lean at sha256 6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/OperationalAxiomSelection.lean",
+            "sha256": "6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b"
+          }
+        ]
+      },
+      "sha256": "04797e0a47fd6f332513fbb71f92654f1afa283f43920ef5dd3052e6551778d9"
     }
   ],
-  "current_contract": "e3873562a9f55eeba5d051ab84fc6ea0c4b7f2b9026549011768384a1904bbce",
-  "current_scoring": "4f699509db84946a63619ee8f930dbd58518ff7c977645c45981eb09fa9c3e60",
+  "current_contract": "04797e0a47fd6f332513fbb71f92654f1afa283f43920ef5dd3052e6551778d9",
+  "current_scoring": "922d79ae4900ef50841cf969942622b1a7798917e022cbaf9fc192ab516b91e5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -445,6 +495,57 @@
       "original_paths": [
         "lean4/Tfqm/OperationalAxiomSelection.lean"
       ]
+    },
+    {
+      "bytes": 1168,
+      "original_paths": [
+        "fm/lean/Tfqm/OperationalAxiomSelection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/OperationalAxiomSelection.lean\",\n    \"sha256\": \"6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 90,\n    \"size_bytes\": 2806,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/OperationalAxiomSelection.lean\",\n      \"sha256\": \"6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/OperationalAxiomSelection.lean",
+          "sha256": "6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 90,
+          "size_bytes": 2806,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/OperationalAxiomSelection.lean",
+            "sha256": "6c351230d784355cd39b0d66e5085e0e1b93ab13fa0565f6ac7cf7ca7607860b"
+          }
+        ]
+      },
+      "sha256": "922d79ae4900ef50841cf969942622b1a7798917e022cbaf9fc192ab516b91e5"
     }
   ]
 }

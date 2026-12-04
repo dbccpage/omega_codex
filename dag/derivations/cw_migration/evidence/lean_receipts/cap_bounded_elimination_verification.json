@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/Source/CapBoundedElimination.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/Source/CapBoundedElimination.lean",
   "source_sha256": "439fae4f6ec31a7b60d93e960277a5e0d12c73c23dad29f5ce964c1b635f094a",
   "direct_imports": {},
   "import_closure": {},

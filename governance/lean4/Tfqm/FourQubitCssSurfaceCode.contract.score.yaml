@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FourQubitCssSurfaceCode.lean",
+  "artifact": "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FourQubitCssSurfaceCode.lean",
+      "path": "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean",
       "sha256": "8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95",
       "language": "Lean 4"
     },
@@ -46,7 +46,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FourQubitCssSurfaceCode.lean at sha256 8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean at sha256 8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -55,7 +55,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FourQubitCssSurfaceCode.lean",
+        "path": "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean",
         "sha256": "8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95"
       }
     ]
@@ -274,10 +274,76 @@
       "original_paths": [
         "lean4/Tfqm/FourQubitCssSurfaceCode.lean"
       ]
+    },
+    {
+      "bytes": 1731,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean\",\n    \"sha256\": \"8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FourQubitCssSurfaceCode\",\n  \"symbols\": [\n    \"dot4\",\n    \"pauliPhase\",\n    \"zZero\",\n    \"szX\",\n    \"szZ\",\n    \"sxX\",\n    \"sxZ\",\n    \"zl1X\",\n    \"zl1Z\",\n    \"xl1X\",\n    \"xl1Z\",\n    \"zl2X\",\n    \"zl2Z\",\n    \"xl2X\",\n    \"xl2Z\",\n    \"xErr0\",\n    \"xErr1\",\n    \"xErr2\",\n    \"xErr3\",\n    \"stabilizers_commute\",\n    \"zl1_commutes_with_sx\",\n    \"xl1_commutes_with_sz\",\n    \"zl2_commutes_with_sx\",\n    \"xl2_commutes_with_sz\",\n    \"logical_qubit_1_anticommutes\",\n    \"logical_qubit_2_anticommutes\",\n    \"cross_logical_x1_z2_commutes\",\n    \"cross_logical_x2_z1_commutes\",\n    \"single_x_errors_detected\",\n    \"single_z_errors_detected\",\n    \"falsification_degenerate_carrier\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean at sha256 8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean\",\n      \"sha256\": \"8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean",
+          "sha256": "8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FourQubitCssSurfaceCode",
+        "symbols": [
+          "dot4",
+          "pauliPhase",
+          "zZero",
+          "szX",
+          "szZ",
+          "sxX",
+          "sxZ",
+          "zl1X",
+          "zl1Z",
+          "xl1X",
+          "xl1Z",
+          "zl2X",
+          "zl2Z",
+          "xl2X",
+          "xl2Z",
+          "xErr0",
+          "xErr1",
+          "xErr2",
+          "xErr3",
+          "stabilizers_commute",
+          "zl1_commutes_with_sx",
+          "xl1_commutes_with_sz",
+          "zl2_commutes_with_sx",
+          "xl2_commutes_with_sz",
+          "logical_qubit_1_anticommutes",
+          "logical_qubit_2_anticommutes",
+          "cross_logical_x1_z2_commutes",
+          "cross_logical_x2_z1_commutes",
+          "single_x_errors_detected",
+          "single_z_errors_detected",
+          "falsification_degenerate_carrier",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean at sha256 8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean",
+            "sha256": "8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95"
+          }
+        ]
+      },
+      "sha256": "4f731ea6887e3141457dbecb995fdd2a9f2a4fa7f4a247180dd3d82a7271de06"
     }
   ],
-  "current_contract": "4858cb89bfb403c5cd81b477fd62d9c9a37afca75096bb82c6728b9b4051bab7",
-  "current_scoring": "c03fed1d2bf3c663b30b37c394115743d860cc19a79e24779645a7db3b39c7e0",
+  "current_contract": "4f731ea6887e3141457dbecb995fdd2a9f2a4fa7f4a247180dd3d82a7271de06",
+  "current_scoring": "cb0a032388df33b76fd0dbdc5ce6b649158131ad15e90ff27165aa37f570c975",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -493,6 +559,57 @@
       "original_paths": [
         "lean4/Tfqm/FourQubitCssSurfaceCode.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean\",\n    \"sha256\": \"8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 80,\n    \"size_bytes\": 2427,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 32\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean\",\n      \"sha256\": \"8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean",
+          "sha256": "8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 80,
+          "size_bytes": 2427,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 32
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FourQubitCssSurfaceCode.lean",
+            "sha256": "8ea5b9d490842b2225295ae868fa35c079845eb37f939a56aed7c8e476c78c95"
+          }
+        ]
+      },
+      "sha256": "cb0a032388df33b76fd0dbdc5ce6b649158131ad15e90ff27165aa37f570c975"
     }
   ]
 }

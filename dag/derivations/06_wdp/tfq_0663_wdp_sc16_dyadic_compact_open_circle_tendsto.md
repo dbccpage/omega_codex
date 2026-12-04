@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `4713ed8c-cb39-57dd-a609-2de8d93f6a33`  
 > **Parent Derivation(s)**: TFQ-0662  
-> **Lean 4 Correspondence**: `WitnessedDifference.DyadicCompactOpen` (`lean4/WitnessedDifference/DyadicCompactOpen.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.DyadicCompactOpen` (`fm/lean/Math/WitnessedDifference/DyadicCompactOpen.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/dyadic_compact.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DyadicCompactOpen`
-- **Source File**: `lean4/WitnessedDifference/DyadicCompactOpen.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/DyadicCompactOpen.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.DyadicCompactOpen.mem_dyadicCircle_iff`

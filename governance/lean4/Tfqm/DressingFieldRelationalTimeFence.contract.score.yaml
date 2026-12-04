@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DressingFieldRelationalTimeFence.lean",
+  "artifact": "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DressingFieldRelationalTimeFence.lean",
+      "path": "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean",
       "sha256": "0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5",
       "language": "Lean 4"
     },
@@ -60,7 +60,7 @@
       "rationalClock_blocks"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DressingFieldRelationalTimeFence.lean at sha256 0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean at sha256 0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -69,7 +69,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DressingFieldRelationalTimeFence.lean",
+        "path": "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean",
         "sha256": "0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5"
       }
     ]
@@ -442,10 +442,90 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldRelationalTimeFence.lean"
       ]
+    },
+    {
+      "bytes": 1952,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean\",\n    \"sha256\": \"0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DressingFieldRelationalTimeFence\",\n  \"symbols\": [\n    \"M2\",\n    \"V2\",\n    \"mmul\",\n    \"transp\",\n    \"apply\",\n    \"eye\",\n    \"minusEye\",\n    \"step\",\n    \"u0\",\n    \"u1\",\n    \"u2\",\n    \"u3\",\n    \"u4\",\n    \"psi\",\n    \"block\",\n    \"step_square_and_order\",\n    \"four_blocks\",\n    \"psi_recover\",\n    \"frame\",\n    \"dress\",\n    \"frame_dress\",\n    \"interior\",\n    \"seam\",\n    \"trivial_iff_recurrence\",\n    \"periodic_trivialization_iff\",\n    \"ClosureError\",\n    \"ClosedCycle\",\n    \"validate\",\n    \"validate_success_iff\",\n    \"validate_period\",\n    \"validate_roundtrip\",\n    \"validate_nonclosing\",\n    \"next\",\n    \"cycleBlock\",\n    \"cycleBlock_normal_form\",\n    \"ClosedCycle.blocks\",\n    \"historyEquiv\",\n    \"Evolves\",\n    \"evolves_iff\",\n    \"stationary_iff\",\n    \"frame_constant\",\n    \"rotation\",\n    \"rotation_apply\",\n    \"rotation_four\",\n    \"rationalClock\",\n    \"rationalClock_blocks\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean at sha256 0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean\",\n      \"sha256\": \"0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean",
+          "sha256": "0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DressingFieldRelationalTimeFence",
+        "symbols": [
+          "M2",
+          "V2",
+          "mmul",
+          "transp",
+          "apply",
+          "eye",
+          "minusEye",
+          "step",
+          "u0",
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "psi",
+          "block",
+          "step_square_and_order",
+          "four_blocks",
+          "psi_recover",
+          "frame",
+          "dress",
+          "frame_dress",
+          "interior",
+          "seam",
+          "trivial_iff_recurrence",
+          "periodic_trivialization_iff",
+          "ClosureError",
+          "ClosedCycle",
+          "validate",
+          "validate_success_iff",
+          "validate_period",
+          "validate_roundtrip",
+          "validate_nonclosing",
+          "next",
+          "cycleBlock",
+          "cycleBlock_normal_form",
+          "ClosedCycle.blocks",
+          "historyEquiv",
+          "Evolves",
+          "evolves_iff",
+          "stationary_iff",
+          "frame_constant",
+          "rotation",
+          "rotation_apply",
+          "rotation_four",
+          "rationalClock",
+          "rationalClock_blocks"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean at sha256 0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean",
+            "sha256": "0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5"
+          }
+        ]
+      },
+      "sha256": "5ee219e806775c59c1db8625a6e2e26fcf0438d344b9528922be1cade5a1a3c0"
     }
   ],
-  "current_contract": "ec544678fef00de2a40f25db9b488895fa11325877eb6533aeebbf5e120e956d",
-  "current_scoring": "61edd6ccb77db274ff9266a9fc4270750a18fc4170bcc55ce7ab32a91ff92ccd",
+  "current_contract": "5ee219e806775c59c1db8625a6e2e26fcf0438d344b9528922be1cade5a1a3c0",
+  "current_scoring": "8743ee2a3dcc977b5f6b8fc0331afc76aab8669cff3259ba1c77389f9c9f9797",
   "schema_version": "tfqm.contract-score.v1",
   "scoring_history": [
     {
@@ -863,6 +943,57 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldRelationalTimeFence.lean"
       ]
+    },
+    {
+      "bytes": 1195,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean\",\n    \"sha256\": \"0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 322,\n    \"size_bytes\": 11440,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 46\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean\",\n      \"sha256\": \"0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean",
+          "sha256": "0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 322,
+          "size_bytes": 11440,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 46
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldRelationalTimeFence.lean",
+            "sha256": "0a6ce2dcad77e401ace44109d9fa453443e03a418e10d79915181ad9dd1833d5"
+          }
+        ]
+      },
+      "sha256": "8743ee2a3dcc977b5f6b8fc0331afc76aab8669cff3259ba1c77389f9c9f9797"
     }
   ]
 }

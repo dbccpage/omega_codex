@@ -3,7 +3,7 @@
     {
       "content_sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16468. Recovered claim (medium value): The identity complement square is a pushout (identity_complement_pushout). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), identity_complement_pushout. A check exists (woland/ConcreteHintDPO.lean:identity_complement_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d37d30ee345231cead73f131687942dd681990889a9d7b317424fd0ae72010eb",
+  "statement": "Discharged by DER-16468. Recovered claim (medium value): The identity complement square is a pushout (identity_complement_pushout). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), identity_complement_pushout. A check exists (woland/ConcreteHintDPO.lean:identity_complement_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8d2be899b9d6ed0a58c83d8e3f1efd446afa156b0dbdcbbcc4b37a344207dc67",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -24,7 +24,7 @@ def load(tmp: Path):
     spec = importlib.util.spec_from_file_location("caw_verify_under_test", VERIFY_PATH)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    files = {"lean4/ClassicalActionWave.lean": "theorem original : True := trivial\n",
+    files = {"fm/lean/Math/Analysis/ClassicalActionWave.lean": "theorem original : True := trivial\n",
              "lean4/lean-toolchain": "leanprover/lean4:v4.35.0\n", "lean4/lakefile.lean": "-- lake\n",
              "evidence/classical_action_wave/checks/classical_action_wave_check.py": "print('stub')\n",
              "evidence/classical_action_wave/verify.py": "# stub\n", "bin/lean": "stub\n"}
@@ -33,7 +33,7 @@ def load(tmp: Path):
         (tmp / rel).write_text(text, encoding="utf-8")
     (tmp / "evidence/lean_receipts").mkdir(parents=True)
     module.ROOT, module.HERE = tmp, tmp / "evidence/classical_action_wave"
-    module.LEAN_SOURCE = tmp / "lean4/ClassicalActionWave.lean"
+    module.LEAN_SOURCE = tmp / "fm/lean/Math/Analysis/ClassicalActionWave.lean"
     module.CHECK = module.HERE / "checks/classical_action_wave_check.py"
     module.VERIFY = module.HERE / "verify.py"
     module.REPLAY = tmp / "evidence/lean_receipts/classical_action_wave_lean_replay.json"
@@ -106,7 +106,7 @@ def test_unchanged_inputs_bind_receipt_to_first_read(tmp_path, monkeypatch):
     rows = replay["lean_replay"]["results"]
     assert rows and all(r["sha256"] == original == r["sha256_after_build"] for r in rows)
     receipt = json.loads(module.RECEIPT.read_text())
-    assert receipt["source_sha256"]["lean4/ClassicalActionWave.lean"] == original
+    assert receipt["source_sha256"]["fm/lean/Math/Analysis/ClassicalActionWave.lean"] == original
 
 
 def test_failed_compile_writes_no_receipt(tmp_path, monkeypatch, capsys):
@@ -167,7 +167,7 @@ def test_check_reports_current_then_stale(tmp_path, monkeypatch, capsys):
     assert json.loads(capsys.readouterr().out)["current"] is True
     module.LEAN_SOURCE.write_text("theorem edited : True := trivial\n")
     assert module.main() == 1
-    assert "lean4/ClassicalActionWave.lean changed since verification" in json.loads(capsys.readouterr().out)["problems"]
+    assert "fm/lean/Math/Analysis/ClassicalActionWave.lean changed since verification" in json.loads(capsys.readouterr().out)["problems"]
 
 
 if __name__ == "__main__":

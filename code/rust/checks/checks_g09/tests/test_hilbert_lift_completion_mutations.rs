@@ -14,7 +14,7 @@ use checks_g09::lean_mutation::{Harness, Mutation};
 
 const HARNESS: Harness = Harness {
     timeout: true,
-    ..Harness::new("lean4/WitnessedDifference/HilbertLiftCompletion.lean", "HilbertLiftCompletionMutant.lean")
+    ..Harness::new("fm/lean/Math/WitnessedDifference/HilbertLiftCompletion.lean", "HilbertLiftCompletionMutant.lean")
 };
 
 /// label, text to replace, replacement

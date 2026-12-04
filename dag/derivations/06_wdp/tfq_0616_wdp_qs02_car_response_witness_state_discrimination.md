@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `124622e4-1a03-5398-bc27-d6ae1d5ac1e3`  
 > **Parent Derivation(s)**: TFQ-0615  
-> **Lean 4 Correspondence**: `WitnessedDifference.CARResponseWitness` (`lean4/WitnessedDifference/CARResponseWitness.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.CARResponseWitness` (`fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/car_response.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.CARResponseWitness`
-- **Source File**: `lean4/WitnessedDifference/CARResponseWitness.lean`
+- **Source File**: `fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.CARResponseWitness.eigenvector_equations`

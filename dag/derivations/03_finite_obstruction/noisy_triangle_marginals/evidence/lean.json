@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/NoisyTriangleMarginals.lean",
+  "source": "fm/lean/Math/WitnessedDifference/NoisyTriangleMarginals.lean",
   "source_sha256": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
   "direct_imports": {},
   "import_closure": {},

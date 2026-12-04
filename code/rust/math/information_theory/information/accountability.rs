@@ -1,4 +1,4 @@
-//! DER-349. Mirror of `lean4/WitnessedDifference/AccountabilityInstances.lean`: the
+//! DER-349. Mirror of `fm/lean/WitnessedDifference/AccountabilityInstances.lean`: the
 //! verdict of one report class, the response a correct responder gives on it, the five
 //! states of an obligation, and the rules for ending a case and for handing one over.
 //!

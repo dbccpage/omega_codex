@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Same six update lemmas as README (within-class, outside-cone, batched x2, closed carrier, fresh merge) Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md (sha256 688314264fb2), Lean section. A check exists (lean4/OmegaCodex/WitnessedPackageComposition.lean (see README record)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+  "statement": "Recovered claim (low value): Same six update lemmas as README (within-class, outside-cone, batched x2, closed carrier, fresh merge) Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md (sha256 688314264fb2), Lean section. A check exists (fm/lean/OmegaCodex/WitnessedPackageComposition.lean (see README record)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "535a6be5a47aaa4ba9be83d29d92adf97f088e974876eadad8cd6c687eeb1a7e",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

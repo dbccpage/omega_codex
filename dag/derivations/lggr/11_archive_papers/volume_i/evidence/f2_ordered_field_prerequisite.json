@@ -214,7 +214,7 @@
         "remote_tree_blob": "766917b0fdba8efa7736ae7c4c11003e95270c1a"
       },
       {
-        "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "path": "fm/lean/ConstructiveOrderedField.lean",
         "local_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb",
         "remote_pr_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb",
         "remote_tree_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb"
@@ -234,7 +234,7 @@
     ],
     "raw_artifact_verification": [
       {
-        "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "path": "fm/lean/ConstructiveOrderedField.lean",
         "local_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
         "remote_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
       },
@@ -318,7 +318,7 @@
         "bound_files": [
           "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
           "dag/derivations/09_information/der_9123/evidence/lean.json",
-          "lean4/WitnessedDifference/ConstructiveOrderedField.lean"
+          "fm/lean/ConstructiveOrderedField.lean"
         ],
         "receipt_scope": "Binds the Rust suite, Lean module and theorem receipt only. It does not bind every workspace file or the shared harness."
       },

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ClassicalPackage.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ClassicalPackage.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ClassicalPackage",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_classical_package_verification.json",

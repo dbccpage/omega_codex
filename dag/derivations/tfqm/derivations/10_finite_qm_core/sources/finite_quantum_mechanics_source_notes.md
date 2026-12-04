@@ -1187,7 +1187,7 @@ uses the paper's own claim IDs.
   `rho`, and the completeness premise for a pair that sums to `I` without being
   complete.
 - Of the ten Lean declarations cited for C3, the three `ObstructionCore` theorems are
-  in `lean4/PrimitiveDifference.lean`, a Lake root; no build
+  in `fm/lean/PrimitiveDifference.lean`, a Lake root; no build
   was run for this entry. `QM.GellMann.DecoherenceMatrix2x2.*` and
   `QM.GellMann.decoherence_structure_not_auth` exist only as Markdown in
   `research/lean4/qm_gellmann_decoherence_matrix.md`,
@@ -2357,7 +2357,7 @@ packet the mapping fills is checked by `realization_packet_protocol` (QM_103).
   `research/lean4/qm_survival_theorem.md`. C9 rests on the exhaustive check
   and is `FINITE COMPUTATION`; the general statement is set inclusion. The
   other cited theorem, `threshold_repair_nonzero_of_unabsorbed`, is in
-  `lean4/PrimitiveDifference.lean` as the integer fact
+  `fm/lean/PrimitiveDifference.lean` as the integer fact
   `a - b != 0` for `a > b`; it says nothing about repair.
 
 **What stays outside.** The threshold theorems themselves (C6) are imported
@@ -2503,7 +2503,7 @@ through `omega_holonomy`, the quaternion group and the flux operators in
 - All seven Lean modules are cited as mechanized, and none is present. The
   shared-kernel theorem the paper's mechanization line adds,
   `holonomy_curvature_nonzero_of_nonabelian`, is in
-  `lean4/PrimitiveDifference.lean` as the integer fact
+  `fm/lean/PrimitiveDifference.lean` as the integer fact
   `a - b != 0` for `a != b`; no holonomy appears in it. The rows now rest on
   exact Rust checks: `FINITE COMPUTATION` where a general statement is
   checked on declared instances, `EXACT FINITE ALGEBRA` where a finite
@@ -3499,7 +3499,7 @@ selected algebraic statements are formalized in Lean 4 (`PrimitiveDifference.lea
 - **(i) What is derived here?** The primitive difference operator $D(x, y) := y - x$ on discrete
   carrier coordinates, certified sameness ($x \sim y \iff D(x, y) = 0$), antisymmetry
   ($D(x, y) = -D(y, x)$), and the 1-cocycle identity on 0-simplexes ($D(x, y) + D(y, z) = D(x, z)$).
-  Mechanized in `lean4/PrimitiveDifference.lean` (`diff_self`, `same_iff_eq`, `diff_antisymm`,
+  Mechanized in `fm/lean/PrimitiveDifference.lean` (`diff_self`, `same_iff_eq`, `diff_antisymm`,
   `diff_cocycle`) and computed in `python/finite_qm/use_cases/foundations.py`.
 - **(ii) What is imported here, and named as an import?** A declared discrete carrier set equipped
   with an abelian subtraction operation (integer coordinates $\mathbb{Z}$). No metric, topology,
@@ -3541,7 +3541,7 @@ selected algebraic statements are formalized in Lean 4 (`PrimitiveDifference.lea
   POVM partition of identity $\sum_k E_k = I$, the outcome probabilities satisfy
   $\sum_k \operatorname{Tr}(E_k \rho) = \operatorname{Tr}((\sum_k E_k)\rho) = \operatorname{Tr}(I \rho) = \operatorname{Tr}(\rho) = 1$.
   The general trace identity is the displayed linear-algebra argument.
-  `lean4/BornNormalization.lean` mechanizes a two-level
+  `fm/lean/Math/QuantumInfo/BornNormalization.lean` mechanizes a two-level
   diagonal model with natural-number effect coefficients and scaled integer
   rank-one matrices (`born_normalization_redundancy`, `projector_self_adjoint`,
   `projector_trace`, `projector_idempotence_00`, `projector_idempotence_01`, `ray_invariance_sign_flip`)
@@ -3574,7 +3574,7 @@ selected algebraic statements are formalized in Lean 4 (`PrimitiveDifference.lea
   the second-order term can be nonzero. The torus description is the
   usual complex-coordinate argument: fix the nonzero moduli and quotient the
   $k$ independent phases by their common phase.
-  `lean4/Superposition.lean` establishes integer two-state and
+  `fm/lean/Math/QuantumInfo/Superposition.lean` establishes integer two-state and
   integer polynomial identities (`superposition_not_basis`, `basis_state_zero_interference`,
   `superposition_positive_interference`, `beam_splitter_interference_expansion`,
   `sorkin_third_order_interference_vanishes`, `sorkin_second_order_interference`);
@@ -3603,7 +3603,7 @@ selected algebraic statements are formalized in Lean 4 (`PrimitiveDifference.lea
   and the Mermin–Peres contextuality parity obstruction. The partial-trace
   identity follows by cyclicity on the traced factor and $U_B^\dagger U_B=I$.
   Lean coverage is narrower: the parity argument is mechanized in
-  `lean4/DualWitness.lean` (`mermin_peres_parity_obstruction`), `lean4/Entanglement.lean`
+  `fm/lean/Math/QuantumInfo/DualWitness.lean` (`mermin_peres_parity_obstruction`), `fm/lean/Math/QuantumInfo/Entanglement.lean`
   uses integer $2\times2$ coefficients for the minor and establishes marginal
   invariance for a local bit flip and sign change
   (`product_state_minor_zero`, `bell_phi_plus_minor_non_zero`, `bell_state_is_entangled`,

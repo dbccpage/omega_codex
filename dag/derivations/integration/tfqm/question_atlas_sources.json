@@ -7,12 +7,12 @@
   "symbol_windows": 135,
   "registry_bindings": 130,
   "sources": {
-    "lean4/DerivationDagQMClosure.lean": {
+    "fm/lean/DerivationDagQMClosure.lean": {
       "source_blob": "b5f92cab287081de20296363deccf49df65ad61e",
-      "destination": "lean4/DerivationDagQMClosure.lean",
+      "destination": "fm/lean/DerivationDagQMClosure.lean",
       "destination_blob": "b5f92cab287081de20296363deccf49df65ad61e"
     },
-    "lean4/PrimitiveDifference.lean": {
+    "fm/lean/PrimitiveDifference.lean": {
       "source_blob": "57f06fe7f7f68cc3dd4253d03c87cb8bb4a1b498",
       "destination": "dag/derivations/integration/recovered_sources/tfqm/PrimitiveDifference.lean",
       "destination_blob": "57f06fe7f7f68cc3dd4253d03c87cb8bb4a1b498"
@@ -47,9 +47,9 @@
       "destination": "dag/derivations/08_l1_to_l2/sources/qm_003_residual_density_calculus_l1_l2_boundary.md",
       "destination_blob": "a0fb467c362a8544c31ce417bc393e694f3a15ec"
     },
-    "lean4/FiniteQM.lean": {
+    "fm/lean/FiniteQM.lean": {
       "source_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b",
-      "destination": "lean4/FiniteQM.lean",
+      "destination": "fm/lean/FiniteQM.lean",
       "destination_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b"
     },
     "code/rust/src/qm/campaigns/rungs.rs": {
@@ -62,9 +62,9 @@
       "destination": "code/rust/src/tfqm_import/qm/causal_prices.rs",
       "destination_blob": "8b2553b1501778a41278a490dea994ee7c1256ff"
     },
-    "lean4/FiniteFieldFamily.lean": {
+    "fm/lean/Math/MUB/FiniteFieldFamily.lean": {
       "source_blob": "fbac0490bfc0dda69302f18cdcf4f350cda19754",
-      "destination": "lean4/FiniteFieldFamily.lean",
+      "destination": "fm/lean/Math/MUB/FiniteFieldFamily.lean",
       "destination_blob": "fbac0490bfc0dda69302f18cdcf4f350cda19754"
     },
     "code/rust/src/qm/campaigns/carrier.rs": {
@@ -82,9 +82,9 @@
       "destination": "dag/derivations/10_finite_qm_core/sources/finite_qm_guide_map.md",
       "destination_blob": "054cb8885d26f4bd24287a4cb6d658b691529240"
     },
-    "lean4/Superposition.lean": {
+    "fm/lean/Math/QuantumInfo/Superposition.lean": {
       "source_blob": "954d06350fcb45a2d23d187838d3d0bba130a8b9",
-      "destination": "lean4/Superposition.lean",
+      "destination": "fm/lean/Math/QuantumInfo/Superposition.lean",
       "destination_blob": "954d06350fcb45a2d23d187838d3d0bba130a8b9"
     },
     "code/rust/src/qm/campaigns/interference.rs": {
@@ -137,9 +137,9 @@
       "destination": "dag/derivations/14_finite_gauge/sources/qm_063_holonomy_structured_superposition.md",
       "destination_blob": "3157dbe17719fa29e8f809d4fcb6e384b2b74b8e"
     },
-    "lean4/BornNormalization.lean": {
+    "fm/lean/Math/QuantumInfo/BornNormalization.lean": {
       "source_blob": "065d7db7f3c82decf809774f5482f2f6e7ce1edb",
-      "destination": "lean4/BornNormalization.lean",
+      "destination": "fm/lean/Math/QuantumInfo/BornNormalization.lean",
       "destination_blob": "065d7db7f3c82decf809774f5482f2f6e7ce1edb"
     },
     "code/rust/src/qm/campaigns/born_normalization.rs": {
@@ -207,14 +207,14 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/weyl_ccr_residual.rs",
       "destination_blob": "92770ace7faedcb9604621033eb6d2af22d768ac"
     },
-    "lean4/WeylCommutant.lean": {
+    "fm/lean/Math/LinearAlgebra/WeylCommutant.lean": {
       "source_blob": "dfb7c929e66abf79ad330f3a37875585e83b7e25",
-      "destination": "lean4/WeylCommutant.lean",
+      "destination": "fm/lean/Math/LinearAlgebra/WeylCommutant.lean",
       "destination_blob": "dfb7c929e66abf79ad330f3a37875585e83b7e25"
     },
-    "lean4/FiniteQFTAndGravity.lean": {
+    "fm/lean/FiniteQFTAndGravity.lean": {
       "source_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd",
-      "destination": "lean4/FiniteQFTAndGravity.lean",
+      "destination": "fm/lean/FiniteQFTAndGravity.lean",
       "destination_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
     },
     "code/rust/src/qm/campaigns/heisenberg_unique.rs": {
@@ -227,9 +227,9 @@
       "destination": "code/rust/src/engine_lie_theory/src/weyl_operators.rs",
       "destination_blob": "dbe64ac07269962544ee0c523f3c986245b705ac"
     },
-    "lean4/CommutingObservables.lean": {
+    "fm/lean/Math/LinearAlgebra/CommutingObservables.lean": {
       "source_blob": "afd38654b212229d5951b8c7f1a9f19d644b5200",
-      "destination": "lean4/CommutingObservables.lean",
+      "destination": "fm/lean/Math/LinearAlgebra/CommutingObservables.lean",
       "destination_blob": "afd38654b212229d5951b8c7f1a9f19d644b5200"
     },
     "code/rust/src/qm/campaigns/commuting_obs.rs": {
@@ -302,9 +302,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/clock_tower_control.rs",
       "destination_blob": "46788e49ed3f76007e822784a2f03925a8908300"
     },
-    "lean4/Entanglement.lean": {
+    "fm/lean/Math/QuantumInfo/Entanglement.lean": {
       "source_blob": "387fd1eee985d7084c831d346f41830de84b0c0f",
-      "destination": "lean4/Entanglement.lean",
+      "destination": "fm/lean/Math/QuantumInfo/Entanglement.lean",
       "destination_blob": "387fd1eee985d7084c831d346f41830de84b0c0f"
     },
     "code/rust/src/qm/campaigns/tensor_correlation.rs": {
@@ -327,14 +327,14 @@
       "destination": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
       "destination_blob": "658ee07068cfcf5b395ebd60df93a5c65346b30b"
     },
-    "lean4/QuantumCorrelation.lean": {
+    "fm/lean/Math/QuantumInfo/QuantumCorrelation.lean": {
       "source_blob": "c2cd39b845e57881c563003b01d2850e5dbc3b05",
-      "destination": "lean4/QuantumCorrelation.lean",
+      "destination": "fm/lean/Math/QuantumInfo/QuantumCorrelation.lean",
       "destination_blob": "c2cd39b845e57881c563003b01d2850e5dbc3b05"
     },
-    "lean4/BellClassicalJointExtension.lean": {
+    "fm/lean/Math/Probability/BellClassicalJointExtension.lean": {
       "source_blob": "974bc9d5e2daf8a8cb9ccbb7c2716ff0e2bd9fb2",
-      "destination": "lean4/BellClassicalJointExtension.lean",
+      "destination": "fm/lean/Math/Probability/BellClassicalJointExtension.lean",
       "destination_blob": "974bc9d5e2daf8a8cb9ccbb7c2716ff0e2bd9fb2"
     },
     "code/rust/src/finite_probability/bell_joint_extension.rs": {
@@ -357,9 +357,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/quantum_correlation.rs",
       "destination_blob": "fbd1200d0899041c35d18877549769438b68d018"
     },
-    "lean4/NoSignalling.lean": {
+    "fm/lean/Math/QuantumInfo/NoSignalling.lean": {
       "source_blob": "a93091485fd0bd441eda43f47b27c16eb6ddadb2",
-      "destination": "lean4/NoSignalling.lean",
+      "destination": "fm/lean/Math/QuantumInfo/NoSignalling.lean",
       "destination_blob": "a93091485fd0bd441eda43f47b27c16eb6ddadb2"
     },
     "code/rust/src/qm/campaigns/no_signalling.rs": {
@@ -367,9 +367,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/no_signalling.rs",
       "destination_blob": "adf88dd9977268b7baa4de85b5c1b6a70875d2c1"
     },
-    "lean4/ContextualityObstruction.lean": {
+    "fm/lean/Math/Algebra/ContextualityObstruction.lean": {
       "source_blob": "4fd4b28db7ad641fc3727a800f84758874ab1c8c",
-      "destination": "lean4/ContextualityObstruction.lean",
+      "destination": "fm/lean/Math/Algebra/ContextualityObstruction.lean",
       "destination_blob": "4fd4b28db7ad641fc3727a800f84758874ab1c8c"
     },
     "code/rust/src/finite_probability/cabello_obstruction.rs": {
@@ -397,9 +397,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/context_parity.rs",
       "destination_blob": "625dc682d11ce1c4036bcb887c3999becf8bec5c"
     },
-    "lean4/PromptCabelloCensus.lean": {
+    "fm/lean/ProofChecks/PromptCabelloCensus.lean": {
       "source_blob": "15884bc8ef69a6a26aae0f31624c3fe46285f014",
-      "destination": "lean4/PromptCabelloCensus.lean",
+      "destination": "fm/lean/ProofChecks/PromptCabelloCensus.lean",
       "destination_blob": "15884bc8ef69a6a26aae0f31624c3fe46285f014"
     },
     "code/rust/src/qm/campaigns/mub_reports.rs": {
@@ -407,9 +407,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/mub_reports.rs",
       "destination_blob": "4f0a0b6563ad0faa79b3808e93d9f50da1a73cfc"
     },
-    "lean4/WorldObserverDirectedColimitNoGo.lean": {
+    "fm/lean/Studies/WorldObserverDirectedColimitNoGo.lean": {
       "source_blob": "440981e663a29b8e6722885a2cdf0c582a73289d",
-      "destination": "lean4/WorldObserverDirectedColimitNoGo.lean",
+      "destination": "fm/lean/Studies/WorldObserverDirectedColimitNoGo.lean",
       "destination_blob": "440981e663a29b8e6722885a2cdf0c582a73289d"
     },
     "code/rust/src/qm/observer_functor.rs": {
@@ -472,14 +472,14 @@
       "destination": "dag/derivations/13_finite_qm_information/sources/qm_081_trace_norm_cptp_transport_audit.md",
       "destination_blob": "de8302048b1c8837fb79d185df1d8670bc566869"
     },
-    "lean4/EntropyDichotomy.lean": {
+    "fm/lean/Math/Probability/EntropyDichotomy.lean": {
       "source_blob": "d1b782b158ff0878299b8d200995f7799d76df40",
-      "destination": "lean4/EntropyDichotomy.lean",
+      "destination": "fm/lean/Math/Probability/EntropyDichotomy.lean",
       "destination_blob": "d1b782b158ff0878299b8d200995f7799d76df40"
     },
-    "lean4/EntropyPurity.lean": {
+    "fm/lean/Math/Probability/EntropyPurity.lean": {
       "source_blob": "e414d5fd64f6642c32842edc3e3f9f0333ce9592",
-      "destination": "lean4/EntropyPurity.lean",
+      "destination": "fm/lean/Math/Probability/EntropyPurity.lean",
       "destination_blob": "e414d5fd64f6642c32842edc3e3f9f0333ce9592"
     },
     "code/rust/src/linear_algebra/entropy_dichotomy.rs": {
@@ -502,9 +502,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/quantum_protocols.rs",
       "destination_blob": "57697d1d6efb849678b898bcb25bcd3f0de8da73"
     },
-    "lean4/FourierLandingBypass.lean": {
+    "fm/lean/Math/MUB/FourierLandingBypass.lean": {
       "source_blob": "c099a9a2441fe0a7e6d3d60213680d25134fa767",
-      "destination": "lean4/FourierLandingBypass.lean",
+      "destination": "fm/lean/Math/MUB/FourierLandingBypass.lean",
       "destination_blob": "c099a9a2441fe0a7e6d3d60213680d25134fa767"
     },
     "code/rust/src/qm/campaigns/quantum_walk.rs": {
@@ -517,9 +517,9 @@
       "destination": "lean4/Mub6.lean",
       "destination_blob": "d4413b9b1c47825738e4d49875917d19960599d3"
     },
-    "lean4/MasterClassification.lean": {
+    "fm/lean/Studies/MasterClassification.lean": {
       "source_blob": "75318c091552af61a41c36434a27f7231045e0c3",
-      "destination": "lean4/MasterClassification.lean",
+      "destination": "fm/lean/Studies/MasterClassification.lean",
       "destination_blob": "75318c091552af61a41c36434a27f7231045e0c3"
     },
     "lean4/SzollosiRectangularReflection.lean": {
@@ -562,14 +562,14 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/stabilizer_codes.rs",
       "destination_blob": "725ce8826a0d3a5ccb5cda4e9010d0f8de04cbcd"
     },
-    "lean4/MajoranaCore.lean": {
+    "fm/lean/Studies/MajoranaCore.lean": {
       "source_blob": "0bdf866e0fedc9eae546c650f808ce30a3c900a6",
-      "destination": "lean4/MajoranaCore.lean",
+      "destination": "fm/lean/Studies/MajoranaCore.lean",
       "destination_blob": "0bdf866e0fedc9eae546c650f808ce30a3c900a6"
     },
-    "lean4/BfLinkedFluxBraiding.lean": {
+    "fm/lean/Math/FermionSign/BfLinkedFluxBraiding.lean": {
       "source_blob": "6347859d4544b62427c4f0b2b9e3e5442088d65f",
-      "destination": "lean4/BfLinkedFluxBraiding.lean",
+      "destination": "fm/lean/Math/FermionSign/BfLinkedFluxBraiding.lean",
       "destination_blob": "6347859d4544b62427c4f0b2b9e3e5442088d65f"
     },
     "code/rust/src/qm/campaigns/toric.rs": {
@@ -602,9 +602,9 @@
       "destination": "dag/derivations/13_finite_qm_information/sources/qm_102_fault_tolerance_repair_capacity.md",
       "destination_blob": "e4701e2de8c8ae3e469bd8009928631d0d9bfe41"
     },
-    "lean4/FermionSignCore.lean": {
+    "fm/lean/Studies/FermionSignCore.lean": {
       "source_blob": "5f3049d8844110c1247723c12aaebecdd87da0d2",
-      "destination": "lean4/FermionSignCore.lean",
+      "destination": "fm/lean/Studies/FermionSignCore.lean",
       "destination_blob": "5f3049d8844110c1247723c12aaebecdd87da0d2"
     },
     "code/rust/src/fsp/fock.rs": {
@@ -637,14 +637,14 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/dressed_qed.rs",
       "destination_blob": "b471aad58e2e36b5b1d3fb8ff5d7977a3ed21d6f"
     },
-    "lean4/MajoranaGinCore.lean": {
+    "fm/lean/Studies/MajoranaGinCore.lean": {
       "source_blob": "fe2176a9c781d88031723591bf47a0037ea8586a",
-      "destination": "lean4/MajoranaGinCore.lean",
+      "destination": "fm/lean/Studies/MajoranaGinCore.lean",
       "destination_blob": "fe2176a9c781d88031723591bf47a0037ea8586a"
     },
-    "lean4/WorldLGGRWitness.lean": {
+    "fm/lean/Studies/WorldLGGRWitness.lean": {
       "source_blob": "53d8ccd64bc6a82938b81d5a3c6c0f86a82f6dc5",
-      "destination": "lean4/WorldLGGRWitness.lean",
+      "destination": "fm/lean/Studies/WorldLGGRWitness.lean",
       "destination_blob": "53d8ccd64bc6a82938b81d5a3c6c0f86a82f6dc5"
     },
     "code/rust/src/engine/engine_majorana/src/majorana_fock_algebra.rs": {
@@ -682,19 +682,19 @@
       "destination": "dag/derivations/28_majorana/sources/qm_212_microsoft_majorana_problem.md",
       "destination_blob": "8979100c3a9dc9610d03969c6da53d4ab84bfaa9"
     },
-    "lean4/MeronClusterInvolution.lean": {
+    "fm/lean/Math/FermionSign/MeronClusterInvolution.lean": {
       "source_blob": "463cbecaaea607394bc169203ebd5cef26ea08ed",
-      "destination": "lean4/MeronClusterInvolution.lean",
+      "destination": "fm/lean/Math/FermionSign/MeronClusterInvolution.lean",
       "destination_blob": "463cbecaaea607394bc169203ebd5cef26ea08ed"
     },
-    "lean4/NormalFormLaws.lean": {
+    "fm/lean/Math/AlgebraicTopology/NormalFormLaws.lean": {
       "source_blob": "fc393777d9f4c1307e4a4739200ae6597f9670ee",
-      "destination": "lean4/NormalFormLaws.lean",
+      "destination": "fm/lean/Math/AlgebraicTopology/NormalFormLaws.lean",
       "destination_blob": "fc393777d9f4c1307e4a4739200ae6597f9670ee"
     },
-    "lean4/BqnfSignPacket.lean": {
+    "fm/lean/Studies/BqnfSignPacket.lean": {
       "source_blob": "5be8386f5988db80914c45aa13517384da0fd804",
-      "destination": "lean4/BqnfSignPacket.lean",
+      "destination": "fm/lean/Studies/BqnfSignPacket.lean",
       "destination_blob": "5be8386f5988db80914c45aa13517384da0fd804"
     },
     "code/rust/src/fsp/hubbard.rs": {
@@ -722,9 +722,9 @@
       "destination": "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
       "destination_blob": "ba230049684b83c77f195c35a465d07bdf7f403f"
     },
-    "lean4/RotationGroups.lean": {
+    "fm/lean/Math/GroupTheory/RotationGroups.lean": {
       "source_blob": "426581c93cfda75b1d601364af481cc69898ce43",
-      "destination": "lean4/RotationGroups.lean",
+      "destination": "fm/lean/Math/GroupTheory/RotationGroups.lean",
       "destination_blob": "426581c93cfda75b1d601364af481cc69898ce43"
     },
     "code/rust/src/qm/campaigns/rotation_groups.rs": {
@@ -737,9 +737,9 @@
       "destination": "code/rust/src/engine_lie_theory/src/rotation.rs",
       "destination_blob": "8e6a883eda90ed2a37efea0d339ba8d5ba4191c1"
     },
-    "lean4/LorentzBoost.lean": {
+    "fm/lean/Math/LinearAlgebra/LorentzBoost.lean": {
       "source_blob": "a541385f85b92f01b7bc9c737d14b828ceee6de7",
-      "destination": "lean4/LorentzBoost.lean",
+      "destination": "fm/lean/Math/LinearAlgebra/LorentzBoost.lean",
       "destination_blob": "a541385f85b92f01b7bc9c737d14b828ceee6de7"
     },
     "code/rust/src/qm/campaigns/lorentz_boost.rs": {
@@ -767,9 +767,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/ward_takahashi.rs",
       "destination_blob": "e53462206e9e8d1950b9d47834b6f5104641ef9a"
     },
-    "lean4/RaveraDfmFiniteToContinuum.lean": {
+    "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean": {
       "source_blob": "4d711dfd1fae8ce2288c2543351e17800b6d2e4b",
-      "destination": "lean4/RaveraDfmFiniteToContinuum.lean",
+      "destination": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
       "destination_blob": "4d711dfd1fae8ce2288c2543351e17800b6d2e4b"
     },
     "code/rust/src/qm/campaigns/electroweak_dfm.rs": {
@@ -802,14 +802,14 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/nonabelian_dfm.rs",
       "destination_blob": "c680e7405bba15c972190be5b17e1e4a24243d2f"
     },
-    "lean4/ReggeWdwCore.lean": {
+    "fm/lean/Studies/ReggeWdwCore.lean": {
       "source_blob": "4527360f758b8cb0f913b7843f10f7dbcb0939ed",
-      "destination": "lean4/ReggeWdwCore.lean",
+      "destination": "fm/lean/Studies/ReggeWdwCore.lean",
       "destination_blob": "4527360f758b8cb0f913b7843f10f7dbcb0939ed"
     },
-    "lean4/Discrete4DBianchiSpectralContraction.lean": {
+    "fm/lean/Studies/Discrete4DBianchiSpectralContraction.lean": {
       "source_blob": "df997743da1aba1664fe5ab850d7192f34e00154",
-      "destination": "lean4/Discrete4DBianchiSpectralContraction.lean",
+      "destination": "fm/lean/Studies/Discrete4DBianchiSpectralContraction.lean",
       "destination_blob": "df997743da1aba1664fe5ab850d7192f34e00154"
     },
     "code/rust/src/engine/engine_general_relativity/src/regge_calculus.rs": {
@@ -847,9 +847,9 @@
       "destination": "code/rust/src/tfqm_import/qm/mod.rs",
       "destination_blob": "777806a422f1e80357b1c25ac7758a87d096805d"
     },
-    "lean4/GrandUnifiedMasterSynthesis.lean": {
+    "fm/lean/Studies/GrandUnifiedMasterSynthesis.lean": {
       "source_blob": "389fc54568e886089d223130ee94f5bef6f35aa7",
-      "destination": "lean4/GrandUnifiedMasterSynthesis.lean",
+      "destination": "fm/lean/Studies/GrandUnifiedMasterSynthesis.lean",
       "destination_blob": "389fc54568e886089d223130ee94f5bef6f35aa7"
     },
     "code/rust/src/mub/mod.rs": {
@@ -857,9 +857,9 @@
       "destination": "code/rust/src/tfqm_import/mub/mod.rs",
       "destination_blob": "d72edfcd2717bdd0ff154e14ae59e7c3f1cc143e"
     },
-    "lean4/FermionSignAll.lean": {
+    "fm/lean/Studies/FermionSignAll.lean": {
       "source_blob": "8828578b0500eb5f8e129672407cfb30c7b5c69d",
-      "destination": "lean4/FermionSignAll.lean",
+      "destination": "fm/lean/Studies/FermionSignAll.lean",
       "destination_blob": "8828578b0500eb5f8e129672407cfb30c7b5c69d"
     }
   }

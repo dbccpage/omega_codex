@@ -174,7 +174,7 @@ mod tests {
             assert_eq!(unmap(&map(p)), p, "{p}");
         }
         let lean = "dag/derivations/11_archive_papers/volume_i/ReuseExamples.lean";
-        let relocated = "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/ReuseExamples.lean";
+        let relocated = "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/ReuseExamples.lean";
         assert_eq!(map(lean), relocated);
         assert_eq!(unmap(relocated), lean);
         assert_eq!(map("atlas/archive/papers"), LGGR_ARCHIVE);

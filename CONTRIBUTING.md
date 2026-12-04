@@ -195,7 +195,7 @@ Requested by the user on 2026-11-09 as one bounded Genesis/PreWitness
 reconciliation with the read-only 19L57G1 `lean4/Derivation` sources at
 `45bb09864f9b52ed5ecf66e977ca81f0ed623de7`. See
 [dag/derivations/01_pregenesis/occurrence_ladder.md](dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md). It adds
-`lean4/OccurrenceLadder.lean` (imports PrimitiveDifference and
+`fm/lean/Studies/OccurrenceLadder.lean` (imports PrimitiveDifference and
 TorsorAndOperations; axioms within `propext`, `Quot.sound`), its receipt, and a
 statement-mutation test. Run `lake build OccurrenceLadder`,
 `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module OccurrenceLadder --verify-receipt`
@@ -226,7 +226,7 @@ mutations in the Lean job; the offline archive job does not require Lean.
 Agreed by the user on 2026-11-10 as ticket OBL-03 (decisions CODEX-C option A and
 CODEX-C-SLICE): Lean for GEN-WDP-47, section 14.6 of the WDP text at `2362584`. See
 [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md). It adds
-`lean4/PricedObservation.lean` (no imports; axioms within `propext`, `Quot.sound`), its
+`fm/lean/Math/InformationTheory/PricedObservation.lean` (no imports; axioms within `propext`, `Quot.sound`), its
 receipt, a statement-digest table and a statement-mutation test. Run
 `lake build PricedObservation`,
 `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module PricedObservation --verify-receipt`,
@@ -247,9 +247,9 @@ Report monotonicity, the LP bound and approximate decoding are outside both clos
 [The compatibility audit](dag/derivations/09_information/f2_real_host_audit/README.md)
 records the inspected hosts, exact adapter obligations, checks and remaining gaps.
 Run its two scoped fixtures explicitly with `lake env lean`:
-`lean4/WitnessedDifference/F2/CompatibilityProbe.lean` (now also a
+`fm/lean/WitnessedDifference/F2/CompatibilityProbe.lean` (now also a
 `WitnessedDifference` Lake root, imported by `F2.RealHostReductions`) and
-`lean4/DerivationSources/N09Information/F2RealHostAudit/RejectedHosts.lean`.
+`fm/lean/ProofChecks/DerivationSources/N09Information/F2RealHostAudit/RejectedHosts.lean`.
 Neither is a new registered DER node. Keep the F2 checks
 above enabled. No compatible constructed real host was identified under the
 current policy; `complete_f2_import` remains false. Review this audit before

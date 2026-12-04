@@ -7,7 +7,7 @@
 //! sequences of marks; a rule rewrites a factor of a word, which is a one-hole context plus a
 //! replacement. The bounded decider answers reachability only inside a declared word-length bound
 //! and says so when the bound is exceeded. The Turing machine encoding mirrors the Lean module
-//! `lean4/GenesisCompTM.lean` (marks `lend`, `rend`, state marks, tape marks) for machines given
+//! `fm/lean/Studies/GenesisCompTM.lean` (marks `lend`, `rend`, state marks, tape marks) for machines given
 //! in the `Turing.TM0` form (one move or one write per transition). Nothing here claims a
 //! physical Church-Turing thesis, derives the identity convention, or supplies unbounded blanks:
 //! the blank supply is the explicit growth of the word at the right and left ends.

@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs": "ce448204c9a0973ef78b3d85336ae9f9274721ab0c037eac9303007e31fdc32b",
     "dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json": "f04dde029d1895eb67d961475963fd2e4a3c01c57a45a9b81e8f7cd9cf215fd6",
-    "lean4/WitnessedDifference/ObserverCoverage.lean": "4f15ad6f501b68b65cb850adbad58815d3e631a250979922715fdee684dc7685"
+    "fm/lean/Math/WitnessedDifference/ObserverCoverage.lean": "4f15ad6f501b68b65cb850adbad58815d3e631a250979922715fdee684dc7685"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

@@ -3,7 +3,7 @@
 Source revision `f80d98a507de34edfb3e77527ffd59ffc73ae73b`.
 The [TFQM Atlas row](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/f80d98a507de34edfb3e77527ffd59ffc73ae73b/atlas/atlas.md#L2493)
 links [TFQ-1100](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/f80d98a507de34edfb3e77527ffd59ffc73ae73b/dag/derivations/24_dressing_field/tfq_1100_dfm_tree_chord_coordinates.md)
-to the matrix witness in `lean4/RaveraDfmFiniteToContinuum.lean`.
+to the matrix witness in `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean`.
 The source Lean blob is `4d711dfd1fae8ce2288c2543351e17800b6d2e4b`.
 
 ## Lean terms and result

@@ -3,7 +3,7 @@
     {
       "content_sha256": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Definitions.lean",
+      "path": "fm/lean/Math/QuantumInfo/C750Definitions.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24403. Recovered claim (low value): removable_singularity_term 0 = 0 (0 log 0 convention, definitional) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Definitions.lean (sha256 ec4b5008fc00), line 103. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "9b1d1afd7a71e8aa8e451de642460714ea12bb314522fe788aedf85df78680bb",
+  "statement": "Discharged by DER-24403. Recovered claim (low value): removable_singularity_term 0 = 0 (0 log 0 convention, definitional) Read in fm/lean/Math/QuantumInfo/C750Definitions.lean (sha256 ec4b5008fc00), line 103. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "40e6368607cf1d38729b281c650022077c5cedc5b0c170c2aaddab72979ec982",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

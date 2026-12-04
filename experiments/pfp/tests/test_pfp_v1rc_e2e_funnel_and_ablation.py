@@ -108,7 +108,7 @@ GRANDFATHERED_LEAN_FILES: tuple[str, ...] = (
     "lean4/FidelityAdequacy.lean",
     "lean4/LiftPatchSemantics.lean",
     "lean4/OperationTreeFold.lean",
-    "lean4/PrimitiveDifference.lean",
+    "fm/lean/PrimitiveDifference.lean",
     "lean4/SLevel.lean",
     "lean4/ShadowBoundary.lean",
     "lean4/Sweeper.lean",

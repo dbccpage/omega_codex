@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DiscreteCliffordSymplectic.lean",
+  "artifact": "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DiscreteCliffordSymplectic.lean",
+      "path": "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean",
       "sha256": "0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724",
       "language": "Lean 4"
     },
@@ -63,7 +63,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DiscreteCliffordSymplectic.lean at sha256 0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean at sha256 0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -72,7 +72,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DiscreteCliffordSymplectic.lean",
+        "path": "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean",
         "sha256": "0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724"
       }
     ]
@@ -325,10 +325,93 @@
       "original_paths": [
         "lean4/Tfqm/DiscreteCliffordSymplectic.lean"
       ]
+    },
+    {
+      "bytes": 2141,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean\",\n    \"sha256\": \"0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DiscreteCliffordSymplectic\",\n  \"symbols\": [\n    \"Vec2F2\",\n    \"omega\",\n    \"Mat2F2\",\n    \"detF2\",\n    \"mulF2\",\n    \"actF2\",\n    \"mat_I\",\n    \"mat_H\",\n    \"mat_S\",\n    \"mat_SH\",\n    \"mat_HS\",\n    \"mat_HSH\",\n    \"all_determinants_one\",\n    \"e_x\",\n    \"e_z\",\n    \"canonical_pairing\",\n    \"symplectic_preservation_all_six\",\n    \"six_matrices_distinct\",\n    \"order_two_elements\",\n    \"order_three_elements\",\n    \"group_multiplication_table\",\n    \"symplecticOrder\",\n    \"order_sp2_f2\",\n    \"order_sp4_f2\",\n    \"Mat4F2\",\n    \"mul4F2\",\n    \"transpose4F2\",\n    \"mat4_I\",\n    \"mat4_J\",\n    \"isSymplectic4\",\n    \"mat4_H1\",\n    \"mat4_S1\",\n    \"mat4_SWAP\",\n    \"mat4_CX\",\n    \"mat4_generators_preserve_j4\",\n    \"sp2Elements\",\n    \"sp2_elements_cardinality\",\n    \"sp2_group_closure\",\n    \"orbitF2\",\n    \"orbit_ex_length\",\n    \"Pauli1Kernel\",\n    \"pauliKernel\",\n    \"pauli_kernel_cardinality\",\n    \"pauliKernelSize\",\n    \"projectiveCliffordOrder\",\n    \"projective_clifford_order_eval\",\n    \"sp2_finite_symplectic_quotient_closure\",\n    \"eastin_knill_representation_obstruction\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean at sha256 0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean\",\n      \"sha256\": \"0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean",
+          "sha256": "0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DiscreteCliffordSymplectic",
+        "symbols": [
+          "Vec2F2",
+          "omega",
+          "Mat2F2",
+          "detF2",
+          "mulF2",
+          "actF2",
+          "mat_I",
+          "mat_H",
+          "mat_S",
+          "mat_SH",
+          "mat_HS",
+          "mat_HSH",
+          "all_determinants_one",
+          "e_x",
+          "e_z",
+          "canonical_pairing",
+          "symplectic_preservation_all_six",
+          "six_matrices_distinct",
+          "order_two_elements",
+          "order_three_elements",
+          "group_multiplication_table",
+          "symplecticOrder",
+          "order_sp2_f2",
+          "order_sp4_f2",
+          "Mat4F2",
+          "mul4F2",
+          "transpose4F2",
+          "mat4_I",
+          "mat4_J",
+          "isSymplectic4",
+          "mat4_H1",
+          "mat4_S1",
+          "mat4_SWAP",
+          "mat4_CX",
+          "mat4_generators_preserve_j4",
+          "sp2Elements",
+          "sp2_elements_cardinality",
+          "sp2_group_closure",
+          "orbitF2",
+          "orbit_ex_length",
+          "Pauli1Kernel",
+          "pauliKernel",
+          "pauli_kernel_cardinality",
+          "pauliKernelSize",
+          "projectiveCliffordOrder",
+          "projective_clifford_order_eval",
+          "sp2_finite_symplectic_quotient_closure",
+          "eastin_knill_representation_obstruction",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean at sha256 0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean",
+            "sha256": "0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724"
+          }
+        ]
+      },
+      "sha256": "33cab2a91b38c30a8609a4d0880b5cb5fa09c40e3027397d769c85c64285e5c2"
     }
   ],
-  "current_contract": "daa9660b1c8b242e355d3a70e71cee985ff994e823ed35d864ee93ccc0b634fe",
-  "current_scoring": "737c540088ddc0fbbb4c9780920c0da352174ae8c5c94ea439774769201417ef",
+  "current_contract": "33cab2a91b38c30a8609a4d0880b5cb5fa09c40e3027397d769c85c64285e5c2",
+  "current_scoring": "80453fe792e62af25a394a1da08daa5f8236a90a9a751086afa98fe66a7f56db",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -544,6 +627,57 @@
       "original_paths": [
         "lean4/Tfqm/DiscreteCliffordSymplectic.lean"
       ]
+    },
+    {
+      "bytes": 1182,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean\",\n    \"sha256\": \"0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 254,\n    \"size_bytes\": 7668,\n    \"theorem_count\": 17,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 49\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean\",\n      \"sha256\": \"0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean",
+          "sha256": "0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 254,
+          "size_bytes": 7668,
+          "theorem_count": 17,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 49
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DiscreteCliffordSymplectic.lean",
+            "sha256": "0eb482dc39fb011c6ca0fbd6260d7b9ece604072dadf7742026db7309bc6e724"
+          }
+        ]
+      },
+      "sha256": "80453fe792e62af25a394a1da08daa5f8236a90a9a751086afa98fe66a7f56db"
     }
   ]
 }

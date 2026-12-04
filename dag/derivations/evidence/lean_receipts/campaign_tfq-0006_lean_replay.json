@@ -7,7 +7,7 @@
       {
         "module": "GaussianMatrixRecoveryLift",
         "dag_node": "TFQ-0006",
-        "source": "lean4/GaussianMatrixRecoveryLift.lean",
+        "source": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
         "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
         "sha256_after_build": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
         "source_unchanged_during_build": true,

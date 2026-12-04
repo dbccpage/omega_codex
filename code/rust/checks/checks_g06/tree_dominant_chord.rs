@@ -59,7 +59,7 @@
 //! the partial-guard visibility gap of Theorem 7 part 2, or any behaviour of a guard or
 //! solver.
 //!
-//! Omega counterpart: DAG node DER-64 (lean4/WitnessedDifference/MarkedGaugeTransport.lean);
+//! Omega counterpart: DAG node DER-64 (fm/lean/WitnessedDifference/MarkedGaugeTransport.lean);
 //! related, not instantiated: DER-47 and DER-51.
 //!
 //! AuthorityEffect: None; finite rational check.

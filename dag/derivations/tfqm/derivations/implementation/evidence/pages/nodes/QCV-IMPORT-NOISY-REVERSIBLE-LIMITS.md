@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/NoisyReversibleLimitsImport.lean`
+### Lean: `fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean`
 
-- file: [lean4/NoisyReversibleLimitsImport.lean](../../../../../../lean4/NoisyReversibleLimitsImport.lean)
+- file: [fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean](../../../../../../lean4/NoisyReversibleLimitsImport.lean)
 - sha256 (`bytes`): `69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json (NoisyReversibleLimitsImport), record TFQ-1321
 - replay: `verified`

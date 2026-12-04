@@ -8,7 +8,7 @@
 
 ## Source, assumptions, result, checks, unresolved
 
-The source is `lean4/WitnessedDifference/SignMatrixClassification.lean`, which imports `WitnessedDifference.MixingClassification`. The receipt allows only `propext` and `Quot.sound`. The census assumes the integer operations written in those files: a point is a pair of integers, and the quadratic form is \(a x^2 + d xy + c y^2\). The intended result is the finite census in the statement, not a second proof of the classification. The check is the Rust test target above. Unresolved here, and left in Lean: `classification` and `exists_iff_orthogonal` for every \(n \ge 2\) and every nonnegative readout, and nonnegativity of the quadratic form on every integer pair.
+The source is `fm/lean/Math/WitnessedDifference/SignMatrixClassification.lean`, which imports `WitnessedDifference.MixingClassification`. The receipt allows only `propext` and `Quot.sound`. The census assumes the integer operations written in those files: a point is a pair of integers, and the quadratic form is \(a x^2 + d xy + c y^2\). The intended result is the finite census in the statement, not a second proof of the classification. The check is the Rust test target above. Unresolved here, and left in Lean: `classification` and `exists_iff_orthogonal` for every \(n \ge 2\) and every nonnegative readout, and nonnegativity of the quadratic form on every integer pair.
 
 ## Census
 

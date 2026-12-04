@@ -28,7 +28,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:24",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PrimitiveDifference.lean:24",
         "theorem": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
         "axioms": [],
         "evidence_tag": "ran",
@@ -44,7 +44,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:45",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PrimitiveDifference.lean:45",
         "theorem": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl",
         "axioms": [],
         "evidence_tag": "ran",
@@ -86,7 +86,7 @@
     "missing_edge": "Distinguish the no-self policy from a supplied witness. Recover pointing as data only under a declared extraction or direct supply.",
     "evidence_tag": "ran",
     "definition_ref": [
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:12",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PrimitiveDifference.lean:12",
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/codex/02_distinction.md:79"
     ],
     "hypotheses": [
@@ -99,14 +99,14 @@
         {
           "repo": "anomalon",
           "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "blob": "3f4db9ff70f70f2647a0a43c7ceb0d0daaff4d3b",
           "line": 102
         },
         {
           "repo": "proposal_fidelity_protocol_pfp",
           "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "blob": "3f4db9ff70f70f2647a0a43c7ceb0d0daaff4d3b",
           "line": 102
         }
@@ -114,7 +114,7 @@
       "tfq_variant": {
         "repo": "theory_of_finite_quantum_mechanics",
         "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-        "path": "lean4/PrimitiveDifference.lean",
+        "path": "fm/lean/PrimitiveDifference.lean",
         "blob": "57f06fe7f7f68cc3dd4253d03c87cb8bb4a1b498",
         "line": 96
       },
@@ -161,7 +161,7 @@
         "evidence_tag": "inferred",
         "source_refs": [
           "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:prompt/seed_prompt.md:15",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:24",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PrimitiveDifference.lean:24",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp_genesis_bridges/primitive_floor.rs:9"
         ]
       }
@@ -175,7 +175,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PointedInitiality.lean:160",
         "theorem": "WitnessedDifference.PointedInitiality.d2_initial",
         "axioms": [
           "Quot.sound"
@@ -241,8 +241,8 @@
         "next_check": "Supply a designated directed edge and the preserving morphisms. Compare the pointed constructor with the proposed selection on one admissible presentation.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:24",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PrimitiveDifference.lean:24",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PointedInitiality.lean:160",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/floor.rs:270"
         ]
       }
@@ -331,7 +331,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/AdmissionReplay.lean:34",
         "theorem": "OmegaCodex.AdmissionReplay.accepted_iff_history",
         "axioms": [
           "propext"
@@ -349,7 +349,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:50",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/AdmissionReplay.lean:50",
         "theorem": "OmegaCodex.AdmissionReplay.refusal_iff_no_history",
         "axioms": [
           "propext"
@@ -377,7 +377,7 @@
     "missing_edge": "Endogenous generation of the transition menu and invocable witness remains a distinct obligation. The typed replay does not select its own world.",
     "evidence_tag": "ran",
     "definition_ref": [
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/MinimalSeparation.lean:29",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/MinimalSeparation.lean:29",
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:dag/derivations/06_wdp/der_33_omega_admission_replay_wdp_bridge.md:86"
     ],
     "hypotheses": [
@@ -392,8 +392,8 @@
         "next_check": "Define how the chosen edge and carrier enter Regime4. Check one accepting event trace and one refusal from the encoded starting state.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/AdmissionReplay.lean:34",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g07/src/bin/check_admission_replay.rs:5"
         ]
       },
@@ -406,7 +406,7 @@
         "evidence_tag": "inferred",
         "source_refs": [
           "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:lean4/Derivation/Inertia.lean:17",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/AdmissionReplay.lean:34",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g07/src/bin/check_admission_replay.rs:5"
         ]
       }
@@ -420,7 +420,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
         "theorem": "WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant",
         "axioms": [],
         "evidence_tag": "ran",
@@ -436,7 +436,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:75",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:75",
         "theorem": "WitnessedDifference.ComponentReports.decoder_xor_collision",
         "axioms": [],
         "evidence_tag": "ran",
@@ -452,7 +452,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:57",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:57",
         "theorem": "WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision",
         "axioms": [],
         "evidence_tag": "ran",
@@ -479,7 +479,7 @@
     "missing_edge": "Give a typed, hash-bound correspondence between runtime reports and the declared task target. A finite collision does not specify which extra observation can be obtained.",
     "evidence_tag": "ran",
     "definition_ref": [
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:19"
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:19"
     ],
     "tfq_alias_scope_review": {
       "evidence_tag": "ran",
@@ -501,7 +501,7 @@
       "codex_pinned_lean": {
         "repo": "omega_codex",
         "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/WdpBatch3.lean",
+        "path": "fm/lean/WitnessedDifference/WdpBatch3.lean",
         "line": 400,
         "axioms": [
           "propext",
@@ -543,8 +543,8 @@
         "next_check": "Bind one accepted event list to a concrete report and independently specified target. Decide if two replayed histories can share the report and disagree on that target.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/AdmissionReplay.lean:34",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp_standalone_calculi/calculi.rs:202"
         ]
       }
@@ -627,7 +627,7 @@
         "next_check": "Specify the observable pairing and residual for a single rational executable trajectory. Check that its chosen target and one-step residual satisfy the Duhamel premises.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/po/caqd.rs:60"
         ]
@@ -783,7 +783,7 @@
         "next_check": "Choose one common state carrier, report and target. Transport the equality and target-difference witnesses between the two definitions.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
           "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs:42"
         ]
@@ -1099,7 +1099,7 @@
           "ref": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ComponentReports.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
             "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
             "line": 37
           },
@@ -1110,7 +1110,7 @@
           "ref": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ComponentReports.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
             "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
             "line": 57
           },
@@ -1669,7 +1669,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:188",
         "theorem": "WitnessedDifference.ComponentReports.glue_exists_unique",
         "axioms": [
           "Quot.sound"
@@ -1687,7 +1687,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/NaturalSectionHolonomy.lean:518",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:518",
         "theorem": "WitnessedDifference.NaturalSectionHolonomy.squareFlip_no_natural_section",
         "axioms": [],
         "evidence_tag": "ran",
@@ -1723,7 +1723,7 @@
       "evidence_tag": "ran",
       "lean_ref": [
         {
-          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/RelationalRetention.lean:129",
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/RelationalRetention.lean:129",
           "theorem": "WitnessedDifference.RelationalRetention.quotient_successor_representative_independence",
           "axioms": [],
           "evidence_tag": "ran",
@@ -1732,7 +1732,7 @@
           "statement_match": "A labelled successor into a bisimilarity class exists from either representative exactly when it exists from the other."
         },
         {
-          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/RelationalRetention.lean:297",
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/RelationalRetention.lean:297",
           "theorem": "WitnessedDifference.RelationalRetention.stabilized_approximation_iff_bisimilar",
           "axioms": [],
           "evidence_tag": "ran",
@@ -1741,7 +1741,7 @@
           "statement_match": "Under stabilization of the actual descending approximation, the stable relation equals bisimilarity."
         },
         {
-          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/RelationalRetention.lean:318",
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/RelationalRetention.lean:318",
           "theorem": "WitnessedDifference.RelationalRetention.reachability_strict_iff_acyclic",
           "axioms": [],
           "evidence_tag": "ran",
@@ -1764,14 +1764,14 @@
       "statement": "For a supplied deterministic update and readout, agreement after every finite word implies agreement now, is preserved by each update, and contains every readout-respecting relation preserved by updates.",
       "lean_ref": [
         {
-          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/FiniteDistinction.lean:234",
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/FiniteDistinction.lean:234",
           "theorem": "Wd2.poly_word_kernel_agreement",
           "axioms": [],
           "evidence_tag": "ran",
           "tool": "Lean 4.35.0"
         },
         {
-          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/FiniteDistinction.lean:604",
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/FiniteDistinction.lean:604",
           "theorem": "Wd2.rInfinity_coarsest_congruence",
           "axioms": [],
           "evidence_tag": "ran",
@@ -1827,7 +1827,7 @@
         "ref": {
           "repo": "omega_codex",
           "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/ComponentReports.lean",
+          "path": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
           "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
           "line": 188
         },
@@ -1893,7 +1893,7 @@
           "ref": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "path": "fm/lean/Math/WitnessedDifference/RetentionChoices.lean",
             "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
             "line": 58
           },
@@ -1906,7 +1906,7 @@
           "ref": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "path": "fm/lean/Math/WitnessedDifference/RetentionChoices.lean",
             "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
             "line": 164
           },
@@ -1919,7 +1919,7 @@
           "ref": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "path": "fm/lean/Math/WitnessedDifference/RetentionChoices.lean",
             "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
             "line": 116
           },
@@ -1935,7 +1935,7 @@
         "ref": {
           "repo": "omega_codex",
           "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/LegacyObserverAdapters.lean",
+          "path": "fm/lean/WitnessedDifference/LegacyObserverAdapters.lean",
           "blob": "e4cf940ccec12d693866b9b16ac4f131441e7c09",
           "line": 9
         },
@@ -2086,8 +2086,8 @@
         "next_check": "Specify the common carrier and the union cover with its selector. Prove that the compatible local functions define the same target as the global report on one declared task.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:188",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g04/src/holonomy_census.rs:55"
         ]
       },
@@ -2100,7 +2100,7 @@
         "evidence_tag": "inferred",
         "source_refs": [
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:21",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:188",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g04/src/holonomy_census.rs:55"
         ]
       }
@@ -2114,7 +2114,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:140",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:140",
         "theorem": "WitnessedDifference.ExternalWitness.licence_three_distinct",
         "axioms": [],
         "evidence_tag": "ran",
@@ -2130,7 +2130,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:593",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:593",
         "theorem": "WitnessedDifference.ExternalWitness.triad_initial",
         "axioms": [
           "Quot.sound"
@@ -2148,7 +2148,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:342",
         "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
         "axioms": [
           "Quot.sound"
@@ -2175,7 +2175,7 @@
     "missing_edge": "OWE-117. Specify whether the intended witness depends on contrast and supply or derive a licence for an actual invocation. The two-place floor concerns different objects and maps.",
     "evidence_tag": "ran",
     "definition_ref": [
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:79",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:79",
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/GENESIS.md:98"
     ],
     "hypotheses": [
@@ -2190,15 +2190,15 @@
         "next_check": "The established comparison retains directed initiality while excluding a licence on Bool. For a new typed witness, supply the licensor, the directed ends and an invocation grant.",
         "evidence_tag": "ran",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:140",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:140",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs:1",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:344"
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:342",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:344"
         ],
         "formal_application": {
           "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
-          "file": "lean4/WitnessedDifference/ExternalWitness.lean",
+          "file": "fm/lean/Math/WitnessedDifference/ExternalWitness.lean",
           "decl_line": 342,
           "application_line": 344,
           "applies": "WitnessedDifference.PointedInitiality.d2_initial",
@@ -2206,8 +2206,8 @@
             "Quot.sound"
           ],
           "narrow_scope": "Conjunction of directed initiality and impossibility of a licence in any irreflexive licensed relation on Bool.",
-          "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
-          "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:344"
+          "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:342",
+          "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:344"
         }
       }
     ]
@@ -2220,7 +2220,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/WitnessRoleAdapter.lean:27",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/WitnessedDifference/WitnessRoleAdapter.lean:27",
         "theorem": "WitnessedDifference.WitnessRoleAdapter.cross_role_passes_gate_iff_declared",
         "axioms": [
           "propext"
@@ -2262,8 +2262,8 @@
         "next_check": "Define the typed payload of one declared tag adapter. Prove equality and target preservation on one admitted report and refusal on a misbound payload.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/WitnessRoleAdapter.lean:27",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/WitnessedDifference/WitnessRoleAdapter.lean:27",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/chapters/ch02_residuals_witness.rs:106"
         ]
       }
@@ -2277,7 +2277,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697",
         "theorem": "OmegaCodex.PricedObservation.V_bellman",
         "axioms": [
           "propext",
@@ -2296,7 +2296,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:1116",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:1116",
         "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_spec",
         "axioms": [
           "propext",
@@ -2374,14 +2374,14 @@
         {
           "repo": "omega_codex",
           "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "path": "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
           "blob": "0b71f73992cc0f5e303dd92904c67955b36a3c70",
           "line": 96
         },
         {
           "repo": "omega_codex",
           "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/PricedObservation.lean",
+          "path": "fm/lean/Math/InformationTheory/PricedObservation.lean",
           "blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
           "line": 262
         },
@@ -2505,8 +2505,8 @@
         "next_check": "Encode the realized image and target as the initial report and target in one priced instance. Specify exactly which queries split a mixed fiber.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g09/tests/priced_observation_digests.rs:13"
         ]
       },
@@ -2518,8 +2518,8 @@
         "next_check": "Identify one callable authenticated observer with a deterministic outcome and integer cost. Check that the supplied selector corresponds to observations the policy can obtain.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:188",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g09/tests/priced_observation_digests.rs:13"
         ]
       }
@@ -2564,7 +2564,7 @@
         "statement_match": "Matches the Boolean counterexample. The representation recovers the global verdict with both closure flags true, while the local Boolean conjunction differs from it."
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/EditableChordSquare.lean:338",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/EditableChordSquare.lean:338",
         "theorem": "WitnessedDifference.EditableChordSquare.local_false_green_iff",
         "axioms": [
           "propext",
@@ -3026,7 +3026,7 @@
         "next_check": "Exhibit two admitted cases that share the implemented local report and differ on the global validity predicate. Bind the separator to its recorded report.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
           "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
           "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lggr/descent.py:33"
         ]
@@ -3129,7 +3129,7 @@
       "statement": "On the supplied D, Q, q and k, every family obtained by at most k seat replacements (respectively deletions) knows q iff every q-distinct pair in D is separated by at least k+1 member positions of Q.",
       "lean_ref": [
         {
-          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ObserverRedundancy.lean:369",
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean:369",
           "theorem": "WitnessedDifference.ObserverRedundancy.robust_iff",
           "axioms": [
             "propext",
@@ -3139,7 +3139,7 @@
           "evidence_tag": "ran"
         },
         {
-          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ObserverRedundancy.lean:459",
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean:459",
           "theorem": "WitnessedDifference.ObserverRedundancy.deletion_robust_iff",
           "axioms": [
             "propext",
@@ -3167,7 +3167,7 @@
       "lean": {
         "repo": "omega_codex",
         "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
         "blob": "0b71f73992cc0f5e303dd92904c67955b36a3c70",
         "line": 491
       },
@@ -3195,7 +3195,7 @@
         "next_check": "Map two runtime seat observations with authentication and restrictions to the finite presentation maps used by Knows.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:188",
           "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/lean/ResearchInstitutionForces/Joint.lean:35",
           "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/model.py:39"
         ]
@@ -3636,7 +3636,7 @@
         "next_check": "Use one finite evidence request with an admitted outcome and cost. Bind the acquisition result separately to the institution’s evaluation and authorization rules.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697",
           "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/Institution.lean:12",
           "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:witnessed_decisions/institution.py:159"
         ]
@@ -3853,7 +3853,7 @@
           "ref": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean",
             "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
             "line": 172
           },
@@ -3869,7 +3869,7 @@
           "ref": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean",
             "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
             "line": 212
           },
@@ -4380,7 +4380,7 @@
         "next_check": "Specify the report consumed by one PFP checker and the target on candidate states. Test a same-report pair with divergent truth.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
           "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:lean4/FidelityAdequacy.lean:205",
           "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:pfp/use_cases/pfp_proposal.py:48"
         ]
@@ -6457,7 +6457,7 @@
           "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:experiments/lggr_rsi_swarm/generate.py:188",
           "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:code/operations/swarm/domain.py:147",
           "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:code/operations/swarm/evidence_access.py:24",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697"
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697"
         ],
         "aggregate": [
           {
@@ -27618,7 +27618,7 @@
       "rust_tool": "rustc 1.99.0 (b940084d7 2026-09-28)",
       "source_pin_manifest": [
         {
-          "p": "lean4/WitnessedDifference/ComponentReports.lean",
+          "p": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
           "git_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
           "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
@@ -27740,7 +27740,7 @@
           "source": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean",
             "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
             "line": 172
           },
@@ -27754,7 +27754,7 @@
           "source": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean",
             "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
             "line": 212
           },
@@ -27767,7 +27767,7 @@
           "source": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean",
             "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
             "line": 220
           },
@@ -27814,7 +27814,7 @@
           "source": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ContextReflection.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
             "blob": "436a981b5b15ac88bd237aebfea285301d1c44cb",
             "line": 99
           },
@@ -27825,7 +27825,7 @@
           "source": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ContextReflection.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
             "blob": "436a981b5b15ac88bd237aebfea285301d1c44cb",
             "line": 137
           },
@@ -27836,7 +27836,7 @@
           "source": {
             "repo": "omega_codex",
             "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ContextReflection.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ContextReflection.lean",
             "blob": "436a981b5b15ac88bd237aebfea285301d1c44cb",
             "line": 147
           },
@@ -27876,7 +27876,7 @@
             "source": {
               "repo": "omega_codex",
               "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-              "path": "lean4/WitnessedDifference/Obstruction.lean",
+              "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
               "blob": "da17d897ddfb88445e63efb36b1762030dfd33aa",
               "line": 225
             },
@@ -27890,7 +27890,7 @@
             "source": {
               "repo": "omega_codex",
               "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-              "path": "lean4/WitnessedDifference/Obstruction.lean",
+              "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
               "blob": "da17d897ddfb88445e63efb36b1762030dfd33aa",
               "line": 248
             },
@@ -29534,7 +29534,7 @@
         "next_check": "Map one configured seat and operation to a versioned tag permission. Verify the constructed payload and current grant after the nominal gate passes.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/WitnessRoleAdapter.lean:27",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/WitnessedDifference/WitnessRoleAdapter.lean:27",
           "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
           "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
         ]
@@ -29547,7 +29547,7 @@
         "next_check": "Bind the requested read to the actual report and meter. Compare the reported worst-case query cost and billed or rated run cost on a declared basis.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697",
           "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
           "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
         ]
@@ -29560,7 +29560,7 @@
         "next_check": "Fix the authenticated licensor, two endpoints and their artifact binding for one invocation. Show evidence of performance and current authority independently of nominal roles.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:140",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:140",
           "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
           "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
         ]
@@ -29575,7 +29575,7 @@
     "status": "CONDITIONAL",
     "lean_ref": [
       {
-        "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/CHSHNormAdmission.lean:84",
+        "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:fm/lean/CHSHNormAdmission.lean:84",
         "theorem": "CHSHNormAdmission.chsh_le_two_sqrt_two",
         "axioms": [
           "propext",
@@ -29590,7 +29590,7 @@
         "statement_match": "Matches the stated CHSH bound for the supplied real normed space, unit effects, norm-bounded states and parallelogram law."
       },
       {
-        "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/CHSHNormAdmission.lean:173",
+        "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:fm/lean/CHSHNormAdmission.lean:173",
         "theorem": "CHSHNormAdmission.l1_fails_parallelogram",
         "axioms": [
           "propext",
@@ -29631,7 +29631,7 @@
         "source": {
           "repo": "omega_codex",
           "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+          "path": "fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean",
           "blob": "350d58f7241bd1ee1158ebbf939d10b238ccdaff",
           "line": 11
         },
@@ -29684,7 +29684,7 @@
         "evidence_tag": "inferred",
         "source_refs": [
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
-          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/CHSHNormAdmission.lean:84",
+          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:fm/lean/CHSHNormAdmission.lean:84",
           "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:code/rust/src/chsh_norm_admission/tests/replay.rs:19"
         ]
       },
@@ -29697,7 +29697,7 @@
         "evidence_tag": "inferred",
         "source_refs": [
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Algebra.lean:8",
-          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/CHSHNormAdmission.lean:84",
+          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:fm/lean/CHSHNormAdmission.lean:84",
           "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:code/rust/src/chsh_norm_admission/tests/replay.rs:19"
         ]
       }
@@ -29711,7 +29711,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean:92",
         "theorem": "WitnessedDifference.HiddenChordSquare.observation_resolves_iff",
         "axioms": [
           "propext",
@@ -29730,7 +29730,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:179",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:179",
         "theorem": "WitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy",
         "axioms": [
           "propext",
@@ -29749,7 +29749,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:207",
         "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
         "axioms": [
           "propext",
@@ -29777,8 +29777,8 @@
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g08/tests/test_editable_chord_square.rs:571"
     ],
     "definition_ref": [
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:179"
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean:92",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:179"
     ],
     "depends_on": [
       "LGGR",
@@ -29802,7 +29802,7 @@
         "evidence_tag": "inferred",
         "source_refs": [
           "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean:92",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g08/tests/test_editable_chord_square.rs:269"
         ]
       },
@@ -29814,15 +29814,15 @@
         "next_check": "The application is established at the supplied two-state instance. A new graph requires its own finite state space, observers, edit targets and cost model.",
         "evidence_tag": "ran",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean:92",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g08/tests/test_editable_chord_square.rs:269",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:212"
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:212"
         ],
         "formal_application": {
           "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
-          "file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+          "file": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
           "decl_line": 207,
           "application_line": 212,
           "applies": "OmegaCodex.PricedObservation.adaptiveOpt_spec",
@@ -29831,8 +29831,8 @@
             "Quot.sound"
           ],
           "narrow_scope": "The generic optimizer returns the minimum read price in the two-state instance under the two feasibility hypotheses.",
-          "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
-          "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:212"
+          "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+          "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:212"
         }
       }
     ]
@@ -29845,7 +29845,7 @@
     "status": "PROVED",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:138",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PointingExtraction.lean:138",
         "theorem": "WitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice",
         "axioms": [],
         "evidence_tag": "ran",
@@ -29862,7 +29862,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:146",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PointingExtraction.lean:146",
         "theorem": "WitnessedDifference.PointingExtraction.one_occurrence_pointing",
         "axioms": [],
         "evidence_tag": "ran",
@@ -29879,7 +29879,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:185",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PointingExtraction.lean:185",
         "theorem": "WitnessedDifference.PointingExtraction.firstEdge_is_pointing",
         "axioms": [
           "propext",
@@ -29923,8 +29923,8 @@
         "next_check": "Specify a complete enumerated presentation or uniform uniqueness-choice hypothesis for the supplied relation. The initial pointed object assumes the pointing as data.",
         "evidence_tag": "inferred",
         "source_refs": [
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
-          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:138",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PointingExtraction.lean:138",
           "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/supply.rs:1"
         ]
       }
@@ -30293,7 +30293,7 @@
     "status": "OPEN",
     "lean_ref": [
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Core.lean:128",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Core.lean:128",
         "theorem": "WitnessedDifference.sumUniv_div",
         "axioms": [],
         "evidence_tag": "ran",
@@ -30309,7 +30309,7 @@
         }
       },
       {
-        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Probability.lean:30",
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/Probability.lean:30",
         "theorem": "WitnessedDifference.Probability.sum_normalizedMultiplicity",
         "axioms": [],
         "evidence_tag": "ran",
@@ -30325,7 +30325,7 @@
         }
       },
       {
-        "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean:136",
+        "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean:136",
         "theorem": "WitnessedDifference.sumUniv_div",
         "axioms": [
           "propext",
@@ -30364,9 +30364,9 @@
     "missing_edge": "Supply a viable rational finite carrier in the active Codex theorem and prove correspondence with Rust's reduced numerator and denominator for valid indices, positive total, and a sum representable in u64.",
     "evidence_tag": "ran",
     "definition_ref": [
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Core.lean:117",
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Probability.lean:15",
-      "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean:125",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Core.lean:117",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/Probability.lean:15",
+      "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean:125",
       "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/WitnessedDifference/WitnessedDifference/Probability.lean:22"
     ],
     "hypotheses": [

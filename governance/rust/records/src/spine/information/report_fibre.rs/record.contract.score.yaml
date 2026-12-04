@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-12800. Finite horizon: a reversible step whose report loses its fibre. Lean module mirrored: `BlackHoles.ReportFibre` (`lean4/BlackHoles/ReportFibre.lean`): `ReadsBack` (here [`read_back`]...",
+    "purpose": "DER-12800. Finite horizon: a reversible step whose report loses its fibre. Lean module mirrored: `BlackHoles.ReportFibre` (`fm/lean/Math/BlackHoles/ReportFibre.lean`): `ReadsBack` (here [`read_back`]...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "after_step",
@@ -83,9 +83,54 @@
         ]
       },
       "sha256": "2aee3be6daab98152067c28ddf07db909238a7347dc77ecf34ae83b1e7be8295"
+    },
+    {
+      "bytes": 1469,
+      "original_paths": [
+        "code/rust/src/spine/information/report_fibre.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/report_fibre.rs\",\n    \"sha256\": \"354eb1e8c2d5e43c1a8170b9c71f3d4a0b40b5cc8fd51e509f4efa6fc9027f06\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-report_fibre.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-12800. Finite horizon: a reversible step whose report loses its fibre. Lean module mirrored: `BlackHoles.ReportFibre` (`fm/lean/Math/BlackHoles/ReportFibre.lean`): `ReadsBack` (here [`read_back`]...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"after_step\",\n    \"inverse\",\n    \"read_back\",\n    \"reads_back\",\n    \"fibre_sizes\",\n    \"apply_counts\",\n    \"count_box\",\n    \"keeps_mass_on_box\",\n    \"injective_on_box\",\n    \"integer_inverse\",\n    \"mul2\",\n    \"tangle\",\n    \"outside\",\n    \"tangle_is_its_own_inverse_and_hides_the_inside_bit\",\n    \"merge_matrix_keeps_mass_and_merges\",\n    \"hadamard_twice_is_doubling_without_integer_inverse\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/report_fibre.rs",
+          "sha256": "354eb1e8c2d5e43c1a8170b9c71f3d4a0b40b5cc8fd51e509f4efa6fc9027f06"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-report_fibre.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-12800. Finite horizon: a reversible step whose report loses its fibre. Lean module mirrored: `BlackHoles.ReportFibre` (`fm/lean/Math/BlackHoles/ReportFibre.lean`): `ReadsBack` (here [`read_back`]...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "after_step",
+          "inverse",
+          "read_back",
+          "reads_back",
+          "fibre_sizes",
+          "apply_counts",
+          "count_box",
+          "keeps_mass_on_box",
+          "injective_on_box",
+          "integer_inverse",
+          "mul2",
+          "tangle",
+          "outside",
+          "tangle_is_its_own_inverse_and_hides_the_inside_bit",
+          "merge_matrix_keeps_mass_and_merges",
+          "hadamard_twice_is_doubling_without_integer_inverse"
+        ]
+      },
+      "sha256": "b30cfbe3bdcfc4317590c253f1e79a8f241b3ca6fd616550ed2e33ed00442fa7"
     }
   ],
-  "current_contract": "2aee3be6daab98152067c28ddf07db909238a7347dc77ecf34ae83b1e7be8295",
+  "current_contract": "b30cfbe3bdcfc4317590c253f1e79a8f241b3ca6fd616550ed2e33ed00442fa7",
   "current_scoring": "6ba70657405621e55e082d09753439c62997d4f1d8230419f1978405c6a2be4b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

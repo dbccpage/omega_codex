@@ -7,7 +7,7 @@ The seed row is recovery=partial. The claims listed under Still open are pin cla
 
 Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38.
 
-Lean: `lean4/WitnessedDifference/H3DischargeNinth.lean`, namespace `WitnessedDifference.H3DischargeNinth`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeNinth.lean`, namespace `WitnessedDifference.H3DischargeNinth`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_ninth.rs`.
 Test: `code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs`, calling `checks_g10::h3_discharge_ninth::discharge_ninth`.
 

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/AdmitCore.lean",
+  "artifact": "fm/lean/Tfqm/AdmitCore.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/AdmitCore.lean",
+      "path": "fm/lean/Tfqm/AdmitCore.lean",
       "sha256": "c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9",
       "language": "Lean 4"
     },
@@ -59,7 +59,7 @@
       "wrong_arity_not_typed"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/AdmitCore.lean at sha256 c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/AdmitCore.lean at sha256 c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -68,7 +68,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/AdmitCore.lean",
+        "path": "fm/lean/Tfqm/AdmitCore.lean",
         "sha256": "c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9"
       }
     ]
@@ -269,10 +269,89 @@
       "original_paths": [
         "lean4/Tfqm/AdmitCore.lean"
       ]
+    },
+    {
+      "bytes": 1905,
+      "original_paths": [
+        "fm/lean/Tfqm/AdmitCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/AdmitCore.lean\",\n    \"sha256\": \"c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:AdmitCore\",\n  \"symbols\": [\n    \"Kind\",\n    \"Expr\",\n    \"Event\",\n    \"Judg\",\n    \"Regime\",\n    \"Regime.empty\",\n    \"Step\",\n    \"Typed\",\n    \"Holds\",\n    \"Reaches\",\n    \"supply_noop\",\n    \"impose_no_step\",\n    \"self_cut_refused\",\n    \"data_mono\",\n    \"forms_mono\",\n    \"cuts_mono\",\n    \"typed_preserved\",\n    \"holds_preserved\",\n    \"holds_reaches\",\n    \"typed_reaches\",\n    \"endpoints_apart\",\n    \"apart_iff_cut\",\n    \"identification_breaks_law\",\n    \"token_not_typed\",\n    \"twoData\",\n    \"distinct_not_cut\",\n    \"forwardCut\",\n    \"reverse_not_held\",\n    \"empty_not_apart\",\n    \"supply_not_admit\",\n    \"nullary\",\n    \"zero_arity_step\",\n    \"zero_arity_types\",\n    \"readmit_present\",\n    \"regime1\",\n    \"regime2\",\n    \"regime3\",\n    \"regime2_mem0\",\n    \"regime2_mem1\",\n    \"regime3_mem_cut\",\n    \"reaches_example\",\n    \"example_apart\",\n    \"example_admitted_cut\",\n    \"example_typed_cut\",\n    \"wrong_arity_not_typed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/AdmitCore.lean at sha256 c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/AdmitCore.lean\",\n      \"sha256\": \"c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/AdmitCore.lean",
+          "sha256": "c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:AdmitCore",
+        "symbols": [
+          "Kind",
+          "Expr",
+          "Event",
+          "Judg",
+          "Regime",
+          "Regime.empty",
+          "Step",
+          "Typed",
+          "Holds",
+          "Reaches",
+          "supply_noop",
+          "impose_no_step",
+          "self_cut_refused",
+          "data_mono",
+          "forms_mono",
+          "cuts_mono",
+          "typed_preserved",
+          "holds_preserved",
+          "holds_reaches",
+          "typed_reaches",
+          "endpoints_apart",
+          "apart_iff_cut",
+          "identification_breaks_law",
+          "token_not_typed",
+          "twoData",
+          "distinct_not_cut",
+          "forwardCut",
+          "reverse_not_held",
+          "empty_not_apart",
+          "supply_not_admit",
+          "nullary",
+          "zero_arity_step",
+          "zero_arity_types",
+          "readmit_present",
+          "regime1",
+          "regime2",
+          "regime3",
+          "regime2_mem0",
+          "regime2_mem1",
+          "regime3_mem_cut",
+          "reaches_example",
+          "example_apart",
+          "example_admitted_cut",
+          "example_typed_cut",
+          "wrong_arity_not_typed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/AdmitCore.lean at sha256 c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/AdmitCore.lean",
+            "sha256": "c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9"
+          }
+        ]
+      },
+      "sha256": "485d7c1087b3e857e2f1c29cafc0ee45b7cde478748643abeb6ce54c34b97350"
     }
   ],
-  "current_contract": "fa16b78a0fa6d117541a4771600e71c2d43f11c9af22b46e3ae92cbe2bcf27ba",
-  "current_scoring": "0e3ce34bcbbeae95a40cf9b3329f1da47202a0ea316f44dfc7792d0fc972d6ee",
+  "current_contract": "485d7c1087b3e857e2f1c29cafc0ee45b7cde478748643abeb6ce54c34b97350",
+  "current_scoring": "d04546bc77b78055e7a67fba565deb1fc9266afe3dd6307993ecccbd3e83baec",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -429,6 +508,57 @@
       "original_paths": [
         "lean4/Tfqm/AdmitCore.lean"
       ]
+    },
+    {
+      "bytes": 1138,
+      "original_paths": [
+        "fm/lean/Tfqm/AdmitCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/AdmitCore.lean\",\n    \"sha256\": \"c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 289,\n    \"size_bytes\": 9969,\n    \"theorem_count\": 29,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/AdmitCore.lean\",\n      \"sha256\": \"c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/AdmitCore.lean",
+          "sha256": "c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 289,
+          "size_bytes": 9969,
+          "theorem_count": 29,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/AdmitCore.lean",
+            "sha256": "c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9"
+          }
+        ]
+      },
+      "sha256": "d04546bc77b78055e7a67fba565deb1fc9266afe3dd6307993ecccbd3e83baec"
     }
   ]
 }

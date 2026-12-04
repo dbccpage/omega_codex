@@ -357,7 +357,7 @@ mod tests {
                     "env",
                     "lean",
                     "--run",
-                    "lean4/DerivationSources/N09Information/Der9119/Evidence/E15Oracle.lean",
+                    "fm/lean/ProofChecks/DerivationSources/N09Information/Der9119/Evidence/E15Oracle.lean",
                 ])
                 .arg(p)
                 .current_dir(&root)

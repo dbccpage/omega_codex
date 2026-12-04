@@ -84,7 +84,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2Delta1Table (coboundary tables only; no cup square)"
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2Delta1Table (coboundary tables only; no cup square)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same as PFP-30/cup-square-rp2."
@@ -153,7 +153,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Composition.lean:noSignalling_right,noSignalling_left"
+    "ref": "fm/lean/Math/WitnessedDifference/Composition.lean:noSignalling_right,noSignalling_left"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/far-blind-no-signalling."
@@ -170,7 +170,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/hinge-deficit-tetrahedron."
@@ -187,7 +187,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:d2_zero_unrestricted"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean:d2_zero_unrestricted"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/boundary-squares-zero; Omega proves d^2=0 generally (DER-91)."
@@ -204,7 +204,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/cell-orientation-witness."
@@ -239,7 +239,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64)"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean (DER-64)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/holonomy-gauge-conjugation."
@@ -256,7 +256,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+    "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/overlap-odd-cycle."
@@ -273,7 +273,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible,glued_report_unique"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible,glued_report_unique"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/glue-sections."
@@ -343,7 +343,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:gmul,gconj,gnorm; lean4/WitnessedDifference/RationalUnitaryReachability.lean"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:gmul,gconj,gnorm; fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/exact-pair-arithmetic and joint-rank-side-reduction."
@@ -360,7 +360,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:dot,commutation_quotient_dimension"
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:dot,commutation_quotient_dimension"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/commuting-checks."
@@ -377,7 +377,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean (DER-50)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean (DER-50)"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/flow-lp-certificate."
@@ -428,7 +428,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Composition.lean; lean4/WitnessedDifference/PresentationCompletion.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/Composition.lean; fm/lean/Math/WitnessedDifference/PresentationCompletion.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/category-coherence-checks."
@@ -445,7 +445,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RelationalRetention.lean; lean4/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
+    "ref": "fm/lean/Math/WitnessedDifference/RelationalRetention.lean; fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/simulation-squares and PFP-31/squares-on-every-state."
@@ -462,7 +462,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:obstruction_empty_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:obstruction_empty_iff_fiber_constant"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/observed-blocks-loss."
@@ -479,7 +479,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:local_to_global_confluence"
+    "ref": "fm/lean/LocalToGlobalConfluence.lean:local_to_global_confluence"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/positioned-join (DER-89)."
@@ -496,7 +496,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/first-separation-minima; counts differ in form from Omega's."
@@ -513,7 +513,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisConstruction.lean:literal_supply_replay"
+    "ref": "fm/lean/WitnessedDifference/GenesisConstruction.lean:literal_supply_replay"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-30/bare-inscription."
@@ -530,7 +530,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/logic-proof-checks."
@@ -547,7 +547,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-30/program-run-checks."
@@ -635,7 +635,7 @@
    ],
    "dag_attach": [],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/FiniteHermitianization.lean"
+    "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean"
    ],
    "est_decls": 10,
    "value": "medium",

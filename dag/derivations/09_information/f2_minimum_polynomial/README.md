@@ -1,4 +1,4 @@
-> Moved: `MinimumPolynomial.lean` now lives at [lean4/WitnessedDifference/F2/MinimumPolynomial.lean](../../../../lean4/WitnessedDifference/F2/MinimumPolynomial.lean) (module `WitnessedDifference.F2.MinimumPolynomial`, a `WitnessedDifference` Lake root).
+> Moved: `MinimumPolynomial.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean](../../../../lean4/WitnessedDifference/F2/MinimumPolynomial.lean) (module `WitnessedDifference.F2.MinimumPolynomial`, a `WitnessedDifference` Lake root).
 
 # DER-9133 · F2 local minima and Horner derivatives
 

@@ -216,7 +216,7 @@
   },
   {
    "module": "GaussIntKernel",
-   "source": "lean4/GaussIntKernel.lean",
+   "source": "fm/lean/Math/NumberTheory/GaussIntKernel.lean",
    "sha256": "a69328ae095b07a576f818b4eb4f19aef93ad9090840d44258f31566ad67d1ce",
    "exit_code": 0,
    "seconds": 15.36
@@ -230,7 +230,7 @@
   },
   {
    "module": "FreeLinearization",
-   "source": "lean4/FreeLinearization.lean",
+   "source": "fm/lean/Math/LinearAlgebra/FreeLinearization.lean",
    "sha256": "df797ac754faae1dd75b73b4f1447a7cb7ec5b0e74db3ca805fecd98a34dc03e",
    "exit_code": 0,
    "axioms": {
@@ -291,7 +291,7 @@
   },
   {
    "module": "IrreversibleFork",
-   "source": "lean4/IrreversibleFork.lean",
+   "source": "fm/lean/Math/QuantumInfo/IrreversibleFork.lean",
    "sha256": "de5e5f49b8a7331c5b47332a17f271d9de19b7cd4364e7efe319b53aff075f12",
    "exit_code": 0,
    "axioms": {
@@ -309,7 +309,7 @@
   },
   {
    "module": "ContinuousDynamicsFork",
-   "source": "lean4/ContinuousDynamicsFork.lean",
+   "source": "fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean",
    "sha256": "135a00f4b383fbdc849d9acd1cd61ee738bfd656be50fe2b490db89041c8e36b",
    "exit_code": 0,
    "axioms": {
@@ -622,7 +622,7 @@
   },
   {
    "module": "HWKernel",
-   "source": "lean4/HWKernel.lean",
+   "source": "fm/lean/Math/Algebra/HWKernel.lean",
    "sha256": "de495ad4e6a259383fb7932d8877a6962feca321c0f1f1211ae51b56de24e04b",
    "exit_code": 0,
    "axioms": {
@@ -831,7 +831,7 @@
   },
   {
    "module": "Imported.CoordinateWiseAdditivity.PrimitiveDifference",
-   "source": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
+   "source": "fm/lean/Math/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
    "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
    "exit_code": 0
   },
@@ -1623,7 +1623,7 @@
   },
   {
    "module": "Imported.L1ObstructionFramework.LpCochains",
-   "source": "lean4/Imported/L1ObstructionFramework/LpCochains.lean",
+   "source": "fm/lean/Math/Imported/L1ObstructionFramework/LpCochains.lean",
    "sha256": "f427a59ab5210a9c67144b5dc12bc249c46f1513715369014003a1708777b7f9",
    "exit_code": 0
   },
@@ -1665,7 +1665,7 @@
   },
   {
    "module": "Imported.WitnessedDifference.WitnessedDifference.Core",
-   "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
+   "source": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
    "sha256": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd",
    "exit_code": 0
   },

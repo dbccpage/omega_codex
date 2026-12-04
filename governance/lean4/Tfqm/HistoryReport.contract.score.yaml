@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HistoryReport.lean",
+  "artifact": "fm/lean/Math/Tfqm/HistoryReport.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HistoryReport.lean",
+      "path": "fm/lean/Math/Tfqm/HistoryReport.lean",
       "sha256": "420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "instance_split"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HistoryReport.lean at sha256 420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HistoryReport.lean at sha256 420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,13 +36,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HistoryReport.lean",
+        "path": "fm/lean/Math/Tfqm/HistoryReport.lean",
         "sha256": "420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f"
       }
     ]
   },
-  "current_contract": "e9c453cf1f18c42b0f7842057733af7e8148d71366ec352a70cd8aa9e782e2f3",
-  "current_scoring": "f40ef1781f8231522c6dfc25e1d21dd8459c3bb0957c1d188db0bd4d684e195a",
+  "current_contract": "187328ce26d69802ab708fc743e9c441b99edf3ce6c627c91f0eb4746c4cbb50",
+  "current_scoring": "83960cc01eab8b85ed882131789ef988bbf052b1ac2f9978431a2c8f7ffe5677",
   "contract_history": [
     {
       "sha256": "2721e40828b437545ec95f39ce089aaf94e76b9bdedd5fe3fca598026bdc65fc",
@@ -172,6 +172,53 @@
       "original_paths": [
         "lean4/Tfqm/HistoryReport.lean"
       ]
+    },
+    {
+      "bytes": 1406,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HistoryReport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HistoryReport.lean\",\n    \"sha256\": \"420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HistoryReport\",\n  \"symbols\": [\n    \"ReportImage\",\n    \"imageReport\",\n    \"FiberConstant\",\n    \"FactorsOnImage\",\n    \"fiberConstant_of_factors\",\n    \"factors_of_fiberConstant_of_selector\",\n    \"selector_exists\",\n    \"history_report_criterion\",\n    \"factor_unique_on_image\",\n    \"not_factors_of_split\",\n    \"off_image_not_unique\",\n    \"extension_unique_of_surjective\",\n    \"instance_split\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/HistoryReport.lean at sha256 420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HistoryReport.lean\",\n      \"sha256\": \"420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HistoryReport.lean",
+          "sha256": "420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HistoryReport",
+        "symbols": [
+          "ReportImage",
+          "imageReport",
+          "FiberConstant",
+          "FactorsOnImage",
+          "fiberConstant_of_factors",
+          "factors_of_fiberConstant_of_selector",
+          "selector_exists",
+          "history_report_criterion",
+          "factor_unique_on_image",
+          "not_factors_of_split",
+          "off_image_not_unique",
+          "extension_unique_of_surjective",
+          "instance_split"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HistoryReport.lean at sha256 420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HistoryReport.lean",
+            "sha256": "420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f"
+          }
+        ]
+      },
+      "sha256": "187328ce26d69802ab708fc743e9c441b99edf3ce6c627c91f0eb4746c4cbb50"
     }
   ],
   "scoring_history": [
@@ -323,6 +370,57 @@
       "original_paths": [
         "lean4/Tfqm/HistoryReport.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HistoryReport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HistoryReport.lean\",\n    \"sha256\": \"420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 125,\n    \"size_bytes\": 6112,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HistoryReport.lean\",\n      \"sha256\": \"420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HistoryReport.lean",
+          "sha256": "420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 125,
+          "size_bytes": 6112,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HistoryReport.lean",
+            "sha256": "420e89ea7590479d90d1a16e9cea9b70f634e5dfc18d283397143f8c06773c0f"
+          }
+        ]
+      },
+      "sha256": "83960cc01eab8b85ed882131789ef988bbf052b1ac2f9978431a2c8f7ffe5677"
     }
   ],
   "legacy_paths": {

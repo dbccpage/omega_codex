@@ -18,7 +18,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18, generic no-return under strict measure; related, not this countermodel)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return (DER-18, generic no-return under strict measure; related, not this countermodel)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Minimal witness that adding one size-lowering change kills the seventh/ninth no-return law; pairs with DER-18 as the 'measure not strict' boundary."
@@ -137,7 +137,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker, nonreify_data_preserved_on_dup (DER-09 silent refusal leaves state unchanged)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:silent_eq_metaMarker, nonreify_data_preserved_on_dup (DER-09 silent refusal leaves state unchanged)"
    },
    "verdict": "REFERENCE",
    "reason": "Invariant holds by construction of Step; DER-09 already covers state-unchanged refusal."
@@ -172,7 +172,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean (DER-09 five-mode refusal; no memory/override mode)"
+    "ref": "fm/lean/RetentionAndRefusal.lean (DER-09 five-mode refusal; no memory/override mode)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A sixth refusal mode: memory turns refusal into delayed performance, so a recorded refusal changes later reachability; fits H3V-04 ObstructionReadings."
@@ -206,7 +206,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70 budget conservation initial = remaining + spent)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean (DER-70 budget conservation initial = remaining + spent)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same conservation identity as DER-70 on a different step relation; no new content."
@@ -223,7 +223,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean (DER-70)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Shows a written budget is a cut-off on path length, not new reachability; cite on DER-70 as a boundary row."
@@ -257,7 +257,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean (DER-39 behavioral equivalence; no local-record readout)"
+    "ref": "fm/lean/BehavioralQuotient.lean (DER-39 behavioral equivalence; no local-record readout)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A readout-induced sameness strictly coarser than both structural ones; small decide-based module."
@@ -274,7 +274,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean (DER-35/DER-39 greatest bisimulation quotient)"
+    "ref": "fm/lean/BehavioralQuotient.lean (DER-35/DER-39 greatest bisimulation quotient)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Witness that a local-readout sameness is not a congruence for removal, hence not a bisimulation; links readouts to Omega's behavioral quotient."
@@ -292,7 +292,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (count aggregate of the sixteenth; order-free)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean (count aggregate of the sixteenth; order-free)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Count readout does not determine enabled admissions once order matters: a 2-element unfaithfulness witness for the AdmissionCount aggregate."
@@ -327,7 +327,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Totals, Step (aggregate model without swap or parity lemma)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:Totals, Step (aggregate model without swap or parity lemma)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Parity invariant plus a one-step involution shortcut; drops straight onto Omega's aggregate Totals model."
@@ -344,7 +344,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
    },
    "verdict": "DUPLICATE",
    "reason": "Same aggregate-minimum shape as Omega's potential_is_exact_aggregate_minimum; only the swap invariance is new (covered above)."
@@ -491,7 +491,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+    "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
     "docs/wdp_obstruction_protocol_witnesses_verification.json",
     "dag node DER-new (obstruction protocol countermodels)"
    ],

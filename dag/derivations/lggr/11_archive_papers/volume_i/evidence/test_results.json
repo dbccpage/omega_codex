@@ -20,7 +20,7 @@
       "sha256_lf": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
     },
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
     },
     {

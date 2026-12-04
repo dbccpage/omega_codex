@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+      "file": "fm/lean/DyadicThreadTopologyPrices.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DyadicThreadTopologyPrices",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",
@@ -99,8 +99,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (formal abelian-group and modular-character separations on the dyadic dual tower; imports FiniteToContinuum.DyadicDualThreads; dependencies within propext and Quot.sound): equips compatible character threads Thread with levelwise abelian group laws (Thread.ext, addThread_assoc, addThread_comm, zeroThread_add, add_zeroThread, add_negThread, negThread_add), establishes intThread : Int -> Thread as an injective group homomorphism (intThread_zero, intThread_add, intThread_neg, intThread_injective) whose image subgroup IsIntegerThread excludes thirdThread while matching every finite prefix 0..N (not_isIntegerThread_thirdThread, thirdThread_prefix_indistinguishable), and compares TwoAdicContinuous vs DiscreteContinuous modular additive characters ModChar M, showing every dyadic character ModChar (2^k) is TwoAdicContinuous (dyadicModChar_twoAdicContinuous), every TwoAdicContinuous character in ModChar 3 vanishes (twoAdicContinuous_mod3_trivial), and mod3Generator : ModChar 3 is a nontrivial discrete character failing TwoAdicContinuous (mod3Generator_one, not_twoAdicContinuous_mod3Generator, owe47_two_terms_prices_summary), retiring both dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms on OWE-47 as NEEDED DER-14703. Integer-only Rust replay checks dyadic prefixes up to n = 16 (2^16 = 65,536) and enumerates Hom_2adic(Z, Z/M) vs Hom_discrete(Z, Z/M) across M = 1..=16 (48 2-adic vs 136 discrete, 88 discrete-only).",
-  "statement_sha256": "f8b675dbfb2b4e7be4efad87c68c451c5676dd9c45178893529b2b6b286cbdc7",
+  "statement": "In fm/lean/DyadicThreadTopologyPrices.lean (formal abelian-group and modular-character separations on the dyadic dual tower; imports FiniteToContinuum.DyadicDualThreads; dependencies within propext and Quot.sound): equips compatible character threads Thread with levelwise abelian group laws (Thread.ext, addThread_assoc, addThread_comm, zeroThread_add, add_zeroThread, add_negThread, negThread_add), establishes intThread : Int -> Thread as an injective group homomorphism (intThread_zero, intThread_add, intThread_neg, intThread_injective) whose image subgroup IsIntegerThread excludes thirdThread while matching every finite prefix 0..N (not_isIntegerThread_thirdThread, thirdThread_prefix_indistinguishable), and compares TwoAdicContinuous vs DiscreteContinuous modular additive characters ModChar M, showing every dyadic character ModChar (2^k) is TwoAdicContinuous (dyadicModChar_twoAdicContinuous), every TwoAdicContinuous character in ModChar 3 vanishes (twoAdicContinuous_mod3_trivial), and mod3Generator : ModChar 3 is a nontrivial discrete character failing TwoAdicContinuous (mod3Generator_one, not_twoAdicContinuous_mod3Generator, owe47_two_terms_prices_summary), retiring both dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms on OWE-47 as NEEDED DER-14703. Integer-only Rust replay checks dyadic prefixes up to n = 16 (2^16 = 65,536) and enumerates Hom_2adic(Z, Z/M) vs Hom_discrete(Z, Z/M) across M = 1..=16 (48 2-adic vs 136 discrete, 88 discrete-only).",
+  "statement_sha256": "e952969ab48843e8dcbfb4be5c7728fa1d7c46633c420615d1fb21afa4a83f49",
   "status_detail": "DERIVED_CONDITIONALLY",
   "subjects": [
     {

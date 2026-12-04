@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GleasonBoundaryWitnesses.lean",
+  "artifact": "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GleasonBoundaryWitnesses.lean",
+      "path": "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean",
       "sha256": "d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9",
       "language": "Lean 4"
     },
@@ -41,7 +41,7 @@
       "tightness_separation"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GleasonBoundaryWitnesses.lean at sha256 d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean at sha256 d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -50,7 +50,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GleasonBoundaryWitnesses.lean",
+        "path": "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean",
         "sha256": "d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9"
       }
     ]
@@ -247,10 +247,71 @@
       "original_paths": [
         "lean4/Tfqm/GleasonBoundaryWitnesses.lean"
       ]
+    },
+    {
+      "bytes": 1969,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean\",\n    \"sha256\": \"d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GleasonBoundaryWitnesses\",\n  \"symbols\": [\n    \"pureStateProfile\",\n    \"psdWitnessProfile\",\n    \"psdWitnessRay\",\n    \"psdWitnessRay_nonZero\",\n    \"psdWitness_close\",\n    \"psdWitness_readings_mem_unit\",\n    \"psdWitness_trace\",\n    \"psdWitness_reproduces_readings\",\n    \"psdWitness_negative_ray\",\n    \"pureState_nonneg\",\n    \"bounded_readings_do_not_certify_positivity\",\n    \"IsUniformlyTightFamily\",\n    \"IsUniformlyTightFamily.member_tight\",\n    \"geomWeight\",\n    \"geomWeight_nonneg\",\n    \"compressionTrace_geomWeight\",\n    \"compressionTrace_basisEscapeState\",\n    \"fixedEscapeFamily\",\n    \"shrinkingEscapeFamily\",\n    \"compressionTrace_fixedEscapeFamily\",\n    \"compressionTrace_shrinkingEscapeFamily\",\n    \"half_pow_mem\",\n    \"fixedEscapeFamily_member_tight\",\n    \"fixedEscapeFamily_not_uniformlyTight\",\n    \"shrinkingEscapeFamily_uniform_bound\",\n    \"shrinkingEscapeFamily_uniformlyTight\",\n    \"tightness_separation\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean at sha256 d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean\",\n      \"sha256\": \"d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean",
+          "sha256": "d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GleasonBoundaryWitnesses",
+        "symbols": [
+          "pureStateProfile",
+          "psdWitnessProfile",
+          "psdWitnessRay",
+          "psdWitnessRay_nonZero",
+          "psdWitness_close",
+          "psdWitness_readings_mem_unit",
+          "psdWitness_trace",
+          "psdWitness_reproduces_readings",
+          "psdWitness_negative_ray",
+          "pureState_nonneg",
+          "bounded_readings_do_not_certify_positivity",
+          "IsUniformlyTightFamily",
+          "IsUniformlyTightFamily.member_tight",
+          "geomWeight",
+          "geomWeight_nonneg",
+          "compressionTrace_geomWeight",
+          "compressionTrace_basisEscapeState",
+          "fixedEscapeFamily",
+          "shrinkingEscapeFamily",
+          "compressionTrace_fixedEscapeFamily",
+          "compressionTrace_shrinkingEscapeFamily",
+          "half_pow_mem",
+          "fixedEscapeFamily_member_tight",
+          "fixedEscapeFamily_not_uniformlyTight",
+          "shrinkingEscapeFamily_uniform_bound",
+          "shrinkingEscapeFamily_uniformlyTight",
+          "tightness_separation"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean at sha256 d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean",
+            "sha256": "d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9"
+          }
+        ]
+      },
+      "sha256": "79170503dcade1c441935f4d362f86791c290b4e8588b8c3b4ce5e8508f07fe8"
     }
   ],
-  "current_contract": "cd772eb1dc23bfa186a13cfa68091bc11afc73f9de0b4caeb73d16792bf7f80d",
-  "current_scoring": "0a962a76b2d53d052aa1b86f425cfc809aac81bc86f5a11437db2cdd668c2d9c",
+  "current_contract": "79170503dcade1c441935f4d362f86791c290b4e8588b8c3b4ce5e8508f07fe8",
+  "current_scoring": "7e013cc0f1482e57b0fa3d6c937d2071c60cf0afb0a338178d3c000fd4d86628",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -417,6 +478,57 @@
       "original_paths": [
         "lean4/Tfqm/GleasonBoundaryWitnesses.lean"
       ]
+    },
+    {
+      "bytes": 1179,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean\",\n    \"sha256\": \"d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 245,\n    \"size_bytes\": 12398,\n    \"theorem_count\": 20,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 27\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean\",\n      \"sha256\": \"d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean",
+          "sha256": "d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 245,
+          "size_bytes": 12398,
+          "theorem_count": 20,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 27
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/GleasonBoundaryWitnesses.lean",
+            "sha256": "d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9"
+          }
+        ]
+      },
+      "sha256": "7e013cc0f1482e57b0fa3d6c937d2071c60cf0afb0a338178d3c000fd4d86628"
     }
   ]
 }

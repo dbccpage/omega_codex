@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
+      "file": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
       "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/evidence/execution/lean_receipt.json",
@@ -73,8 +73,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean (LGGR-PIV-M2 to LGGR-PIV-M5 on finite data; no imports). One last-stage element pulls back along a finite list of maps to a nonempty compatible thread of length maps.length + 1 (buildList_ne_nil, build_getLast, build_length, build_compat, finite_chain_thread); the stage values satisfy 3 x_n + 1 = (-2)^n and the step congruence (sub_three_mul, xAt_step, two_pow_dvd_neg_two_pow, finite_stage_closed_form, finite_stage_solution); no integer satisfies the divisibility for every n >= 1 (nat_lt_two_pow, dvd_natAbs_lt_zero, no_integral_global_lift). No 2-adic limit object is constructed; LGGR-PIV-M1 and LGGR-PIV-M8 are not formalized.",
-  "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+  "statement": "In fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean (LGGR-PIV-M2 to LGGR-PIV-M5 on finite data; no imports). One last-stage element pulls back along a finite list of maps to a nonempty compatible thread of length maps.length + 1 (buildList_ne_nil, build_getLast, build_length, build_compat, finite_chain_thread); the stage values satisfy 3 x_n + 1 = (-2)^n and the step congruence (sub_three_mul, xAt_step, two_pow_dvd_neg_two_pow, finite_stage_closed_form, finite_stage_solution); no integer satisfies the divisibility for every n >= 1 (nat_lt_two_pow, dvd_natAbs_lt_zero, no_integral_global_lift). No 2-adic limit object is constructed; LGGR-PIV-M1 and LGGR-PIV-M8 are not formalized.",
+  "statement_sha256": "f919373b604264736e1ed5b64214bc0fa66dd4527ea930c2f353c476649508da",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

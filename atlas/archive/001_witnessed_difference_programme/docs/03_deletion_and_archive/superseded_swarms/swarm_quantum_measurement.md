@@ -200,7 +200,7 @@ measurement have all been consistently rebuilt around that false record.
 Python uses the existing chain-shaped documentary hierarchy; the native owner
 also supports checked finite DAGs.
 
-`lean4/WitnessedDifference/InstrumentRepeatability.lean` compiles six standalone
+`fm/lean/Math/WitnessedDifference/InstrumentRepeatability.lean` compiles six standalone
 theorems without admitted proofs. It formalizes finite Gaussian-rational norm
 zero detection (positive common denominators), finite nonnegative zero sums,
 matrix-entry zero separation, and the requirement that every required

@@ -22,17 +22,17 @@
     "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_local_quotient -- --nocapture"
   },
   "source_sha256_lf": {
-    "lean4/WitnessedDifference/LggrILocalQuotient.lean": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
+    "fm/lean/WitnessedDifference/LggrILocalQuotient.lean": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
     "code/rust/src/spine/information/lggr_local_quotient.rs": "9f88dbaed2cc11cd256f823275e1fcc6a64eb8fe742c6bcdafc8d6ccfeccf63a",
     "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs": "b592440b573fb34d9b48c10bada61f22b35707e3e207bc8df6475b0d306d8996",
     "dag/derivations/09_information/der_9108/evidence/E4Oracle.lean": "f1a326dcfe603b954b578452d7909eab7822eda0ff2440c8557da1b7c65abee5",
     "dag/derivations/09_information/der_9108/evidence/comparison.tsv": "c964e3ed71e10406ba0663066c7f49f51f94f78774dfa530f795850cf61d6834",
     "dag/derivations/09_information/der_9108/evidence/theorem_types.txt": "157ebea5d259e8cf7e446b821d94f779afd70f8285ed3fe0a5ce03951dbc5e7b",
-    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
-    "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+    "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+    "fm/lean/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
     "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "code/rust/src/spine/distinction.rs": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830"
   },
   "log_sha256": "9719b6cc4bc15cec329d747093430613b57a016a75ddde9a8636bfd7b680101c",

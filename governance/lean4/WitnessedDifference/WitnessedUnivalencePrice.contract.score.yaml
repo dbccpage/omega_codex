@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+      "path": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
       "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WitnessedUnivalencePrice.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+        "path": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
         "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/WitnessedUnivalencePrice.lean (350 lines, 15472 bytes): 21 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean (350 lines, 15472 bytes): 21 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -122,10 +122,74 @@
         ]
       },
       "sha256": "ec1d9d332f0bc8e759774d363d97a3e49d8ee4c583b8fea54f7d701c08ce471d"
+    },
+    {
+      "bytes": 2003,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean\",\n    \"sha256\": \"a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/WitnessedUnivalencePrice.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean\",\n      \"sha256\": \"a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean (350 lines, 15472 bytes): 21 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"IsPropPath\",\n    \"IsSetPres\",\n    \"isPropPath_iff_subsingleton\",\n    \"isSetPres_iff_aut_trivial\",\n    \"isPropPath_of_isSetPres_left\",\n    \"isSetPres_iff_of_wpath\",\n    \"unitObs\",\n    \"unitPres\",\n    \"isSetPres_unitPres\",\n    \"asymTwoObs\",\n    \"bij_fwd_injective\",\n    \"asymTwoPres\",\n    \"isSetPres_asymTwoPres\",\n    \"not_isSetPres_xorPres\",\n    \"not_isSetPres_offImagePres\",\n    \"wpathUnivalenceBij\",\n    \"wpathUnivalence_id\",\n    \"wpathUnivalence_comp\",\n    \"wpathUnivalence_inv\",\n    \"xorPres_wpath_two_elements\",\n    \"bundledOfEq\",\n    \"bundledOfEq_rfl\",\n    \"bundledOfEq_injective\",\n    \"HostEqUnivalentAt\",\n    \"HostEqUnivalenceOnClass\",\n    \"bundledOfEq_surjective_self_iff_isSetPres\",\n    \"not_hostEqUnivalentAt_xorPres\",\n    \"not_hostEqUnivalentAt_offImagePres\",\n    \"hostEqUnivalent_diag_iff_all_isSetPres\",\n    \"hostEqUnivalenceOnClass_iff_rigid_discrete\",\n    \"not_global_hostEqUnivalence\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
+          "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WitnessedUnivalencePrice.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
+            "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean (350 lines, 15472 bytes): 21 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "IsPropPath",
+          "IsSetPres",
+          "isPropPath_iff_subsingleton",
+          "isSetPres_iff_aut_trivial",
+          "isPropPath_of_isSetPres_left",
+          "isSetPres_iff_of_wpath",
+          "unitObs",
+          "unitPres",
+          "isSetPres_unitPres",
+          "asymTwoObs",
+          "bij_fwd_injective",
+          "asymTwoPres",
+          "isSetPres_asymTwoPres",
+          "not_isSetPres_xorPres",
+          "not_isSetPres_offImagePres",
+          "wpathUnivalenceBij",
+          "wpathUnivalence_id",
+          "wpathUnivalence_comp",
+          "wpathUnivalence_inv",
+          "xorPres_wpath_two_elements",
+          "bundledOfEq",
+          "bundledOfEq_rfl",
+          "bundledOfEq_injective",
+          "HostEqUnivalentAt",
+          "HostEqUnivalenceOnClass",
+          "bundledOfEq_surjective_self_iff_isSetPres",
+          "not_hostEqUnivalentAt_xorPres",
+          "not_hostEqUnivalentAt_offImagePres",
+          "hostEqUnivalent_diag_iff_all_isSetPres",
+          "hostEqUnivalenceOnClass_iff_rigid_discrete",
+          "not_global_hostEqUnivalence"
+        ]
+      },
+      "sha256": "467b8193551191f02f3fdab1df34209d1aabbeea49c2b69b4d3e99463e0d43a8"
     }
   ],
-  "current_contract": "ec1d9d332f0bc8e759774d363d97a3e49d8ee4c583b8fea54f7d701c08ce471d",
-  "current_scoring": "c4b3c76f5881744615a53a0fa49df988eaa204e84ba3f5afc8193ae58b440bcb",
+  "current_contract": "467b8193551191f02f3fdab1df34209d1aabbeea49c2b69b4d3e99463e0d43a8",
+  "current_scoring": "105252097ef7aa31eb91cc688630ae5eb1d8decb514b5995e73a2c4125d373d6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -179,6 +243,56 @@
         "score_token": null
       },
       "sha256": "c4b3c76f5881744615a53a0fa49df988eaa204e84ba3f5afc8193ae58b440bcb"
+    },
+    {
+      "bytes": 1064,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean\",\n    \"sha256\": \"a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean\",\n      \"sha256\": \"a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 10,\n    \"line_count\": 350,\n    \"size_bytes\": 15472,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
+          "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
+            "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 10,
+          "line_count": 350,
+          "size_bytes": 15472,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "105252097ef7aa31eb91cc688630ae5eb1d8decb514b5995e73a2c4125d373d6"
     }
   ]
 }

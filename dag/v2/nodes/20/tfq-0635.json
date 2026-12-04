@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
+      "file": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.OriginalGenesisObserver",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_original_genesis_observer_verification.json",

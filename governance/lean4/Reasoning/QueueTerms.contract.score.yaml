@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/QueueTerms.lean",
+  "artifact": "fm/lean/Math/Reasoning/QueueTerms.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/QueueTerms.lean",
+      "path": "fm/lean/Math/Reasoning/QueueTerms.lean",
       "sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/QueueTerms.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/QueueTerms.lean",
+        "path": "fm/lean/Math/Reasoning/QueueTerms.lean",
         "sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/QueueTerms.lean (66 lines, 2865 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/QueueTerms.lean (66 lines, 2865 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -74,10 +74,50 @@
         ]
       },
       "sha256": "ccb153e338a2976084cad26e11b1ecbe0366953d5c08bd0e9f753656ceadfd28"
+    },
+    {
+      "bytes": 1193,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/QueueTerms.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/QueueTerms.lean\",\n    \"sha256\": \"97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/QueueTerms.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/QueueTerms.lean\",\n      \"sha256\": \"97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/QueueTerms.lean (66 lines, 2865 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"disagreement_has_admissible_model\",\n    \"successful_action_survives\",\n    \"distinct_readouts\",\n    \"readout_deletion_models\",\n    \"unique_partner\",\n    \"compare_on_two\",\n    \"transport_link\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/QueueTerms.lean",
+          "sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/QueueTerms.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/QueueTerms.lean",
+            "sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/QueueTerms.lean (66 lines, 2865 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "disagreement_has_admissible_model",
+          "successful_action_survives",
+          "distinct_readouts",
+          "readout_deletion_models",
+          "unique_partner",
+          "compare_on_two",
+          "transport_link"
+        ]
+      },
+      "sha256": "1513dfa077a452409fe673bb42e195141da50d3a50ceafb4608d41d90700e2b9"
     }
   ],
-  "current_contract": "ccb153e338a2976084cad26e11b1ecbe0366953d5c08bd0e9f753656ceadfd28",
-  "current_scoring": "ac95792fb701df60abc2c2818cd0daac2407c203aad3c27e35504836f2b98979",
+  "current_contract": "1513dfa077a452409fe673bb42e195141da50d3a50ceafb4608d41d90700e2b9",
+  "current_scoring": "3e13b70ec10b6f7c88a647edd9ab1b7bd9d8d6c5bfa798fa3f800cd81896c515",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -131,6 +171,56 @@
         "score_token": null
       },
       "sha256": "ac95792fb701df60abc2c2818cd0daac2407c203aad3c27e35504836f2b98979"
+    },
+    {
+      "bytes": 1012,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/QueueTerms.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/QueueTerms.lean\",\n    \"sha256\": \"97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/QueueTerms.lean\",\n      \"sha256\": \"97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 66,\n    \"size_bytes\": 2865,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/QueueTerms.lean",
+          "sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/QueueTerms.lean",
+            "sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 66,
+          "size_bytes": 2865,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3e13b70ec10b6f7c88a647edd9ab1b7bd9d8d6c5bfa798fa3f800cd81896c515"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/ClosedTriangleEvidence.lean",
+  "artifact": "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/ClosedTriangleEvidence.lean",
+      "path": "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean",
       "sha256": "a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/ClosedTriangleEvidence.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/ClosedTriangleEvidence.lean",
+        "path": "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean",
         "sha256": "a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/ClosedTriangleEvidence.lean (126 lines, 3338 bytes): 8 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean (126 lines, 3338 bytes): 8 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -90,10 +90,58 @@
         ]
       },
       "sha256": "b508b063e3c864709f8705579bbbd1c521e6c068b082d6ff116d7239398a4a35"
+    },
+    {
+      "bytes": 1340,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean\",\n    \"sha256\": \"a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/ClosedTriangleEvidence.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean\",\n      \"sha256\": \"a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean (126 lines, 3338 bytes): 8 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"iabs\",\n    \"iabs_neg\",\n    \"iabs_add\",\n    \"iabs_three\",\n    \"face\",\n    \"l1\",\n    \"l1_ge_face\",\n    \"distance_at_least\",\n    \"meet_neg\",\n    \"meet_nonneg\",\n    \"absInt\",\n    \"triangleD0\",\n    \"triangleL1Residual\",\n    \"filledTriangleD1\",\n    \"filled_triangle_closure_vs_budget_exactness\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean",
+          "sha256": "a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/ClosedTriangleEvidence.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean",
+            "sha256": "a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean (126 lines, 3338 bytes): 8 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "iabs",
+          "iabs_neg",
+          "iabs_add",
+          "iabs_three",
+          "face",
+          "l1",
+          "l1_ge_face",
+          "distance_at_least",
+          "meet_neg",
+          "meet_nonneg",
+          "absInt",
+          "triangleD0",
+          "triangleL1Residual",
+          "filledTriangleD1",
+          "filled_triangle_closure_vs_budget_exactness"
+        ]
+      },
+      "sha256": "5345cd91bfa9ed7bef6a564d6e5c1763531c96da3e9841130c270468d2c8e183"
     }
   ],
-  "current_contract": "b508b063e3c864709f8705579bbbd1c521e6c068b082d6ff116d7239398a4a35",
-  "current_scoring": "46b6a6f13f15d68cc8fc55deb3aae2e9530841d00b47a7eb36ea91e0e2143d4c",
+  "current_contract": "5345cd91bfa9ed7bef6a564d6e5c1763531c96da3e9841130c270468d2c8e183",
+  "current_scoring": "c05eb4f5af899d9ef475b300743aa5fd5a0459d2b26c93f629c74c30e901acdd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -147,6 +195,56 @@
         "score_token": null
       },
       "sha256": "46b6a6f13f15d68cc8fc55deb3aae2e9530841d00b47a7eb36ea91e0e2143d4c"
+    },
+    {
+      "bytes": 1037,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean\",\n    \"sha256\": \"a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean\",\n      \"sha256\": \"a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 7,\n    \"line_count\": 126,\n    \"size_bytes\": 3338,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean",
+          "sha256": "a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/ClosedTriangleEvidence.lean",
+            "sha256": "a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 7,
+          "line_count": 126,
+          "size_bytes": 3338,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c05eb4f5af899d9ef475b300743aa5fd5a0459d2b26c93f629c74c30e901acdd"
     }
   ]
 }

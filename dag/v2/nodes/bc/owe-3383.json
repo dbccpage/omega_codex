@@ -3,7 +3,7 @@
     {
       "content_sha256": "4776257c850efd3a5f1b512630eb6001aab1716f280ffd4cd8fb24ee17414426",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean",
       "role": "document_reference"
     }
   ],
@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Left sums of f(x)=x^2 on [0,1] satisfy L_N = 1/3 + (1/N) g(1/N) with g(h) = -1/2 + h/6, checked at N=1,2,3 (L_2=1/8, L_4=7/32). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean (sha256 4776257c850e), pos_sums_exact, pos_nodes. A check exists (level_engine/RefinedSums.lean:pos_sums_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5e0ac28f0173d81a82f97df4f1564eea483c22c5cca8b02350b1422d092d181b",
+  "statement": "Recovered claim (medium value): Left sums of f(x)=x^2 on [0,1] satisfy L_N = 1/3 + (1/N) g(1/N) with g(h) = -1/2 + h/6, checked at N=1,2,3 (L_2=1/8, L_4=7/32). Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean (sha256 4776257c850e), pos_sums_exact, pos_nodes. A check exists (level_engine/RefinedSums.lean:pos_sums_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6812732a35051104fddaec978853659582c440bcba18cdd529ef4a9a2f1627f1",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

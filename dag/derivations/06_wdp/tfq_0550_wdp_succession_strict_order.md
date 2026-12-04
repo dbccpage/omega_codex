@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `a3c21415-5b0f-53fb-8f04-07dd0d5379b0`  
 > **Parent Derivation(s)**: TFQ-0548  
-> **Lean 4 Correspondence**: `WitnessedDifference.Succession` (`lean4/WitnessedDifference/Succession.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Succession` (`fm/lean/WitnessedDifference/Succession.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch06_succession_order.py` (`evaluate_ch06`)  
 
 ---
@@ -60,7 +60,7 @@ Establish constitutive order without assuming an external real-time coordinate $
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Succession`
-- **Source File**: `lean4/WitnessedDifference/Succession.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Succession.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FinitePath.append_assoc`

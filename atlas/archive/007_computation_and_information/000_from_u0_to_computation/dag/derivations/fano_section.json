@@ -144,18 +144,18 @@
         "lean4/Computation/LocalTableau.lean"
       ],
       "lean4/Computation/TagColouring.lean": [
-        "lean4/WitnessedDifference/SignedGraphBalance.lean"
+        "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean"
       ],
       "lean4/Computation/WitnessedDifferenceErasure.lean": [
         "lean4/Computation/TagColouring.lean",
         "lean4/Computation/SATGraphGadgets.lean"
       ],
-      "lean4/LGGR/PrimitiveDifference.lean": [],
-      "lean4/WitnessedDifference/SignedGraphBalance.lean": [],
+      "fm/lean/LGGRPrimitiveDifference.lean": [],
+      "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": [],
       "lean4/Computation/FanoRetractionAndMatchgates.lean": [
         "lean4/Computation/WitnessedDifferenceErasure.lean",
         "lean4/Computation/PolyTimeClasses.lean",
-        "lean4/LGGR/PrimitiveDifference.lean"
+        "fm/lean/LGGRPrimitiveDifference.lean"
       ]
     },
     "lean_sha256": {
@@ -165,8 +165,8 @@
       "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
       "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
       "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
-      "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
-      "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
+      "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+      "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
       "lean4/Computation/FanoRetractionAndMatchgates.lean": "ac101cbb2ef279090e675ad8a6053ea53c302ca577d3c9bcd6cf732e2d79ca2d"
     },
     "implicit_init": true,

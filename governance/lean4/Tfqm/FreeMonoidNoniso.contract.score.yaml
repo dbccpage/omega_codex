@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FreeMonoidNoniso.lean",
+  "artifact": "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FreeMonoidNoniso.lean",
+      "path": "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean",
       "sha256": "97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990",
       "language": "Lean 4"
     },
@@ -33,7 +33,7 @@
       "unequal_finite_alphabets_not_wordiso"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FreeMonoidNoniso.lean at sha256 97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FreeMonoidNoniso.lean at sha256 97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -42,13 +42,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FreeMonoidNoniso.lean",
+        "path": "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean",
         "sha256": "97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990"
       }
     ]
   },
-  "current_contract": "a19e91700f7803e35fa5f9467ffe63761a3d4bdd396eefa61cc529697cae9ab3",
-  "current_scoring": "7d313d3dbd644db6d08794374a4081f25221dd944f5e4347a15f63b06934b4fc",
+  "current_contract": "9d1fe3d111606cdce3ddb9f03f099d4ca80a8a7f09b27e4dbfd7f35600a369b8",
+  "current_scoring": "1413e78d9bfebd04739540d8a0a3de39ca38eea56f013ba17c479439d7c26a32",
   "contract_history": [
     {
       "sha256": "3ded5935b84b71cb348a9d9708836ec7dbe065a1b796646d624bdc3fa263fa18",
@@ -193,6 +193,59 @@
       "original_paths": [
         "lean4/Tfqm/FreeMonoidNoniso.lean"
       ]
+    },
+    {
+      "bytes": 1556,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FreeMonoidNoniso.lean\",\n    \"sha256\": \"97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FreeMonoidNoniso\",\n  \"symbols\": [\n    \"IsAtom\",\n    \"isAtom_iff\",\n    \"isAtom_map\",\n    \"isAtom_map_iff\",\n    \"atomEquiv\",\n    \"alphabetEquiv\",\n    \"no_free_monoid_iso\",\n    \"freeMonoid_iso_iff_equiv\",\n    \"discrete_equivalence_card\",\n    \"no_discrete_equivalence\",\n    \"discrete_equivalence_iff\",\n    \"set_bijection_exists\",\n    \"bijection_but_not_isomorphic\",\n    \"free_monoid_zero_subsingleton\",\n    \"card_words_of_length\",\n    \"card_atoms\",\n    \"WordIso\",\n    \"WordIso.toMulEquiv\",\n    \"unequal_finite_alphabets_not_wordiso\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FreeMonoidNoniso.lean at sha256 97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FreeMonoidNoniso.lean\",\n      \"sha256\": \"97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean",
+          "sha256": "97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FreeMonoidNoniso",
+        "symbols": [
+          "IsAtom",
+          "isAtom_iff",
+          "isAtom_map",
+          "isAtom_map_iff",
+          "atomEquiv",
+          "alphabetEquiv",
+          "no_free_monoid_iso",
+          "freeMonoid_iso_iff_equiv",
+          "discrete_equivalence_card",
+          "no_discrete_equivalence",
+          "discrete_equivalence_iff",
+          "set_bijection_exists",
+          "bijection_but_not_isomorphic",
+          "free_monoid_zero_subsingleton",
+          "card_words_of_length",
+          "card_atoms",
+          "WordIso",
+          "WordIso.toMulEquiv",
+          "unequal_finite_alphabets_not_wordiso"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FreeMonoidNoniso.lean at sha256 97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean",
+            "sha256": "97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990"
+          }
+        ]
+      },
+      "sha256": "9d1fe3d111606cdce3ddb9f03f099d4ca80a8a7f09b27e4dbfd7f35600a369b8"
     }
   ],
   "scoring_history": [
@@ -344,6 +397,57 @@
       "original_paths": [
         "lean4/Tfqm/FreeMonoidNoniso.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FreeMonoidNoniso.lean\",\n    \"sha256\": \"97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 217,\n    \"size_bytes\": 10649,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FreeMonoidNoniso.lean\",\n      \"sha256\": \"97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean",
+          "sha256": "97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 217,
+          "size_bytes": 10649,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FreeMonoidNoniso.lean",
+            "sha256": "97453073da4c402585e900368fd9f71837da6621bc43bd43d9cd409b67027990"
+          }
+        ]
+      },
+      "sha256": "1413e78d9bfebd04739540d8a0a3de39ca38eea56f013ba17c479439d7c26a32"
     }
   ],
   "legacy_paths": {

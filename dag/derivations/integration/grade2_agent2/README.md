@@ -104,7 +104,7 @@ From the repository root, run the native receipt checker once for each of GradeT
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module GradeTwo.AgentTwo --verify-receipt
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module GradeTwo.RecoveredContracts --verify-receipt
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module GradeTwo.FiniteLedgers --verify-receipt
-lake -f dag/derivations/integration/grade2_agent2/lakefile.toml env lean lean4/GradeTwo/JsonReplay.lean
+lake -f dag/derivations/integration/grade2_agent2/lakefile.toml env lean fm/lean/GradeTwo/JsonReplay.lean
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test grade_two_ladder
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
 ```

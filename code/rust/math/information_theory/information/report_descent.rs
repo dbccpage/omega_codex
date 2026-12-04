@@ -1,7 +1,7 @@
 //! Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003).
 //!
-//! Rust form of `lean4/Reasoning/ReportDescent.lean` and
-//! `lean4/Reasoning/WalkHolonomy.lean`. Exact integers only; no floating point.
+//! Rust form of `fm/lean/ReportDescent.lean` and
+//! `fm/lean/WalkHolonomy.lean`. Exact integers only; no floating point.
 //! Link tallies are `i64`; walk tallies and potentials are computed in `i128`
 //! with checked arithmetic, so no input can wrap into a false certificate: a
 //! sum of fewer than 2^64 tallies of size at most 2^63 always fits, and any

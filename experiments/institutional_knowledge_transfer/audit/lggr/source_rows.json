@@ -53,7 +53,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta"
         ],
@@ -275,7 +275,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-344",
-        "source": "lean4/WitnessedDifference/PathSum.lean",
+        "source": "fm/lean/Math/WitnessedDifference/PathSum.lean",
         "theorems": [
           "WitnessedDifference.PathSum.sum_flatMap",
           "WitnessedDifference.PathSum.sum_map",
@@ -398,7 +398,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy",
           "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class"
@@ -463,7 +463,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-344",
-        "source": "lean4/WitnessedDifference/PathSum.lean",
+        "source": "fm/lean/Math/WitnessedDifference/PathSum.lean",
         "theorems": [
           "WitnessedDifference.PathSum.sum_add"
         ],
@@ -580,7 +580,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel"
         ],
@@ -645,7 +645,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length",
           "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd"
@@ -709,7 +709,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta"
         ],
@@ -774,7 +774,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel",
           "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta"
@@ -840,7 +840,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global",
           "WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel"
@@ -850,7 +850,7 @@
       },
       {
         "node": "DER-05",
-        "source": "lean4/ZeroEquivalence.lean",
+        "source": "fm/lean/Studies/ZeroEquivalence.lean",
         "theorems": [
           "OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness",
           "OmegaCodex.ZeroEquivalence.unary_descends_iff"
@@ -916,7 +916,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class",
           "WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr"
@@ -980,7 +980,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr"
         ],
@@ -1043,7 +1043,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
           "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length"
@@ -1107,7 +1107,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd"
         ],
@@ -1170,7 +1170,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel"
         ],
@@ -1233,7 +1233,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta",
           "WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta"
@@ -1297,7 +1297,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes"
         ],
@@ -1362,7 +1362,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class",
           "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq"
@@ -1372,7 +1372,7 @@
       },
       {
         "node": "DER-05",
-        "source": "lean4/ZeroEquivalence.lean",
+        "source": "fm/lean/Studies/ZeroEquivalence.lean",
         "theorems": [
           "OmegaCodex.ZeroEquivalence.unary_descends_iff",
           "OmegaCodex.ZeroEquivalence.unaryFactor_mk"
@@ -1438,7 +1438,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local",
           "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global",
@@ -1508,7 +1508,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global",
           "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local"
@@ -1574,7 +1574,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq"
         ],
@@ -1641,7 +1641,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact",
           "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact",
@@ -1706,7 +1706,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-05",
-        "source": "lean4/ZeroEquivalence.lean",
+        "source": "fm/lean/Studies/ZeroEquivalence.lean",
         "theorems": [
           "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel"
         ],
@@ -1769,7 +1769,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr"
         ],
@@ -2242,7 +2242,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-344",
-        "source": "lean4/WitnessedDifference/PathSum.lean",
+        "source": "fm/lean/Math/WitnessedDifference/PathSum.lean",
         "theorems": [
           "WitnessedDifference.PathSum.sum_flatMap",
           "WitnessedDifference.PathSum.mul_sum",
@@ -2358,7 +2358,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned",
           "WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects",
@@ -2429,7 +2429,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr"
         ],
@@ -2495,7 +2495,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr"
         ],
@@ -2558,7 +2558,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr",
           "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd"
@@ -2840,7 +2840,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-153",
-        "source": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+        "source": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
         "theorems": [
           "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp",
           "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision"
@@ -2959,7 +2959,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport"
         ],
@@ -3022,7 +3022,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect"
         ],
@@ -3085,7 +3085,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-162",
-        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "theorems": [
           "WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap"
         ],
@@ -3203,7 +3203,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-05",
-        "source": "lean4/ZeroEquivalence.lean",
+        "source": "fm/lean/Studies/ZeroEquivalence.lean",
         "theorems": [
           "OmegaCodex.ZeroEquivalence.pair_descends_iff",
           "OmegaCodex.ZeroEquivalence.unary_descends_iff",
@@ -3270,7 +3270,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-05",
-        "source": "lean4/ZeroEquivalence.lean",
+        "source": "fm/lean/Studies/ZeroEquivalence.lean",
         "theorems": [
           "OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness"
         ],
@@ -3321,7 +3321,7 @@
     "historical_native_candidates": [
       {
         "node": "DER-344",
-        "source": "lean4/WitnessedDifference/PathSum.lean",
+        "source": "fm/lean/Math/WitnessedDifference/PathSum.lean",
         "theorems": [
           "WitnessedDifference.PathSum.sum_flatMap",
           "WitnessedDifference.PathSum.sum_map",

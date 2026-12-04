@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+  "artifact": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
       "sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694",
       "language": "Lean 4"
     },
@@ -25,7 +25,7 @@
       "pairing_eq_l1_norm_of_cs"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Reasoning/GradeOne/FiniteCochainNorms.lean at sha256 8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean at sha256 8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -34,7 +34,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+        "path": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694"
       }
     ]
@@ -128,10 +128,55 @@
       "original_paths": [
         "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean"
       ]
+    },
+    {
+      "bytes": 1437,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean\",\n    \"sha256\": \"8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning:GradeOne:FiniteCochainNorms\",\n  \"symbols\": [\n    \"lp_defect_nonneg\",\n    \"lp_pow_norm_nonneg\",\n    \"phi_p_3_nonneg\",\n    \"l2sq3_zero_iff\",\n    \"potential_v1_le_edge0\",\n    \"potential_v2_le_edge_sum\",\n    \"cycle3_d0_add\",\n    \"l1_norm3_positive_definite\",\n    \"residual3_add\",\n    \"l1_norm3_eq_cast_laws\",\n    \"pairing_eq_l1_norm_of_cs\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean at sha256 8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean\",\n      \"sha256\": \"8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
+          "sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Reasoning:GradeOne:FiniteCochainNorms",
+        "symbols": [
+          "lp_defect_nonneg",
+          "lp_pow_norm_nonneg",
+          "phi_p_3_nonneg",
+          "l2sq3_zero_iff",
+          "potential_v1_le_edge0",
+          "potential_v2_le_edge_sum",
+          "cycle3_d0_add",
+          "l1_norm3_positive_definite",
+          "residual3_add",
+          "l1_norm3_eq_cast_laws",
+          "pairing_eq_l1_norm_of_cs"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean at sha256 8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
+            "sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694"
+          }
+        ]
+      },
+      "sha256": "654a814c222693f6bd6afdcb3d32975457d0d2567cf6283514dec1ecc89fc45e"
     }
   ],
-  "current_contract": "6394a6fa0a430854e16143255f4e011a4f7e3ab5fb63167b9547b39e743274b0",
-  "current_scoring": "fd48f653f855e27a067b7d3735a2a2a1349c0eb038895720545207e861f908cd",
+  "current_contract": "654a814c222693f6bd6afdcb3d32975457d0d2567cf6283514dec1ecc89fc45e",
+  "current_scoring": "d5c1ea22c5caf47e8f3127af4ef1f0c583827267ad0c1fd63504ddd5d1d9ae92",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -236,6 +281,57 @@
       "original_paths": [
         "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean"
       ]
+    },
+    {
+      "bytes": 1207,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean\",\n    \"sha256\": \"8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 66,\n    \"size_bytes\": 1601,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean\",\n      \"sha256\": \"8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
+          "sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 66,
+          "size_bytes": 1601,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
+            "sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694"
+          }
+        ]
+      },
+      "sha256": "d5c1ea22c5caf47e8f3127af4ef1f0c583827267ad0c1fd63504ddd5d1d9ae92"
     }
   ]
 }

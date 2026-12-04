@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_apartness_schema_prices_verification.json": "e0f325b3745f411f80bc9f37d67e5694b5ca7ad2585775541852bfd7a5d76ad6",
-    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "fm/lean/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
     "tests/test_apartness_schema_prices_mutations.py": "1d67cb13a203c2b21436f5f3f3b4d48308f256d3498b909e305e54585a8cbb31"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

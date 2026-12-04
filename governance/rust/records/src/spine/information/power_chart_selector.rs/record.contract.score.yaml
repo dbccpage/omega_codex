@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-12300. Which power chart keeps weight under two-sector mixing. Lean module mirrored: `WitnessedDifference.PowerChartSelector` (`lean4/WitnessedDifference/PowerChartSelector.lean`): `absPow...",
+    "purpose": "DER-12300. Which power chart keeps weight under two-sector mixing. Lean module mirrored: `WitnessedDifference.PowerChartSelector` (`fm/lean/Math/WitnessedDifference/PowerChartSelector.lean`): `absPow...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "abs_pow",
@@ -83,9 +83,54 @@
         ]
       },
       "sha256": "bb6213ad64b9f7064cc48596fe08d5224e165300f5a4994f231adb3b738a3800"
+    },
+    {
+      "bytes": 1339,
+      "original_paths": [
+        "code/rust/src/spine/information/power_chart_selector.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/power_chart_selector.rs\",\n    \"sha256\": \"badc616f4dbb7a5f28dbe5b0d2f6ae798ffe0b82abbb5cfdfe777c0d92a31ed0\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-power_chart_selector.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-12300. Which power chart keeps weight under two-sector mixing. Lean module mirrored: `WitnessedDifference.PowerChartSelector` (`fm/lean/Math/WitnessedDifference/PowerChartSelector.lean`): `absPow...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"abs_pow\",\n    \"chart\",\n    \"mix\",\n    \"swap\",\n    \"keeps_weight_at\",\n    \"keeping_scales\",\n    \"unit_has_preimage\",\n    \"Gi\",\n    \"gi_norm\",\n    \"c4_transform\",\n    \"c4_box\",\n    \"c4_norm\",\n    \"c4_re_l1\",\n    \"ck\",\n    \"gi_add\",\n    \"gi_rot\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/power_chart_selector.rs",
+          "sha256": "badc616f4dbb7a5f28dbe5b0d2f6ae798ffe0b82abbb5cfdfe777c0d92a31ed0"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-power_chart_selector.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-12300. Which power chart keeps weight under two-sector mixing. Lean module mirrored: `WitnessedDifference.PowerChartSelector` (`fm/lean/Math/WitnessedDifference/PowerChartSelector.lean`): `absPow...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "abs_pow",
+          "chart",
+          "mix",
+          "swap",
+          "keeps_weight_at",
+          "keeping_scales",
+          "unit_has_preimage",
+          "Gi",
+          "gi_norm",
+          "c4_transform",
+          "c4_box",
+          "c4_norm",
+          "c4_re_l1",
+          "ck",
+          "gi_add",
+          "gi_rot"
+        ]
+      },
+      "sha256": "e2f74893b2267dbc430a5644de152b4d71765716c381342653b46d8fc143ad8b"
     }
   ],
-  "current_contract": "bb6213ad64b9f7064cc48596fe08d5224e165300f5a4994f231adb3b738a3800",
+  "current_contract": "e2f74893b2267dbc430a5644de152b4d71765716c381342653b46d8fc143ad8b",
   "current_scoring": "b9acbaed4b294c0986bf020fc5e46b5d4c7071f327ddc3575ee61fe9c8ec0dc6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

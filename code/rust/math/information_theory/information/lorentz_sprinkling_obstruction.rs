@@ -5,7 +5,7 @@
 //!
 //! Lean module mirrored:
 //! - `WitnessedDifference.LorentzSprinklingObstruction`
-//!   (`lean4/WitnessedDifference/LorentzSprinklingObstruction.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`)
 //!
 //! Coordinate convention: every `(t, x)` event uses `WitnessedDifference.CausalOrder`
 //! conventions `u = t - x`, `v = t + x`, `boost(a, b, t, x) = (a*t - b*x, a*x - b*t)`,

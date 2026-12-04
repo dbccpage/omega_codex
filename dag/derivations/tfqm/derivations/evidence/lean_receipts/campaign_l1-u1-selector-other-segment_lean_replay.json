@@ -4,7 +4,7 @@
   "checked_at": "2026-10-26T17:04:29Z",
   "source_base": "70e041b3f7e79ddc4c37587566bf7c00c0501d08",
   "result": "Narrowed to the unit circle over the integers modulo 7. The eight powers of (2, 2) are exactly the solutions of x*x + y*y = 1, the eighth power is (1, 0), and 8 = 7 + 1 is not 4. The lake build of L1U1SelectorOtherSegment exited 0 in 27.459 seconds, with the module job at 1.6s. Each printed axiom list is empty. The node stays OPEN.",
-  "proof_boundary": "This receipt records that lean4/L1U1SelectorOtherSegment.lean type-checks and which axioms its print-axioms lines report. The recorded table is the product (a, b) * (c, d) = (a*c - b*d, a*d + b*c) modulo 7, the eight powers of (2, 2), the return to (1, 0) at the eighth power, the match with every residue solution of x*x + y*y = 1, and the comparisons 8 = 7 + 1 and 8 != 4. Selection of C and U(1), the Gaussian rationals, and every modulus other than 7 stay outside this module. The node stays OPEN.",
+  "proof_boundary": "This receipt records that fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean type-checks and which axioms its print-axioms lines report. The recorded table is the product (a, b) * (c, d) = (a*c - b*d, a*d + b*c) modulo 7, the eight powers of (2, 2), the return to (1, 0) at the eighth power, the match with every residue solution of x*x + y*y = 1, and the comparisons 8 = 7 + 1 and 8 != 4. Selection of C and U(1), the Gaussian rationals, and every modulus other than 7 stay outside this module. The node stays OPEN.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -23,7 +23,7 @@
       {
         "module": "L1U1SelectorOtherSegment",
         "dag_node": "L1-U1-SELECTOR-OTHER-SEGMENT",
-        "source": "lean4/L1U1SelectorOtherSegment.lean",
+        "source": "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean",
         "sha256": "e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430",
         "sha256_after_build": "e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430",
         "source_unchanged_during_build": true,

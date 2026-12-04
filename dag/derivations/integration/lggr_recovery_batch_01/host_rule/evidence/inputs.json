@@ -16,7 +16,7 @@
   "family": "host_rule",
   "files": {
     "lean": {
-      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
+      "path": "fm/lean/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
       "sha256": "f01892244cb92775bef27b44dd832f46d2f622f11f5650705b5921938c7b1fd3"
     },
     "rust": {

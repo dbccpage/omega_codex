@@ -1,7 +1,7 @@
 //! Exact zero-float mainline integration replay for Chalmers Unification Paths 1 & 2:
-//! - Path 1: `lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean` +
+//! - Path 1: `fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean` +
 //!   `omega_general_relativity::{metric_hinge_transport, certified_dihedral}`.
-//! - Path 2: `lean4/WitnessedDifference/ValidTimelikeJunction.lean` +
+//! - Path 2: `fm/lean/WitnessedDifference/ValidTimelikeJunction.lean` +
 //!   exact `S_3` 1,296-regauging and `EncounterClocks` `(u, v)` replay.
 //!
 //! Holds on declared `terms` (`Terms`, `supplies_terms`, `holds_on`); does not assert
@@ -123,7 +123,7 @@ fn verify_core_only_lean_file(rel_path: &str, required_tokens: &[&str]) {
 #[test]
 fn lean_mainline_modules_present_core_only_and_axiom_clean() {
     verify_core_only_lean_file(
-        "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+        "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
         &[
             "WitnessedDifference.FiniteHermitianization",
             "WitnessedDifference.CayleyMengerSchlafli",
@@ -152,7 +152,7 @@ fn lean_mainline_modules_present_core_only_and_axiom_clean() {
         ],
     );
     verify_core_only_lean_file(
-        "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+        "fm/lean/WitnessedDifference/ValidTimelikeJunction.lean",
         &[
             "Reasoning.EncounterClocks",
             "LorentzLeg",

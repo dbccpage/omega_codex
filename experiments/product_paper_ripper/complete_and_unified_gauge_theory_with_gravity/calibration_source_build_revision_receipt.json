@@ -1017,8 +1017,8 @@
       "repository_receipt": "black_hole_regularity_repository_check_receipt.json",
       "new_declarations": 33,
       "local_implementations_reused": [
-        "lean4/EntropyDichotomy.lean",
-        "lean4/NoSignalling.lean"
+        "fm/lean/Math/Probability/EntropyDichotomy.lean",
+        "fm/lean/Math/QuantumInfo/NoSignalling.lean"
       ],
       "fragment_mapping_complete": true,
       "graph_updated": true,

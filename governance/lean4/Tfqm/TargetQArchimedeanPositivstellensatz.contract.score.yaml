@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
+  "artifact": "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
+      "path": "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
       "sha256": "51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d",
       "language": "Lean 4"
     },
@@ -54,7 +54,7 @@
       "fail_closed_epistemic_audit_soundness"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetQArchimedeanPositivstellensatz.lean at sha256 51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean at sha256 51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -63,7 +63,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
+        "path": "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
         "sha256": "51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d"
       }
     ]
@@ -298,10 +298,84 @@
       "original_paths": [
         "lean4/Tfqm/TargetQArchimedeanPositivstellensatz.lean"
       ]
+    },
+    {
+      "bytes": 2411,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean\",\n    \"sha256\": \"51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetQArchimedeanPositivstellensatz\",\n  \"symbols\": [\n    \"standardNumBases\",\n    \"standardDim\",\n    \"standard_bases_pos\",\n    \"standard_dim_pos\",\n    \"totalProjectorCount\",\n    \"total_projector_count_eq\",\n    \"ProjectorIdealElement\",\n    \"ProjectorWordAlgebra\",\n    \"standardProjectorAlgebra\",\n    \"QuadraticModuleElement\",\n    \"InProjectorQuadraticModule\",\n    \"rat21\",\n    \"rat25\",\n    \"rat4\",\n    \"rat21_nonneg\",\n    \"rat25_nonneg\",\n    \"rat_norm_bound_arithmetic\",\n    \"archimedean_norm_bound_identity\",\n    \"one_nonneg\",\n    \"projector_spectral_bound_sos\",\n    \"canonicalArchimedeanCertificate\",\n    \"sound_universal_exclusion_via_positivstellensatz\",\n    \"degree0_word_dim\",\n    \"degree1_unreduced_dim\",\n    \"degree1_completeness_relations\",\n    \"degree1_reduced_dim\",\n    \"degree1_reduced_dim_eq_21\",\n    \"degree1_rank_gap\",\n    \"flat_extension_obstructed_at_degree1\",\n    \"no_level1_rank_loop_closure\",\n    \"no_level1_curto_fialkow_flat_extension\",\n    \"gns_extraction_for_mub6\",\n    \"sound_universal_exclusion_via_rank_loop\",\n    \"rank_loop_closure_of_flat_extension\",\n    \"standardDegreeBound\",\n    \"standard_degree_bound_le\",\n    \"sound_universal_exclusion_via_emptiness\",\n    \"sound_universal_exclusion_from_emptiness_cert\",\n    \"sound_universal_exclusion_via_algebraic_emptiness\",\n    \"fail_closed_epistemic_audit_soundness\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean at sha256 51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean\",\n      \"sha256\": \"51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
+          "sha256": "51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetQArchimedeanPositivstellensatz",
+        "symbols": [
+          "standardNumBases",
+          "standardDim",
+          "standard_bases_pos",
+          "standard_dim_pos",
+          "totalProjectorCount",
+          "total_projector_count_eq",
+          "ProjectorIdealElement",
+          "ProjectorWordAlgebra",
+          "standardProjectorAlgebra",
+          "QuadraticModuleElement",
+          "InProjectorQuadraticModule",
+          "rat21",
+          "rat25",
+          "rat4",
+          "rat21_nonneg",
+          "rat25_nonneg",
+          "rat_norm_bound_arithmetic",
+          "archimedean_norm_bound_identity",
+          "one_nonneg",
+          "projector_spectral_bound_sos",
+          "canonicalArchimedeanCertificate",
+          "sound_universal_exclusion_via_positivstellensatz",
+          "degree0_word_dim",
+          "degree1_unreduced_dim",
+          "degree1_completeness_relations",
+          "degree1_reduced_dim",
+          "degree1_reduced_dim_eq_21",
+          "degree1_rank_gap",
+          "flat_extension_obstructed_at_degree1",
+          "no_level1_rank_loop_closure",
+          "no_level1_curto_fialkow_flat_extension",
+          "gns_extraction_for_mub6",
+          "sound_universal_exclusion_via_rank_loop",
+          "rank_loop_closure_of_flat_extension",
+          "standardDegreeBound",
+          "standard_degree_bound_le",
+          "sound_universal_exclusion_via_emptiness",
+          "sound_universal_exclusion_from_emptiness_cert",
+          "sound_universal_exclusion_via_algebraic_emptiness",
+          "fail_closed_epistemic_audit_soundness"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean at sha256 51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
+            "sha256": "51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d"
+          }
+        ]
+      },
+      "sha256": "e2dbcff38dcdc3b43b9026cfd5c965d255b70017814db678c04266494cf91c4b"
     }
   ],
-  "current_contract": "b8ced0b002e181fc43d978abd4baa3b1f8d690dbaf31d21fe7b596fc4b391281",
-  "current_scoring": "2e5aea93dd442ca883b526a0b0e4e7b80366a533ef971db28aa4aa84c9626a70",
+  "current_contract": "e2dbcff38dcdc3b43b9026cfd5c965d255b70017814db678c04266494cf91c4b",
+  "current_scoring": "118f64488c316259d3aa6f62a8e2f5ebcf47778bf219d8680138a03296993424",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -517,6 +591,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetQArchimedeanPositivstellensatz.lean"
       ]
+    },
+    {
+      "bytes": 1193,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean\",\n    \"sha256\": \"51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 333,\n    \"size_bytes\": 15972,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 40\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean\",\n      \"sha256\": \"51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
+          "sha256": "51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 333,
+          "size_bytes": 15972,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 40
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetQArchimedeanPositivstellensatz.lean",
+            "sha256": "51557caf1a465af7d14b163ed0db24f3f9c60033876952237392be346337267d"
+          }
+        ]
+      },
+      "sha256": "118f64488c316259d3aa6f62a8e2f5ebcf47778bf219d8680138a03296993424"
     }
   ]
 }

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BlackHoles/FibreSizeInvariance.lean",
+      "file": "fm/lean/Math/BlackHoles/FibreSizeInvariance.lean",
       "kind": "lean_decl",
       "module": "BlackHoles.FibreSizeInvariance",
       "receipt_path": "dag/derivations/12_black_holes/evidence/lean_receipts/fibre_size_invariance_verification.json",
@@ -79,8 +79,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BlackHoles/FibreSizeInvariance.lean, discharges OWE-10800 on every finite duplicate-free state list: for any reversible step and any report with decidable output equality (plus optional visible relabelling), fibre sizes, collision-pair counts, and maximum fibre multiplicities are preserved at every report value, whereas a non-reversible merge strictly inflates collisions (4 to 28 on the 8-state fixture).",
-  "statement_sha256": "ca006b4c2836b1339157b7178ad2f8356b361652bf5613d84da568e174a2bf3f",
+  "statement": "In fm/lean/Math/BlackHoles/FibreSizeInvariance.lean, discharges OWE-10800 on every finite duplicate-free state list: for any reversible step and any report with decidable output equality (plus optional visible relabelling), fibre sizes, collision-pair counts, and maximum fibre multiplicities are preserved at every report value, whereas a non-reversible merge strictly inflates collisions (4 to 28 on the 8-state fixture).",
+  "statement_sha256": "93f064d5ae78ff29255a73e2fa841f3133057eaa060db2ad76dacfe8d7913160",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

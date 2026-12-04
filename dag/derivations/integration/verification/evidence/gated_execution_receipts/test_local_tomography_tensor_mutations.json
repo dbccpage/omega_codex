@@ -28,9 +28,9 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_local_tomography_tensor_verification.json": "e4f959a0db92f5f39609d8fee513658979391e89b977659fbbca3ab81e8a5b38",
-    "lean4/WitnessedDifference/LocalTomographyTensor.lean": "92b5b8bba0f185a065f3db781f1125b7a790fd2916a9375cdbfec5fc106eaeff",
-    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
-    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
+    "fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean": "92b5b8bba0f185a065f3db781f1125b7a790fd2916a9375cdbfec5fc106eaeff",
+    "fm/lean/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "fm/lean/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
     "tests/test_local_tomography_tensor_mutations.py": "8c6cda41729273001e62f2f9ae00f13e7816fd319365ccd071996bdd69ddc5c6"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -1,5 +1,5 @@
 schema_id: finite-qm.code-companion.v1
-subject: lean4/AuthIncompleteness.lean
+subject: fm/lean/Authorization/AuthIncompleteness.lean
 source_sha256: 0f8fc82d66a079778b67d2ff68bdde285fee1e5c2428eedf8e22cd0f3efcecc2
 authority_effect: None
 purpose: Root module importing the ten built recovered finite authorization models.

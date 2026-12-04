@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `4d4a1f20-9065-524e-90f2-80958dd90878`  
 > **Parent Derivation(s)**: TFQ-0558  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`lean4/WitnessedDifference/WdpBatch6.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`fm/lean/WitnessedDifference/WdpBatch6.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/discrete_gauge_and_topology.py` (`classify_thickened_affine`)  
 
 ---
@@ -62,8 +62,8 @@ Establish soundness of thickened classification, absence of false verdicts, and 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch6`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch6.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch6Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch6.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch6Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch6.thickened_affine_cell_soundness`

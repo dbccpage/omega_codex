@@ -97,6 +97,30 @@ def canonicalize_git_case(
     return {rp: git_by_lower.get(rp.lower(), rp) for rp in rel_paths}
 
 
+_PLACED_DISPOSITIONS = {
+    "moved",
+    "already_at_destination",
+    "already_relocated_before_this_move",
+    "companion_moved",
+}
+
+
+def placed_lean_destinations(repo_root: Path) -> list[str]:
+    """Lean files this placement put under ``fm/lean`` while their governance record stayed put."""
+    ledger = repo_root / "dag" / "lean4_fm_placement.tsv"
+    if not ledger.is_file():
+        return []
+    found: list[str] = []
+    for line in ledger.read_text(encoding="utf-8").splitlines()[1:]:
+        parts = line.split("\t")
+        if len(parts) < 4:
+            continue
+        _source, dest, _blob, disposition = parts[:4]
+        if disposition in _PLACED_DISPOSITIONS and dest.endswith(".lean") and (repo_root / dest).is_file():
+            found.append(dest)
+    return found
+
+
 def discover_lean_files(repo_root: Path) -> tuple[list[str], list[str]]:
     """Return `(lean_rel_paths, doc_yaml_rel_paths)` relative to `repo_root`, Git-cased."""
     lean_root = repo_root / "lean4"
@@ -116,6 +140,12 @@ def discover_lean_files(repo_root: Path) -> tuple[list[str], list[str]]:
             pass
 
     lean_files = sorted(p for p in disk_full if p.endswith(".lean"))
+    seen = set(lean_files)
+    for dest in placed_lean_destinations(repo_root):
+        if dest not in seen:
+            lean_files.append(dest)
+            seen.add(dest)
+    lean_files.sort()
     doc_yamls = sorted(p for p in disk_full if p.endswith(".lean.doc.yaml"))
     return lean_files, doc_yamls
 

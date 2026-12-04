@@ -28,11 +28,11 @@ model_viable_iff rewrites with fresh_supply_threshold and threshold_region_iff; 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcSelfObstruction.lean::model_viable_iff`
-- `lean4/QcSelfObstruction.lean::not_viable_without_supply`
-- `lean4/QcSelfObstruction.lean::not_viable_unit_gain`
-- `lean4/QcSelfObstruction.lean::not_viable_dexp_profile`
-- `lean4/QcSelfObstruction.lean::level_error_ge`
+- `fm/lean/Studies/QcSelfObstruction.lean::model_viable_iff`
+- `fm/lean/Studies/QcSelfObstruction.lean::not_viable_without_supply`
+- `fm/lean/Studies/QcSelfObstruction.lean::not_viable_unit_gain`
+- `fm/lean/Studies/QcSelfObstruction.lean::not_viable_dexp_profile`
+- `fm/lean/Studies/QcSelfObstruction.lean::level_error_ge`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report`

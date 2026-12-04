@@ -11,7 +11,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/CycleL1Minimum.lean", "CycleL1MinimumMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean", "CycleL1MinimumMutant.lean");
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

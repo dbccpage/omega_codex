@@ -3,7 +3,7 @@
     {
       "content_sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16315. Recovered claim (high value): The selected hint rewrite is a concrete DPO step: both squares commute and are pushouts (selected_hint_dpo). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), selected_hint_dpo, selected_square_commutes. A check exists (woland/ConcreteHintDPO.lean:selected_hint_dpo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "6e22250a89aeb5be6748e54bc2a7d8d315d0b6255f2f34f20b8fb1dce9906a21",
+  "statement": "Discharged by DER-16315. Recovered claim (high value): The selected hint rewrite is a concrete DPO step: both squares commute and are pushouts (selected_hint_dpo). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), selected_hint_dpo, selected_square_commutes. A check exists (woland/ConcreteHintDPO.lean:selected_hint_dpo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b073c65164eace17bd86aafea54b796289bd105401591540aed3b466aaf74395",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

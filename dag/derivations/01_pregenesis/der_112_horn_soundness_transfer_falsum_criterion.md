@@ -16,7 +16,7 @@ children:
 ledger_rows:
   - "N03"
 lean_module: "HornSoundnessTransfer"
-lean_file: "lean4/HornSoundnessTransfer.lean"
+lean_file: "fm/lean/Math/Logic/HornSoundnessTransfer.lean"
 receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json"
 lean_theorems:
   - "diagonal_atoms"
@@ -72,7 +72,7 @@ Node `DER-112` (`L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION`), bucket `DERIVED
 
 The statement field of the node in `dag/derivation_dag.json`, verbatim:
 
-> In lean4/HornSoundnessTransfer.lean (core-only reconstruction of 19L57G1@217130a:research/s9_obligations/lean/S9Obligations/AxiomLattice.lean; structural obstruction over one chosen two-variable Horn grammar with atoms r x x, r x y, r y x, r y y and an optional identity atom x = y, clause sets as lists): a clause set transfers (every model on every type relates only non-identical points) iff it entails irreflexivity iff it contains a falsum-headed clause (transfers_iff_entails_irrefl, transfers_iff_has_falsum, entails_irrefl_iff_has_falsum), with the full relation on a one-point type as countermodel for sets without a falsum clause (full_models_of_no_falsum) and no single atom-headed clause transferring (atom_head_does_not_transfer). For pure sets (no identity atom), transfer above the point (types with two distinct points) iff a falsum clause iff entails irreflexivity, through one-point full implies two-point full (pure_one_point_full_implies_two_point_full, pure_above_point_iff_has_falsum, pure_above_point_iff_entails_irrefl). Negative fixtures, decided: transfer_fixtures, pure_above_point_fixtures; the clause r x x -> x = y transfers above the point yet has a reflexive one-point model, so it neither entails irreflexivity nor transfers on all types and is not pure (forces_singleton_countermodel), so the pure hypothesis cannot be dropped. Above-point identification: sets whose models all satisfy r x x -> x = y transfer above the point (transfers_above_point_of_entails_forces_singleton); the converse is carried only with an explicit DecidableEq instance on the carrier (transfers_above_point_imp_entails_forces_singleton, bool_converse_fixture), named as an admission and not refuted without it. Differences from the source: transfers is stated as a separate definition whose equivalence with entailing irreflexivity is carried by irrefl_witness_ne; dotted legacy predicates become plain functions; the finite sweep table over carriers 1 to 4 is not carried. OPEN: the converse without DecidableEq; grammars beyond two variables.
+> In fm/lean/Math/Logic/HornSoundnessTransfer.lean (core-only reconstruction of 19L57G1@217130a:research/s9_obligations/lean/S9Obligations/AxiomLattice.lean; structural obstruction over one chosen two-variable Horn grammar with atoms r x x, r x y, r y x, r y y and an optional identity atom x = y, clause sets as lists): a clause set transfers (every model on every type relates only non-identical points) iff it entails irreflexivity iff it contains a falsum-headed clause (transfers_iff_entails_irrefl, transfers_iff_has_falsum, entails_irrefl_iff_has_falsum), with the full relation on a one-point type as countermodel for sets without a falsum clause (full_models_of_no_falsum) and no single atom-headed clause transferring (atom_head_does_not_transfer). For pure sets (no identity atom), transfer above the point (types with two distinct points) iff a falsum clause iff entails irreflexivity, through one-point full implies two-point full (pure_one_point_full_implies_two_point_full, pure_above_point_iff_has_falsum, pure_above_point_iff_entails_irrefl). Negative fixtures, decided: transfer_fixtures, pure_above_point_fixtures; the clause r x x -> x = y transfers above the point yet has a reflexive one-point model, so it neither entails irreflexivity nor transfers on all types and is not pure (forces_singleton_countermodel), so the pure hypothesis cannot be dropped. Above-point identification: sets whose models all satisfy r x x -> x = y transfer above the point (transfers_above_point_of_entails_forces_singleton); the converse is carried only with an explicit DecidableEq instance on the carrier (transfers_above_point_imp_entails_forces_singleton, bool_converse_fixture), named as an admission and not refuted without it. Differences from the source: transfers is stated as a separate definition whose equivalence with entailing irreflexivity is carried by irrefl_witness_ne; dotted legacy predicates become plain functions; the finite sweep table over carriers 1 to 4 is not carried. OPEN: the converse without DecidableEq; grammars beyond two variables.
 
 ### 1.3 What is supplied
 
@@ -121,7 +121,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 2.1 Module and receipt
 
-- **Module**: `HornSoundnessTransfer`, file `lean4/HornSoundnessTransfer.lean`.
+- **Module**: `HornSoundnessTransfer`, file `fm/lean/Math/Logic/HornSoundnessTransfer.lean`.
 - **Imports**: `PrimitiveDifference`. No Mathlib.
 - **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5` (equal to the SHA-256 of the file when this paper was written).

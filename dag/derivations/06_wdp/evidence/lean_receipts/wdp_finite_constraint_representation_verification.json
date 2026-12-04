@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean",
+  "source": "fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean",
   "source_sha256": "4eb1829ae5f0c0701c42fdf29e23525d5d9591b47df90d5f49ec889eb289a711",
   "direct_imports": {
-    "lean4/WitnessedDifference/FaithfulRepresentation.lean": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf"
+    "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/FaithfulRepresentation.lean": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf"
+    "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

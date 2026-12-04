@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/QueryInterventionNotes.lean",
+      "file": "fm/lean/CognitiveWarfare/Source/QueryInterventionNotes.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.QueryInterventionNotes",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/query_intervention_notes_verification.json",

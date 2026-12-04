@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/ReportFibers.lean",
+      "file": "fm/lean/CognitiveWarfare/ReportFibers.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ReportFibers",
       "receipt_path": "dag/derivations/cw_migration/evidence/report_fibers_verification.json",

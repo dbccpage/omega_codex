@@ -44,7 +44,7 @@ None.
 
 ## Top findings
 
-- **FILLS-GAP `genesis_passage.rs` for DER-250.** The guarded passage step with four gates. Agrees clause by clause with `lean4/WitnessedDifference/PrimitivePassage.lean` on the guards, the step, `enabledP` and `nextFamilyP`. Self-contained. Omega Codex has no Rust for it.
+- **FILLS-GAP `genesis_passage.rs` for DER-250.** The guarded passage step with four gates. Agrees clause by clause with `fm/lean/WitnessedDifference/PrimitivePassage.lean` on the guards, the step, `enabledP` and `nextFamilyP`. Self-contained. Omega Codex has no Rust for it.
 - **FILLS-GAP `genesis_refusal.rs` for DER-09 and DER-16.** The constitution step agrees with Lean `interpStep` and the index order with `allDescs`. The repeated-token part stores a different datum from Lean `stepRefusal` on the two reify modes (same token again, against `data.length`) and has a sixth mode.
 - **FILLS-GAP `genesis_primitive_execution.rs` for DER-46.** Hole contexts, profiles, separation witness, and a cheapest-response search that states task, class and cost. Needs `omega_combinatorics::cartesian_words`.
 - **FILLS-GAP `genesis_observer.rs` for DER-44.** O1 decided in the file by reachability; O2 and descent depend on `omega_category_theory::finite_history_context`.

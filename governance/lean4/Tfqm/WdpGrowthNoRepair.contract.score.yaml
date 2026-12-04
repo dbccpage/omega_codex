@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WdpGrowthNoRepair.lean",
+  "artifact": "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WdpGrowthNoRepair.lean",
+      "path": "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean",
       "sha256": "e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1",
       "language": "Lean 4"
     },
@@ -36,7 +36,7 @@
       "nonmonotone_norm_instance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WdpGrowthNoRepair.lean at sha256 e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean at sha256 e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -45,13 +45,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WdpGrowthNoRepair.lean",
+        "path": "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean",
         "sha256": "e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1"
       }
     ]
   },
-  "current_contract": "9b6959aa4b7a0c9a00884ca9383ddb80cd5974b0e55bff4e564451b9ae65a968",
-  "current_scoring": "7de404974605274edc5d3c18ff107125e1b92b5ed609ddc6c2c48458fe331883",
+  "current_contract": "6ada206e8645cc9bfddcfaa16756688c6e91f105a4bbe7147e3f3ffbddddda9a",
+  "current_scoring": "d7648f89e85f10b4c8f42404e99eb5e8c03ff71b9709069c2cf90837d2b3e29b",
   "contract_history": [
     {
       "sha256": "a1c4433742dcfa9e1c96c25e565a9720def712082ff5014d326f82f2cec7835d",
@@ -207,6 +207,62 @@
       "original_paths": [
         "lean4/Tfqm/WdpGrowthNoRepair.lean"
       ]
+    },
+    {
+      "bytes": 1513,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean\",\n    \"sha256\": \"e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WdpGrowthNoRepair\",\n  \"symbols\": [\n    \"cost\",\n    \"IsPhi\",\n    \"phi_restrict_le\",\n    \"phi_growth_not_lower\",\n    \"phi_le_unrepaired\",\n    \"Win\",\n    \"Win.gamma2\",\n    \"Win.closed\",\n    \"Win.attach\",\n    \"phi_attach_iff\",\n    \"gamma2_attach\",\n    \"gamma2_attach_ge\",\n    \"closed_attach\",\n    \"gamma2_repair\",\n    \"graphD0\",\n    \"triangle_row_closed\",\n    \"incompatible_d0_instance\",\n    \"parD\",\n    \"parH\",\n    \"rescaled_weights_instance\",\n    \"Jn\",\n    \"nonmonotone_norm_instance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean at sha256 e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean\",\n      \"sha256\": \"e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean",
+          "sha256": "e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WdpGrowthNoRepair",
+        "symbols": [
+          "cost",
+          "IsPhi",
+          "phi_restrict_le",
+          "phi_growth_not_lower",
+          "phi_le_unrepaired",
+          "Win",
+          "Win.gamma2",
+          "Win.closed",
+          "Win.attach",
+          "phi_attach_iff",
+          "gamma2_attach",
+          "gamma2_attach_ge",
+          "closed_attach",
+          "gamma2_repair",
+          "graphD0",
+          "triangle_row_closed",
+          "incompatible_d0_instance",
+          "parD",
+          "parH",
+          "rescaled_weights_instance",
+          "Jn",
+          "nonmonotone_norm_instance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean at sha256 e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean",
+            "sha256": "e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1"
+          }
+        ]
+      },
+      "sha256": "6ada206e8645cc9bfddcfaa16756688c6e91f105a4bbe7147e3f3ffbddddda9a"
     }
   ],
   "scoring_history": [
@@ -358,6 +414,57 @@
       "original_paths": [
         "lean4/Tfqm/WdpGrowthNoRepair.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean\",\n    \"sha256\": \"e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 273,\n    \"size_bytes\": 13229,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean\",\n      \"sha256\": \"e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean",
+          "sha256": "e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 273,
+          "size_bytes": 13229,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WdpGrowthNoRepair.lean",
+            "sha256": "e63dabeb12267072f7e483d15139c675d71441cef9e4cd006a8f3407c31910e1"
+          }
+        ]
+      },
+      "sha256": "d7648f89e85f10b4c8f42404e99eb5e8c03ff71b9709069c2cf90837d2b3e29b"
     }
   ],
   "legacy_paths": {

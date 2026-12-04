@@ -2,7 +2,7 @@
 //! finite model.
 //!
 //! AuthorityEffect: None. Each function mirrors the Lean definition named in its comment
-//! (`lean4/BornGaussianFiniteModel.lean`).
+//! (`fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`).
 
 use crate::exact::{q0, q1, qi, qmin, Q};
 use crate::gauss::{GVec, GaussRat};

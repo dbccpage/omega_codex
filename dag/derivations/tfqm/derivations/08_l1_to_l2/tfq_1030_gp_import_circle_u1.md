@@ -37,14 +37,14 @@ Lean-checked finite sign, pair and cycle examples; U(1), continuity and the circ
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/CircleU1Import.lean::signSquare`
-- `lean4/CircleU1Import.lean::pairsDiffer`
-- `lean4/CircleU1Import.lean::pairCoordsAreSigns`
-- `lean4/CircleU1Import.lean::iNorm`
-- `lean4/CircleU1Import.lean::iSquare`
-- `lean4/CircleU1Import.lean::iSquareNeOne`
-- `lean4/CircleU1Import.lean::cycTwice`
-- `lean4/CircleU1Import.lean::cycThrice`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::signSquare`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::pairsDiffer`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::pairCoordsAreSigns`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::iNorm`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::iSquare`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::iSquareNeOne`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::cycTwice`
+- `fm/lean/Math/GroupTheory/CircleU1Import.lean::cycThrice`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`

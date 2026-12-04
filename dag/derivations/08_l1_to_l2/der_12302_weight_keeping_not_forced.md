@@ -5,7 +5,7 @@ Source: an external model run (GPT-6.2 Astra, run from Jeremy's laptop, 2026-11-
 reported a Lean core file on the laptop; that file is not in the repository, so the proofs were
 written again here.
 
-- Lean: [`lean4/WitnessedDifference/WeightKeepingNotForced.lean`](../../../lean4/WitnessedDifference/WeightKeepingNotForced.lean), 18 theorems, core only, no imports, axioms within `propext` and `Quot.sound`.
+- Lean: [`fm/lean/Math/WitnessedDifference/WeightKeepingNotForced.lean`](../../../lean4/WitnessedDifference/WeightKeepingNotForced.lean), 18 theorems, core only, no imports, axioms within `propext` and `Quot.sound`.
 - Receipt: [`lean_receipts/wdp_weight_keeping_not_forced_verification.json`](evidence/lean_receipts/wdp_weight_keeping_not_forced_verification.json).
 - Rust: [`mixing_classification.rs`](../../../code/rust/src/spine/information/mixing_classification.rs); checks [`test_mixing_classification.rs`](../../../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) and 6 statement mutations in [`test_weight_keeping_not_forced_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs).
 

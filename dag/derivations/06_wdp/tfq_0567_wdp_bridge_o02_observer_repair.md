@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `86399574-7c99-5918-8e92-01a5be5f2b7b`  
 > **Parent Derivation(s)**: TFQ-0554  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`lean4/WitnessedDifference/WdpBatch6.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`fm/lean/WitnessedDifference/WdpBatch6.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/witness.py` (`verify_witness`)  
 
 ---
@@ -60,8 +60,8 @@ Establish non-reflection of pair defects under asymmetric step costs.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch6`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch6.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch6Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch6.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch6Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch6.asymmetricStepCost_ne`

@@ -33,7 +33,7 @@ The Rust executable enumerates every plan of height at most three in this syntax
 
 ```text
 lake build WitnessedDifference.AccountabilityInstances
-lake env lean lean4/WitnessedDifference/ActorReport.lean
+lake env lean fm/lean/WitnessedDifference/ActorReport.lean
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --bin check_actor_report
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --bin check_actor_report
 ```

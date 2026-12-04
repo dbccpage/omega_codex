@@ -34,11 +34,11 @@ Each declaration is rfl on a fixed machine, so the kernel evaluates the fixture.
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel`
 
 ### Rust Certifiers
 - *none*
@@ -60,8 +60,8 @@ Each declaration is rfl on a fixed machine, so the kernel evaluates the fixture.
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/DirectTM.lean:230-233`
-  - `lean4/AuthIncompleteness/DirectTM.lean:236-239`
-  - `lean4/AuthIncompleteness/DirectTM.lean:256-258`
-  - `lean4/AuthIncompleteness/DirectTM.lean:243-245`
-  - `lean4/AuthIncompleteness/DirectTM.lean:249-252`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:230-233`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:236-239`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:256-258`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:243-245`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:249-252`

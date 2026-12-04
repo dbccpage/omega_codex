@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/OrbitCalibration.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/OrbitCalibration.lean",
+      "path": "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean",
       "sha256": "f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OrbitCalibration.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/OrbitCalibration.lean",
+        "path": "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean",
         "sha256": "f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/OrbitCalibration.lean (63 lines, 2867 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/OrbitCalibration.lean (63 lines, 2867 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -72,10 +72,49 @@
         ]
       },
       "sha256": "b40cd6bbba1a3772ddfa38d6c530f05d27135d1b3cbee0730aa7940cea4e4520"
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/OrbitCalibration.lean\",\n    \"sha256\": \"f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/OrbitCalibration.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/OrbitCalibration.lean\",\n      \"sha256\": \"f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/OrbitCalibration.lean (63 lines, 2867 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Fits\",\n    \"Separates\",\n    \"sum_sub\",\n    \"sub_panel\",\n    \"identifies_iff\",\n    \"unit_price_selects\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean",
+          "sha256": "f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OrbitCalibration.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean",
+            "sha256": "f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/OrbitCalibration.lean (63 lines, 2867 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Fits",
+          "Separates",
+          "sum_sub",
+          "sub_panel",
+          "identifies_iff",
+          "unit_price_selects"
+        ]
+      },
+      "sha256": "f40ff79bb4ff622116b5ee38b7c7cd1cec5e18ce58bbbdaa89135b0a6749f776"
     }
   ],
-  "current_contract": "b40cd6bbba1a3772ddfa38d6c530f05d27135d1b3cbee0730aa7940cea4e4520",
-  "current_scoring": "2d09b2bcea51c3d9f123a45fde83258b02d9d861b7be4774b12ba6dc6609ea90",
+  "current_contract": "f40ff79bb4ff622116b5ee38b7c7cd1cec5e18ce58bbbdaa89135b0a6749f776",
+  "current_scoring": "ba2873067fcfedf590497d677e2db08c7149b70fcd1398d4451991d1328862e0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -129,6 +168,56 @@
         "score_token": null
       },
       "sha256": "2d09b2bcea51c3d9f123a45fde83258b02d9d861b7be4774b12ba6dc6609ea90"
+    },
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/OrbitCalibration.lean\",\n    \"sha256\": \"f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/OrbitCalibration.lean\",\n      \"sha256\": \"f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 63,\n    \"size_bytes\": 2867,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean",
+          "sha256": "f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/OrbitCalibration.lean",
+            "sha256": "f36babaa786bc9f607bf139f8a4244ab76508e632b0147023c0bd1e2ed19c7e1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 63,
+          "size_bytes": 2867,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ba2873067fcfedf590497d677e2db08c7149b70fcd1398d4451991d1328862e0"
     }
   ]
 }

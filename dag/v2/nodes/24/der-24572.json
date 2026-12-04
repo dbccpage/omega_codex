@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/TypedSyntax.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/TypedSyntax.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.TypedSyntax",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TypedSyntax.replay-2026-11-24.json",

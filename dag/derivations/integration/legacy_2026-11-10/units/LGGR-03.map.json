@@ -9,13 +9,13 @@
    "statement": "ZeroRel of a PrimitiveDifference is an equivalence; ResidualQuotient; deltaFactor exists iff DeltaCongruent, unique; Bool all-zero nonconstant delta has no factor.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "lean4/PrimitiveDifference.lean:zeroRel_equivalence,deltaFactor_exists_iff_deltaCongruent,deltaFactor_unique,boolAllZeroNonconstant_no_factorization",
+   "source": "fm/lean/PrimitiveDifference.lean:zeroRel_equivalence,deltaFactor_exists_iff_deltaCongruent,deltaFactor_unique,boolAllZeroNonconstant_no_factorization",
    "admissions": [
     "vendored copy from the_symbol_game@ad9dc4e"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent"
    },
    "verdict": "DUPLICATE",
    "reason": "Same API as Omega ZeroEquivalence (Kernel, zeroSetoid, ResidualQuotient, nonconstantAllZero_not_exact_descends); cf. LGGR-01/epk-primitive-difference-copy."
@@ -25,13 +25,13 @@
    "statement": "If diagnostic is ZeroRel-congruent and some zero-related pair is separated by global, diagnostic descends but (diagnostic,global) does not.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "lean4/PrimitiveDifference.lean:localGreenGlobalRed_pair_obstruction,invariantFactor_pair_exists_iff,localGreenGlobalRed_pair_witness_and_obstruction",
+   "source": "fm/lean/PrimitiveDifference.lean:localGreenGlobalRed_pair_obstruction,invariantFactor_pair_exists_iff,localGreenGlobalRed_pair_witness_and_obstruction",
    "admissions": [
     "ZeroRel supplied by the PrimitiveDifference structure"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Identical statement over Setoid in Omega ZeroEquivalence with pair_descends_iff."
@@ -41,13 +41,13 @@
    "statement": "Modulo versions: invariant/delta factor through Quotient S exists iff congruence mod S; product setoid pair factors iff both components do; pair-mod LGGR obstruction.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "lean4/PrimitiveDifference.lean:invariantFactorMod_exists_iff_invariantCongruentMod,invariantFactorMod_pair_exists_iff,localGreenGlobalRed_pair_mod_obstruction",
+   "source": "fm/lean/PrimitiveDifference.lean:invariantFactorMod_exists_iff_invariantCongruentMod,invariantFactorMod_pair_exists_iff,localGreenGlobalRed_pair_mod_obstruction",
    "admissions": [
     "codomain setoids S,T supplied"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff"
    },
    "verdict": "REFERENCE",
    "reason": "Mod variant = unary_descends_iff applied to composite x ↦ Quotient.mk S (φ x); no new content beyond Omega's descent API."
@@ -57,13 +57,13 @@
    "statement": "On κ×α with fingerprint φ∘snd, context-free local readout is invariant while a κ-dependent global readout separates a zero-related pair: context LGGR obstruction.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "lean4/PrimitiveDifference.lean:localGreenGlobalRed_context_obstruction_of_witness",
+   "source": "fm/lean/PrimitiveDifference.lean:localGreenGlobalRed_context_obstruction_of_witness",
    "admissions": [
     "context type κ with two distinct elements supplied"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "REFERENCE",
    "reason": "Instance of the pair obstruction; no separate content."
@@ -73,7 +73,7 @@
    "statement": "interference/product/contextuality/cptp/holonomy/authority/decoherence/threshold/classical 'primitive differences' are Int subtractions; each nonzero lemma is x≠y → x−y≠0.",
    "kind": "audit",
    "status": "lean_proved",
-   "source": "lean4/PrimitiveDifference.lean:interference_nonzero_of_delta_nonzero..classical_limit_nonzero_of_unprojected",
+   "source": "fm/lean/PrimitiveDifference.lean:interference_nonzero_of_delta_nonzero..classical_limit_nonzero_of_unprojected",
    "admissions": [
     "defect expressions chosen, not derived"
    ],
@@ -89,13 +89,13 @@
    "statement": "diff x y := y−x on Int: diff_self, same_iff_eq, antisymmetry, cocycle diff x y + diff y z = diff x z.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "lean4/PrimitiveDifference.lean:PrimitiveDifference.diff_cocycle",
+   "source": "fm/lean/PrimitiveDifference.lean:PrimitiveDifference.diff_cocycle",
    "admissions": [
     "Int carrier"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope"
    },
    "verdict": "DUPLICATE",
    "reason": "Coboundary cocycle/telescoping already in Omega SemiringTransport (cf. LGGR-00/rep-walk-telescope)."
@@ -105,14 +105,14 @@
    "statement": "Type classes ExactLGGRWitness/SetoidLGGRWitness package a zero-related pair, local congruence and global separation; exactLGGRFromInstance returns local factor + pair non-factor.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "lean4/WorldLGGRWitness.lean:exactLGGRFromInstance,setoidLGGRFromInstance",
+   "source": "fm/lean/Studies/WorldLGGRWitness.lean:exactLGGRFromInstance,setoidLGGRFromInstance",
    "admissions": [
     "witness pair supplied by instance",
     "only Bool regression instances"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "REFERENCE",
    "reason": "Proof-carrying wrapper; no search or decision; adds packaging only."
@@ -122,13 +122,13 @@
    "statement": "For congruent diagnostic: either (diagnostic,global) factors through ResidualQuotient or a zero-related pair with equal diagnostic and unequal global exists (classical).",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "lean4/WorldLGGRWitness.lean:exactPairFactorOrLGGRWitness",
+   "source": "fm/lean/Studies/WorldLGGRWitness.lean:exactPairFactorOrLGGRWitness",
    "admissions": [
     "Classical.byContradiction / by_cases on Prop"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_xor_collision"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:decoder_xor_collision"
    },
    "verdict": "DUPLICATE",
    "reason": "Decoder-xor-collision dichotomy already in Omega ComponentReports; LGGR version is classical."
@@ -144,7 +144,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder,postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder,postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Matches L57-research-00/evidence-not-digest and L57-research-25 counterparts in claim registry."
@@ -160,7 +160,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has collision⇔non-factor, not the per-evaluator error ceiling; seed of a quantitative error floor."
@@ -274,7 +274,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as LGGR-00/rep-walk-telescope counterpart."
@@ -373,7 +373,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound,triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound,triangle_l1_strong_duality_attained"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the general-h triangle weak/strong duality (DER-13/DER-55)."
@@ -389,7 +389,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
    },
    "verdict": "DUPLICATE",
    "reason": "Closure/exactness on triangle and hollow complexes already in DER-13/DER-30/DER-55."
@@ -405,7 +405,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+    "ref": "fm/lean/Math/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega TFQ-0673 has the same reflection lemma."
@@ -421,7 +421,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+    "ref": "fm/lean/Math/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Countermodel showing the left-inverse hypothesis in Omega's reflection lemma is needed; 2-3 decls."
@@ -471,7 +471,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_deterministic_le,chsh_prBox"
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_deterministic_le,chsh_prBox"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega TFQ-0690/TFQ-0596 already prove deterministic CHSH bound and PR-box value."
@@ -585,7 +585,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean (WD2-T2 partition pigeonhole)"
+    "ref": "fm/lean/FiniteDistinction.lean (WD2-T2 partition pigeonhole)"
    },
    "verdict": "REFERENCE",
    "reason": "K=4,S=2 pigeonhole instance; Omega has the general partition-cardinality pigeonhole bound."
@@ -666,7 +666,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+    "ref": "fm/lean/Math/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
    },
    "verdict": "REFERENCE",
    "reason": "Lean counterpart already proven generally; numeric check adds little."
@@ -682,7 +682,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_xor_collision"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:decoder_xor_collision"
    },
    "verdict": "REFERENCE",
    "reason": "Executable form of decoder-xor-collision; Omega Lean covers the math."
@@ -799,7 +799,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+    "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean",
     "docs/prefix_endpoint_admissibility_verification.json",
     "dag: new DER node (layer 4_LOCAL_GLOBAL_AND_L1_GEOMETRY)"
    ],
@@ -808,7 +808,7 @@
     "DER-13"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/ComponentReports.lean"
+    "fm/lean/Math/WitnessedDifference/ComponentReports.lean"
    ],
    "est_decls": 10,
    "value": "high",
@@ -835,8 +835,8 @@
     "TFQ-0626"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/ComponentReports.lean",
-    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean"
+    "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
+    "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean"
    ],
    "est_decls": 9,
    "value": "high",
@@ -860,7 +860,7 @@
     "TFQ-0690"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/EmpiricalModel.lean"
+    "fm/lean/EmpiricalModel.lean"
    ],
    "est_decls": 6,
    "value": "medium",
@@ -902,8 +902,8 @@
     "TFQ-0673"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/CochainTransport.lean",
-    "lean4/LocalGlobalObstruction.lean"
+    "fm/lean/Math/WitnessedDifference/CochainTransport.lean",
+    "fm/lean/Math/Algebra/LocalGlobalObstruction.lean"
    ],
    "est_decls": 3,
    "value": "low",

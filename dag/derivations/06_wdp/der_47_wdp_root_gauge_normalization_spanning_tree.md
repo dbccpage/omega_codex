@@ -56,14 +56,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-47` (`WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/RootGaugeNormalization.lean, establishes rooted spanning-tree gauge normalization for 1-cochains, shows that every 1-cochain is gauge-equivalent via a unique rooted 0-cochain potential to a normalized 1-cochain vanishing on all spanning-tree edges, and shows that fundamental chords capture the exact gauge-invariant cycle holonomy.
+In fm/lean/WitnessedDifference/RootGaugeNormalization.lean, establishes rooted spanning-tree gauge normalization for 1-cochains, shows that every 1-cochain is gauge-equivalent via a unique rooted 0-cochain potential to a normalized 1-cochain vanishing on all spanning-tree edges, and shows that fundamental chords capture the exact gauge-invariant cycle holonomy.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.RootGaugeNormalization`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.RootGaugeNormalization` (`lean4/WitnessedDifference/RootGaugeNormalization.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/root_gauge.py`.
+Establish and check the invariant declarations in `WitnessedDifference.RootGaugeNormalization` (`fm/lean/WitnessedDifference/RootGaugeNormalization.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/root_gauge.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.RootGaugeNormalization` (`16` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/root_gauge.py` within the declared finite discrete model.
@@ -77,7 +77,7 @@ Establish and check the invariant declarations in `WitnessedDifference.RootGauge
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RootGaugeNormalization`
-- **Source File**: `lean4/WitnessedDifference/RootGaugeNormalization.lean`
+- **Source File**: `fm/lean/WitnessedDifference/RootGaugeNormalization.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_root_gauge_normalization_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

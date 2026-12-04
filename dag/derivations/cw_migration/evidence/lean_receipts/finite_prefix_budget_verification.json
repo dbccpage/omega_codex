@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/Source/FinitePrefixBudget.lean",
   "source_sha256": "dae61f880e32cdc959df35d6b96f23ecf18365f53d825e127fdca97f46cdb37f",
   "direct_imports": {},
   "import_closure": {},

@@ -8,9 +8,9 @@
    "evidence": "path_append_iff/path_split/path_cut_unique split state-list paths of EngineStep; Omega GenerativeHistoryCompression has Path.comp/comp_assoc only, no split or cut uniqueness."},
   {"id": "L57-research-12/nb-path-events", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
    "evidence": "Composition/event-append duplicated (Path.comp_assoc, transitionEvents_comp), but toSub/ofSub bijection and events_injective have no Omega counterpart; fold small lemma into slice 1."},
-  {"id": "L57-research-12/nb-cycle-core", "field": "omega_counterpart", "old": "none", "new": "lean_decl lean4/InternalMetatheory.lean:strict_measure_no_return,PlusStep (strict special case, DER-18)",
+  {"id": "L57-research-12/nb-cycle-core", "field": "omega_counterpart", "old": "none", "new": "lean_decl fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return,PlusStep (strict special case, DER-18)",
    "evidence": "Omega already proves strict-measure no-return; cycle_core is the keep-or-grow generalization with core projection, so still INTEGRATE_LEAN but must cite and reuse this."},
-  {"id": "L57-research-12/nb-admission-acyclic", "field": "omega_counterpart", "old": "lean4/AdmissionReplay.lean:accepted_iff_history", "new": "lean4/AdmissionReplay.lean:accepted_iff_history; lean4/InternalMetatheory.lean:regime4Measure,regime4Measure_newDatum_lt,regime4Measure_newForm_lt",
+  {"id": "L57-research-12/nb-admission-acyclic", "field": "omega_counterpart", "old": "fm/lean/Studies/AdmissionReplay.lean:accepted_iff_history", "new": "fm/lean/Studies/AdmissionReplay.lean:accepted_iff_history; fm/lean/Studies/InternalMetatheory.lean:regime4Measure,regime4Measure_newDatum_lt,regime4Measure_newForm_lt",
    "evidence": "Omega has a Regime4 size measure with strict newDatum/newForm lemmas (DER-18); missing only newInst keep-or-grow (idle dup, accepted_idle_not_refusal) and History acyclicity."}
  ],
  "slice_notes": [
@@ -29,7 +29,7 @@
  ],
  "new_errors_or_overclaims": [
   "Mapper slice 1 'Generic, no sealed carrier needed': budgetSim, toggleSim, ObsSim and nobs in Sim.lean/Observe.lean are defined against the sealed PrimitivePassage step (Sim imports Passage).",
-  "Mapper missed lean4/InternalMetatheory.lean Section 4 (PlusStep, strict_measure_no_return, regime4Measure lemmas, DER-18) as the existing counterpart for nb-cycle-core and nb-admission-acyclic.",
+  "Mapper missed fm/lean/Studies/InternalMetatheory.lean Section 4 (PlusStep, strict_measure_no_return, regime4Measure lemmas, DER-18) as the existing counterpart for nb-cycle-core and nb-admission-acyclic.",
   "Omega ProjectionObstruction/DualWitness/WeakDuality.lean and ZeroGap.lean are hypothesis-restating, like DualWitnessCertificateCore; the Farkas slice must not claim to discharge their receipts.",
   "Mapper over-marked three results DUPLICATE whose Omega counterparts are on a different carrier (Regime4 vs sealed Regime) or prove only composition, not splitting/injectivity."
  ]

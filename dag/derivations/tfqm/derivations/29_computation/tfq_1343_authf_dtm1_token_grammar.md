@@ -31,11 +31,11 @@ A list of naturals is not a single natural, so this is not a Goedel numbering; M
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules`
-- `lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules`
+- `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule`
 
 ### Rust Certifiers
 - *none*
@@ -58,8 +58,8 @@ A list of naturals is not a single natural, so this is not a Goedel numbering; M
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/TokenCode.lean:65-67`
-  - `lean4/AuthIncompleteness/TokenCode.lean:70-72`
-  - `lean4/AuthIncompleteness/TokenCode.lean:76-92`
-  - `lean4/AuthIncompleteness/TokenCode.lean:96-97`
-  - `lean4/AuthIncompleteness/TokenCode.lean:100-105`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:65-67`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:70-72`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:76-92`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:96-97`
+  - `fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:100-105`

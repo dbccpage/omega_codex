@@ -43,7 +43,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_wdp_obligations_and_growth_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-OBLIGATION-MONOID"
@@ -54,7 +54,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_l1_sector_weights_and_density_lift_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED"
@@ -63,7 +63,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_l1_to_l2_bridges_and_ladder_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY"
@@ -75,7 +75,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_fq_core_and_k23_duality_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.k23_uncentered_zero_duality_gap"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.k23_uncentered_zero_duality_gap"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "FQ-PRIM-TO-QM-SELECTION-OPEN"
@@ -88,7 +88,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_ds_qm_dynamics_structure_and_majorana_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "DS-QM021-IDEMPOTENT-CONDITIONING"
@@ -122,7 +122,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche2_row_sparsity_bell_torsion_and_structure_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "FQ-PHASE-BLIND-DESCENT-ZERO-RETAINED"
@@ -148,7 +148,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "L1-GS001-GAUGE-L1"
@@ -176,7 +176,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche4_edgewise_l1_u1_holonomy_chsh_and_cayley_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "L1-GS000-EDGEWISE-L1"
@@ -191,7 +191,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-SIX-OPERATIONS"
@@ -214,7 +214,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche6_conditional_and_open_boundary_certificates_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm206_207_211_non_full_non_faithful_descent_and_five_import_independence"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm206_207_211_non_full_non_faithful_descent_and_five_import_independence"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "DS-QM033-SCHRODINGER-DISCRETE-COCHAIN"
@@ -230,7 +230,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche7_wdp_bridge_o03_o05_sector_orbit_and_gleason_rival_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gleason_d3_orthogonal_frame_additivity_eliminates_quartic_rival"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gleason_d3_orthogonal_frame_additivity_eliminates_quartic_rival"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-WDP-GENESIS-BRIDGE-OBLIGATIONS"
@@ -242,7 +242,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche8_tensor_stone_continuum_embedding_and_leftover_mnc_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "FQ-GAP-TENSOR-UNIQUENESS"
@@ -255,7 +255,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche9_bloch_gap_cayley_u1_hadamard_coherence_and_destructive_interference_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "FQ-PRIM-TO-QM-SELECTION-OPEN"
@@ -271,7 +271,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche10_chsh_tsirelson_pr_box_tier3_uniqueness_edgewise_l1_and_import_boundaries_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "DS-QM073-BELL-THEOREM-OBSTRUCTED"
@@ -290,7 +290,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-ROOT-DIFF-STRUCTURE"
@@ -316,7 +316,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-COLLAPSE-BARRIER"
@@ -338,7 +338,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche13_ds_qm_final_16_second_witness_closure_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "DS-QM030-GRADED-PATHSUM"
@@ -361,7 +361,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche14_cross_stage_route_composition_and_sorkin_hierarchy_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-ADMISSION-FLOOR"
@@ -393,7 +393,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche15_gap_nonderivation_countermodels_and_conditional_route_bridges_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "L1-IMP-U1-PHASES"
@@ -421,7 +421,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche16_master_177_node_172_route_dag_completeness_and_operad_audit_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-ROOT-DIFF-STRUCTURE"
@@ -438,7 +438,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs001_maximal_symmetry_direction_independence_and_gauge_proportionality"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs001_maximal_symmetry_direction_independence_and_gauge_proportionality"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "L1-OBSERVER-AXIOMS-H1-H5"
@@ -451,7 +451,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche18_ds_qm063_072_073_090_holonomy_bit_shadow_chsh_and_o022_closure_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE"
@@ -466,7 +466,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche19_ds_qm062_094_101_206_u1_selector_everett_threshold_and_boundary_synthesis_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "L1-U1-SELECTOR-OTHER-SEGMENT"
@@ -478,7 +478,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche20_ds_qm032_033_073_090_207_feynman_schrodinger_exchange_and_five_import_cascade_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "DS-QM032-CONTINUUM-LIMIT-CONDITIONAL"
@@ -490,7 +490,7 @@ operad_bindings:
     operation: "meta-goo-proof-to-audit-verifier"
     domain_slots:
       Code: "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche21_pg_wdp_bridge_sector_weights_qm122_finish_embedding_and_baker_witness"
-      Proof: "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl"
+      Proof: "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl"
     codomain_slot: "Audit"
     covered_dag_nodes:
       - "PG-WDP-GENESIS-BRIDGE-OBLIGATIONS"

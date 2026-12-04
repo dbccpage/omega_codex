@@ -1,8 +1,8 @@
 # HYP-B2 / Finding B-5 F2 Incremental Repair Benchmark Record
 
 - **Source / Branch Base**:
-  - Wave 2 base: `omega_codex` @ `5b9d46e5`, `lean4/WitnessedDifference/IncrementalF2Repair.lean` (Parts 1-3 + Part 6 `CoupledChain`), `code/rust/checks/checks_g04/src/bin/bench_incremental_repair.rs`.
-  - Wave 3 extension: `omega_codex_wave3` (branched from `8f2c7c84`), `lean4/WitnessedDifference/IncrementalF2Repair.lean` (Part 7 multi-step `CoupledEdit` trace & diamond shears), `bench_incremental_repair.rs` (`coupled_fuzz_runs`).
+  - Wave 2 base: `omega_codex` @ `5b9d46e5`, `fm/lean/Math/WitnessedDifference/IncrementalF2Repair.lean` (Parts 1-3 + Part 6 `CoupledChain`), `code/rust/checks/checks_g04/src/bin/bench_incremental_repair.rs`.
+  - Wave 3 extension: `omega_codex_wave3` (branched from `8f2c7c84`), `fm/lean/Math/WitnessedDifference/IncrementalF2Repair.lean` (Part 7 multi-step `CoupledEdit` trace & diamond shears), `bench_incremental_repair.rs` (`coupled_fuzz_runs`).
 - **Reproduce**:
   - `lake build WitnessedDifference.IncrementalF2Repair`
   - `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g04 --test test_bench_incremental_repair`

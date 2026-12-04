@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
+  "artifact": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
       "sha256": "aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed",
       "language": "Lean 4"
     },
@@ -16,7 +16,7 @@
       "run"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean at sha256 aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean at sha256 aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -25,13 +25,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
+        "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
         "sha256": "aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed"
       }
     ]
   },
-  "current_contract": "2f1a46d631815f7a20440299a22703129ee55a014c85c22d549913c83caea997",
-  "current_scoring": "2d03e262c65386f157e24a6177eff5895df9e89326570352d1295f715231583e",
+  "current_contract": "e32f4f87a0673bc49ca8d9e1814dab08e6da936a0ac4e382c14646df5235466c",
+  "current_scoring": "a263af3c80000da63c438fcb7c5e4ee1103a829b82e19522bdfa756a40a2e373",
   "contract_history": [
     {
       "sha256": "1b564557349aa2fb9e485227a5f8da9d2b98ca286c1e1aaea6c54ce79ea403be",
@@ -104,6 +104,42 @@
       "original_paths": [
         "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean"
       ]
+    },
+    {
+      "bytes": 1265,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean\",\n    \"sha256\": \"aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:LggrCollisionRecovery:Oracle\",\n  \"symbols\": [\n    \"digit\",\n    \"run\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean at sha256 aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean\",\n      \"sha256\": \"aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
+          "sha256": "aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:LggrCollisionRecovery:Oracle",
+        "symbols": [
+          "digit",
+          "run"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean at sha256 aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
+            "sha256": "aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed"
+          }
+        ]
+      },
+      "sha256": "e32f4f87a0673bc49ca8d9e1814dab08e6da936a0ac4e382c14646df5235466c"
     }
   ],
   "scoring_history": [
@@ -208,6 +244,57 @@
       "original_paths": [
         "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean"
       ]
+    },
+    {
+      "bytes": 1253,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean\",\n    \"sha256\": \"aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 22,\n    \"size_bytes\": 1154,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 2\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean\",\n      \"sha256\": \"aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
+          "sha256": "aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 22,
+          "size_bytes": 1154,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 2
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean",
+            "sha256": "aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed"
+          }
+        ]
+      },
+      "sha256": "a263af3c80000da63c438fcb7c5e4ee1103a829b82e19522bdfa756a40a2e373"
     }
   ]
 }

@@ -14,7 +14,7 @@ that an unobserved physical comparison family satisfies these premises.
 - Checkout HEAD at implementation: `33531f7eb06f688db347c9317b2142afc592b0d3`.
   The working tree already contained unrelated changes. This slice does not
   certify that whole working tree or modify its historical evidence.
-- Inspected `lean4/WitnessedDifference/DaggerObserverPairing.lean` and
+- Inspected `fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean` and
   `FiniteHermitianization.lean`. Their integer observer/sum-of-squares and
   supplied-complex-structure constructions do not prove this arbitrary rational
   PSD kernel propagation theorem. No theorem was relabelled as doing so.
@@ -172,7 +172,7 @@ comparison rather than replacing it with the prediction.
 
 ## Lean theorem and axiom ledger
 
-`lean4/WitnessedDifference/ComparisonPropagation.lean` is registered as a root
+`fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean` is registered as a root
 in the existing `WitnessedDifference` Lake library. Principal declarations:
 
 | Declaration | Actual content |
@@ -233,7 +233,7 @@ Observed on 2026-11-16 for the first (core `Rat`, Lean 4.35.0) version:
 - Scoped Lake target: exit **0**, `Build completed successfully (2 jobs)`;
   the 18 principal axiom audits above were printed by the actual build.
 - Full default Lake build: exit **1**. First failure:
-  `lean4/WitnessedDifference/TseitinParity.lean:227:17` and `:228:17`,
+  `fm/lean/Math/WitnessedDifference/TseitinParity.lean:227:17` and `:228:17`,
   `Unknown identifier h3`. That file has no working-tree diff and does not
   depend on the new module. The fail-fast run subsequently reported bad
   imports in `TsirelsonOperatorSOS`, `ExchangeSignCharacter`,
@@ -254,13 +254,13 @@ Source SHA-256 values for this run:
 |---|---|
 | `code/rust/src/comparison_propagation.rs` | `94645fd8b59da570b9188a126f7c4b96111be1388a842b3a9b0e703b1685cc39` |
 | `code/rust/tests/comparison_propagation.rs` | `1cae24a7e234e6404aee6370d22ce517060b93c3d6f0f934fb0da2ff842e0e39` |
-| `lean4/WitnessedDifference/ComparisonPropagation.lean` | `04c0c247f25ef95da4f4c19e613d08a1833c60ed493570894cbebc5b6275a085` |
+| `fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean` | `04c0c247f25ef95da4f4c19e613d08a1833c60ed493570894cbebc5b6275a085` |
 
 ### Constructive port verification
 
 After the port to `Q`, merged with main `d46f4ada`, on Lean 4.33.0:
 
-- `lake env lean lean4/WitnessedDifference/ComparisonPropagation.lean`: no
+- `lake env lean fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean`: no
   errors or warnings; all 19 axiom audits `[propext, Quot.sound]`.
 - Full `lake build`: **Build completed successfully (481 jobs)**. The earlier
   `TseitinParity.lean` failure does not occur on this base.

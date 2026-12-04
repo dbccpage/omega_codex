@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs": "1f96c187e232d690f9df370c9eecb3806639fed07e71ea600af5404ffd7a179f",
     "dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json": "fad032c5d8a3e24d59bd07012a9756f8244b588a1ee8a75f100dbcff9e07e94c",
-    "lean4/WitnessedDifference/AdjointProbing.lean": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc"
+    "fm/lean/Math/WitnessedDifference/AdjointProbing.lean": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

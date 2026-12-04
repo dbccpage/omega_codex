@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:panelSig, PanelEquiv, panel_equiv"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:panelSig, PanelEquiv, panel_equiv"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has panel signatures/equivalence but no verdict-iff-signature bridge over sepB; base lemma for the sharp-observer slice."
@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean (irreflexive witness, DER-01/DER-03)"
+    "ref": "fm/lean/PrimitiveDifference.lean (irreflexive witness, DER-01/DER-03)"
    },
    "verdict": "REFERENCE",
    "reason": "Irreflexivity of observed separation is a host fact already recorded by DER-01/DER-03; cite only."
@@ -49,7 +49,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:multi_round_memory_collision_of_lt_pow2; lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:multi_round_memory_collision_of_lt_pow2; fm/lean/Math/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same pigeonhole shape as DER-26/TFQ-0553 but stated for view-list observers on a carrier; small reconstruction."
@@ -66,7 +66,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:grammar_resolution_bound"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:grammar_resolution_bound"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Exact two-sided capacity iff; Omega has only the one-sided grammar bound. Headline 'Theorem I' of the tree."
@@ -82,7 +82,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:finest_iff_injective"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:finest_iff_injective"
    },
    "verdict": "DUPLICATE",
    "reason": "Finest-iff-injective already in Omega (TFQ-0553); the 2^m corollary follows from resolution-ceiling."
@@ -114,7 +114,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:unique_factorization_iff (kernel inclusion, one direction)"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:unique_factorization_iff (kernel inclusion, one direction)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Splits exact observation into two kernel inclusions with independence countermodels; Omega has only adapter kernel inclusion."
@@ -196,7 +196,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:fiber_const_implies_decodeFin_exact, decode_implies_fiber_const (DER-11)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:fiber_const_implies_decodeFin_exact, decode_implies_fiber_const (DER-11)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-11 already proves factor-through iff fiber-constant on finite lists; Knows is that with report = signature."
@@ -212,7 +212,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:quotient_refinement_bound; DER-24 classCount4_strict_mono_of_witness"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:quotient_refinement_bound; DER-24 classCount4_strict_mono_of_witness"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Exact known-iff-no-gain for question families is not in Omega; DER-24 has class-count growth for Regime4 only."
@@ -258,7 +258,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:panel_equiv, panel_reentry_preserves_counts (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:panel_equiv, panel_reentry_preserves_counts (DER-17)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Extends DER-17 panel equivalence with the certification asymmetry; small."
@@ -274,7 +274,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
+    "ref": "fm/lean/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
    },
    "verdict": "DUPLICATE",
    "reason": "Decidable fiber-constancy with witness is DER-11 content; the Wise name is refuted (TT-34)."
@@ -320,7 +320,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (cross-fiber collapse obstruction, DER-43)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean (cross-fiber collapse obstruction, DER-43)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Underdetermination companion to DER-43; short."
@@ -352,7 +352,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image"
+    "ref": "fm/lean/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image"
    },
    "verdict": "REFERENCE",
    "reason": "Finitization lemma; needed only if the knowledge module quantifies over all questions."
@@ -384,7 +384,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists_at_every_stage (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists_at_every_stage (DER-17)"
    },
    "verdict": "DUPLICATE",
    "reason": "Cantor diagonal already in Omega; membership-vs-knowledge contrast is a small extra, fold into lawful slice if wanted."
@@ -400,7 +400,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:tower_persists (differs only in notes)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:tower_persists (differs only in notes)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's diagEvent differs only in the inert notes field; the support-level diagonal is the honest version."
@@ -432,7 +432,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_iff_all_ctxKernel4_zero, collapsed4_iff_collapsed4Bool (DER-06/DER-24)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_iff_all_ctxKernel4_zero, collapsed4_iff_collapsed4Bool (DER-06/DER-24)"
    },
    "verdict": "REFERENCE",
    "reason": "Omega's Regime4 kernel bridge and allWfCtxs4 enumeration already cover this for Regime4."
@@ -448,7 +448,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness (DER-08)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness (DER-08)"
    },
    "verdict": "REFERENCE",
    "reason": "Re-collapse witness exists in Omega; view-loss reading cite only."
@@ -464,7 +464,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean (DER-41)"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean (DER-41)"
    },
    "verdict": "DUPLICATE",
    "reason": "Faithful profile representation and descent are DER-41/DER-43 content."
@@ -496,7 +496,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:U0_4, mu2_unique_general (DER-07)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:U0_4, mu2_unique_general (DER-07)"
    },
    "verdict": "DUPLICATE",
    "reason": "Unary separator of R2L4 already proved in Omega."
@@ -512,7 +512,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (DER-06)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separableWithRules_implies_separable4 (DER-06)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega states rules only erase separations."
@@ -529,7 +529,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_datum_imp, collapsed4_fresh_form_iff (partial)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_fresh_datum_imp, collapsed4_fresh_form_iff (partial)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega covers fresh datum/form; the instance-mention necessity and its insufficiency witness are new for Regime4."
@@ -545,7 +545,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness, validResponse4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness, validResponse4"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Re-collapse exists in Omega; that validResponse4's requirement clause refuses it is not stated; Regime4 has reqs."
@@ -578,7 +578,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_equivalence"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_equivalence"
    },
    "verdict": "DUPLICATE",
    "reason": "Collapse equivalence already in Omega."
@@ -592,7 +592,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4 (wf ctx restricts slots, not compared data)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4 (wf ctx restricts slots, not compared data)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Same scope gap likely in Omega separable4; add a one-line regression witness."
@@ -608,7 +608,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general, mu2_unique_general (DER-07)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general, mu2_unique_general (DER-07)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-07 proves the cost-2 floor at R2L4 with the comparison class; the general genesis form is a minor generalisation."
@@ -641,7 +641,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound (DER-08)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound (DER-08)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same quadratic pair-demand bound as DER-08."
@@ -674,7 +674,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction; lean4/InternalMetatheory.lean:diagonal_non_exhaustion"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction; fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion"
    },
    "verdict": "DUPLICATE",
    "reason": "Cantor diagonal on Nat->Bool already in Omega; Fin c version is trivial."
@@ -738,7 +738,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:KernelLe; ObserverAdapterCompleteness.lean:complete_recovery_iff_injective"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:KernelLe; ObserverAdapterCompleteness.lean:complete_recovery_iff_injective"
    },
    "verdict": "DUPLICATE",
    "reason": "Kernel refinement under post-composition and injective recovery are in Omega (TFQ-0553, DER-59)."
@@ -752,7 +752,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:landauer_merger_irreversible"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:landauer_merger_irreversible"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the 2-to-1 merger irreversibility for IMG-09."
@@ -851,7 +851,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/LawfulDiagonal.lean",
+    "fm/lean/WitnessedDifference/LawfulDiagonal.lean",
     "docs/lawful_diagonal_verification.json",
     "dag node DER-17 extension"
    ],
@@ -904,7 +904,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse4.lean"
+    "fm/lean/Studies/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse4.lean"
    ],
    "dag_attach": [
     "DER-06",

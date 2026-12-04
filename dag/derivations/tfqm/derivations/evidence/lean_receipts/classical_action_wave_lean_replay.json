@@ -14,7 +14,7 @@
       {
         "module": "ClassicalActionWave",
         "dag_node": "CAW-SCHRODINGER-RESIDUAL-IDENTITY",
-        "source": "lean4/ClassicalActionWave.lean",
+        "source": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
         "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
         "sha256_after_build": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
         "source_unchanged_during_build": true,
@@ -42,7 +42,7 @@
       {
         "module": "ClassicalActionWave",
         "dag_node": "CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE",
-        "source": "lean4/ClassicalActionWave.lean",
+        "source": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
         "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
         "sha256_after_build": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
         "source_unchanged_during_build": true,
@@ -76,7 +76,7 @@
       {
         "module": "ClassicalActionWave",
         "dag_node": "CAW-BRANCH-SUM-OF-EXACT-BRANCHES",
-        "source": "lean4/ClassicalActionWave.lean",
+        "source": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
         "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
         "sha256_after_build": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
         "source_unchanged_during_build": true,

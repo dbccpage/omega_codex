@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/AdmissionReplay.lean",
+      "file": "fm/lean/Studies/AdmissionReplay.lean",
       "kind": "lean_decl",
       "module": "AdmissionReplay",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",

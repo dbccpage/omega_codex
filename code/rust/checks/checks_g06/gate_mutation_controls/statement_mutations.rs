@@ -105,13 +105,13 @@ impl MutationSet {
         })
     }
 
-    /// The table for `lean4/WitnessedDifference/GammaReconciliation.lean`.
+    /// The table for `fm/lean/Math/WitnessedDifference/GammaReconciliation.lean`.
     pub fn gamma_reconciliation() -> MutationSet {
         MutationSet::parse(include_str!("../data/gamma_reconciliation_mutations.json"))
             .expect("data/gamma_reconciliation_mutations.json")
     }
 
-    /// The table for `lean4/WitnessedDifference/DropOneImports.lean`.
+    /// The table for `fm/lean/Math/WitnessedDifference/DropOneImports.lean`.
     pub fn drop_one_imports() -> MutationSet {
         MutationSet::parse(include_str!("../data/drop_one_imports_mutations.json"))
             .expect("data/drop_one_imports_mutations.json")

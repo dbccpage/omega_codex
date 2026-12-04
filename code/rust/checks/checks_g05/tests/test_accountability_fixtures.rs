@@ -4,7 +4,7 @@
 //! Every stored `expected` block is recomputed from the fixture's admitted states,
 //! evidence, response, authority and obligations by the kernel functions of
 //! `omega_codex_kernels::spine::information::accountability` (the mirror of
-//! `lean4/WitnessedDifference/AccountabilityInstances.lean`) and compared whole. The
+//! `fm/lean/WitnessedDifference/AccountabilityInstances.lean`) and compared whole. The
 //! negative controls then plant one wrong entry at a time in a copy of the file and
 //! require the comparison to fail, so the comparison is known to be able to fail.
 //!

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/JointErrorLineage.lean",
+      "file": "fm/lean/Reasoning/JointErrorLineage.lean",
       "kind": "lean_decl",
       "module": "Reasoning.JointErrorLineage",
       "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_joint_error_lineage_verification.json",
@@ -77,8 +77,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/Reasoning/JointErrorLineage.lean, discharges OWE-11001: characterizes statistical error independence on rational 2 x 2 joint error tables by p00 p11 = p01 p10, computes exact positive error covariance s(1 - s)(1 - a)(1 - b) > 0 under a shared upstream failure rate s (collapsing effective pair witness count from 2 to 1), and checks reported lineages against an append-only custody event log to reject source-dropping relays.",
-  "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",
+  "statement": "In fm/lean/Reasoning/JointErrorLineage.lean, discharges OWE-11001: characterizes statistical error independence on rational 2 x 2 joint error tables by p00 p11 = p01 p10, computes exact positive error covariance s(1 - s)(1 - a)(1 - b) > 0 under a shared upstream failure rate s (collapsing effective pair witness count from 2 to 1), and checks reported lineages against an append-only custody event log to reject source-dropping relays.",
+  "statement_sha256": "1e22c8d2536f3490ea25d9f33b3b32cdbdd316182b653e8bd26a3f8f2820e6b4",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

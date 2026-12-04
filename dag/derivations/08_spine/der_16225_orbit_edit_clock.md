@@ -8,7 +8,7 @@
 
 ## Source, assumptions, result, checks, unresolved
 
-The source is `lean4/WitnessedDifference/OrbitEditClock.lean`. The module imports `WitnessedDifference.OrbitCalibration` and this census does not redo it. The receipt allows only `propext` and `Quot.sound`. The census assumes an edit changes one coordinate by \(+1\), or by \(-1\) when the coordinate is at least 1, and it assumes exact integer arithmetic. The intended result is the finite census in the statement, not a proof of `elapsed_bound` and not a price for every integer profile. The check is the Rust test target above. Unresolved here, and left in Lean: every profile outside the 13, every integer price outside this arithmetic, the universal elapsed bound, `calibrated_scale`, and DER-16223. The edit count is the cost on these rows. It is not a minimum over a larger comparison class.
+The source is `fm/lean/Math/WitnessedDifference/OrbitEditClock.lean`. The module imports `WitnessedDifference.OrbitCalibration` and this census does not redo it. The receipt allows only `propext` and `Quot.sound`. The census assumes an edit changes one coordinate by \(+1\), or by \(-1\) when the coordinate is at least 1, and it assumes exact integer arithmetic. The intended result is the finite census in the statement, not a proof of `elapsed_bound` and not a price for every integer profile. The check is the Rust test target above. Unresolved here, and left in Lean: every profile outside the 13, every integer price outside this arithmetic, the universal elapsed bound, `calibrated_scale`, and DER-16223. The edit count is the cost on these rows. It is not a minimum over a larger comparison class.
 
 ## Census
 

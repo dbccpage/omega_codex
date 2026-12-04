@@ -45,7 +45,7 @@ def main() -> None:
     detailed = gzip.decompress(compressed)
     require(hashlib.sha256(detailed).hexdigest() == SHA, "unexpected decompressed export digest")
     rows = project(json.loads(detailed))
-    lean = HERE.parents[4] / "lean4/Reasoning/GradeThree/ThirdPartyCensus.lean"
+    lean = HERE.parents[4] / "fm/lean/ProofChecks/Reasoning/GradeThree/ThirdPartyCensus.lean"
     expected = "def changed : List Nat := [" + ", ".join(map(str, rows)) + "]"
     marker = "def changed : List Nat := "
     actual = [line for line in lean.read_text(encoding="utf-8").splitlines() if line.startswith(marker)]

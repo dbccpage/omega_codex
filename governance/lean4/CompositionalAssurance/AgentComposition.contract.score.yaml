@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/CompositionalAssurance/AgentComposition.lean",
+  "artifact": "fm/lean/CompositionalAssurance/AgentComposition.lean",
   "assurance": "Generated canonical Lean 4 companion bound to live source SHA-256 and SCORING.md v2.0.0 metrics.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/CompositionalAssurance/AgentComposition.lean",
+      "path": "fm/lean/CompositionalAssurance/AgentComposition.lean",
       "sha256": "63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/AgentComposition.lean",
     "evidence": [
       {
-        "path": "lean4/CompositionalAssurance/AgentComposition.lean",
+        "path": "fm/lean/CompositionalAssurance/AgentComposition.lean",
         "sha256": "63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/CompositionalAssurance/AgentComposition.lean (83 lines, 3136 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/CompositionalAssurance/AgentComposition.lean (83 lines, 3136 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -76,10 +76,51 @@
         ]
       },
       "sha256": "f98eb61b1c9ec690d1bb91207bb836440198eee70a9f1391de18f453e2a80797"
+    },
+    {
+      "bytes": 1295,
+      "original_paths": [
+        "fm/lean/CompositionalAssurance/AgentComposition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/CompositionalAssurance/AgentComposition.lean\",\n    \"sha256\": \"63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:CompositionalAssurance/AgentComposition.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CompositionalAssurance/AgentComposition.lean\",\n      \"sha256\": \"63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/CompositionalAssurance/AgentComposition.lean (83 lines, 3136 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bool_and_elim\",\n    \"AgentPipelineTrace\",\n    \"localJointVerdict\",\n    \"pipelineGluingDefect\",\n    \"CanonicalTracePair\",\n    \"canonical_pair_defects\",\n    \"baseline_monitors_cannot_separate\",\n    \"extra_probe_separates_pair\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/CompositionalAssurance/AgentComposition.lean",
+          "sha256": "63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/AgentComposition.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/CompositionalAssurance/AgentComposition.lean",
+            "sha256": "63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/CompositionalAssurance/AgentComposition.lean (83 lines, 3136 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bool_and_elim",
+          "AgentPipelineTrace",
+          "localJointVerdict",
+          "pipelineGluingDefect",
+          "CanonicalTracePair",
+          "canonical_pair_defects",
+          "baseline_monitors_cannot_separate",
+          "extra_probe_separates_pair"
+        ]
+      },
+      "sha256": "c4c51afd5942e69ed54f32b77f7904dbfe482605697bf03ff2e148f8fdb27dd1"
     }
   ],
-  "current_contract": "f98eb61b1c9ec690d1bb91207bb836440198eee70a9f1391de18f453e2a80797",
-  "current_scoring": "009a120d9627cb6d30bb83b26cf50914f3ce90dd9d48e3ae0400322c4361a63c",
+  "current_contract": "c4c51afd5942e69ed54f32b77f7904dbfe482605697bf03ff2e148f8fdb27dd1",
+  "current_scoring": "c9da264dde836d3f4999a58f22296cfaba7c9185a60b0ff31f6ce6a12d05b74b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -133,6 +174,56 @@
         "score_token": null
       },
       "sha256": "009a120d9627cb6d30bb83b26cf50914f3ce90dd9d48e3ae0400322c4361a63c"
+    },
+    {
+      "bytes": 1035,
+      "original_paths": [
+        "fm/lean/CompositionalAssurance/AgentComposition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/CompositionalAssurance/AgentComposition.lean\",\n    \"sha256\": \"63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CompositionalAssurance/AgentComposition.lean\",\n      \"sha256\": \"63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 83,\n    \"size_bytes\": 3136,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/CompositionalAssurance/AgentComposition.lean",
+          "sha256": "63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "fm/lean/CompositionalAssurance/AgentComposition.lean",
+            "sha256": "63bd70c18e92094c1717bd2ce787fb8852cc55f00876d2ccd75ced2e9bbe7535"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 83,
+          "size_bytes": 3136,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c9da264dde836d3f4999a58f22296cfaba7c9185a60b0ff31f6ce6a12d05b74b"
     }
   ]
 }

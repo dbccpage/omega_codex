@@ -2,7 +2,7 @@
 
 Finite home for the twenty-second gap. The cost on one excess list is `n` plus the sum of absolute excess. Merge, undo, record, and the seventh comparison each have a theorem on that list.
 
-Lean module: `lean4/WitnessedDifference/H3DischargeTwentysecond.lean`, namespace `WitnessedDifference.H3DischargeTwentysecond`.
+Lean module: `fm/lean/WitnessedDifference/H3DischargeTwentysecond.lean`, namespace `WitnessedDifference.H3DischargeTwentysecond`.
 Rust checks: `code/rust/checks/checks_g10/src/h3_discharge_twentysecond.rs` and `code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs`.
 Library path for the check: `checks_g10::h3_discharge_twentysecond`.
 

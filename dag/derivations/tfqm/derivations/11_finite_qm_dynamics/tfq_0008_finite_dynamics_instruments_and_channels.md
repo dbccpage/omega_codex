@@ -26,9 +26,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FiniteQM.lean::FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate`
-- `lean4/FiniteQM.lean::FiniteQM.cayley_planar_step_norm_preserving`
-- `lean4/FiniteQM.lean::FiniteQM.kraus_two_branch_trace_and_heisenberg_duality`
+- `fm/lean/FiniteQM.lean::FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate`
+- `fm/lean/FiniteQM.lean::FiniteQM.cayley_planar_step_norm_preserving`
+- `fm/lean/FiniteQM.lean::FiniteQM.kraus_two_branch_trace_and_heisenberg_duality`
 - `lean4/FiniteDynamicsInstrumentsPathSums.lean::FiniteDynamicsInstrumentsPathSums.finite_instrument_trace_preservation_and_idempotence`
 - `lean4/FiniteDynamicsInstrumentsPathSums.lean::FiniteDynamicsInstrumentsPathSums.diamond_path_sum_interference_identities`
 - `lean4/FiniteDynamicsInstrumentsPathSums.lean::FiniteDynamicsInstrumentsPathSums.cayley_unitary_norm_conservation_exact`

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/ShadowReadouts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.ShadowReadouts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
@@ -30,7 +30,7 @@
     {
       "content_sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
       "kind": "local_disk",
-      "path": "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
       "role": "document_reference"
     }
   ],

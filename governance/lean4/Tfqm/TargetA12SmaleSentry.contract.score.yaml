@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetA12SmaleSentry.lean",
+  "artifact": "fm/lean/Tfqm/TargetA12SmaleSentry.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetA12SmaleSentry.lean",
+      "path": "fm/lean/Tfqm/TargetA12SmaleSentry.lean",
       "sha256": "7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5",
       "language": "Lean 4"
     },
@@ -62,7 +62,7 @@
       "target_a12_grand_synthesis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetA12SmaleSentry.lean at sha256 7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TargetA12SmaleSentry.lean at sha256 7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -71,7 +71,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetA12SmaleSentry.lean",
+        "path": "fm/lean/Tfqm/TargetA12SmaleSentry.lean",
         "sha256": "7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5"
       }
     ]
@@ -322,10 +322,92 @@
       "original_paths": [
         "lean4/Tfqm/TargetA12SmaleSentry.lean"
       ]
+    },
+    {
+      "bytes": 2547,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetA12SmaleSentry.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetA12SmaleSentry.lean\",\n    \"sha256\": \"7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetA12SmaleSentry\",\n  \"symbols\": [\n    \"ExistsUnique\",\n    \"F_scalar\",\n    \"F_system\",\n    \"F_system_iff_zerorel\",\n    \"F_system_iff_in_zerorel_variety\",\n    \"zerorel_variety_empty_iff_no_F_root\",\n    \"MUB6_ge_4\",\n    \"has_fourth_basis_iff_mub6_ge_4\",\n    \"fourth_basis_of_system_root\",\n    \"smale_alpha_0\",\n    \"smale_alpha_0_pos\",\n    \"SmaleInvariants\",\n    \"existence_radius\",\n    \"SmaleCriterion\",\n    \"checkSmaleCriterion\",\n    \"checkSmaleCriterion_sound\",\n    \"SmalePointCertificate\",\n    \"smale_point_estimate_criterion\",\n    \"two_pow_pos\",\n    \"newton_step_exponent\",\n    \"pow2_fraction\",\n    \"newton_displacement_bound\",\n    \"newton_displacement_bound_zero\",\n    \"BoxDomain\",\n    \"KrawczykContractor\",\n    \"krawczyk_inclusion_criterion\",\n    \"smale_krawczyk_equivalence\",\n    \"CellSentryWitness\",\n    \"DecisiveBifurcation\",\n    \"decisive_bifurcation_cell\",\n    \"decisive_bifurcation_exclusive\",\n    \"decisive_bifurcation_exhaustive\",\n    \"decisive_bifurcation_sentry\",\n    \"sentry_global_cover_branchA\",\n    \"sentry_counterexample_extraction\",\n    \"canonicalCell56\",\n    \"canonicalCell56_margin_pos\",\n    \"CertifiedModuliPartitionCover56\",\n    \"canonicalModuliPartitionCover56\",\n    \"CertifiedPointInCover56\",\n    \"GeometricPointInCover56\",\n    \"certified_point_in_cover56_iff\",\n    \"Cover56CellWitness\",\n    \"cover56_cell_decisive_bifurcation\",\n    \"conjecture3_szollosi_deltoid_closure\",\n    \"canonical_conjecture3_szollosi_deltoid_closure\",\n    \"cover56_precludes_branch_b\",\n    \"target_a12_grand_synthesis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TargetA12SmaleSentry.lean at sha256 7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetA12SmaleSentry.lean\",\n      \"sha256\": \"7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetA12SmaleSentry.lean",
+          "sha256": "7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetA12SmaleSentry",
+        "symbols": [
+          "ExistsUnique",
+          "F_scalar",
+          "F_system",
+          "F_system_iff_zerorel",
+          "F_system_iff_in_zerorel_variety",
+          "zerorel_variety_empty_iff_no_F_root",
+          "MUB6_ge_4",
+          "has_fourth_basis_iff_mub6_ge_4",
+          "fourth_basis_of_system_root",
+          "smale_alpha_0",
+          "smale_alpha_0_pos",
+          "SmaleInvariants",
+          "existence_radius",
+          "SmaleCriterion",
+          "checkSmaleCriterion",
+          "checkSmaleCriterion_sound",
+          "SmalePointCertificate",
+          "smale_point_estimate_criterion",
+          "two_pow_pos",
+          "newton_step_exponent",
+          "pow2_fraction",
+          "newton_displacement_bound",
+          "newton_displacement_bound_zero",
+          "BoxDomain",
+          "KrawczykContractor",
+          "krawczyk_inclusion_criterion",
+          "smale_krawczyk_equivalence",
+          "CellSentryWitness",
+          "DecisiveBifurcation",
+          "decisive_bifurcation_cell",
+          "decisive_bifurcation_exclusive",
+          "decisive_bifurcation_exhaustive",
+          "decisive_bifurcation_sentry",
+          "sentry_global_cover_branchA",
+          "sentry_counterexample_extraction",
+          "canonicalCell56",
+          "canonicalCell56_margin_pos",
+          "CertifiedModuliPartitionCover56",
+          "canonicalModuliPartitionCover56",
+          "CertifiedPointInCover56",
+          "GeometricPointInCover56",
+          "certified_point_in_cover56_iff",
+          "Cover56CellWitness",
+          "cover56_cell_decisive_bifurcation",
+          "conjecture3_szollosi_deltoid_closure",
+          "canonical_conjecture3_szollosi_deltoid_closure",
+          "cover56_precludes_branch_b",
+          "target_a12_grand_synthesis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TargetA12SmaleSentry.lean at sha256 7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetA12SmaleSentry.lean",
+            "sha256": "7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5"
+          }
+        ]
+      },
+      "sha256": "47e4fdcaf202c7b05d2bdc1f70f59a8b8e3b4101f80eddca7e9fe0564148229e"
     }
   ],
-  "current_contract": "56a91e4703d03e89b16fac5ab43d658439a4692d3277fdfd263676445e969742",
-  "current_scoring": "04648e9b79a7749a19139959c499e20b19d3972fcd4387aaa4e25b3ff855f267",
+  "current_contract": "47e4fdcaf202c7b05d2bdc1f70f59a8b8e3b4101f80eddca7e9fe0564148229e",
+  "current_scoring": "82eb481f3c78be07b7cbf5213dbddd6544c528ff4512a6488577bc87b9b1d6c2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -541,6 +623,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetA12SmaleSentry.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetA12SmaleSentry.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetA12SmaleSentry.lean\",\n    \"sha256\": \"7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 601,\n    \"size_bytes\": 27963,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 48\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetA12SmaleSentry.lean\",\n      \"sha256\": \"7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetA12SmaleSentry.lean",
+          "sha256": "7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 601,
+          "size_bytes": 27963,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 48
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetA12SmaleSentry.lean",
+            "sha256": "7158a5c991e22efb8526564e05c1ef14b2ade65a874c82a7cd1d814d45e92ec5"
+          }
+        ]
+      },
+      "sha256": "82eb481f3c78be07b7cbf5213dbddd6544c528ff4512a6488577bc87b9b1d6c2"
     }
   ]
 }

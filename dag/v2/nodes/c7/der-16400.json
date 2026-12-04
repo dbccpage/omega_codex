@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/QuotientFactors.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/QuotientFactors.lean",
       "kind": "lean_decl",
       "module": "Reasoning.QuotientFactors",
       "receipt_path": "dag/derivations/integration/shortlist_44/evidence/QuotientFactors.json",
@@ -19,13 +19,13 @@
     {
       "content_sha256": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "path": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "role": "secondary_lean_source"
     },
     {

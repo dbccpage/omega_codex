@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+      "path": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
       "sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GraphTallyCohomology.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+        "path": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
         "sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/GraphTallyCohomology.lean (976 lines, 41981 bytes): 60 theorems/lemmas, 39 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean (976 lines, 41981 bytes): 60 theorems/lemmas, 39 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "f2c32431fcfe0ae499a120f554d545efff42ee032a40a5df3e1dbc95a526b0a1"
+    },
+    {
+      "bytes": 2440,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean\",\n    \"sha256\": \"8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/GraphTallyCohomology.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean\",\n      \"sha256\": \"8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean (976 lines, 41981 bytes): 60 theorems/lemmas, 39 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Cochain0\",\n    \"Cochain1\",\n    \"coboundary0\",\n    \"zeroCochain1\",\n    \"addCochain1\",\n    \"negCochain1\",\n    \"subCochain1\",\n    \"tallyWith\",\n    \"tallyWith_self\",\n    \"tallyWith_append\",\n    \"tallyWith_reverse\",\n    \"tallyWith_zero\",\n    \"tallyWith_add\",\n    \"tallyWith_neg\",\n    \"tallyWith_sub\",\n    \"tallyWith_coboundary0\",\n    \"Cohomologous\",\n    \"cohomologous_refl\",\n    \"cohomologous_symm\",\n    \"cohomologous_trans\",\n    \"cohomSetoid\",\n    \"H1Class\",\n    \"classOf\",\n    \"zeroClass\",\n    \"addClass\",\n    \"negClass\",\n    \"addClass_assoc\",\n    \"addClass_comm\",\n    \"zeroClass_add\",\n    \"add_zeroClass\",\n    \"add_negClass\",\n    \"negClass_add\",\n    \"exact_iff_class_zero\",\n    \"h0_ker_iff_walk_constant\",\n    \"finAny\",\n    \"finAll\",\n    \"finCount\",\n    \"finAny_eq_true_iff\",\n    \"finAll_eq_true_iff\",\n    \"linkStepAdj\",\n    \"walk_of_linkStepAdj\",\n    \"fin_beq_self\",\n    \"linkStepAdj_fwd\",\n    \"linkStepAdj_bwd\",\n    \"warshall\",\n    \"warshall_mono\",\n    \"warshall_le\",\n    \"warshall_refl\",\n    \"walk_of_warshall\",\n    \"warshall_trans_lt\",\n    \"reachBool\",\n    \"reachBool_refl\",\n    \"reachBool_trans\",\n    \"reachBool_of_walk\",\n    \"reachBool_iff_nonempty_walk\",\n    \"reachBool_symm\",\n    \"isCompMin\",\n    \"compCount\",\n    \"isCompMin_iff\",\n    \"minReachAux\",\n    \"compRep\",\n    \"reachBool_minReachAux\",\n    \"minReachAux_le_prev\",\n    \"minReachAux_le_of_lt\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
+          "sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GraphTallyCohomology.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
+            "sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean (976 lines, 41981 bytes): 60 theorems/lemmas, 39 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Cochain0",
+          "Cochain1",
+          "coboundary0",
+          "zeroCochain1",
+          "addCochain1",
+          "negCochain1",
+          "subCochain1",
+          "tallyWith",
+          "tallyWith_self",
+          "tallyWith_append",
+          "tallyWith_reverse",
+          "tallyWith_zero",
+          "tallyWith_add",
+          "tallyWith_neg",
+          "tallyWith_sub",
+          "tallyWith_coboundary0",
+          "Cohomologous",
+          "cohomologous_refl",
+          "cohomologous_symm",
+          "cohomologous_trans",
+          "cohomSetoid",
+          "H1Class",
+          "classOf",
+          "zeroClass",
+          "addClass",
+          "negClass",
+          "addClass_assoc",
+          "addClass_comm",
+          "zeroClass_add",
+          "add_zeroClass",
+          "add_negClass",
+          "negClass_add",
+          "exact_iff_class_zero",
+          "h0_ker_iff_walk_constant",
+          "finAny",
+          "finAll",
+          "finCount",
+          "finAny_eq_true_iff",
+          "finAll_eq_true_iff",
+          "linkStepAdj",
+          "walk_of_linkStepAdj",
+          "fin_beq_self",
+          "linkStepAdj_fwd",
+          "linkStepAdj_bwd",
+          "warshall",
+          "warshall_mono",
+          "warshall_le",
+          "warshall_refl",
+          "walk_of_warshall",
+          "warshall_trans_lt",
+          "reachBool",
+          "reachBool_refl",
+          "reachBool_trans",
+          "reachBool_of_walk",
+          "reachBool_iff_nonempty_walk",
+          "reachBool_symm",
+          "isCompMin",
+          "compCount",
+          "isCompMin_iff",
+          "minReachAux",
+          "compRep",
+          "reachBool_minReachAux",
+          "minReachAux_le_prev",
+          "minReachAux_le_of_lt"
+        ]
+      },
+      "sha256": "2036bbb02616875fd221fd13804dd67da1490f6f65d1e1dca5b5f1ba6218d1da"
     }
   ],
-  "current_contract": "f2c32431fcfe0ae499a120f554d545efff42ee032a40a5df3e1dbc95a526b0a1",
-  "current_scoring": "6a6bfa60a1fec7e2e727fc09b2fe182aa7bb25dcb325ad39ba7febd69f5f94a3",
+  "current_contract": "2036bbb02616875fd221fd13804dd67da1490f6f65d1e1dca5b5f1ba6218d1da",
+  "current_scoring": "ce903224f75a69f221612b5cb9670b3f88094ecb77bad275a363292ce27c23a3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "6a6bfa60a1fec7e2e727fc09b2fe182aa7bb25dcb325ad39ba7febd69f5f94a3"
+    },
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean\",\n    \"sha256\": \"8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean\",\n      \"sha256\": \"8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 39,\n    \"line_count\": 976,\n    \"size_bytes\": 41981,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 60\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
+          "sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
+            "sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 39,
+          "line_count": 976,
+          "size_bytes": 41981,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 60
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ce903224f75a69f221612b5cb9670b3f88094ecb77bad275a363292ce27c23a3"
     }
   ]
 }

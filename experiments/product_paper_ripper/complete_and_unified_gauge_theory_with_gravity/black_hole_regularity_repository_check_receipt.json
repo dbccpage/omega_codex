@@ -66,8 +66,8 @@
     "audit_modules_total": 16,
     "audit_declarations_total": 246,
     "local_implementations_reused": [
-      "lean4/EntropyDichotomy.lean",
-      "lean4/NoSignalling.lean"
+      "fm/lean/Math/Probability/EntropyDichotomy.lean",
+      "fm/lean/Math/QuantumInfo/NoSignalling.lean"
     ],
     "new_Rust_implementation": false,
     "full_formalization": false
@@ -119,7 +119,7 @@
     "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md": "adf5d9cb08764fa2adda0792a1f83f1ffd9565ec6d94e0ecbd98a274e38d5ee9",
     "lean4/GaugeBlackHoleRegularityObstructions.lean": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
     "lean4/GaugeBlackHoleRegularityObstructions.contract.score.yaml": "32db8970a3e0950a7468bf2c55e2216c85bc624b8ba9371034fa864f7c6ce8e2",
-    "lean4/EntropyDichotomy.lean": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c",
-    "lean4/NoSignalling.lean": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2"
+    "fm/lean/Math/Probability/EntropyDichotomy.lean": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c",
+    "fm/lean/Math/QuantumInfo/NoSignalling.lean": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2"
   }
 }

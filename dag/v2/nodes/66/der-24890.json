@@ -23,7 +23,7 @@
     {
       "content_sha256": "741d8008efeede38887f5380dc1353f5b9a729295f2427357db1946aa9065d62",
       "kind": "local_disk",
-      "path": "lean4/Reasoning/GradeTwo/ReceiverReplay.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeTwo/ReceiverReplay.lean",
       "role": "document_reference"
     },
     {

@@ -4,7 +4,7 @@
 //! Source: Lohmiller and Slotine, "On computing quantum waves exactly from classical action",
 //! Proc. R. Soc. A 482: 20250413 (2026), doi:10.1098/rspa.2025.0413, Lemma 3.1 and Theorem 3.2
 //! (version read: the published article as recorded in dag/derivations/evidence/classical_action_wave), in the
-//! doubled conventions of lean4/ClassicalActionWave.lean and of the residuals() helper in
+//! doubled conventions of fm/lean/Math/Analysis/ClassicalActionWave.lean and of the residuals() helper in
 //! dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py:
 //!
 //! * `S = 2 i hbar psi_t + hbar^2/m Lap psi - 2 V psi` with `psi = a exp(i phi/hbar)`,

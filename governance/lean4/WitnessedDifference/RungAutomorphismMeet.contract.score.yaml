@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/RungAutomorphismMeet.lean",
+  "artifact": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/RungAutomorphismMeet.lean",
+      "path": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
       "sha256": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RungAutomorphismMeet.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/RungAutomorphismMeet.lean",
+        "path": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
         "sha256": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/RungAutomorphismMeet.lean (1259 lines, 63647 bytes): 67 theorems/lemmas, 83 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/RungAutomorphismMeet.lean (1259 lines, 63647 bytes): 67 theorems/lemmas, 83 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "fb1e684308792af29896a90a4c84fa2de8130aae01592910056c9591760a75a8"
+    },
+    {
+      "bytes": 2321,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/RungAutomorphismMeet.lean\",\n    \"sha256\": \"5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/RungAutomorphismMeet.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/RungAutomorphismMeet.lean\",\n      \"sha256\": \"5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/RungAutomorphismMeet.lean (1259 lines, 63647 bytes): 67 theorems/lemmas, 83 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"addInst\",\n    \"addRule\",\n    \"addReq\",\n    \"mem_addInst\",\n    \"mem_addRule\",\n    \"mem_addReq\",\n    \"addInst_of_step\",\n    \"addRule_of_step\",\n    \"addReq_of_step\",\n    \"instImg\",\n    \"reqImg\",\n    \"InstFixes\",\n    \"RuleFixes\",\n    \"ReqFixes\",\n    \"SameMaps\",\n    \"Agrees\",\n    \"sameMaps_agrees\",\n    \"Survives\",\n    \"inst_back\",\n    \"req_back\",\n    \"inst_img_agree\",\n    \"req_img_agree\",\n    \"inst_agrees_fix\",\n    \"rule_agrees_fix\",\n    \"req_agrees_fix\",\n    \"instExt\",\n    \"ruleExt\",\n    \"reqExt\",\n    \"inst_meet\",\n    \"rule_meet\",\n    \"req_meet\",\n    \"inst_lost_of_moved\",\n    \"rule_lost_of_moved\",\n    \"req_lost_of_moved\",\n    \"instDesc\",\n    \"ruleDesc\",\n    \"reqDesc\",\n    \"inst_meet_after\",\n    \"rule_meet_after\",\n    \"req_meet_after\",\n    \"inst_meet_after_of_wf\",\n    \"rule_meet_after_of_wf\",\n    \"req_meet_after_of_wf\",\n    \"is\",\n    \"inst_gained_of_moved\",\n    \"rule_gained_of_moved\",\n    \"req_gained_of_moved\",\n    \"oneOrbit_fixer\",\n    \"supply_keeps\",\n    \"extFix\",\n    \"extFix_lt\",\n    \"extFix_ge\",\n    \"extFix_range\",\n    \"extFix_inv\",\n    \"datum_lift\",\n    \"form_lift\",\n    \"form_hyp_of_formlt\",\n    \"form_hyp_of_arity\",\n    \"datum_lift_of_wf\",\n    \"form_lift_of_wf\",\n    \"oneOrbit_datum_lift\",\n    \"swap01\",\n    \"swap12\",\n    \"swap02\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
+          "sha256": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RungAutomorphismMeet.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
+            "sha256": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/RungAutomorphismMeet.lean (1259 lines, 63647 bytes): 67 theorems/lemmas, 83 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "addInst",
+          "addRule",
+          "addReq",
+          "mem_addInst",
+          "mem_addRule",
+          "mem_addReq",
+          "addInst_of_step",
+          "addRule_of_step",
+          "addReq_of_step",
+          "instImg",
+          "reqImg",
+          "InstFixes",
+          "RuleFixes",
+          "ReqFixes",
+          "SameMaps",
+          "Agrees",
+          "sameMaps_agrees",
+          "Survives",
+          "inst_back",
+          "req_back",
+          "inst_img_agree",
+          "req_img_agree",
+          "inst_agrees_fix",
+          "rule_agrees_fix",
+          "req_agrees_fix",
+          "instExt",
+          "ruleExt",
+          "reqExt",
+          "inst_meet",
+          "rule_meet",
+          "req_meet",
+          "inst_lost_of_moved",
+          "rule_lost_of_moved",
+          "req_lost_of_moved",
+          "instDesc",
+          "ruleDesc",
+          "reqDesc",
+          "inst_meet_after",
+          "rule_meet_after",
+          "req_meet_after",
+          "inst_meet_after_of_wf",
+          "rule_meet_after_of_wf",
+          "req_meet_after_of_wf",
+          "is",
+          "inst_gained_of_moved",
+          "rule_gained_of_moved",
+          "req_gained_of_moved",
+          "oneOrbit_fixer",
+          "supply_keeps",
+          "extFix",
+          "extFix_lt",
+          "extFix_ge",
+          "extFix_range",
+          "extFix_inv",
+          "datum_lift",
+          "form_lift",
+          "form_hyp_of_formlt",
+          "form_hyp_of_arity",
+          "datum_lift_of_wf",
+          "form_lift_of_wf",
+          "oneOrbit_datum_lift",
+          "swap01",
+          "swap12",
+          "swap02"
+        ]
+      },
+      "sha256": "7ee5dfcdf3471e44498784541a1c12c802d9507389c3811aa92614a4c3a5cc66"
     }
   ],
-  "current_contract": "fb1e684308792af29896a90a4c84fa2de8130aae01592910056c9591760a75a8",
-  "current_scoring": "3683b6fb260fb5b00342c6ce23363cd716e8f7661e72775fa7186bc28f448877",
+  "current_contract": "7ee5dfcdf3471e44498784541a1c12c802d9507389c3811aa92614a4c3a5cc66",
+  "current_scoring": "20517fb02a3210a6383850f6e597ef95c0fae72baa38f7172f30f1b012c8e6f6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "3683b6fb260fb5b00342c6ce23363cd716e8f7661e72775fa7186bc28f448877"
+    },
+    {
+      "bytes": 1047,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/RungAutomorphismMeet.lean\",\n    \"sha256\": \"5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/RungAutomorphismMeet.lean\",\n      \"sha256\": \"5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 83,\n    \"line_count\": 1259,\n    \"size_bytes\": 63647,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 67\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
+          "sha256": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
+            "sha256": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 83,
+          "line_count": 1259,
+          "size_bytes": 63647,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 67
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "20517fb02a3210a6383850f6e597ef95c0fae72baa38f7172f30f1b012c8e6f6"
     }
   ]
 }

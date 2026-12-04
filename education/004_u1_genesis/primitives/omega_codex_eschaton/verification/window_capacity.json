@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/WindowCapacity.lean"
+      "fm/lean/OmegaCodexEschaton/WindowCapacity.lean"
     ]
   ],
   "exit_codes": [
@@ -19,13 +19,13 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/WindowCapacity.lean": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
-    "lean4/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
-    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
-    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "fm/lean/OmegaCodexEschaton/WindowCapacity.lean": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
+    "fm/lean/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+    "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+    "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Quot.lean": "0d1df5e6ef985f48a1689ecadfe76c3c6c54d64ee7e07950fb1abc08a4956203",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `ac7f30e0-0ba7-5c2c-a100-6d128afcbcf0`  
 > **Parent Derivation(s)**: TFQ-0624  
-> **Lean 4 Correspondence**: `WitnessedDifference.TrotterCharPoly` (`lean4/WitnessedDifference/TrotterCharPoly.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.TrotterCharPoly` (`fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/trotter_poly.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.TrotterCharPoly`
-- **Source File**: `lean4/WitnessedDifference/TrotterCharPoly.lean`
+- **Source File**: `fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.TrotterCharPoly.m1_dim_eq_8m`

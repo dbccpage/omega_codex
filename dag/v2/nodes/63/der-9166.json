@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/TriangleNegativeMass.lean",
+      "file": "fm/lean/Math/WitnessedDifference/TriangleNegativeMass.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TriangleNegativeMass",
       "receipt_path": "dag/derivations/03_finite_obstruction/triangle_negative_mass/evidence/lean.json",

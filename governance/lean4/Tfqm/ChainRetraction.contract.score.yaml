@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ChainRetraction.lean",
+  "artifact": "fm/lean/Math/Tfqm/ChainRetraction.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ChainRetraction.lean",
+      "path": "fm/lean/Math/Tfqm/ChainRetraction.lean",
       "sha256": "94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26",
       "language": "Lean 4"
     },
@@ -42,7 +42,7 @@
       "converse_fails_over_int"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ChainRetraction.lean at sha256 94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ChainRetraction.lean at sha256 94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -51,13 +51,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ChainRetraction.lean",
+        "path": "fm/lean/Math/Tfqm/ChainRetraction.lean",
         "sha256": "94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26"
       }
     ]
   },
-  "current_contract": "4d788027efc8edfdb8b2da6bb506b8b80769b054986406db393155a8ffb1836c",
-  "current_scoring": "03e40698251eeb8ec5cda5accc72d4d7a0ee7cd9b86bc6acbef0bc983a48a9fb",
+  "current_contract": "6f13c9860faa77babf296d270e37ebd23e9f4bf1f044053f1baa43ba4614c892",
+  "current_scoring": "f97fb65a3c0700a6cf168cb93f08db8d9026f0ae8f11a98ec169ebb656500a20",
   "contract_history": [
     {
       "sha256": "197b35765418406e5f9ca79735a91e7279d131d28d1d8f0a03b2948ef186c912",
@@ -244,6 +244,68 @@
       "original_paths": [
         "lean4/Tfqm/ChainRetraction.lean"
       ]
+    },
+    {
+      "bytes": 1473,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ChainRetraction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ChainRetraction.lean\",\n    \"sha256\": \"94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ChainRetraction\",\n  \"symbols\": [\n    \"bdries\",\n    \"Hom\",\n    \"cannot_kill\",\n    \"Hmap\",\n    \"Hmap_mk\",\n    \"Hmap_injective\",\n    \"kernel_trivial\",\n    \"no_retraction_of_killed\",\n    \"bdC\",\n    \"dC\",\n    \"bdD\",\n    \"iU\",\n    \"iM\",\n    \"iL\",\n    \"hb\",\n    \"hd\",\n    \"cls\",\n    \"cls_ne_zero\",\n    \"cls_killed\",\n    \"no_chain_retraction\",\n    \"dV\",\n    \"square_zero\",\n    \"bdZ\",\n    \"dZ\",\n    \"iUZ\",\n    \"iMZ\",\n    \"iLZ\",\n    \"converse_fails_over_int\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ChainRetraction.lean at sha256 94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ChainRetraction.lean\",\n      \"sha256\": \"94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ChainRetraction.lean",
+          "sha256": "94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ChainRetraction",
+        "symbols": [
+          "bdries",
+          "Hom",
+          "cannot_kill",
+          "Hmap",
+          "Hmap_mk",
+          "Hmap_injective",
+          "kernel_trivial",
+          "no_retraction_of_killed",
+          "bdC",
+          "dC",
+          "bdD",
+          "iU",
+          "iM",
+          "iL",
+          "hb",
+          "hd",
+          "cls",
+          "cls_ne_zero",
+          "cls_killed",
+          "no_chain_retraction",
+          "dV",
+          "square_zero",
+          "bdZ",
+          "dZ",
+          "iUZ",
+          "iMZ",
+          "iLZ",
+          "converse_fails_over_int"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ChainRetraction.lean at sha256 94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ChainRetraction.lean",
+            "sha256": "94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26"
+          }
+        ]
+      },
+      "sha256": "6f13c9860faa77babf296d270e37ebd23e9f4bf1f044053f1baa43ba4614c892"
     }
   ],
   "scoring_history": [
@@ -395,6 +457,57 @@
       "original_paths": [
         "lean4/Tfqm/ChainRetraction.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ChainRetraction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ChainRetraction.lean\",\n    \"sha256\": \"94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 271,\n    \"size_bytes\": 13557,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 28\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ChainRetraction.lean\",\n      \"sha256\": \"94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ChainRetraction.lean",
+          "sha256": "94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 271,
+          "size_bytes": 13557,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 28
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ChainRetraction.lean",
+            "sha256": "94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26"
+          }
+        ]
+      },
+      "sha256": "f97fb65a3c0700a6cf168cb93f08db8d9026f0ae8f11a98ec169ebb656500a20"
     }
   ],
   "legacy_paths": {

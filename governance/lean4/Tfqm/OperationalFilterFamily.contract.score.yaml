@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/OperationalFilterFamily.lean",
+  "artifact": "fm/lean/Math/Tfqm/OperationalFilterFamily.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/OperationalFilterFamily.lean",
+      "path": "fm/lean/Math/Tfqm/OperationalFilterFamily.lean",
       "sha256": "7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192",
       "language": "Lean 4"
     },
@@ -45,7 +45,7 @@
       "exists_descending_irreducible_iff"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/OperationalFilterFamily.lean at sha256 7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/OperationalFilterFamily.lean at sha256 7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -54,7 +54,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/OperationalFilterFamily.lean",
+        "path": "fm/lean/Math/Tfqm/OperationalFilterFamily.lean",
         "sha256": "7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192"
       }
     ]
@@ -227,10 +227,75 @@
       "original_paths": [
         "lean4/Tfqm/OperationalFilterFamily.lean"
       ]
+    },
+    {
+      "bytes": 1926,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/OperationalFilterFamily.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/OperationalFilterFamily.lean\",\n    \"sha256\": \"7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:OperationalFilterFamily\",\n  \"symbols\": [\n    \"reset\",\n    \"preparation\",\n    \"reset_is_sequential\",\n    \"SequentialAdmission\",\n    \"reset_admitted\",\n    \"OrderedModel\",\n    \"OutcomeFilter\",\n    \"reset_outcome_filter\",\n    \"outcome_filter_comp\",\n    \"resets_irreducible\",\n    \"admitted_reset_family\",\n    \"normalized_preparations_span\",\n    \"normalization_faithful\",\n    \"normalized_reset_family\",\n    \"reset_pullback\",\n    \"reset_kills_hidden\",\n    \"reset_descent_iff_effect_factor\",\n    \"global_reset_descent_iff_tomography\",\n    \"Circuit\",\n    \"circuits_preserve_hidden\",\n    \"lift\",\n    \"lift_descent\",\n    \"lift_comp\",\n    \"lift_irreducible\",\n    \"product_resets_irreducible_iff\",\n    \"basisVector\",\n    \"product_reset_formula\",\n    \"product_test_pullback\",\n    \"doubled_reset_kills_hidden\",\n    \"doubled_protected_reset_no_descent\",\n    \"exists_descending_irreducible_iff\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/OperationalFilterFamily.lean at sha256 7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/OperationalFilterFamily.lean\",\n      \"sha256\": \"7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/OperationalFilterFamily.lean",
+          "sha256": "7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:OperationalFilterFamily",
+        "symbols": [
+          "reset",
+          "preparation",
+          "reset_is_sequential",
+          "SequentialAdmission",
+          "reset_admitted",
+          "OrderedModel",
+          "OutcomeFilter",
+          "reset_outcome_filter",
+          "outcome_filter_comp",
+          "resets_irreducible",
+          "admitted_reset_family",
+          "normalized_preparations_span",
+          "normalization_faithful",
+          "normalized_reset_family",
+          "reset_pullback",
+          "reset_kills_hidden",
+          "reset_descent_iff_effect_factor",
+          "global_reset_descent_iff_tomography",
+          "Circuit",
+          "circuits_preserve_hidden",
+          "lift",
+          "lift_descent",
+          "lift_comp",
+          "lift_irreducible",
+          "product_resets_irreducible_iff",
+          "basisVector",
+          "product_reset_formula",
+          "product_test_pullback",
+          "doubled_reset_kills_hidden",
+          "doubled_protected_reset_no_descent",
+          "exists_descending_irreducible_iff"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/OperationalFilterFamily.lean at sha256 7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/OperationalFilterFamily.lean",
+            "sha256": "7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192"
+          }
+        ]
+      },
+      "sha256": "96ad2e9415950a9977be758cc9522f106f6c00fb542d0249e93554ba8d214898"
     }
   ],
-  "current_contract": "3f14c2cde8444e7ac7eacfa27d382d687817eb215593ddb26a521d5a292e895a",
-  "current_scoring": "5933a21206c9c3fdb79fa933ca49bb457de8f96c4aa62766d464f43982fcca4b",
+  "current_contract": "96ad2e9415950a9977be758cc9522f106f6c00fb542d0249e93554ba8d214898",
+  "current_scoring": "aafafcb3d2b7b62cab0f7ba4b4b71bde9fc3085a7f72f32ac55c37f4398124e5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -387,6 +452,57 @@
       "original_paths": [
         "lean4/Tfqm/OperationalFilterFamily.lean"
       ]
+    },
+    {
+      "bytes": 1177,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/OperationalFilterFamily.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/OperationalFilterFamily.lean\",\n    \"sha256\": \"7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 386,\n    \"size_bytes\": 17310,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/OperationalFilterFamily.lean\",\n      \"sha256\": \"7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/OperationalFilterFamily.lean",
+          "sha256": "7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 386,
+          "size_bytes": 17310,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/OperationalFilterFamily.lean",
+            "sha256": "7fa9ff1021788c9f3840cf95d71786fdb4c0fbe16bfa1cff0ebcb0fcaba7d192"
+          }
+        ]
+      },
+      "sha256": "aafafcb3d2b7b62cab0f7ba4b4b71bde9fc3085a7f72f32ac55c37f4398124e5"
     }
   ]
 }

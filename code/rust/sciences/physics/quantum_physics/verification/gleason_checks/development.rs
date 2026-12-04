@@ -1,4 +1,4 @@
-//! Phase 4 receipt: the continuum Gleason development of `lean4/GleasonContinuumDevelopment.lean`.
+//! Phase 4 receipt: the continuum Gleason development of `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`.
 //!
 //! Parts A to F check fixed finite witnesses in exact arithmetic: factorized `d = 3` density
 //! matrices and the Rayleigh perturbation bound (A), the `d = 0, 1, 2` counterexamples and
@@ -18,7 +18,7 @@ use sha2::{Digest, Sha256};
 use std::path::Path;
 
 /// The Lean module this receipt describes.
-pub const LEAN_MODULE: &str = "lean4/GleasonContinuumDevelopment.lean";
+pub const LEAN_MODULE: &str = "fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean";
 
 /// A vector over Q(i) of any length.
 pub type V = Vec<GaussRat>;

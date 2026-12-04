@@ -143,7 +143,7 @@ Execute `gpt-6.2-astra` with tool-call auditing to cross-reference repository so
 python apps/codex_search/vector_store_workflow.py astra `
   --balanced `
   --audit-out apps/codex_search/state/last_astra_audit.json `
-  --input "Compare omega_codex lean4/CognitiveWarfare/Source/UnitCatalogue.lean against external literature on institutional knowledge correction."
+  --input "Compare omega_codex fm/lean/ProofChecks/CognitiveWarfare/Source/UnitCatalogue.lean against external literature on institutional knowledge correction."
 ```
 
 ### 3.5 Store Maintenance & Ingestion

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/Source/FiniteSupportGluing.lean",
   "source_sha256": "ec3f8bf44dab0489028a7d0e2d8a23cbfcd886d0655daa3d2e4b95c7e13596b8",
   "direct_imports": {},
   "import_closure": {},

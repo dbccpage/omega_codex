@@ -63,7 +63,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.MeronThermoLimitConstants (
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.MeronThermoLimitConstants`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.MeronThermoLimitConstants` (`lean4/WitnessedDifference/MeronThermoLimitConstants.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/meron_thermo.py`.
+Establish and check the invariant declarations in `WitnessedDifference.MeronThermoLimitConstants` (`fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/meron_thermo.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.MeronThermoLimitConstants` (`18` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/meron_thermo.py` within the declared finite discrete model.
@@ -77,7 +77,7 @@ Establish and check the invariant declarations in `WitnessedDifference.MeronTher
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.MeronThermoLimitConstants`
-- **Source File**: `lean4/WitnessedDifference/MeronThermoLimitConstants.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_meron_thermo_limit_constants_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

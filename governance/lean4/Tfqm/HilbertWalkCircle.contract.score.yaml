@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HilbertWalkCircle.lean",
+  "artifact": "fm/lean/Tfqm/HilbertWalkCircle.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HilbertWalkCircle.lean",
+      "path": "fm/lean/Tfqm/HilbertWalkCircle.lean",
       "sha256": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa",
       "language": "Lean 4"
     },
@@ -32,7 +32,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HilbertWalkCircle.lean at sha256 c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/HilbertWalkCircle.lean at sha256 c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -41,7 +41,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HilbertWalkCircle.lean",
+        "path": "fm/lean/Tfqm/HilbertWalkCircle.lean",
         "sha256": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa"
       }
     ]
@@ -232,10 +232,62 @@
       "original_paths": [
         "lean4/Tfqm/HilbertWalkCircle.lean"
       ]
+    },
+    {
+      "bytes": 1550,
+      "original_paths": [
+        "fm/lean/Tfqm/HilbertWalkCircle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HilbertWalkCircle.lean\",\n    \"sha256\": \"c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertWalkCircle\",\n  \"symbols\": [\n    \"PhaseCarrier\",\n    \"ConnectednessShadow\",\n    \"isSign\",\n    \"isSign_mul\",\n    \"sign_every_square_is_one\",\n    \"signCarrier\",\n    \"sign_fails_connectedness_shadow\",\n    \"sign_excluded_under_connectedness_shadow\",\n    \"isGaussUnit\",\n    \"isGaussUnit_mul\",\n    \"gaussUnitCarrier\",\n    \"gi_sq_ne_one\",\n    \"gauss_units_meet_connectedness_shadow\",\n    \"cyc3Carrier\",\n    \"cyc3_one_double_ne_zero\",\n    \"cyc3_meets_connectedness_shadow\",\n    \"sign_excluded_circle_still_imported\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/HilbertWalkCircle.lean at sha256 c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HilbertWalkCircle.lean\",\n      \"sha256\": \"c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HilbertWalkCircle.lean",
+          "sha256": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertWalkCircle",
+        "symbols": [
+          "PhaseCarrier",
+          "ConnectednessShadow",
+          "isSign",
+          "isSign_mul",
+          "sign_every_square_is_one",
+          "signCarrier",
+          "sign_fails_connectedness_shadow",
+          "sign_excluded_under_connectedness_shadow",
+          "isGaussUnit",
+          "isGaussUnit_mul",
+          "gaussUnitCarrier",
+          "gi_sq_ne_one",
+          "gauss_units_meet_connectedness_shadow",
+          "cyc3Carrier",
+          "cyc3_one_double_ne_zero",
+          "cyc3_meets_connectedness_shadow",
+          "sign_excluded_circle_still_imported",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/HilbertWalkCircle.lean at sha256 c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HilbertWalkCircle.lean",
+            "sha256": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa"
+          }
+        ]
+      },
+      "sha256": "32959eeef49fa7be32ab91f9bf8b5d67e61497b3be49d41b227087fa69358c4e"
     }
   ],
-  "current_contract": "fd23c761077ff6994f65f1da8ae0b1aeaf3dec4e06dcc143239b2978a74d0c85",
-  "current_scoring": "199e9c03e1f26c9a4f261c2ad9f6c5943465c79334c242df17b6ca92087f2eda",
+  "current_contract": "32959eeef49fa7be32ab91f9bf8b5d67e61497b3be49d41b227087fa69358c4e",
+  "current_scoring": "4c3130fc91c976b2e61f132b33dbce0199785c5a91a409db16eeb6289f6b4326",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -451,6 +503,57 @@
       "original_paths": [
         "lean4/Tfqm/HilbertWalkCircle.lean"
       ]
+    },
+    {
+      "bytes": 1154,
+      "original_paths": [
+        "fm/lean/Tfqm/HilbertWalkCircle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HilbertWalkCircle.lean\",\n    \"sha256\": \"c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 155,\n    \"size_bytes\": 4818,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 18\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HilbertWalkCircle.lean\",\n      \"sha256\": \"c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HilbertWalkCircle.lean",
+          "sha256": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 155,
+          "size_bytes": 4818,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 18
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HilbertWalkCircle.lean",
+            "sha256": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa"
+          }
+        ]
+      },
+      "sha256": "4c3130fc91c976b2e61f132b33dbce0199785c5a91a409db16eeb6289f6b4326"
     }
   ]
 }

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+      "file": "fm/lean/CognitiveWarfare/Source/ReportGroundedRanking.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReportGroundedRanking",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_grounded_ranking_verification.json",

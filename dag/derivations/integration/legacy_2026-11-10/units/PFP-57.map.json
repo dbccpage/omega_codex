@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing; lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing; fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-24/finite-gluing-theorem and PFP-24/three-agent-cycle-obstruction (DER-66, DER-52/TFQ-0588)."
@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-05/negative-selection-zero-fp (REFERENCE)."
@@ -154,7 +154,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (readingLMu1TiedClasses=3, readingFMu1Classes=5 as numerals)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (readingLMu1TiedClasses=3, readingFMu1Classes=5 as numerals)"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has the counts only as defined numerals (TFQ-0451..0454). The derived census is the job of PFP-18/g01-readingF-five-classes."
@@ -171,7 +171,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction"
+    "ref": "fm/lean/WitnessedDifference/BridgeObligationReductions.lean:pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "No Bool->Fin 3 is surjective (part 1); a pair of Bools reaches three classes (part 2). This is the same fact."
@@ -188,7 +188,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:normal_form_unique_of_terminating"
+    "ref": "fm/lean/LocalToGlobalConfluence.lean:normal_form_unique_of_terminating"
    },
    "verdict": "REFERENCE",
    "reason": "Textbook. Omega's Newman-style uniqueness covers the general mechanism."
@@ -221,7 +221,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:normal_form_unique_of_terminating, kleene_not_confluent"
+    "ref": "fm/lean/LocalToGlobalConfluence.lean:normal_form_unique_of_terminating, kleene_not_confluent"
    },
    "verdict": "REFERENCE",
    "reason": "Already taken by the PFP-51 slice 'Terminating non-confluent rewrite and normal-form query loss' (INTEGRATE_LEAN there)."
@@ -270,7 +270,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, normal_is_idempotent"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, normal_is_idempotent"
    },
    "verdict": "DUPLICATE",
    "reason": "Covered by root-gauge normalisation (DER-47). I re-checked the arithmetic."
@@ -287,7 +287,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CochainTransport.lean:homotopy_agrees_on_closed_classes (positive direction only); countermodel prose in atlas/.../01_substantiated/primitive_admission_and_transport.md:83"
+    "ref": "fm/lean/Math/WitnessedDifference/CochainTransport.lean:homotopy_agrees_on_closed_classes (positive direction only); countermodel prose in atlas/.../01_substantiated/primitive_admission_and_transport.md:83"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "I checked all three homotopy equations. Omega proves agreement on closed classes (DER-38) but has no Lean countermodel showing the raw-class limit."
@@ -303,7 +303,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BalancePreservingEdits.lean:threeFaceCounter, three_faces_do_not_force_fourth"
+    "ref": "fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean:threeFaceCounter, three_faces_do_not_force_fourth"
    },
    "verdict": "DUPLICATE",
    "reason": "Same counter table (DER-71/TFQ-0672)."
@@ -320,7 +320,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
    },
    "verdict": "DUPLICATE",
    "reason": "I re-checked it. It is a cycle primal-dual certificate, as in PFP-14/cycle-primal-dual-certificates (TFQ-0544)."
@@ -337,7 +337,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:oq07_weights_not_forced_without_symmetry (unique minimiser only for asymmetric weights), weightedL1"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq07_weights_not_forced_without_symmetry (unique minimiser only for asymmetric weights), weightedL1"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "The wiki's own table shows the tie, but the prose says l1 'puts the whole defect on one edge'. Omega has no unit-weight tie fixture."
@@ -353,7 +353,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant; lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_gauge_invariant"
+    "ref": "fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant; fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_gauge_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "The mathematics is gauge invariance of holonomy, which Omega has. The Higgs/Goldstone wording is interpretation and must not enter Omega."
@@ -370,7 +370,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-24/channel-independent-soundness (DER-41)."

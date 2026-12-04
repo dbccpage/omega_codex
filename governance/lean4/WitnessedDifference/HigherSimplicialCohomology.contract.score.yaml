@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+      "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
       "sha256": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/HigherSimplicialCohomology.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+        "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
         "sha256": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/HigherSimplicialCohomology.lean (352 lines, 12213 bytes): 21 theorems/lemmas, 20 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (352 lines, 12213 bytes): 21 theorems/lemmas, 20 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -158,10 +158,92 @@
         ]
       },
       "sha256": "8a82622b640b77c44f310c1e35fbe8b831ba3a505e63d1f16e64b88bb8863e1e"
+    },
+    {
+      "bytes": 2309,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean\",\n    \"sha256\": \"8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/HigherSimplicialCohomology.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean\",\n      \"sha256\": \"8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (352 lines, 12213 bytes): 21 theorems/lemmas, 20 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"tetrahedron_euler_characteristic\",\n    \"TetChain1\",\n    \"zeroTet1\",\n    \"addTet1\",\n    \"subTet1\",\n    \"TetChain2\",\n    \"zeroTet2\",\n    \"subTet2\",\n    \"tet_chain2_ext\",\n    \"TetChain3\",\n    \"tet_d2\",\n    \"tet_chain1_zero_ext\",\n    \"tet_d3\",\n    \"tet_d2_comp_d3_nilpotent\",\n    \"tet_d2_boundary_cancellation\",\n    \"tet_coboundary_d1\",\n    \"bianchiCharge\",\n    \"primHollowTet2\",\n    \"hollow_tet_exact_2cochain_iff_bianchi_zero\",\n    \"hollow_tet_monopole_nonexact_witness\",\n    \"iabs\",\n    \"l1Norm2\",\n    \"hollow_tet_l1_weak_duality\",\n    \"hollow_tet_l1_strong_duality\",\n    \"octahedron_euler_characteristic\",\n    \"OctChain1\",\n    \"zeroOct1\",\n    \"OctChain2\",\n    \"oct_d2\",\n    \"oct_d2_boundary_cancellation\",\n    \"pentachoron_euler_characteristic\",\n    \"PentCochain2\",\n    \"PentCochain3\",\n    \"pent_cochain3_ext\",\n    \"pent_d2\",\n    \"pent_d3\",\n    \"primPentachoron3\",\n    \"pentachoron_d3_comp_d2_zero\",\n    \"pentachoron_3cocycle_exact_iff\",\n    \"Cayley2\",\n    \"cayley_step\",\n    \"check_cayley_diag\",\n    \"check_cayley_off_diag\",\n    \"cayley_isometry_w0\",\n    \"cayley_isometry_w1\",\n    \"cayley_isometry_w2\",\n    \"cayley_isometry_w_neg1\",\n    \"cayley_isometry_w_neg2\",\n    \"cayley_orthogonality_general\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
+          "sha256": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/HigherSimplicialCohomology.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
+            "sha256": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (352 lines, 12213 bytes): 21 theorems/lemmas, 20 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "tetrahedron_euler_characteristic",
+          "TetChain1",
+          "zeroTet1",
+          "addTet1",
+          "subTet1",
+          "TetChain2",
+          "zeroTet2",
+          "subTet2",
+          "tet_chain2_ext",
+          "TetChain3",
+          "tet_d2",
+          "tet_chain1_zero_ext",
+          "tet_d3",
+          "tet_d2_comp_d3_nilpotent",
+          "tet_d2_boundary_cancellation",
+          "tet_coboundary_d1",
+          "bianchiCharge",
+          "primHollowTet2",
+          "hollow_tet_exact_2cochain_iff_bianchi_zero",
+          "hollow_tet_monopole_nonexact_witness",
+          "iabs",
+          "l1Norm2",
+          "hollow_tet_l1_weak_duality",
+          "hollow_tet_l1_strong_duality",
+          "octahedron_euler_characteristic",
+          "OctChain1",
+          "zeroOct1",
+          "OctChain2",
+          "oct_d2",
+          "oct_d2_boundary_cancellation",
+          "pentachoron_euler_characteristic",
+          "PentCochain2",
+          "PentCochain3",
+          "pent_cochain3_ext",
+          "pent_d2",
+          "pent_d3",
+          "primPentachoron3",
+          "pentachoron_d3_comp_d2_zero",
+          "pentachoron_3cocycle_exact_iff",
+          "Cayley2",
+          "cayley_step",
+          "check_cayley_diag",
+          "check_cayley_off_diag",
+          "cayley_isometry_w0",
+          "cayley_isometry_w1",
+          "cayley_isometry_w2",
+          "cayley_isometry_w_neg1",
+          "cayley_isometry_w_neg2",
+          "cayley_orthogonality_general"
+        ]
+      },
+      "sha256": "45864b331342b695fd52bc95f140fd648d0373c98915f899d139ea2ebdfea2cd"
     }
   ],
-  "current_contract": "8a82622b640b77c44f310c1e35fbe8b831ba3a505e63d1f16e64b88bb8863e1e",
-  "current_scoring": "c593f6cbc7605027e696d5356b271b51ae77607489945fb40dd4ef8d74dd8d15",
+  "current_contract": "45864b331342b695fd52bc95f140fd648d0373c98915f899d139ea2ebdfea2cd",
+  "current_scoring": "f762933fa7de85481aa9f2661766a2aa4c6fc59621068df421ed0cbca926ae61",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -215,6 +297,56 @@
         "score_token": null
       },
       "sha256": "c593f6cbc7605027e696d5356b271b51ae77607489945fb40dd4ef8d74dd8d15"
+    },
+    {
+      "bytes": 1068,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean\",\n    \"sha256\": \"8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean\",\n      \"sha256\": \"8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 20,\n    \"line_count\": 352,\n    \"size_bytes\": 12213,\n    \"sorry_count\": 0,\n    \"struct_count\": 8,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
+          "sha256": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
+            "sha256": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 20,
+          "line_count": 352,
+          "size_bytes": 12213,
+          "sorry_count": 0,
+          "struct_count": 8,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f762933fa7de85481aa9f2661766a2aa4c6fc59621068df421ed0cbca926ae61"
     }
   ]
 }

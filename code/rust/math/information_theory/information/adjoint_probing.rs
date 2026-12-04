@@ -2,7 +2,7 @@
 //! observation kernel, the centred probe identity, and recovery on the sign cube.
 //!
 //! Lean module mirrored: `WitnessedDifference.AdjointProbing`
-//! (`lean4/WitnessedDifference/AdjointProbing.lean`): `dot`, `mulVec`, `adjVec`,
+//! (`fm/lean/Math/WitnessedDifference/AdjointProbing.lean`): `dot`, `mulVec`, `adjVec`,
 //! `applyGram`, `gram`, `gram_symm`, `adjoint_pairing`, `gram_apply`,
 //! `dot_applyGram_self`, `gram_kernel_iff`, `sqNorm`, `shiftPlus`, `shiftMinus`,
 //! `centeredProbe`, `centered_cleared`, `basis_probe_recovers`, `signCube`,

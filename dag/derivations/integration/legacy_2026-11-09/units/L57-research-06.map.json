@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:iso4U2F_U0F (mark case only)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:iso4U2F_U0F (mark case only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Mark case already in Omega as iso4U2F_U0F; four binary swaps are new and belong with the pairwise slice."
@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:validResponse4,separable4 (definitions only)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:validResponse4,separable4 (definitions only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Validity witnesses are needed so the pairwise theorem is not vacuous; Omega's validResponse4 suffices."
@@ -102,7 +102,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:iso4U1U0 (only the U1~U0 collapse)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:iso4U1U0 (only the U1~U0 collapse)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega lacks the L three-class non-iso theorems; they can be ported in the same slice with the same argument pattern."
@@ -151,7 +151,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Links new embedding to Omega's existing one-object criterion; replace hAuto_iff_auto by the DER-15 theorem."
@@ -169,7 +169,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:selection_is_possible_naturality_is_not (one-object analog)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:selection_is_possible_naturality_is_not (one-object analog)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Anti-vacuity: non-empty Hom so the iff is not trivially satisfied on the H side."
@@ -288,7 +288,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Z/2 twisted analog of Omega's Int coboundary telescope; not a duplicate (twisted, xor), small and general."
@@ -390,7 +390,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed,boundary_cancellation_tet_unsigned_fails"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed,boundary_cancellation_tet_unsigned_fails"
    },
    "verdict": "REFERENCE",
    "reason": "Inherited, not new here; Omega has the tetrahedral signed/unsigned boundary cancellation pair."
@@ -544,7 +544,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FamilyEmbedding.lean",
+    "fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean",
     "docs/family_embedding_verification.json",
     "dag node extending DER-15 + OWED residual for heterogeneous carriers"
    ],

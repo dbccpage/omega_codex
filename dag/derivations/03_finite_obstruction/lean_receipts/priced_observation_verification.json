@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/PricedObservation.lean",
+  "source": "fm/lean/Math/InformationTheory/PricedObservation.lean",
   "source_sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
   "direct_imports": {},
   "import_closure": {},

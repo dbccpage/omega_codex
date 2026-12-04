@@ -3,7 +3,7 @@
     {
       "content_sha256": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+      "path": "fm/lean/Math/Computability/Diagonalization.lean",
       "role": "document_reference"
     }
   ],
@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Diagonal evaluation fiber of every finite observer O_k contains two non-isomorphic regimes Read in lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean (sha256 28018b9f0037), diagonal_fiber_non_singleton, line 210. A check exists (lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean:diagonal_fiber_non_singleton) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+  "statement": "Recovered claim (low value): Diagonal evaluation fiber of every finite observer O_k contains two non-isomorphic regimes Read in fm/lean/Math/Computability/Diagonalization.lean (sha256 28018b9f0037), diagonal_fiber_non_singleton, line 210. A check exists (fm/lean/Math/Computability/Diagonalization.lean:diagonal_fiber_non_singleton) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2a764baebf96a18705dd6361a9fe97e6aa581abc68459516b62c319724050e54",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

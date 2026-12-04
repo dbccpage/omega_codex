@@ -3,7 +3,7 @@
     {
       "content_sha256": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+      "path": "fm/lean/Math/Computability/Diagonalization.lean",
       "role": "document_reference"
     }
   ],
@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Higher-order diagonal duality: pair-identification collapse plus strictly positive capacity gap capacityGap k (k+2) > 0 Read in lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean (sha256 28018b9f0037), higher_order_diagonal_duality, line 225. A check exists (lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean:higher_order_diagonal_duality) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e2966577fa514159232faf941aa37e4c2667cde3fcbd89952dd1b7e0c68174dc",
+  "statement": "Recovered claim (low value): Higher-order diagonal duality: pair-identification collapse plus strictly positive capacity gap capacityGap k (k+2) > 0 Read in fm/lean/Math/Computability/Diagonalization.lean (sha256 28018b9f0037), higher_order_diagonal_duality, line 225. A check exists (fm/lean/Math/Computability/Diagonalization.lean:higher_order_diagonal_duality) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "957904b578e3b9e632f90c4156d0dad25481c6271aa80c1ae7edbb8eb1b8bb43",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

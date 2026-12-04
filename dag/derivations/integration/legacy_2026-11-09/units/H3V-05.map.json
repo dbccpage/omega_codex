@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker (DER-09)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:silent_eq_metaMarker (DER-09)"
    },
    "verdict": "REFERENCE",
    "reason": "One-line facts about the base step; DER-09 already covers refusal leaving state unchanged in a different model"
@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:equal_normal_iff_gradient_difference (zero-gradient case on tables)"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:equal_normal_iff_gradient_difference (zero-gradient case on tables)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the table identity but not the generation from paired add/remove steps on states; needed for the cost slice"
@@ -87,7 +87,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum (aggregate only)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum (aggregate only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Exact pair-level change minimum with stated task/class/cost; Omega has only the aggregate minimum and cites n+sum|e| as an unproved price"
@@ -160,7 +160,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean (generic faithful profile maps, DER-41)"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean (generic faithful profile maps, DER-41)"
    },
    "verdict": "REFERENCE",
    "reason": "Seed-to-seed embedding bookkeeping; generic faithfulness already in Omega; cite, do not port"
@@ -264,7 +264,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:raising_changes_excess_by_gradient; MarkedGaugeTransport.lean:one_raise_excess"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:raising_changes_excess_by_gradient; MarkedGaugeTransport.lean:one_raise_excess"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves raising shifts excess by a gradient on tables"
@@ -283,7 +283,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean:same_fixed_iff_gradient; RootGaugeNormalization.lean:equal_normal_iff_gradient_difference"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean:same_fixed_iff_gradient; RootGaugeNormalization.lean:equal_normal_iff_gradient_difference"
    },
    "verdict": "DUPLICATE",
    "reason": "Table-level gradient criterion already in Omega (GEN-WDP-11); state-level generation not needed separately"
@@ -301,7 +301,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:finite_obstruction_certificate_complete, zero_normal_iff_exact_gradient"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:finite_obstruction_certificate_complete, zero_normal_iff_exact_gradient"
    },
    "verdict": "DUPLICATE",
    "reason": "Same finite certificate (loops, ascending pairs, ascending triples) at arbitrary n"
@@ -374,7 +374,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean:added_term_triangle_obstruction, term_addition_result_not_gradient"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean:added_term_triangle_obstruction, term_addition_result_not_gradient"
    },
    "verdict": "DUPLICATE",
    "reason": "Same oneRaise-then-addTerm witness already proved in Omega (GEN-WDP-14)"
@@ -630,7 +630,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean:cyclic_diagnostic, diagnostic_after_shift, balance_record_after_shift, diagnostic_pullback_rename"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean:cyclic_diagnostic, diagnostic_after_shift, balance_record_after_shift, diagnostic_pullback_rename"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-64 proves the same diagnostic laws on tables"
@@ -649,7 +649,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean:nonzero_cycle_forbids_gradient"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean:nonzero_cycle_forbids_gradient"
    },
    "verdict": "DUPLICATE",
    "reason": "Nonzero filled cycle forbids gradient is in Omega; the told wording is definitional"
@@ -667,7 +667,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean:filled_direction_changes_balance"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean:filled_direction_changes_balance"
    },
    "verdict": "DUPLICATE",
    "reason": "Same witness in Omega"
@@ -704,7 +704,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient (normal at root = cone around sum when antisymmetric)"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient (normal at root = cone around sum when antisymmetric)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "C(n-1,2) cone faces suffice vs Omega's all-ascending-triples certificate; short corollary of root normalization"
@@ -721,7 +721,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BalancePreservingEdits.lean:three_faces_do_not_force_fourth"
+    "ref": "fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean:three_faces_do_not_force_fourth"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "General rank criterion only prose; census is a cheap check script"
@@ -760,7 +760,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Source25PairTransport.lean:sourceStep (steps only, no reachability)"
+    "ref": "fm/lean/WitnessedDifference/Source25PairTransport.lean:sourceStep (steps only, no reachability)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Contrast with seed 24 persistence; reachability on the existing Source25 step is absent in Omega"
@@ -815,7 +815,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/PairExcessCost.lean",
+    "fm/lean/WitnessedDifference/PairExcessCost.lean",
     "docs/wdp_pair_excess_cost_verification.json",
     "dag node DER-86"
    ],
@@ -844,7 +844,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/GaugeCostDistance.lean",
+    "fm/lean/WitnessedDifference/GaugeCostDistance.lean",
     "docs/wdp_gauge_cost_distance_verification.json"
    ],
    "dag_attach": [
@@ -869,7 +869,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/TriangleBlindness.lean",
+    "fm/lean/Math/WitnessedDifference/TriangleBlindness.lean",
     "docs/wdp_triangle_blindness_verification.json"
    ],
    "dag_attach": [
@@ -898,7 +898,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FilledMarkCost.lean",
+    "fm/lean/WitnessedDifference/FilledMarkCost.lean",
     "docs/wdp_filled_mark_cost_verification.json"
    ],
    "dag_attach": [

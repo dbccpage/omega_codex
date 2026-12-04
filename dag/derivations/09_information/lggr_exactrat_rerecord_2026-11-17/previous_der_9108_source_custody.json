@@ -7,7 +7,7 @@
   "preserved_files": [
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "destination": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
@@ -113,12 +113,12 @@
   ],
   "remote_source_matches": [
     {
-      "path": "lean4/ZeroEquivalence.lean",
+      "path": "fm/lean/Studies/ZeroEquivalence.lean",
       "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     },
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     },
@@ -130,13 +130,13 @@
   ],
   "bridge_source_matches": [
     {
-      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
       "remote_commit": "bd3795eff3899b12819bdbcc69ad4a772e4464f9",
       "pr": "https://github.com/dbccpage/omega_codex/pull/141"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
       "remote_commit": "bd3795eff3899b12819bdbcc69ad4a772e4464f9",
       "pr": "https://github.com/dbccpage/omega_codex/pull/141"
@@ -150,7 +150,7 @@
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+      "path": "fm/lean/WitnessedDifference/LggrILocalQuotient.lean",
       "sha256_lf": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5"
     },
     {

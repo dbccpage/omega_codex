@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `d7bf8d11-8d96-50ae-89b1-bdcc448b7bc1`  
 > **Parent Derivation(s)**: TFQ-0672  
-> **Lean 4 Correspondence**: `WitnessedDifference.CochainTransport` (`lean4/WitnessedDifference/CochainTransport.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.CochainTransport` (`fm/lean/Math/WitnessedDifference/CochainTransport.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/cochain_transport.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.CochainTransport`
-- **Source File**: `lean4/WitnessedDifference/CochainTransport.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/CochainTransport.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.CochainTransport.repair_transport`

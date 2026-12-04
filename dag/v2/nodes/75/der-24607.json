@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteCochainNorms.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.FiniteCochainNorms",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "ae451509bf440bc42bacb8ae9ffbed80becfc05862f8e1addfd86113ed25bb72",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cLpCochains.lean",
       "role": "document_reference"
     }
   ],

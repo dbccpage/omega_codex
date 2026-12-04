@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `ce295e24-fcae-5abd-91a6-365b855a373c`  
 > **Parent Derivation(s)**: TFQ-0618  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteStateEffectReadout` (`lean4/WitnessedDifference/FiniteStateEffectReadout.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteStateEffectReadout` (`fm/lean/FiniteStateEffectReadout.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/state_effect.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteStateEffectReadout`
-- **Source File**: `lean4/WitnessedDifference/FiniteStateEffectReadout.lean`
+- **Source File**: `fm/lean/FiniteStateEffectReadout.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FiniteStateEffectReadout.frobenius_nonnegative`

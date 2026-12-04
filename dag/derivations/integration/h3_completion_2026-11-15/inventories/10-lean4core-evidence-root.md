@@ -18,10 +18,10 @@ Live DAG homes, and only these, are the carried reconstructions. `dag/derivation
 
 | Omega module | DAG id | Source files the node names |
 | --- | --- | --- |
-| `lean4/WitnessedDifference/PairExcessCost.lean` | DER-88 | `Twentysecond/{State,Plain,Same,Cost,Reach}.lean`, with `Basic.lean` used. Module text says `Swap`, `Rename`, `Merge`, `Undo`, `Record`, and generated `Gen` are not carried in this module. |
-| `lean4/WitnessedDifference/GaugeCostDistance.lean` | DER-97 | `Twentythird/{Raise,Same,Nothing,Cost,Fewest,Rename}.lean` and `Twentysecond/{Same,Swap,Rename}.lean`. The node cites TFQ-0003 only as the Phi_1 comparison that is not stated. |
-| `lean4/WitnessedDifference/TriangleBlindness.lean` | DER-98 | `Twentyfifth/Blind.lean` and `Balance.lean`, on integer tables, not on the source state. |
-| `lean4/WitnessedDifference/FilledMarkCost.lean` | DER-148 | `Twentyfourth/{Basic,Same,Tell,Cost,Reach}.lean` and `Twentyfifth/{Fill,Cost,Reach}.lean`. The node says seed-25 `Balance`, `Blind`, `Map`, and `Record` are not carried, and renaming is not carried. |
+| `fm/lean/WitnessedDifference/PairExcessCost.lean` | DER-88 | `Twentysecond/{State,Plain,Same,Cost,Reach}.lean`, with `Basic.lean` used. Module text says `Swap`, `Rename`, `Merge`, `Undo`, `Record`, and generated `Gen` are not carried in this module. |
+| `fm/lean/WitnessedDifference/GaugeCostDistance.lean` | DER-97 | `Twentythird/{Raise,Same,Nothing,Cost,Fewest,Rename}.lean` and `Twentysecond/{Same,Swap,Rename}.lean`. The node cites TFQ-0003 only as the Phi_1 comparison that is not stated. |
+| `fm/lean/Math/WitnessedDifference/TriangleBlindness.lean` | DER-98 | `Twentyfifth/Blind.lean` and `Balance.lean`, on integer tables, not on the source state. |
+| `fm/lean/WitnessedDifference/FilledMarkCost.lean` | DER-148 | `Twentyfourth/{Basic,Same,Tell,Cost,Reach}.lean` and `Twentyfifth/{Fill,Cost,Reach}.lean`. The node says seed-25 `Balance`, `Blind`, `Map`, and `Record` are not carried, and renaming is not carried. |
 
 No OWE id is attached to these four nodes. TFQ-0003 appears only inside the DER-97 statement.
 

@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Sound: an L1 optimum is attained at a basic point where rank(d0) independent residuals vanish. Omega has no generic exact Phi1 reference solver."
@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch5.lean:lggrQuotientVerdict"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean:lggrQuotientVerdict"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already pairs Phi1 with Gamma2 in the LGGR quotient verdict and DER-54 window trichotomy."
@@ -123,7 +123,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "TFQ-0549 (lean4/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
+    "ref": "TFQ-0549 (fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
    },
    "verdict": "INTEGRATE_CHECK",
    "reason": "Correct integer exactness test with replayed preimage; Omega proves single torsion instances in Lean but has no general SNF balance check."
@@ -139,7 +139,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
    },
    "verdict": "DUPLICATE",
    "reason": "Pairing obstruction: a closed functional with nonzero value rules out exactness; Omega has the Lean form."
@@ -240,7 +240,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:finite_obstruction_certificate_complete"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:finite_obstruction_certificate_complete"
    },
    "verdict": "REFERENCE",
    "reason": "Instances of potential-exists iff zero holonomy; Omega has the theorem (DER-47). Fixtures add no new mathematics."
@@ -376,7 +376,7 @@
     "ref": "atlas/finite_obstruction_calculus/local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean"
    },
    "verdict": "REFERENCE",
-   "reason": "Schema of the LGGR evaluator defect already archived in Omega atlas; Omega Lean has finite_localGreenGlobalRed (lean4/ZeroEquivalence.lean)."
+   "reason": "Schema of the LGGR evaluator defect already archived in Omega atlas; Omega Lean has finite_localGreenGlobalRed (fm/lean/Studies/ZeroEquivalence.lean)."
   },
   {
    "id": "PFP-40/stage-transition-contract",
@@ -389,7 +389,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:retraction_defect_commutes"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:retraction_defect_commutes"
    },
    "verdict": "REFERENCE",
    "reason": "Section-retraction contract; Omega has the retraction-defect lemmas and PFP-38 maps the executable K10 down rule."
@@ -454,7 +454,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-28/bqnf-average-insufficiency: the update does not descend through the mean fiber."
@@ -584,7 +584,7 @@
     "TFQ-0549"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/GuardedChainTransport.lean"
+    "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean"
    ],
    "est_decls": 7,
    "value": "medium",

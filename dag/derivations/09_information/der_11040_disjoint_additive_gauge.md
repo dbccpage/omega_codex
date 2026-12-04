@@ -17,7 +17,7 @@ integer.
 - **Disjoint additive.** `f (x + y) = f x + f y` whenever at every index one of `x`, `y` is zero.
 - **Axis homogeneous.** `f (c · e_k) = |c| · f (e_k)` for every axis `k` and integer `c`.
 
-Checked in `lean4/WitnessedDifference/DisjointAdditiveGauge.lean` (core only, no imports, axioms
+Checked in `fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean` (core only, no imports, axioms
 within propext and Quot.sound, 17 theorems):
 
 | Theorem | Content |

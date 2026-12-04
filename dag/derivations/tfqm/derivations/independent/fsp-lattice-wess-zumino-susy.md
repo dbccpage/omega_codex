@@ -4,7 +4,7 @@ Status: AI-drafted, awaiting human review.
 
 AuthorityEffect: None.
 
-The node `FSP-LATTICE-WESS-ZUMINO-SUSY` (`TFQ-1204`) remains `OPEN` (`Narrowed`), while its finite-dimensional graded linear-algebraic core and lattice subalgebra obstruction—exact nilpotency $Q(A)^2 = 0$, the Clifford-SUSY relations $\{Q_a, Q_b\} = 2 \delta_{ab} H(A, A^\dagger)$ for the two Hermitian supercharges $Q_1, Q_2$, positive semidefiniteness of the bosonic and fermionic blocks $A^T A$ and $A A^T$, exact supertrace vanishing $\operatorname{Tr}(\Gamma_F H) = 0$, exact boson–fermion partner mapping on nonzero-energy eigenstates, the explicit 2-site lattice Wess–Zumino operator `wz2SiteBlock`, and the discrete cubic Leibniz rule defect witness (`leibnizCubicDefect3_witness`)—is formalized in `lean4/FermionSignLatticeWessZuminoSusy.lean` and checked in `dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py`.
+The node `FSP-LATTICE-WESS-ZUMINO-SUSY` (`TFQ-1204`) remains `OPEN` (`Narrowed`), while its finite-dimensional graded linear-algebraic core and lattice subalgebra obstruction—exact nilpotency $Q(A)^2 = 0$, the Clifford-SUSY relations $\{Q_a, Q_b\} = 2 \delta_{ab} H(A, A^\dagger)$ for the two Hermitian supercharges $Q_1, Q_2$, positive semidefiniteness of the bosonic and fermionic blocks $A^T A$ and $A A^T$, exact supertrace vanishing $\operatorname{Tr}(\Gamma_F H) = 0$, exact boson–fermion partner mapping on nonzero-energy eigenstates, the explicit 2-site lattice Wess–Zumino operator `wz2SiteBlock`, and the discrete cubic Leibniz rule defect witness (`leibnizCubicDefect3_witness`)—is formalized in `fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean` and checked in `dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py`.
 
 ## Setting
 
@@ -21,7 +21,7 @@ The node `FSP-LATTICE-WESS-ZUMINO-SUSY` (`TFQ-1204`) remains `OPEN` (`Narrowed`)
    - The 2-site lattice Wess–Zumino block $A_{\text{WZ}}(m, w) = \begin{pmatrix} m & -w \\ w & m \end{pmatrix}$ yields $A_{\text{WZ}}^T A_{\text{WZ}} = A_{\text{WZ}} A_{\text{WZ}}^T = (m^2 + w^2) I_2$ and $\det A_{\text{WZ}}(m, w) = m^2 + w^2 \ge 0$.
    - On the 3-site periodic ring $\text{Fin } 3$, the discrete cubic Leibniz integral $\sum_{x \in \text{Fin } 3} \phi_x^2 (\phi_{x+1} - \phi_{x-1})$ evaluates to $-2 \neq 0$ at $\phi = (0, 1, 2)$, showing why naive finite-difference discretizations of interacting superpotentials break the continuum Leibniz rule and preserve at most the nilpotent subalgebra $Q(A)^2 = 0$.
 
-## Lean 4 Declarations (`lean4/FermionSignLatticeWessZuminoSusy.lean`)
+## Lean 4 Declarations (`fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean`)
 
 Built via `cd lean4 && lake build FermionSignLatticeWessZuminoSusy` using only standard axioms (`propext`, `Classical.choice`, `Quot.sound`):
 - `FermionSignLatticeWessZuminoSusy.fermionParity_sq`

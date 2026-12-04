@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/GuardedQuery.lean",
+  "source": "fm/lean/CognitiveWarfare/GuardedQuery.lean",
   "source_sha256": "4e60167b20b08206ebd3dba547f9531e3171a8bd2283fadf2cc173f79fb6fb9c",
   "direct_imports": {},
   "import_closure": {},

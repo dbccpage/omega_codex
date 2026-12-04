@@ -99,7 +99,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero"
    },
    "verdict": "DUPLICATE",
    "reason": "Chain law on triangle/tetrahedron already proved (also DER-30); missing-boundary refusal is an implementation guard only."
@@ -149,7 +149,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the no-joint-assignment obstruction (also LocalCompatibility.three_window_frustrated_parity_obstruction); weight census is extra detail."
@@ -182,7 +182,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_boundary_cancellation"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_boundary_cancellation"
    },
    "verdict": "DUPLICATE",
    "reason": "Exactly Omega's tetrahedron boundary cancellation (DER-55)."
@@ -198,7 +198,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality,hollow_tet_exact_2cochain_iff_bianchi_zero"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality,hollow_tet_exact_2cochain_iff_bianchi_zero"
    },
    "verdict": "DUPLICATE",
    "reason": "Value 1 is right (=|bianchiCharge|) but the modelled image is wrong; Omega's strong duality is the correct statement."
@@ -214,7 +214,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_d3_comp_d2_zero,pentachoron_3cocycle_exact_iff"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_d3_comp_d2_zero,pentachoron_3cocycle_exact_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the pentachoron degree-3 law; the lessons never compute it."
@@ -230,7 +230,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet,discrete_gauss_bonnet_triangulated_surface"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet,discrete_gauss_bonnet_triangulated_surface"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the Platonic and general combinatorial Gauss-Bonnet (DER-53)."
@@ -327,7 +327,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
    },
    "verdict": "SKIP",
    "reason": "Buggy toy; Omega's sector_trichotomy is the real statement."
@@ -376,7 +376,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace"
    },
    "verdict": "REFERENCE",
    "reason": "True and elementary; Omega has ordered transfer traces; no zeta interpretation claimed."
@@ -423,7 +423,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_gauge_invariant"
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_gauge_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Gauge invariance of curvature/holonomy is already proved."
@@ -440,7 +440,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:glued_report_unique,sheaf_iff_existence_and_separated"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:glued_report_unique,sheaf_iff_existence_and_separated"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves general gluing uniqueness."

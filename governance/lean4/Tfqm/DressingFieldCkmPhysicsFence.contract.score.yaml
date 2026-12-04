@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DressingFieldCkmPhysicsFence.lean",
+  "artifact": "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DressingFieldCkmPhysicsFence.lean",
+      "path": "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean",
       "sha256": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf",
       "language": "Lean 4"
     },
@@ -64,7 +64,7 @@
       "checkedLabel_value"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DressingFieldCkmPhysicsFence.lean at sha256 8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean at sha256 8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -73,7 +73,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DressingFieldCkmPhysicsFence.lean",
+        "path": "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean",
         "sha256": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf"
       }
     ]
@@ -386,10 +386,94 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldCkmPhysicsFence.lean"
       ]
+    },
+    {
+      "bytes": 2151,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean\",\n    \"sha256\": \"8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DressingFieldCkmPhysicsFence\",\n  \"symbols\": [\n    \"cycleCount\",\n    \"constraintCount\",\n    \"cpCount\",\n    \"cpCount_from_difference\",\n    \"constraintCount_sum\",\n    \"count_table\",\n    \"three_generation_split\",\n    \"GR\",\n    \"conj\",\n    \"mul\",\n    \"quartet\",\n    \"oneGR\",\n    \"iGR\",\n    \"quartetReal\",\n    \"quartetImag\",\n    \"quartet_real_value\",\n    \"quartet_imag_value\",\n    \"quartets_differ\",\n    \"count_misses_one_quartet\",\n    \"Table\",\n    \"act\",\n    \"identity\",\n    \"compose\",\n    \"inverse\",\n    \"act_identity\",\n    \"act_compose\",\n    \"act_inverse\",\n    \"normalize\",\n    \"Normalized\",\n    \"normalize_boundary\",\n    \"normalize_fixed\",\n    \"normalize_idempotent\",\n    \"normalize_invariant\",\n    \"normalizingGauge\",\n    \"act_normalizingGauge\",\n    \"Related\",\n    \"related_iff_normalize\",\n    \"extend\",\n    \"restrict\",\n    \"extend_normalized\",\n    \"restrict_extend\",\n    \"extend_restrict\",\n    \"coordinatesEquiv\",\n    \"decideRelated\",\n    \"decideRelated_correct\",\n    \"free_coordinate_count\",\n    \"GaussianTable\",\n    \"checkedLabel\",\n    \"checkedLabel_none_iff\",\n    \"checkedLabel_value\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean at sha256 8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean\",\n      \"sha256\": \"8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean",
+          "sha256": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DressingFieldCkmPhysicsFence",
+        "symbols": [
+          "cycleCount",
+          "constraintCount",
+          "cpCount",
+          "cpCount_from_difference",
+          "constraintCount_sum",
+          "count_table",
+          "three_generation_split",
+          "GR",
+          "conj",
+          "mul",
+          "quartet",
+          "oneGR",
+          "iGR",
+          "quartetReal",
+          "quartetImag",
+          "quartet_real_value",
+          "quartet_imag_value",
+          "quartets_differ",
+          "count_misses_one_quartet",
+          "Table",
+          "act",
+          "identity",
+          "compose",
+          "inverse",
+          "act_identity",
+          "act_compose",
+          "act_inverse",
+          "normalize",
+          "Normalized",
+          "normalize_boundary",
+          "normalize_fixed",
+          "normalize_idempotent",
+          "normalize_invariant",
+          "normalizingGauge",
+          "act_normalizingGauge",
+          "Related",
+          "related_iff_normalize",
+          "extend",
+          "restrict",
+          "extend_normalized",
+          "restrict_extend",
+          "extend_restrict",
+          "coordinatesEquiv",
+          "decideRelated",
+          "decideRelated_correct",
+          "free_coordinate_count",
+          "GaussianTable",
+          "checkedLabel",
+          "checkedLabel_none_iff",
+          "checkedLabel_value"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean at sha256 8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean",
+            "sha256": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf"
+          }
+        ]
+      },
+      "sha256": "f6757d6f1d0154f3bd6753400460cdf33d0b88b78571dde5e9380b14026c42c8"
     }
   ],
-  "current_contract": "631379e4c403f6505a69b6ef9f9857fc6f7e574d02252700623ab68c466b9ef5",
-  "current_scoring": "a14d44e46983e814f57be713f73f8e4ddcb8b11de5029a3b6e7e1f8d33375e2b",
+  "current_contract": "f6757d6f1d0154f3bd6753400460cdf33d0b88b78571dde5e9380b14026c42c8",
+  "current_scoring": "75248399ba128aaaaf0ada887d8ed8c505d84190e432ab97dedc9656f4057a78",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -760,6 +844,57 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldCkmPhysicsFence.lean"
       ]
+    },
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean\",\n    \"sha256\": \"8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 280,\n    \"size_bytes\": 10015,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 50\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean\",\n      \"sha256\": \"8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean",
+          "sha256": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 280,
+          "size_bytes": 10015,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 50
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldCkmPhysicsFence.lean",
+            "sha256": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf"
+          }
+        ]
+      },
+      "sha256": "75248399ba128aaaaf0ada887d8ed8c505d84190e432ab97dedc9656f4057a78"
     }
   ]
 }

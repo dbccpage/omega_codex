@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/RelativeCompression.lean"
+      "fm/lean/Math/InformationTheory/RelativeCompression.lean"
     ]
   ],
   "exit_codes": [
@@ -19,20 +19,20 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/RelativeCompression.lean": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
-    "lean4/Reasoning/ObserverResolution.lean": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
-    "lean4/OmegaCodexEschaton/FactorDomains.lean": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
-    "lean4/OmegaCodexEschaton/Observation.lean": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/OmegaCodex/ReadoutDescent.lean": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
-    "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
-    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
-    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
-    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
-    "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
-    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
+    "fm/lean/Math/InformationTheory/RelativeCompression.lean": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+    "fm/lean/ObserverResolution.lean": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
+    "fm/lean/Math/InformationTheory/FactorDomains.lean": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
+    "fm/lean/OmegaCodexEschaton/Observation.lean": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "fm/lean/Math/OmegaCodex/ReadoutDescent.lean": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+    "fm/lean/Math/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+    "fm/lean/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "fm/lean/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+    "fm/lean/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "fm/lean/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+    "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
   },
   "lakefile_sha256_lf": "71b2f9430021969d016d94900e9c1a5b6fb56420f7abd07e27a9570bf62b81a4",
   "compiler_output": [

@@ -20,7 +20,7 @@
       {
         "module": "MajoranaCosetWeightImport",
         "dag_node": "MAJ-IMPORT-COSET-WEIGHT-NP-HARD",
-        "source": "lean4/MajoranaCosetWeightImport.lean",
+        "source": "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean",
         "sha256": "4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8",
         "exit_code": 0,
         "hash_basis": "LF blob bytes, equal to compiled source",

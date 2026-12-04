@@ -8,10 +8,10 @@ use std::{env,fs,path::Path,process::Command,time::{Duration,SystemTime,UNIX_EPO
 const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrProposalRecovery";
 const ARCHIVE:&str="atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4";
 const LF_PINS:&[(&str,&str)]=&[
-    ("lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean","f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04"),
-    ("lean4/DerivationSources/N09Information/LggrProposalRecovery/Oracle.lean","b98629dab87aefbd269d780831820b17e0224430b9977bbd6533339a8366efee"),
-    ("lean4/WitnessedDifference/PathSum.lean","c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"),
-    ("lean4/WitnessedDifference/LggrIKernelComposition.lean","36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"),
+    ("fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean","f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04"),
+    ("fm/lean/ProofChecks/DerivationSources/N09Information/LggrProposalRecovery/Oracle.lean","b98629dab87aefbd269d780831820b17e0224430b9977bbd6533339a8366efee"),
+    ("fm/lean/Math/WitnessedDifference/PathSum.lean","c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"),
+    ("fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean","36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"),
     ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
     ("code/rust/checks/checks_g09/tests/test_lggr_epk.rs","7fdc6f86b6d9250ead7bd6780ec1fc31cbda82a17caeaac0f67f49abdd52d7da"),
     ("code/rust/checks/checks_g09/lggr_epk/kernel.rs","353452889e4cf556a68d09004a365228611da213dcab315a4b8ab17b438b0dc8"),

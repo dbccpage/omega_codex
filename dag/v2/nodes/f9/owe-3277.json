@@ -3,7 +3,7 @@
     {
       "content_sha256": "f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16389. Recovered claim (medium value): recover_P5_source: for integer evaluators, proposal and action weights factorizing on members, flatKernel of proposal-weighted contributions over row pairs = matrixKernel of products of left/right (eval*proposal*action) sums. Read in lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean (sha256 f94e6d27a437), recover_P5_source. A check exists (lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_source) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "548fc1f9ce27a2f56fec1aee2b29faf20b3ebc3bf7c90931331a515ff2d809b4",
+  "statement": "Discharged by DER-16389. Recovered claim (medium value): recover_P5_source: for integer evaluators, proposal and action weights factorizing on members, flatKernel of proposal-weighted contributions over row pairs = matrixKernel of products of left/right (eval*proposal*action) sums. Read in fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean (sha256 f94e6d27a437), recover_P5_source. A check exists (fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_source) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "19065d5224d6392623de9979e8c9eaafceac1c716190c43e5df2d67cde056a50",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

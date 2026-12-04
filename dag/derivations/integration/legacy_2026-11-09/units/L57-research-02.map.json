@@ -67,7 +67,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:supply_empty; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean (DER-45)"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:supply_empty; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean (DER-45)"
    },
    "verdict": "DUPLICATE",
    "reason": "Supply/admission separation already in Omega AdmissionReplay and DER-45; definitional here."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MirrorNonIdentification.lean:observation_only_outputs_agree"
+    "ref": "fm/lean/MirrorNonIdentification.lean:observation_only_outputs_agree"
    },
    "verdict": "DUPLICATE",
    "reason": "Same shape as DER-04 mirror non-identification: swap-invariant observation cannot tell swapped slots apart."
@@ -132,7 +132,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RetentionChoices.lean; DER-33 occurrence pricing"
+    "ref": "fm/lean/Math/WitnessedDifference/RetentionChoices.lean; DER-33 occurrence pricing"
    },
    "verdict": "REFERENCE",
    "reason": "Occurrence pricing already recorded in DER-33; this is the same price in a boundary carrier."
@@ -149,7 +149,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Symmetry.lean:no_fully_invariant_point (TFQ-0540)"
+    "ref": "fm/lean/Math/WitnessedDifference/Symmetry.lean:no_fully_invariant_point (TFQ-0540)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Arbitrary-property orbit obstruction with non-vacuity countermodel; TFQ-0540 has the point version, not the separation-with-countermodel pair."
@@ -394,7 +394,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence; research/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence; research/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
    },
    "verdict": "DUPLICATE",
    "reason": "Base is a verbatim copy of a source already recovered in Omega; zeroRel_equivalence is DER-05."
@@ -410,7 +410,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc"
+    "ref": "fm/lean/GenerativeHistoryCompression.lean:Path.comp_assoc"
    },
    "verdict": "REFERENCE",
    "reason": "Free-path laws exist in Omega (DER-31) for directed paths; the formal-inverse word type is the new ingredient used by the closure theorem."
@@ -442,7 +442,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (DER-15)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (DER-15)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "DER-15 treats one endomorphism; this extends naturality to inverses/composites of a family."
@@ -492,7 +492,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+    "fm/lean/FamilyClosureNaturality.lean",
     "docs/family_closure_naturality_verification.json",
     "dag node DER-86 (new) child of DER-15"
    ],

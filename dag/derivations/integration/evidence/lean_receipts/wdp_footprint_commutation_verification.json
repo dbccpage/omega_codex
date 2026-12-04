@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/FootprintCommutation.lean",
+  "source": "fm/lean/Math/WitnessedDifference/FootprintCommutation.lean",
   "source_sha256": "09a8d946e247bf18c75f0d179802e7c5a42acd18fea35f15c312561014b062dd",
   "direct_imports": {
-    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
+    "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
+    "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

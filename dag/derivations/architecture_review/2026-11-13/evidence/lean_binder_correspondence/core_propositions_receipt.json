@@ -671,7 +671,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/DualWitness.lean",
+            "path": "fm/lean/Math/QuantumInfo/DualWitness.lean",
             "sha256": "a2ae9441b216285da098b6f68407b5d3aaf3373a97d99e130fce8703fb720688",
             "blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6",
             "imports": [],
@@ -684,7 +684,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/HWKernel.lean",
+            "path": "fm/lean/Math/Algebra/HWKernel.lean",
             "sha256": "de495ad4e6a259383fb7932d8877a6962feca321c0f1f1211ae51b56de24e04b",
             "blob": "d0f05f57926dae0567f55afa7c34feb0426bab0e",
             "imports": [],
@@ -697,7 +697,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/FreeLinearization.lean",
+            "path": "fm/lean/Math/LinearAlgebra/FreeLinearization.lean",
             "sha256": "df797ac754faae1dd75b73b4f1447a7cb7ec5b0e74db3ca805fecd98a34dc03e",
             "blob": "b4713bfd389e1a65eb57bc69625c2dbf8c8f528e",
             "imports": [
@@ -709,7 +709,7 @@
             "deps": [
               {
                 "module": "HWKernel",
-                "path": "lean4/HWKernel.lean"
+                "path": "fm/lean/Math/Algebra/HWKernel.lean"
               }
             ],
             "exit": 0
@@ -717,7 +717,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/InnerProductAdmission.lean",
+            "path": "fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean",
             "sha256": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
             "blob": "c6c25c4bf8a656fe9a2235538a2161f473958a85",
             "imports": [
@@ -730,11 +730,11 @@
             "deps": [
               {
                 "module": "HWKernel",
-                "path": "lean4/HWKernel.lean"
+                "path": "fm/lean/Math/Algebra/HWKernel.lean"
               },
               {
                 "module": "FreeLinearization",
-                "path": "lean4/FreeLinearization.lean"
+                "path": "fm/lean/Math/LinearAlgebra/FreeLinearization.lean"
               }
             ],
             "exit": 0
@@ -742,7 +742,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/PrimitiveDifference.lean",
+            "path": "fm/lean/PrimitiveDifference.lean",
             "sha256": "f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4",
             "blob": "57f06fe7f7f68cc3dd4253d03c87cb8bb4a1b498",
             "imports": [],
@@ -767,7 +767,7 @@
             "deps": [
               {
                 "module": "PrimitiveDifference",
-                "path": "lean4/PrimitiveDifference.lean"
+                "path": "fm/lean/PrimitiveDifference.lean"
               }
             ],
             "exit": 0
@@ -775,7 +775,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/WorldObserverDirectedColimitNoGo.lean",
+            "path": "fm/lean/Studies/WorldObserverDirectedColimitNoGo.lean",
             "sha256": "a9f7decfb4a464066864eeffba899c087593bdc713642445da7e5a2fbeff4120",
             "blob": "440981e663a29b8e6722885a2cdf0c582a73289d",
             "imports": [
@@ -788,7 +788,7 @@
             "deps": [
               {
                 "module": "PrimitiveDifference",
-                "path": "lean4/PrimitiveDifference.lean"
+                "path": "fm/lean/PrimitiveDifference.lean"
               },
               {
                 "module": "WorldObserverFunctoriality",
@@ -800,7 +800,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/L1ReplicaScale.lean",
+            "path": "fm/lean/Math/Analysis/L1ReplicaScale.lean",
             "sha256": "1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82",
             "blob": "27ac1065245c81ae90e87af78c8c0d2e0a3660d4",
             "imports": [],
@@ -813,7 +813,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/BornRedundancy.lean",
+            "path": "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
             "sha256": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
             "blob": "550a645585565c27254e94b7b22b1f2c4ca90c67",
             "imports": [],
@@ -936,7 +936,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/Obstruction.lean",
+            "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
             "sha256": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
             "blob": "da17d897ddfb88445e63efb36b1762030dfd33aa",
             "imports": [],
@@ -949,7 +949,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ForcedSignSlackness.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ForcedSignSlackness.lean",
             "sha256": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39",
             "blob": "56bd6adb36e863a4213b21a0b8c39d31d16b4efb",
             "imports": [
@@ -961,7 +961,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.Obstruction",
-                "path": "lean4/WitnessedDifference/Obstruction.lean"
+                "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean"
               }
             ],
             "exit": 0
@@ -969,7 +969,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "fm/lean/WitnessedDifference/WdpBatch9.lean",
             "sha256": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
             "blob": "226c559b6785a4807542b1826bc23683f4ecfc77",
             "imports": [],
@@ -982,7 +982,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "fm/lean/WitnessedDifference/WdpBatch10.lean",
             "sha256": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
             "blob": "3611182ce0028e10c4ec3bb4a0663805ea4e01dd",
             "imports": [
@@ -994,7 +994,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.WdpBatch9",
-                "path": "lean4/WitnessedDifference/WdpBatch9.lean"
+                "path": "fm/lean/WitnessedDifference/WdpBatch9.lean"
               }
             ],
             "exit": 0
@@ -1002,7 +1002,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "fm/lean/WitnessedDifference/WdpBatch10.lean",
             "sha256": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
             "blob": "3611182ce0028e10c4ec3bb4a0663805ea4e01dd",
             "imports": [
@@ -1014,7 +1014,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.WdpBatch9",
-                "path": "lean4/WitnessedDifference/WdpBatch9.lean"
+                "path": "fm/lean/WitnessedDifference/WdpBatch9.lean"
               }
             ],
             "exit": 0
@@ -1022,7 +1022,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "fm/lean/WitnessedDifference/WdpBatch11.lean",
             "sha256": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
             "blob": "1cc93f16c93b39a31bb40ad055752b00e93abf9f",
             "imports": [
@@ -1034,7 +1034,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.WdpBatch10",
-                "path": "lean4/WitnessedDifference/WdpBatch10.lean"
+                "path": "fm/lean/WitnessedDifference/WdpBatch10.lean"
               }
             ],
             "exit": 0
@@ -1042,7 +1042,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "fm/lean/WitnessedDifference/WdpBatch12.lean",
             "sha256": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c",
             "blob": "adfe55aab149902e731d003ee2319a84611e1ca6",
             "imports": [
@@ -1054,7 +1054,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.WdpBatch11",
-                "path": "lean4/WitnessedDifference/WdpBatch11.lean"
+                "path": "fm/lean/WitnessedDifference/WdpBatch11.lean"
               }
             ],
             "exit": 0
@@ -1062,7 +1062,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "fm/lean/WitnessedDifference/WdpBatch13.lean",
             "sha256": "9591cd1e7f5164483f62b9430976e774cc4fe1ffe7f6071515473caaf08076a3",
             "blob": "9db4c65da456296faa68a48e9058bc491d3d5778",
             "imports": [
@@ -1074,7 +1074,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.WdpBatch12",
-                "path": "lean4/WitnessedDifference/WdpBatch12.lean"
+                "path": "fm/lean/WitnessedDifference/WdpBatch12.lean"
               }
             ],
             "exit": 0
@@ -1082,7 +1082,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+            "path": "fm/lean/AmplitudeBridge.lean",
             "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
             "blob": "346f18276d4c3ee3131fd8d495703b525954ad2d",
             "imports": [],
@@ -1095,7 +1095,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ClassicalCorner.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean",
             "sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
             "blob": "f462dba5dda9f0917a370b927c8410e5e552d588",
             "imports": [
@@ -1107,7 +1107,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.AmplitudeBridge",
-                "path": "lean4/WitnessedDifference/AmplitudeBridge.lean"
+                "path": "fm/lean/AmplitudeBridge.lean"
               }
             ],
             "exit": 0
@@ -1115,7 +1115,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ComponentQuantum.lean",
+            "path": "fm/lean/ComponentQuantum.lean",
             "sha256": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
             "blob": "7fda6ac63e32943e37efb809091992b0bfa010cc",
             "imports": [],
@@ -1128,7 +1128,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/DropOneImports.lean",
+            "path": "fm/lean/Math/WitnessedDifference/DropOneImports.lean",
             "sha256": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476",
             "blob": "432fe695b9f9b5230b4a55f063e9a9a527e98651",
             "imports": [
@@ -1141,11 +1141,11 @@
             "deps": [
               {
                 "module": "WitnessedDifference.ClassicalCorner",
-                "path": "lean4/WitnessedDifference/ClassicalCorner.lean"
+                "path": "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean"
               },
               {
                 "module": "WitnessedDifference.ComponentQuantum",
-                "path": "lean4/WitnessedDifference/ComponentQuantum.lean"
+                "path": "fm/lean/ComponentQuantum.lean"
               }
             ],
             "exit": 0
@@ -1153,7 +1153,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+            "path": "fm/lean/AdditiveTensorCompletion.lean",
             "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
             "blob": "af256527c36428068105ffaf3e6324f63b221f71",
             "imports": [],
@@ -1166,7 +1166,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+            "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
             "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
             "blob": "2f08e043dbaab610696c98132fd5cbe044781e0f",
             "imports": [
@@ -1178,7 +1178,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.AdditiveTensorCompletion",
-                "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean"
+                "path": "fm/lean/AdditiveTensorCompletion.lean"
               }
             ],
             "exit": 0
@@ -1186,7 +1186,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+            "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
             "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
             "blob": "d9f36e46f32d076fcf42f4da3eb1c4a2ebd7ba0e",
             "imports": [
@@ -1198,7 +1198,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.DaggerObserverPairing",
-                "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean"
+                "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean"
               }
             ],
             "exit": 0
@@ -1206,7 +1206,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "fm/lean/FiniteDistinction.lean",
             "sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
             "blob": "c04b7d8938e47c6e1ed1a7dbc49ab6b96de3f7ed",
             "imports": [],
@@ -1219,7 +1219,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+            "path": "fm/lean/Math/WitnessedDifference/DiscreteFisher.lean",
             "sha256": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8",
             "blob": "a14a6d201c12719955c65d5720978bcb34f50ca3",
             "imports": [],
@@ -1232,7 +1232,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean",
+            "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
             "sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf",
             "blob": "fdd99d89ef0f14a6e744408dd2e350a3bc665bfb",
             "imports": [],
@@ -1271,7 +1271,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/OmegaCodex/Core.lean",
+            "path": "fm/lean/OmegaCodex/Core.lean",
             "sha256": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182",
             "blob": "3f6319b1d604333f21d450a51040dc6e8d725672",
             "imports": [],
@@ -1284,7 +1284,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/OmegaCodex/Recovery.lean",
+            "path": "fm/lean/Math/OmegaCodex/Recovery.lean",
             "sha256": "b8a5d83d66b31b76c718564b572f16885d066bd9ccae2c78d82f1a2f6de615af",
             "blob": "3c0cbdfb8e8af78a63429d5ea276b41fac114e65",
             "imports": [
@@ -1296,7 +1296,7 @@
             "deps": [
               {
                 "module": "OmegaCodex.Core",
-                "path": "lean4/OmegaCodex/Core.lean"
+                "path": "fm/lean/OmegaCodex/Core.lean"
               }
             ],
             "exit": 0
@@ -1304,7 +1304,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
+            "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
             "sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
             "blob": "c9d824974d328bc4eff04c8da92468d1202aa6c6",
             "imports": [],
@@ -1317,7 +1317,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/OmegaCodex/Bridge.lean",
+            "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
             "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f",
             "blob": "eac48c2019d4f23d3020575aadbdf6ca82134a24",
             "imports": [
@@ -1331,15 +1331,15 @@
             "deps": [
               {
                 "module": "OmegaCodex.Recovery",
-                "path": "lean4/OmegaCodex/Recovery.lean"
+                "path": "fm/lean/Math/OmegaCodex/Recovery.lean"
               },
               {
                 "module": "WitnessedDifference.GaussianIntQuantumReadout",
-                "path": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean"
+                "path": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean"
               },
               {
                 "module": "WitnessedDifference.DaggerObserverPairing",
-                "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean"
+                "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean"
               }
             ],
             "exit": 0
@@ -1347,7 +1347,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/PricedObservation.lean",
+            "path": "fm/lean/Math/InformationTheory/PricedObservation.lean",
             "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
             "blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
             "imports": [],
@@ -1360,7 +1360,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+            "path": "fm/lean/FamilyClosureNaturality.lean",
             "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
             "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
             "imports": [],
@@ -1373,7 +1373,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+            "path": "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean",
             "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
             "blob": "893289c14032f1fb5f6372564a01638bd42f1c3c",
             "imports": [
@@ -1385,7 +1385,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.FamilyClosureNaturality",
-                "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean"
+                "path": "fm/lean/FamilyClosureNaturality.lean"
               }
             ],
             "exit": 0
@@ -1393,7 +1393,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean",
             "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
             "blob": "f383b3a405889bf39bb7ca67da92f8c5723a4b26",
             "imports": [
@@ -1405,7 +1405,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.NaturalSectionHolonomy",
-                "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean"
+                "path": "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean"
               }
             ],
             "exit": 0
@@ -1413,7 +1413,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/EditableChordSquare.lean",
+            "path": "fm/lean/Math/WitnessedDifference/EditableChordSquare.lean",
             "sha256": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
             "blob": "d1c1fe6680c6a93a91205db13b254ac715132d40",
             "imports": [
@@ -1425,7 +1425,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.ChordSquareRepairPrice",
-                "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean"
+                "path": "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean"
               }
             ],
             "exit": 0
@@ -1433,7 +1433,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+            "path": "fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean",
             "sha256": "9e77f974c33cab668767e136baa3383b212f268e435e30a50200c71b13d6a10e",
             "blob": "641e255915e1dc941599076065951f01bbf1349b",
             "imports": [
@@ -1445,7 +1445,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.EditableChordSquare",
-                "path": "lean4/WitnessedDifference/EditableChordSquare.lean"
+                "path": "fm/lean/Math/WitnessedDifference/EditableChordSquare.lean"
               }
             ],
             "exit": 0
@@ -1453,7 +1453,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+            "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
             "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9",
             "blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
             "imports": [
@@ -1466,11 +1466,11 @@
             "deps": [
               {
                 "module": "PricedObservation",
-                "path": "lean4/PricedObservation.lean"
+                "path": "fm/lean/Math/InformationTheory/PricedObservation.lean"
               },
               {
                 "module": "WitnessedDifference.HiddenChordSquare",
-                "path": "lean4/WitnessedDifference/HiddenChordSquare.lean"
+                "path": "fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean"
               }
             ],
             "exit": 0
@@ -1478,7 +1478,7 @@
           {
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-            "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+            "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
             "sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
             "blob": "d5d75b4de3d122e9aca524537df5b0dfb43800fb",
             "imports": [
@@ -1490,7 +1490,7 @@
             "deps": [
               {
                 "module": "WitnessedDifference.ClassicalCorner",
-                "path": "lean4/WitnessedDifference/ClassicalCorner.lean"
+                "path": "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean"
               }
             ],
             "exit": 0
@@ -4530,7 +4530,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/ForcedSignSlackness.lean",
+          "path": "fm/lean/Math/WitnessedDifference/ForcedSignSlackness.lean",
           "aliases": 1,
           "blob": "56bd6adb36e863a4213b21a0b8c39d31d16b4efb",
           "name": "cross_nonneg",
@@ -4644,7 +4644,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/WdpBatch10.lean",
+          "path": "fm/lean/WitnessedDifference/WdpBatch10.lean",
           "aliases": 1,
           "blob": "3611182ce0028e10c4ec3bb4a0663805ea4e01dd",
           "name": "mul_cross_swap",
@@ -4742,7 +4742,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/WdpBatch13.lean",
+          "path": "fm/lean/WitnessedDifference/WdpBatch13.lean",
           "aliases": 1,
           "blob": "9db4c65da456296faa68a48e9058bc491d3d5778",
           "name": "int_natAbs_add_le",
@@ -4922,7 +4922,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/DropOneImports.lean",
+          "path": "fm/lean/Math/WitnessedDifference/DropOneImports.lean",
           "aliases": 1,
           "blob": "432fe695b9f9b5230b4a55f063e9a9a527e98651",
           "name": "int_sq_eq_zero",
@@ -4985,7 +4985,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "aliases": 1,
           "blob": "d9f36e46f32d076fcf42f4da3eb1c4a2ebd7ba0e",
           "name": "int_sq_eq_zero",
@@ -5257,7 +5257,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FiniteDistinction.lean",
+          "path": "fm/lean/FiniteDistinction.lean",
           "aliases": 1,
           "blob": "c04b7d8938e47c6e1ed1a7dbc49ab6b96de3f7ed",
           "name": "nat_beq_self",
@@ -5384,7 +5384,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+          "path": "fm/lean/Math/WitnessedDifference/DiscreteFisher.lean",
           "aliases": 1,
           "blob": "a14a6d201c12719955c65d5720978bcb34f50ca3",
           "name": "sq_pos",
@@ -5465,7 +5465,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "aliases": 1,
           "blob": "d9f36e46f32d076fcf42f4da3eb1c4a2ebd7ba0e",
           "name": "int_sq_pos",
@@ -5523,7 +5523,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/DualWitness.lean",
+          "path": "fm/lean/Math/QuantumInfo/DualWitness.lean",
           "aliases": 1,
           "blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6",
           "name": "int_sq_pos_core",
@@ -5546,7 +5546,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/InnerProductAdmission.lean",
+          "path": "fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean",
           "aliases": 1,
           "blob": "c6c25c4bf8a656fe9a2235538a2161f473958a85",
           "name": "int_sq_pos",
@@ -5595,7 +5595,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean",
+          "path": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
           "aliases": 1,
           "blob": "fdd99d89ef0f14a6e744408dd2e350a3bc665bfb",
           "name": "replicate_sum",
@@ -5665,7 +5665,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/WorldObserverDirectedColimitNoGo.lean",
+          "path": "fm/lean/Studies/WorldObserverDirectedColimitNoGo.lean",
           "aliases": 1,
           "blob": "440981e663a29b8e6722885a2cdf0c582a73289d",
           "name": "sum_replicate_nat",
@@ -5943,7 +5943,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/L1ReplicaScale.lean",
+          "path": "fm/lean/Math/Analysis/L1ReplicaScale.lean",
           "aliases": 1,
           "blob": "27ac1065245c81ae90e87af78c8c0d2e0a3660d4",
           "name": "scaleSum",
@@ -5999,7 +5999,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/OmegaCodex/Bridge.lean",
+          "path": "fm/lean/Math/OmegaCodex/Bridge.lean",
           "aliases": 1,
           "blob": "eac48c2019d4f23d3020575aadbdf6ca82134a24",
           "name": "sq_scale",
@@ -6147,7 +6147,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/BornRedundancy.lean",
+          "path": "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
           "aliases": 1,
           "blob": "550a645585565c27254e94b7b22b1f2c4ca90c67",
           "name": "sq_mul",
@@ -6228,7 +6228,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+          "path": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
           "aliases": 1,
           "blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
           "name": "state_cases",
@@ -6383,7 +6383,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
           "aliases": 1,
           "blob": "d5d75b4de3d122e9aca524537df5b0dfb43800fb",
           "name": "int_one_pow",

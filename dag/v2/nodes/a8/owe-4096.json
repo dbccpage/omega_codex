@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-32089 (recover_I3). Recovered claim (low value): recover_I3: localProductComposed is InvariantCongruent for jointCarrierPD (no axioms) Read in dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt (sha256 2a9c66f2a063), lines 72-75. A check exists (lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean:LggrCarrierRecovery.recover_I3) but no node states this result. Also stated in: dag/derivations/09_information/lggr_carrier_recovery/execution/recovery.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ac9cc05ca0f092d9850ef8d3665dc7417eb8efee3500aa65db936e8fa39ae9b2",
+  "statement": "Resolved by DER-32089 (recover_I3). Recovered claim (low value): recover_I3: localProductComposed is InvariantCongruent for jointCarrierPD (no axioms) Read in dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt (sha256 2a9c66f2a063), lines 72-75. A check exists (fm/lean/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean:LggrCarrierRecovery.recover_I3) but no node states this result. Also stated in: dag/derivations/09_information/lggr_carrier_recovery/execution/recovery.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "63f4c22ed90341f92e5bc4ae9e12bebaa434d4fae061d42f23322e00f41539a9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

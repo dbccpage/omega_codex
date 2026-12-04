@@ -22,7 +22,7 @@
       {
         "module": "FermionSignLatticeAnomalyInflow",
         "dag_node": "FSP-LATTICE-ANOMALY-INFLOW",
-        "source": "lean4/FermionSignLatticeAnomalyInflow.lean",
+        "source": "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean",
         "source_commit": "1f89c54283ae0c6b5ee7acd0dc3aebe01a1ec11c",
         "sha256": "cc2e2d8e2b63de8c4fe5f349ba20e6a3bf75a48be27f1f81957668c4f48da1a1",
         "hash_basis": "git show <source_commit>:<source>, committed LF blob bytes; identical to compiled file",
@@ -187,7 +187,7 @@
   },
   "compilation_scope": {
     "compiled": [
-      "lean4/FermionSignLatticeAnomalyInflow.lean",
+      "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean",
       "lean4/lakefile.lean"
     ],
     "not_rebuilt": [

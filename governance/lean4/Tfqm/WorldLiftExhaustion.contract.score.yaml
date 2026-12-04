@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldLiftExhaustion.lean",
+  "artifact": "fm/lean/Tfqm/WorldLiftExhaustion.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldLiftExhaustion.lean",
+      "path": "fm/lean/Tfqm/WorldLiftExhaustion.lean",
       "sha256": "76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6",
       "language": "Lean 4"
     },
@@ -28,7 +28,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldLiftExhaustion.lean at sha256 76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WorldLiftExhaustion.lean at sha256 76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -37,7 +37,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldLiftExhaustion.lean",
+        "path": "fm/lean/Tfqm/WorldLiftExhaustion.lean",
         "sha256": "76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6"
       }
     ]
@@ -220,10 +220,58 @@
       "original_paths": [
         "lean4/Tfqm/WorldLiftExhaustion.lean"
       ]
+    },
+    {
+      "bytes": 1429,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldLiftExhaustion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldLiftExhaustion.lean\",\n    \"sha256\": \"76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldLiftExhaustion\",\n  \"symbols\": [\n    \"Exhausted\",\n    \"not_exhausted_of_improving\",\n    \"ExhaustionReceipt\",\n    \"exhausted\",\n    \"LiftRefusal\",\n    \"requireExhaustion\",\n    \"survivor_without_exhaustion_refuses\",\n    \"VerifiedOneGeneratorLift\",\n    \"has_exhaustion\",\n    \"old_judgments_are_conservative\",\n    \"generator_is_minimal\",\n    \"authority_is_none\",\n    \"preserves_zero_rel\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WorldLiftExhaustion.lean at sha256 76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldLiftExhaustion.lean\",\n      \"sha256\": \"76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldLiftExhaustion.lean",
+          "sha256": "76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldLiftExhaustion",
+        "symbols": [
+          "Exhausted",
+          "not_exhausted_of_improving",
+          "ExhaustionReceipt",
+          "exhausted",
+          "LiftRefusal",
+          "requireExhaustion",
+          "survivor_without_exhaustion_refuses",
+          "VerifiedOneGeneratorLift",
+          "has_exhaustion",
+          "old_judgments_are_conservative",
+          "generator_is_minimal",
+          "authority_is_none",
+          "preserves_zero_rel",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WorldLiftExhaustion.lean at sha256 76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldLiftExhaustion.lean",
+            "sha256": "76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6"
+          }
+        ]
+      },
+      "sha256": "59bd8e22ae4eb410ea09876feb4c7f05c513737165ce23d95ed2e31948ef7d4f"
     }
   ],
-  "current_contract": "899884d83e3baaaf46bb1154d5bbb035dcaec7666a79aca6fa356e2d258eb941",
-  "current_scoring": "4753b971aa0c125a752e04cc0401f942b2c5bd34f582a19719d53a05cb5b0798",
+  "current_contract": "59bd8e22ae4eb410ea09876feb4c7f05c513737165ce23d95ed2e31948ef7d4f",
+  "current_scoring": "617cce827d427ef951912035fffcadee8c44b13eb9414c3a298dc47381dacf6a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -439,6 +487,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldLiftExhaustion.lean"
       ]
+    },
+    {
+      "bytes": 1157,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldLiftExhaustion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldLiftExhaustion.lean\",\n    \"sha256\": \"76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 129,\n    \"size_bytes\": 5028,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldLiftExhaustion.lean\",\n      \"sha256\": \"76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldLiftExhaustion.lean",
+          "sha256": "76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 129,
+          "size_bytes": 5028,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldLiftExhaustion.lean",
+            "sha256": "76b355fb0dfc27604697fe6e0347fbaec57bdf9e4abcbb9d7edfb71c44f639c6"
+          }
+        ]
+      },
+      "sha256": "617cce827d427ef951912035fffcadee8c44b13eb9414c3a298dc47381dacf6a"
     }
   ]
 }

@@ -46,9 +46,9 @@ Lean-checked finite sign, pair and cycle examples; U(1), continuity and the circ
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/CircleU1Import.lean`
+### Lean: `fm/lean/Math/GroupTheory/CircleU1Import.lean`
 
-- file: [lean4/CircleU1Import.lean](../../../../../../lean4/CircleU1Import.lean)
+- file: [fm/lean/Math/GroupTheory/CircleU1Import.lean](../../../../../../lean4/CircleU1Import.lean)
 - sha256 (`bytes`): `aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-circle-u1_lean_replay.json (CircleU1Import), receipt dag/derivations/evidence/lean_receipts/pr_391_round2_replay.json (CircleU1Import), record TFQ-1030
 - replay: `verified`

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ReehSchliederImport.lean",
+  "artifact": "fm/lean/Math/Tfqm/ReehSchliederImport.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ReehSchliederImport.lean",
+      "path": "fm/lean/Math/Tfqm/ReehSchliederImport.lean",
       "sha256": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f",
       "language": "Lean 4"
     },
@@ -34,7 +34,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ReehSchliederImport.lean at sha256 34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ReehSchliederImport.lean at sha256 34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -43,7 +43,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ReehSchliederImport.lean",
+        "path": "fm/lean/Math/Tfqm/ReehSchliederImport.lean",
         "sha256": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f"
       }
     ]
@@ -248,10 +248,64 @@
       "original_paths": [
         "lean4/Tfqm/ReehSchliederImport.lean"
       ]
+    },
+    {
+      "bytes": 1794,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ReehSchliederImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ReehSchliederImport.lean\",\n    \"sha256\": \"34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ReehSchliederImport\",\n  \"symbols\": [\n    \"cyclic_implies_separating\",\n    \"not_cyclic_of_right_kernel\",\n    \"no_left_inverse_of_zero_column\",\n    \"not_cyclic_of_zero_column\",\n    \"single_site_not_cyclic_all_three_states\",\n    \"prod3_pair_not_cyclic_and_no_left_inverse\",\n    \"ghz3_and_w3_pair_cyclic_and_separating\",\n    \"fullThreeSiteMatrix\",\n    \"full_three_site_cyclic_all_three_states\",\n    \"halfMatrixProd4\",\n    \"halfMatrixGHZ4\",\n    \"halfMatrixBellPair4\",\n    \"four_qubit_half_system_cyclicity_dichotomy\",\n    \"cyclicShift\",\n    \"discreteMomentumDiff\",\n    \"constVec\",\n    \"cyclicShift_periodic_aliasing\",\n    \"translation_invariant_zero_momentum_diff\",\n    \"translation_invariant_product_vacuum_not_cyclic_for_proper_subsystems\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ReehSchliederImport.lean at sha256 34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ReehSchliederImport.lean\",\n      \"sha256\": \"34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ReehSchliederImport.lean",
+          "sha256": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ReehSchliederImport",
+        "symbols": [
+          "cyclic_implies_separating",
+          "not_cyclic_of_right_kernel",
+          "no_left_inverse_of_zero_column",
+          "not_cyclic_of_zero_column",
+          "single_site_not_cyclic_all_three_states",
+          "prod3_pair_not_cyclic_and_no_left_inverse",
+          "ghz3_and_w3_pair_cyclic_and_separating",
+          "fullThreeSiteMatrix",
+          "full_three_site_cyclic_all_three_states",
+          "halfMatrixProd4",
+          "halfMatrixGHZ4",
+          "halfMatrixBellPair4",
+          "four_qubit_half_system_cyclicity_dichotomy",
+          "cyclicShift",
+          "discreteMomentumDiff",
+          "constVec",
+          "cyclicShift_periodic_aliasing",
+          "translation_invariant_zero_momentum_diff",
+          "translation_invariant_product_vacuum_not_cyclic_for_proper_subsystems",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ReehSchliederImport.lean at sha256 34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ReehSchliederImport.lean",
+            "sha256": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f"
+          }
+        ]
+      },
+      "sha256": "1a160d1af518936c0543c4611c03ba4ecaf5cba8a4fb0c48035e9358eb3a75c5"
     }
   ],
-  "current_contract": "13269863e34b09372717c77073cb08f3421ded5a8986310314414892eff515c2",
-  "current_scoring": "7e6ffd91fae676558669c0ac906d3f527f3120d030448ef72ae704d6a4e9c3d7",
+  "current_contract": "1a160d1af518936c0543c4611c03ba4ecaf5cba8a4fb0c48035e9358eb3a75c5",
+  "current_scoring": "e01eef6c60c70470e8126de37fcb7c51373a4ae941da0a5c9b342731ae8e43f4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-cqft-reeh-schlieder-registration": "33f32e59304da91c9b322f754130476f58f263d153b72f7de9f9e2b95474b83a",
@@ -506,6 +560,57 @@
       "original_paths": [
         "lean4/Tfqm/ReehSchliederImport.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ReehSchliederImport.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ReehSchliederImport.lean\",\n    \"sha256\": \"34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 328,\n    \"size_bytes\": 18496,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 20\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ReehSchliederImport.lean\",\n      \"sha256\": \"34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ReehSchliederImport.lean",
+          "sha256": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 328,
+          "size_bytes": 18496,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 20
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ReehSchliederImport.lean",
+            "sha256": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f"
+          }
+        ]
+      },
+      "sha256": "e01eef6c60c70470e8126de37fcb7c51373a4ae941da0a5c9b342731ae8e43f4"
     }
   ]
 }

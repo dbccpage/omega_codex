@@ -96,9 +96,9 @@ Omega checkout HEAD at review: `b90f6146b4ea3272502eaea5196aa979f2e2a587`. TFQM 
 | Source | SHA-256 |
 | --- | --- |
 | `dag/theory_of_finite_qm.md` | `9fbddf4ef94bcbcc067c34b877c50f2661834c5a1eb05feaadf4d5ab8897fdd0` |
-| `lean4/InterferenceNonDescent.lean` | `a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94` |
-| `lean4/HilbertWalkPhaseBlindPresentation.lean` | `e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04` |
-| `lean4/PhaseFiber.lean` | `ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300` |
+| `fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean` | `a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94` |
+| `fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean` | `e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04` |
+| `fm/lean/Math/QuantumInfo/PhaseFiber.lean` | `ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300` |
 | Projection walk `WALK_INDEX.md` | `bb8f80ee719461a1ed26fc3f2b6132672ef0857fd1b337b4f16fbb68e516a070` |
 
 The projection walk's historical [A001](</C:/.ana/coda_university/coda_research/projection_obstruction_primitive_difference_walk/A001_freeze_source_revisions.md>) identifies its own older anomalonpy and 19L57G1 freezes; those are not asserted to be the current `.ana` files' Git revisions. No legacy repository was changed, no Lean or Rust build was run, and no receipt or DAG status was changed.

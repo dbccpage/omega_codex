@@ -14,7 +14,7 @@ NOTE = "derivations/orientation_readout.md"
 CONTROL = "code/primitive_controls.rs"
 
 
-WDP = "lean4/WitnessedDifference/TwonessSupply.lean"
+WDP = "fm/lean/Math/WitnessedDifference/TwonessSupply.lean"
 
 
 SOURCES = {

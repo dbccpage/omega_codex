@@ -3,7 +3,7 @@
     {
       "content_sha256": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+      "path": "fm/lean/Math/Computability/Diagonalization.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16399. Recovered claim (medium value): Higher-order diagonalization: for every finite observer O in O_k there exist non-isomorphic regimes r1,r2 with eval O r1 = eval O r2 (pigeonhole over 2^(k+1) test regimes vs capacity k) Read in lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean (sha256 28018b9f0037), higher_order_diagonalization, line 179. A check exists (lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean:higher_order_diagonalization) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "1b791b01dacca35c33e420cb2f661c6c0b719274358de49fea8109bcd8b87726",
+  "statement": "Discharged by DER-16399. Recovered claim (medium value): Higher-order diagonalization: for every finite observer O in O_k there exist non-isomorphic regimes r1,r2 with eval O r1 = eval O r2 (pigeonhole over 2^(k+1) test regimes vs capacity k) Read in fm/lean/Math/Computability/Diagonalization.lean (sha256 28018b9f0037), higher_order_diagonalization, line 179. A check exists (fm/lean/Math/Computability/Diagonalization.lean:higher_order_diagonalization) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "effb1796a1c72450fd341081c041a0d15c364279d6f1754651de30dec3db85e5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

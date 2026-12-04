@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `af9ac3ef-840d-595d-b832-5d379aa873b9`  
 > **Parent Derivation(s)**: TFQ-0634  
-> **Lean 4 Correspondence**: `WitnessedDifference.OriginalGenesisObserver` (`lean4/WitnessedDifference/OriginalGenesisObserver.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.OriginalGenesisObserver` (`fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/original_observer.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.OriginalGenesisObserver`
-- **Source File**: `lean4/WitnessedDifference/OriginalGenesisObserver.lean`
+- **Source File**: `fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.OriginalGenesisObserver.history_update_empty`

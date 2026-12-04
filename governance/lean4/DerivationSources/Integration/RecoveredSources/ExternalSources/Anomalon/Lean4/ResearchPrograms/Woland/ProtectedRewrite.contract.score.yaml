@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+  "artifact": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
       "sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
       "language": "Lean 4"
     },
@@ -57,7 +57,7 @@
       "branch_not_locally_confluent"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean at sha256 2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68.",
+      "Source identity and static declaration census bound to fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean at sha256 2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -66,13 +66,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+        "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
         "sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68"
       }
     ]
   },
-  "current_contract": "caec31e4353ae69decc85ae0fa432376c73f750fdd6251a9ae07f52b517b634f",
-  "current_scoring": "b92890a7cfd0735c9061e37ae6679b2fcf7573746a04f0cfdfc417ee0cd7d92d",
+  "current_contract": "11fc0a41fd02ba637861bf3eb79d360f68e196f668b94fef011ce54bc5bf3e2e",
+  "current_scoring": "34920802db64a1d7eaf783381a86c9b60917e127e981edbe81e8f8a823037f14",
   "contract_history": [
     {
       "sha256": "9699cf3efd83d7dc2807cd7deb1b9fc8c5edcec26fc4ddfbd9fb5cd7c1dbf84d",
@@ -227,6 +227,83 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean"
       ]
+    },
+    {
+      "bytes": 2515,
+      "original_paths": [
+        "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean\",\n    \"sha256\": \"2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ProtectedRewrite\",\n  \"symbols\": [\n    \"ProtectedSlot\",\n    \"SourceIdentity\",\n    \"ProtectedQuery\",\n    \"boundaryAccepted\",\n    \"boundaryAccepted_iff\",\n    \"AdmittedStep\",\n    \"admittedStep_preserves_boundary\",\n    \"Steps\",\n    \"Steps.single\",\n    \"Steps.trans\",\n    \"admitted_steps_preserve_boundary\",\n    \"Joinable\",\n    \"LocallyConfluent\",\n    \"Confluent\",\n    \"NormalForm\",\n    \"wellFounded_of_rank\",\n    \"steps_rank_nonincreasing\",\n    \"confluent_of_rank_and_local_joins\",\n    \"steps_from_normal_form\",\n    \"reachable_normal_forms_unique\",\n    \"admitted_normal_forms_unique_with_boundary\",\n    \"exampleSource\",\n    \"taskSlot\",\n    \"constraintSlot\",\n    \"exampleQuery\",\n    \"reordered_slots_refused\",\n    \"added_protected_slot_refused\",\n    \"changed_source_identity_refused\",\n    \"changed_protected_bytes_refused\",\n    \"Branch\",\n    \"BranchState\",\n    \"BranchRewrite\",\n    \"CheckedBranch\",\n    \"branchRank\",\n    \"branch_rank_decreases\",\n    \"branch_terminating\",\n    \"branch_to_b\",\n    \"branch_to_c\",\n    \"branch_b_normal\",\n    \"branch_c_normal\",\n    \"branch_peak_not_joinable\",\n    \"branch_not_confluent\",\n    \"branch_not_locally_confluent\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean at sha256 2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean\",\n      \"sha256\": \"2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+          "sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ProtectedRewrite",
+        "symbols": [
+          "ProtectedSlot",
+          "SourceIdentity",
+          "ProtectedQuery",
+          "boundaryAccepted",
+          "boundaryAccepted_iff",
+          "AdmittedStep",
+          "admittedStep_preserves_boundary",
+          "Steps",
+          "Steps.single",
+          "Steps.trans",
+          "admitted_steps_preserve_boundary",
+          "Joinable",
+          "LocallyConfluent",
+          "Confluent",
+          "NormalForm",
+          "wellFounded_of_rank",
+          "steps_rank_nonincreasing",
+          "confluent_of_rank_and_local_joins",
+          "steps_from_normal_form",
+          "reachable_normal_forms_unique",
+          "admitted_normal_forms_unique_with_boundary",
+          "exampleSource",
+          "taskSlot",
+          "constraintSlot",
+          "exampleQuery",
+          "reordered_slots_refused",
+          "added_protected_slot_refused",
+          "changed_source_identity_refused",
+          "changed_protected_bytes_refused",
+          "Branch",
+          "BranchState",
+          "BranchRewrite",
+          "CheckedBranch",
+          "branchRank",
+          "branch_rank_decreases",
+          "branch_terminating",
+          "branch_to_b",
+          "branch_to_c",
+          "branch_b_normal",
+          "branch_c_normal",
+          "branch_peak_not_joinable",
+          "branch_not_confluent",
+          "branch_not_locally_confluent"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean at sha256 2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+            "sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68"
+          }
+        ]
+      },
+      "sha256": "11fc0a41fd02ba637861bf3eb79d360f68e196f668b94fef011ce54bc5bf3e2e"
     }
   ],
   "scoring_history": [
@@ -331,6 +408,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean"
       ]
+    },
+    {
+      "bytes": 1327,
+      "original_paths": [
+        "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean\",\n    \"sha256\": \"2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 299,\n    \"size_bytes\": 13606,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 43\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean\",\n      \"sha256\": \"2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+          "sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 299,
+          "size_bytes": 13606,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 43
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+            "sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68"
+          }
+        ]
+      },
+      "sha256": "34920802db64a1d7eaf783381a86c9b60917e127e981edbe81e8f8a823037f14"
     }
   ]
 }

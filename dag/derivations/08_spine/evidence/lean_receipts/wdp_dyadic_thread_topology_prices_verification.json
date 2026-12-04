@@ -1,13 +1,13 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+  "source": "fm/lean/DyadicThreadTopologyPrices.lean",
   "source_sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7",
   "direct_imports": {
     "lean4/FiniteToContinuum/DyadicDualThreads.lean": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6"
   },
   "import_closure": {
     "lean4/FiniteToContinuum/DyadicDualThreads.lean": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
-    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+    "fm/lean/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

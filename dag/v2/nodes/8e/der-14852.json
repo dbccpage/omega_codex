@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+      "file": "fm/lean/WitnessedDifference/SwarmClaimLedgerContract.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SwarmClaimLedgerContract",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_swarm_claim_ledger_contract_verification.json",
@@ -98,8 +98,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/SwarmClaimLedgerContract.lean (formal operational specification and claim contract; imports Reasoning.ClaimTerms and WitnessedDifference.EngineReasoningGates; dependencies within propext and Quot.sound): verifies local-checker elevation (elevateClaim_accepted_spec, elevateClaim_without_localCheck_refused, elevateClaim_missing_receipt_refused, elevateClaim_changed_statement_refused, claims_raised_without_local_check_zero), mandatory zero-silence closed-plus-abstained batch accounting (exhaustion_never_verifiedRefutation, total_accounting_closed_plus_abstained_eq_total, total_accounting_abstention_split, zero_silent_runs_of_batchAccounted, silent_run_breaks_batchAccounted) with checked microdollarsPerClosedOpt, frozen held-out non-leakage (heldOutDisjointBool_iff_heldOutDisjoint, heldOut_non_leakage_of_disjoint, heldOut_leakage_refused), and distinct-checker Woland separation (woland_separation_of_accepted, woland_shared_checker_refused, woland_cross_gate_shared_id_refused) instantiated on the canonical 32 = 16 + 16 obligation manifest (6 closed, 26 abstained = 4 verified refutations + 22 exhaustion, 0 silent, 3,300,000 total microdollars, 550,000 microdollars per closed problem, omega = 101 != woland = 202), replayed in code/rust/src/spine/information/learning_swarm_stage9.rs and omega_solvers::router_swarm_learning_client in anomalon.",
-  "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+  "statement": "In fm/lean/WitnessedDifference/SwarmClaimLedgerContract.lean (formal operational specification and claim contract; imports Reasoning.ClaimTerms and WitnessedDifference.EngineReasoningGates; dependencies within propext and Quot.sound): verifies local-checker elevation (elevateClaim_accepted_spec, elevateClaim_without_localCheck_refused, elevateClaim_missing_receipt_refused, elevateClaim_changed_statement_refused, claims_raised_without_local_check_zero), mandatory zero-silence closed-plus-abstained batch accounting (exhaustion_never_verifiedRefutation, total_accounting_closed_plus_abstained_eq_total, total_accounting_abstention_split, zero_silent_runs_of_batchAccounted, silent_run_breaks_batchAccounted) with checked microdollarsPerClosedOpt, frozen held-out non-leakage (heldOutDisjointBool_iff_heldOutDisjoint, heldOut_non_leakage_of_disjoint, heldOut_leakage_refused), and distinct-checker Woland separation (woland_separation_of_accepted, woland_shared_checker_refused, woland_cross_gate_shared_id_refused) instantiated on the canonical 32 = 16 + 16 obligation manifest (6 closed, 26 abstained = 4 verified refutations + 22 exhaustion, 0 silent, 3,300,000 total microdollars, 550,000 microdollars per closed problem, omega = 101 != woland = 202), replayed in code/rust/src/spine/information/learning_swarm_stage9.rs and omega_solvers::router_swarm_learning_client in anomalon.",
+  "statement_sha256": "e87cc1a96021f51789cc3820e56a795b3090ce688339dfccc09cdbf6feb056bf",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

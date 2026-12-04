@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.LggrIZeroGate"
-lean_file: "lean4/WitnessedDifference/LggrIZeroGate.lean"
+lean_file: "fm/lean/WitnessedDifference/LggrIZeroGate.lean"
 receipt: "dag/derivations/09_information/der_9110/evidence/lean.json"
 parents: ["OWE-01", "DER-162", "DER-9105", "DER-9106"]
 children: []
@@ -126,5 +126,5 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e6_ -- --include-ignored
 $env:OMEGA_TEST_LEAN_MUTATIONS = '1'
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_zero_gate -- --nocapture
-lake env lean lean4/DerivationSources/N09Information/Der9110/Evidence/LegacyProofAudit.lean
+lake env lean fm/lean/ProofChecks/DerivationSources/N09Information/Der9110/Evidence/LegacyProofAudit.lean
 ~~~

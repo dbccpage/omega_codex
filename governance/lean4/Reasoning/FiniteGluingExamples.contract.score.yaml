@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/FiniteGluingExamples.lean",
+  "artifact": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/FiniteGluingExamples.lean",
+      "path": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
       "sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteGluingExamples.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/FiniteGluingExamples.lean",
+        "path": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
         "sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/FiniteGluingExamples.lean (60 lines, 2355 bytes): 4 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/FiniteGluingExamples.lean (60 lines, 2355 bytes): 4 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -84,10 +84,55 @@
         ]
       },
       "sha256": "3cddd42bd37a90fd3d748412d9f739045b6bf4dcc09cce5a6395d3322a9c8bbf"
+    },
+    {
+      "bytes": 1274,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/FiniteGluingExamples.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/FiniteGluingExamples.lean\",\n    \"sha256\": \"556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/FiniteGluingExamples.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/FiniteGluingExamples.lean\",\n      \"sha256\": \"556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/FiniteGluingExamples.lean (60 lines, 2355 bytes): 4 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"edge\",\n    \"Bits\",\n    \"holonomy\",\n    \"triples\",\n    \"rotate\",\n    \"relabeling_census\",\n    \"twoSites\",\n    \"two_sites_three_classes\",\n    \"partner\",\n    \"triangleClass\",\n    \"triangle_link_classes\",\n    \"no_complementary_readout\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
+          "sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteGluingExamples.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
+            "sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/FiniteGluingExamples.lean (60 lines, 2355 bytes): 4 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "edge",
+          "Bits",
+          "holonomy",
+          "triples",
+          "rotate",
+          "relabeling_census",
+          "twoSites",
+          "two_sites_three_classes",
+          "partner",
+          "triangleClass",
+          "triangle_link_classes",
+          "no_complementary_readout"
+        ]
+      },
+      "sha256": "955001ff4b2a0f91d6d1d7454a85f15281caca7cf25435e52b55518663e20277"
     }
   ],
-  "current_contract": "3cddd42bd37a90fd3d748412d9f739045b6bf4dcc09cce5a6395d3322a9c8bbf",
-  "current_scoring": "edc8c12e6fde1127f6279872b38104a9f790bc6d5845e843025454418f0250a7",
+  "current_contract": "955001ff4b2a0f91d6d1d7454a85f15281caca7cf25435e52b55518663e20277",
+  "current_scoring": "108757ebdca8995671132b329adb35f95b778a86d2a48dd79618a8c329fad351",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -141,6 +186,56 @@
         "score_token": null
       },
       "sha256": "edc8c12e6fde1127f6279872b38104a9f790bc6d5845e843025454418f0250a7"
+    },
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/FiniteGluingExamples.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/FiniteGluingExamples.lean\",\n    \"sha256\": \"556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/FiniteGluingExamples.lean\",\n      \"sha256\": \"556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 60,\n    \"size_bytes\": 2355,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
+          "sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
+            "sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 60,
+          "size_bytes": 2355,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "108757ebdca8995671132b329adb35f95b778a86d2a48dd79618a8c329fad351"
     }
   ]
 }

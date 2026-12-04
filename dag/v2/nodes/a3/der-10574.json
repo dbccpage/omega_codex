@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+      "file": "fm/lean/ProofChecks/CognitiveWarfare/Source/ProgrammeProtocols.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ProgrammeProtocols",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/programme_protocols_verification.json",

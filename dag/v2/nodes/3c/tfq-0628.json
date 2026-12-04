@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/Source25PairTransport.lean",
+      "file": "fm/lean/WitnessedDifference/Source25PairTransport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Source25PairTransport",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_source25_pair_transport_verification.json",

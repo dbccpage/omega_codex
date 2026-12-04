@@ -1,6 +1,6 @@
 //! Separable and non-separable weight-keeping readouts on `Z[i]` (`DER-12310`, `DER-12311`, `DER-12312`).
 //!
-//! Mirrors `lean4/WitnessedDifference/GaussianQuadraticSelector.lean`:
+//! Mirrors `fm/lean/Math/WitnessedDifference/GaussianQuadraticSelector.lean`:
 //! - Sylvester Hadamard `H_{2^k}` (`k >= 1`) forces `c = 2^k` and common PSD quadratic forms
 //!   `q(m, n) = A m^2 + 2 B m n + C n^2` across all sectors;
 //! - quarter-turn invariance `q(i z) = q(z)` selects `A (m^2 + n^2)`, and no finite pair list

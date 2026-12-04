@@ -20,7 +20,7 @@ Evidence grade **E3** (rules in the [overview](../README.md#evidence-grades)). T
 
 ## Flags
 
-- `receipt_names_uncited_module`: a replay receipt names this node for lean4/FermionSignWilsonDiracGamma5.lean, but the node's lean, rust and source fields do not cite it. A replay receipt names this node for a Lean module that the node does not cite itself (a citation gap; the module is counted as evidence).
+- `receipt_names_uncited_module`: a replay receipt names this node for fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean, but the node's lean, rust and source fields do not cite it. A replay receipt names this node for a Lean module that the node does not cite itself (a citation gap; the module is counted as evidence).
 
 ## Imported structure
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FermionSignWilsonDiracGamma5.lean`
+### Lean: `fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean`
 
-- file: [lean4/FermionSignWilsonDiracGamma5.lean](../../../../../../lean4/FermionSignWilsonDiracGamma5.lean)
+- file: [fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean](../../../../../../lean4/FermionSignWilsonDiracGamma5.lean)
 - sha256 (`bytes`): `ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e`
 - cited in: receipt dag/derivations/evidence/lean_receipts/campaign_fsp-wilson-dirac-gamma5_lean_replay.json (FermionSignWilsonDiracGamma5)
 - replay: `verified`

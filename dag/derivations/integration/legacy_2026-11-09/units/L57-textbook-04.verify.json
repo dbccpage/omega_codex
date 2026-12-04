@@ -19,8 +19,8 @@
   {
    "id": "L57-textbook-04/supply-no-op",
    "field": "omega_counterpart",
-   "old": "lean4/AdmissionReplay.lean:supply_empty",
-   "new": "lean4/AdmissionReplay.lean:presentedStep (.supply _ => some state); supply_empty is only the emptyRegime instance",
+   "old": "fm/lean/Studies/AdmissionReplay.lean:supply_empty",
+   "new": "fm/lean/Studies/AdmissionReplay.lean:presentedStep (.supply _ => some state); supply_empty is only the emptyRegime instance",
    "evidence": "supply_empty is stated only at emptyRegime; the general r,t form holds definitionally from presentedStep but is not stated. DUPLICATE stands via the definition."
   },
   {
@@ -33,8 +33,8 @@
   {
    "id": "L57-textbook-04/readmission-designates",
    "field": "omega_counterpart",
-   "old": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker",
-   "new": "lean4/InternalMetatheory.lean:step (.admitTok: if t in w.data then w); lean4/RetentionAndRefusal.lean:stepRefusal .silent",
+   "old": "fm/lean/RetentionAndRefusal.lean:silent_eq_metaMarker",
+   "new": "fm/lean/Studies/InternalMetatheory.lean:step (.admitTok: if t in w.data then w); fm/lean/RetentionAndRefusal.lean:stepRefusal .silent",
    "evidence": "silent_eq_metaMarker equates two refusal modes; the dedup-on-readmission rule itself is the admitTok clause of InternalMetatheory.step and stepRefusal silent."
   },
   {
@@ -138,14 +138,14 @@
   {
    "id": "L57-textbook-04/common-kernel",
    "field": "omega_counterpart",
-   "old": "lean4/ZeroEquivalence.lean:nonzero_implies_ne",
-   "new": "lean4/PrimitiveDifference.lean:irrefl_witness_ne",
+   "old": "fm/lean/Studies/ZeroEquivalence.lean:nonzero_implies_ne",
+   "new": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne",
    "evidence": "Omega Kernel supplies zero_symm; source supplies no symmetry. irrefl_witness_ne needs only the diagonal-zero (irreflexive nonzero) law, matching the source."
   },
   {
    "id": "L57-textbook-04/trace-algebra",
    "field": "omega_counterpart",
-   "old": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+   "old": "fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
    "new": "none (archival: atlas/finite_obstruction_calculus/genesis/lean4/Derivation/TraceAlgebra.lean)",
    "evidence": "FiniteProcessComposition is Gaussian-rational operator processes on Gram factors; no passage-event idempotence or rewrite system. Unrelated."
   },

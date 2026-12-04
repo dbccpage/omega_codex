@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16826. Recovered claim (medium value): query_execution / join_execution: evaluator helpers yield canonicalized finite images; membership exactly the selected witnesses (assuming successful predicate/projection); canonicalization dedups and preserves membership Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Semantics.lean:query_execution, join_execution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e945e5ed15757549a56dddaa77c68fb12ccfd0f76fd7f4664bc33202a7115ba1",
+  "statement": "Discharged by DER-16826. Recovered claim (medium value): query_execution / join_execution: evaluator helpers yield canonicalized finite images; membership exactly the selected witnesses (assuming successful predicate/projection); canonicalization dedups and preserves membership Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (fm/lean/AutoP/AutoPFinite/Semantics.lean:query_execution, join_execution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7124e3e466dac4ddc8f3a714d7cd93b8d23947e57ff846ac2405779867b6ee42",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

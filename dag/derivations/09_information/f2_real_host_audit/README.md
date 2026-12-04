@@ -1,4 +1,4 @@
-> Moved: `CompatibilityProbe.lean` now lives at [lean4/WitnessedDifference/F2/CompatibilityProbe.lean](../../../../lean4/WitnessedDifference/F2/CompatibilityProbe.lean) (module `WitnessedDifference.F2.CompatibilityProbe`, a `WitnessedDifference` Lake root).
+> Moved: `CompatibilityProbe.lean` now lives at [fm/lean/WitnessedDifference/F2/CompatibilityProbe.lean](../../../../lean4/WitnessedDifference/F2/CompatibilityProbe.lean) (module `WitnessedDifference.F2.CompatibilityProbe`, a `WitnessedDifference` Lake root).
 
 # F2 real-host compatibility audit
 
@@ -136,7 +136,7 @@ From the repository root, using the existing offline cache:
 ```powershell
 lake build
 lake build WitnessedDifference.F2.CompatibilityProbe
-lake env lean lean4/DerivationSources/N09Information/F2RealHostAudit/RejectedHosts.lean
+lake env lean fm/lean/ProofChecks/DerivationSources/N09Information/F2RealHostAudit/RejectedHosts.lean
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.LocalCalculus --verify-receipt
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.ActivationScore --verify-receipt
 $env:OMEGA_TEST_LEAN_MUTATIONS='1'

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/LqgProjectiveLimit.lean",
+  "artifact": "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/LqgProjectiveLimit.lean",
+      "path": "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean",
       "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef",
       "language": "Lean 4"
     },
@@ -30,7 +30,7 @@
       "spin_constraints_ae"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/LqgProjectiveLimit.lean at sha256 da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/LqgProjectiveLimit.lean at sha256 da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -39,7 +39,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/LqgProjectiveLimit.lean",
+        "path": "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean",
         "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef"
       }
     ]
@@ -251,10 +251,60 @@
       "original_paths": [
         "lean4/Tfqm/LqgProjectiveLimit.lean"
       ]
+    },
+    {
+      "bytes": 1485,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/LqgProjectiveLimit.lean\",\n    \"sha256\": \"da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:LqgProjectiveLimit\",\n  \"symbols\": [\n    \"Config\",\n    \"cylinder_closed\",\n    \"empty_stage\",\n    \"content_tendsto_zero\",\n    \"content_sigma_subadditive\",\n    \"limitMeasure\",\n    \"limit_marginals\",\n    \"limit_probability\",\n    \"limit_unique\",\n    \"exists_unique_limit\",\n    \"countable_constraints\",\n    \"constraints_have_configuration\",\n    \"projective_of_limit\",\n    \"exists_limit_iff_projective\",\n    \"spin_labels_extension\",\n    \"spin_constraints_ae\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/LqgProjectiveLimit.lean at sha256 da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/LqgProjectiveLimit.lean\",\n      \"sha256\": \"da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean",
+          "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:LqgProjectiveLimit",
+        "symbols": [
+          "Config",
+          "cylinder_closed",
+          "empty_stage",
+          "content_tendsto_zero",
+          "content_sigma_subadditive",
+          "limitMeasure",
+          "limit_marginals",
+          "limit_probability",
+          "limit_unique",
+          "exists_unique_limit",
+          "countable_constraints",
+          "constraints_have_configuration",
+          "projective_of_limit",
+          "exists_limit_iff_projective",
+          "spin_labels_extension",
+          "spin_constraints_ae"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/LqgProjectiveLimit.lean at sha256 da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean",
+            "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef"
+          }
+        ]
+      },
+      "sha256": "18920b06f28ff554a7ac4bca71e332fb826e5407b5e83a6cff440714d6af1576"
     }
   ],
-  "current_contract": "bf38ae64d3fea26b34a62970bb0bfb50eaa78f539e5b76c9fd82b0a4bc7aadc7",
-  "current_scoring": "2e19eb641ad896f03bdfdb08481deb15020f1061e09305ce16bec6e4c916b56a",
+  "current_contract": "18920b06f28ff554a7ac4bca71e332fb826e5407b5e83a6cff440714d6af1576",
+  "current_scoring": "e8e4e62500473be5cc8b898efc6076add4219c499f790c44c4e5f59238107d13",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -480,6 +530,57 @@
       "original_paths": [
         "lean4/Tfqm/LqgProjectiveLimit.lean"
       ]
+    },
+    {
+      "bytes": 1166,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/LqgProjectiveLimit.lean\",\n    \"sha256\": \"da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 151,\n    \"size_bytes\": 7023,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/LqgProjectiveLimit.lean\",\n      \"sha256\": \"da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean",
+          "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 151,
+          "size_bytes": 7023,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/LqgProjectiveLimit.lean",
+            "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef"
+          }
+        ]
+      },
+      "sha256": "e8e4e62500473be5cc8b898efc6076add4219c499f790c44c4e5f59238107d13"
     }
   ]
 }

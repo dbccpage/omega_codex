@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "TFQ-0451 (PGW-NO-ENDOGENOUS-DEMAND-GENERATOR) and TFQ-0449 (PGW-CLOSED-BASELINE-TERMINATES). Lean modules mirrored on finite instances: * `lean4/WitnessedDifference/WdpBatch7.lean`: `closure_r...",
+    "purpose": "TFQ-0451 (PGW-NO-ENDOGENOUS-DEMAND-GENERATOR) and TFQ-0449 (PGW-CLOSED-BASELINE-TERMINATES). Lean modules mirrored on finite instances: * `fm/lean/WitnessedDifference/WdpBatch7.lean`: `closure_r...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "all_pairs_count",
@@ -85,9 +85,55 @@
         ]
       },
       "sha256": "7ac1aa571bdbac1f3574e1197382693eaf114ecda363832b34199c535a90ba7e"
+    },
+    {
+      "bytes": 1718,
+      "original_paths": [
+        "code/rust/src/spine/succession/demand_closure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/demand_closure.rs\",\n    \"sha256\": \"5160a6320af671d9f4e8c3ad59fdab4005216f714d3eeddc1015da478bfca71e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-demand_closure.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"TFQ-0451 (PGW-NO-ENDOGENOUS-DEMAND-GENERATOR) and TFQ-0449 (PGW-CLOSED-BASELINE-TERMINATES). Lean modules mirrored on finite instances: * `fm/lean/WitnessedDifference/WdpBatch7.lean`: `closure_r...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"all_pairs_count\",\n    \"complete_graph_cycle_rank\",\n    \"post_fixpoint_new_demands\",\n    \"closure_rounds\",\n    \"u0f_active_marks\",\n    \"BaselineTreeSummary\",\n    \"READING_L_BASELINE\",\n    \"READING_F_BASELINE\",\n    \"all_branches_terminated\",\n    \"all_pairs_counts_and_cycle_rank_identity\",\n    \"closure_terminates_within_the_all_pairs_bound\",\n    \"collapsed_pair_needs_external_policy_or_supply\",\n    \"identity_is_index_not_profile\",\n    \"no_hom_from_self_loop_to_strict_clock\",\n    \"stuttered_process_is_adequate_but_not_state_minimal\",\n    \"closed_baseline_summaries_pass_the_termination_predicate\",\n    \"any_cut_or_open_branch_is_rejected\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/demand_closure.rs",
+          "sha256": "5160a6320af671d9f4e8c3ad59fdab4005216f714d3eeddc1015da478bfca71e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-demand_closure.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "TFQ-0451 (PGW-NO-ENDOGENOUS-DEMAND-GENERATOR) and TFQ-0449 (PGW-CLOSED-BASELINE-TERMINATES). Lean modules mirrored on finite instances: * `fm/lean/WitnessedDifference/WdpBatch7.lean`: `closure_r...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "all_pairs_count",
+          "complete_graph_cycle_rank",
+          "post_fixpoint_new_demands",
+          "closure_rounds",
+          "u0f_active_marks",
+          "BaselineTreeSummary",
+          "READING_L_BASELINE",
+          "READING_F_BASELINE",
+          "all_branches_terminated",
+          "all_pairs_counts_and_cycle_rank_identity",
+          "closure_terminates_within_the_all_pairs_bound",
+          "collapsed_pair_needs_external_policy_or_supply",
+          "identity_is_index_not_profile",
+          "no_hom_from_self_loop_to_strict_clock",
+          "stuttered_process_is_adequate_but_not_state_minimal",
+          "closed_baseline_summaries_pass_the_termination_predicate",
+          "any_cut_or_open_branch_is_rejected"
+        ]
+      },
+      "sha256": "01aa2676e5aa77a3444d4612406ff27da24d529e53343e26385db7281ede8aae"
     }
   ],
-  "current_contract": "7ac1aa571bdbac1f3574e1197382693eaf114ecda363832b34199c535a90ba7e",
+  "current_contract": "01aa2676e5aa77a3444d4612406ff27da24d529e53343e26385db7281ede8aae",
   "current_scoring": "5af930b4c2b00e5d8d4432bc74346e38097ddea1973cc71782b88c8c262f3664",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

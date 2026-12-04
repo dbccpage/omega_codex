@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum (aggregate Totals, l=0 shadow only)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum (aggregate Totals, l=0 shadow only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "States task/class/measure as AGENTS requires; pair-level minimum absent from Omega lean4/; AdmissionCount says pair level is not checked."
@@ -135,7 +135,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18; contrast, append-only)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return (DER-18; contrast, append-only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Contrasts DER-18: with removals/identification no-return fails except at the empty state; the one irreversible change is leaving empty."
@@ -167,7 +167,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean (C2 flip on Bool, DER-02; analogous involution)"
+    "ref": "fm/lean/TorsorAndOperations.lean (C2 flip on Bool, DER-02; analogous involution)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Cheap C2 symmetry of the change system; 4 decls."
@@ -398,7 +398,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential (n+r+s+2l; a leftover in state costs 2, consistent with 1+2=3)"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential (n+r+s+2l; a leftover in state costs 2, consistent with 1+2=3)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Shows record-in-state changes the minimum; matches Omega's source-16 potential weighting; doc cross-reference."
@@ -415,7 +415,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:FiberConstant, function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:FiberConstant, function_descends_iff_fiber_constant"
    },
    "verdict": "REFERENCE",
    "reason": "Instance of Omega's fiber-constancy/descent with present = w x w; no new structure."
@@ -431,7 +431,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:RespectsKernel (no antitonicity lemma stated)"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:RespectsKernel (no antitonicity lemma stated)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Generic one-lemma fact: fiber constancy is antitone under coarsening; absent from Descent; 1-2 decls."
@@ -515,7 +515,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Same lesson as tenth tagged cost: a record kept in state raises the minimum; one doc entry for both."
@@ -568,7 +568,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+    "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
     "docs/wdp_two_relation_change_cost_verification.json",
     "dag node addition (DERIVED) child of DER-70 and DER-18"
    ],
@@ -596,7 +596,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/IdentificationUndo.lean",
+    "fm/lean/WitnessedDifference/IdentificationUndo.lean",
     "docs/wdp_identification_undo_verification.json",
     "dag node addition (DERIVED) under IMG-09"
    ],
@@ -691,7 +691,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/Descent.lean (one lemma)",
+    "fm/lean/Math/WitnessedDifference/Descent.lean (one lemma)",
     "docs/wdp_descent_verification.json update"
    ],
    "dag_attach": [
@@ -716,6 +716,6 @@
   "Tenth to twelfth D9-D11 are the ninth's by identity (Step10/11/12 are abbrevs of Step9; explorations wrap ninth.explore); 'same results' comparisons agree by construction.",
   "Ninth D3 change count, D10 completeness/non-product, D11 closed form and binomial: paper plus Python only (O3). D15 (max reading) is prose only, no check.",
   "All four Lean groups import Mathlib (Finset.sum, Equiv.Perm, simp/omega) and use Classical.choice (leftoverOf noncomputable); none ports verbatim to Omega core-only Lean.",
-  "Omega side: DER-70 statement mentions budget conservation, but lean4/WitnessedDifference/AdmissionCount.lean proves the source-16 potential minimum; re-check the node text when attaching slice 1."
+  "Omega side: DER-70 statement mentions budget conservation, but fm/lean/WitnessedDifference/AdmissionCount.lean proves the source-16 potential minimum; re-check the node text when attaching slice 1."
  ]
 }

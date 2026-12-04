@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WilsonSpeciesCount.lean",
+  "artifact": "fm/lean/Tfqm/WilsonSpeciesCount.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WilsonSpeciesCount.lean",
+      "path": "fm/lean/Tfqm/WilsonSpeciesCount.lean",
       "sha256": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa",
       "language": "Lean 4"
     },
@@ -51,7 +51,7 @@
       "tfq0027_scope_and_citation_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WilsonSpeciesCount.lean at sha256 0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WilsonSpeciesCount.lean at sha256 0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -60,7 +60,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WilsonSpeciesCount.lean",
+        "path": "fm/lean/Tfqm/WilsonSpeciesCount.lean",
         "sha256": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa"
       }
     ]
@@ -297,10 +297,81 @@
       "original_paths": [
         "lean4/Tfqm/WilsonSpeciesCount.lean"
       ]
+    },
+    {
+      "bytes": 2081,
+      "original_paths": [
+        "fm/lean/Tfqm/WilsonSpeciesCount.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WilsonSpeciesCount.lean\",\n    \"sha256\": \"0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WilsonSpeciesCount\",\n  \"symbols\": [\n    \"binom4\",\n    \"wilsonCornerMass\",\n    \"wilsonSpeciesCount4D\",\n    \"wilson_species_count_shell_selection\",\n    \"wilsonShift\",\n    \"wilson_term_vanishes_only_at_origin_corner\",\n    \"GaussInt\",\n    \"giZero\",\n    \"giOne\",\n    \"giNegOne\",\n    \"giI\",\n    \"giNegI\",\n    \"giAdd\",\n    \"giMul\",\n    \"Mat2GI\",\n    \"mat2GIZero\",\n    \"mat2GIId\",\n    \"mat2GIAdd\",\n    \"mat2GIMul\",\n    \"mat2GIScale\",\n    \"mat2GIAnticomm\",\n    \"gamma1\",\n    \"gamma2\",\n    \"gamma5\",\n    \"wilson_scalar_term_anticommutes_with_no_gamma_generator\",\n    \"zeroModeCount\",\n    \"zero_mode_count_rank_nullity_formula\",\n    \"antiperiodic_twist_excludes_zero_and_pi_corners\",\n    \"boundaryTwistEvenNSpeciesCount\",\n    \"even_n_periodic_vs_antiperiodic_species_contrast\",\n    \"c3_to_c6_naive_duplication_vs_block_last_refinement\",\n    \"c3_c6_charge_refinement_not_lattice_dirac_obstruction_fence\",\n    \"admitDenseOperator\",\n    \"max_carrier_dimension_128_dense_operator_fence\",\n    \"Tfq0027ScopeLedger\",\n    \"tfq0027RepoLedger\",\n    \"tfq0027_scope_and_citation_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WilsonSpeciesCount.lean at sha256 0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WilsonSpeciesCount.lean\",\n      \"sha256\": \"0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WilsonSpeciesCount.lean",
+          "sha256": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WilsonSpeciesCount",
+        "symbols": [
+          "binom4",
+          "wilsonCornerMass",
+          "wilsonSpeciesCount4D",
+          "wilson_species_count_shell_selection",
+          "wilsonShift",
+          "wilson_term_vanishes_only_at_origin_corner",
+          "GaussInt",
+          "giZero",
+          "giOne",
+          "giNegOne",
+          "giI",
+          "giNegI",
+          "giAdd",
+          "giMul",
+          "Mat2GI",
+          "mat2GIZero",
+          "mat2GIId",
+          "mat2GIAdd",
+          "mat2GIMul",
+          "mat2GIScale",
+          "mat2GIAnticomm",
+          "gamma1",
+          "gamma2",
+          "gamma5",
+          "wilson_scalar_term_anticommutes_with_no_gamma_generator",
+          "zeroModeCount",
+          "zero_mode_count_rank_nullity_formula",
+          "antiperiodic_twist_excludes_zero_and_pi_corners",
+          "boundaryTwistEvenNSpeciesCount",
+          "even_n_periodic_vs_antiperiodic_species_contrast",
+          "c3_to_c6_naive_duplication_vs_block_last_refinement",
+          "c3_c6_charge_refinement_not_lattice_dirac_obstruction_fence",
+          "admitDenseOperator",
+          "max_carrier_dimension_128_dense_operator_fence",
+          "Tfq0027ScopeLedger",
+          "tfq0027RepoLedger",
+          "tfq0027_scope_and_citation_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WilsonSpeciesCount.lean at sha256 0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WilsonSpeciesCount.lean",
+            "sha256": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa"
+          }
+        ]
+      },
+      "sha256": "701d643cedfcf075c0ce636bcb590a3772b6d59f063be4cc14ef426ee48e90e2"
     }
   ],
-  "current_contract": "2d792f65912bf942508a2e15b523e7b3f275a2dd6e7e244bb3ca3e074864fdfa",
-  "current_scoring": "af72473507f00d29e15e335c8abce81ae3512fd0dffc2bc144509cf9c080411c",
+  "current_contract": "701d643cedfcf075c0ce636bcb590a3772b6d59f063be4cc14ef426ee48e90e2",
+  "current_scoring": "434d0cba422863e5fb0aff2e5e17dd12b29ac69c0836449fece1feb158d18dee",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0027-registration": "39ddd2671aa1d122b210bdb40b9e417d61221951bbe087613badee44d2d6c3eb",
@@ -555,6 +626,57 @@
       "original_paths": [
         "lean4/Tfqm/WilsonSpeciesCount.lean"
       ]
+    },
+    {
+      "bytes": 1157,
+      "original_paths": [
+        "fm/lean/Tfqm/WilsonSpeciesCount.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WilsonSpeciesCount.lean\",\n    \"sha256\": \"0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 308,\n    \"size_bytes\": 14698,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WilsonSpeciesCount.lean\",\n      \"sha256\": \"0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WilsonSpeciesCount.lean",
+          "sha256": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 308,
+          "size_bytes": 14698,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WilsonSpeciesCount.lean",
+            "sha256": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa"
+          }
+        ]
+      },
+      "sha256": "434d0cba422863e5fb0aff2e5e17dd12b29ac69c0836449fece1feb158d18dee"
     }
   ]
 }

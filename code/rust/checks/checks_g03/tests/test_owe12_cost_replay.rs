@@ -607,10 +607,10 @@ fn multi_ledger_interleaved_license_budget_mark_and_invalid_require_5token_carri
 
 #[test]
 fn lean_multi_ledger_formalization_receipt_and_axiom_custody() {
-    // the receipt of lean4/AdmissionReplay.lean lists the named theorems, each with axioms
+    // the receipt of fm/lean/Studies/AdmissionReplay.lean lists the named theorems, each with axioms
     // inside {propext, Quot.sound}; the source text holds the named definitions
     let src = Source::repo();
-    let lean = src.read_text("lean4/AdmissionReplay.lean").unwrap();
+    let lean = src.read_text("fm/lean/Studies/AdmissionReplay.lean").unwrap();
     let receipt = J::parse(&src.read_text("dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json").unwrap()).unwrap();
     assert!(receipt.g("verified").truthy());
     assert_eq!(receipt.g("theorems_checked").as_i64(), Some(51));

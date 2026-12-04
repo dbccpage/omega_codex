@@ -1,7 +1,7 @@
 //! DER-122, DER-171. Probe acquisition: the exact n(n-1)/2 worst-case cost.
 //!
 //! Lean module mirrored: `WitnessedDifference.ProbeAcquisition`
-//! (`lean4/WitnessedDifference/ProbeAcquisition.lean`): `runP`, `mergeAct`, `allPairs`,
+//! (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`): `runP`, `mergeAct`, `allPairs`,
 //! `allPairs_length`, `uncovered_pair`, `lower_bound`, `run_complete`, `sameT_full`,
 //! `complete_table_acquires`, `acquisition_cost_exact`, `fixed_family_cheap`,
 //! `empty_transcript_fixes_nothing`, `promised_count_refuted`.

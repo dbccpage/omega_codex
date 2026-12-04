@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PrimitiveRepairBoundary.lean",
+  "artifact": "fm/lean/Tfqm/PrimitiveRepairBoundary.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PrimitiveRepairBoundary.lean",
+      "path": "fm/lean/Tfqm/PrimitiveRepairBoundary.lean",
       "sha256": "d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3",
       "language": "Lean 4"
     },
@@ -37,7 +37,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PrimitiveRepairBoundary.lean at sha256 d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveRepairBoundary.lean at sha256 d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -46,7 +46,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PrimitiveRepairBoundary.lean",
+        "path": "fm/lean/Tfqm/PrimitiveRepairBoundary.lean",
         "sha256": "d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3"
       }
     ]
@@ -247,10 +247,67 @@
       "original_paths": [
         "lean4/Tfqm/PrimitiveRepairBoundary.lean"
       ]
+    },
+    {
+      "bytes": 1933,
+      "original_paths": [
+        "fm/lean/Tfqm/PrimitiveRepairBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PrimitiveRepairBoundary.lean\",\n    \"sha256\": \"d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PrimitiveRepairBoundary\",\n  \"symbols\": [\n    \"RepairBoundaryStatus\",\n    \"RepairBoundaryInput\",\n    \"repairBoundaryDecision\",\n    \"policy_failure_routes_refused\",\n    \"missing_rule_routes_noRule\",\n    \"budget_failure_routes_budgetUnknown\",\n    \"admissible_witness_routes_repaired\",\n    \"repaired_requires_policy_rule_budget_and_witness\",\n    \"repairBoundary_repaired_iff\",\n    \"repairBoundary_refused_iff\",\n    \"repairBoundary_budgetUnknown_iff\",\n    \"repairBoundary_noRule_iff\",\n    \"refused_not_repaired\",\n    \"noRule_not_repaired\",\n    \"budgetUnknown_not_repaired\",\n    \"ExactStatusNoCertificate\",\n    \"exactStatusNoCertificate_implies_exact\",\n    \"exactStatusNoCertificate_implies_no_certificate\",\n    \"certificate_excludes_exactStatusNoCertificate\",\n    \"emptyRepairSystem\",\n    \"no_certificate_under_empty_system\",\n    \"exact_status_without_certificate_under_empty_system\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveRepairBoundary.lean at sha256 d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PrimitiveRepairBoundary.lean\",\n      \"sha256\": \"d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PrimitiveRepairBoundary.lean",
+          "sha256": "d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PrimitiveRepairBoundary",
+        "symbols": [
+          "RepairBoundaryStatus",
+          "RepairBoundaryInput",
+          "repairBoundaryDecision",
+          "policy_failure_routes_refused",
+          "missing_rule_routes_noRule",
+          "budget_failure_routes_budgetUnknown",
+          "admissible_witness_routes_repaired",
+          "repaired_requires_policy_rule_budget_and_witness",
+          "repairBoundary_repaired_iff",
+          "repairBoundary_refused_iff",
+          "repairBoundary_budgetUnknown_iff",
+          "repairBoundary_noRule_iff",
+          "refused_not_repaired",
+          "noRule_not_repaired",
+          "budgetUnknown_not_repaired",
+          "ExactStatusNoCertificate",
+          "exactStatusNoCertificate_implies_exact",
+          "exactStatusNoCertificate_implies_no_certificate",
+          "certificate_excludes_exactStatusNoCertificate",
+          "emptyRepairSystem",
+          "no_certificate_under_empty_system",
+          "exact_status_without_certificate_under_empty_system",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveRepairBoundary.lean at sha256 d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PrimitiveRepairBoundary.lean",
+            "sha256": "d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3"
+          }
+        ]
+      },
+      "sha256": "e255b3a540a5546475e092e75178e7d38ce7ce669f3154b6707ff1c4855c23c7"
     }
   ],
-  "current_contract": "f5a0e25f12d807ff44f8ea7355d0d126ac4102248c502d7ec6fcd85c33c5d080",
-  "current_scoring": "df264364f4df8ef33629534ee8ad6abe1d446d8f3df6ea1f52194ec9a1b03d22",
+  "current_contract": "e255b3a540a5546475e092e75178e7d38ce7ce669f3154b6707ff1c4855c23c7",
+  "current_scoring": "4a34733b137ea96b01830794aafc078b5841b25aa163533bd5512567fa429c6d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -466,6 +523,57 @@
       "original_paths": [
         "lean4/Tfqm/PrimitiveRepairBoundary.lean"
       ]
+    },
+    {
+      "bytes": 1166,
+      "original_paths": [
+        "fm/lean/Tfqm/PrimitiveRepairBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PrimitiveRepairBoundary.lean\",\n    \"sha256\": \"d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 194,\n    \"size_bytes\": 7010,\n    \"theorem_count\": 17,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PrimitiveRepairBoundary.lean\",\n      \"sha256\": \"d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PrimitiveRepairBoundary.lean",
+          "sha256": "d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 194,
+          "size_bytes": 7010,
+          "theorem_count": 17,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PrimitiveRepairBoundary.lean",
+            "sha256": "d0699e09f471ea0022b305ee09dd87584a3f04e6250290faf4ee968acf34fbe3"
+          }
+        ]
+      },
+      "sha256": "4a34733b137ea96b01830794aafc078b5841b25aa163533bd5512567fa429c6d"
     }
   ]
 }

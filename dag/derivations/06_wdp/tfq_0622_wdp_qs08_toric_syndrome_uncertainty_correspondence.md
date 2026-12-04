@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `24e60adf-1b22-5381-9eae-5c6575d3487e`  
 > **Parent Derivation(s)**: TFQ-0621  
-> **Lean 4 Correspondence**: `WitnessedDifference.ToricSyndromeCorrespondence` (`lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ToricSyndromeCorrespondence` (`fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/toric_syndrome.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ToricSyndromeCorrespondence`
-- **Source File**: `lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ToricSyndromeCorrespondence.commutation_quotient_dimension`

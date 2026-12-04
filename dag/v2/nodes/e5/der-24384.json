@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/ObserverRuntime.lean",
+      "file": "fm/lean/Reasoning/GradeOne/ObserverRuntime.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.ObserverRuntime",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
       "role": "document_reference"
     }
   ],

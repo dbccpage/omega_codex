@@ -59,14 +59,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-41` (`WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/FaithfulRepresentation.lean, characterizes faithful state-to-profile representation and injective descent to the profile quotient, establishes when dynamics descend deterministically along a profile map versus when same-profile states escape to distinct successor profiles, and constructs concrete 3-state countermodels separating static profile faithfulness from dynamic update congruence.
+In fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean, characterizes faithful state-to-profile representation and injective descent to the profile quotient, establishes when dynamics descend deterministically along a profile map versus when same-profile states escape to distinct successor profiles, and constructs concrete 3-state countermodels separating static profile faithfulness from dynamic update congruence.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.FaithfulRepresentation`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.FaithfulRepresentation` (`lean4/WitnessedDifference/FaithfulRepresentation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/faithful_rep.py`.
+Establish and check the invariant declarations in `WitnessedDifference.FaithfulRepresentation` (`fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/faithful_rep.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.FaithfulRepresentation` (`20` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/faithful_rep.py` within the declared finite discrete model.
@@ -80,7 +80,7 @@ Establish and check the invariant declarations in `WitnessedDifference.FaithfulR
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FaithfulRepresentation`
-- **Source File**: `lean4/WitnessedDifference/FaithfulRepresentation.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_faithful_representation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

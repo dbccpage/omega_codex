@@ -10,9 +10,9 @@ use std::{env,fs,path::Path,process::Command,time::{Duration,SystemTime,UNIX_EPO
 const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrDetectorRecovery";
 const ARCHIVE:&str="atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4";
 const LF_PINS:&[(&str,&str)]=&[
-    ("lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean","dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"),
-    ("lean4/DerivationSources/N09Information/LggrDetectorRecovery/Oracle.lean","4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"),
-    ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean","17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
+    ("fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean","dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"),
+    ("fm/lean/ProofChecks/DerivationSources/N09Information/LggrDetectorRecovery/Oracle.lean","4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"),
+    ("fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean","17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
     ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
     ("code/rust/checks/checks_g09/lggr_epk/metrics.rs","c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"),
     ("code/rust/checks/checks_g09/lggr_epk/data.rs","93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"),

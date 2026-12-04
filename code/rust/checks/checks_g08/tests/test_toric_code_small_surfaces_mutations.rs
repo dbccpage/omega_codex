@@ -15,7 +15,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/ToricCodeSmallSurfaces.lean";
 const STEM: &str = "ToricCodeSmallSurfaces";
 
 /// (label, original text, mutated text)

@@ -52,9 +52,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.lean, record TFQ-0353
 - counts toward the grade: no
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -69,14 +69,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean`
+### Lean: `fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean`
 
-- file: [lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean](../../../../../../lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean)
+- file: [fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean](../../../../../../lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean)
 - sha256 (`bytes`): `07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a`
 - cited in: node.source
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json) (module `Imported.CoordinateWiseAdditivity.gs003_coordinate_l1`): recorded sha256 `07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean`
 - counts toward the grade: yes
 
 ### Rust: `atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs`

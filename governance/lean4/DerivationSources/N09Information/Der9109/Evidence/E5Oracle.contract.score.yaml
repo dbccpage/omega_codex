@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
+  "artifact": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
       "sha256": "71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede",
       "language": "Lean 4"
     },
@@ -18,7 +18,7 @@
       "main"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean at sha256 71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean at sha256 71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -27,13 +27,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
+        "path": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
         "sha256": "71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede"
       }
     ]
   },
-  "current_contract": "78e16d556beaa5d07723c19f688e868e0fa62a5197d5403754085b322ca2a1c7",
-  "current_scoring": "21aaf6a6861fa32a6daf5182071324698b0d6db5127b2381d4def5da4e39b58f",
+  "current_contract": "f6521c4d5938f0110f0d3a47cf9c790bb9586edbc805c2e91109be90df8bcc0f",
+  "current_scoring": "b800cd571420cd810491114d9b04e19fe49f156ce7e114b268a9c71f9b2a1e7b",
   "contract_history": [
     {
       "sha256": "a4016e56d28e4dc28dad663136cc2e6ef4d293626f9006dec4888effa433fcb4",
@@ -110,6 +110,44 @@
       "original_paths": [
         "lean4/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean"
       ]
+    },
+    {
+      "bytes": 1280,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean\",\n    \"sha256\": \"71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:Der9109:Evidence:E5Oracle\",\n  \"symbols\": [\n    \"point\",\n    \"bit\",\n    \"require\",\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean at sha256 71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean\",\n      \"sha256\": \"71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
+          "sha256": "71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9109:Evidence:E5Oracle",
+        "symbols": [
+          "point",
+          "bit",
+          "require",
+          "main"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean at sha256 71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
+            "sha256": "71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede"
+          }
+        ]
+      },
+      "sha256": "f6521c4d5938f0110f0d3a47cf9c790bb9586edbc805c2e91109be90df8bcc0f"
     }
   ],
   "scoring_history": [
@@ -214,6 +252,57 @@
       "original_paths": [
         "lean4/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean"
       ]
+    },
+    {
+      "bytes": 1247,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean\",\n    \"sha256\": \"71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 28,\n    \"size_bytes\": 2349,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 4\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean\",\n      \"sha256\": \"71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
+          "sha256": "71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 28,
+          "size_bytes": 2349,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 4
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean",
+            "sha256": "71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede"
+          }
+        ]
+      },
+      "sha256": "b800cd571420cd810491114d9b04e19fe49f156ce7e114b268a9c71f9b2a1e7b"
     }
   ]
 }

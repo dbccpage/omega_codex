@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/Unitarity.lean",
+      "file": "fm/lean/Math/BookedPhase/Unitarity.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.Unitarity",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/unitarity/evidence/lean.json",
@@ -100,8 +100,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/Unitarity.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Unitarity.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.ChoiCCZ (DER-9816).) Each unnormalised Hadamard doubles the squared norm, so a run scales it by 2^#H (run_norm) and the Choi matrix has norm 2^q * 2^#H (choi_norm); with this, one evaluation decides proportionality with matching normalisation (equivOne_correct). The procedures assume well-formed circuits; DER-9818 adds the checked wrappers. Unitarity of the gate set is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "eecce8b3a7173de6634a1935ed8459d325f97d2d3f1ff0aa6b5529fce278e6fe",
+  "statement": "In fm/lean/Math/BookedPhase/Unitarity.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Unitarity.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.ChoiCCZ (DER-9816).) Each unnormalised Hadamard doubles the squared norm, so a run scales it by 2^#H (run_norm) and the Choi matrix has norm 2^q * 2^#H (choi_norm); with this, one evaluation decides proportionality with matching normalisation (equivOne_correct). The procedures assume well-formed circuits; DER-9818 adds the checked wrappers. Unitarity of the gate set is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "83806abf3d261faa07c0157c5c339738a299ffa67ce60b947659a2c5149b2a5d",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -67,7 +67,7 @@ step-keep statements before they are derived would assume an event-by-event anal
 
 ## §3. Partial Results Already Carried
 
-In `lean4/WitnessedDifference/RungIso.lean` (DER-106):
+In `fm/lean/WitnessedDifference/RungIso.lean` (DER-106):
 
 - `exhausted_iff_not_distinguishes : Exhausted r f <-> not (Distinguishes r f)`;
 - `exhausted_of_rule` (a form under a uniform rule is exhausted);
@@ -76,7 +76,7 @@ In `lean4/WitnessedDifference/RungIso.lean` (DER-106):
 - `exhausted_iso` (transport along an `Iso`);
 - `exhaustion_instances` (decided instances).
 
-In `lean4/WitnessedDifference/TwoNessFloor.lean` (DER-137): `holdsTwo_step_keep`, a statement on
+In `fm/lean/WitnessedDifference/TwoNessFloor.lean` (DER-137): `holdsTwo_step_keep`, a statement on
 pairs of data, cited by the node as a neighbour and not as a partial result for forms.
 
 Some owed items look close to carried ones (item 3 to `exhausted_of_no_inst`; item 4 to the

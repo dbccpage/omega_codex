@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+      "file": "fm/lean/ProofChecks/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ArchiveOwedCensus",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/archive_owed_census_verification.json",

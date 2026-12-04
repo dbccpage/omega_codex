@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+  "artifact": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
       "sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
         "sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean (577 lines, 25940 bytes): 25 theorems/lemmas, 24 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean (577 lines, 25940 bytes): 25 theorems/lemmas, 24 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -158,10 +158,92 @@
         ]
       },
       "sha256": "76981aa40493fedfea075dcca517813faefc9b6fc0d838246fc953111a1ef30f"
+    },
+    {
+      "bytes": 3095,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean\",\n    \"sha256\": \"a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean\",\n      \"sha256\": \"a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean (577 lines, 25940 bytes): 25 theorems/lemmas, 24 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"absInt\",\n    \"IsCollision\",\n    \"weightedL1Cost3\",\n    \"l1_dual_witness_subgradient_weight_sensitivity\",\n    \"cycle_bottleneck_weight_pivot_threshold\",\n    \"statePredictionError\",\n    \"single_colliding_pair_error_lower_bound\",\n    \"disjoint_colliding_pairs_additive_error_lower_bound\",\n    \"stealthDefects\",\n    \"defectL1\",\n    \"deleteCoord0\",\n    \"deleteCoord1\",\n    \"deleteCoord2\",\n    \"realizable_defect_soundness_kernel_intersection\",\n    \"chshForm\",\n    \"scaledProdRes\",\n    \"scaledProdResL1\",\n    \"product_retraction_residual_vs_local_extension\",\n    \"shapley2P1\",\n    \"shapley2P2\",\n    \"two_player_shapley_efficiency_and_symmetry\",\n    \"prod3\",\n    \"maj2of3\",\n    \"quorum_threshold_vs_product_defect_separation\",\n    \"tpResDiag\",\n    \"tpStateDisc\",\n    \"kraus_trace_preservation_and_blindspot_residual\",\n    \"simplexD1\",\n    \"cup2Simplex\",\n    \"simplicial_cup_product_and_leibniz_cocycle_identity\",\n    \"mayer_vietoris_local_exactness_gluing_obstruction\",\n    \"discrete_hodge_harmonic_orthogonality_and_decomposition\",\n    \"dfaStep\",\n    \"dfaRun\",\n    \"dfaAccepts\",\n    \"dfa_concatenation_state_mismatch_obstruction\",\n    \"catalyst_residual_accumulation_and_cycle_ceiling\",\n    \"dirichletEnergy\",\n    \"hodge_laplacian_energy_sum_of_squares_kernel\",\n    \"discrete_regge_hinge_deficit_and_gauss_bonnet\",\n    \"fibered_pullback_compatibility_and_mediator_uniqueness\",\n    \"optional_stopping_expectation_conservation_vs_skew\",\n    \"skew_repair_norm_attainment_divergence_and_obstruction\",\n    \"side_information_channel_capacity_and_fiber_error_floor\",\n    \"product_of_experts_disjoint_support_collapse_vs_mixture\",\n    \"closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry\",\n    \"coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence\",\n    \"infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation\",\n    \"linearized_pipeline_jacobian_soundness_vs_stealth_blindspot\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+          "sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+            "sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean (577 lines, 25940 bytes): 25 theorems/lemmas, 24 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "absInt",
+          "IsCollision",
+          "weightedL1Cost3",
+          "l1_dual_witness_subgradient_weight_sensitivity",
+          "cycle_bottleneck_weight_pivot_threshold",
+          "statePredictionError",
+          "single_colliding_pair_error_lower_bound",
+          "disjoint_colliding_pairs_additive_error_lower_bound",
+          "stealthDefects",
+          "defectL1",
+          "deleteCoord0",
+          "deleteCoord1",
+          "deleteCoord2",
+          "realizable_defect_soundness_kernel_intersection",
+          "chshForm",
+          "scaledProdRes",
+          "scaledProdResL1",
+          "product_retraction_residual_vs_local_extension",
+          "shapley2P1",
+          "shapley2P2",
+          "two_player_shapley_efficiency_and_symmetry",
+          "prod3",
+          "maj2of3",
+          "quorum_threshold_vs_product_defect_separation",
+          "tpResDiag",
+          "tpStateDisc",
+          "kraus_trace_preservation_and_blindspot_residual",
+          "simplexD1",
+          "cup2Simplex",
+          "simplicial_cup_product_and_leibniz_cocycle_identity",
+          "mayer_vietoris_local_exactness_gluing_obstruction",
+          "discrete_hodge_harmonic_orthogonality_and_decomposition",
+          "dfaStep",
+          "dfaRun",
+          "dfaAccepts",
+          "dfa_concatenation_state_mismatch_obstruction",
+          "catalyst_residual_accumulation_and_cycle_ceiling",
+          "dirichletEnergy",
+          "hodge_laplacian_energy_sum_of_squares_kernel",
+          "discrete_regge_hinge_deficit_and_gauss_bonnet",
+          "fibered_pullback_compatibility_and_mediator_uniqueness",
+          "optional_stopping_expectation_conservation_vs_skew",
+          "skew_repair_norm_attainment_divergence_and_obstruction",
+          "side_information_channel_capacity_and_fiber_error_floor",
+          "product_of_experts_disjoint_support_collapse_vs_mixture",
+          "closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry",
+          "coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence",
+          "infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation",
+          "linearized_pipeline_jacobian_soundness_vs_stealth_blindspot"
+        ]
+      },
+      "sha256": "f9379450e01ed8df4539094a5c74395a60e74d6ff0436bc23d32a47fd399ccbf"
     }
   ],
-  "current_contract": "76981aa40493fedfea075dcca517813faefc9b6fc0d838246fc953111a1ef30f",
-  "current_scoring": "0bd8d75214faf7655a728a237191ce75aafc9804f439dff71b94c3fe2fe13823",
+  "current_contract": "f9379450e01ed8df4539094a5c74395a60e74d6ff0436bc23d32a47fd399ccbf",
+  "current_scoring": "d32a7b4c5736ef2e6d3ce28bd911b10cc7fee5bb32c1af70c3c0e8bfe2cb3d4f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -215,6 +297,56 @@
         "score_token": null
       },
       "sha256": "0bd8d75214faf7655a728a237191ce75aafc9804f439dff71b94c3fe2fe13823"
+    },
+    {
+      "bytes": 1104,
+      "original_paths": [
+        "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean\",\n    \"sha256\": \"a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean\",\n      \"sha256\": \"a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 24,\n    \"line_count\": 577,\n    \"size_bytes\": 25940,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 25\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+          "sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+            "sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 24,
+          "line_count": 577,
+          "size_bytes": 25940,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 25
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "d32a7b4c5736ef2e6d3ce28bd911b10cc7fee5bb32c1af70c3c0e8bfe2cb3d4f"
     }
   ]
 }

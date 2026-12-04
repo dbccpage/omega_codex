@@ -28,10 +28,10 @@ Conjunction of rfl facts about two named functions; axiom-free. Non-uniqueness i
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions`
-- `lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity`
-- `lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy`
-- `lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive`
+- `fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions`
+- `fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity`
+- `fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy`
+- `fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive`
 
 ### Rust Certifiers
 - *none*
@@ -53,8 +53,8 @@ Conjunction of rfl facts about two named functions; axiom-free. Non-uniqueness i
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/PDModels.lean:36-42`
-  - `lean4/AuthIncompleteness/PDModels.lean:60-62`
-  - `lean4/AuthIncompleteness/PDModels.lean:66-68`
-  - `lean4/AuthIncompleteness/PDModels.lean:84-95`
+  - `fm/lean/Authorization/AuthIncompleteness/PDModels.lean:36-42`
+  - `fm/lean/Authorization/AuthIncompleteness/PDModels.lean:60-62`
+  - `fm/lean/Authorization/AuthIncompleteness/PDModels.lean:66-68`
+  - `fm/lean/Authorization/AuthIncompleteness/PDModels.lean:84-95`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:79-79`

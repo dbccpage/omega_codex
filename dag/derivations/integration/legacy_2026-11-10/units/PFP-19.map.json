@@ -18,7 +18,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (C3 only)"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (C3 only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same result as PFP-16/harary-balance (general case absent in Omega); fold the constructive gauge-or-odd-cycle certificate into that slice, not a second module."
@@ -53,7 +53,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_d1_d0"
    },
    "verdict": "REFERENCE",
    "reason": "Generic shape and d^2=0 validator; Omega proves d1 d0=0 for its own carriers. Nothing to port."
@@ -70,7 +70,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_boundary"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_boundary"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's closed functional with nonzero pairing excludes boundaries; same certificate shape."
@@ -104,7 +104,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (pairwise cancellation for boundary terms only)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean (pairwise cancellation for boundary terms only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Extends PFP-16/involution-cancellation (total involution) to a partial involution with nonnegative survivors; the sign-free conclusion is new to Omega."
@@ -205,7 +205,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Routing.lean:outside_profile_ne_refuted"
+    "ref": "fm/lean/WitnessedDifference/Routing.lean:outside_profile_ne_refuted"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's Routing separates unprofiled from refuted routes (TFQ-0698); the PFP instance is a physics example of it."
@@ -221,7 +221,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant"
+    "ref": "fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the general triangle identity."
@@ -286,7 +286,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Carrier-identity caution; Omega's Jordan-Wigner boundary-sign discrepancy is the related formal fact."
@@ -405,7 +405,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/InvolutionCancellation.lean (section partial, with PFP-16 slice)"
+    "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean (section partial, with PFP-16 slice)"
    ],
    "dag_attach": [
     "DER-91"
@@ -426,7 +426,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/SignedGraphBalance.lean (fixtures section)"
+    "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean (fixtures section)"
    ],
    "dag_attach": [],
    "depends_on_omega": [

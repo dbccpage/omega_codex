@@ -8,7 +8,7 @@ Sources: `lean4/Twelfth/State.lean` (`Recorded`, the tag on a ninth state); `lea
 
 C-M2 was found. The paragraph says: a result is a ninth state together with the identification record of the most recent identification, or no record if none has occurred. The record persists through later non-identify changes and is replaced by a new identification.
 
-Lean: `lean4/WitnessedDifference/H3DischargeTwelfth.lean`, namespace `WitnessedDifference.H3DischargeTwelfth`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeTwelfth.lean`, namespace `WitnessedDifference.H3DischargeTwelfth`.
 
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_twelfth.rs`.
 

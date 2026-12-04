@@ -33,9 +33,9 @@
   "bound_sha256": {
     "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs": "22c1f621449853d6d24af701230ee1a5481adc5e24fa7823c74d099dd512a0b9",
     "dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json": "bd45598b5f3a01c49221139d7ec5a9953e8aeaa2b557d7bb395621e0b6e9eadb",
-    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "lean4/WitnessedDifference/DecoderMinimax.lean": "7b34d6c8b73f10098258942a1b2bd30dbb29ec5c8e1e1d8568693a39d74634ea",
-    "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+    "fm/lean/Math/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "fm/lean/Math/WitnessedDifference/DecoderMinimax.lean": "7b34d6c8b73f10098258942a1b2bd30dbb29ec5c8e1e1d8568693a39d74634ea",
+    "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

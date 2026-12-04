@@ -23,7 +23,7 @@
 use checks_g07::lean_mutation::{StatementMutation, Suite};
 
 const SUITE: Suite = Suite {
-    source: "lean4/WitnessedDifference/NoCloningStorage.lean",
+    source: "fm/lean/Math/WitnessedDifference/NoCloningStorage.lean",
     mutant_file: "NoCloningStorageMutant.lean",
     namespace_end: "end WitnessedDifference.NoCloningStorage",
     decl_keywords: &["theorem", "def", "abbrev", "example", "instance", "structure", "inductive", "@[reducible] def"],

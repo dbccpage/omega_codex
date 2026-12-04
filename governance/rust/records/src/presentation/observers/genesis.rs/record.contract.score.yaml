@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-44, TFQ-0635 — `lean4/WitnessedDifference/OriginalGenesisObserver.lean`. Mirrors `GenesisTerm`, `Observer`, `historyUpdate`, `reached`, `historyProfile`, `TypedLayers`, `adaptOriginal`, `o...",
+    "purpose": "DER-44, TFQ-0635 — `fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`. Mirrors `GenesisTerm`, `Observer`, `historyUpdate`, `reached`, `historyProfile`, `TypedLayers`, `adaptOriginal`, `o...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "GenesisTerm",
@@ -99,9 +99,62 @@
         ]
       },
       "sha256": "0d9e594260e579661fa069c0eda38508c0569a0f6889e3d6c1ea5b2803df1612"
+    },
+    {
+      "bytes": 1572,
+      "original_paths": [
+        "code/rust/src/presentation/observers/genesis.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/genesis.rs\",\n    \"sha256\": \"a7e3982944859c2f903f752c05054cb7b3c633d19d2ffc849e5d47d16dc958ef\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-observers-genesis.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-44, TFQ-0635 — `fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`. Mirrors `GenesisTerm`, `Observer`, `historyUpdate`, `reached`, `historyProfile`, `TypedLayers`, `adaptOriginal`, `o...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GenesisTerm\",\n    \"WordContext\",\n    \"Observer\",\n    \"history_update\",\n    \"TypedLayers\",\n    \"adapt_original\",\n    \"original_fields\",\n    \"parity_observer\",\n    \"forgotten_history_context\",\n    \"apply\",\n    \"letters\",\n    \"new\",\n    \"memory\",\n    \"distinctions\",\n    \"reached\",\n    \"history_profile\",\n    \"reachable\",\n    \"o1_witness\",\n    \"words_up_to\",\n    \"context_incompatibility\",\n    \"reachable_context_adapter\",\n    \"o2_witness\",\n    \"history_reaccess\",\n    \"presentation_report\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/genesis.rs",
+          "sha256": "a7e3982944859c2f903f752c05054cb7b3c633d19d2ffc849e5d47d16dc958ef"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-genesis.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-44, TFQ-0635 — `fm/lean/WitnessedDifference/OriginalGenesisObserver.lean`. Mirrors `GenesisTerm`, `Observer`, `historyUpdate`, `reached`, `historyProfile`, `TypedLayers`, `adaptOriginal`, `o...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GenesisTerm",
+          "WordContext",
+          "Observer",
+          "history_update",
+          "TypedLayers",
+          "adapt_original",
+          "original_fields",
+          "parity_observer",
+          "forgotten_history_context",
+          "apply",
+          "letters",
+          "new",
+          "memory",
+          "distinctions",
+          "reached",
+          "history_profile",
+          "reachable",
+          "o1_witness",
+          "words_up_to",
+          "context_incompatibility",
+          "reachable_context_adapter",
+          "o2_witness",
+          "history_reaccess",
+          "presentation_report"
+        ]
+      },
+      "sha256": "4234a7abade34534ed3a493588ca5c86a0dcc253e9042b483c132923d64d4452"
     }
   ],
-  "current_contract": "0d9e594260e579661fa069c0eda38508c0569a0f6889e3d6c1ea5b2803df1612",
+  "current_contract": "4234a7abade34534ed3a493588ca5c86a0dcc253e9042b483c132923d64d4452",
   "current_scoring": "80d4de92d31985406775d7d40730f217557ca03d0cecec448913e56de3e2fc6c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

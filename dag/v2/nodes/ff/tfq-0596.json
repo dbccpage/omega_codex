@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PacketAdapter.lean",
+      "file": "fm/lean/WitnessedDifference/PacketAdapter.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PacketAdapter",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_packet_adapter_verification.json",

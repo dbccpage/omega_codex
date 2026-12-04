@@ -19,7 +19,7 @@ Three definitions:
   values, the conflict graph.
 - **Proper.** `tau` gives different values to the two ends of every conflict.
 
-Checked in `lean4/WitnessedDifference/SequentialRetention.lean` (core only, no imports, axioms
+Checked in `fm/lean/Math/WitnessedDifference/SequentialRetention.lean` (core only, no imports, axioms
 within propext and Quot.sound, 19 theorems):
 
 | Theorem | Content |

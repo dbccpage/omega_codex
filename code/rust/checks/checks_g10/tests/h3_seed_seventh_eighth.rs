@@ -1,7 +1,7 @@
 //! Finite witness for the seventh and eighth seeds.
 //!
 //! Pin `dbccpage/H3V7N5QF` `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
-//! Sources named by `lean4/WitnessedDifference/H3SeedSeventhEighth.lean`:
+//! Sources named by `fm/lean/WitnessedDifference/H3SeedSeventhEighth.lean`:
 //! `lean4/Seventh/{State,Step,Cost,Reach,Compare,Rename}.lean` and
 //! `lean4/Eighth/{State,Step,Cost,Reach,Compare,Rename}.lean`.
 //!
@@ -408,7 +408,7 @@ fn repo_root() -> PathBuf {
 
 #[test]
 fn module_names_the_seventh_and_eighth_sources() {
-    let path = repo_root().join("lean4/WitnessedDifference/H3SeedSeventhEighth.lean");
+    let path = repo_root().join("fm/lean/WitnessedDifference/H3SeedSeventhEighth.lean");
     let text = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display()));
     let text = text.replace("\r\n", "\n");
     for needle in [

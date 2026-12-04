@@ -44,9 +44,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FiniteWignerKernel.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean`
 
-- file: [lean4/FiniteWignerKernel.lean](../../../../../../lean4/FiniteWignerKernel.lean)
+- file: [fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean](../../../../../../lean4/FiniteWignerKernel.lean)
 - sha256 (`bytes`): `4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814`
 - cited in: node.lean, record TFQ-1047
 - replay: `verified`
@@ -60,9 +60,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteWignerSimilarity.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean`
 
-- file: [lean4/FiniteWignerSimilarity.lean](../../../../../../lean4/FiniteWignerSimilarity.lean)
+- file: [fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean](../../../../../../lean4/FiniteWignerSimilarity.lean)
 - sha256 (`bytes`): `1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e`
 - cited in: node.lean, record TFQ-1047
 - replay: `verified`
@@ -75,9 +75,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteWignerTheorem.lean`
+### Lean: `fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean`
 
-- file: [lean4/FiniteWignerTheorem.lean](../../../../../../lean4/FiniteWignerTheorem.lean)
+- file: [fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean](../../../../../../lean4/FiniteWignerTheorem.lean)
 - sha256 (`bytes`): `77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527`
 - cited in: node.lean, node.source, record TFQ-1047
 - replay: `verified`
@@ -91,9 +91,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/TransitionProbability.lean`
+### Lean: `fm/lean/Math/QuantumInfo/TransitionProbability.lean`
 
-- file: [lean4/TransitionProbability.lean](../../../../../../lean4/TransitionProbability.lean)
+- file: [fm/lean/Math/QuantumInfo/TransitionProbability.lean](../../../../../../lean4/TransitionProbability.lean)
 - sha256 (`bytes`): `b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json (TransitionProbability), record TFQ-1047
 - replay: `verified`

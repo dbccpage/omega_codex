@@ -20,7 +20,7 @@
       {
         "module": "ComputabilityRiceTheoremImport",
         "dag_node": "AUTH-RICE-THEOREM-IMPORT",
-        "source": "lean4/ComputabilityRiceTheoremImport.lean",
+        "source": "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean",
         "sha256": "1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117",
         "sha256_after_build": "1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117",
         "source_unchanged_during_build": true,

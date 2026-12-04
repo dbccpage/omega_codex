@@ -12,12 +12,12 @@
    "statement": "For a finite gauge group G and a nontrivial irreducible representation, |<W_R(C)>| <= K exp(-sigma Area(C)) for rectangular loops at 0 <= beta < beta_0, stated for abstract expectation structures whose cluster-expansion bound (abelian), center-protected bound and spanning minimality (non-abelian) are structure fields; a 2D character-decimation formula is unfolded.",
    "kind": "open_claim",
    "source_claims": "Status CONDITIONAL. The record itself says Lean establishes only geometric consequences of supplied cluster bounds and does not construct the Wilson measure or derive its character expansion.",
-   "seen": "Read the record in full. Lean module lean4/FQCD/StrongCouplingAreaLaw.lean (2864 lines) imports Mathlib.Analysis (exp, log). Not opened beyond imports.",
+   "seen": "Read the record in full. Lean module fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean (2864 lines) imports Mathlib.Analysis (exp, log). Not opened beyond imports.",
    "sources": [
     "TFQM:dag/derivations/17_finite_qcd/tfq_1052_fqcd_strong_coupling_area_law.md:13",
     "TFQM:dag/derivations/17_finite_qcd/tfq_1052_fqcd_strong_coupling_area_law.md:19"
    ],
-   "best_copy": "TFQM:lean4/FQCD/StrongCouplingAreaLaw.lean",
+   "best_copy": "TFQM:fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "IMG-07 (imagined)",
@@ -149,7 +149,7 @@
    "best_copy": "TFQM:lean4/FrontierDistinguishability.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/MinimalSeparation.lean; DER-04, DER-46",
+    "ref": "fm/lean/Studies/MinimalSeparation.lean; DER-04, DER-46",
     "gap": "Omega separates by readouts throughout; this exact lemma is not named but is immediate."
    },
    "verdict": "SKIP",
@@ -194,7 +194,7 @@
    "best_copy": "TFQM:lean4/FrontierEntanglingPhase.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:product_state_schmidt_det_zero, bell_state_nonfactorizable (DER-62)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:product_state_schmidt_det_zero, bell_state_nonfactorizable (DER-62)",
     "gap": "Omega has det = 0 for products and the Bell state over Int; missing: the one-parameter family psi_u (product iff u = 1), det multiplicativity under local operations A tensor B, and the phase-gate step."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -238,7 +238,7 @@
    "best_copy": "TFQM:lean4/NoSignallingCore.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Composition.lean:noSignalling_right, noSignalling_left; CfNegativeMassFixtures.lean:entry_swap_breaks_no_signalling",
+    "ref": "fm/lean/Math/WitnessedDifference/Composition.lean:noSignalling_right, noSignalling_left; CfNegativeMassFixtures.lean:entry_swap_breaks_no_signalling",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -282,7 +282,7 @@
    "best_copy": "TFQM:lean4/FrontierLinearExtension.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/SinkTotalisedDynamics.lean:independent_swap_answer (state-relative swap of independent steps)",
+    "ref": "fm/lean/Math/WitnessedDifference/SinkTotalisedDynamics.lean:independent_swap_answer (state-relative swap of independent steps)",
     "gap": "Omega has the swap step for independent steps; missing: the connectivity of all linear extensions of a finite poset under adjacent incomparable swaps, and the resulting independence of the ordered product."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -326,7 +326,7 @@
    "best_copy": "TFQM:lean4/FrontierFiveQubitPerfectTensor.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (F2 syndrome correspondence for the toric code)",
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean (F2 syndrome correspondence for the toric code)",
     "gap": "Omega has F2 symplectic syndrome machinery for one code family; no [[5,1,3]] code, weight enumerator or perfect-tensor statement."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -391,7 +391,7 @@
    "best_copy": "TFQM:lean4/FrontierAreaSpectrum.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "DER-85 (lean4/OmegaCodex/Bridge.lean, pair scalars a + b sqrt 2)",
+    "ref": "DER-85 (fm/lean/Math/OmegaCodex/Bridge.lean, pair scalars a + b sqrt 2)",
     "gap": "Omega has one quadratic surd; no multi-radical module."
    },
    "verdict": "REFERENCE",
@@ -412,7 +412,7 @@
    "best_copy": "TFQM:lean4/LggrFiniteResults.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/Probability.lean",
+    "ref": "fm/lean/Math/WitnessedDifference/Probability.lean",
     "gap": ""
    },
    "verdict": "SKIP",
@@ -433,7 +433,7 @@
    "best_copy": "TFQM:lean4/LggrFiniteResults.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed (general graphs); DER-116, DER-164 for the measure clause",
+    "ref": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed (general graphs); DER-116, DER-164 for the measure clause",
     "gap": "The triangle 2m bound is a one-line instance of the frustration count already in DER-192."
    },
    "verdict": "DUPLICATE",
@@ -453,7 +453,7 @@
     "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:41",
     "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:50"
    ],
-   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "best_copy": "TFQM:fm/lean/FiniteQFTAndGravity.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "TFQ-0682, DER-53 (no overlap; this file has no Regge content)",
@@ -477,7 +477,7 @@
    "best_copy": "TFQM:code/python/src/qm/regge_gravity_ghz_chern_control.py",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:ghz_no_sign_assignment (DER-116); CfNegativeMassFixtures (DER-164)",
+    "ref": "fm/lean/ContextParityCertificates.lean:ghz_no_sign_assignment (DER-116); CfNegativeMassFixtures (DER-164)",
     "gap": "Omega states the parity obstruction rather than the <= 2 bound; the bound is a 64-case decide that adds nothing."
    },
    "verdict": "DUPLICATE",
@@ -518,10 +518,10 @@
    "sources": [
     "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:64"
    ],
-   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "best_copy": "TFQM:fm/lean/FiniteQFTAndGravity.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:kraus_h_orthogonal",
+    "ref": "fm/lean/ComponentQuantum.lean:kraus_h_orthogonal",
     "gap": ""
    },
    "verdict": "REFERENCE",
@@ -540,7 +540,7 @@
     "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:33",
     "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:68"
    ],
-   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "best_copy": "TFQM:fm/lean/FiniteQFTAndGravity.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -563,7 +563,7 @@
     "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:209",
     "TFQM:dag/derivations/24_dressing_field/tfq_1119_dfm_ew_doublet_reduction.md:13"
    ],
-   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "best_copy": "TFQM:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "IMG-07 (imagined)",
@@ -586,7 +586,7 @@
     "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:233",
     "TFQM:dag/derivations/24_dressing_field/tfq_1120_dfm_weinberg_projectors_rho.md:13"
    ],
-   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "best_copy": "TFQM:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "IMG-07",
@@ -609,7 +609,7 @@
     "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:259",
     "TFQM:dag/derivations/24_dressing_field/tfq_1121_dfm_sm_anomaly_nc_three.md:13"
    ],
-   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "best_copy": "TFQM:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "IMG-07 (text names 'anomaly cancellation checks', imagined)",
@@ -630,7 +630,7 @@
    "sources": [
     "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:36"
    ],
-   "best_copy": "TFQM:lean4/FiniteQM.lean",
+   "best_copy": "TFQM:fm/lean/FiniteQM.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -723,7 +723,7 @@
    "best_copy": "TFQM:lean4/FiniteGraphDressing.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean:section_iff_generators, section_iff_loops_fixed (DER-132); MarkedGaugeTransport (DER-64, abelian)",
+    "ref": "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:section_iff_generators, section_iff_loops_fixed (DER-132); MarkedGaugeTransport (DER-64, abelian)",
     "gap": "Omega has the forest-generator and loop criteria for natural sections over a bundle of pairs and the abelian tree gauge; the group-valued vertex-gauge form is missing."
    },
    "verdict": "REFERENCE",
@@ -764,7 +764,7 @@
     "TFQM:dag/derivations/24_dressing_field/tfq_1100_dfm_tree_chord_coordinates.md:13",
     "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:72"
    ],
-   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "best_copy": "TFQM:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
    "omega_counterpart": {
     "kind": "partial",
     "ref": "DER-64",
@@ -788,7 +788,7 @@
    "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64); RootGaugeNormalization.lean (DER-47)",
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean (DER-64); RootGaugeNormalization.lean (DER-47)",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -914,7 +914,7 @@
     "TFQM:dag/derivations/24_dressing_field/tfq_1126_dfm_cabibbo_cp_phase_zero.md:13",
     "TFQM:dag/derivations/24_dressing_field/tfq_1127_dfm_jarlskog_pythagorean_witness.md:13"
    ],
-   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "best_copy": "TFQM:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
    "omega_counterpart": {
     "kind": "partial",
     "ref": "DER-64 (abelian cycle holonomy invariance under vertex gauge)",
@@ -978,7 +978,7 @@
     "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:321",
     "TFQM:dag/derivations/24_dressing_field/tfq_1134_dfm_boost_plane_lean.md:13"
    ],
-   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "best_copy": "TFQM:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -1023,7 +1023,7 @@
    "best_copy": "TFQM:code/python/src/qm/page_wootters_tsirelson_wigner_control.py",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity (ZZ + XX case only)",
+    "ref": "fm/lean/ComponentQuantum.lean:sos_identity (ZZ + XX case only)",
     "gap": "Omega lacks the full CHSH SOS with 1/sqrt 2."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -1651,7 +1651,7 @@
   {
    "source": "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:49",
    "claim": "Lean theorems ew_dfm_goldstone_elimination_on_sphere ... in FiniteQM.lean#L517-L681",
-   "finding": "The declarations exist but at lean4/FiniteQM.lean:412 and :551 (stale line anchors); the same theorems are duplicated in atlas/finite_quantum_mechanics/lean/FiniteQM.lean and lean4/RaveraDfmFiniteToContinuum.lean."
+   "finding": "The declarations exist but at fm/lean/FiniteQM.lean:412 and :551 (stale line anchors); the same theorems are duplicated in atlas/finite_quantum_mechanics/lean/FiniteQM.lean and lean4/RaveraDfmFiniteToContinuum.lean."
   },
   {
    "source": "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:23",

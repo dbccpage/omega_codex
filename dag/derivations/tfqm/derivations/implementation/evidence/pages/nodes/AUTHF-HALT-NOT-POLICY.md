@@ -42,14 +42,14 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/AuthIncompleteness/DirectTM.lean`
+### Lean: `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean`
 
-- file: [lean4/AuthIncompleteness/DirectTM.lean](../../../../../../lean4/AuthIncompleteness/DirectTM.lean)
+- file: [fm/lean/Authorization/AuthIncompleteness/DirectTM.lean](../../../../../../lean4/AuthIncompleteness/DirectTM.lean)
 - sha256 (`bytes`): `7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a`
 - cited in: node.lean, node.source, record TFQ-1353
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json) (module `AuthIncompleteness.DirectTM`): recorded sha256 `7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/AuthIncompleteness/DirectTM.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Authorization/AuthIncompleteness/DirectTM.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|
@@ -57,14 +57,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/AuthIncompleteness/Replay.lean`
+### Lean: `fm/lean/Authorization/AuthIncompleteness/Replay.lean`
 
-- file: [lean4/AuthIncompleteness/Replay.lean](../../../../../../lean4/AuthIncompleteness/Replay.lean)
+- file: [fm/lean/Authorization/AuthIncompleteness/Replay.lean](../../../../../../lean4/AuthIncompleteness/Replay.lean)
 - sha256 (`bytes`): `5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362`
 - cited in: node.lean, node.source, record TFQ-1353
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json) (module `AuthIncompleteness.Replay`): recorded sha256 `5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/AuthIncompleteness/Replay.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Authorization/AuthIncompleteness/Replay.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|
@@ -72,14 +72,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/AuthIncompleteness/TapeControl.lean`
+### Lean: `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean`
 
-- file: [lean4/AuthIncompleteness/TapeControl.lean](../../../../../../lean4/AuthIncompleteness/TapeControl.lean)
+- file: [fm/lean/Authorization/AuthIncompleteness/TapeControl.lean](../../../../../../lean4/AuthIncompleteness/TapeControl.lean)
 - sha256 (`bytes`): `88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8`
 - cited in: node.lean, node.source, record TFQ-1353
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_computation.json) (module `AuthIncompleteness.TapeControl`): recorded sha256 `88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains lean4/AuthIncompleteness/TapeControl.lean`
+- check: `cd lean4 && lake build   # the library that contains fm/lean/Authorization/AuthIncompleteness/TapeControl.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|

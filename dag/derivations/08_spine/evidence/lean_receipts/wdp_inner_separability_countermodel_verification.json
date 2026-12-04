@@ -1,20 +1,20 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+  "source": "fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
   "source_sha256": "b194926645afc22af79c645b70f48e6cf195160288b18669511d802ff11af587",
   "direct_imports": {
-    "lean4/WitnessedDifference/UnitCalibration.lean": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33",
-    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
-    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc"
+    "fm/lean/Math/WitnessedDifference/UnitCalibration.lean": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33",
+    "fm/lean/Math/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
+    "fm/lean/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc"
   },
   "import_closure": {
-    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
-    "lean4/WitnessedDifference/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
-    "lean4/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
-    "lean4/WitnessedDifference/InnerSeparability.lean": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0",
-    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839",
-    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
-    "lean4/WitnessedDifference/UnitCalibration.lean": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33"
+    "fm/lean/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+    "fm/lean/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+    "fm/lean/Math/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+    "fm/lean/Math/WitnessedDifference/InnerSeparability.lean": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0",
+    "fm/lean/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839",
+    "fm/lean/Math/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
+    "fm/lean/Math/WitnessedDifference/UnitCalibration.lean": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -3,7 +3,7 @@
 This folder holds the note of 2026-11-11 on the beginning and its first 50 steps, the check
 file the note was written against, the slice proposal, and the script that registered the
 slice. One part of it is registered: the Lean statements of sections 1 to 3 of the note are
-DER-333, module `lean4/WitnessedDifference/Beginning.lean`, page `docs/wdp_beginning.md`.
+DER-333, module `fm/lean/WitnessedDifference/Beginning.lean`, page `docs/wdp_beginning.md`.
 The rest is a research record and is not in the DAG.
 
 | File | What it is |

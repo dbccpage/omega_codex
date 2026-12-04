@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean",
+      "file": "fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
       "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/cochains/evidence/execution/lean_receipt.json",
@@ -72,8 +72,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean (LGGR ledger rows at their stated types; no imports). d1 after d0 vanishes and exactness holds on the stated complex (d1_d0_and_exactness); the triangle dual (1, 1, -1) gives repair distance one, attained at (0, 1, 2) (triangle_repair_distance_one); open chains are exact (open_chain_exactness) and chord circulation h1 + h2 - h3 obstructs closure (cycle_closure_obstruction); a left-inverse retraction pulls repairs back (retraction_pulls_back_repairs) and a collision blocks a left inverse (collision_blocks_left_inverse); the integer two-point fibre minimax with a + b = 2m and midpoint attainment (observer_fiber_two_point_minimax); the scaled packing mass identity (contextual_fraction_packing_mass_identity); absolute-value helpers absInt_nonneg, absInt_eq_zero, absInt_of_nonneg, absInt_of_nonpos. LGGR-PVIII-C-11 and LGGR-PVIII-C-12 stay open; the real-valued fibre theorem and the real supremum are not stated.",
-  "statement_sha256": "6eef144a3f36f2b7cbafaf6f3016e9694844996f1bd38d7250ea0c93c2421874",
+  "statement": "In fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean (LGGR ledger rows at their stated types; no imports). d1 after d0 vanishes and exactness holds on the stated complex (d1_d0_and_exactness); the triangle dual (1, 1, -1) gives repair distance one, attained at (0, 1, 2) (triangle_repair_distance_one); open chains are exact (open_chain_exactness) and chord circulation h1 + h2 - h3 obstructs closure (cycle_closure_obstruction); a left-inverse retraction pulls repairs back (retraction_pulls_back_repairs) and a collision blocks a left inverse (collision_blocks_left_inverse); the integer two-point fibre minimax with a + b = 2m and midpoint attainment (observer_fiber_two_point_minimax); the scaled packing mass identity (contextual_fraction_packing_mass_identity); absolute-value helpers absInt_nonneg, absInt_eq_zero, absInt_of_nonneg, absInt_of_nonpos. LGGR-PVIII-C-11 and LGGR-PVIII-C-12 stay open; the real-valued fibre theorem and the real supremum are not stated.",
+  "statement_sha256": "acff13e7dc410b7809f1604650459604397d3a5520a7f7fd73537a07f59509bb",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

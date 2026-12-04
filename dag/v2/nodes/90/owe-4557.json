@@ -3,7 +3,7 @@
     {
       "content_sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24557. Recovered claim (low value): IndexEquiv is a groupoid: composition associative, refl is a unit, symm is an inverse (comp_assoc, comp_refl, refl_comp, comp_symm, symm_comp). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean (sha256 195a6938d621), comp_assoc, comp_symm. A check exists (woland/ExplicitInputAction.lean:comp_symm) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "887ab680710f493e45f991b925730772b6e9ce3fac37b24def6b116ee8f0488b",
+  "statement": "Discharged by DER-24557. Recovered claim (low value): IndexEquiv is a groupoid: composition associative, refl is a unit, symm is an inverse (comp_assoc, comp_refl, refl_comp, comp_symm, symm_comp). Read in fm/lean/Math/CategoryTheory/ExplicitInputAction.lean (sha256 195a6938d621), comp_assoc, comp_symm. A check exists (woland/ExplicitInputAction.lean:comp_symm) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "964faf3db3a3115cb3289ab63412c547950bf924bbbb8fdca8cf29a3be02d628",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

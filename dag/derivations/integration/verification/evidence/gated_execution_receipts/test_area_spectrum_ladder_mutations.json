@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs": "03bad7718239c63bc5270723d1c3e96fe4359458155dbee58b2a7d260d4599f4",
     "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json": "b44e68ec4589085faa4d30246f66f9d670179cbab9cabc90d9cf82807c33b786",
-    "lean4/WitnessedDifference/AreaSpectrumLadder.lean": "efd95db2533c677db5a742e4b5f36dd27f38fd79dbf47709aa70a4850d63cf9f"
+    "fm/lean/Math/WitnessedDifference/AreaSpectrumLadder.lean": "efd95db2533c677db5a742e4b5f36dd27f38fd79dbf47709aa70a4850d63cf9f"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

@@ -17,7 +17,7 @@
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Statement mutations for `lean4/WitnessedDifference/EngineObstructionGate.lean` (`DER-15050`, Wave 2 Test 4) that must fail to compile. Every mutation turns a theorem into a genuinely false mathematical statement: - `M01`: `minResidue_unique",
+    "purpose": "Statement mutations for `fm/lean/WitnessedDifference/EngineObstructionGate.lean` (`DER-15050`, Wave 2 Test 4) that must fail to compile. Every mutation turns a theorem into a genuinely false mathematical statement: - `M01`: `minResidue_unique",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
@@ -57,9 +57,41 @@
         ]
       },
       "sha256": "3779767817287642dcbd562a3f018079e70324dcc64020da3ef69c44e24bc8e3"
+    },
+    {
+      "bytes": 1306,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs\",\n    \"sha256\": \"f939e04d1a51d5889e55362c759136a20a7facdcb905c3b46ef343c391e4ca80\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Statement mutations for `fm/lean/WitnessedDifference/EngineObstructionGate.lean` (`DER-15050`, Wave 2 Test 4) that must fail to compile. Every mutation turns a theorem into a genuinely false mathematical statement: - `M01`: `minResidue_unique\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"mutation_anchors_occur_exactly_once\",\n    \"original_compiles_and_mutations_fail_to_compile\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
+          "sha256": "f939e04d1a51d5889e55362c759136a20a7facdcb905c3b46ef343c391e4ca80"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Statement mutations for `fm/lean/WitnessedDifference/EngineObstructionGate.lean` (`DER-15050`, Wave 2 Test 4) that must fail to compile. Every mutation turns a theorem into a genuinely false mathematical statement: - `M01`: `minResidue_unique",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "mutation_anchors_occur_exactly_once",
+          "original_compiles_and_mutations_fail_to_compile"
+        ]
+      },
+      "sha256": "1a51226aa8a4a59ed0da8f78643b1635bb156a877d1a4f51e43333bce3dd2c9f"
     }
   ],
-  "current_contract": "3779767817287642dcbd562a3f018079e70324dcc64020da3ef69c44e24bc8e3",
+  "current_contract": "1a51226aa8a4a59ed0da8f78643b1635bb156a877d1a4f51e43333bce3dd2c9f",
   "current_scoring": "da90b63b6bfbbfaeb64920fdf5ab65530bcd214597b6db9c0ab21aa214c10d3e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},

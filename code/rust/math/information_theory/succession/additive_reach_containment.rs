@@ -1,7 +1,7 @@
 //! DER-149 (H3V-ADDITIVE-REACH-CONTAINMENT).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/AdditiveReachContainment.lean` (`step_size`, `reach_size`,
+//! `fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean` (`step_size`, `reach_size`,
 //! `reach_length_unique`, `reach_antisymm`, `reach_no_return`, `step_contains`,
 //! `reach_iff_contains`, `reach_iff_contains_size`, `exact_length`, `step4_size`,
 //! `reach4_mult_le`, `reach4_iff_contains`, `exact_length4`, `contains4_iff_contains`,

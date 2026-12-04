@@ -4,7 +4,7 @@
  "corrections": [
   {"id": "CW-02/authority-gate", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "Omega Observer.acceptance_does_not_entail_authority is one Unit witness; no counterpart for compose_refused_link, pass_implies_policy, provenance_pass_can_be_unsafe. Implementation model: cite."},
-  {"id": "CW-02/triangle-constraint-obstruction", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global", "new": "ObserverDescent.lean:equality_constraint_countermodel_compatible + _no_global (2-context Bool); closest 3-cycle: FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment",
+  {"id": "CW-02/triangle-constraint-obstruction", "field": "omega_counterpart", "old": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global", "new": "ObserverDescent.lean:equality_constraint_countermodel_compatible + _no_global (2-context Bool); closest 3-cycle: FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment",
    "evidence": "Omega's equality countermodel is a 2-point Bool->Bool shape, not the a=b,b=c,c!=a triangle; frustrated_spin_cycle is the 3-variable Bool cycle. CW Lean is mere transitivity, so DUPLICATE stands."},
   {"id": "CW-02/query-fixture-adaptive-gap", "field": "statement", "old": "... all three fixed queries identify; no allowed query refuses.", "new": "... all three fixed queries identify; with the empty allowed list the depth-4 budget is refused (fixture_no_allowed_query_refuses).",
    "evidence": "QueryBudget.lean:144 proves possible fixtureObserve [] fixtureDone 4 univ = false; it is the empty query list, not 'no allowed query'."},
@@ -15,7 +15,7 @@
   {"title": "Adaptive query budget: exact minimum depth for witness acquisition", "keep": true,
    "note": "Sources verified (possible_iff_bounded_plan, fixtures by decide). Drop WdpBatch6 dependency (different statement) and TFQ-0592 attach (authority isolation, unrelated); OWE-07 attach fine. Finset->List rebuild needed."},
   {"title": "Side-record minimum: fixed-length side bits for exact profile recovery", "keep": true,
-   "note": "Prop 3 is PROSE_PROOF + 216 Python cases (IK-05); new proof, not port. pigeonhole_inj_le is in lean4/ProfilePreorderAndGenerator.lean (top-level). ObserverResolution dep unjustified. State codebook cost excluded."},
+   "note": "Prop 3 is PROSE_PROOF + 216 Python cases (IK-05); new proof, not port. pigeonhole_inj_le is in fm/lean/Studies/ProfilePreorderAndGenerator.lean (top-level). ObserverResolution dep unjustified. State codebook cost excluded."},
   {"title": "Fiber minimax radius and greatest sound report-only acceptor", "keep": true,
    "note": "Source is Real/Mathlib; core rebuild must use doubled Int scale (midpoint (lo+hi)/2 not integral). attained_fiber_minimax needs the supplied attaining pair; keep that admission. Paths free."},
   {"title": "Contextual l1 defect: weak duality and exact Bell certificates", "keep": true,

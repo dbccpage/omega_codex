@@ -4,7 +4,7 @@ Status: draft, awaiting human review. AuthorityEffect: None.
 
 Scope: the commits from 6e4f3244 (base) to 1f3ed6e5 (head), 14 commits. They add 11 DAG nodes, TFQ-2648 to TFQ-2658. They edit the bottlenecks of TFQ-2640 (VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC) and TFQ-2644 (VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL). They also add or change:
 
-- the Lean modules `lean4/VarietyFisher.lean`, `lean4/ClassicalActionCounterexamples.lean` and `lean4/VarietyGraph.lean`, which build on `lean4/ClassicalActionWave.lean`;
+- the Lean modules `lean4/VarietyFisher.lean`, `lean4/ClassicalActionCounterexamples.lean` and `fm/lean/Math/Combinatorics/VarietyGraph.lean`, which build on `fm/lean/Math/Analysis/ClassicalActionWave.lean`;
 - the receipt `evidence/lean_receipts/least_action_lean_replay.json`;
 - the Rust crates `classical_action_wave`, `variety_graph`, `variety_fisher` and `least_action_replay`;
 - `evidence/least_action/`.
@@ -112,7 +112,7 @@ Text proposed for the narrowed nodes and the edits follows. No status changes. T
 
 statement:
 
-> In any commutative ring with derivations (Lean core only, the setting of lean4/ClassicalActionWave.lean), let rho = a*a with a*ai = 1 (so rhoi = ai*ai is 1/rho) and let k be a constant (D k = 0 for each derivation D). The Euler-Lagrange expression of the Fisher density k (D rho)^2 / rho, written fisherEL D k rho rhoi = -(k (D rho)^2 rhoi^2) - D(2 k (D rho) rhoi) and summed over the derivations in two and three dimensions, equals -4 k Lap(a) ai, where Lap(a) is D D a, Dx Dx a + Dy Dy a, or Dx Dx a + Dy Dy a + Dz Dz a. With k = hbar^2/8m (Smolin eq. 31) the right side reads -(hbar^2/2m) Lap(sqrt rho)/sqrt rho, Bohm's Q of eq. 52; that reading (4 * 1/8 = 1/2) is arithmetic over the reals and is not stated in Lean, where 2 need not be invertible and Q is not defined.
+> In any commutative ring with derivations (Lean core only, the setting of fm/lean/Math/Analysis/ClassicalActionWave.lean), let rho = a*a with a*ai = 1 (so rhoi = ai*ai is 1/rho) and let k be a constant (D k = 0 for each derivation D). The Euler-Lagrange expression of the Fisher density k (D rho)^2 / rho, written fisherEL D k rho rhoi = -(k (D rho)^2 rhoi^2) - D(2 k (D rho) rhoi) and summed over the derivations in two and three dimensions, equals -4 k Lap(a) ai, where Lap(a) is D D a, Dx Dx a + Dy Dy a, or Dx Dx a + Dy Dy a + Dz Dz a. With k = hbar^2/8m (Smolin eq. 31) the right side reads -(hbar^2/2m) Lap(sqrt rho)/sqrt rho, Bohm's Q of eq. 52; that reading (4 * 1/8 = 1/2) is arithmetic over the reals and is not stated in Lean, where 2 need not be invertible and Q is not defined.
 
 bottleneck:
 

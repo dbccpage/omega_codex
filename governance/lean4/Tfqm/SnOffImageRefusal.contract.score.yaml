@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/SnOffImageRefusal.lean",
+  "artifact": "fm/lean/Math/Tfqm/SnOffImageRefusal.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/SnOffImageRefusal.lean",
+      "path": "fm/lean/Math/Tfqm/SnOffImageRefusal.lean",
       "sha256": "fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972",
       "language": "Lean 4"
     },
@@ -52,7 +52,7 @@
       "instance_refusals"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/SnOffImageRefusal.lean at sha256 fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SnOffImageRefusal.lean at sha256 fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -61,13 +61,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/SnOffImageRefusal.lean",
+        "path": "fm/lean/Math/Tfqm/SnOffImageRefusal.lean",
         "sha256": "fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972"
       }
     ]
   },
-  "current_contract": "65694117aa2314b7df739fdaca33f61274776e00f8c99bd12d183f2628baf67e",
-  "current_scoring": "2491387edb7e5f95c514c8db96d3eab9752a245766f18c98f0bee04047d54d2c",
+  "current_contract": "cab0bfe7e2e46924168861e5121569c9970bd145ffc9c98cf82783fd4d2e5d75",
+  "current_scoring": "f892a6ab81f8f2eb07e25c2b2604a1baf284bde602f26c1e3c8207c3be86c524",
   "contract_history": [
     {
       "sha256": "fc61fd86b3b4915bfe1f6d75c8ffba5fb922741aff3f9540090568468ee7adf6",
@@ -266,6 +266,78 @@
       "original_paths": [
         "lean4/Tfqm/SnOffImageRefusal.lean"
       ]
+    },
+    {
+      "bytes": 1986,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SnOffImageRefusal.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SnOffImageRefusal.lean\",\n    \"sha256\": \"fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SnOffImageRefusal\",\n  \"symbols\": [\n    \"SectionRetraction\",\n    \"SectionRetraction.injective\",\n    \"refused_iff_off_image\",\n    \"roundtrip_iff_in_image\",\n    \"roundtrip_fails_off_image\",\n    \"refuseOffImage\",\n    \"refuseOffImage_isSectionRetraction\",\n    \"toy_refused_iff_odd\",\n    \"lax_retraction_obeys_law_but_accepts_off_image\",\n    \"Rel\",\n    \"Base\",\n    \"Body\",\n    \"Pres\",\n    \"Outcome\",\n    \"Base.toPres\",\n    \"sectionLift\",\n    \"retr\",\n    \"old_image_base\",\n    \"toPres_injective\",\n    \"sectionLift_injective\",\n    \"accepted_only_from_section\",\n    \"accepted_iff\",\n    \"nonDescent_iff_off_image\",\n    \"toBase\",\n    \"toBase_toPres\",\n    \"retrB\",\n    \"sn_is_section_retraction\",\n    \"sn_refused_iff_off_image\",\n    \"liftStage\",\n    \"liftStage_sectionLift\",\n    \"retraction_stage_strict\",\n    \"inImage\",\n    \"inImage_iff\",\n    \"laxRetr\",\n    \"lax_obeys_law\",\n    \"lax_never_refuses\",\n    \"lax_breaks_refusal_characterisation\",\n    \"instance_refusals\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/SnOffImageRefusal.lean at sha256 fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SnOffImageRefusal.lean\",\n      \"sha256\": \"fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SnOffImageRefusal.lean",
+          "sha256": "fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SnOffImageRefusal",
+        "symbols": [
+          "SectionRetraction",
+          "SectionRetraction.injective",
+          "refused_iff_off_image",
+          "roundtrip_iff_in_image",
+          "roundtrip_fails_off_image",
+          "refuseOffImage",
+          "refuseOffImage_isSectionRetraction",
+          "toy_refused_iff_odd",
+          "lax_retraction_obeys_law_but_accepts_off_image",
+          "Rel",
+          "Base",
+          "Body",
+          "Pres",
+          "Outcome",
+          "Base.toPres",
+          "sectionLift",
+          "retr",
+          "old_image_base",
+          "toPres_injective",
+          "sectionLift_injective",
+          "accepted_only_from_section",
+          "accepted_iff",
+          "nonDescent_iff_off_image",
+          "toBase",
+          "toBase_toPres",
+          "retrB",
+          "sn_is_section_retraction",
+          "sn_refused_iff_off_image",
+          "liftStage",
+          "liftStage_sectionLift",
+          "retraction_stage_strict",
+          "inImage",
+          "inImage_iff",
+          "laxRetr",
+          "lax_obeys_law",
+          "lax_never_refuses",
+          "lax_breaks_refusal_characterisation",
+          "instance_refusals"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SnOffImageRefusal.lean at sha256 fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SnOffImageRefusal.lean",
+            "sha256": "fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972"
+          }
+        ]
+      },
+      "sha256": "cab0bfe7e2e46924168861e5121569c9970bd145ffc9c98cf82783fd4d2e5d75"
     }
   ],
   "scoring_history": [
@@ -417,6 +489,57 @@
       "original_paths": [
         "lean4/Tfqm/SnOffImageRefusal.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SnOffImageRefusal.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SnOffImageRefusal.lean\",\n    \"sha256\": \"fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 395,\n    \"size_bytes\": 16143,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 38\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SnOffImageRefusal.lean\",\n      \"sha256\": \"fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SnOffImageRefusal.lean",
+          "sha256": "fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 395,
+          "size_bytes": 16143,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 38
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SnOffImageRefusal.lean",
+            "sha256": "fd9d0acd0e1a3985cc23bc94ceff041a7e80a5ae6c1845c3d6ff9a252629d972"
+          }
+        ]
+      },
+      "sha256": "f892a6ab81f8f2eb07e25c2b2604a1baf284bde602f26c1e3c8207c3be86c524"
     }
   ],
   "legacy_paths": {

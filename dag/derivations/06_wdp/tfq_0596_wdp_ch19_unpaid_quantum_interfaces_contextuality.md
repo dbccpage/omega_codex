@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `0b829fed-b2bc-5d10-a87b-112f41cb75e2`  
 > **Parent Derivation(s)**: TFQ-0595  
-> **Lean 4 Correspondence**: `WitnessedDifference.PacketAdapter` (`lean4/WitnessedDifference/PacketAdapter.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PacketAdapter` (`fm/lean/WitnessedDifference/PacketAdapter.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch19_unpaid_interfaces.py` (`evaluate_ch19`)  
 
 ---
@@ -60,7 +60,7 @@ Formalize contextuality as a missing non-negative global joint distribution tabl
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.PacketAdapter`
-- **Source File**: `lean4/WitnessedDifference/PacketAdapter.lean`
+- **Source File**: `fm/lean/WitnessedDifference/PacketAdapter.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.PacketAdapter.measurement_packet_adapter`

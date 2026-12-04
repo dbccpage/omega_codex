@@ -50,7 +50,7 @@ regenerate expected pins from the tree during a test.
 
 ## Formal statements
 
-`lean4/CognitiveWarfare/Source/ReplayInstitution.lean` gives the following terms and bounds.
+`fm/lean/CognitiveWarfare/Source/ReplayInstitution.lean` gives the following terms and bounds.
 
 | Declarations | Statement in the model |
 |---|---|

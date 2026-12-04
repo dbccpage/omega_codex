@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_general_boundary_cancellation_verification.json": "ba109f935bd19ddcadffa260072271c33e035425576abc01e89a16bb85ceaf8c",
-    "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
+    "fm/lean/GeneralBoundaryCancellation.lean": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
     "tests/test_general_boundary_cancellation_mutations.py": "e4eef1a106de145d30bde0537f16478b2dc72b2175f20650df111cd4332c1ca5"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

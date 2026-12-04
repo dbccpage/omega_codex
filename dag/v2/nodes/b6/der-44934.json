@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "file": "fm/lean/Reasoning/AgentFour/GenesisResults.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.GenesisResults",
       "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
@@ -30,7 +30,7 @@
     {
       "content_sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b",
       "kind": "local_disk",
-      "path": "lean4/Tfqm/PregenesisLiftChecklist.lean",
+      "path": "fm/lean/Tfqm/PregenesisLiftChecklist.lean",
       "role": "document_reference"
     }
   ],

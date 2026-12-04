@@ -57,7 +57,7 @@ only endpoints of asserted pairs are tested, as in the module.
 
 ## §3. Partial Results Already Carried
 
-In `lean4/WitnessedDifference/CarryingMapObstruction.lean` (DER-147):
+In `fm/lean/WitnessedDifference/CarryingMapObstruction.lean` (DER-147):
 
 - monotonicity: `split_mono`, `least_split_mono`;
 - the trivial floor: `split_zero_false` (no colouring into zero classes; this needs no assertion,

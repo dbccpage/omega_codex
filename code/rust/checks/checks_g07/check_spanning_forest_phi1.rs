@@ -49,7 +49,7 @@
 //! repository certificate check, the sampled lower bounds, additivity, and every refusal.
 //! A pass does not show: agreement on other graphs, any running-time statement, or
 //! anything about the idempotent projection P_S of the source (not carried). DAG node
-//! DER-51 (lean4/WitnessedDifference/Obstruction.lean).
+//! DER-51 (fm/lean/Math/WitnessedDifference/Obstruction.lean).
 //!
 //! The reference solver is `omega_codex_kernels::wdp::exact_quotient_l1`.
 //!

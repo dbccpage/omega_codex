@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `83837bdc-fae4-5eef-ad3c-a0e355a0d5e0`  
 > **Parent Derivation(s)**: TFQ-0541  
-> **Lean 4 Correspondence**: `WitnessedDifference.Boundaries` (`lean4/WitnessedDifference/Boundaries.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Boundaries` (`fm/lean/WitnessedDifference/Boundaries.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch04_cochains_quotients.py` (`compute_path_discrepancy`)  
 
 ---
@@ -59,7 +59,7 @@ Formulate 1-cochain differences without assuming smooth differential 1-forms.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Obstruction`
-- **Source File**: `lean4/WitnessedDifference/Obstruction.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/Obstruction.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Obstruction.kappa_well_defined`

@@ -19,13 +19,13 @@
       "lean": [
         "lean4/TensorTomography.lean::product_span",
         "lean4/TensorTomography.lean::pairing_nondegenerate",
-        "lean4/TensorCoordinates.lean::tomographicEquiv",
-        "lean4/TensorCoordinates.lean::tomographicEquiv_prepare",
-        "lean4/TensorCoordinates.lean::tomographicEquiv_test",
-        "lean4/TensorCoordinates.lean::tomographicEquiv_unique",
-        "lean4/TensorCoordinates.lean::product_calibration",
-        "lean4/TensorCoordinates.lean::finite_frame_calibration",
-        "lean4/TensorComposition.lean::unit_test_is_trace"
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv",
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv_prepare",
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv_test",
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv_unique",
+        "fm/lean/TensorCoordinates.lean::product_calibration",
+        "fm/lean/TensorCoordinates.lean::finite_frame_calibration",
+        "fm/lean/TensorComposition.lean::unit_test_is_trace"
       ],
       "rust": [
         "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis"
@@ -87,11 +87,11 @@
       ],
       "lean": [
         "lean4/TensorSchmidt.lean::exists_schmidt_bases",
-        "lean4/TensorReachability.lean::exists_schmidt_coefficients",
-        "lean4/TensorReachability.lean::schmidt_reachability",
-        "lean4/TensorOperationalCone.lean::controlled_shift_selects_positive",
-        "lean4/TensorComposition.lean::quantum_state_cone",
-        "lean4/TensorComposition.lean::unit_test_is_trace"
+        "fm/lean/TensorReachability.lean::exists_schmidt_coefficients",
+        "fm/lean/TensorReachability.lean::schmidt_reachability",
+        "fm/lean/TensorOperationalCone.lean::controlled_shift_selects_positive",
+        "fm/lean/TensorComposition.lean::quantum_state_cone",
+        "fm/lean/TensorComposition.lean::unit_test_is_trace"
       ],
       "rust": [
         "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis"
@@ -193,10 +193,10 @@
         "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
       ],
       "lean": [
-        "lean4/TensorEffectOrder.lean::positive_iff_pairing",
-        "lean4/TensorEffectOrder.lean::positive_ray_binary",
-        "lean4/TensorEffectCone.lean::effect_cone_eq_positive",
-        "lean4/TensorMeasurements.lean::operational_effect_cone"
+        "fm/lean/TensorEffectOrder.lean::positive_iff_pairing",
+        "fm/lean/TensorEffectOrder.lean::positive_ray_binary",
+        "fm/lean/TensorEffectCone.lean::effect_cone_eq_positive",
+        "fm/lean/TensorMeasurements.lean::operational_effect_cone"
       ],
       "rust": [],
       "imported_structure": [
@@ -223,14 +223,14 @@
         "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
       ],
       "lean": [
-        "lean4/TensorEffectOrder.lean::binary_iff_bounds",
-        "lean4/TensorEffectOrder.lean::binary_iff_interval",
-        "lean4/TensorEffectOrder.lean::binary_iff_normalized",
-        "lean4/TensorMeasurements.lean::effectRepresentation",
-        "lean4/TensorMeasurements.lean::effectRepresentation_unit",
-        "lean4/TensorMeasurements.lean::effectRepresentation_product",
-        "lean4/TensorMeasurements.lean::validEffect_iff_binary",
-        "lean4/TensorMeasurements.lean::available_effects_eq_interval"
+        "fm/lean/TensorEffectOrder.lean::binary_iff_bounds",
+        "fm/lean/TensorEffectOrder.lean::binary_iff_interval",
+        "fm/lean/TensorEffectOrder.lean::binary_iff_normalized",
+        "fm/lean/TensorMeasurements.lean::effectRepresentation",
+        "fm/lean/TensorMeasurements.lean::effectRepresentation_unit",
+        "fm/lean/TensorMeasurements.lean::effectRepresentation_product",
+        "fm/lean/TensorMeasurements.lean::validEffect_iff_binary",
+        "fm/lean/TensorMeasurements.lean::available_effects_eq_interval"
       ],
       "rust": [],
       "imported_structure": [
@@ -256,10 +256,10 @@
         "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
       ],
       "lean": [
-        "lean4/TensorMeasurements.lean::povm_binary",
-        "lean4/TensorMeasurements.lean::test_povm_of_sound",
-        "lean4/TensorMeasurements.lean::test_iff_povm",
-        "lean4/TensorMeasurements.lean::quantum_measurements"
+        "fm/lean/TensorMeasurements.lean::povm_binary",
+        "fm/lean/TensorMeasurements.lean::test_povm_of_sound",
+        "fm/lean/TensorMeasurements.lean::test_iff_povm",
+        "fm/lean/TensorMeasurements.lean::quantum_measurements"
       ],
       "rust": [],
       "imported_structure": [
@@ -294,13 +294,13 @@
       "lean4": [
         "lean4/TensorTomography.lean::product_span",
         "lean4/TensorTomography.lean::pairing_nondegenerate",
-        "lean4/TensorCoordinates.lean::tomographicEquiv",
-        "lean4/TensorCoordinates.lean::tomographicEquiv_prepare",
-        "lean4/TensorCoordinates.lean::tomographicEquiv_test",
-        "lean4/TensorCoordinates.lean::tomographicEquiv_unique",
-        "lean4/TensorCoordinates.lean::product_calibration",
-        "lean4/TensorCoordinates.lean::finite_frame_calibration",
-        "lean4/TensorComposition.lean::unit_test_is_trace"
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv",
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv_prepare",
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv_test",
+        "fm/lean/TensorCoordinates.lean::tomographicEquiv_unique",
+        "fm/lean/TensorCoordinates.lean::product_calibration",
+        "fm/lean/TensorCoordinates.lean::finite_frame_calibration",
+        "fm/lean/TensorComposition.lean::unit_test_is_trace"
       ],
       "local_id": "TENSOR-TOMOGRAPHIC-COORDINATES",
       "name": "Composite coordinates from local operational statistics",
@@ -362,11 +362,11 @@
       "id": "TFQ-0412",
       "lean4": [
         "lean4/TensorSchmidt.lean::exists_schmidt_bases",
-        "lean4/TensorReachability.lean::exists_schmidt_coefficients",
-        "lean4/TensorReachability.lean::schmidt_reachability",
-        "lean4/TensorOperationalCone.lean::controlled_shift_selects_positive",
-        "lean4/TensorComposition.lean::quantum_state_cone",
-        "lean4/TensorComposition.lean::unit_test_is_trace"
+        "fm/lean/TensorReachability.lean::exists_schmidt_coefficients",
+        "fm/lean/TensorReachability.lean::schmidt_reachability",
+        "fm/lean/TensorOperationalCone.lean::controlled_shift_selects_positive",
+        "fm/lean/TensorComposition.lean::quantum_state_cone",
+        "fm/lean/TensorComposition.lean::unit_test_is_trace"
       ],
       "local_id": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
       "name": "Quantum composition from a calibrated reversible controlled shift",
@@ -456,10 +456,10 @@
       ],
       "id": "TFQ-0414",
       "lean4": [
-        "lean4/TensorEffectOrder.lean::positive_iff_pairing",
-        "lean4/TensorEffectOrder.lean::positive_ray_binary",
-        "lean4/TensorEffectCone.lean::effect_cone_eq_positive",
-        "lean4/TensorMeasurements.lean::operational_effect_cone"
+        "fm/lean/TensorEffectOrder.lean::positive_iff_pairing",
+        "fm/lean/TensorEffectOrder.lean::positive_ray_binary",
+        "fm/lean/TensorEffectCone.lean::effect_cone_eq_positive",
+        "fm/lean/TensorMeasurements.lean::operational_effect_cone"
       ],
       "local_id": "TENSOR-GENERATED-EFFECT-CONE",
       "name": "Generated operational effect cone",
@@ -485,14 +485,14 @@
       ],
       "id": "TFQ-0415",
       "lean4": [
-        "lean4/TensorEffectOrder.lean::binary_iff_bounds",
-        "lean4/TensorEffectOrder.lean::binary_iff_interval",
-        "lean4/TensorEffectOrder.lean::binary_iff_normalized",
-        "lean4/TensorMeasurements.lean::effectRepresentation",
-        "lean4/TensorMeasurements.lean::effectRepresentation_unit",
-        "lean4/TensorMeasurements.lean::effectRepresentation_product",
-        "lean4/TensorMeasurements.lean::validEffect_iff_binary",
-        "lean4/TensorMeasurements.lean::available_effects_eq_interval"
+        "fm/lean/TensorEffectOrder.lean::binary_iff_bounds",
+        "fm/lean/TensorEffectOrder.lean::binary_iff_interval",
+        "fm/lean/TensorEffectOrder.lean::binary_iff_normalized",
+        "fm/lean/TensorMeasurements.lean::effectRepresentation",
+        "fm/lean/TensorMeasurements.lean::effectRepresentation_unit",
+        "fm/lean/TensorMeasurements.lean::effectRepresentation_product",
+        "fm/lean/TensorMeasurements.lean::validEffect_iff_binary",
+        "fm/lean/TensorMeasurements.lean::available_effects_eq_interval"
       ],
       "local_id": "TENSOR-BINARY-EFFECT-INTERVAL",
       "name": "Binary effects and explicit effect saturation",
@@ -518,10 +518,10 @@
       ],
       "id": "TFQ-0416",
       "lean4": [
-        "lean4/TensorMeasurements.lean::povm_binary",
-        "lean4/TensorMeasurements.lean::test_povm_of_sound",
-        "lean4/TensorMeasurements.lean::test_iff_povm",
-        "lean4/TensorMeasurements.lean::quantum_measurements"
+        "fm/lean/TensorMeasurements.lean::povm_binary",
+        "fm/lean/TensorMeasurements.lean::test_povm_of_sound",
+        "fm/lean/TensorMeasurements.lean::test_iff_povm",
+        "fm/lean/TensorMeasurements.lean::quantum_measurements"
       ],
       "local_id": "TENSOR-FINITE-POVM-AVAILABILITY",
       "name": "Finite POVMs and separate test saturation",
@@ -702,9 +702,9 @@
       "destination": "dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md",
       "destination_blob": "657a0eb184af3843ec7234bceab38e7fa20be066"
     },
-    "lean4/TensorComposition.lean": {
+    "fm/lean/TensorComposition.lean": {
       "blob": "a148a3ab1beda81eb5bcf3746213dc7e176241de",
-      "destination": "lean4/TensorComposition.lean",
+      "destination": "fm/lean/TensorComposition.lean",
       "destination_blob": "a148a3ab1beda81eb5bcf3746213dc7e176241de"
     },
     "lean4/TensorComposition.contract.score.yaml": {
@@ -722,9 +722,9 @@
       "destination": "lean4/TensorConeReconstruction.contract.score.yaml",
       "destination_blob": "0ee3086e073d3ff50a47f38bcd1398e82cca3b2d"
     },
-    "lean4/TensorCoordinates.lean": {
+    "fm/lean/TensorCoordinates.lean": {
       "blob": "14ab95897eae7277e25460a424d35dc2d27a654b",
-      "destination": "lean4/TensorCoordinates.lean",
+      "destination": "fm/lean/TensorCoordinates.lean",
       "destination_blob": "14ab95897eae7277e25460a424d35dc2d27a654b"
     },
     "lean4/TensorCoordinates.contract.score.yaml": {
@@ -762,9 +762,9 @@
       "destination": "lean4/TensorCountermodelWitnesses.contract.score.yaml",
       "destination_blob": "3a4d007d34de93be7fae0350e5fb381243d8b684"
     },
-    "lean4/TensorEffectCone.lean": {
+    "fm/lean/TensorEffectCone.lean": {
       "blob": "473c390ec9259aa5434f6555600e890f3e324bef",
-      "destination": "lean4/TensorEffectCone.lean",
+      "destination": "fm/lean/TensorEffectCone.lean",
       "destination_blob": "473c390ec9259aa5434f6555600e890f3e324bef"
     },
     "lean4/TensorEffectCone.contract.score.yaml": {
@@ -772,9 +772,9 @@
       "destination": "lean4/TensorEffectCone.contract.score.yaml",
       "destination_blob": "2128aba198a87f7b24cebabafc3545f1650aea38"
     },
-    "lean4/TensorEffectOrder.lean": {
+    "fm/lean/TensorEffectOrder.lean": {
       "blob": "f6f3eed1210727f5326f828433f769ed612dc8dd",
-      "destination": "lean4/TensorEffectOrder.lean",
+      "destination": "fm/lean/TensorEffectOrder.lean",
       "destination_blob": "f6f3eed1210727f5326f828433f769ed612dc8dd"
     },
     "lean4/TensorEffectOrder.contract.score.yaml": {
@@ -792,9 +792,9 @@
       "destination": "lean4/TensorHiddenCoordinates.contract.score.yaml",
       "destination_blob": "eec8beac7cf602b80a8eb8dac3aae356409fcd9e"
     },
-    "lean4/TensorMeasurements.lean": {
+    "fm/lean/TensorMeasurements.lean": {
       "blob": "879601a82d7e5131ec80757df86a9738bcde516a",
-      "destination": "lean4/TensorMeasurements.lean",
+      "destination": "fm/lean/TensorMeasurements.lean",
       "destination_blob": "879601a82d7e5131ec80757df86a9738bcde516a"
     },
     "lean4/TensorMeasurements.contract.score.yaml": {
@@ -802,9 +802,9 @@
       "destination": "lean4/TensorMeasurements.contract.score.yaml",
       "destination_blob": "b1585ce0131bd6d86368b65322cc2d3a6a6c35c7"
     },
-    "lean4/TensorOperationalCone.lean": {
+    "fm/lean/TensorOperationalCone.lean": {
       "blob": "0c3c379040fb973eb0713320353ad1459f7118cb",
-      "destination": "lean4/TensorOperationalCone.lean",
+      "destination": "fm/lean/TensorOperationalCone.lean",
       "destination_blob": "0c3c379040fb973eb0713320353ad1459f7118cb"
     },
     "lean4/TensorOperationalCone.contract.score.yaml": {
@@ -822,9 +822,9 @@
       "destination": "lean4/TensorPartialTranspose.contract.score.yaml",
       "destination_blob": "554b564a438f8fd032d41ed2317f6b8e5e76be59"
     },
-    "lean4/TensorReachability.lean": {
+    "fm/lean/TensorReachability.lean": {
       "blob": "3f5d7b065a560735b963e571b8df22093cfcd2e9",
-      "destination": "lean4/TensorReachability.lean",
+      "destination": "fm/lean/TensorReachability.lean",
       "destination_blob": "3f5d7b065a560735b963e571b8df22093cfcd2e9"
     },
     "lean4/TensorReachability.contract.score.yaml": {
@@ -959,7 +959,7 @@
     "toolchain": "leanprover/lean4:v4.35.0",
     "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
     "modules": {
-      "lean4/TensorComposition.lean": {
+      "fm/lean/TensorComposition.lean": {
         "sha256": "f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
@@ -975,7 +975,7 @@
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorCoordinates.lean": {
+      "fm/lean/TensorCoordinates.lean": {
         "sha256": "9f218b9f0a2898ecf2e8307d63ea986089407afe9ac81944a254db1655b3bcba",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
@@ -1001,14 +1001,14 @@
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorEffectCone.lean": {
+      "fm/lean/TensorEffectCone.lean": {
         "sha256": "e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorEffectOrder.lean": {
+      "fm/lean/TensorEffectOrder.lean": {
         "sha256": "7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
@@ -1021,14 +1021,14 @@
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorMeasurements.lean": {
+      "fm/lean/TensorMeasurements.lean": {
         "sha256": "41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorOperationalCone.lean": {
+      "fm/lean/TensorOperationalCone.lean": {
         "sha256": "087b80fa37cb33daa2e357d59e4c1d076feabdd7b8cdc01f5e78686b10c1c7c0",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
@@ -1042,7 +1042,7 @@
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorReachability.lean": {
+      "fm/lean/TensorReachability.lean": {
         "sha256": "7c0eedbf908441983f51d2f431b01ca335087b44754b35a9db1ccea1f40bd38e",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
@@ -1090,7 +1090,7 @@
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorCoordinates.lean",
+        "file": "fm/lean/TensorCoordinates.lean",
         "symbol": "tomographicEquiv",
         "reported_axioms": [
           "propext",
@@ -1100,13 +1100,13 @@
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorCoordinates.lean",
+        "file": "fm/lean/TensorCoordinates.lean",
         "symbol": "tomographicEquiv_prepare",
         "reported_axioms": null
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorCoordinates.lean",
+        "file": "fm/lean/TensorCoordinates.lean",
         "symbol": "tomographicEquiv_test",
         "reported_axioms": [
           "propext",
@@ -1116,7 +1116,7 @@
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorCoordinates.lean",
+        "file": "fm/lean/TensorCoordinates.lean",
         "symbol": "tomographicEquiv_unique",
         "reported_axioms": [
           "propext",
@@ -1126,7 +1126,7 @@
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorCoordinates.lean",
+        "file": "fm/lean/TensorCoordinates.lean",
         "symbol": "product_calibration",
         "reported_axioms": [
           "propext",
@@ -1136,7 +1136,7 @@
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorCoordinates.lean",
+        "file": "fm/lean/TensorCoordinates.lean",
         "symbol": "finite_frame_calibration",
         "reported_axioms": [
           "propext",
@@ -1146,7 +1146,7 @@
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorComposition.lean",
+        "file": "fm/lean/TensorComposition.lean",
         "symbol": "unit_test_is_trace",
         "reported_axioms": [
           "propext",
@@ -1186,13 +1186,13 @@
       },
       {
         "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
-        "file": "lean4/TensorReachability.lean",
+        "file": "fm/lean/TensorReachability.lean",
         "symbol": "exists_schmidt_coefficients",
         "reported_axioms": null
       },
       {
         "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
-        "file": "lean4/TensorReachability.lean",
+        "file": "fm/lean/TensorReachability.lean",
         "symbol": "schmidt_reachability",
         "reported_axioms": [
           "propext",
@@ -1202,7 +1202,7 @@
       },
       {
         "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
-        "file": "lean4/TensorOperationalCone.lean",
+        "file": "fm/lean/TensorOperationalCone.lean",
         "symbol": "controlled_shift_selects_positive",
         "reported_axioms": [
           "propext",
@@ -1212,7 +1212,7 @@
       },
       {
         "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
-        "file": "lean4/TensorComposition.lean",
+        "file": "fm/lean/TensorComposition.lean",
         "symbol": "quantum_state_cone",
         "reported_axioms": [
           "propext",
@@ -1222,7 +1222,7 @@
       },
       {
         "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
-        "file": "lean4/TensorComposition.lean",
+        "file": "fm/lean/TensorComposition.lean",
         "symbol": "unit_test_is_trace",
         "reported_axioms": [
           "propext",
@@ -1558,7 +1558,7 @@
       },
       {
         "node": "TENSOR-GENERATED-EFFECT-CONE",
-        "file": "lean4/TensorEffectOrder.lean",
+        "file": "fm/lean/TensorEffectOrder.lean",
         "symbol": "positive_iff_pairing",
         "reported_axioms": [
           "propext",
@@ -1568,7 +1568,7 @@
       },
       {
         "node": "TENSOR-GENERATED-EFFECT-CONE",
-        "file": "lean4/TensorEffectOrder.lean",
+        "file": "fm/lean/TensorEffectOrder.lean",
         "symbol": "positive_ray_binary",
         "reported_axioms": [
           "propext",
@@ -1578,7 +1578,7 @@
       },
       {
         "node": "TENSOR-GENERATED-EFFECT-CONE",
-        "file": "lean4/TensorEffectCone.lean",
+        "file": "fm/lean/TensorEffectCone.lean",
         "symbol": "effect_cone_eq_positive",
         "reported_axioms": [
           "propext",
@@ -1588,7 +1588,7 @@
       },
       {
         "node": "TENSOR-GENERATED-EFFECT-CONE",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "operational_effect_cone",
         "reported_axioms": [
           "propext",
@@ -1598,7 +1598,7 @@
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorEffectOrder.lean",
+        "file": "fm/lean/TensorEffectOrder.lean",
         "symbol": "binary_iff_bounds",
         "reported_axioms": [
           "propext",
@@ -1608,13 +1608,13 @@
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorEffectOrder.lean",
+        "file": "fm/lean/TensorEffectOrder.lean",
         "symbol": "binary_iff_interval",
         "reported_axioms": null
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorEffectOrder.lean",
+        "file": "fm/lean/TensorEffectOrder.lean",
         "symbol": "binary_iff_normalized",
         "reported_axioms": [
           "propext",
@@ -1624,25 +1624,25 @@
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "effectRepresentation",
         "reported_axioms": null
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "effectRepresentation_unit",
         "reported_axioms": null
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "effectRepresentation_product",
         "reported_axioms": null
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "validEffect_iff_binary",
         "reported_axioms": [
           "propext",
@@ -1652,7 +1652,7 @@
       },
       {
         "node": "TENSOR-BINARY-EFFECT-INTERVAL",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "available_effects_eq_interval",
         "reported_axioms": [
           "propext",
@@ -1662,13 +1662,13 @@
       },
       {
         "node": "TENSOR-FINITE-POVM-AVAILABILITY",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "povm_binary",
         "reported_axioms": null
       },
       {
         "node": "TENSOR-FINITE-POVM-AVAILABILITY",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "test_povm_of_sound",
         "reported_axioms": [
           "propext",
@@ -1678,7 +1678,7 @@
       },
       {
         "node": "TENSOR-FINITE-POVM-AVAILABILITY",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "test_iff_povm",
         "reported_axioms": [
           "propext",
@@ -1688,7 +1688,7 @@
       },
       {
         "node": "TENSOR-FINITE-POVM-AVAILABILITY",
-        "file": "lean4/TensorMeasurements.lean",
+        "file": "fm/lean/TensorMeasurements.lean",
         "symbol": "quantum_measurements",
         "reported_axioms": [
           "propext",

@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `0a79891e-37e0-5fdd-b138-a38569a7917c`  
 > **Parent Derivation(s)**: TFQ-0647  
-> **Lean 4 Correspondence**: `WitnessedDifference.AdditiveTensorCompletion` (`lean4/WitnessedDifference/AdditiveTensorCompletion.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.AdditiveTensorCompletion` (`fm/lean/AdditiveTensorCompletion.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/additive_tensor.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.AdditiveTensorCompletion`
-- **Source File**: `lean4/WitnessedDifference/AdditiveTensorCompletion.lean`
+- **Source File**: `fm/lean/AdditiveTensorCompletion.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.AdditiveTensorCompletion.interchange`

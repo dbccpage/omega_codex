@@ -38,13 +38,13 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FiniteQM.lean::FiniteQM.kraus_two_branch_trace_and_heisenberg_duality`
+- `fm/lean/FiniteQM.lean::FiniteQM.kraus_two_branch_trace_and_heisenberg_duality`
 - `lean4/FiniteDynamicsInstrumentsPathSums.lean::FiniteDynamicsInstrumentsPathSums.finite_instrument_trace_preservation_and_idempotence`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm021_idempotent_conditioning_and_order_sensitivity`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm021_idempotent_conditioning_and_order_sensitivity`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels`
 - `lean4/GleasonTheorem.lean::d2_binary_non_bornian_obstruction`
-- `lean4/BornPairingBoundary.lean::born_pairing_boundary`
+- `fm/lean/Studies/BornPairingBoundary.lean::born_pairing_boundary`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `code/rust/src/qm/campaigns/sector_conditioning.rs::sector_probability`

@@ -75,7 +75,7 @@ All finite words are composed from the supplied labelled actions. The comparison
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.BehavioralQuotient`
-- **Source File**: `lean4/WitnessedDifference/BehavioralQuotient.lean`
+- **Source File**: `fm/lean/BehavioralQuotient.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_behavioral_quotient_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

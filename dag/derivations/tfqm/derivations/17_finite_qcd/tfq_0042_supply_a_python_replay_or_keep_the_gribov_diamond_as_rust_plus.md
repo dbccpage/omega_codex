@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
   - `Su3GribovDiamond.missing_006_finite_qm_python_twin_and_independent_replay_fence`
   - `Su3GribovDiamond.gribov_diamond_control_does_not_derive_continuum_qcd_fence`
   - `Su3GribovDiamond.tfq0042_gribov_diamond_and_title_scope_ledger_fence`
-- `lean4/FiniteQM.lean`:
+- `fm/lean/FiniteQM.lean`:
   - `FiniteQM.su3_diagonal_klein_four_landau_gribov_copies`
   - `FiniteQM.spanning_tree_dfm_eliminates_gribov_copies`
 
@@ -57,6 +57,6 @@ In accordance with strict constructive principles:
 
 - **Atlas Lineage**: `F002.S001`
 - **Primary Source Paths**:
-  - `lean4/FiniteQM.lean`
+  - `fm/lean/FiniteQM.lean`
   - `lean4/Su3GribovDiamond.lean`
   - `dag/derivations/17_finite_qcd/checks/tfq-0042.py`

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-251 (TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`, `sink_absorbing`,...",
+    "purpose": "DER-251 (TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`, `sink_absorbing`,...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Partial",
@@ -117,9 +117,71 @@
         ]
       },
       "sha256": "d205111e26be858ac9d88873ff7e4176ea10adb06c5055e7c4ac6ba3daaf5b6e"
+    },
+    {
+      "bytes": 1746,
+      "original_paths": [
+        "code/rust/src/spine/succession/sink_totalised.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/sink_totalised.rs\",\n    \"sha256\": \"3f2afbf94b16d10f7d46653c2d48a08a4ba76436126c8e899fe02ce6a1ad8f4b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-sink_totalised.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-251 (TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`, `sink_absorbing`,...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Partial\",\n    \"Mode\",\n    \"words\",\n    \"count_step\",\n    \"count_run\",\n    \"Boundary\",\n    \"CounterReport\",\n    \"advance\",\n    \"observe_r\",\n    \"native\",\n    \"new\",\n    \"letters\",\n    \"prun\",\n    \"trun\",\n    \"answer\",\n    \"behavioral\",\n    \"partial_equiv\",\n    \"distinguishing_word\",\n    \"independent\",\n    \"swap_at\",\n    \"trace_class\",\n    \"diamond\",\n    \"ctx\",\n    \"family\",\n    \"avail_fixture\",\n    \"diamond_fixtures\",\n    \"ctx_fixtures\",\n    \"sink_totalisation_laws_on_a_family\",\n    \"independence_and_trace_laws_on_a_family\",\n    \"bool_words\",\n    \"bounded_counter_separators\",\n    \"counter_report_agrees_with_the_native_run\",\n    \"extension_adds_availability\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/sink_totalised.rs",
+          "sha256": "3f2afbf94b16d10f7d46653c2d48a08a4ba76436126c8e899fe02ce6a1ad8f4b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-sink_totalised.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-251 (TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS). Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/SinkTotalisedDynamics.lean` (`prun_cons`, `prun_append`, `sink_absorbing`,...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Partial",
+          "Mode",
+          "words",
+          "count_step",
+          "count_run",
+          "Boundary",
+          "CounterReport",
+          "advance",
+          "observe_r",
+          "native",
+          "new",
+          "letters",
+          "prun",
+          "trun",
+          "answer",
+          "behavioral",
+          "partial_equiv",
+          "distinguishing_word",
+          "independent",
+          "swap_at",
+          "trace_class",
+          "diamond",
+          "ctx",
+          "family",
+          "avail_fixture",
+          "diamond_fixtures",
+          "ctx_fixtures",
+          "sink_totalisation_laws_on_a_family",
+          "independence_and_trace_laws_on_a_family",
+          "bool_words",
+          "bounded_counter_separators",
+          "counter_report_agrees_with_the_native_run",
+          "extension_adds_availability"
+        ]
+      },
+      "sha256": "44c0fcd727e7ce46f49e73cb884c21123c0ef84d26798b00163bde7d9c8b06df"
     }
   ],
-  "current_contract": "d205111e26be858ac9d88873ff7e4176ea10adb06c5055e7c4ac6ba3daaf5b6e",
+  "current_contract": "44c0fcd727e7ce46f49e73cb884c21123c0ef84d26798b00163bde7d9c8b06df",
   "current_scoring": "65860193e7314c81bf1ca23808d13c56e7dbec876ed3497a3c9e59226e651361",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

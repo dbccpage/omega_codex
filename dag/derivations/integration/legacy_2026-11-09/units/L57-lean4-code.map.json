@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed; lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_comp_d3_nilpotent,pentachoron_d3_comp_d2_zero (fixed dims only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed; fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_comp_d3_nilpotent,pentachoron_d3_comp_d2_zero (fixed dims only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves d∘d=0 only on fixed small complexes; this is the all-dimension chain-level theorem IMG-01 and OWE-10 point toward."
@@ -49,7 +49,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_unsigned_fails (tetrahedron only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:boundary_cancellation_tet_unsigned_fails (tetrahedron only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Shows the vanishing is owed to the declared signs, not the filler rule; pairs naturally with the general theorem."
@@ -100,7 +100,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:depth_d_obstruction,multi_round_memory_capacity_lower_bound (DER-26, uncoloured / 2^k form)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:depth_d_obstruction,multi_round_memory_capacity_lower_bound (DER-26, uncoloured / 2^k form)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Generalises DER-26 radius-d collision from the bare chain to any finite colouring; not yet in Omega."
@@ -149,7 +149,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (DER-26)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (DER-26)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already has a constructive finite pigeonhole; reuse it in the capacity slice."
@@ -165,7 +165,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:depth_d_obstruction,profileD_deep,depth_d_outrun"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:depth_d_obstruction,profileD_deep,depth_d_outrun"
    },
    "verdict": "DUPLICATE",
    "reason": "Same names and content in Omega slice 6 (DER-23/DER-26)."
@@ -181,7 +181,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:depth1_obstructions_are_exactly_middle_pairs,finite_marks_outrun"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:depth1_obstructions_are_exactly_middle_pairs,finite_marks_outrun"
    },
    "verdict": "DUPLICATE",
    "reason": "Reconstructed in DER-23."
@@ -198,7 +198,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:min_witnessed_route_closes,bridge_facts_not_law,reflective_chain_growth"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:min_witnessed_route_closes,bridge_facts_not_law,reflective_chain_growth"
    },
    "verdict": "DUPLICATE",
    "reason": "Core of T1-T8 already in DER-23."
@@ -215,7 +215,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker,fact_state_changes_on_dup,tag_separates_reified_modes (DER-09)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:silent_eq_metaMarker,fact_state_changes_on_dup,tag_separates_reified_modes (DER-09)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-09 reconstructs it."
@@ -232,7 +232,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,S2_irrefl; lean4/TorsorAndOperations.lean:D2_initial_pointed,irred_empty_iff_ne,merger_erases"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne,S2_irrefl; fm/lean/TorsorAndOperations.lean:D2_initial_pointed,irred_empty_iff_ne,merger_erases"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega DER-01/DER-02 cover these."
@@ -249,7 +249,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed,D2_automorphism_trivial,S2_automorphism_iff"
+    "ref": "fm/lean/TorsorAndOperations.lean:D2_initial_pointed,D2_automorphism_trivial,S2_automorphism_iff"
    },
    "verdict": "REFERENCE",
    "reason": "Category packaging adds little beyond DER-02; cite only."
@@ -299,7 +299,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm (weaker: non-forcing only)"
+    "ref": "fm/lean/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm (weaker: non-forcing only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Gives exact logical price of apartness laws; Omega only shows non-forcing."
@@ -332,7 +332,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:subsingleton_image_no_irrefl_witness,no_swap_fixed_offdiag_pair"
+    "ref": "fm/lean/TorsorAndOperations.lean:subsingleton_image_no_irrefl_witness,no_swap_fixed_offdiag_pair"
    },
    "verdict": "DUPLICATE",
    "reason": "Same content as Omega's subsingleton and swap-fixed obstructions."
@@ -364,7 +364,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:indist_equivalence,s2_isApart,cotrans_not_forced_by_irrefl_symm"
+    "ref": "fm/lean/TorsorAndOperations.lean:indist_equivalence,s2_isApart,cotrans_not_forced_by_irrefl_symm"
    },
    "verdict": "DUPLICATE",
    "reason": "Core laws reconstructed in DER-02; orientation preservers are cosmetic additions."
@@ -380,7 +380,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean:second_token_required,equivariant_witness_is_S2Bool,no_swap_fixed_offdiag_pair"
+    "ref": "fm/lean/TorsorAndOperations.lean:second_token_required,equivariant_witness_is_S2Bool,no_swap_fixed_offdiag_pair"
    },
    "verdict": "DUPLICATE",
    "reason": "Same names in Omega slice 1."
@@ -397,7 +397,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:closure_failure_iff_internal_symmetry_break,common_refinement_closes_current_obstruction"
+    "ref": "fm/lean/RetentionAndRefusal.lean:closure_failure_iff_internal_symmetry_break,common_refinement_closes_current_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Reconstructed in Omega slice 3."
@@ -411,7 +411,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean:collapseMap_surjective,collapseMap_injective_iff_reverse_refinement (DER-21)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:collapseMap_surjective,collapseMap_injective_iff_reverse_refinement (DER-21)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same names in DER-21."
@@ -427,7 +427,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff,binary_descends_iff,unary_no_factor_of_witness,deltaFactor_exists_iff_deltaCongruent"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff,binary_descends_iff,unary_no_factor_of_witness,deltaFactor_exists_iff_deltaCongruent"
    },
    "verdict": "DUPLICATE",
    "reason": "ZeroEquivalence (DER-05) covers it; audit RT-05 already notes name mismatch."
@@ -443,7 +443,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:classOf_eq_iff_zeroRel"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:classOf_eq_iff_zeroRel"
    },
    "verdict": "DUPLICATE",
    "reason": "Instance of zero-equivalence class lemma."
@@ -460,7 +460,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin,rt10_decodeFin_off_image_eq_default; lean4/MinimalSeparation.lean:classCount4_le"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; fm/lean/RetentionAndRefusal.lean:oq06_history_report_criterion_fin,rt10_decodeFin_off_image_eq_default; fm/lean/Studies/MinimalSeparation.lean:classCount4_le"
    },
    "verdict": "DUPLICATE",
    "reason": "Factorisation, off-image non-uniqueness and class bounds all present in Omega."
@@ -476,7 +476,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization; education/4_genesis_primitives/primitives/lean4/PresentationRelativity.lean (defs only)"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization; education/4_genesis_primitives/primitives/lean4/PresentationRelativity.lean (defs only)"
    },
    "verdict": "REFERENCE",
    "reason": "Mostly restates fiber factorisation already in Omega; comparison-forced refinement could be cited in DER-31 notes."
@@ -492,7 +492,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:fixed_pair_of_natural_section,natural_section_exists_iff_fixed_pair,selection_is_possible_naturality_is_not (DER-15)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:fixed_pair_of_natural_section,natural_section_exists_iff_fixed_pair,selection_is_possible_naturality_is_not (DER-15)"
    },
    "verdict": "DUPLICATE",
    "reason": "Reconstructed in Omega slice 4."
@@ -524,7 +524,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops"
    },
    "verdict": "DUPLICATE",
    "reason": "Headline theorem already in Omega slice 4; remaining lemmas are support."
@@ -556,7 +556,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:support_determines,effectual_outside_dichotomy (support only)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:support_determines,effectual_outside_dichotomy (support only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Applies round-trip criterion to Omega's existing World/supp; small extension of DER-17."
@@ -572,7 +572,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (specialised form)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (specialised form)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "General action version of Omega's fixed-pair criterion; a 5-decl lemma worth adding beside DER-15."
@@ -604,7 +604,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts,no_insts_no_separation4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_of_no_insts,no_insts_no_separation4"
    },
    "verdict": "DUPLICATE",
    "reason": "Regime4 slice covers these."
@@ -618,7 +618,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_datum_imp,collapsed4_fresh_form_iff,separableWithRules_implies_separable4 (DER-06)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_fresh_datum_imp,collapsed4_fresh_form_iff,separableWithRules_implies_separable4 (DER-06)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-06."
@@ -635,7 +635,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general,mu2_unique_general,mu2_unique_F_general; lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general,mu2_unique_general,mu2_unique_F_general; fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega states task, class and measure already."
@@ -651,7 +651,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound,quotient_refinement_bound (DER-08)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:explicit_pair_round_bound,quotient_refinement_bound (DER-08)"
    },
    "verdict": "DUPLICATE",
    "reason": "Round bounds covered by DER-08."
@@ -667,7 +667,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:applyDelta4_pair,separableWithRules_implies_separable4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:applyDelta4_pair,separableWithRules_implies_separable4"
    },
    "verdict": "REFERENCE",
    "reason": "Existence of a response is implicit in Omega's Regime4 minimality; cite only."
@@ -681,7 +681,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:unary_no_factor_of_witness"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_no_factor_of_witness"
    },
    "verdict": "DUPLICATE",
    "reason": "Contrapositive of Omega descent lemmas."
@@ -697,7 +697,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_perm_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has permutation invariance on Regime4; remaining transport lemmas are bookkeeping."
@@ -713,7 +713,7 @@
    ],
    "omega_counterpart": {
     "kind": "doc",
-    "ref": "education/4_genesis_primitives/primitives/lean4/SupplyErasure.lean; lean4/AdmissionReplay.lean (presentation wrapper)"
+    "ref": "education/4_genesis_primitives/primitives/lean4/SupplyErasure.lean; fm/lean/Studies/AdmissionReplay.lean (presentation wrapper)"
    },
    "verdict": "REFERENCE",
    "reason": "Justifies token erasure in the legacy model; Omega already works token-erased."
@@ -730,7 +730,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:interp_describe,d20_unique_compliant,guard_independence_six_countermodels,extension_retract_to_U0 (DER-16)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:interp_describe,d20_unique_compliant,guard_independence_six_countermodels,extension_retract_to_U0 (DER-16)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-16."
@@ -760,7 +760,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:support_determines_replay,effectual_outside_dichotomy,panel_equiv (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:support_determines_replay,effectual_outside_dichotomy,panel_equiv (DER-17)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-17."
@@ -776,7 +776,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:tower_persists,diagonal_non_exhaustion,evalOpt_typed_refusal_and_embedding (DER-17)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:tower_persists,diagonal_non_exhaustion,evalOpt_typed_refusal_and_embedding (DER-17)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-17."
@@ -793,7 +793,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:World,step,support_determines (kernel only, no progress theorem)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:World,step,support_determines (kernel only, no progress theorem)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega reuses Represented.World for OWE-12 but lacks the progress theorem and its 8 countermodels."
@@ -892,7 +892,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean (commutation on a different 5-gate model)"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean (commutation on a different 5-gate model)"
    },
    "verdict": "REFERENCE",
    "reason": "Commutation facts depend on the legacy passage grammar; Omega has its own guarded-schedule commutation."
@@ -959,7 +959,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/TorsorAndOperations.lean (two-position relational census, DER-02)"
+    "ref": "fm/lean/TorsorAndOperations.lean (two-position relational census, DER-02)"
    },
    "verdict": "DUPLICATE",
    "reason": "DER-02 census covers irreflexive relations on Bool."
@@ -1023,7 +1023,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:d20_unique_compliant (64-class initiality, DER-16)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:d20_unique_compliant (64-class initiality, DER-16)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Initiality holds in the 64 class but fails in the 1024 controller class; DER-16 should record that class-relativity."
@@ -1053,7 +1053,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AxiomReport.lean"
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/AxiomReport.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Omega already issues axiom reports; the lesson (audit every non-root module) is worth one line in CONTRIBUTING."
@@ -1119,7 +1119,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+    "fm/lean/GeneralBoundaryCancellation.lean",
     "docs/general_boundary_cancellation_verification.json",
     "scripts/check_general_boundary_cancellation.py",
     "dag node DER-86"
@@ -1147,7 +1147,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/LocalStrategyCapacity.lean",
+    "fm/lean/LocalStrategyCapacity.lean",
     "docs/local_strategy_capacity_verification.json",
     "dag node DER-87"
    ],
@@ -1200,7 +1200,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/InternalMetatheory.lean (new section) or lean4/RepresentedProgress.lean"
+    "fm/lean/Studies/InternalMetatheory.lean (new section) or lean4/RepresentedProgress.lean"
    ],
    "dag_attach": [
     "OWE-12",

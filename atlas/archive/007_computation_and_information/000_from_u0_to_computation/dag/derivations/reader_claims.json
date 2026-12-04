@@ -57,9 +57,9 @@
         }
       },
       "formal_sources": {
-        "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
-        "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
-        "lean4/Research/UnnamedStructure/C6/Rebuild.lean": "a240ac72cf4f8c633149b3dd507afe0506d6fa770b3d39736156c0c6e975641e",
+        "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+        "fm/lean/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+        "fm/lean/Research/UnnamedStructure/C6/Rebuild.lean": "a240ac72cf4f8c633149b3dd507afe0506d6fa770b3d39736156c0c6e975641e",
         "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean": "4b5d920be9594b424927c95d6a507cd1d02b5654a152d336b7f83d192f25377c"
       },
       "H_squared": [
@@ -512,11 +512,11 @@
           "DER-14801": {
             "path": "dag/derivations/witnessed_difference/evidence/wdp_transcript_evaluator_converse_verification.json",
             "sha256": "67e493c0144dedf70c37942337314ca636c0586ea989ef78b18d0f1b09363821",
-            "source": "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+            "source": "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean",
             "source_sha256": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503",
             "import_closure": {
-              "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
-              "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+              "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+              "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
             },
             "declarations_checked": 22,
             "axioms": [
@@ -527,12 +527,12 @@
           "DER-14850": {
             "path": "dag/derivations/witnessed_difference/evidence/wdp_at_most_n_probe_count_verification.json",
             "sha256": "fc57b6abd37a6fcee116a813c774a47fac3f0e69e71c681d4e54986389b3c247",
-            "source": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+            "source": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
             "source_sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed",
             "import_closure": {
-              "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
-              "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
-              "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503"
+              "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+              "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+              "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503"
             },
             "declarations_checked": 63,
             "axioms": [
@@ -543,18 +543,18 @@
           "DER-16115": {
             "path": "dag/derivations/08_spine/evidence/lean_receipts/der_16115.json",
             "sha256": "5e020059a1169966a22f95f03b002ad55acf04b4be130176428d57d819032855",
-            "source": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+            "source": "fm/lean/Math/WitnessedDifference/DeBruijnWindows.lean",
             "source_sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079",
             "import_closure": {
-              "lean4/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
-              "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-              "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
-              "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-              "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-              "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
-              "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
-              "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+              "fm/lean/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+              "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+              "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+              "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+              "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+              "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+              "fm/lean/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+              "fm/lean/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
+              "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
             },
             "declarations_checked": 25,
             "axioms": [
@@ -606,11 +606,11 @@
           "DER-14801": {
             "path": "dag/derivations/witnessed_difference/evidence/wdp_transcript_evaluator_converse_verification.json",
             "sha256": "67e493c0144dedf70c37942337314ca636c0586ea989ef78b18d0f1b09363821",
-            "source": "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+            "source": "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean",
             "source_sha256": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503",
             "import_closure": {
-              "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
-              "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+              "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+              "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
             },
             "declarations_checked": 22,
             "axioms": [
@@ -621,12 +621,12 @@
           "DER-14850": {
             "path": "dag/derivations/witnessed_difference/evidence/wdp_at_most_n_probe_count_verification.json",
             "sha256": "fc57b6abd37a6fcee116a813c774a47fac3f0e69e71c681d4e54986389b3c247",
-            "source": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+            "source": "fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean",
             "source_sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed",
             "import_closure": {
-              "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
-              "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
-              "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503"
+              "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+              "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+              "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503"
             },
             "declarations_checked": 63,
             "axioms": [
@@ -637,18 +637,18 @@
           "DER-16115": {
             "path": "dag/derivations/08_spine/evidence/lean_receipts/der_16115.json",
             "sha256": "5e020059a1169966a22f95f03b002ad55acf04b4be130176428d57d819032855",
-            "source": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+            "source": "fm/lean/Math/WitnessedDifference/DeBruijnWindows.lean",
             "source_sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079",
             "import_closure": {
-              "lean4/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
-              "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-              "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
-              "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-              "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-              "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
-              "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
-              "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+              "fm/lean/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+              "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+              "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+              "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+              "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+              "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+              "fm/lean/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+              "fm/lean/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
+              "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
             },
             "declarations_checked": 25,
             "axioms": [

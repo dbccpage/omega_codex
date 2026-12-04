@@ -13,7 +13,7 @@ use checks_g09::lean_mutation::{Harness, Mutation};
 
 const HARNESS: Harness = Harness {
     timeout: true,
-    ..Harness::new("lean4/WitnessedDifference/BornNormalizationLaws.lean", "BornNormalizationLawsMutant.lean")
+    ..Harness::new("fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean", "BornNormalizationLawsMutant.lean")
 };
 
 /// label, text to replace, replacement

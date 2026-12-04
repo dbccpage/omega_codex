@@ -3,7 +3,7 @@
     {
       "content_sha256": "4a411cc41b32f12f333e451895bfc8aea861d3cf5dda9b8e1563235b8f9c37d9",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DerivedCategory.lean",
+      "path": "fm/lean/Math/CategoryTheory/DerivedCategory.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24491. Recovered claim (low value): Identity chain map satisfies IsQuasiIso (idChainMap_is_quasi_iso) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DerivedCategory.lean (sha256 4a411cc41b32), lines 155-161. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c8ea01c4c1b8060c3db808ec1beb1e58f42094afd807ce90c586ef2bbaa68e82",
+  "statement": "Discharged by DER-24491. Recovered claim (low value): Identity chain map satisfies IsQuasiIso (idChainMap_is_quasi_iso) Read in fm/lean/Math/CategoryTheory/DerivedCategory.lean (sha256 4a411cc41b32), lines 155-161. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "37ca111f5ed96b1c282920826fdc940b67f6f476f0b8aefb61803a90502ac68a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

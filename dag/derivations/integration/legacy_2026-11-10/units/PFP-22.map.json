@@ -264,7 +264,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:filled_rational_betti (filled triangle analogue)"
+    "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:filled_rational_betti (filled triangle analogue)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Refutes a legacy topological claim; ledger entry, optionally a small Lean countermodel extending filled_rational_betti."
@@ -331,7 +331,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality"
    },
    "verdict": "REFERENCE",
    "reason": "Covered by PFP-21 phi2/phi3/phi4 results and the hollow Delta5 slice."
@@ -415,7 +415,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "DER-65 (lean4/WitnessedDifference/MeronThermoLimitConstants.lean)"
+    "ref": "DER-65 (fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean)"
    },
    "verdict": "REFERENCE",
    "reason": "Fixture totals with no derivation; Omega's meron work (DER-65, TFQ-0585/0586/0676) is a different statement."
@@ -520,7 +520,7 @@
     "DER-13"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/GenesisIncidence.lean"
+    "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean"
    ],
    "est_decls": 8,
    "value": "medium",
@@ -541,7 +541,7 @@
     "DER-13"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/GenesisIncidence.lean"
+    "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean"
    ],
    "est_decls": 10,
    "value": "medium",

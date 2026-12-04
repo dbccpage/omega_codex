@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `49dcac28-52f2-53f7-9ebd-03a590d83f65`  
 > **Parent Derivation(s)**: TFQ-0636  
-> **Lean 4 Correspondence**: `WitnessedDifference.PolicyObserverAdapter` (`lean4/WitnessedDifference/PolicyObserverAdapter.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PolicyObserverAdapter` (`fm/lean/WitnessedDifference/PolicyObserverAdapter.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/policy_adapter.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.PolicyObserverAdapter`
-- **Source File**: `lean4/WitnessedDifference/PolicyObserverAdapter.lean`
+- **Source File**: `fm/lean/WitnessedDifference/PolicyObserverAdapter.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.PolicyObserverAdapter.lowerBound_reindex_iff`

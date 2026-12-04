@@ -13,7 +13,7 @@
    "id": "L57-research-18/counts-not-of-class",
    "field": "omega_counterpart",
    "old": "none",
-   "new": "lean_decl lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels",
+   "new": "lean_decl fm/lean/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels",
    "evidence": "Same two histories, same bases (baseR2L = legacy R2L = <2,[],[],[],[(0,1)]>), same counts 0 and 3."
   }
  ],

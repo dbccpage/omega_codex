@@ -11,11 +11,11 @@
 //!
 //! Port of `omega_codex` Milestone 10 (`omega_codex@df6553db`: `DER-13000`, `DER-13001`,
 //! `DER-13010..13013`, `OWE-11000`, `OWE-11001`, `OWE-11002`):
-//! - `lean4/Reasoning/ClaimTerms.lean` (`DER-13000`)
-//! - `lean4/Reasoning/ObservationIdentity.lean` (`DER-13001`)
-//! - `lean4/Reasoning/SummarySufficiency.lean` (`DER-13010`, Slice 10.3, `OWE-11002`)
-//! - `lean4/Reasoning/ContextualInconsistency.lean` (`DER-13011`, Slice 10.4)
-//! - `lean4/Reasoning/JointErrorLineage.lean` (`DER-13012`, `DER-13013`, `OWE-11001`)
+//! - `fm/lean/Reasoning/ClaimTerms.lean` (`DER-13000`)
+//! - `fm/lean/ObservationIdentity.lean` (`DER-13001`)
+//! - `fm/lean/SummarySufficiency.lean` (`DER-13010`, Slice 10.3, `OWE-11002`)
+//! - `fm/lean/Math/Reasoning/ContextualInconsistency.lean` (`DER-13011`, Slice 10.4)
+//! - `fm/lean/Reasoning/JointErrorLineage.lean` (`DER-13012`, `DER-13013`, `OWE-11001`)
 
 // Origin: code/rust/src/solvers/src/cert_claim_terms_gate.rs
 // Claim: urn:omega:crates_rs:omega-solvers:cert-claim-terms-gate:v1

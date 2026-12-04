@@ -52,7 +52,7 @@
 //! other basis changes, other representations or other coefficient conventions,
 //! or a physical reading.
 //!
-//! Lean counterpart: lean4/WitnessedDifference/SignedGraphBalance.lean (node
+//! Lean counterpart: fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean (node
 //! DER-155), same encoding (an edge is (u, v, c), a gauge satisfies
 //! alpha u xor alpha v = c, the parity of a walk is the xor of its labels).  No
 //! Lean is run or read here.  A rephasing found is a gauge in the sense of that

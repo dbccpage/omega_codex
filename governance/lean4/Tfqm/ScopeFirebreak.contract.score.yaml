@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ScopeFirebreak.lean",
+  "artifact": "fm/lean/Tfqm/ScopeFirebreak.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ScopeFirebreak.lean",
+      "path": "fm/lean/Tfqm/ScopeFirebreak.lean",
       "sha256": "6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "CharTwoProjectorAlgebraSchema"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ScopeFirebreak.lean at sha256 6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/ScopeFirebreak.lean at sha256 6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ScopeFirebreak.lean",
+        "path": "fm/lean/Tfqm/ScopeFirebreak.lean",
         "sha256": "6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac"
       }
     ]
@@ -318,10 +318,104 @@
       "original_paths": [
         "lean4/Tfqm/ScopeFirebreak.lean"
       ]
+    },
+    {
+      "bytes": 3642,
+      "original_paths": [
+        "fm/lean/Tfqm/ScopeFirebreak.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ScopeFirebreak.lean\",\n    \"sha256\": \"6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ScopeFirebreak\",\n  \"symbols\": [\n    \"Target\",\n    \"RepresentationLayer\",\n    \"PinnedWallCertificate\",\n    \"TripleClassCover\",\n    \"BasisGluing\",\n    \"BasisGluingGate\",\n    \"LocalHTransport\",\n    \"FullMub6NoGoAuthority\",\n    \"WallCertifiedAtlas\",\n    \"full_mub6_authority_from_wall_certified_atlas\",\n    \"wall_certified_atlas_requires_zeroRel_preservation\",\n    \"wall_certified_atlas_requires_terminalizer_preservation\",\n    \"full_mub6_authority_requires_upper_replay\",\n    \"full_mub6_authority_requires_exhaustive_cover\",\n    \"full_mub6_authority_requires_transport\",\n    \"full_mub6_authority_requires_basis_gluing\",\n    \"no_full_mub6_authority_without_exhaustive_cover\",\n    \"no_full_mub6_authority_without_transport\",\n    \"no_full_mub6_authority_without_basis_gluing\",\n    \"basis_gluing_gate_no_go_requires_cover_transport_and_gluing\",\n    \"basis_gluing_gate_no_go_requires_zeroRel_and_terminalizer\",\n    \"basis_gluing_gate_without_cover_no_complete_mub6_nogo\",\n    \"basis_gluing_gate_without_gluing_theorem_no_complete_mub6_nogo\",\n    \"local_h_transport_without_cover_no_full_mub6_authority\",\n    \"ExactCarrier\",\n    \"WitnessOrNoGoCertificate\",\n    \"Mub10Authority\",\n    \"PartialMubControl\",\n    \"CompositeCompletionGate\",\n    \"CompositeTensorFamilyGate\",\n    \"mub10_authority_requires_exact_carrier\",\n    \"mub10_authority_requires_replayable_certificate\",\n    \"no_mub10_authority_without_replayable_certificate\",\n    \"partial_control_with_count_gap_is_not_complete\",\n    \"composite_completion_gate_records_basis_gap\",\n    \"composite_completion_gate_authority_requires_witness_or_nogo\",\n    \"composite_lower_control_without_certificate_no_complete_authority\",\n    \"composite_tensor_family_gate_records_pairing_and_gap\",\n    \"composite_tensor_family_gate_authority_requires_witness_or_nogo\",\n    \"composite_tensor_family_lower_control_without_certificate_no_complete_authority\",\n    \"d10_lower_control_without_complete_certificate_no_mub10_authority\",\n    \"d6_lower_control_without_cover_no_full_mub6_authority\",\n    \"DimensionParametricFamily\",\n    \"GeneralMubNAuthority\",\n    \"DimensionStratification\",\n    \"CompleteMubControl\",\n    \"DimensionMubAuthority\",\n    \"OddPrimeWeylFamilySchema\",\n    \"OddPrimeExactControl\",\n    \"OddPrimeGaussCertificateControl\",\n    \"OddPrimePowerWeylFamilySchema\",\n    \"OddPrimePowerExactControl\",\n    \"OddPrimePowerExactControlPair\",\n    \"OddPrimePowerExactControlTriple\",\n    \"OddPrimePowerExactControlFiniteBatch\",\n    \"OddPrimePowerFiniteFieldTheoremGate\",\n    \"OddPrimePowerParametricFamilyGate\",\n    \"CharTwoWeylBoardSchema\",\n    \"SpectralProjectorLiftSchema\",\n    \"CharTwoProjectorAlgebraSchema\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/ScopeFirebreak.lean at sha256 6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ScopeFirebreak.lean\",\n      \"sha256\": \"6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ScopeFirebreak.lean",
+          "sha256": "6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ScopeFirebreak",
+        "symbols": [
+          "Target",
+          "RepresentationLayer",
+          "PinnedWallCertificate",
+          "TripleClassCover",
+          "BasisGluing",
+          "BasisGluingGate",
+          "LocalHTransport",
+          "FullMub6NoGoAuthority",
+          "WallCertifiedAtlas",
+          "full_mub6_authority_from_wall_certified_atlas",
+          "wall_certified_atlas_requires_zeroRel_preservation",
+          "wall_certified_atlas_requires_terminalizer_preservation",
+          "full_mub6_authority_requires_upper_replay",
+          "full_mub6_authority_requires_exhaustive_cover",
+          "full_mub6_authority_requires_transport",
+          "full_mub6_authority_requires_basis_gluing",
+          "no_full_mub6_authority_without_exhaustive_cover",
+          "no_full_mub6_authority_without_transport",
+          "no_full_mub6_authority_without_basis_gluing",
+          "basis_gluing_gate_no_go_requires_cover_transport_and_gluing",
+          "basis_gluing_gate_no_go_requires_zeroRel_and_terminalizer",
+          "basis_gluing_gate_without_cover_no_complete_mub6_nogo",
+          "basis_gluing_gate_without_gluing_theorem_no_complete_mub6_nogo",
+          "local_h_transport_without_cover_no_full_mub6_authority",
+          "ExactCarrier",
+          "WitnessOrNoGoCertificate",
+          "Mub10Authority",
+          "PartialMubControl",
+          "CompositeCompletionGate",
+          "CompositeTensorFamilyGate",
+          "mub10_authority_requires_exact_carrier",
+          "mub10_authority_requires_replayable_certificate",
+          "no_mub10_authority_without_replayable_certificate",
+          "partial_control_with_count_gap_is_not_complete",
+          "composite_completion_gate_records_basis_gap",
+          "composite_completion_gate_authority_requires_witness_or_nogo",
+          "composite_lower_control_without_certificate_no_complete_authority",
+          "composite_tensor_family_gate_records_pairing_and_gap",
+          "composite_tensor_family_gate_authority_requires_witness_or_nogo",
+          "composite_tensor_family_lower_control_without_certificate_no_complete_authority",
+          "d10_lower_control_without_complete_certificate_no_mub10_authority",
+          "d6_lower_control_without_cover_no_full_mub6_authority",
+          "DimensionParametricFamily",
+          "GeneralMubNAuthority",
+          "DimensionStratification",
+          "CompleteMubControl",
+          "DimensionMubAuthority",
+          "OddPrimeWeylFamilySchema",
+          "OddPrimeExactControl",
+          "OddPrimeGaussCertificateControl",
+          "OddPrimePowerWeylFamilySchema",
+          "OddPrimePowerExactControl",
+          "OddPrimePowerExactControlPair",
+          "OddPrimePowerExactControlTriple",
+          "OddPrimePowerExactControlFiniteBatch",
+          "OddPrimePowerFiniteFieldTheoremGate",
+          "OddPrimePowerParametricFamilyGate",
+          "CharTwoWeylBoardSchema",
+          "SpectralProjectorLiftSchema",
+          "CharTwoProjectorAlgebraSchema"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/ScopeFirebreak.lean at sha256 6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ScopeFirebreak.lean",
+            "sha256": "6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac"
+          }
+        ]
+      },
+      "sha256": "2b81387b65a5766fa5207b476ac13f650338a0b0add5c196a153d608dfd139a0"
     }
   ],
-  "current_contract": "5564d00f1dcbdec13cc1b899e5609b7db71852b819b2f7744f6f925b097f7a2f",
-  "current_scoring": "e08d68ea57d62e745fd01ab84fbabefafbea6910c72b5431883e862744f7de56",
+  "current_contract": "2b81387b65a5766fa5207b476ac13f650338a0b0add5c196a153d608dfd139a0",
+  "current_scoring": "41c50a33b0e99677cc885e9c46e8df7ffbee0bc45bc76437b1415dc2a6f9174e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -478,6 +572,57 @@
       "original_paths": [
         "lean4/Tfqm/ScopeFirebreak.lean"
       ]
+    },
+    {
+      "bytes": 1152,
+      "original_paths": [
+        "fm/lean/Tfqm/ScopeFirebreak.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ScopeFirebreak.lean\",\n    \"sha256\": \"6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1473,\n    \"size_bytes\": 58885,\n    \"theorem_count\": 103,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 148\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ScopeFirebreak.lean\",\n      \"sha256\": \"6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ScopeFirebreak.lean",
+          "sha256": "6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1473,
+          "size_bytes": 58885,
+          "theorem_count": 103,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 148
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ScopeFirebreak.lean",
+            "sha256": "6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac"
+          }
+        ]
+      },
+      "sha256": "41c50a33b0e99677cc885e9c46e8df7ffbee0bc45bc76437b1415dc2a6f9174e"
     }
   ]
 }

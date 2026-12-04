@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeThree/Identification.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeThree/Identification.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeThree.Identification",
       "receipt_path": "dag/derivations/integration/grade_three_identification/Identification.json",

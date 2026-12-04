@@ -58,14 +58,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-50` (`WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/WdpBatch9.lean, synthesizes primal-dual cochain repair bounds with quotient descent stability, showing that gauge-equivalent 1-cochains share identical cycle holonomy charges, dual witness pairings lower-bound every repaired residual across the gauge class, and matching primal-dual witnesses certify exact minimum repair cost.
+In fm/lean/WitnessedDifference/WdpBatch9.lean, synthesizes primal-dual cochain repair bounds with quotient descent stability, showing that gauge-equivalent 1-cochains share identical cycle holonomy charges, dual witness pairings lower-bound every repaired residual across the gauge class, and matching primal-dual witnesses certify exact minimum repair cost.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.WdpBatch9`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.WdpBatch9` (`lean4/WitnessedDifference/WdpBatch9.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
+Establish and check the invariant declarations in `WitnessedDifference.WdpBatch9` (`fm/lean/WitnessedDifference/WdpBatch9.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.WdpBatch9` (`18` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py` within the declared finite discrete model.
@@ -79,7 +79,7 @@ Establish and check the invariant declarations in `WitnessedDifference.WdpBatch9
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch9`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch9.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch9.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch9_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

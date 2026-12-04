@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/AgentFour/Aliases.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/AgentFour/Aliases.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.Aliases",
       "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json",
@@ -31,7 +31,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "lean4/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {

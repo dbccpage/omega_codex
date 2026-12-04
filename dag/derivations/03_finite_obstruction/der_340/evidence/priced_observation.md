@@ -5,7 +5,7 @@ CODEX-C-SLICE. Jeremy agreed the slice on 2026-11-10 ("I agree to whatever you t
 right"), which this slice takes as agreement to the recommended answers to its three
 questions (below).
 
-Module: [`lean4/PricedObservation.lean`](../../../../../lean4/PricedObservation.lean), namespace
+Module: [`fm/lean/Math/InformationTheory/PricedObservation.lean`](../../../../../lean4/PricedObservation.lean), namespace
 `OmegaCodex.PricedObservation`. No imports; core Lean v4.33.0; no Mathlib.
 Receipt: [`priced_observation_verification.json`](../../../../../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json).
 Statement digests: [`priced_observation_statement_digests.json`](../../../../../docs/priced_observation_statement_digests.json).

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisHottHorns.lean",
+  "artifact": "fm/lean/Tfqm/GenesisHottHorns.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisHottHorns.lean",
+      "path": "fm/lean/Tfqm/GenesisHottHorns.lean",
       "sha256": "3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "outerK0FilledList_length"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisHottHorns.lean at sha256 3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottHorns.lean at sha256 3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisHottHorns.lean",
+        "path": "fm/lean/Tfqm/GenesisHottHorns.lean",
         "sha256": "3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f"
       }
     ]
@@ -315,10 +315,104 @@
       "original_paths": [
         "lean4/Tfqm/GenesisHottHorns.lean"
       ]
+    },
+    {
+      "bytes": 2406,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisHottHorns.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisHottHorns.lean\",\n    \"sha256\": \"3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisHottHorns\",\n  \"symbols\": [\n    \"Vtx\",\n    \"Edge\",\n    \"Tri\",\n    \"src\",\n    \"tgt\",\n    \"d0e\",\n    \"d1e\",\n    \"d0t\",\n    \"d1t\",\n    \"d2t\",\n    \"endpointRel\",\n    \"endpointRel_irrefl\",\n    \"endpointCut\",\n    \"cut_endpoints_apart\",\n    \"cut_edge_no_loop\",\n    \"third_vertex_not_in_cut\",\n    \"no_loop\",\n    \"face_face_01\",\n    \"face_face_02\",\n    \"face_face_12\",\n    \"triangle_uses_third_vertex\",\n    \"InnerHorn\",\n    \"FillsInner\",\n    \"OuterHornK0\",\n    \"FillsOuterK0\",\n    \"OuterHornK2\",\n    \"FillsOuterK2\",\n    \"innerFilled\",\n    \"inner_horn_filled\",\n    \"innerRefused\",\n    \"inner_horn_refused\",\n    \"outerFilled\",\n    \"outer_horn_k0_filled\",\n    \"outerRefused\",\n    \"outer_horn_k0_refused\",\n    \"outerFilledK2\",\n    \"outer_horn_k2_filled\",\n    \"not_all_inner_2_horns_fill\",\n    \"not_all_outer_k0_horns_fill\",\n    \"every_source_1horn_fills\",\n    \"every_target_1horn_fills\",\n    \"boundaryEdges\",\n    \"admitTriGuard\",\n    \"innerHornPresent\",\n    \"fullBoundaryPresent\",\n    \"inner_horn_not_full_boundary\",\n    \"full_boundary_present\",\n    \"inner_horn_guard_refuses\",\n    \"full_boundary_guard_allows_declaration\",\n    \"shell2_stronger_than_inner_horn\",\n    \"edges\",\n    \"edges_complete\",\n    \"innerHornList\",\n    \"innerHornList_length\",\n    \"innerFilledList\",\n    \"innerFilledList_length\",\n    \"outerK0List\",\n    \"outerK0List_length\",\n    \"outerK0FilledList\",\n    \"outerK0FilledList_length\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottHorns.lean at sha256 3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisHottHorns.lean\",\n      \"sha256\": \"3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisHottHorns.lean",
+          "sha256": "3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisHottHorns",
+        "symbols": [
+          "Vtx",
+          "Edge",
+          "Tri",
+          "src",
+          "tgt",
+          "d0e",
+          "d1e",
+          "d0t",
+          "d1t",
+          "d2t",
+          "endpointRel",
+          "endpointRel_irrefl",
+          "endpointCut",
+          "cut_endpoints_apart",
+          "cut_edge_no_loop",
+          "third_vertex_not_in_cut",
+          "no_loop",
+          "face_face_01",
+          "face_face_02",
+          "face_face_12",
+          "triangle_uses_third_vertex",
+          "InnerHorn",
+          "FillsInner",
+          "OuterHornK0",
+          "FillsOuterK0",
+          "OuterHornK2",
+          "FillsOuterK2",
+          "innerFilled",
+          "inner_horn_filled",
+          "innerRefused",
+          "inner_horn_refused",
+          "outerFilled",
+          "outer_horn_k0_filled",
+          "outerRefused",
+          "outer_horn_k0_refused",
+          "outerFilledK2",
+          "outer_horn_k2_filled",
+          "not_all_inner_2_horns_fill",
+          "not_all_outer_k0_horns_fill",
+          "every_source_1horn_fills",
+          "every_target_1horn_fills",
+          "boundaryEdges",
+          "admitTriGuard",
+          "innerHornPresent",
+          "fullBoundaryPresent",
+          "inner_horn_not_full_boundary",
+          "full_boundary_present",
+          "inner_horn_guard_refuses",
+          "full_boundary_guard_allows_declaration",
+          "shell2_stronger_than_inner_horn",
+          "edges",
+          "edges_complete",
+          "innerHornList",
+          "innerHornList_length",
+          "innerFilledList",
+          "innerFilledList_length",
+          "outerK0List",
+          "outerK0List_length",
+          "outerK0FilledList",
+          "outerK0FilledList_length"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisHottHorns.lean at sha256 3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisHottHorns.lean",
+            "sha256": "3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f"
+          }
+        ]
+      },
+      "sha256": "2a2cc66d9dc97240e32f39c495c753f99c8d4d68c92707c13a96f7458ff9cc32"
     }
   ],
-  "current_contract": "ae2232be8325d0eb0088d621a9df143d9c0e0002338b12c3e5c84b2935f15ea7",
-  "current_scoring": "06f676f99f9d6c3f90f4e13258fd1104cf10a31129b7c4430d69960d452cfa62",
+  "current_contract": "2a2cc66d9dc97240e32f39c495c753f99c8d4d68c92707c13a96f7458ff9cc32",
+  "current_scoring": "fe39ee7c1bf7c91b86b57937624e617a895a39e2b4db5e2136844e919046fee0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -475,6 +569,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisHottHorns.lean"
       ]
+    },
+    {
+      "bytes": 1153,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisHottHorns.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisHottHorns.lean\",\n    \"sha256\": \"3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 338,\n    \"size_bytes\": 10498,\n    \"theorem_count\": 29,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 61\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisHottHorns.lean\",\n      \"sha256\": \"3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisHottHorns.lean",
+          "sha256": "3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 338,
+          "size_bytes": 10498,
+          "theorem_count": 29,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 61
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisHottHorns.lean",
+            "sha256": "3624cda43202a07963cf0b009ad114482641263dba82de04701402f473861f2f"
+          }
+        ]
+      },
+      "sha256": "fe39ee7c1bf7c91b86b57937624e617a895a39e2b4db5e2136844e919046fee0"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/WitnessedDifference/WolandFinalCandidate.lean",
+      "file": "fm/lean/WitnessedDifference/WolandFinalCandidate.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandFinalCandidate",
       "receipt_path": "dag/derivations/06_wdp/woland_final_candidate/evidence/lean_receipts/woland_final_candidate_verification.json",

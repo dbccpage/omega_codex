@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+      "file": "fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean",
       "kind": "lean_decl",
       "module": "CheapPhases.CliffordFromBookedPhases",
       "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/clifford_from_booked_phases/evidence/lean.json",
@@ -79,8 +79,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/CheapPhases/CliffordFromBookedPhases.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
-  "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+  "statement": "In fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+  "statement_sha256": "83d76498a88565bf2e7c4a62a91716174f3c1c36f93bf4cfa6f490504208f125",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

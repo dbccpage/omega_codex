@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `GAP`  
 > **UUID**: `df25fd2a-a9a7-58b1-880a-f11321a15b8d`  
 > **Parent Derivation(s)**: TFQ-0292  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`lean4/WitnessedDifference/WdpBatch5.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch5` (`fm/lean/WitnessedDifference/WdpBatch5.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/core.py` (`GaussianRational.inverse`)  
 
 ---
@@ -63,8 +63,8 @@ Establish non-invertibility of $1+i$ in $\mathbb{Z}[i]$ and classify orthogonal 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch5`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch5.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch5Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch5.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch5Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch5.gaussian_int_one_plus_i_not_invertible`

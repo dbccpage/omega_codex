@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeTwo/V6Cyclotomic.lean",
+      "file": "fm/lean/Math/Reasoning/GradeTwo/V6Cyclotomic.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.V6Cyclotomic",
       "receipt_path": "dag/derivations/integration/grade_two_nine_row_follow_up/v6/V6Cyclotomic.json",

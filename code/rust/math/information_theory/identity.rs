@@ -1,5 +1,5 @@
 //! Spine rung 6, identity of presentations: an exhaustive census over small finite
-//! presentations, matched to `lean4/WitnessedDifference/PresentationIdentity.lean`
+//! presentations, matched to `fm/lean/Math/WitnessedDifference/PresentationIdentity.lean`
 //! (DER-700, DER-701).
 //!
 //! A finite presentation has carrier `0..n`, readouts `0..m`, a readout table

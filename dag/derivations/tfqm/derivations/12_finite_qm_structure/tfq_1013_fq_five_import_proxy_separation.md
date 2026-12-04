@@ -30,8 +30,8 @@ QM-219; paper s13.8.2 corrects the proposed five-import boundary: not proved ind
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FiniteQM.lean::five_import_mutual_independence`
-- `lean4/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
+- `fm/lean/FiniteQM.lean::five_import_mutual_independence`
+- `fm/lean/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
 
 ### Rust Certifiers
 - `external:sha256:73ff1307c7f46b2f7648dd055f2db749abcaa4b8ab76c43fa35099fb1cd20ed4::evaluate_qm219_foundational_derivation_closure`

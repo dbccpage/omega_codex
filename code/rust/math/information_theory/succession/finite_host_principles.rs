@@ -1,6 +1,6 @@
 //! DER-16120 (`FINITE-HOST-PRINCIPLES`).
 //!
-//! Finite census of `lean4/WitnessedDifference/FiniteHostPrinciples.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/FiniteHostPrinciples.lean`.
 //! The Lean file is not changed. `finite_comprehension_iff_em` stays there:
 //! a decidable bit on `Fin n` is not excluded middle for every proposition.
 //! `diagonal_total_unique` stays there: its premise is excluded middle for an

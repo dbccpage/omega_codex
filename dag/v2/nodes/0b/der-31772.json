@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/ElementaryGradeOne.lean",
+      "file": "fm/lean/Math/Reasoning/ElementaryGradeOne.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ElementaryGradeOne",
       "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/ElementaryGradeOne.json",

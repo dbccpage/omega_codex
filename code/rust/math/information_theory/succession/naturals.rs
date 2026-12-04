@@ -1,7 +1,7 @@
 //! DER-500. The naturals recovered from succession, with the composition law priced.
 //!
 //! Mirrors the Lean module `WitnessedDifference.SuccessionNaturals`
-//! (`lean4/WitnessedDifference/SuccessionNaturals.lean`): `iter_bijective_iff`,
+//! (`fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean`): `iter_bijective_iff`,
 //! `boolRho_*`, `cycle_*`, `twoChain_*`, `loopSwap_*`, `plus_comm`,
 //! `plus_assoc_exists`, `plus_cancel_right`, `plus_conical`, `count_unique`,
 //! `forget_eq_iter`.

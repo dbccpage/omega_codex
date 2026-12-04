@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ExtensionCurvatureObstruction.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ExtensionCurvatureObstruction.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean",
       "sha256": "82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843",
       "language": "Lean 4"
     },
@@ -39,7 +39,7 @@
       "finite_cover_no_feasible"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ExtensionCurvatureObstruction.lean at sha256 82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean at sha256 82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -48,7 +48,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ExtensionCurvatureObstruction.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean",
         "sha256": "82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843"
       }
     ]
@@ -253,10 +253,69 @@
       "original_paths": [
         "lean4/Tfqm/ExtensionCurvatureObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1821,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean\",\n    \"sha256\": \"82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ExtensionCurvatureObstruction\",\n  \"symbols\": [\n    \"bianchi_closure_algebraic\",\n    \"bianchi_closure_zero\",\n    \"l1_sum_abs_eq_zero_iff\",\n    \"ExtensionObstruction\",\n    \"phi_le_mass\",\n    \"phi_nonneg\",\n    \"phi_eq_zero_iff\",\n    \"no_mu_vector_of_phi_pos\",\n    \"constUnitObstruction\",\n    \"constUnit_no_mu_vector\",\n    \"finite_cover_min_pos\",\n    \"W\",\n    \"W_lt_one\",\n    \"d6_floor_pos\",\n    \"no_mu_vector_at_d6_floor\",\n    \"feasibility_eq_one_iff\",\n    \"exists_min_on_compact\",\n    \"ExtensionObstruction.ofCompact\",\n    \"parseval_bianchi\",\n    \"continuous_curvature_mass\",\n    \"curvature_mass_attains_min_on_sphere\",\n    \"no_mu_vector_of_wall\",\n    \"no_fourth_mu_vector_T0\",\n    \"uniform_pos_of_pointwise_pos\",\n    \"finite_cover_no_feasible\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean at sha256 82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean\",\n      \"sha256\": \"82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean",
+          "sha256": "82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ExtensionCurvatureObstruction",
+        "symbols": [
+          "bianchi_closure_algebraic",
+          "bianchi_closure_zero",
+          "l1_sum_abs_eq_zero_iff",
+          "ExtensionObstruction",
+          "phi_le_mass",
+          "phi_nonneg",
+          "phi_eq_zero_iff",
+          "no_mu_vector_of_phi_pos",
+          "constUnitObstruction",
+          "constUnit_no_mu_vector",
+          "finite_cover_min_pos",
+          "W",
+          "W_lt_one",
+          "d6_floor_pos",
+          "no_mu_vector_at_d6_floor",
+          "feasibility_eq_one_iff",
+          "exists_min_on_compact",
+          "ExtensionObstruction.ofCompact",
+          "parseval_bianchi",
+          "continuous_curvature_mass",
+          "curvature_mass_attains_min_on_sphere",
+          "no_mu_vector_of_wall",
+          "no_fourth_mu_vector_T0",
+          "uniform_pos_of_pointwise_pos",
+          "finite_cover_no_feasible"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean at sha256 82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean",
+            "sha256": "82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843"
+          }
+        ]
+      },
+      "sha256": "a6fc79bb54dcec9e92f3f690b7a09bde45c1eb7bb7bf08dce8ccee62166929fe"
     }
   ],
-  "current_contract": "83541c463324f673c66f928372aab0b199aef0c13fd844455e166fc50e2dbba9",
-  "current_scoring": "76894e912e779aff76047f098e7b756366850b4e9943cb049bb785ae367b41af",
+  "current_contract": "a6fc79bb54dcec9e92f3f690b7a09bde45c1eb7bb7bf08dce8ccee62166929fe",
+  "current_scoring": "b722f6dc4d29fa1c619565a40677821d7855863bf85582e5175e10174621dc40",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -472,6 +531,57 @@
       "original_paths": [
         "lean4/Tfqm/ExtensionCurvatureObstruction.lean"
       ]
+    },
+    {
+      "bytes": 1197,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean\",\n    \"sha256\": \"82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 362,\n    \"size_bytes\": 19383,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean\",\n      \"sha256\": \"82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean",
+          "sha256": "82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 362,
+          "size_bytes": 19383,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/ExtensionCurvatureObstruction.lean",
+            "sha256": "82a12f19a2d0b66f8f0623de06031f586ba5055e448ab087db196639cce1b843"
+          }
+        ]
+      },
+      "sha256": "b722f6dc4d29fa1c619565a40677821d7855863bf85582e5175e10174621dc40"
     }
   ]
 }

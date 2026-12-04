@@ -41,14 +41,14 @@ These are plain Lean structures and total functions; no Mathlib import. Rows wit
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt`
 
 ### Rust Certifiers
 - *none*
@@ -76,11 +76,11 @@ These are plain Lean structures and total functions; no Mathlib import. Rows wit
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/DirectTM.lean:44-50`
-  - `lean4/AuthIncompleteness/DirectTM.lean:57-60`
-  - `lean4/AuthIncompleteness/DirectTM.lean:64-66`
-  - `lean4/AuthIncompleteness/DirectTM.lean:70-74`
-  - `lean4/AuthIncompleteness/DirectTM.lean:91-92`
-  - `lean4/AuthIncompleteness/DirectTM.lean:120-126`
-  - `lean4/AuthIncompleteness/DirectTM.lean:130-140`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:44-50`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:57-60`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:64-66`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:70-74`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:91-92`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:120-126`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:130-140`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:84-84`

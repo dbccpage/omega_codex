@@ -281,7 +281,7 @@
     {
       "id": "DER-05",
       "title": "Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination",
-      "lean_path": "lean4/ZeroEquivalence.lean",
+      "lean_path": "fm/lean/Studies/ZeroEquivalence.lean",
       "lean_module": "ZeroEquivalence",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd"
@@ -289,7 +289,7 @@
     {
       "id": "DER-11",
       "title": "Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)",
-      "lean_path": "lean4/RetentionAndRefusal.lean",
+      "lean_path": "fm/lean/RetentionAndRefusal.lean",
       "lean_module": "RetentionAndRefusal",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623"
@@ -305,7 +305,7 @@
     {
       "id": "DER-116",
       "title": "Parity Certificates for Contextuality on Context Lists, with Mermin-Peres, GHZ and Specker Tables",
-      "lean_path": "lean4/WitnessedDifference/ContextParityCertificates.lean",
+      "lean_path": "fm/lean/ContextParityCertificates.lean",
       "lean_module": "WitnessedDifference.ContextParityCertificates",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "4aaa24d123751aebe1e91a6f1017b9c1022a88eb"
@@ -313,7 +313,7 @@
     {
       "id": "DER-153",
       "title": "Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor",
-      "lean_path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean",
       "lean_module": "WitnessedDifference.FiberMinimaxAcceptor",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "cf0aefa621ee69870662f6961bce7c0f7ef73804"
@@ -321,7 +321,7 @@
     {
       "id": "DER-162",
       "title": "Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing",
-      "lean_path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "lean_path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "lean_module": "WitnessedDifference.EvaluatorGluingDefect",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238"
@@ -329,7 +329,7 @@
     {
       "id": "DER-164",
       "title": "Contextual Fraction Against Minimal Negative Mass on the Mermin p* and Q_{5/8} Tables, Decided on an Int Scale",
-      "lean_path": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean",
       "lean_module": "WitnessedDifference.CfNegativeMassFixtures",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "d4b21e2eb39bea711c593939001f128616518df1"
@@ -337,7 +337,7 @@
     {
       "id": "DER-201",
       "title": "Contextual Fraction in Certificate Form: Signed Extensions Pack to Weight 1-(m-1)N, CF <= 7 N_min Tables and Contextual L1 Defect Certificates",
-      "lean_path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/ContextualFractionCertificates.lean",
       "lean_module": "WitnessedDifference.ContextualFractionCertificates",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "79a579ce07f69ea929807e7301a7bb9193ba2be0"
@@ -345,7 +345,7 @@
     {
       "id": "DER-208",
       "title": "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking",
-      "lean_path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean",
       "lean_module": "WitnessedDifference.PrefixEndpointAdmissibility",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662"
@@ -353,7 +353,7 @@
     {
       "id": "DER-219",
       "title": "Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder",
-      "lean_path": "lean4/WitnessedDifference/DecoderMinimax.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/DecoderMinimax.lean",
       "lean_module": "WitnessedDifference.DecoderMinimax",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "69aff800a997fa0f3dd9a613b464349ec23536c1"
@@ -361,7 +361,7 @@
     {
       "id": "DER-344",
       "title": "Finite Path Sums: Composition over a Supplied List of Middle Configurations and a Noncancelling Two-Configuration Sign Fixture",
-      "lean_path": "lean4/WitnessedDifference/PathSum.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
       "lean_module": "WitnessedDifference.PathSum",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "75ffd71cccc2617ed97a8eccd7a99afb5e666e7e"
@@ -369,7 +369,7 @@
     {
       "id": "DER-9101",
       "title": "LGGR I C1: evaluated kernel composition on independent complete finite corpora",
-      "lean_path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
       "lean_module": "WitnessedDifference.LggrIKernelComposition",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2"
@@ -377,7 +377,7 @@
     {
       "id": "DER-9125",
       "title": "Local epsilon-delta calculus over an ordered field",
-      "lean_path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
       "lean_module": "WitnessedDifference.LocalCalculus",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "1ccad696fa6cdfc3d94f881f206b5fc46a348f88"
@@ -385,7 +385,7 @@
     {
       "id": "DER-9126",
       "title": "LGGR F2: derivative and necessary interior condition",
-      "lean_path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "lean_path": "fm/lean/Math/WitnessedDifference/ActivationScore.lean",
       "lean_module": "WitnessedDifference.ActivationScore",
       "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
       "git_blob": "b681e0c055c07bf4bd3494c32d4f6e760268e5b7"

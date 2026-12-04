@@ -3,7 +3,7 @@
     {
       "content_sha256": "9dc4e6d5eb8225eb8816b6ea45e18a2b4ea690ff83999d89ecc1d834a9d546dd",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SquareOne.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SquareOne.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16467. Recovered claim (medium value): Pauli X is self-adjoint, X^2=I, and X = (+1)P+ + (-1)P- with P± = (I±X)/2 a complete PVM; [[0,-1],[1,0]] has no real split. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SquareOne.lean (sha256 9dc4e6d5eb82), pos_square_one, pos_spectral, pos_complete. A check exists (level_engine/SquareOne.lean:pos_spectral) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "efa7156e75b2b1c33a046e1a043e29a19680e1a74d3924f4934f9698463d7650",
+  "statement": "Discharged by DER-16467. Recovered claim (medium value): Pauli X is self-adjoint, X^2=I, and X = (+1)P+ + (-1)P- with P± = (I±X)/2 a complete PVM; [[0,-1],[1,0]] has no real split. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SquareOne.lean (sha256 9dc4e6d5eb82), pos_square_one, pos_spectral, pos_complete. A check exists (level_engine/SquareOne.lean:pos_spectral) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "60ecc8d08ea5c386304bfd48919b4737f6dfd12cd90fffb26f85e8a1af23b378",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

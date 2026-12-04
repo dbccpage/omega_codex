@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FermionGinCore.lean",
+  "artifact": "fm/lean/Tfqm/FermionGinCore.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FermionGinCore.lean",
+      "path": "fm/lean/Tfqm/FermionGinCore.lean",
       "sha256": "a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "invalid_gin_routes_to_closure_failure"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FermionGinCore.lean at sha256 a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/FermionGinCore.lean at sha256 a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,7 +36,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FermionGinCore.lean",
+        "path": "fm/lean/Tfqm/FermionGinCore.lean",
         "sha256": "a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1"
       }
     ]
@@ -173,10 +173,57 @@
       "original_paths": [
         "lean4/Tfqm/FermionGinCore.lean"
       ]
+    },
+    {
+      "bytes": 1448,
+      "original_paths": [
+        "fm/lean/Tfqm/FermionGinCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/FermionGinCore.lean\",\n    \"sha256\": \"a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FermionGinCore\",\n  \"symbols\": [\n    \"SignedWeight\",\n    \"is_exact_involution_partner\",\n    \"involution_pair_cancels_sign\",\n    \"MajoranaIndex\",\n    \"MajoranaBond\",\n    \"is_bulk_kitaev_bond\",\n    \"edge_mode_1_not_in_bulk\",\n    \"edge_mode_2L_not_in_bulk\",\n    \"TerminalRoute\",\n    \"evaluate_gin_fermion_recovery\",\n    \"exact_gin_cancellation_routes_to_repair\",\n    \"residual_sign_routes_to_refusal\",\n    \"invalid_gin_routes_to_closure_failure\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/FermionGinCore.lean at sha256 a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/FermionGinCore.lean\",\n      \"sha256\": \"a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/FermionGinCore.lean",
+          "sha256": "a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FermionGinCore",
+        "symbols": [
+          "SignedWeight",
+          "is_exact_involution_partner",
+          "involution_pair_cancels_sign",
+          "MajoranaIndex",
+          "MajoranaBond",
+          "is_bulk_kitaev_bond",
+          "edge_mode_1_not_in_bulk",
+          "edge_mode_2L_not_in_bulk",
+          "TerminalRoute",
+          "evaluate_gin_fermion_recovery",
+          "exact_gin_cancellation_routes_to_repair",
+          "residual_sign_routes_to_refusal",
+          "invalid_gin_routes_to_closure_failure"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/FermionGinCore.lean at sha256 a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/FermionGinCore.lean",
+            "sha256": "a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1"
+          }
+        ]
+      },
+      "sha256": "e468cc44d76c964fe1281f9ef4b018d31b7d709509212ace1317a01bf3e04b29"
     }
   ],
-  "current_contract": "50237fc10f7a8b8a780b003d14273dc8a34a616d2d3d963dca3c77ab07cb7627",
-  "current_scoring": "25650e33c7816b3e2935eea3be438c0174ad10d1d362d795487bb53df166e6f6",
+  "current_contract": "e468cc44d76c964fe1281f9ef4b018d31b7d709509212ace1317a01bf3e04b29",
+  "current_scoring": "3f6ca646cde048810109e72ccc5f8e5e349066ad852d4f516269ab9dfb30e965",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -333,6 +380,57 @@
       "original_paths": [
         "lean4/Tfqm/FermionGinCore.lean"
       ]
+    },
+    {
+      "bytes": 1146,
+      "original_paths": [
+        "fm/lean/Tfqm/FermionGinCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/FermionGinCore.lean\",\n    \"sha256\": \"a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 82,\n    \"size_bytes\": 2208,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/FermionGinCore.lean\",\n      \"sha256\": \"a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/FermionGinCore.lean",
+          "sha256": "a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 82,
+          "size_bytes": 2208,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/FermionGinCore.lean",
+            "sha256": "a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1"
+          }
+        ]
+      },
+      "sha256": "3f6ca646cde048810109e72ccc5f8e5e349066ad852d4f516269ab9dfb30e965"
     }
   ]
 }

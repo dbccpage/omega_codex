@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "file": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrICountGap",
       "receipt_path": "dag/derivations/09_information/der_9106/evidence/lean.json",

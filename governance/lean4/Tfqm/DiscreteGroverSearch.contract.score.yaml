@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DiscreteGroverSearch.lean",
+  "artifact": "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DiscreteGroverSearch.lean",
+      "path": "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean",
       "sha256": "8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881",
       "language": "Lean 4"
     },
@@ -51,7 +51,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DiscreteGroverSearch.lean at sha256 8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteGroverSearch.lean at sha256 8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -60,7 +60,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DiscreteGroverSearch.lean",
+        "path": "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean",
         "sha256": "8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881"
       }
     ]
@@ -289,10 +289,81 @@
       "original_paths": [
         "lean4/Tfqm/DiscreteGroverSearch.lean"
       ]
+    },
+    {
+      "bytes": 1712,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DiscreteGroverSearch.lean\",\n    \"sha256\": \"8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DiscreteGroverSearch\",\n  \"symbols\": [\n    \"Quad3\",\n    \"qz\",\n    \"qone\",\n    \"qsqrt3\",\n    \"qadd\",\n    \"qsub\",\n    \"qmul\",\n    \"qsmul\",\n    \"Vec4\",\n    \"Mat4\",\n    \"dot4\",\n    \"mat4_mul_vec\",\n    \"v_uniform\",\n    \"v_target\",\n    \"R_oracle\",\n    \"D_tilde\",\n    \"grover_step\",\n    \"oracle_action\",\n    \"grover_one_step_exact\",\n    \"grover_target_isolation\",\n    \"eye4\",\n    \"mat4_mul\",\n    \"diffusion_squared\",\n    \"Vec2Q\",\n    \"rot2d\",\n    \"v0_state\",\n    \"rotation_to_target\",\n    \"S_rec\",\n    \"S_rec_step0\",\n    \"S_rec_step1\",\n    \"S_rec_step2\",\n    \"S_rec_step3\",\n    \"S_rec_step4\",\n    \"S_rec_step5\",\n    \"S_rec_step6\",\n    \"grover_periodicity_six\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteGroverSearch.lean at sha256 8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DiscreteGroverSearch.lean\",\n      \"sha256\": \"8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean",
+          "sha256": "8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DiscreteGroverSearch",
+        "symbols": [
+          "Quad3",
+          "qz",
+          "qone",
+          "qsqrt3",
+          "qadd",
+          "qsub",
+          "qmul",
+          "qsmul",
+          "Vec4",
+          "Mat4",
+          "dot4",
+          "mat4_mul_vec",
+          "v_uniform",
+          "v_target",
+          "R_oracle",
+          "D_tilde",
+          "grover_step",
+          "oracle_action",
+          "grover_one_step_exact",
+          "grover_target_isolation",
+          "eye4",
+          "mat4_mul",
+          "diffusion_squared",
+          "Vec2Q",
+          "rot2d",
+          "v0_state",
+          "rotation_to_target",
+          "S_rec",
+          "S_rec_step0",
+          "S_rec_step1",
+          "S_rec_step2",
+          "S_rec_step3",
+          "S_rec_step4",
+          "S_rec_step5",
+          "S_rec_step6",
+          "grover_periodicity_six",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DiscreteGroverSearch.lean at sha256 8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean",
+            "sha256": "8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881"
+          }
+        ]
+      },
+      "sha256": "e751edeb96562297febdc28fdacd2540e10879b8df0233992e35b46fb1d8014a"
     }
   ],
-  "current_contract": "47c01e88e517a5a9d4923409dcec54f1e946dff965d9e3b41bacb50f509f2a50",
-  "current_scoring": "d04abff59894efa1d1c85a06658bba4efe88e48f303acacfb5b55f9c597f5379",
+  "current_contract": "e751edeb96562297febdc28fdacd2540e10879b8df0233992e35b46fb1d8014a",
+  "current_scoring": "b052bb63b4e54378d9155400d64783296cc5b5ab5adae2dfc0f089e1be657d69",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -508,6 +579,57 @@
       "original_paths": [
         "lean4/Tfqm/DiscreteGroverSearch.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DiscreteGroverSearch.lean\",\n    \"sha256\": \"8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 155,\n    \"size_bytes\": 4891,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DiscreteGroverSearch.lean\",\n      \"sha256\": \"8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean",
+          "sha256": "8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 155,
+          "size_bytes": 4891,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DiscreteGroverSearch.lean",
+            "sha256": "8d737695e9e07595c93f4340e9a221f032cb477db69bf58aad28f2dcac402881"
+          }
+        ]
+      },
+      "sha256": "b052bb63b4e54378d9155400d64783296cc5b5ab5adae2dfc0f089e1be657d69"
     }
   ]
 }

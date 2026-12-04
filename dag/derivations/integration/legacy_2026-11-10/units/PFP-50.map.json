@@ -273,7 +273,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:matching_certificate_is_optimal"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:matching_certificate_is_optimal"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the same contract over Int (dual_certificate_lower_bound plus matching_certificate_is_optimal, DER-51); the Q version follows by scaling."
@@ -290,7 +290,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean:checkProof_sound"
+    "ref": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean:checkProof_sound"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the duality theorem but no executable Bool checker for it. A checker with a soundness proof follows the ExecutableReasoning pattern."

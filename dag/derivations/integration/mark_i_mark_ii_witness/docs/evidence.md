@@ -20,7 +20,7 @@ These links are documentation context. They are not derivation edges, and this p
 | OWE-07 | OWED, `OPEN_PROOF_OBLIGATION` | Internal witness acquisition on a supplied carrier is a later operational debt. | O1 is earlier than that carrier. This paper does not replace OWE-07. |
 | DER-250 | DERIVED, `LEAN4_AND_RUST_VERIFIED` | No declared observation is distinguished from a policy that reports no separation, under the state and history that theorem assumes. | Those assumptions remain in force. The Mark note does not discharge them. |
 
-`same_local_identity_different_recurrence` in `lean4/IncidenceIdentity.lean` is the existing split between local inequality and recurrence. P8 is a smaller model with the same moral. The incidence note's Lean theorems are not re-checked in this paper's `lake build`. Their axiom table is in that note: `same_local_identity_different_recurrence` is listed with no axioms.
+`same_local_identity_different_recurrence` in `fm/lean/IncidenceIdentity.lean` is the existing split between local inequality and recurrence. P8 is a smaller model with the same moral. The incidence note's Lean theorems are not re-checked in this paper's `lake build`. Their axiom table is in that note: `same_local_identity_different_recurrence` is listed with no axioms.
 
 ## Owed items that are not new nodes
 

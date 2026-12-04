@@ -55,7 +55,7 @@
    "kind": "audit", "status": "prose_only",
    "source": "pfp/infrastructure/tower_evidence/level_engine/v1/bindings/generated/qlevels.json:levels",
    "admissions": ["quick-win lists from W2-C03 s4.10 and W2-DC s3.4", "sealed commit 77ad2a78"],
-   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"},
+   "omega_counterpart": {"kind": "lean_decl", "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"},
    "verdict": "INTEGRATE_DOC",
    "reason": "Records which MSS rows have no sealed witness; 12/20 tie to Omega's duration-under-changing rung (DER-73). Ledger note, not code."},
   {"id": "PFP-29/g013-interchange-by-rfl",

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/PhaseKernels/ClassicalBranchResidual.lean",
+  "artifact": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/PhaseKernels/ClassicalBranchResidual.lean",
+      "path": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
       "sha256": "12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098",
       "language": "Lean 4"
     },
@@ -143,7 +143,7 @@
       "finite_dirichlet_first_order_zero_iff"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/PhaseKernels/ClassicalBranchResidual.lean at sha256 12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098.",
+      "Source identity and static declaration census bound to fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean at sha256 12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -152,13 +152,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/PhaseKernels/ClassicalBranchResidual.lean",
+        "path": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
         "sha256": "12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098"
       }
     ]
   },
-  "current_contract": "edae07498a962f9251f27f3b1cff4e2c13db8191eb92139a15630f4967549904",
-  "current_scoring": "9fe9c1b46e53e2630da169d815721eb90adb484965dde2189fbe6fb262b5765d",
+  "current_contract": "5524ff361dcc4181cea1f690c141edd52ef671257a567153a39020a3c3fdd4ee",
+  "current_scoring": "ebd892a1120fe97942cd98c668326a566f7889581c3a3a7263c336c117b9e8c6",
   "contract_history": [
     {
       "sha256": "edae07498a962f9251f27f3b1cff4e2c13db8191eb92139a15630f4967549904",
@@ -322,6 +322,169 @@
       "original_paths": [
         "lean4/PhaseKernels/ClassicalBranchResidual.lean"
       ]
+    },
+    {
+      "bytes": 3482,
+      "original_paths": [
+        "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean\",\n    \"sha256\": \"12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:PhaseKernels:ClassicalBranchResidual\",\n  \"symbols\": [\n    \"ofInt_add\",\n    \"ofInt_mul\",\n    \"nat_cast_mul_Q\",\n    \"qReal\",\n    \"qImag\",\n    \"gsub\",\n    \"gadd_assoc\",\n    \"gadd_comm\",\n    \"gadd_zero\",\n    \"gzero_add\",\n    \"gadd_neg\",\n    \"gmul_comm\",\n    \"gmul_zero\",\n    \"gzero_mul\",\n    \"gmul_add\",\n    \"gadd_mul\",\n    \"gmul_neg\",\n    \"gneg_mul\",\n    \"qReal_ne_zero\",\n    \"finSum\",\n    \"QiDiffAlg\",\n    \"sub\",\n    \"smul\",\n    \"zero_add\",\n    \"add_left_cancel\",\n    \"neg_unique\",\n    \"mul_zero\",\n    \"zero_mul\",\n    \"one_mul\",\n    \"add_mul\",\n    \"mul_neg\",\n    \"neg_mul\",\n    \"neg_neg\",\n    \"neg_add\",\n    \"neg_zero\",\n    \"ofQi_zero\",\n    \"ofQi_neg\",\n    \"smul_zero_right\",\n    \"smul_zero_left\",\n    \"smul_one\",\n    \"smul_neg_left\",\n    \"smul_neg_right\",\n    \"smul_add\",\n    \"add_smul\",\n    \"smul_smul\",\n    \"smul_mul_assoc\",\n    \"mul_smul_comm\",\n    \"dt_zero\",\n    \"dx_zero\",\n    \"dt_one\",\n    \"dx_one\",\n    \"dt_smul\",\n    \"dx_smul\",\n    \"dt_sq\",\n    \"dx_sq\",\n    \"finSum_add\",\n    \"finSum_mul\",\n    \"finSum_smul\",\n    \"finSum_zero\",\n    \"finSum_congr\",\n    \"ihbar\",\n    \"ihbarHalf\",\n    \"iInvhbar\",\n    \"invmG\",\n    \"inv2mG\",\n    \"kinG\",\n    \"fluxG\",\n    \"lap\",\n    \"gradDot\",\n    \"hjRes\",\n    \"contRes\",\n    \"schrodRes\",\n    \"PhaseFactor\",\n    \"two_ne_zero_Q\",\n    \"g_ihbar_iInvhbar\",\n    \"g_ihbarHalf_two\",\n    \"g_kin_iInvhbar\",\n    \"g_kin_two_iInvhbar\",\n    \"g_flux_iInvhbar\",\n    \"g_ihbarHalf_invm\",\n    \"time_term_split\",\n    \"space_coord_split\",\n    \"branch_residual_identity\",\n    \"classical_branch_residual\",\n    \"theorem_A_harmonic_iff\",\n    \"quantumPot\",\n    \"theorem_B_madelung\",\n    \"fisher_el_matches_quantum_potential\",\n    \"gaussian_rest_residual_general\",\n    \"SeriesQi\",\n    \"sumG\",\n    \"sumG_add\",\n    \"sumG_mul_left\",\n    \"sumG_mul_right\",\n    \"sumG_zero\",\n    \"sumG_swap\",\n    \"sumG_congr\",\n    \"sumG_single\",\n    \"szero\",\n    \"sone\",\n    \"sadd\",\n    \"sneg\",\n    \"sofQi\",\n    \"smulS\",\n    \"sderiv\",\n    \"sx\",\n    \"sdxTwist\",\n    \"smulS_comm\",\n    \"smulS_one\",\n    \"smulS_add\",\n    \"smulS_assoc\",\n    \"sderiv_add\",\n    \"sderiv_ofQi\",\n    \"sderiv_mul\",\n    \"seriesDiffAlg\",\n    \"factNat\",\n    \"factNat_pos\",\n    \"factNat_ne_zero_Q\",\n    \"powQ\",\n    \"gaussSeries\",\n    \"sderiv_sx\",\n    \"smulS_sx\",\n    \"smulS_ofQi\",\n    \"gaussSeries_deriv\",\n    \"series_gaussian_rest_origin_ratio\",\n    \"localDirichlet\",\n    \"discreteLap\",\n    \"finite_dirichlet_step\",\n    \"finite_dirichlet_first_order_zero_iff\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean at sha256 12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean\",\n      \"sha256\": \"12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
+          "sha256": "12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:PhaseKernels:ClassicalBranchResidual",
+        "symbols": [
+          "ofInt_add",
+          "ofInt_mul",
+          "nat_cast_mul_Q",
+          "qReal",
+          "qImag",
+          "gsub",
+          "gadd_assoc",
+          "gadd_comm",
+          "gadd_zero",
+          "gzero_add",
+          "gadd_neg",
+          "gmul_comm",
+          "gmul_zero",
+          "gzero_mul",
+          "gmul_add",
+          "gadd_mul",
+          "gmul_neg",
+          "gneg_mul",
+          "qReal_ne_zero",
+          "finSum",
+          "QiDiffAlg",
+          "sub",
+          "smul",
+          "zero_add",
+          "add_left_cancel",
+          "neg_unique",
+          "mul_zero",
+          "zero_mul",
+          "one_mul",
+          "add_mul",
+          "mul_neg",
+          "neg_mul",
+          "neg_neg",
+          "neg_add",
+          "neg_zero",
+          "ofQi_zero",
+          "ofQi_neg",
+          "smul_zero_right",
+          "smul_zero_left",
+          "smul_one",
+          "smul_neg_left",
+          "smul_neg_right",
+          "smul_add",
+          "add_smul",
+          "smul_smul",
+          "smul_mul_assoc",
+          "mul_smul_comm",
+          "dt_zero",
+          "dx_zero",
+          "dt_one",
+          "dx_one",
+          "dt_smul",
+          "dx_smul",
+          "dt_sq",
+          "dx_sq",
+          "finSum_add",
+          "finSum_mul",
+          "finSum_smul",
+          "finSum_zero",
+          "finSum_congr",
+          "ihbar",
+          "ihbarHalf",
+          "iInvhbar",
+          "invmG",
+          "inv2mG",
+          "kinG",
+          "fluxG",
+          "lap",
+          "gradDot",
+          "hjRes",
+          "contRes",
+          "schrodRes",
+          "PhaseFactor",
+          "two_ne_zero_Q",
+          "g_ihbar_iInvhbar",
+          "g_ihbarHalf_two",
+          "g_kin_iInvhbar",
+          "g_kin_two_iInvhbar",
+          "g_flux_iInvhbar",
+          "g_ihbarHalf_invm",
+          "time_term_split",
+          "space_coord_split",
+          "branch_residual_identity",
+          "classical_branch_residual",
+          "theorem_A_harmonic_iff",
+          "quantumPot",
+          "theorem_B_madelung",
+          "fisher_el_matches_quantum_potential",
+          "gaussian_rest_residual_general",
+          "SeriesQi",
+          "sumG",
+          "sumG_add",
+          "sumG_mul_left",
+          "sumG_mul_right",
+          "sumG_zero",
+          "sumG_swap",
+          "sumG_congr",
+          "sumG_single",
+          "szero",
+          "sone",
+          "sadd",
+          "sneg",
+          "sofQi",
+          "smulS",
+          "sderiv",
+          "sx",
+          "sdxTwist",
+          "smulS_comm",
+          "smulS_one",
+          "smulS_add",
+          "smulS_assoc",
+          "sderiv_add",
+          "sderiv_ofQi",
+          "sderiv_mul",
+          "seriesDiffAlg",
+          "factNat",
+          "factNat_pos",
+          "factNat_ne_zero_Q",
+          "powQ",
+          "gaussSeries",
+          "sderiv_sx",
+          "smulS_sx",
+          "smulS_ofQi",
+          "gaussSeries_deriv",
+          "series_gaussian_rest_origin_ratio",
+          "localDirichlet",
+          "discreteLap",
+          "finite_dirichlet_step",
+          "finite_dirichlet_first_order_zero_iff"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean at sha256 12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
+            "sha256": "12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098"
+          }
+        ]
+      },
+      "sha256": "5524ff361dcc4181cea1f690c141edd52ef671257a567153a39020a3c3fdd4ee"
     }
   ],
   "scoring_history": [
@@ -375,6 +538,57 @@
       "original_paths": [
         "lean4/PhaseKernels/ClassicalBranchResidual.lean"
       ]
+    },
+    {
+      "bytes": 1195,
+      "original_paths": [
+        "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean\",\n    \"sha256\": \"12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1430,\n    \"size_bytes\": 65689,\n    \"theorem_count\": 91,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 129\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean\",\n      \"sha256\": \"12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
+          "sha256": "12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1430,
+          "size_bytes": 65689,
+          "theorem_count": 91,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 129
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean",
+            "sha256": "12938048b551200fd59e9c7642ba43fcf1a823629b54ad12c726cbad6b298098"
+          }
+        ]
+      },
+      "sha256": "ebd892a1120fe97942cd98c668326a566f7889581c3a3a7263c336c117b9e8c6"
     }
   ]
 }

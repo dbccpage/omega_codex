@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `349b83a3-f150-52fd-8638-4d3ca39deced`  
 > **Parent Derivation(s)**: TFQ-0585  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`lean4/WitnessedDifference/WdpBatch6.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch6` (`fm/lean/WitnessedDifference/WdpBatch6.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/discrete_gauge_and_topology.py` (`toric_star_syndrome_sum`)  
 
 ---
@@ -62,8 +62,8 @@ Establish star syndrome zero-sum law, tree error injectivity, and homological cy
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch6`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch6.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch6Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch6.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch6Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch6.toric_completion_criterion_iff`

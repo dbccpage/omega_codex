@@ -89,8 +89,8 @@ def original_accounts(root, graph, rows, entries, archives):
                 and row["reviewed_ranges"]==[[1,len(raw.decode("utf-8-sig").splitlines())]],name)
         texts[name] = {"sha256":digest(raw),"reader_lines":entry["lines"],"revision":entry["revision"],
                        "git_blob":entry["git_blob"]}
-    owners = ["lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
-              "lean4/WitnessedDifference/PointedInitiality.lean", "lean4/Research/UnnamedStructure/C6/Rebuild.lean",
+    owners = ["fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+              "fm/lean/PointedInitiality.lean", "fm/lean/Research/UnnamedStructure/C6/Rebuild.lean",
               "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean"]
     sources = {k:checked(rows[k]) for k in owners}
     require(b"def orient (p : U0) (a : p.H) : PtdRel" in sources[owners[0]] and

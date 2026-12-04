@@ -6,7 +6,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrIEvaluatorResidual"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
         "LggrD2Mutant.lean",
     )
 };
@@ -88,7 +88,7 @@ fn d2_source_proof_reuse_and_custody() {
                 .to_string()
         })
         .collect();
-    let target = norm("lean4/WitnessedDifference/LggrIEvaluatorResidual.lean");
+    let target = norm("fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean");
     let start = target.find("namespace Source\n").unwrap() + "namespace Source\n".len();
     let end = target.find("\nend Source").unwrap();
     assert_eq!(parts.join("\n\n"), target[start..end].trim());

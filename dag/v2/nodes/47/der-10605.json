@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+      "file": "fm/lean/CognitiveWarfare/CapabilityAdequacy.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.CapabilityAdequacy",
       "receipt_path": "dag/derivations/cw_migration/evidence/capability_adequacy_verification.json",

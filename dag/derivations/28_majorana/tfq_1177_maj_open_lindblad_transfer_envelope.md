@@ -31,11 +31,11 @@ Decided integer comparisons at T = 1, 2 and 3 of f(T) = 4 + T^3 against 3 T^2 in
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_one`
-- `lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_two`
-- `lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_three`
-- `lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_positive`
-- `lean4/MajoranaOpenLindbladTransferEnvelope.lean::defect_zero_below_envelope`
+- `fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_one`
+- `fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_two`
+- `fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_three`
+- `fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_positive`
+- `fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::defect_zero_below_envelope`
 
 ### Rust Certifiers
 - *none*

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `697ef27a-2657-5622-95f6-ac386aa55de7`  
 > **Parent Derivation(s)**: TFQ-0633  
-> **Lean 4 Correspondence**: `WitnessedDifference.GenesisConstruction` (`lean4/WitnessedDifference/GenesisConstruction.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.GenesisConstruction` (`fm/lean/WitnessedDifference/GenesisConstruction.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/genesis_construction.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GenesisConstruction`
-- **Source File**: `lean4/WitnessedDifference/GenesisConstruction.lean`
+- **Source File**: `fm/lean/WitnessedDifference/GenesisConstruction.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.GenesisConstruction.accepted_replay_has_typed_history`

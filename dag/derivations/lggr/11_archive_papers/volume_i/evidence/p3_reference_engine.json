@@ -94,7 +94,7 @@
       {
         "theorem": "WitnessedDifference.LggrIFiveTrace.B2_exact_rates",
         "module": "WitnessedDifference.LggrIFiveTrace",
-        "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
         "sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
         "source_matches": true,
         "registered": true
@@ -102,7 +102,7 @@
       {
         "theorem": "WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition",
         "module": "WitnessedDifference.LggrIKernelComposition",
-        "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
         "sha256": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
         "source_matches": true,
         "registered": true
@@ -110,7 +110,7 @@
       {
         "theorem": "WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier",
         "module": "WitnessedDifference.LggrIEvaluatorResidual",
-        "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
         "sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
         "source_matches": true,
         "registered": true
@@ -118,7 +118,7 @@
       {
         "theorem": "WitnessedDifference.LggrIFullResidual.pointwise_four_term",
         "module": "WitnessedDifference.LggrIFullResidual",
-        "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIFullResidual.lean",
         "sha256": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820",
         "source_matches": true,
         "registered": true
@@ -126,7 +126,7 @@
       {
         "theorem": "WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero",
         "module": "WitnessedDifference.LggrICancellation",
-        "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
         "sha256": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
         "source_matches": true,
         "registered": true
@@ -134,7 +134,7 @@
       {
         "theorem": "WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition",
         "module": "WitnessedDifference.LggrIMetricDefinitions",
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "source_matches": true,
         "registered": true
@@ -142,7 +142,7 @@
       {
         "theorem": "WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions",
         "module": "WitnessedDifference.LggrIMetricDefinitions",
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "source_matches": true,
         "registered": true
@@ -150,7 +150,7 @@
       {
         "theorem": "WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum",
         "module": "WitnessedDifference.LggrICountGap",
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
         "source_matches": true,
         "registered": true
@@ -158,7 +158,7 @@
       {
         "theorem": "WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global",
         "module": "WitnessedDifference.LggrILocalDashboard",
-        "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "path": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
         "sha256": "930a24cf46ee3622a7467dd650467301c5101510c17cb4768601f70aa8261c92",
         "source_matches": true,
         "registered": true
@@ -166,7 +166,7 @@
       {
         "theorem": "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel",
         "module": "WitnessedDifference.EvaluatorGluingDefect",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "source_matches": true,
         "registered": true
@@ -174,7 +174,7 @@
       {
         "theorem": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd",
         "module": "WitnessedDifference.EvaluatorGluingDefect",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "source_matches": true,
         "registered": true
@@ -182,7 +182,7 @@
       {
         "theorem": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
         "module": "WitnessedDifference.EvaluatorGluingDefect",
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "source_matches": true,
         "registered": true
@@ -190,7 +190,7 @@
       {
         "theorem": "WitnessedDifference.ProductOfExperts.normalized_total",
         "module": "WitnessedDifference.ProductOfExperts",
-        "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
         "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
         "source_matches": true,
         "registered": true
@@ -198,7 +198,7 @@
       {
         "theorem": "WitnessedDifference.ProductOfExperts.normalized_hard_veto",
         "module": "WitnessedDifference.ProductOfExperts",
-        "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
         "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
         "source_matches": true,
         "registered": true
@@ -206,7 +206,7 @@
       {
         "theorem": "WitnessedDifference.ProductOfExperts.disjoint_support_refused",
         "module": "WitnessedDifference.ProductOfExperts",
-        "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
         "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
         "source_matches": true,
         "registered": true
@@ -214,7 +214,7 @@
       {
         "theorem": "WitnessedDifference.LggrINgdExposure.E11_ngd_bounded_by_local_pass_count",
         "module": "WitnessedDifference.LggrINgdExposure",
-        "path": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+        "path": "fm/lean/WitnessedDifference/LggrINgdExposure.lean",
         "sha256": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67",
         "source_matches": true,
         "registered": true
@@ -222,7 +222,7 @@
       {
         "theorem": "WitnessedDifference.LggrIGlobalFailure.E18_global_failure_decomposition",
         "module": "WitnessedDifference.LggrIGlobalFailure",
-        "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
         "sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
         "source_matches": true,
         "registered": true
@@ -230,7 +230,7 @@
       {
         "theorem": "WitnessedDifference.LggrIGlobalFailure.source_guarded_strict_gap",
         "module": "WitnessedDifference.LggrIGlobalFailure",
-        "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
         "sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
         "source_matches": true,
         "registered": true
@@ -238,7 +238,7 @@
       {
         "theorem": "WitnessedDifference.ExpertAggregation.hard_iff_all",
         "module": "WitnessedDifference.ExpertAggregation",
-        "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "path": "fm/lean/WitnessedDifference/ExpertAggregation.lean",
         "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
         "source_matches": true,
         "registered": true
@@ -246,7 +246,7 @@
       {
         "theorem": "WitnessedDifference.ExpertAggregation.hard_accept_implies_vote",
         "module": "WitnessedDifference.ExpertAggregation",
-        "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "path": "fm/lean/WitnessedDifference/ExpertAggregation.lean",
         "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
         "source_matches": true,
         "registered": true
@@ -254,7 +254,7 @@
       {
         "theorem": "WitnessedDifference.ExpertAggregation.score_scaled",
         "module": "WitnessedDifference.ExpertAggregation",
-        "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "path": "fm/lean/WitnessedDifference/ExpertAggregation.lean",
         "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
         "source_matches": true,
         "registered": true

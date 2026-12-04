@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `6aab49a3-6399-5d04-aad5-f3d105f3e431`  
 > **Parent Derivation(s)**: TFQ-0635  
-> **Lean 4 Correspondence**: `WitnessedDifference.LegacyObserverAdapters` (`lean4/WitnessedDifference/LegacyObserverAdapters.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.LegacyObserverAdapters` (`fm/lean/WitnessedDifference/LegacyObserverAdapters.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/legacy_adapters.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.LegacyObserverAdapters`
-- **Source File**: `lean4/WitnessedDifference/LegacyObserverAdapters.lean`
+- **Source File**: `fm/lean/WitnessedDifference/LegacyObserverAdapters.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.LegacyObserverAdapters.repair_invariance_iff_annihilates`

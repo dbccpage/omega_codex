@@ -3,7 +3,7 @@
     {
       "content_sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24636. Recovered claim (low value): Diagnostic local green is not acceptance authority Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean (sha256 b0e9523436f1), diagnostic_local_green_not_acceptance_authority. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:diagnostic_local_green_not_acceptance_authority) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b94d45452f553bb3f51ce11730f62aa1415968a84c5a439559b9d52e1e16384b",
+  "statement": "Discharged by DER-24636. Recovered claim (low value): Diagnostic local green is not acceptance authority Read in fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean (sha256 b0e9523436f1), diagnostic_local_green_not_acceptance_authority. A check exists (papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean:diagnostic_local_green_not_acceptance_authority) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "86129ee26105aeb67bf23ed0cbdd4aaf31d2bf03b19b5168394596dfaa4076a1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

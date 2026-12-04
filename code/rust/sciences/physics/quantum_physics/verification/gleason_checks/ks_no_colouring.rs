@@ -1,4 +1,4 @@
-//! The finite Kochen-Specker hypergraph of `lean4/BornGaussianRationalNoColouring.lean`, read
+//! The finite Kochen-Specker hypergraph of `fm/lean/BornGaussianRationalNoColouring.lean`, read
 //! back from the Lean source and replayed in exact arithmetic.
 //!
 //! AuthorityEffect: None. This replays the one Lean proof text it reads: every pair and triple
@@ -18,7 +18,7 @@ use std::collections::{BTreeSet, HashMap, HashSet};
 use std::path::Path;
 
 /// The Lean file this module reads, relative to the repository root.
-pub const LEAN_FILE: &str = "lean4/BornGaussianRationalNoColouring.lean";
+pub const LEAN_FILE: &str = "fm/lean/BornGaussianRationalNoColouring.lean";
 
 type IV = (i64, i64, i64);
 type Frame = (IV, IV, IV);

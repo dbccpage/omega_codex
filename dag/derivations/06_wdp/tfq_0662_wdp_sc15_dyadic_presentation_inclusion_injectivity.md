@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `bc0789ce-f6b3-5422-b12f-80c1e65ad61b`  
 > **Parent Derivation(s)**: TFQ-0661  
-> **Lean 4 Correspondence**: `WitnessedDifference.DyadicPresentation` (`lean4/WitnessedDifference/DyadicPresentation.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.DyadicPresentation` (`fm/lean/WitnessedDifference/DyadicPresentation.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/dyadic_presentation.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DyadicPresentation`
-- **Source File**: `lean4/WitnessedDifference/DyadicPresentation.lean`
+- **Source File**: `fm/lean/WitnessedDifference/DyadicPresentation.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.DyadicPresentation.order_positive`

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Myrheim-Meyer ordering fraction, tie-reporting dimension classifier, Hasse cover, and Mobius inversion (`DER-12612`). Mirrors `lean4/WitnessedDifference/MyrheimMeyer.lean`: - exact strict rela...",
+    "purpose": "Myrheim-Meyer ordering fraction, tie-reporting dimension classifier, Hasse cover, and Mobius inversion (`DER-12612`). Mirrors `fm/lean/Math/WitnessedDifference/MyrheimMeyer.lean`: - exact strict rela...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "rat_i64",
@@ -77,9 +77,51 @@
         ]
       },
       "sha256": "c538be905729ce65e3b91e7b003aa5509cefa6295e72d2347a0da67e9f95bd35"
+    },
+    {
+      "bytes": 1416,
+      "original_paths": [
+        "code/rust/src/spine/information/myrheim_meyer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/myrheim_meyer.rs\",\n    \"sha256\": \"1d8103b1d0a0f1ab8bcfc73881122a3163ebc063415b442a7a4e40b127138b8d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-myrheim_meyer.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Myrheim-Meyer ordering fraction, tie-reporting dimension classifier, Hasse cover, and Mobius inversion (`DER-12612`). Mirrors `fm/lean/Math/WitnessedDifference/MyrheimMeyer.lean`: - exact strict rela...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rat_i64\",\n    \"rat_frac\",\n    \"diamond_strict_count_enum\",\n    \"diamond_total_pairs\",\n    \"diamond_ordering_fraction_enum\",\n    \"diamond_ordering_fraction_closed\",\n    \"mm_reference_fraction\",\n    \"classify_dim\",\n    \"hasse_cover\",\n    \"transitive_closure\",\n    \"mobius_matrix_topological\",\n    \"zeta_matrix\",\n    \"assert_square_rel\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/myrheim_meyer.rs",
+          "sha256": "1d8103b1d0a0f1ab8bcfc73881122a3163ebc063415b442a7a4e40b127138b8d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-myrheim_meyer.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Myrheim-Meyer ordering fraction, tie-reporting dimension classifier, Hasse cover, and Mobius inversion (`DER-12612`). Mirrors `fm/lean/Math/WitnessedDifference/MyrheimMeyer.lean`: - exact strict rela...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rat_i64",
+          "rat_frac",
+          "diamond_strict_count_enum",
+          "diamond_total_pairs",
+          "diamond_ordering_fraction_enum",
+          "diamond_ordering_fraction_closed",
+          "mm_reference_fraction",
+          "classify_dim",
+          "hasse_cover",
+          "transitive_closure",
+          "mobius_matrix_topological",
+          "zeta_matrix",
+          "assert_square_rel"
+        ]
+      },
+      "sha256": "f164e1db772aac948293032d413a3c341de0ff774e2e316b243c2c9c693d249c"
     }
   ],
-  "current_contract": "c538be905729ce65e3b91e7b003aa5509cefa6295e72d2347a0da67e9f95bd35",
+  "current_contract": "f164e1db772aac948293032d413a3c341de0ff774e2e316b243c2c9c693d249c",
   "current_scoring": "74b0939b708e78ceb9de43474505759da34dcea77c940b0162899334dd0fab00",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/AQEval.lean",
+      "file": "fm/lean/Math/BookedPhase/AQEval.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.AQEval",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/aq_eval/evidence/lean.json",
@@ -129,8 +129,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/AQEval.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/AQEval.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Kernel (DER-9800).) An elimination evaluator eval for affine-quadratic Z4 phase sums over affine support rows equals the exact amplitude aqAmp (eval_correct), runs within (n + 1) * (size + n + 1) elimination steps (steps_le), and with the conversion from presentations gives an evaluator exact on every AQ presentation, so the booked kernel holds unconditionally for it (booked_exact). Exact quadratic Gauss-sum evaluation over F2 is classical. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "42430aa2d55e47585a57a48b9676761a2d03f684e09a7a6c7939dc1ee7104886",
+  "statement": "In fm/lean/Math/BookedPhase/AQEval.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/AQEval.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Kernel (DER-9800).) An elimination evaluator eval for affine-quadratic Z4 phase sums over affine support rows equals the exact amplitude aqAmp (eval_correct), runs within (n + 1) * (size + n + 1) elimination steps (steps_le), and with the conversion from presentations gives an evaluator exact on every AQ presentation, so the booked kernel holds unconditionally for it (booked_exact). Exact quadratic Gauss-sum evaluation over F2 is classical. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "83a036ac837e1e76103dd7cfd1e235536a4da64d54c09969b37f3eb18d072cad",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

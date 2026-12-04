@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/ExternalHosts/ActivationReal.lean",
+  "artifact": "fm/lean/ExternalHosts/ActivationReal.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/ExternalHosts/ActivationReal.lean",
+      "path": "fm/lean/ExternalHosts/ActivationReal.lean",
       "sha256": "70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b",
       "language": "Lean 4"
     },
@@ -28,7 +28,7 @@
       "default_mean_value"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/ExternalHosts/ActivationReal.lean at sha256 70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b.",
+      "Source identity and static declaration census bound to fm/lean/ExternalHosts/ActivationReal.lean at sha256 70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -37,13 +37,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/ExternalHosts/ActivationReal.lean",
+        "path": "fm/lean/ExternalHosts/ActivationReal.lean",
         "sha256": "70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b"
       }
     ]
   },
-  "current_contract": "36ceea19b6acc84a1cbcb3724ce88e7678c8c0f345929bb34f6c0337523470e9",
-  "current_scoring": "00428efcded62dbc5c59863f91a3c9d2153e6842def161de98151b5536438e6d",
+  "current_contract": "b34515921a9210d57eb0afebb65e572480b8d6df7098b5fa9d40881d39b758cd",
+  "current_scoring": "e570380d347718a0486c481148a9b71f956d49dfa275c8f336ffb5d7cb0d4cc6",
   "contract_history": [
     {
       "sha256": "36ceea19b6acc84a1cbcb3724ce88e7678c8c0f345929bb34f6c0337523470e9",
@@ -92,6 +92,54 @@
       "original_paths": [
         "lean4/ExternalHosts/ActivationReal.lean"
       ]
+    },
+    {
+      "bytes": 1368,
+      "original_paths": [
+        "fm/lean/ExternalHosts/ActivationReal.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ExternalHosts/ActivationReal.lean\",\n    \"sha256\": \"70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ExternalHosts:ActivationReal\",\n  \"symbols\": [\n    \"capability\",\n    \"rawDefect\",\n    \"defect\",\n    \"activation\",\n    \"default_unclipped\",\n    \"mag_eq\",\n    \"derivative_bridge\",\n    \"capRate\",\n    \"defectRate\",\n    \"component_derivatives\",\n    \"default_derivative\",\n    \"ordinary_derivative\",\n    \"real_mean_value\",\n    \"default_mean_value\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ExternalHosts/ActivationReal.lean at sha256 70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ExternalHosts/ActivationReal.lean\",\n      \"sha256\": \"70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ExternalHosts/ActivationReal.lean",
+          "sha256": "70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ExternalHosts:ActivationReal",
+        "symbols": [
+          "capability",
+          "rawDefect",
+          "defect",
+          "activation",
+          "default_unclipped",
+          "mag_eq",
+          "derivative_bridge",
+          "capRate",
+          "defectRate",
+          "component_derivatives",
+          "default_derivative",
+          "ordinary_derivative",
+          "real_mean_value",
+          "default_mean_value"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ExternalHosts/ActivationReal.lean at sha256 70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ExternalHosts/ActivationReal.lean",
+            "sha256": "70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b"
+          }
+        ]
+      },
+      "sha256": "b34515921a9210d57eb0afebb65e572480b8d6df7098b5fa9d40881d39b758cd"
     }
   ],
   "scoring_history": [
@@ -145,6 +193,57 @@
       "original_paths": [
         "lean4/ExternalHosts/ActivationReal.lean"
       ]
+    },
+    {
+      "bytes": 1165,
+      "original_paths": [
+        "fm/lean/ExternalHosts/ActivationReal.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ExternalHosts/ActivationReal.lean\",\n    \"sha256\": \"70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 106,\n    \"size_bytes\": 4819,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ExternalHosts/ActivationReal.lean\",\n      \"sha256\": \"70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ExternalHosts/ActivationReal.lean",
+          "sha256": "70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 106,
+          "size_bytes": 4819,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ExternalHosts/ActivationReal.lean",
+            "sha256": "70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b"
+          }
+        ]
+      },
+      "sha256": "e570380d347718a0486c481148a9b71f956d49dfa275c8f336ffb5d7cb0d4cc6"
     }
   ]
 }

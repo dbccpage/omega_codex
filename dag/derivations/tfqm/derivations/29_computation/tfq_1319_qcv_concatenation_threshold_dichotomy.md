@@ -31,15 +31,15 @@ GoesToZero is the epsilon form over Q; Diverges means eventually above every bou
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcConcatenation.lean::conc_closed`
-- `lean4/QcConcatenation.lean::conc_eq_div`
-- `lean4/QcConcatenation.lean::threshold_trichotomy`
-- `lean4/QcConcatenation.lean::goesToZero_iff_below_threshold`
-- `lean4/QcConcatenation.lean::sub_bound`
-- `lean4/QcConcatenation.lean::sub_half_bound`
-- `lean4/QcConcatenation.lean::super_bound`
-- `lean4/QcConcatenation.lean::super_diverges`
-- `lean4/QcConcatenation.lean::fixed_point`
+- `fm/lean/Math/Computation/QcConcatenation.lean::conc_closed`
+- `fm/lean/Math/Computation/QcConcatenation.lean::conc_eq_div`
+- `fm/lean/Math/Computation/QcConcatenation.lean::threshold_trichotomy`
+- `fm/lean/Math/Computation/QcConcatenation.lean::goesToZero_iff_below_threshold`
+- `fm/lean/Math/Computation/QcConcatenation.lean::sub_bound`
+- `fm/lean/Math/Computation/QcConcatenation.lean::sub_half_bound`
+- `fm/lean/Math/Computation/QcConcatenation.lean::super_bound`
+- `fm/lean/Math/Computation/QcConcatenation.lean::super_diverges`
+- `fm/lean/Math/Computation/QcConcatenation.lean::fixed_point`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc`

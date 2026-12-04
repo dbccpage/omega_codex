@@ -1329,7 +1329,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/CountingCost.lean",
+        "lean_file": "fm/lean/CountingCost.lean",
         "lean_module": "WitnessedDifference.CountingCost",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
         "lean_theorems": [
@@ -1368,7 +1368,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
+        "lean_file": "fm/lean/Math/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
         "lean_theorems": [
@@ -1407,7 +1407,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
+        "lean_file": "fm/lean/Math/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
         "lean_theorems": [
@@ -1442,7 +1442,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
+        "lean_file": "fm/lean/Math/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
         "lean_theorems": [
@@ -1482,7 +1482,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/ReadoutPlurality.lean",
+        "lean_file": "fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean",
         "lean_module": "WitnessedDifference.ReadoutPlurality",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_readout_plurality_verification.json",
         "lean_theorems": [
@@ -1525,7 +1525,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/BookkeepingObstruction.lean",
+        "lean_file": "fm/lean/Math/WitnessedDifference/BookkeepingObstruction.lean",
         "lean_module": "WitnessedDifference.BookkeepingObstruction",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bookkeeping_obstruction_verification.json",
         "lean_theorems": [
@@ -1565,7 +1565,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/TwoMoves.lean",
+        "lean_file": "fm/lean/Math/WitnessedDifference/TwoMoves.lean",
         "lean_module": "WitnessedDifference.TwoMoves",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json",
         "lean_theorems": [

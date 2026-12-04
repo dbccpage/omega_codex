@@ -10,7 +10,7 @@
     "rational": 128
   },
   "source_sha256_lf": {
-    "lean4/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
+    "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
     "code/rust/src/spine/information/lggr_kernel_composition.rs": "082f9d5834e2450994f78399cc2ee79002c17280c41ecdf813de16e83e00b5f1",
     "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs": "ae6016c04d21bc6a2459cf7be55e59ee36fc3f62d79db5d032150fccdb8bc532",
     "dag/derivations/09_information/der_9101/evidence/C1Oracle.lean": "1d5e6855669775921cb624fbb6c32bf9216f2d026777df7db9bdb06ed4eac0d8",

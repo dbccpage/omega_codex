@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WdpDiagnosticRouting.lean",
+  "artifact": "fm/lean/Tfqm/WdpDiagnosticRouting.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WdpDiagnosticRouting.lean",
+      "path": "fm/lean/Tfqm/WdpDiagnosticRouting.lean",
       "sha256": "36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0",
       "language": "Lean 4"
     },
@@ -71,7 +71,7 @@
       "relRoute_surjective"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WdpDiagnosticRouting.lean at sha256 36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WdpDiagnosticRouting.lean at sha256 36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -80,13 +80,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WdpDiagnosticRouting.lean",
+        "path": "fm/lean/Tfqm/WdpDiagnosticRouting.lean",
         "sha256": "36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0"
       }
     ]
   },
-  "current_contract": "cb1164dbadb6bab72e96ed46b25572cc16f35e8913d694779e93d4367b4797e6",
-  "current_scoring": "d892a244e20e66c32081d1f739d15c20c8cbeb0800dd328acabd184e5f1a9832",
+  "current_contract": "32031d41cc55401d03abd762c38c347df7b40f5d39d22bbe381d1827b8f1151e",
+  "current_scoring": "7497f85c7eb0b4a35ec4f762602c476c35882cd5fd1d28423976c87de3794063",
   "contract_history": [
     {
       "sha256": "7b244678577a55b44a3e67892fc8d38947dfb7fe1c8db25900c36c7b59df86ca",
@@ -340,6 +340,97 @@
       "original_paths": [
         "lean4/Tfqm/WdpDiagnosticRouting.lean"
       ]
+    },
+    {
+      "bytes": 2495,
+      "original_paths": [
+        "fm/lean/Tfqm/WdpDiagnosticRouting.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WdpDiagnosticRouting.lean\",\n    \"sha256\": \"36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WdpDiagnosticRouting\",\n  \"symbols\": [\n    \"DiagClass\",\n    \"Routing\",\n    \"Residual\",\n    \"AuthTag\",\n    \"RelStatus\",\n    \"Pfp\",\n    \"TermStatus\",\n    \"routeStatus\",\n    \"routePfp\",\n    \"residualOf\",\n    \"authTag\",\n    \"authTerminal\",\n    \"relRoute\",\n    \"fiberStatus\",\n    \"runTag\",\n    \"diagRoute\",\n    \"certEligible\",\n    \"exactRepairAllowed\",\n    \"certified\",\n    \"sealTerminal\",\n    \"sealed\",\n    \"Situation\",\n    \"Situation.authority\",\n    \"Situation.terminal\",\n    \"card_axes\",\n    \"policy_values_independent\",\n    \"no_value_forced\",\n    \"card_policies\",\n    \"no_surjective_policy\",\n    \"no_injective_from_routing\",\n    \"card_injective_policies\",\n    \"diagRoute_values\",\n    \"diagRoute_injective_where_defined\",\n    \"routeStatus_surjective\",\n    \"routePfp_not_surjective\",\n    \"routePfp_misses_repair_and_norule\",\n    \"residual_not_determine_route\",\n    \"route_not_determine_residual\",\n    \"auth_not_determine_route\",\n    \"authTag_factors_through_route\",\n    \"certified_needs_witness\",\n    \"certified_only_for_authority_terminals\",\n    \"diag_cannot_set_authority\",\n    \"diag_cannot_set_terminal\",\n    \"exactClass_not_authority\",\n    \"certEligible_iff\",\n    \"sealed_only_exact\",\n    \"sealed_needs_witness\",\n    \"sealed_exact_with_witness\",\n    \"closed_tension\",\n    \"fiber_route_in\",\n    \"fiber_never_lift_budget_refused\",\n    \"fiber_reaches_four\",\n    \"outside_profile_ne_refuted\",\n    \"relRoute_outside\",\n    \"refuted_requires_profile\",\n    \"relRoute_surjective\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WdpDiagnosticRouting.lean at sha256 36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WdpDiagnosticRouting.lean\",\n      \"sha256\": \"36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WdpDiagnosticRouting.lean",
+          "sha256": "36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WdpDiagnosticRouting",
+        "symbols": [
+          "DiagClass",
+          "Routing",
+          "Residual",
+          "AuthTag",
+          "RelStatus",
+          "Pfp",
+          "TermStatus",
+          "routeStatus",
+          "routePfp",
+          "residualOf",
+          "authTag",
+          "authTerminal",
+          "relRoute",
+          "fiberStatus",
+          "runTag",
+          "diagRoute",
+          "certEligible",
+          "exactRepairAllowed",
+          "certified",
+          "sealTerminal",
+          "sealed",
+          "Situation",
+          "Situation.authority",
+          "Situation.terminal",
+          "card_axes",
+          "policy_values_independent",
+          "no_value_forced",
+          "card_policies",
+          "no_surjective_policy",
+          "no_injective_from_routing",
+          "card_injective_policies",
+          "diagRoute_values",
+          "diagRoute_injective_where_defined",
+          "routeStatus_surjective",
+          "routePfp_not_surjective",
+          "routePfp_misses_repair_and_norule",
+          "residual_not_determine_route",
+          "route_not_determine_residual",
+          "auth_not_determine_route",
+          "authTag_factors_through_route",
+          "certified_needs_witness",
+          "certified_only_for_authority_terminals",
+          "diag_cannot_set_authority",
+          "diag_cannot_set_terminal",
+          "exactClass_not_authority",
+          "certEligible_iff",
+          "sealed_only_exact",
+          "sealed_needs_witness",
+          "sealed_exact_with_witness",
+          "closed_tension",
+          "fiber_route_in",
+          "fiber_never_lift_budget_refused",
+          "fiber_reaches_four",
+          "outside_profile_ne_refuted",
+          "relRoute_outside",
+          "refuted_requires_profile",
+          "relRoute_surjective"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WdpDiagnosticRouting.lean at sha256 36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WdpDiagnosticRouting.lean",
+            "sha256": "36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0"
+          }
+        ]
+      },
+      "sha256": "32031d41cc55401d03abd762c38c347df7b40f5d39d22bbe381d1827b8f1151e"
     }
   ],
   "scoring_history": [
@@ -491,6 +582,57 @@
       "original_paths": [
         "lean4/Tfqm/WdpDiagnosticRouting.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Tfqm/WdpDiagnosticRouting.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WdpDiagnosticRouting.lean\",\n    \"sha256\": \"36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 440,\n    \"size_bytes\": 21884,\n    \"theorem_count\": 33,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 57\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WdpDiagnosticRouting.lean\",\n      \"sha256\": \"36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WdpDiagnosticRouting.lean",
+          "sha256": "36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 440,
+          "size_bytes": 21884,
+          "theorem_count": 33,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 57
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WdpDiagnosticRouting.lean",
+            "sha256": "36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0"
+          }
+        ]
+      },
+      "sha256": "7497f85c7eb0b4a35ec4f762602c476c35882cd5fd1d28423976c87de3794063"
     }
   ],
   "legacy_paths": {

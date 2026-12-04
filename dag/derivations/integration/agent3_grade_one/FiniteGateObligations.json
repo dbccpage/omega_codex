@@ -1,14 +1,14 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/FiniteGateObligations.lean",
+  "source": "fm/lean/Reasoning/FiniteGateObligations.lean",
   "source_sha256": "d1654067eef89d12b7873cfdd5aa5f2a3d6b3ec945fc1efd2f2fa31b28d99537",
   "direct_imports": {
-    "lean4/Tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
+    "fm/lean/Math/Tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
     "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec"
   },
   "import_closure": {
     "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
-    "lean4/Tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82"
+    "fm/lean/Math/Tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

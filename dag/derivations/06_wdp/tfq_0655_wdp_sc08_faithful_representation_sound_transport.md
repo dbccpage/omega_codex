@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `0cf1b1e3-53b2-597f-8ea6-583cdc877a92`  
 > **Parent Derivation(s)**: TFQ-0654  
-> **Lean 4 Correspondence**: `WitnessedDifference.FaithfulRepresentation` (`lean4/WitnessedDifference/FaithfulRepresentation.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FaithfulRepresentation` (`fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/faithful_rep.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FaithfulRepresentation`
-- **Source File**: `lean4/WitnessedDifference/FaithfulRepresentation.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FaithfulRepresentation.transported_sound`

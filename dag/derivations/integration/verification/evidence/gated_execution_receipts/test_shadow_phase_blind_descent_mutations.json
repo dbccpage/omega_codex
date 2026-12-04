@@ -28,9 +28,9 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_shadow_phase_blind_descent_verification.json": "b020a5dc6440e0fc7b6f07753d4fd35fa3bac29f576468dca524fcf5ed1aa93b",
-    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
-    "lean4/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
-    "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
+    "fm/lean/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+    "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
     "tests/test_shadow_phase_blind_descent_mutations.py": "9a6c4901f5ed8c028d83cc171590d8579bc7b63f4ae150b17236d0a204d0713c"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

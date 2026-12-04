@@ -40,10 +40,10 @@ first_separation_replay is a decide on a closed term (replayE of the five-event 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::first_separation_replay`
-- `lean4/GenesisComputation.lean::first_separation_pairwise`
-- `lean4/GenesisComputation.lean::firstSeparationHistory`
-- `lean4/GenesisComputation.lean::Mark2.toDatum_bijective`
+- `fm/lean/Studies/GenesisComputation.lean::first_separation_replay`
+- `fm/lean/Studies/GenesisComputation.lean::first_separation_pairwise`
+- `fm/lean/Studies/GenesisComputation.lean::firstSeparationHistory`
+- `fm/lean/Studies/GenesisComputation.lean::Mark2.toDatum_bijective`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::replay_e`

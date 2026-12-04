@@ -171,9 +171,9 @@ NEXT QUESTION: one minimal targeted prompt, if a debt remains
 
 **SOURCE-REPORTED.** I used the supplied canonical file texts at `40baab7b09c37182eba90b447afddadae48c2daa`, not a fresh checkout. The relevant distinctions are:
 
-- `lean4/CognitiveWarfare/Source/InstitutionsCore.lean`: `Recoverable` uses a decoder on `Image`; `recoverable_iff_fiber_constant` uses `Quot.lift` in the construction direction. `Papers009to014.lean` separately defines `ScopedWarrant`, `FiberConstant` and `HasReportDecoder`, the last on the *whole* report type.
-- `atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean`: `suppression_prevents_reopen` says an absent witness is still absent after the specified non-retaining operation. It does **not** rule out a later inquiry. In `lean4/CognitiveWarfare/Papers009to014.lean`, `missing_write_access_is_not_suppression` also matters: I call the no-grant outcome **write denied**, not suppression.
-- `lean4/CognitiveWarfare/Source/AdaptiveQueries.lean`: `TimedFeasible` asks for one permitted plan within budget that works throughout the specified family. `lean4/CognitiveWarfare/Source/CheckedArchive.lean`: `appendChecked` checks compatibility of the concatenation. Appending opposite answers under the **same** observation key would not implement that rule. Below, the decision key includes a revision and the correction names its parent.
+- `fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean`: `Recoverable` uses a decoder on `Image`; `recoverable_iff_fiber_constant` uses `Quot.lift` in the construction direction. `Papers009to014.lean` separately defines `ScopedWarrant`, `FiberConstant` and `HasReportDecoder`, the last on the *whole* report type.
+- `atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean`: `suppression_prevents_reopen` says an absent witness is still absent after the specified non-retaining operation. It does **not** rule out a later inquiry. In `fm/lean/CognitiveWarfare/Papers009to014.lean`, `missing_write_access_is_not_suppression` also matters: I call the no-grant outcome **write denied**, not suppression.
+- `fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean`: `TimedFeasible` asks for one permitted plan within budget that works throughout the specified family. `fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean`: `appendChecked` checks compatibility of the concatenation. Appending opposite answers under the **same** observation key would not implement that rule. Below, the decision key includes a revision and the correction names its parent.
 - The migration ledgers `dag/derivations/cw_migration/der_10525_papers009to014.md` and `der_10559_report_fibers.md` scope the correction and archive results. The Paper 011 README indexes `receipts/institutional_correction_receipt.json`; its reported fixtures are not receipts for the machine below. The bundle replay note reports structural equality for `finite_checks_receipt.json`; the receipt itself explicitly excludes runtime institutional correction verification.
 
 **SOURCE-REPORTED — verification limit.** The pinned `lean-toolchain` says `leanprover/lean4:v4.33.0`; the archived Paper 011 draft describes a historical 4.35 build. I have not replayed either build, the upstream Rust tests, or a host Python run here. I give a hand-checkable execution and a separate executable trace checker. I do not add a Lean split-fiber statement: it would duplicate an existing obstruction without checking the new issue, challenge or append.
@@ -1078,12 +1078,12 @@ mod tests {
 | Source inspected in the packet | Relation and limit |
 |---|---|
 | Dossier `institutional_dark_age_review.md` §3.3, CL-06; `finite_checks.py` and `finite_checks_receipt.json` | The static pair-cover equivalence is **already stated**. The supplied checker tests the particular redundant \(q_A\) and restoring \(q_B\) observations at \(r_2\); it is not a minimum-cost panel or adaptive-policy verifier. |
-| `lean4/CognitiveWarfare/Source/InstitutionsCore.lean` | `InstitutionalReasoning.Image` is a quotient by equal reports; `Recoverable` decodes on that image. `recoverable_iff_fiber_constant`, `profile_recoverable_iff`, `side_recovery_iff`, and `distinct_answers_require_distinct_side_codes` give the immediate descent and side-record comparison. Instantiate the source by \(K\) and the side record by the panel tuple. The quotient construction uses `Quot.lift`; this is not a claim to have ported the choice-bearing construction left at `OWE-8008` in `der_10513_paper002_institutions.md`. The fixed-bit bound is indexed separately at `DER-209`. |
-| `lean4/CognitiveWarfare/Papers009to014.lean`; `dag/derivations/cw_migration/der_10525_papers009to014.md` | `ScopedWarrant` restricts the pair test; `FiberConstant` is unscoped on its source type. `HasReportDecoder` asks for a function on the **whole report type**. `fiberConstant_of_decoder`, `non_warrant_of_split_fiber`, and `postprocess_cannot_create_decoder` are not an acquisition algorithm. The image formulation avoids choosing any output off-image. `empty_family_inconsistent`, `short_budget_is_refusal`, `unlinked_rejected`, and `finding_does_not_entail_authorization` address different refusal or permission questions. |
-| `lean4/Reasoning/ReportDescent.lean`, `ReportClosure.lean`; `dag/derivations/12_reasoning/der_13002_report_descent.md`, `der_13004_report_closure.md` | `descends_iff_fibre_constant`, `answers_iff_joint_descent`, and `fibre_memory_bound` distinguish descent and memory size. `closure_iff` and `residue_iff` are the joint-report test and surviving-pair obstruction for finite report families and an integer readout. `combined_reports` and `indicator_sharp` directly oppose single-probe minimality. None prices a restricted catalog merely by counting side states. |
-| `lean4/CognitiveWarfare/Source/AdaptiveQueries.lean`; `dag/derivations/cw_migration/der_10556_guarded_query.md` | `feasible_iff_plan` and `timed_feasible_split` already give the binary total-reply recursion (`TimedFeasible`, static `allowed`, natural durations, general `fits`). `example_depth_two`, `example_no_depth_one`, `example_fixed_panel_requires_every_query`, and `example_full_panel_identifies` concern **the very four rows above**. `panel_plan_replays` embeds a panel; `permitted_plan_equal_on_indistinguishable` gives the equal-replies obstruction. `query_pair_obstructs_all_budgets` is stated for its integer tolerance task. `Plan.elapsed` budgets the syntactic worst branch; for the exact finite case one can put zero-cost leaves on unoccupied branches. Partial request domains, witnessed `Off`, and per-branch grant checks must not be silently attributed to that binary `allowed : Q → Prop` interface. The migration note points back to `DER-152`. |
+| `fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean` | `InstitutionalReasoning.Image` is a quotient by equal reports; `Recoverable` decodes on that image. `recoverable_iff_fiber_constant`, `profile_recoverable_iff`, `side_recovery_iff`, and `distinct_answers_require_distinct_side_codes` give the immediate descent and side-record comparison. Instantiate the source by \(K\) and the side record by the panel tuple. The quotient construction uses `Quot.lift`; this is not a claim to have ported the choice-bearing construction left at `OWE-8008` in `der_10513_paper002_institutions.md`. The fixed-bit bound is indexed separately at `DER-209`. |
+| `fm/lean/CognitiveWarfare/Papers009to014.lean`; `dag/derivations/cw_migration/der_10525_papers009to014.md` | `ScopedWarrant` restricts the pair test; `FiberConstant` is unscoped on its source type. `HasReportDecoder` asks for a function on the **whole report type**. `fiberConstant_of_decoder`, `non_warrant_of_split_fiber`, and `postprocess_cannot_create_decoder` are not an acquisition algorithm. The image formulation avoids choosing any output off-image. `empty_family_inconsistent`, `short_budget_is_refusal`, `unlinked_rejected`, and `finding_does_not_entail_authorization` address different refusal or permission questions. |
+| `fm/lean/ReportDescent.lean`, `ReportClosure.lean`; `dag/derivations/12_reasoning/der_13002_report_descent.md`, `der_13004_report_closure.md` | `descends_iff_fibre_constant`, `answers_iff_joint_descent`, and `fibre_memory_bound` distinguish descent and memory size. `closure_iff` and `residue_iff` are the joint-report test and surviving-pair obstruction for finite report families and an integer readout. `combined_reports` and `indicator_sharp` directly oppose single-probe minimality. None prices a restricted catalog merely by counting side states. |
+| `fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean`; `dag/derivations/cw_migration/der_10556_guarded_query.md` | `feasible_iff_plan` and `timed_feasible_split` already give the binary total-reply recursion (`TimedFeasible`, static `allowed`, natural durations, general `fits`). `example_depth_two`, `example_no_depth_one`, `example_fixed_panel_requires_every_query`, and `example_full_panel_identifies` concern **the very four rows above**. `panel_plan_replays` embeds a panel; `permitted_plan_equal_on_indistinguishable` gives the equal-replies obstruction. `query_pair_obstructs_all_budgets` is stated for its integer tolerance task. `Plan.elapsed` budgets the syntactic worst branch; for the exact finite case one can put zero-cost leaves on unoccupied branches. Partial request domains, witnessed `Off`, and per-branch grant checks must not be silently attributed to that binary `allowed : Q → Prop` interface. The migration note points back to `DER-152`. |
 | `atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean`; corresponding README and `papers_009_011.md` | `joint_refinement_recovers_global` checks a particular parity/high-bit readout; the current `Papers009to014` names include `parity_misses_global` and `joint_recovers`. `suppression_prevents_reopen` concerns absence of a witness from the specified archive, not all future inquiry. Also, the archive's `colludingReport` is **negation** of `w`: it is always wrong if read literally but invertible as a bit map. `external_probe_breaks_false_consensus` proves disagreement with that report, not the absence of *any* report-only decoder. |
-| `lean4/CognitiveWarfare/Source/CheckedArchive.lean`, `InquiryBoundary.lean` | `appendChecked` / `append_checked_iff` test compatible concatenated rows, not factual truth or general revision authority. `second_not_old_definable` and `expanded_second` distinguish an old question language from an explicitly supplied new atom; the new observation is not acquired by proving it can be defined. |
+| `fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean`, `InquiryBoundary.lean` | `appendChecked` / `append_checked_iff` test compatible concatenated rows, not factual truth or general revision authority. `second_not_old_definable` and `expanded_second` distinguish an old question language from an explicitly supplied new atom; the new observation is not acquired by proving it can be defined. |
 
 **PROVED — precise projection relation.** The projection obstruction used here is the failure of the inclusion
 \[
@@ -3974,7 +3974,7 @@ The engine checks a claim by splicing it into `dag/derivation_dag.json` with the
 |---|---|
 | `Terms`, `Receipt`, `Claim`, `fragment`, `splice`, `admit`, `local_terms_ok` | `code/rust/checks/checks_g03/src/claim_terms.rs` |
 | Tests against the canonical DAG (12) | `code/rust/checks/checks_g03/tests/test_claim_terms.rs` |
-| Lean statement of the terms rules and their locality (19 theorems) | `lean4/Reasoning/ClaimTerms.lean` |
+| Lean statement of the terms rules and their locality (19 theorems) | `fm/lean/Reasoning/ClaimTerms.lean` |
 | Statement mutations (7) | `code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs` |
 
 ## Lean
@@ -4061,7 +4061,7 @@ binding) and not statistical independence, which needs a joint error model (OWE-
 
 | Piece | Where |
 |---|---|
-| Lean, 18 theorems, no imports | `lean4/Reasoning/ObservationIdentity.lean` |
+| Lean, 18 theorems, no imports | `fm/lean/ObservationIdentity.lean` |
 | Rust kernel | `code/rust/src/spine/information/observation_identity.rs` |
 | Rust tests (fixtures, 112,945 lists) | `code/rust/checks/checks_g03/tests/test_observation_identity.rs` |
 | Statement mutations (7) | `code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs` |
@@ -4126,8 +4126,8 @@ descends through what was kept.
 
 | Piece | Where |
 |---|---|
-| Lean, 16 theorems, no imports | `lean4/Reasoning/ReportDescent.lean` |
-| Lean, 16 theorems, no imports | `lean4/Reasoning/WalkHolonomy.lean` |
+| Lean, 16 theorems, no imports | `fm/lean/ReportDescent.lean` |
+| Lean, 16 theorems, no imports | `fm/lean/WalkHolonomy.lean` |
 | Rust kernel (descent check, memory, exactness; checked `i128`, carrier and shape refusals) | `code/rust/src/spine/information/report_descent.rs` |
 | Rust tests (fixtures, 7,381 tables, source census) | `code/rust/checks/checks_g03/tests/test_report_descent.rs` |
 
@@ -4187,7 +4187,7 @@ step from "this report omits a distinction" to "every report must omit it".
 
 | Piece | Where |
 |---|---|
-| Lean, 12 theorems, imports `Reasoning.WalkHolonomy` | `lean4/Reasoning/ReportClosure.lean` |
+| Lean, 12 theorems, imports `Reasoning.WalkHolonomy` | `fm/lean/Math/Reasoning/ReportClosure.lean` |
 | Rust kernel (closure check, refinement, shape refusals) | `code/rust/src/spine/information/report_closure.rs` |
 | Rust tests (fixtures, unequal-table refusals, 160,434 cases, sharpness to n = 7) | `code/rust/checks/checks_g03/tests/test_report_closure.rs` |
 
@@ -4228,11 +4228,11 @@ Any reading of a tally, flag or predicate as experience is OWE-11004.
 ## Source and Scope
 
 - Lean modules and receipts:
-  - `lean4/BlackHoles/FibreSizeInvariance.lean` (`dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json`)
+  - `fm/lean/Math/BlackHoles/FibreSizeInvariance.lean` (`dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json`)
   - `lean4/Computation/PhiOneDichotomyFixtures.lean` (`dag/derivations/07_computation/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json`)
-  - `lean4/Reasoning/SummarySufficiency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json`)
-  - `lean4/Reasoning/ContextualInconsistency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json`)
-  - `lean4/Reasoning/JointErrorLineage.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json`)
+  - `fm/lean/SummarySufficiency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json`)
+  - `fm/lean/Math/Reasoning/ContextualInconsistency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json`)
+  - `fm/lean/Reasoning/JointErrorLineage.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json`)
 - Rust kernels and checks in `omega_codex`:
   - `code/rust/src/spine/information/{fibre_size_invariance,phi_one_dichotomy_fixtures,summary_sufficiency,contextual_inconsistency,joint_error_lineage,omega_solvers_terms_gate_bench}.rs`
   - `code/rust/checks/checks_g07/tests/{test_black_holes_and_phi1_m8_m9,test_reasoning_m10_gates}.rs`
@@ -4261,7 +4261,7 @@ Any reading of a tally, flag or predicate as experience is OWE-11004.
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/InstitutionsCore.lean` (SHA-256: `5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf`)
+### Repo File: `fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean` (SHA-256: `5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf`)
 ``````lean
 /- Institutions That Can Know, version 0.1.0.
 Recovery is relative to declared functions on a source domain. These proofs do
@@ -4356,7 +4356,7 @@ end InstitutionalReasoning
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/Institution.lean` (SHA-256: `a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291`)
+### Repo File: `fm/lean/CognitiveWarfare/Source/Institution.lean` (SHA-256: `a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291`)
 ``````lean
 import Std.Tactic
 
@@ -4407,7 +4407,7 @@ end Institution
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/AdaptiveQueries.lean` (SHA-256: `5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930`)
+### Repo File: `fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean` (SHA-256: `5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930`)
 ``````lean
 /-! Bounded binary query feasibility and the four-world separation. -/
 
@@ -4770,7 +4770,7 @@ end AdaptiveQueries
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/InquiryBoundary.lean` (SHA-256: `a228781e46e8c528be7bd8dcfead06fea5476fb049c1b51061ed9944e29c624b`)
+### Repo File: `fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean` (SHA-256: `a228781e46e8c528be7bd8dcfead06fea5476fb049c1b51061ed9944e29c624b`)
 ``````lean
 /- Review companion, 2026-11-12. These are elementary conditional results,
 not a foundation without admissions or a discovery algorithm. InstitutionsCore is the
@@ -4884,7 +4884,7 @@ end InquiryBoundary
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/CheckedArchive.lean` (SHA-256: `cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab`)
+### Repo File: `fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean` (SHA-256: `cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab`)
 ``````lean
 /-! Exact append and recall checks on finite record/value archives. -/
 -- Lean 4.33 port shim (omega_codex, 2026-11-17): 4.35 names for if_pos/if_neg/dif_pos.
@@ -4962,7 +4962,7 @@ end CheckedArchive
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean` (SHA-256: `4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1`)
+### Repo File: `fm/lean/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean` (SHA-256: `4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1`)
 ``````lean
 /-! A finite planner boundary: accept a state-changing plan only with a checked
 receipt, otherwise return the untouched initial state and a typed refusal. -/
@@ -5133,7 +5133,7 @@ end CertifiedGuardedTransitionPlanner
 
 ``````
 
-### Repo File: `lean4/CognitiveWarfare/Papers009to014.lean` (SHA-256: `0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1`)
+### Repo File: `fm/lean/CognitiveWarfare/Papers009to014.lean` (SHA-256: `0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1`)
 ``````lean
 /-!
 Choice-free finite checks for papers 009 through 014.
@@ -5847,7 +5847,7 @@ end Papers009to014
 
 ``````
 
-### Repo File: `lean4/Reasoning/ClaimTerms.lean` (SHA-256: `1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f`)
+### Repo File: `fm/lean/Reasoning/ClaimTerms.lean` (SHA-256: `1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f`)
 ``````lean
 /-!
 # A claim is a node with terms and a receipt (Milestone 10.1)
@@ -6082,7 +6082,7 @@ end OmegaCodex.Reasoning.ClaimTerms
 
 ``````
 
-### Repo File: `lean4/Reasoning/ObservationIdentity.lean` (SHA-256: `65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc`)
+### Repo File: `fm/lean/ObservationIdentity.lean` (SHA-256: `65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc`)
 ``````lean
 /-!
 # Count the same observation once (Milestone 10.2)
@@ -6268,7 +6268,7 @@ end OmegaCodex.Reasoning.ObservationIdentity
 
 ``````
 
-### Repo File: `lean4/Reasoning/ReportDescent.lean` (SHA-256: `caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e`)
+### Repo File: `fm/lean/ReportDescent.lean` (SHA-256: `caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e`)
 ``````lean
 /-!
 # Report descent and the memory it costs (Milestone 10.3)
@@ -6506,7 +6506,7 @@ end OmegaCodex.Reasoning.ReportDescent
 
 ``````
 
-### Repo File: `lean4/Reasoning/ReportClosure.lean` (SHA-256: `7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d`)
+### Repo File: `fm/lean/Math/Reasoning/ReportClosure.lean` (SHA-256: `7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d`)
 ``````lean
 import Reasoning.WalkHolonomy
 
@@ -6748,7 +6748,7 @@ end OmegaCodex.Reasoning.ReportClosure
 
 ``````
 
-### Repo File: `lean4/Reasoning/SummarySufficiency.lean` (SHA-256: `1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e`)
+### Repo File: `fm/lean/SummarySufficiency.lean` (SHA-256: `1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e`)
 ``````lean
 /-!
 # Summary sufficiency across updates and phase-erasing counterexample (Milestone 10.3)

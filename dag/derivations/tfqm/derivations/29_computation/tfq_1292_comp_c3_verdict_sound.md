@@ -33,13 +33,13 @@ verdict_unreachable_sound uses closed_reach, which keeps every reached word insi
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::verdict_reachable_sound`
-- `lean4/GenesisComputation.lean::verdict_unreachable_sound`
-- `lean4/GenesisComputation.lean::verdict_boundExceeded_witness`
-- `lean4/GenesisComputation.lean::closed_reach`
-- `lean4/GenesisComputation.lean::reach_iff_reachB_of_closed`
-- `lean4/GenesisComputation.lean::Reach.exists_bound`
-- `lean4/GenesisComputation.lean::ReachB.reach`
+- `fm/lean/Studies/GenesisComputation.lean::verdict_reachable_sound`
+- `fm/lean/Studies/GenesisComputation.lean::verdict_unreachable_sound`
+- `fm/lean/Studies/GenesisComputation.lean::verdict_boundExceeded_witness`
+- `fm/lean/Studies/GenesisComputation.lean::closed_reach`
+- `fm/lean/Studies/GenesisComputation.lean::reach_iff_reachB_of_closed`
+- `fm/lean/Studies/GenesisComputation.lean::Reach.exists_bound`
+- `fm/lean/Studies/GenesisComputation.lean::ReachB.reach`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::Verdict`
@@ -64,4 +64,4 @@ verdict_unreachable_sound uses closed_reach, which keeps every reached word insi
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:78-90`
-  - `lean4/GenesisComputation.lean:783-843`
+  - `fm/lean/Studies/GenesisComputation.lean:783-843`

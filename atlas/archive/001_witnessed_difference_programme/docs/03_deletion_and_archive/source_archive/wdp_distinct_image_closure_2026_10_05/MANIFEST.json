@@ -74,7 +74,7 @@
       "note": "hashed in place; not moved"
     },
     {
-      "path": "lean4/WitnessedDifference/CARResponseWitness.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/CARResponseWitness.lean",
       "bytes": 2564,
       "sha256": "46aa0a985b4de44c322b6e8ccf59de1977df886198424375a123e129c8e8f86b",
       "note": "hashed in place; not moved"

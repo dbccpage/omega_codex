@@ -46,9 +46,9 @@ Finite rational/integer control invariants for QM-207..231 mechanized across Fin
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/FiniteQFTAndGravity.lean`
+### Lean: `fm/lean/FiniteQFTAndGravity.lean`
 
-- file: [lean4/FiniteQFTAndGravity.lean](../../../../../../lean4/FiniteQFTAndGravity.lean)
+- file: [fm/lean/FiniteQFTAndGravity.lean](../../../../../../lean4/FiniteQFTAndGravity.lean)
 - sha256 (`bytes`): `74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1`
 - cited in: node.lean
 - replay: `verified`
@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteQM.lean`
+### Lean: `fm/lean/FiniteQM.lean`
 
-- file: [lean4/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
+- file: [fm/lean/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
 - sha256 (`bytes`): `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726`
 - cited in: node.lean
 - replay: `verified`

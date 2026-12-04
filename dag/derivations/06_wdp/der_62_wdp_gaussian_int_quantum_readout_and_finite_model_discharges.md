@@ -80,7 +80,7 @@ Constructive Lean 4.33.0 formalization of WitnessedDifference.GaussianIntQuantum
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.GaussianIntQuantumReadout`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.GaussianIntQuantumReadout` (`lean4/WitnessedDifference/GaussianIntQuantumReadout.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/quantum_foundations.py`.
+Establish and check the invariant declarations in `WitnessedDifference.GaussianIntQuantumReadout` (`fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/quantum_foundations.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.GaussianIntQuantumReadout` (`24` checked declaration(s)) and the executable checks in `code/python/src/wdp/quantum_foundations.py` within the declared finite discrete model.
@@ -94,7 +94,7 @@ Establish and check the invariant declarations in `WitnessedDifference.GaussianI
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GaussianIntQuantumReadout`
-- **Source File**: `lean4/WitnessedDifference/GaussianIntQuantumReadout.lean`
+- **Source File**: `fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_int_quantum_readout_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

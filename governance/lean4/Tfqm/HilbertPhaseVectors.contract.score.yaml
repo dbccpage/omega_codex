@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HilbertPhaseVectors.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HilbertPhaseVectors.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean",
       "sha256": "4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41",
       "language": "Lean 4"
     },
@@ -25,7 +25,7 @@
       "coordinateVector_phaseVector_inner_normSq"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HilbertPhaseVectors.lean at sha256 4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean at sha256 4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -34,7 +34,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HilbertPhaseVectors.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean",
         "sha256": "4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41"
       }
     ]
@@ -167,10 +167,55 @@
       "original_paths": [
         "lean4/Tfqm/HilbertPhaseVectors.lean"
       ]
+    },
+    {
+      "bytes": 1525,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean\",\n    \"sha256\": \"4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertPhaseVectors\",\n  \"symbols\": [\n    \"finiteHilbertInner\",\n    \"coordinateVector\",\n    \"quadraticPhaseVector\",\n    \"coordinateVector_inner\",\n    \"quadraticPhaseVector_inner_eq_normalizedOverlap\",\n    \"quadraticPhaseVector_inner_self\",\n    \"quadraticPhaseVector_same_slope_orthogonal\",\n    \"quadraticPhaseVector_same_slope_inner\",\n    \"quadraticPhaseVector_cross_slope_inner_normSq\",\n    \"coordinateVector_phaseVector_inner\",\n    \"coordinateVector_phaseVector_inner_normSq\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean at sha256 4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean\",\n      \"sha256\": \"4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean",
+          "sha256": "4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertPhaseVectors",
+        "symbols": [
+          "finiteHilbertInner",
+          "coordinateVector",
+          "quadraticPhaseVector",
+          "coordinateVector_inner",
+          "quadraticPhaseVector_inner_eq_normalizedOverlap",
+          "quadraticPhaseVector_inner_self",
+          "quadraticPhaseVector_same_slope_orthogonal",
+          "quadraticPhaseVector_same_slope_inner",
+          "quadraticPhaseVector_cross_slope_inner_normSq",
+          "coordinateVector_phaseVector_inner",
+          "coordinateVector_phaseVector_inner_normSq"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean at sha256 4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean",
+            "sha256": "4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41"
+          }
+        ]
+      },
+      "sha256": "bf03c40043cb9e038a54f02393840728b01dfc0f04883607b0f50c00d887ed16"
     }
   ],
-  "current_contract": "ff500759807661118617948e27cdbdb0fc02608038fd40359d1ea9feb1647e6b",
-  "current_scoring": "b847d3f34a2bb5b297d83fdc61d15f334eac4599814754200f029755da80dcf3",
+  "current_contract": "bf03c40043cb9e038a54f02393840728b01dfc0f04883607b0f50c00d887ed16",
+  "current_scoring": "d79a70d1e62e91c2753902bc3e6b7841f0342285f94f39f764aa5dd3660d102f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -327,6 +372,57 @@
       "original_paths": [
         "lean4/Tfqm/HilbertPhaseVectors.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean\",\n    \"sha256\": \"4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 154,\n    \"size_bytes\": 6328,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean\",\n      \"sha256\": \"4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean",
+          "sha256": "4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 154,
+          "size_bytes": 6328,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/HilbertPhaseVectors.lean",
+            "sha256": "4f0d26c5ae411b2809a95c86b86effc5bea77f41e9c688385c068112fe4fcb41"
+          }
+        ]
+      },
+      "sha256": "d79a70d1e62e91c2753902bc3e6b7841f0342285f94f39f764aa5dd3660d102f"
     }
   ]
 }

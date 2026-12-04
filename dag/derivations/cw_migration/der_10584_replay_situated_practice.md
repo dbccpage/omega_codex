@@ -47,7 +47,7 @@ Each cell is `raw byte length:SHA-256`. The column fixes the filename. The table
 
 ## Lean statements
 
-Module: `lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean`. Namespace: `ReplaySituatedPractice`. These are finite models and conditional statements, not translations of the thirty host programs.
+Module: `fm/lean/CognitiveWarfare/Source/ReplaySituatedPractice.lean`. Namespace: `ReplaySituatedPractice`. These are finite models and conditional statements, not translations of the thirty host programs.
 
 - `manifest_partition` and `manifest_iff`: two lists of 15 directories, three leaf names, 45 paths per series, 90 distinct paths, and an exact membership rule.
 - N01/N10/U01/U02: `cadence_value_square` realizes all four cadence/value pairs. `hidden_sign` and `proxy_exit_blind` use equal observations with unequal signs. `disclosed_sign_control` supplies the decoder when the sign is visible.

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+      "file": "fm/lean/GenerativeHistoryCompression.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GenerativeHistoryCompression",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_generative_history_compression_verification.json",
@@ -131,8 +131,8 @@
   ],
   "revision": 5,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/GenerativeHistoryCompression.lean, establishes the free path category Path over a TransitionSystem (Path.nil_comp, Path.comp_nil, Path.comp_assoc, replay_transitionEvents, transitionEvents_comp), unique functorial catamorphism folding into any CategoryTarget (Path.fold_comp, Path.fold_unique), question-preserving contextual equivalence ContextEq as the greatest congruence preserving Question.ask (contextEq_refl, contextEq_symm, contextEq_trans, contextEq_preserves_question, contextEq_prefix, contextEq_suffix, greatest_question_preserving_congruence), the compressed history quotient CompressedHistory with induced composition and question factorization (compressed_left_identity, compressed_right_identity, compressed_associative, contextEq_iff_equal_compressed_classes, compressedAsk_mk), and vertex-boundary telescoping across composable paths and parallel 2-cells (Path.vertexBoundary_telescopes, parallel_comparison_boundary_zero).",
-  "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",
+  "statement": "In fm/lean/GenerativeHistoryCompression.lean, establishes the free path category Path over a TransitionSystem (Path.nil_comp, Path.comp_nil, Path.comp_assoc, replay_transitionEvents, transitionEvents_comp), unique functorial catamorphism folding into any CategoryTarget (Path.fold_comp, Path.fold_unique), question-preserving contextual equivalence ContextEq as the greatest congruence preserving Question.ask (contextEq_refl, contextEq_symm, contextEq_trans, contextEq_preserves_question, contextEq_prefix, contextEq_suffix, greatest_question_preserving_congruence), the compressed history quotient CompressedHistory with induced composition and question factorization (compressed_left_identity, compressed_right_identity, compressed_associative, contextEq_iff_equal_compressed_classes, compressedAsk_mk), and vertex-boundary telescoping across composable paths and parallel 2-cells (Path.vertexBoundary_telescopes, parallel_comparison_boundary_zero).",
+  "statement_sha256": "3a31db8972153fc24ee15735070a37a0442f74f3d9c8cca5a65aff407bcc2d80",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

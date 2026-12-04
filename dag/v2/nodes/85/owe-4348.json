@@ -3,7 +3,7 @@
     {
       "content_sha256": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean",
+      "path": "fm/lean/Math/Algebra/ExactRat/Basic.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16563. Recovered claim (low value): Division respects equivalence on representatives (exact_rat_div_sound) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean (sha256 0589343819d4), line 205. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "bd874e10553840f0af9edf69d493cf5453ec35b2a520dae5aa6e08e10dcec19f",
+  "statement": "Discharged by DER-16563. Recovered claim (low value): Division respects equivalence on representatives (exact_rat_div_sound) Read in fm/lean/Math/Algebra/ExactRat/Basic.lean (sha256 0589343819d4), line 205. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a2a3ab480a5b3bf8958f9c7dc6beed1b095bdfe6f451c3540eb1344ed6881f5f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

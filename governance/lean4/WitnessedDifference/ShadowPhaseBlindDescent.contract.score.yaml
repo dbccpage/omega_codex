@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
       "sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ShadowPhaseBlindDescent.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
         "sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean (2018 lines, 100200 bytes): 120 theorems/lemmas, 60 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean (2018 lines, 100200 bytes): 120 theorems/lemmas, 60 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "1dc8ca39a652b0236734deeed6a7bf3f1ca710a95b704438b8b086e23fc180f4"
+    },
+    {
+      "bytes": 2316,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean\",\n    \"sha256\": \"37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ShadowPhaseBlindDescent.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean\",\n      \"sha256\": \"37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean (2018 lines, 100200 bytes): 120 theorems/lemmas, 60 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"fsum\",\n    \"fprod\",\n    \"fsum_congr\",\n    \"fprod_congr\",\n    \"fsum_add\",\n    \"fsum_neg\",\n    \"fsum_sub\",\n    \"fsum_mul_left\",\n    \"fsum_mul_right\",\n    \"fsum_zero\",\n    \"fsum_nonneg\",\n    \"fsum_le\",\n    \"fsum_eq_zero_iff\",\n    \"single_le_fsum\",\n    \"fsum_ite_val\",\n    \"fsum_single\",\n    \"fsum_pick\",\n    \"fsum_comm\",\n    \"fprod_nonneg\",\n    \"fprod_mul\",\n    \"fprod_const\",\n    \"fprod_mark\",\n    \"fprod_eq_zero\",\n    \"lsum\",\n    \"lsum_add\",\n    \"lsum_mul_left\",\n    \"lsum_mul_right\",\n    \"lsum_const\",\n    \"lsum_congr\",\n    \"ext\",\n    \"ext_castSucc\",\n    \"ext_last\",\n    \"fnSum\",\n    \"fnSum_congr\",\n    \"fnSum_add\",\n    \"fnSum_mul_left\",\n    \"fnSum_const\",\n    \"fnSum_prod\",\n    \"mv\",\n    \"mmul\",\n    \"basisVec\",\n    \"pairVec\",\n    \"fsum_mul_basis\",\n    \"mv_pairVec\",\n    \"RowSparse\",\n    \"SameSquares\",\n    \"DescendsSq\",\n    \"sq_sum_of_sparse\",\n    \"descendsSq_of_rowSparse\",\n    \"pairVec_sameSquares\",\n    \"rowSparse_of_descendsSq\",\n    \"descendsSq_iff_rowSparse\",\n    \"hadamard\",\n    \"hadamard_not_descends\",\n    \"gauss_norm_eq_zero\",\n    \"gauss_norm_mul\",\n    \"mvG\",\n    \"RowSparseG\",\n    \"SameNorms\",\n    \"DescendsG\",\n    \"norm_sum_of_sparse\",\n    \"descendsG_of_rowSparseG\",\n    \"pairVecG\",\n    \"mvG_pairVecG\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ShadowPhaseBlindDescent.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+            "sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean (2018 lines, 100200 bytes): 120 theorems/lemmas, 60 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "fsum",
+          "fprod",
+          "fsum_congr",
+          "fprod_congr",
+          "fsum_add",
+          "fsum_neg",
+          "fsum_sub",
+          "fsum_mul_left",
+          "fsum_mul_right",
+          "fsum_zero",
+          "fsum_nonneg",
+          "fsum_le",
+          "fsum_eq_zero_iff",
+          "single_le_fsum",
+          "fsum_ite_val",
+          "fsum_single",
+          "fsum_pick",
+          "fsum_comm",
+          "fprod_nonneg",
+          "fprod_mul",
+          "fprod_const",
+          "fprod_mark",
+          "fprod_eq_zero",
+          "lsum",
+          "lsum_add",
+          "lsum_mul_left",
+          "lsum_mul_right",
+          "lsum_const",
+          "lsum_congr",
+          "ext",
+          "ext_castSucc",
+          "ext_last",
+          "fnSum",
+          "fnSum_congr",
+          "fnSum_add",
+          "fnSum_mul_left",
+          "fnSum_const",
+          "fnSum_prod",
+          "mv",
+          "mmul",
+          "basisVec",
+          "pairVec",
+          "fsum_mul_basis",
+          "mv_pairVec",
+          "RowSparse",
+          "SameSquares",
+          "DescendsSq",
+          "sq_sum_of_sparse",
+          "descendsSq_of_rowSparse",
+          "pairVec_sameSquares",
+          "rowSparse_of_descendsSq",
+          "descendsSq_iff_rowSparse",
+          "hadamard",
+          "hadamard_not_descends",
+          "gauss_norm_eq_zero",
+          "gauss_norm_mul",
+          "mvG",
+          "RowSparseG",
+          "SameNorms",
+          "DescendsG",
+          "norm_sum_of_sparse",
+          "descendsG_of_rowSparseG",
+          "pairVecG",
+          "mvG_pairVecG"
+        ]
+      },
+      "sha256": "71fd4f12da52b7b3ff8aa7725a567364cafb5ad39d1c890f21c3fdd5d09b46ee"
     }
   ],
-  "current_contract": "1dc8ca39a652b0236734deeed6a7bf3f1ca710a95b704438b8b086e23fc180f4",
-  "current_scoring": "dd433c86c004b65330a6418d346861d97a9113e7351aad02181624b8193da5f8",
+  "current_contract": "71fd4f12da52b7b3ff8aa7725a567364cafb5ad39d1c890f21c3fdd5d09b46ee",
+  "current_scoring": "385605a51cc8c6ed865bc8b62001b66825592d99c4cda369dc38e0384c0d6abf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "dd433c86c004b65330a6418d346861d97a9113e7351aad02181624b8193da5f8"
+    },
+    {
+      "bytes": 1065,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean\",\n    \"sha256\": \"37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean\",\n      \"sha256\": \"37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 60,\n    \"line_count\": 2018,\n    \"size_bytes\": 100200,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 120\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+            "sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 60,
+          "line_count": 2018,
+          "size_bytes": 100200,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 120
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "385605a51cc8c6ed865bc8b62001b66825592d99c4cda369dc38e0384c0d6abf"
     }
   ]
 }

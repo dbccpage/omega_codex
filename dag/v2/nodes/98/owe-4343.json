@@ -3,7 +3,7 @@
     {
       "content_sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+      "path": "fm/lean/Math/Computability/ConfluenceFlip.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16558. Recovered claim (low value): Star-reduction from a normal form is trivial (starStep_from_nf) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), line 190. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a22ac414909cabe7e9fc8ac630191dc3c43426e9409bb5ae692c2a29ad099184",
+  "statement": "Discharged by DER-16558. Recovered claim (low value): Star-reduction from a normal form is trivial (starStep_from_nf) Read in fm/lean/Math/Computability/ConfluenceFlip.lean (sha256 34c9c5ad20a0), line 190. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2efe0ad42fcdb063114cd8f96c67e40aa9d7b7d1a6ac0a18b1fc2932fa9c261a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

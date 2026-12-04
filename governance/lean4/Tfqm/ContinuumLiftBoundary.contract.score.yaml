@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ContinuumLiftBoundary.lean",
+  "artifact": "fm/lean/Tfqm/ContinuumLiftBoundary.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ContinuumLiftBoundary.lean",
+      "path": "fm/lean/Tfqm/ContinuumLiftBoundary.lean",
       "sha256": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d",
       "language": "Lean 4"
     },
@@ -36,7 +36,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ContinuumLiftBoundary.lean at sha256 2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/ContinuumLiftBoundary.lean at sha256 2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -45,7 +45,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ContinuumLiftBoundary.lean",
+        "path": "fm/lean/Tfqm/ContinuumLiftBoundary.lean",
         "sha256": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d"
       }
     ]
@@ -244,10 +244,66 @@
       "original_paths": [
         "lean4/Tfqm/ContinuumLiftBoundary.lean"
       ]
+    },
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "fm/lean/Tfqm/ContinuumLiftBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ContinuumLiftBoundary.lean\",\n    \"sha256\": \"2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ContinuumLiftBoundary\",\n  \"symbols\": [\n    \"Mat2Z\",\n    \"zero\",\n    \"one\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"trace\",\n    \"smul\",\n    \"X\",\n    \"Z\",\n    \"commutator_trace_zero\",\n    \"trace_scalar_identity\",\n    \"wintner_wielandt_dim2_obstruction\",\n    \"weyl_periods\",\n    \"weyl_commutation_anticommute\",\n    \"TargetBoundaryClass\",\n    \"classify_target\",\n    \"target19_requires_continuum\",\n    \"foundational_targets_finite_internal\",\n    \"gap_002_disposition\",\n    \"gap_002_is_priced_continuum_interface\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/ContinuumLiftBoundary.lean at sha256 2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ContinuumLiftBoundary.lean\",\n      \"sha256\": \"2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ContinuumLiftBoundary.lean",
+          "sha256": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ContinuumLiftBoundary",
+        "symbols": [
+          "Mat2Z",
+          "zero",
+          "one",
+          "add",
+          "sub",
+          "mul",
+          "trace",
+          "smul",
+          "X",
+          "Z",
+          "commutator_trace_zero",
+          "trace_scalar_identity",
+          "wintner_wielandt_dim2_obstruction",
+          "weyl_periods",
+          "weyl_commutation_anticommute",
+          "TargetBoundaryClass",
+          "classify_target",
+          "target19_requires_continuum",
+          "foundational_targets_finite_internal",
+          "gap_002_disposition",
+          "gap_002_is_priced_continuum_interface",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/ContinuumLiftBoundary.lean at sha256 2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ContinuumLiftBoundary.lean",
+            "sha256": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d"
+          }
+        ]
+      },
+      "sha256": "7e17be01f9caf68d7acb1ecdb4d76e30ceb9bc9c42076b346ea2827fdceb2a85"
     }
   ],
-  "current_contract": "e63ed31cdcd4cdc1e2aa6f147e2c1f7edd753d8c5884cd616cd1f408e00a3b53",
-  "current_scoring": "5dd5f9ce582fcb97d291467c0fdfb318e98fdb5d06106b6a06a91e523651c6f0",
+  "current_contract": "7e17be01f9caf68d7acb1ecdb4d76e30ceb9bc9c42076b346ea2827fdceb2a85",
+  "current_scoring": "da331467c1bb0454fcb8dd144908f5e00bafb7d6fe4e15373e63b725ff466ee4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -463,6 +519,57 @@
       "original_paths": [
         "lean4/Tfqm/ContinuumLiftBoundary.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Tfqm/ContinuumLiftBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/ContinuumLiftBoundary.lean\",\n    \"sha256\": \"2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 113,\n    \"size_bytes\": 3644,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/ContinuumLiftBoundary.lean\",\n      \"sha256\": \"2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/ContinuumLiftBoundary.lean",
+          "sha256": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 113,
+          "size_bytes": 3644,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/ContinuumLiftBoundary.lean",
+            "sha256": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d"
+          }
+        ]
+      },
+      "sha256": "da331467c1bb0454fcb8dd144908f5e00bafb7d6fe4e15373e63b725ff466ee4"
     }
   ]
 }

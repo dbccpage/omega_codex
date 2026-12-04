@@ -11,7 +11,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/AdditiveReachContainment.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean";
 const STEM: &str = "AdditiveReachContainment";
 
 /// (label, original text, mutated text)

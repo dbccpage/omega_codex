@@ -8,13 +8,13 @@
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "mathlib_source_sha": null,
-    "command": "lean lean4/MajoranaOpenLindbladTransferEnvelope.lean",
+    "command": "lean fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean",
     "cwd": ".",
     "results": [
       {
         "module": "MajoranaOpenLindbladTransferEnvelope",
         "dag_node": "MAJ-OPEN-LINDBLAD-TRANSFER-ENVELOPE",
-        "source": "lean4/MajoranaOpenLindbladTransferEnvelope.lean",
+        "source": "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean",
         "sha256": "155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079",
         "sha256_after_build": "155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079",
         "source_unchanged_during_build": true,

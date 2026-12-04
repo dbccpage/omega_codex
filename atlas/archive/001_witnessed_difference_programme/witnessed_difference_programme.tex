@@ -2864,7 +2864,7 @@ The stronger programme targets are not automatic:
   \(\alpha\leadsto\gamma\). Thus reachability and immediate transition differ
   on the same ordered pair \((\alpha,\gamma)\). Appendix D records the
   separate formalization evidence for
-  \texttt{lean4/WitnessedDifference/Succession.lean}.
+  \texttt{fm/lean/WitnessedDifference/Succession.lean}.
 \end{enumerate}
 
 \texttt{WDP-CH06-N01} \textbf{Nonclaim.} A finite acyclic relation is not a continuum
@@ -5731,7 +5731,7 @@ The proof, native ownership and scope are given in Appendix I.
   criterion and partition classification are proved in Appendix I.
 \item
   \textbf{Mechanization of Finite Path Distributivity and Coboundary Holonomy:} In
-  \texttt{lean4/WitnessedDifference/SemiringTransport.lean}, we formally verify under
+  \texttt{fm/lean/Math/WitnessedDifference/SemiringTransport.lean}, we formally verify under
   \texttt{FWSemiring} that finite sums distribute on the right:
   \texttt{WitnessedDifference.lsum\_mul\_right} establishes \(\operatorname{mul}(\operatorname{lsum} xs, y) = \operatorname{lsum}(xs.\operatorname{map}(\lambda x \implies \operatorname{mul} x y))\).
   Furthermore, \texttt{coboundary\_trivial\_holonomy} demonstrates that coboundary connection
@@ -5861,7 +5861,7 @@ standing hypothesis of pointwise nonnegativity \(w(q) \ge 0\).
 updates are bijections of \(Q\). The next four propositions derive that assumption
 from different premises, show which premise does the work, and locate where the
 package stops being classical. They are mechanized in
-\texttt{lean4/WitnessedDifference/ClassicalCorner.lean}, a Mathlib-backed module.
+\texttt{fm/lean/Math/WitnessedDifference/ClassicalCorner.lean}, a Mathlib-backed module.
 Other modules also import Mathlib; a standalone core-only replay therefore
 does not establish compilation of this result or of the full package.
 
@@ -6062,7 +6062,7 @@ a table whose rows are candidate principles and whose columns record:
 \emph{Note on claim hierarchy and internal anchors:} The principles P1--P12 and
 internal identifiers (\texttt{H006}, \texttt{H013}, \texttt{H021}, etc.) refer to exploratory
 computational and formal test fixtures in \texttt{code/witnessed\_difference/quantum.py}
-and \texttt{lean4/WitnessedDifference/QuantumImports.lean}. They do not constitute
+and \texttt{fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean}. They do not constitute
 standalone canonical claim rows in the canonical ledger. The canonical rows
 governing this chapter are CH18-D01, CH18-P01 to CH18-P08, the conditional reconstruction classification
 CH18-O01, and the nonclaim CH18-N01.
@@ -9574,7 +9574,7 @@ that category is established. This is a set-level obstruction, not a HoTT
 identification or a general reflector theorem.
 
 All seven supporting theorems compile independently with Lean 4.33.1 in
-\texttt{lean4/WitnessedDifference/RefinementFactorization.lean}. Their separate axiom
+\texttt{fm/lean/Math/WitnessedDifference/RefinementFactorization.lean}. Their separate axiom
 report is \texttt{lean4/refinement\_factorization\_axioms.txt}; its union is
 \texttt{Classical.choice} and \texttt{Quot.sound}, with no admitted proofs. This supplement
 is not registered in the historical 202-declaration axiom census.
@@ -10678,7 +10678,7 @@ profiles. The extension applies to the actual image, not unused labels.
 If p is also uniformly continuous on a metric source, its completed transport
 commutes with the completed query by uniqueness.
 
-The separate \href{lean4/WitnessedDifference/PresentationCompletion.lean}{metric Lean module}
+The separate \href{fm/lean/Math/WitnessedDifference/PresentationCompletion.lean}{metric Lean module}
 now establishes this equivalence and commuting square using actual Mathlib metric
 completion, with fifteen selected declarations audited by its own axiom report.
 The dated 2026-10-08 record in the
@@ -15128,7 +15128,7 @@ pair has the lower-ranked event second, or has equal ranks.
   order, so no legal history contains both.
 \end{itemize}
 
-The \href{lean4/WitnessedDifference/GuardedHistoryCoherence.lean}{Lean module}
+The \href{fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean}{Lean module}
 checks the abstract swap step (\texttt{helper\_swap\_preserves\_run}), its count-key
 instance (\texttt{count\_kernel\_swap}), and the fact that the converse swap fails at
 count zero. It also checks that a cochain closed on the declared faces is
@@ -15370,7 +15370,7 @@ The \href{docs/guarded_schedule_topology.md}{full derivation} supplies the writt
 proof and relates it to established arrangement-complement and semaphore
 execution-space theory. The contribution here is the exact binding to the
 declared native guard and its legal-cell convention. The
-\href{lean4/WitnessedDifference/GuardedScheduleTopology.lean}{Lean module} addresses
+\href{fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean}{Lean module} addresses
 prefix replay, the all-refinements capacity criterion, tagged refinements and
 selected order/cycle laws. These are separate from the written topological
 proof; they do not formalize the nerve theorem or sphere classification.
@@ -15749,8 +15749,8 @@ construction studied here. No parity-game theorem or general Tarski theorem
 is needed for these elementary finite proofs.
 
 \href{code/certified_progress/README.md}{Implementation},
-\href{lean4/WitnessedDifference/CertifiedProgress.lean}{certificate laws}, and
-\href{lean4/WitnessedDifference/BeliefGameQuotient.lean}{quotient laws} have separate
+\href{fm/lean/Math/WitnessedDifference/CertifiedProgress.lean}{certificate laws}, and
+\href{fm/lean/Math/WitnessedDifference/BeliefGameQuotient.lean}{quotient laws} have separate
 scope. The \href{docs/certified_progress_proof_and_evidence.md}{proof/evidence supplement}
 maps each obligation to its actual evidence.
 

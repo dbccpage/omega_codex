@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/IntegerReadouts.lean",
+      "file": "fm/lean/Math/Reasoning/GradeOne/IntegerReadouts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.IntegerReadouts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/IntegerReadouts.replay-2026-11-24.json",

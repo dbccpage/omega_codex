@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeConnectionMetricChoices.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeConnectionMetricChoices.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean",
       "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
       "language": "Lean 4"
     },
@@ -53,7 +53,7 @@
       "metric_depends_on_connection"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeConnectionMetricChoices.lean at sha256 ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean at sha256 ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -62,7 +62,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeConnectionMetricChoices.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean",
         "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4"
       }
     ]
@@ -366,10 +366,83 @@
       "original_paths": [
         "lean4/Tfqm/GaugeConnectionMetricChoices.lean"
       ]
+    },
+    {
+      "bytes": 2106,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean\",\n    \"sha256\": \"ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeConnectionMetricChoices\",\n  \"symbols\": [\n    \"Point\",\n    \"projection\",\n    \"shift\",\n    \"omega\",\n    \"vertical\",\n    \"horizontal\",\n    \"action_identity\",\n    \"action_composition\",\n    \"action_free\",\n    \"projection_invariant\",\n    \"transitive_on_fibres\",\n    \"action_smooth\",\n    \"projection_smooth\",\n    \"projection_derivative\",\n    \"orbit_derivative\",\n    \"connection_field_smooth\",\n    \"action_derivative\",\n    \"action_fderiv\",\n    \"vertical_reproduction\",\n    \"connection_equivariance\",\n    \"tangent_decomposition\",\n    \"connection_complement\",\n    \"different_connections\",\n    \"metric\",\n    \"metric_symmetric\",\n    \"metric_add_left\",\n    \"metric_smul_left\",\n    \"metric_add_right\",\n    \"metric_smul_right\",\n    \"metric_self_nonnegative\",\n    \"metric_self_zero_iff\",\n    \"metric_positive_definite\",\n    \"metric_smooth\",\n    \"metric_invariant\",\n    \"fixed_euclidean_metric\",\n    \"fixed_metric_counterexample\",\n    \"fixed_metric_orthogonal_iff\",\n    \"adapted_metric_orthogonal\",\n    \"metric_depends_on_connection\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean at sha256 ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean\",\n      \"sha256\": \"ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean",
+          "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeConnectionMetricChoices",
+        "symbols": [
+          "Point",
+          "projection",
+          "shift",
+          "omega",
+          "vertical",
+          "horizontal",
+          "action_identity",
+          "action_composition",
+          "action_free",
+          "projection_invariant",
+          "transitive_on_fibres",
+          "action_smooth",
+          "projection_smooth",
+          "projection_derivative",
+          "orbit_derivative",
+          "connection_field_smooth",
+          "action_derivative",
+          "action_fderiv",
+          "vertical_reproduction",
+          "connection_equivariance",
+          "tangent_decomposition",
+          "connection_complement",
+          "different_connections",
+          "metric",
+          "metric_symmetric",
+          "metric_add_left",
+          "metric_smul_left",
+          "metric_add_right",
+          "metric_smul_right",
+          "metric_self_nonnegative",
+          "metric_self_zero_iff",
+          "metric_positive_definite",
+          "metric_smooth",
+          "metric_invariant",
+          "fixed_euclidean_metric",
+          "fixed_metric_counterexample",
+          "fixed_metric_orthogonal_iff",
+          "adapted_metric_orthogonal",
+          "metric_depends_on_connection"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean at sha256 ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean",
+            "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4"
+          }
+        ]
+      },
+      "sha256": "825bb7fd2736b220a64c9c9951292f8fe46440caf45198c0607c1f8d144ea411"
     }
   ],
-  "current_contract": "8f779cf2adfbeb38c2bec19accddceaec829ac0dac09f27b3ffaf07fdf0f555a",
-  "current_scoring": "09f008081f1bcb098ab2e7f373a5498df08748a9057432896b97121f3b176a4c",
+  "current_contract": "825bb7fd2736b220a64c9c9951292f8fe46440caf45198c0607c1f8d144ea411",
+  "current_scoring": "4d157a832b55df6cdd02ade412cf0717783afddee0540e79b4a121a2d8aa23e8",
   "history_order": "Append order; earlier records preserved.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -592,6 +665,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeConnectionMetricChoices.lean"
       ]
+    },
+    {
+      "bytes": 1200,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean\",\n    \"sha256\": \"ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 260,\n    \"size_bytes\": 9684,\n    \"theorem_count\": 32,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean\",\n      \"sha256\": \"ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean",
+          "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 260,
+          "size_bytes": 9684,
+          "theorem_count": 32,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeConnectionMetricChoices.lean",
+            "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4"
+          }
+        ]
+      },
+      "sha256": "4d157a832b55df6cdd02ade412cf0717783afddee0540e79b4a121a2d8aa23e8"
     }
   ]
 }

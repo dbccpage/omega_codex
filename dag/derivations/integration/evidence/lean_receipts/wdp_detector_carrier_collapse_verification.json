@@ -1,14 +1,14 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/DetectorCarrierCollapse.lean",
+  "source": "fm/lean/Math/WitnessedDifference/DetectorCarrierCollapse.lean",
   "source_sha256": "e49a355d57bfa6d1d5e070bcacf7f207e2949e9d00a91caa79444b89222cf0a9",
   "direct_imports": {
-    "lean4/WitnessedDifference/GuardedChainTransport.lean": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6",
-    "lean4/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce"
+    "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6",
+    "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce",
-    "lean4/WitnessedDifference/GuardedChainTransport.lean": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6"
+    "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce",
+    "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

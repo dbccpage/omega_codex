@@ -1,6 +1,6 @@
 //! Local consistency vs global inconsistency across claim contexts (`DER-13003`, Milestone 10.4).
 //!
-//! Mirrors `lean4/Reasoning/ContextualInconsistency.lean`:
+//! Mirrors `fm/lean/Math/Reasoning/ContextualInconsistency.lean`:
 //! - a `ClaimContext` constrains a subset of boolean variables `0..n_vars`;
 //! - `locally_consistent`: every individual context has a satisfying global assignment;
 //! - `pairwise_consistent`: every pair of contexts has a common global assignment;

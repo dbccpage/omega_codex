@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_pauli_strings_verification.json": "599cbf9114c75c6b08287983bace4689feca15a3c32f3d47ab6e4fe745ed4a84",
-    "lean4/WitnessedDifference/PauliStrings.lean": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c",
+    "fm/lean/PauliStrings.lean": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c",
     "tests/test_pauli_strings_mutations.py": "14e6a96dbf8661bcef60d405dbe495132b55adce36fae87c93e80ba9e9726581"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -1,12 +1,12 @@
 ✖ [8/8] Building WitnessedDifference.ExpertAggregation (2.0s)
 trace: .> LEAN_PATH=C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean c:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin\lean.exe C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\lean4\WitnessedDifference\ExpertAggregation.lean -o C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\ExpertAggregation.olean -i C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\ExpertAggregation.ilean -c C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\ExpertAggregation.c --setup C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\ExpertAggregation.setup.json --json
-error: lean4/WitnessedDifference/ExpertAggregation.lean:111:46: Unknown constant `Bool.true_eq_true`
+error: fm/lean/WitnessedDifference/ExpertAggregation.lean:111:46: Unknown constant `Bool.true_eq_true`
 error: build failed
-error: lean4/WitnessedDifference/ExpertAggregation.lean:111:46: Unknown constant `Bool.true_eq_true`
-error: lean4/WitnessedDifference/ExpertAggregation.lean:131:20: Unknown constant `Bool.and_eq_true.mp`
-error: lean4/WitnessedDifference/ExpertAggregation.lean:131:9: Tactic `rcases` failed: `x✝ : ?m.31` is not an inductive datatype
-error: lean4/WitnessedDifference/ExpertAggregation.lean:139:20: Unknown constant `Bool.and_eq_true.mp`
-error: lean4/WitnessedDifference/ExpertAggregation.lean:139:9: Tactic `rcases` failed: `x✝ : ?m.31` is not an inductive datatype
+error: fm/lean/WitnessedDifference/ExpertAggregation.lean:111:46: Unknown constant `Bool.true_eq_true`
+error: fm/lean/WitnessedDifference/ExpertAggregation.lean:131:20: Unknown constant `Bool.and_eq_true.mp`
+error: fm/lean/WitnessedDifference/ExpertAggregation.lean:131:9: Tactic `rcases` failed: `x✝ : ?m.31` is not an inductive datatype
+error: fm/lean/WitnessedDifference/ExpertAggregation.lean:139:20: Unknown constant `Bool.and_eq_true.mp`
+error: fm/lean/WitnessedDifference/ExpertAggregation.lean:139:9: Tactic `rcases` failed: `x✝ : ?m.31` is not an inductive datatype
 error: Lean exited with code 1
 Some required targets logged failures:
 - WitnessedDifference.ExpertAggregation

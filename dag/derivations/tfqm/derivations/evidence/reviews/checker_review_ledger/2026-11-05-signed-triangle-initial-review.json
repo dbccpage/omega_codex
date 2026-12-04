@@ -28,7 +28,7 @@
   ],
   "origins": [
     {
-      "path": "lean4/SignedTriangleSwitching.lean",
+      "path": "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean",
       "sha256": "4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8"
     }
   ],

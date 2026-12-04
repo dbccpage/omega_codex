@@ -3,7 +3,7 @@
     {
       "content_sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+      "path": "fm/lean/Math/CategoryTheory/SlotSelection.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24568. Recovered claim (low value): Selection finds the nested occurrence at i+j and the disjoint occurrence at the shifted index (Tree.select_nested_index, Fork.select_disjoint_reindexed). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean (sha256 9c89c489c62a), Tree.select_nested_index, Fork.select_disjoint_reindexed. A check exists (woland/SlotSelection.lean:Fork.select_disjoint_reindexed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "4b66cce1c51f0e90d1285ead4df48c5aab8d27580d1c1ea1671fcfc967777e97",
+  "statement": "Discharged by DER-24568. Recovered claim (low value): Selection finds the nested occurrence at i+j and the disjoint occurrence at the shifted index (Tree.select_nested_index, Fork.select_disjoint_reindexed). Read in fm/lean/Math/CategoryTheory/SlotSelection.lean (sha256 9c89c489c62a), Tree.select_nested_index, Fork.select_disjoint_reindexed. A check exists (woland/SlotSelection.lean:Fork.select_disjoint_reindexed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4e32ef8d986096f48791ddfeef83808fcfb9df0d511e613cd592ab2979f55e76",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

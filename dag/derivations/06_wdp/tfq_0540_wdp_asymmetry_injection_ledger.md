@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `e062b03f-acd7-56c6-99c0-f546bcb9abc1`  
 > **Parent Derivation(s)**: TFQ-0539  
-> **Lean 4 Correspondence**: `WitnessedDifference.Symmetry` (`lean4/WitnessedDifference/Symmetry.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.Symmetry` (`fm/lean/Math/WitnessedDifference/Symmetry.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch03_symmetry_retention.py` (`evaluate_ch03`)  
 
 ---
@@ -60,7 +60,7 @@ Account for every symmetry-breaking selection as an explicit external asymmetry 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Symmetry`
-- **Source File**: `lean4/WitnessedDifference/Symmetry.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/Symmetry.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.Symmetry.no_fully_invariant_point`

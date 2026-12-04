@@ -45,9 +45,9 @@ Cross-segment U(1) selector Layers 1-3 finite algebra (conjugation involution, s
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1003
 - replay: `verified`
@@ -62,9 +62,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/L1U1SelectorOtherSegment.lean`
+### Lean: `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean`
 
-- file: [lean4/L1U1SelectorOtherSegment.lean](../../../../../../lean4/L1U1SelectorOtherSegment.lean)
+- file: [fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean](../../../../../../lean4/L1U1SelectorOtherSegment.lean)
 - sha256 (`bytes`): `e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_l1-u1-selector-other-segment_lean_replay.json (L1U1SelectorOtherSegment), receipt dag/derivations/evidence/lean_receipts/pr435_review_lean_replay.json (L1U1SelectorOtherSegment), record TFQ-1003
 - replay: `verified`

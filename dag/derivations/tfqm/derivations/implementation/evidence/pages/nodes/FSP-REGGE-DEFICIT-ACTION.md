@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ReggeFiniteAction.lean`
+### Lean: `fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean`
 
-- file: [lean4/ReggeFiniteAction.lean](../../../../../../lean4/ReggeFiniteAction.lean)
+- file: [fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean](../../../../../../lean4/ReggeFiniteAction.lean)
 - sha256 (`bytes`): `86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json (ReggeFiniteAction), record TFQ-1212
 - replay: `verified`

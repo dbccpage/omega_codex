@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
+      "file": "fm/lean/Math/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.ProofBoundaries",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json",
@@ -24,13 +24,13 @@
     {
       "content_sha256": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "178a33f2e3b1697fa1ef0cf8586156e322995d68cb61a81449398623d7874d79",
       "kind": "local_disk",
-      "path": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
+      "path": "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
       "role": "document_reference"
     }
   ],

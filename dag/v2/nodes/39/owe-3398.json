@@ -3,7 +3,7 @@
     {
       "content_sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16476. Recovered claim (medium value): Splice respects identity and composition of permutations (splice_refl, splice_comp) and outer/inner actions (splice_outer_action, splice_inner_action). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitInputAction.lean (sha256 195a6938d621), splice_refl, splice_comp, splice_outer_action, splice_inner_action. A check exists (woland/ExplicitInputAction.lean:splice_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a0dbd11e42971e067ddffe078636fbf295a587c70f081491c41ad0da7c05858c",
+  "statement": "Discharged by DER-16476. Recovered claim (medium value): Splice respects identity and composition of permutations (splice_refl, splice_comp) and outer/inner actions (splice_outer_action, splice_inner_action). Read in fm/lean/Math/CategoryTheory/ExplicitInputAction.lean (sha256 195a6938d621), splice_refl, splice_comp, splice_outer_action, splice_inner_action. A check exists (woland/ExplicitInputAction.lean:splice_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1b75e9bdfd1f913fcdb956eb0398b3193e429c17c3486954c342a3f8d098796c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

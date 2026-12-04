@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TetronGf2Homology.lean",
+  "artifact": "fm/lean/Tfqm/TetronGf2Homology.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TetronGf2Homology.lean",
+      "path": "fm/lean/Tfqm/TetronGf2Homology.lean",
       "sha256": "200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450",
       "language": "Lean 4"
     },
@@ -34,7 +34,7 @@
       "tfq0183_tetron_gf2_diagnostic_and_noise_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TetronGf2Homology.lean at sha256 200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TetronGf2Homology.lean at sha256 200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -43,7 +43,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TetronGf2Homology.lean",
+        "path": "fm/lean/Tfqm/TetronGf2Homology.lean",
         "sha256": "200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450"
       }
     ]
@@ -246,10 +246,64 @@
       "original_paths": [
         "lean4/Tfqm/TetronGf2Homology.lean"
       ]
+    },
+    {
+      "bytes": 1916,
+      "original_paths": [
+        "fm/lean/Tfqm/TetronGf2Homology.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TetronGf2Homology.lean\",\n    \"sha256\": \"200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TetronGf2Homology\",\n  \"symbols\": [\n    \"tetron_disk_cylinder_torus_euler_and_betti_formulas\",\n    \"tetron_boundary_squares_to_zero_over_gf2\",\n    \"tetron_gf2_ranks_and_first_betti_numbers\",\n    \"local_majorana_noise_skew_symmetry_and_zero_diagonal\",\n    \"noise_mc_schedule_partition_conservation\",\n    \"TetronClaimScope\",\n    \"evaluateTetronWordingUnderFence\",\n    \"tetron_hardware_reading_withheld_by_gf2_diagnostic_fence\",\n    \"SweepTerminalStatus\",\n    \"classifyNoiseSweepModule\",\n    \"noise_sweeps_are_not_authority_terminals_fence\",\n    \"Tfq0183PythonWitnessStatus\",\n    \"repoTfq0183PythonStatus\",\n    \"missing_tetron_carrier_py_recorded_and_repaired_fence\",\n    \"TetronModelProperties\",\n    \"tetronCrateModel\",\n    \"gf2_cell_incidence_is_not_superconducting_device_proof_fence\",\n    \"Tfq0183ScopeLedger\",\n    \"tfq0183RepoLedger\",\n    \"tfq0183_tetron_gf2_diagnostic_and_noise_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TetronGf2Homology.lean at sha256 200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TetronGf2Homology.lean\",\n      \"sha256\": \"200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TetronGf2Homology.lean",
+          "sha256": "200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TetronGf2Homology",
+        "symbols": [
+          "tetron_disk_cylinder_torus_euler_and_betti_formulas",
+          "tetron_boundary_squares_to_zero_over_gf2",
+          "tetron_gf2_ranks_and_first_betti_numbers",
+          "local_majorana_noise_skew_symmetry_and_zero_diagonal",
+          "noise_mc_schedule_partition_conservation",
+          "TetronClaimScope",
+          "evaluateTetronWordingUnderFence",
+          "tetron_hardware_reading_withheld_by_gf2_diagnostic_fence",
+          "SweepTerminalStatus",
+          "classifyNoiseSweepModule",
+          "noise_sweeps_are_not_authority_terminals_fence",
+          "Tfq0183PythonWitnessStatus",
+          "repoTfq0183PythonStatus",
+          "missing_tetron_carrier_py_recorded_and_repaired_fence",
+          "TetronModelProperties",
+          "tetronCrateModel",
+          "gf2_cell_incidence_is_not_superconducting_device_proof_fence",
+          "Tfq0183ScopeLedger",
+          "tfq0183RepoLedger",
+          "tfq0183_tetron_gf2_diagnostic_and_noise_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TetronGf2Homology.lean at sha256 200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TetronGf2Homology.lean",
+            "sha256": "200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450"
+          }
+        ]
+      },
+      "sha256": "cc0326b1fce7d90a32467085684bce9233a18c579c8449f6b76420ee4a1e4ee2"
     }
   ],
-  "current_contract": "fd6a4594ce7fea885b2ae57ad3005e82489ecbdca9498b596168847839975720",
-  "current_scoring": "5190672b851318eb6595a738dcbbd989b08642da36e23b6e73bd8ef62be36943",
+  "current_contract": "cc0326b1fce7d90a32467085684bce9233a18c579c8449f6b76420ee4a1e4ee2",
+  "current_scoring": "381ab5a76c5e7f54c8fc49fb96b9fc107ff96cb2bc887e597a6f3ef2816aa4c3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0183-registration": "97c880d0ab39e0b9278e659d341789e6bb90f51c485f07e5b1d84dde87c6f1c1",
@@ -504,6 +558,57 @@
       "original_paths": [
         "lean4/Tfqm/TetronGf2Homology.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Tfqm/TetronGf2Homology.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TetronGf2Homology.lean\",\n    \"sha256\": \"200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 224,\n    \"size_bytes\": 11526,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 20\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TetronGf2Homology.lean\",\n      \"sha256\": \"200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TetronGf2Homology.lean",
+          "sha256": "200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 224,
+          "size_bytes": 11526,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 20
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TetronGf2Homology.lean",
+            "sha256": "200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450"
+          }
+        ]
+      },
+      "sha256": "381ab5a76c5e7f54c8fc49fb96b9fc107ff96cb2bc887e597a6f3ef2816aa4c3"
     }
   ]
 }

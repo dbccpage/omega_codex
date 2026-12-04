@@ -6,7 +6,7 @@ stage: "08_spine"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PresentationIdentity"
-lean_file: "lean4/WitnessedDifference/PresentationIdentity.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/PresentationIdentity.lean"
 receipt: "dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json"
 parents:
   - "OWE-01"

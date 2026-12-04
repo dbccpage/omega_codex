@@ -2,7 +2,7 @@
 
 Omega node today: OWE-5006.
 
-Counted discharge of the seventh seed. The Lean module is `lean4/WitnessedDifference/H3DischargeSeventh.lean`. The Rust search is `code/rust/checks/checks_g10/src/h3_discharge_seventh.rs`. The caller is `code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs`.
+Counted discharge of the seventh seed. The Lean module is `fm/lean/WitnessedDifference/H3DischargeSeventh.lean`. The Rust search is `code/rust/checks/checks_g10/src/h3_discharge_seventh.rs`. The caller is `code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs`.
 
 Source pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 

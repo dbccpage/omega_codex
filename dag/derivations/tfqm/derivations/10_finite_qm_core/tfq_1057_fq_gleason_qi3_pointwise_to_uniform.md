@@ -16,7 +16,7 @@ Let f : GVec -> Q be a frame function on Q(i)^3 (IsFrameFunction f). Decide whet
 The five-way equivalence (tfq1057_signed_residual_five_way_equivalence) reduces pointwise-to-uniform rigidity on Q(i)^3 to discharging HasSublinearChainDriftFrom or HasBoundedUncanceledChainDriftFrom from IsPointwiseRayContinuous + IsFrameFunction, or constructing a global 3-frame-additive pointwise-continuous non-quadratic counterexample. Fixed-anchor delta-collar meridian chains require k(delta) -> infinity steps (no_uniform_step_bound_for_delta_collar_meridian_chains), moving-pole 3-frame cancellation faces equatorial partner dispersion 1 <= raySinSq v y1 + raySinSq v y2 + raySinSq v y3 across any moving orthogonal 3-frame of poles (moving_frame_equatorial_dispersion_ge_one), and Q(i)^3 lacks Baire compactness to select a single collar-oscillation piece (InCollarOscillationPiece) with nonempty interior, while linearDriftChain, dedekindRayCut, quarticRayProfile, and signedCubicProfile demonstrate 1/k step-drift accumulation on partial-frame models.
 
 ### Source Status
-Open regularity question on Q(i)^3. Across Sections 1-12 of lean4/BornGaussianFiniteModel.lean and Stage 10 of lean4/ContinuumDerivationSpine.lean (audited in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json across 1078 declarations in 9 modules), Lean formalizes: the exact rational equivalence IsPointwiseRayContinuous <-> IsArchimedeanContinuousEverywhere; the five-way signed residual equivalence (tfq1057_signed_residual_five_way_equivalence) linking f = quadRay (tomographyForm f), IsUniformlyRayContinuous f, HasBoundedAnchorAmplificationOn nineAnchorsList, HasSublinearChainDriftFrom, and HasBoundedUncanceledChainDriftFrom; the k(delta) -> infinity step-count scaling no-go for delta-collar meridian-Kelvin chains (no_uniform_step_bound_for_delta_collar_meridian_chains, witness111_no_uniform_step_meridian_chain_from_nineAnchors, witness123_no_uniform_step_meridian_chain_from_fifteenAnchorBisector); moving-pole reachability vs. moving-frame equatorial dispersion >= 1 (moving_pole_meridian_step_reaches_any_ray, moving_frame_equatorial_dispersion_ge_one); Baire collar-oscillation pieces (InCollarOscillationPiece, meridian_step_drift_le_of_inCollarOscillationPiece); continuity-free vanishing of one-sided zero-weight residuals (quadRay_eq_of_one_sided_residual_nonneg); and four constructive partial-frame counterexample families (linearDriftChain, dedekindRayCut, quarticRayProfile, signedCubicProfile) plus s3_leadAll.
+Open regularity question on Q(i)^3. Across Sections 1-12 of fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean and Stage 10 of fm/lean/Studies/ContinuumDerivationSpine.lean (audited in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json across 1078 declarations in 9 modules), Lean formalizes: the exact rational equivalence IsPointwiseRayContinuous <-> IsArchimedeanContinuousEverywhere; the five-way signed residual equivalence (tfq1057_signed_residual_five_way_equivalence) linking f = quadRay (tomographyForm f), IsUniformlyRayContinuous f, HasBoundedAnchorAmplificationOn nineAnchorsList, HasSublinearChainDriftFrom, and HasBoundedUncanceledChainDriftFrom; the k(delta) -> infinity step-count scaling no-go for delta-collar meridian-Kelvin chains (no_uniform_step_bound_for_delta_collar_meridian_chains, witness111_no_uniform_step_meridian_chain_from_nineAnchors, witness123_no_uniform_step_meridian_chain_from_fifteenAnchorBisector); moving-pole reachability vs. moving-frame equatorial dispersion >= 1 (moving_pole_meridian_step_reaches_any_ray, moving_frame_equatorial_dispersion_ge_one); Baire collar-oscillation pieces (InCollarOscillationPiece, meridian_step_drift_le_of_inCollarOscillationPiece); continuity-free vanishing of one-sided zero-weight residuals (quadRay_eq_of_one_sided_residual_nonneg); and four constructive partial-frame counterexample families (linearDriftChain, dedekindRayCut, quarticRayProfile, signedCubicProfile) plus s3_leadAll.
 
 ---
 
@@ -32,39 +32,39 @@ Open regularity question on Q(i)^3. Across Sections 1-12 of lean4/BornGaussianFi
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.IsUniformlyRayContinuous`
-- `lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.IsArchimedeanContinuousEverywhere`
-- `lean4/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.IsArchimedeanContinuousAt`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.isPointwiseRayContinuous_iff_isArchimedeanContinuousEverywhere`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.meridian_uniform_equatorial_continuity_of_pole_continuous`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.piron_zero_slack_step_partner_bridge`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.dedekindRayCut_isPointwiseRayContinuous`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.dedekindRayCut_not_isFrameFunction`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.zero_of_zeroWeight_supported_in_polar_cap`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.anchor_meridian_kelvin_bridge`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.frame_raySinSq_sum_eq_two`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.fixed_anchor_frame_isolation_obstruction`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.uniformlyRayContinuous_iff_pointwise_and_bounded_anchor_amplification`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.uniformlyRayContinuous_iff_pointwise_and_dense_uniform_modulus`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.hasBoundedAnchorAmplificationOn_iff_zero_of_pointwise`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.no_uniform_step_bound_for_delta_collar_meridian_chains`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.witness111_no_uniform_step_meridian_chain_from_nineAnchors`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.witness123_no_uniform_step_meridian_chain_from_fifteenAnchorBisector`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.sublinear_vs_inv_k_chain_drift_dichotomy`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.quadRay_eq_of_one_sided_residual_nonneg`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.quarticRayProfile_isPointwiseRayContinuous`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.quarticRayProfile_not_quadratic`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.tfq1057_sublinear_drift_and_counterexample_dichotomy`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.moving_pole_meridian_step_reaches_any_ray`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.moving_frame_equatorial_dispersion_ge_one`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.InCollarOscillationPiece`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.meridian_step_drift_le_of_inCollarOscillationPiece`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.tfq1057_signed_residual_five_way_equivalence`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.not_hasBoundedUncanceledChainDriftFrom_s3_leadAll`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.signedCubicProfile_isPointwiseRayContinuous`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.signedCubicProfile_off_axis_frame_defect`
-- `lean4/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.tfq1057_moving_frame_baire_and_signed_counterexample_synthesis`
-- `lean4/ContinuumDerivationSpine.lean::BornFinite.ContinuumDerivationSpine.tfq1057_collar_chain_and_drift_synthesis`
+- `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.IsUniformlyRayContinuous`
+- `fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.IsArchimedeanContinuousEverywhere`
+- `fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.IsArchimedeanContinuousAt`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.isPointwiseRayContinuous_iff_isArchimedeanContinuousEverywhere`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.meridian_uniform_equatorial_continuity_of_pole_continuous`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.piron_zero_slack_step_partner_bridge`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.dedekindRayCut_isPointwiseRayContinuous`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.dedekindRayCut_not_isFrameFunction`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.zero_of_zeroWeight_supported_in_polar_cap`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.anchor_meridian_kelvin_bridge`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.frame_raySinSq_sum_eq_two`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.fixed_anchor_frame_isolation_obstruction`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.uniformlyRayContinuous_iff_pointwise_and_bounded_anchor_amplification`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.uniformlyRayContinuous_iff_pointwise_and_dense_uniform_modulus`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.hasBoundedAnchorAmplificationOn_iff_zero_of_pointwise`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.no_uniform_step_bound_for_delta_collar_meridian_chains`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.witness111_no_uniform_step_meridian_chain_from_nineAnchors`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.witness123_no_uniform_step_meridian_chain_from_fifteenAnchorBisector`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.sublinear_vs_inv_k_chain_drift_dichotomy`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.quadRay_eq_of_one_sided_residual_nonneg`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.quarticRayProfile_isPointwiseRayContinuous`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.quarticRayProfile_not_quadratic`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.tfq1057_sublinear_drift_and_counterexample_dichotomy`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.moving_pole_meridian_step_reaches_any_ray`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.moving_frame_equatorial_dispersion_ge_one`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.InCollarOscillationPiece`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.meridian_step_drift_le_of_inCollarOscillationPiece`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.tfq1057_signed_residual_five_way_equivalence`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.not_hasBoundedUncanceledChainDriftFrom_s3_leadAll`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.signedCubicProfile_isPointwiseRayContinuous`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.signedCubicProfile_off_axis_frame_defect`
+- `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean::BornFinite.GaussianFiniteModel.tfq1057_moving_frame_baire_and_signed_counterexample_synthesis`
+- `fm/lean/Studies/ContinuumDerivationSpine.lean::BornFinite.ContinuumDerivationSpine.tfq1057_collar_chain_and_drift_synthesis`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/frame_function.rs::verify`
@@ -85,10 +85,10 @@ Open regularity question on Q(i)^3. Across Sections 1-12 of lean4/BornGaussianFi
 
 - **Cited Sources**:
   - `dag/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md`
-  - `lean4/GleasonGaussianBridge.lean`
-  - `lean4/BornGaussianTomographyReduction.lean`
-  - `lean4/BornGaussianFiniteModel.lean`
-  - `lean4/ContinuumDerivationSpine.lean`
+  - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean`
+  - `fm/lean/BornGaussianTomographyReduction.lean`
+  - `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
+  - `fm/lean/Studies/ContinuumDerivationSpine.lean`
   - `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`
   - `dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json`
   - `dag/derivations/evidence/reviews/pr500/review.md`

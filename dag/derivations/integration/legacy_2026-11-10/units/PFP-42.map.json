@@ -33,7 +33,7 @@
    "status": "python_checked",
    "source": "pfp/use_cases/detector_adequacy/detectors.py:extract_e0_tree",
    "admissions": ["carrier chosen by the extractor", "rerun here: D0 green on 40/40 for M1-M4, H1, H3-H6"],
-   "omega_counterpart": {"kind": "none", "ref": "same result as PFP-27/da-tree-carrier-collapse; nearest Omega: lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient (complete tables, not forests)"},
+   "omega_counterpart": {"kind": "none", "ref": "same result as PFP-27/da-tree-carrier-collapse; nearest Omega: fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient (complete tables, not forests)"},
    "verdict": "INTEGRATE_LEAN",
    "reason": "This is the code behind PFP-27/da-tree-carrier-collapse. Use the PFP-27 DetectorCarrierCollapse slice; do not add a separate one."
   },
@@ -55,7 +55,7 @@
    "status": "python_checked",
    "source": "pfp/use_cases/detector_adequacy/detectors.py:extract_e1_disjoint_triangles; local_detector.py:_carrier",
    "admissions": ["non-lenient: a missing citation refuses instead of skipping", "unit weights"],
-   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal (K=(1,0,0)); lean4/WitnessedDifference/WdpBatch5.lean:l1_and_l2sq_disjoint_replica_additive"},
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal (K=(1,0,0)); fm/lean/WitnessedDifference/WdpBatch5.lean:l1_and_l2sq_disjoint_replica_additive"},
    "verdict": "DUPLICATE",
    "reason": "Omega has the unit single-edge triangle certificate and disjoint-replica L1 additivity. Scaling by |d| is routine."
   },
@@ -176,7 +176,7 @@
    "goal": "Prove that on a finite directed graph, a 1-cochain equal to d on every in-edge of a sink v and 0 elsewhere is d0(d*delta_v). Pair it with the forest-collapse and single-edge triangle facts as one module.",
    "result_ids": ["PFP-42/e0b-in-star-cancellation", "PFP-42/e0-tree-carrier-collapse"],
    "kind": "lean_module",
-   "target_paths": ["lean4/WitnessedDifference/DetectorCarrierCollapse.lean (PFP-27 slice)", "docs/detector_carrier_collapse_verification.json"],
+   "target_paths": ["fm/lean/Math/WitnessedDifference/DetectorCarrierCollapse.lean (PFP-27 slice)", "docs/detector_carrier_collapse_verification.json"],
    "dag_attach": ["TFQ-0003", "TFQ-0558"],
    "depends_on_omega": ["LocalGlobalObstruction", "ProjectionObstruction.DualWitness.ZeroGap"],
    "est_decls": 3,

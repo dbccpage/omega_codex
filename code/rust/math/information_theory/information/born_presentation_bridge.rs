@@ -1,6 +1,6 @@
 //! Born weight readout and Mermin-Peres contextuality obstruction (`DER-12410`).
 //!
-//! Mirrors `lean4/WitnessedDifference/BornPresentationBridge.lean`:
+//! Mirrors `fm/lean/Math/WitnessedDifference/BornPresentationBridge.lean`:
 //! - exact presentation map `(a1, a2) -> a1^2 + a2^2` with `c = 2` Parseval balance under `H_2`;
 //! - phase-erasing single-step insufficiency: `(1, 0)` and `(-1, 0)` share Born weight `1` yet
 //!   produce distinct post-mix Born pairs `(4, 0)` and `(0, 4)` when paired with `(1, 0)`;

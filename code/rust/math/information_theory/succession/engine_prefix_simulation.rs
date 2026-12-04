@@ -1,6 +1,6 @@
 //! DER-16201 (`ENGINEPREFIXSIMULATION`).
 //!
-//! Finite census of `lean4/WitnessedDifference/EnginePrefixSimulation.lean`.
+//! Finite census of `fm/lean/WitnessedDifference/EnginePrefixSimulation.lean`.
 //! The Lean file is not changed. `simulation_refl`, `simulation_trans`,
 //! `e1_quiet`, and `initial_prefix` stay there. This census does not list
 //! every host's event traces, and it does not check `simulation_trans`

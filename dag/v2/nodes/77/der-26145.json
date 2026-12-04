@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "file": "fm/lean/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",

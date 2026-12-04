@@ -111,7 +111,7 @@ witnessed_difference_programme/
 - **Finite 1D Rational Interval Reduction (`TFQ-0581` — Discharged):** Thickened affine cell partition soundness, `ABSTAIN_NO_RULE` boundary behavior, and dyadic covering bounds are mechanized in `WdpBatch6.lean`. Continuum/higher-dimensional measure extensions remain open.
 
 ### 4.4 WD2 Distinction Carrier General Proofs (`docs/02_requiring_derivation/wd2_open_targets.md`)
-- **All 6 Targets Discharged (`TFQ-0559`, `TFQ-0561..0565`):** General Lean 4 proofs of `WD2-L1` and `WD2-T2` through `WD2-T6` are complete in `lean4/WitnessedDifference/FiniteDistinction.lean`.
+- **All 6 Targets Discharged (`TFQ-0559`, `TFQ-0561..0565`):** General Lean 4 proofs of `WD2-L1` and `WD2-T2` through `WD2-T6` are complete in `fm/lean/FiniteDistinction.lean`.
 
 ---
 

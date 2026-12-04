@@ -1,5 +1,5 @@
 //! Boundary-quotient slice (DER-10000..DER-10012): the executable side of
-//! lean4/SnfRetirement/BqnfSlice.lean and lean4/SnfRetirement/ExternalBqnf.lean.
+//! fm/lean/Math/SnfRetirement/BqnfSlice.lean and lean4/SnfRetirement/ExternalBqnf.lean.
 //!
 //! Integer cochains on oriented arrows of a finite vertex set: the coboundary
 //! `d0`, the repair residual, the 3-cycle circulation, `d1` on a declared face

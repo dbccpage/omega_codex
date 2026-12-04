@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SpinSubsetArea.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SpinSubsetArea.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean",
       "sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SpinSubsetArea.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SpinSubsetArea.lean",
+        "path": "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean",
         "sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SpinSubsetArea.lean (338 lines, 12712 bytes): 26 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean (338 lines, 12712 bytes): 26 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -134,10 +134,80 @@
         ]
       },
       "sha256": "6f60e200ea33372ec2be17ec8ac50c05c89e540d59aee4de567e395527aa9161"
+    },
+    {
+      "bytes": 1791,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean\",\n    \"sha256\": \"d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SpinSubsetArea.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean\",\n      \"sha256\": \"d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean (338 lines, 12712 bytes): 26 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"State\",\n    \"raiseOp\",\n    \"lowerOp\",\n    \"embed\",\n    \"orbit\",\n    \"count_perm\",\n    \"perm_sorted\",\n    \"exchange_iff_layer_coordinates\",\n    \"raise_embed\",\n    \"lower_embed\",\n    \"raise_orbit\",\n    \"lower_orbit\",\n    \"endpoint_flips\",\n    \"inner\",\n    \"inner_add_left\",\n    \"inner_add_right\",\n    \"flip_adjoint\",\n    \"lower_raise_embed\",\n    \"weight\",\n    \"casimir\",\n    \"casimir_symmetric\",\n    \"weight_bounds_parity\",\n    \"doubled_ladder\",\n    \"sumTo\",\n    \"sum_shift\",\n    \"sum_add\",\n    \"weightedSum\",\n    \"weighted_step\",\n    \"compressed_gram\",\n    \"sum_point\",\n    \"orbit_gram\",\n    \"orbit_norm_pos\",\n    \"inner_congr_right\",\n    \"inner_scale_right\",\n    \"raised_squared_norm\",\n    \"antisymmetric\",\n    \"two_site_sector\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean",
+          "sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SpinSubsetArea.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean",
+            "sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean (338 lines, 12712 bytes): 26 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "State",
+          "raiseOp",
+          "lowerOp",
+          "embed",
+          "orbit",
+          "count_perm",
+          "perm_sorted",
+          "exchange_iff_layer_coordinates",
+          "raise_embed",
+          "lower_embed",
+          "raise_orbit",
+          "lower_orbit",
+          "endpoint_flips",
+          "inner",
+          "inner_add_left",
+          "inner_add_right",
+          "flip_adjoint",
+          "lower_raise_embed",
+          "weight",
+          "casimir",
+          "casimir_symmetric",
+          "weight_bounds_parity",
+          "doubled_ladder",
+          "sumTo",
+          "sum_shift",
+          "sum_add",
+          "weightedSum",
+          "weighted_step",
+          "compressed_gram",
+          "sum_point",
+          "orbit_gram",
+          "orbit_norm_pos",
+          "inner_congr_right",
+          "inner_scale_right",
+          "raised_squared_norm",
+          "antisymmetric",
+          "two_site_sector"
+        ]
+      },
+      "sha256": "5d580b54435dd68b4c44ecf49c20ed258eebc663eed97ce79e1ce513e7e1feec"
     }
   ],
-  "current_contract": "6f60e200ea33372ec2be17ec8ac50c05c89e540d59aee4de567e395527aa9161",
-  "current_scoring": "3fc326bc56b6399a527dcf50f57862a2c12512e0b06c07f0fe819e0319d2136c",
+  "current_contract": "5d580b54435dd68b4c44ecf49c20ed258eebc663eed97ce79e1ce513e7e1feec",
+  "current_scoring": "077958fa6bbbd27765a46bbdcf59453e42a5946d8fc64853b48d48dd77a55e82",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -191,6 +261,56 @@
         "score_token": null
       },
       "sha256": "3fc326bc56b6399a527dcf50f57862a2c12512e0b06c07f0fe819e0319d2136c"
+    },
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean\",\n    \"sha256\": \"d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean\",\n      \"sha256\": \"d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 338,\n    \"size_bytes\": 12712,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 26\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean",
+          "sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean",
+            "sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 338,
+          "size_bytes": 12712,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 26
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "077958fa6bbbd27765a46bbdcf59453e42a5946d8fc64853b48d48dd77a55e82"
     }
   ]
 }

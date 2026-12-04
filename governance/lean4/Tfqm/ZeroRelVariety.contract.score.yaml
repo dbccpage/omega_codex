@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ZeroRelVariety.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ZeroRelVariety.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean",
       "sha256": "bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176",
       "language": "Lean 4"
     },
@@ -63,7 +63,7 @@
       "zerorel_variety_grand_synthesis"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ZeroRelVariety.lean at sha256 bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean at sha256 bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -72,7 +72,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ZeroRelVariety.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean",
         "sha256": "bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176"
       }
     ]
@@ -325,10 +325,93 @@
       "original_paths": [
         "lean4/Tfqm/ZeroRelVariety.lean"
       ]
+    },
+    {
+      "bytes": 2588,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean\",\n    \"sha256\": \"bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ZeroRelVariety\",\n  \"symbols\": [\n    \"RelIndex\",\n    \"totalEquationCount\",\n    \"equation_count_eq\",\n    \"constituentBasis\",\n    \"BasisMUCondition\",\n    \"zerorel_iff_all_bases\",\n    \"InZeroRelVariety\",\n    \"ZeroRelVarietyEmpty\",\n    \"ZeroRelVarietyNonempty\",\n    \"has_fourth_basis_iff_variety_nonempty\",\n    \"no_fourth_basis_iff_variety_empty\",\n    \"PolynomialGenerator\",\n    \"ConcreteZeroRelVariety\",\n    \"concrete_variety_iff_all_generators\",\n    \"InZeroRelIdeal\",\n    \"generator_in_zerorel_ideal\",\n    \"all_generators_in_ideal\",\n    \"zerorel_unitary_covariance\",\n    \"variety_unitary_covariance\",\n    \"variety_unitary_backward\",\n    \"variety_unitary_nonempty\",\n    \"variety_unitary_empty\",\n    \"g2_2_unitary_invariance_discharged\",\n    \"HadamardBasisAction\",\n    \"hadamard_mu_pres_both\",\n    \"HadamardSystemEquiv\",\n    \"transformTripleHadamard\",\n    \"zerorel_hadamard_invariant\",\n    \"variety_hadamard_covariance\",\n    \"variety_hadamard_backward\",\n    \"variety_hadamard_nonempty\",\n    \"variety_hadamard_empty\",\n    \"has_fourth_basis_hadamard_invariant\",\n    \"hadamard_of_affine_phase\",\n    \"zerorel_variety_affine_phase_invariant\",\n    \"RealCurvatureAlgebra\",\n    \"sumFin3\",\n    \"sumFin6\",\n    \"sumFin6_nonneg\",\n    \"sumFin3_nonneg\",\n    \"sumFin6_eq_zero_iff\",\n    \"sumFin3_eq_zero_iff\",\n    \"CurvatureMass\",\n    \"curvature_mass_nonneg\",\n    \"curvature_mass_eq_zero_iff\",\n    \"curvature_vanishing_locus_eq_zerorel_variety\",\n    \"curvature_collapse_iff_variety_nonempty\",\n    \"curvature_bound_implies_variety_empty\",\n    \"zerorel_variety_grand_synthesis\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean at sha256 bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean\",\n      \"sha256\": \"bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean",
+          "sha256": "bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ZeroRelVariety",
+        "symbols": [
+          "RelIndex",
+          "totalEquationCount",
+          "equation_count_eq",
+          "constituentBasis",
+          "BasisMUCondition",
+          "zerorel_iff_all_bases",
+          "InZeroRelVariety",
+          "ZeroRelVarietyEmpty",
+          "ZeroRelVarietyNonempty",
+          "has_fourth_basis_iff_variety_nonempty",
+          "no_fourth_basis_iff_variety_empty",
+          "PolynomialGenerator",
+          "ConcreteZeroRelVariety",
+          "concrete_variety_iff_all_generators",
+          "InZeroRelIdeal",
+          "generator_in_zerorel_ideal",
+          "all_generators_in_ideal",
+          "zerorel_unitary_covariance",
+          "variety_unitary_covariance",
+          "variety_unitary_backward",
+          "variety_unitary_nonempty",
+          "variety_unitary_empty",
+          "g2_2_unitary_invariance_discharged",
+          "HadamardBasisAction",
+          "hadamard_mu_pres_both",
+          "HadamardSystemEquiv",
+          "transformTripleHadamard",
+          "zerorel_hadamard_invariant",
+          "variety_hadamard_covariance",
+          "variety_hadamard_backward",
+          "variety_hadamard_nonempty",
+          "variety_hadamard_empty",
+          "has_fourth_basis_hadamard_invariant",
+          "hadamard_of_affine_phase",
+          "zerorel_variety_affine_phase_invariant",
+          "RealCurvatureAlgebra",
+          "sumFin3",
+          "sumFin6",
+          "sumFin6_nonneg",
+          "sumFin3_nonneg",
+          "sumFin6_eq_zero_iff",
+          "sumFin3_eq_zero_iff",
+          "CurvatureMass",
+          "curvature_mass_nonneg",
+          "curvature_mass_eq_zero_iff",
+          "curvature_vanishing_locus_eq_zerorel_variety",
+          "curvature_collapse_iff_variety_nonempty",
+          "curvature_bound_implies_variety_empty",
+          "zerorel_variety_grand_synthesis"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean at sha256 bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean",
+            "sha256": "bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176"
+          }
+        ]
+      },
+      "sha256": "947bcacc0236c98a7a5b438f736007ef1429f1cfdbdedcc82a21e8363b8e72a6"
     }
   ],
-  "current_contract": "dafecd2100ec53afb20ca7dcbe44dcc7185defd094cf59a75d7102fae7148987",
-  "current_scoring": "8104af6ed61c038b251b4fb7cefdc778568396ee4a4bbce9006ee8decb017163",
+  "current_contract": "947bcacc0236c98a7a5b438f736007ef1429f1cfdbdedcc82a21e8363b8e72a6",
+  "current_scoring": "5f41617cbfbe6ee0e8ab5e19b8c2a0b69269b5c8535f52be9b6e655e5f57208b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -544,6 +627,57 @@
       "original_paths": [
         "lean4/Tfqm/ZeroRelVariety.lean"
       ]
+    },
+    {
+      "bytes": 1167,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean\",\n    \"sha256\": \"bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 653,\n    \"size_bytes\": 26701,\n    \"theorem_count\": 31,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 49\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean\",\n      \"sha256\": \"bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean",
+          "sha256": "bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 653,
+          "size_bytes": 26701,
+          "theorem_count": 31,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 49
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean",
+            "sha256": "bfdbacfae0adc27d24d89c0b2b5abcf6bed350fe9409b68c1eab20352598d176"
+          }
+        ]
+      },
+      "sha256": "5f41617cbfbe6ee0e8ab5e19b8c2a0b69269b5c8535f52be9b6e655e5f57208b"
     }
   ]
 }

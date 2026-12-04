@@ -1,14 +1,14 @@
 //! DER-18 (WDP-CH06-MONOTONIC-NO-RETURN) and DER-93 (OMEGA-REGIME4-ADMISSION-ACYCLICITY).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/InternalMetatheory.lean`: `strict_measure_irrefl`, `strict_measure_asymm`,
+//! * `fm/lean/Studies/InternalMetatheory.lean`: `strict_measure_irrefl`, `strict_measure_asymm`,
 //!   `strict_measure_plus_lt`, `strict_measure_no_return`, `regime4Measure_newDatum_lt`,
 //!   `regime4Measure_newForm_lt`.
-//! * `lean4/AdmissionAcyclicity.lean`: `applyItem4_keep_or_grow`, `applyDelta4_keep_or_grow`,
+//! * `fm/lean/Studies/AdmissionAcyclicity.lean`: `applyItem4_keep_or_grow`, `applyDelta4_keep_or_grow`,
 //!   `applyDelta4_cycle_eq`, `applyDelta4_return_prefix_fixed`, `properStep4_measure_lt`,
 //!   `properStep4_no_return`, `applyItem4_retains_instance`, `applyDelta4_retains_instance`,
 //!   `no_admission_reversal4`, `newInst_present_identity`, `repeated_newInst_fixture`.
-//!   `Regime4`, `Item4`, `applyItem4`, `applyDelta4` are those of `lean4/MinimalSeparation.lean`.
+//!   `Regime4`, `Item4`, `applyItem4`, `applyDelta4` are those of `fm/lean/Studies/MinimalSeparation.lean`.
 //!
 //! Legacy source: new, no legacy source (written from the Lean statements). A related
 //! regime carrier exists at anomalon@cdbd787 `omega_engine/crates_rs/omega_ooutwire_primitives/src/regime.rs`;

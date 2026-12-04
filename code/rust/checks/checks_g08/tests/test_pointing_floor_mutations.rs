@@ -30,7 +30,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/PointingFloor.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/PointingFloor.lean";
 const STEM: &str = "PointingFloor";
 
 /// (label, original text, mutated text)

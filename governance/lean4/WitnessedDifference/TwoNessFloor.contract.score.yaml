@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/TwoNessFloor.lean",
+  "artifact": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/TwoNessFloor.lean",
+      "path": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
       "sha256": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TwoNessFloor.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/TwoNessFloor.lean",
+        "path": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
         "sha256": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/TwoNessFloor.lean (525 lines, 25641 bytes): 36 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/TwoNessFloor.lean (525 lines, 25641 bytes): 36 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -138,10 +138,82 @@
         ]
       },
       "sha256": "9efe246d0e6c8b91e3a32b6b8d382d409ce18c3930330b854d0c173cef4c67d2"
+    },
+    {
+      "bytes": 2092,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/TwoNessFloor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/TwoNessFloor.lean\",\n    \"sha256\": \"4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/TwoNessFloor.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/TwoNessFloor.lean\",\n      \"sha256\": \"4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/TwoNessFloor.lean (525 lines, 25641 bytes): 36 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"parts\",\n    \"formInst\",\n    \"holdsTwo_parts\",\n    \"insertNew_length_le_succ\",\n    \"step_counts_le\",\n    \"step_parts_le\",\n    \"step_formInst_le\",\n    \"replay_measure_le\",\n    \"replay_parts_le\",\n    \"replay_formInst_le\",\n    \"twoness_needs_four\",\n    \"twoness_floor_from_base\",\n    \"twoness_needs_two_from_R2L\",\n    \"twoness_needs_two_from_R2F\",\n    \"getD_append_lt_list\",\n    \"twoPoint_holdsTwo\",\n    \"holdsTwo_extend\",\n    \"twoness_floor_attained\",\n    \"twoness_from_R2L_attained\",\n    \"twoness_from_R2F_attained\",\n    \"base_history_rejected_from_genesis\",\n    \"holdsTwo_step_keep\",\n    \"not_holdsTwo_of_rule_covers\",\n    \"twoness_lost_by_inst\",\n    \"twoness_lost_by_rule_single_form\",\n    \"twoness_lost_by_rule\",\n    \"rule_loss_needs_single_form\",\n    \"Reps\",\n    \"reps_iso\",\n    \"holdsTwo_of_reps\",\n    \"reps_of_no_insts\",\n    \"no_twoness_without_insts\",\n    \"reps_twoPoint\",\n    \"reps_length_one_no_twoness\",\n    \"holdsTwoBool_to_holdsTwo\",\n    \"bool_floor\",\n    \"readings_differ_wf\",\n    \"readings_differ_not_wf\",\n    \"readings_differ_not_wf_regime\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
+          "sha256": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TwoNessFloor.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
+            "sha256": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/TwoNessFloor.lean (525 lines, 25641 bytes): 36 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "parts",
+          "formInst",
+          "holdsTwo_parts",
+          "insertNew_length_le_succ",
+          "step_counts_le",
+          "step_parts_le",
+          "step_formInst_le",
+          "replay_measure_le",
+          "replay_parts_le",
+          "replay_formInst_le",
+          "twoness_needs_four",
+          "twoness_floor_from_base",
+          "twoness_needs_two_from_R2L",
+          "twoness_needs_two_from_R2F",
+          "getD_append_lt_list",
+          "twoPoint_holdsTwo",
+          "holdsTwo_extend",
+          "twoness_floor_attained",
+          "twoness_from_R2L_attained",
+          "twoness_from_R2F_attained",
+          "base_history_rejected_from_genesis",
+          "holdsTwo_step_keep",
+          "not_holdsTwo_of_rule_covers",
+          "twoness_lost_by_inst",
+          "twoness_lost_by_rule_single_form",
+          "twoness_lost_by_rule",
+          "rule_loss_needs_single_form",
+          "Reps",
+          "reps_iso",
+          "holdsTwo_of_reps",
+          "reps_of_no_insts",
+          "no_twoness_without_insts",
+          "reps_twoPoint",
+          "reps_length_one_no_twoness",
+          "holdsTwoBool_to_holdsTwo",
+          "bool_floor",
+          "readings_differ_wf",
+          "readings_differ_not_wf",
+          "readings_differ_not_wf_regime"
+        ]
+      },
+      "sha256": "ed18728fad2daf8d96550ae218ef21684cc9a95a8b1a233c1cfbc46a7c3f510c"
     }
   ],
-  "current_contract": "9efe246d0e6c8b91e3a32b6b8d382d409ce18c3930330b854d0c173cef4c67d2",
-  "current_scoring": "697d39e4080dc38e60ba107854c8a1282c05b70547d07cd7a628aaa3b91149a6",
+  "current_contract": "ed18728fad2daf8d96550ae218ef21684cc9a95a8b1a233c1cfbc46a7c3f510c",
+  "current_scoring": "817ddd9a32abd1a2032a9abcc709fda1dc0f8f966c4f4d6da8a5952cc0ad24a7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -195,6 +267,56 @@
         "score_token": null
       },
       "sha256": "697d39e4080dc38e60ba107854c8a1282c05b70547d07cd7a628aaa3b91149a6"
+    },
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/TwoNessFloor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/TwoNessFloor.lean\",\n    \"sha256\": \"4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/TwoNessFloor.lean\",\n      \"sha256\": \"4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 525,\n    \"size_bytes\": 25641,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 36\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
+          "sha256": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
+            "sha256": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 525,
+          "size_bytes": 25641,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 36
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "817ddd9a32abd1a2032a9abcc709fda1dc0f8f966c4f4d6da8a5952cc0ad24a7"
     }
   ]
 }

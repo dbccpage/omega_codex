@@ -149,10 +149,10 @@ fn test_contract_changes_fail_closed() {
     let z2 = zeros.clone();
     let z3 = zeros.clone();
     let mutations: Vec<(&str, Mutation)> = vec![
-        ("source", Box::new(|r| r["source"] = json!("lean4/PrimitiveDifference.lean"))),
+        ("source", Box::new(|r| r["source"] = json!("fm/lean/PrimitiveDifference.lean"))),
         ("hash", Box::new(move |r| r["source_sha256"] = json!(z))),
-        ("import", Box::new(move |r| r["direct_imports"]["lean4/PrimitiveDifference.lean"] = json!(z2))),
-        ("closure", Box::new(move |r| r["import_closure"]["lean4/PrimitiveDifference.lean"] = json!(z3))),
+        ("import", Box::new(move |r| r["direct_imports"]["fm/lean/PrimitiveDifference.lean"] = json!(z2))),
+        ("closure", Box::new(move |r| r["import_closure"]["fm/lean/PrimitiveDifference.lean"] = json!(z3))),
         ("closure dropped", Box::new(|r| {
             r.as_object_mut().unwrap().remove("import_closure").expect("field present");
         })),
@@ -182,9 +182,9 @@ fn test_contract_changes_fail_closed() {
 #[test]
 fn test_closure_contains_transitive_sources() {
     let closure = import_closure(&repo_root(), "Computation.BinaryCoding");
-    assert!(closure.contains_key("lean4/ProfilePreorderAndGenerator.lean"));
-    assert!(closure.contains_key("lean4/TorsorAndOperations.lean"));
-    assert!(closure.contains_key("lean4/ZeroEquivalence.lean"));
+    assert!(closure.contains_key("fm/lean/Studies/ProfilePreorderAndGenerator.lean"));
+    assert!(closure.contains_key("fm/lean/TorsorAndOperations.lean"));
+    assert!(closure.contains_key("fm/lean/Studies/ZeroEquivalence.lean"));
     assert!(!closure.contains_key("lean4/Computation/BinaryCoding.lean"));
 }
 
@@ -234,7 +234,7 @@ fn scratch_caqd_module_keeps_its_reviewed_import_closure() {
 fn root_with_transitive_edit() -> TempDir {
     let tmp = TempDir::new("omega-closure-").unwrap();
     copy_lean_sources(tmp.path());
-    let target = tmp.path().join("lean4/TorsorAndOperations.lean");
+    let target = tmp.path().join("fm/lean/TorsorAndOperations.lean");
     let mut bytes = std::fs::read(&target).unwrap();
     bytes.extend_from_slice(b"\n-- transitive edit that still compiles\n");
     std::fs::write(&target, bytes).unwrap();
@@ -288,7 +288,7 @@ mod with_dag_validator {
     #[test]
     fn test_transitive_change_fails_dag_validation() {
         // TorsorAndOperations is imported by ProfilePreorderAndGenerator, not by BinaryCoding.
-        let rel = "lean4/TorsorAndOperations.lean";
+        let rel = "fm/lean/TorsorAndOperations.lean";
         let mut bytes = std::fs::read(repo_path(rel)).unwrap();
         bytes.extend_from_slice(b"\n-- transitive edit that still compiles\n");
         let src = Source::repo().with_override(rel, bytes);
@@ -305,7 +305,7 @@ mod with_dag_validator {
         assert_eq!(kept.len(), 1);
         data["lean_inventory"] = Value::Array(kept);
         let err = validate(&J::parse(&data.to_string()).unwrap(), &src).unwrap_err();
-        let want = "computation_binary_coding_verification.json import_closure SHA-256 mismatch for lean4/TorsorAndOperations.lean";
+        let want = "computation_binary_coding_verification.json import_closure SHA-256 mismatch for fm/lean/TorsorAndOperations.lean";
         assert!(err.contains(want), "{err}");
     }
 
@@ -341,7 +341,7 @@ mod with_dag_validator {
             .map(|node| (node["id"].as_str().unwrap(), node)).collect();
         let edges = dag["edges"].as_array().unwrap();
         let statements = std::fs::read_to_string(repo_path(
-            "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean"
+            "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean"
         )).unwrap();
         let groups: Vec<_> = statements.split("\n-- OWE-").skip(1).collect();
         assert_eq!(groups.len(), 50);
@@ -378,7 +378,7 @@ mod with_dag_validator {
 
     #[test]
     fn test_dag_validator_rejects_omission_of_transitive_import() {
-        let removed = "lean4/TorsorAndOperations.lean";
+        let removed = "fm/lean/TorsorAndOperations.lean";
         let receipt = reviewed(&module_config(MODULE).unwrap());
         assert!(receipt["import_closure"].get(removed).is_some());
         assert!(receipt["direct_imports"].get(removed).is_none());
@@ -386,7 +386,7 @@ mod with_dag_validator {
             r["import_closure"].as_object_mut().unwrap().remove(removed);
         })
         .unwrap_err();
-        assert!(err.contains("import_closure omits transitive import lean4/TorsorAndOperations.lean"), "{err}");
+        assert!(err.contains("import_closure omits transitive import fm/lean/TorsorAndOperations.lean"), "{err}");
     }
 
     #[test]
@@ -672,7 +672,7 @@ fn test_crlf_source_census_preserves_theorem_dependencies() {
     assert!(!source.contains('\r'));
     let workspace = make_temp_workspace();
     let raw = source.replace('\n', "\r\n").into_bytes();
-    std::fs::write(workspace.path().join("lean4/ZeroEquivalence.lean"), &raw).unwrap();
+    std::fs::write(workspace.path().join("fm/lean/Studies/ZeroEquivalence.lean"), &raw).unwrap();
     let actual = check(workspace.path(), &config).unwrap().value();
     assert_eq!(actual["source_sha256"], json!(sha256_hex(&raw)));
     assert_eq!(actual["theorems_checked"], expected["theorems_checked"]);

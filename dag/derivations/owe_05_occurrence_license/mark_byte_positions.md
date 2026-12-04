@@ -32,7 +32,7 @@ Source revision `34910544298f5798ba48bbb7c90ab14c186c427c`. With the pinned Lean
 
 ```sh
 lake build +WitnessedDifference.OccurrenceChartGluing:olean
-lake env lean lean4/WitnessedDifference/MarkBytePositions.lean
+lake env lean fm/lean/WitnessedDifference/MarkBytePositions.lean
 ```
 
 `accepted_byte_trace`, `byte_positions_apart` and `bound_pair_from_position_zero` report `propext`. The other four declarations also report `Quot.sound`. [Dependency reports](../../../lean4/WitnessedDifference/MarkBytePositions.lean)

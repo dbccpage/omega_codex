@@ -8,13 +8,13 @@
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "mathlib_source_sha": null,
-    "command": "lean lean4/ComputabilityDtm2InputRequestPlanned.lean",
+    "command": "lean fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean",
     "cwd": ".",
     "results": [
       {
         "module": "ComputabilityDtm2InputRequestPlanned",
         "dag_node": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
-        "source": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+        "source": "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean",
         "sha256": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651",
         "sha256_after_build": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651",
         "source_unchanged_during_build": true,
@@ -63,7 +63,7 @@
     "checked_at": "2026-10-25",
     "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
     "result": "Narrowed to one closed request: header 1, fuel 2, machine-code length 1, segment [7], input word [3, 4], concatenation [1, 2, 1, 7, 3, 4], and one list that begins with 0 rather than the header. The 2026-10-25 lake build of ComputabilityDtm2InputRequestPlanned exited 0 in 19248 ms, with the module job at 878 ms. Both printed axiom lists are empty. The node stays OPEN.",
-    "proof_boundary": "This receipt records that lean4/ComputabilityDtm2InputRequestPlanned.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the closed request list 1, 2, 1, 7, 3, 4 and the missing-header list that begins with 0. No evaluator is constructed. The node stays OPEN.",
+    "proof_boundary": "This receipt records that fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the closed request list 1, 2, 1, 7, 3, 4 and the missing-header list that begins with 0. No evaluator is constructed. The node stays OPEN.",
     "lean_replay": {
       "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
       "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -82,7 +82,7 @@
         {
           "module": "ComputabilityDtm2InputRequestPlanned",
           "dag_node": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
-          "source": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+          "source": "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean",
           "sha256": "d3a7278ecc51dd3010eb911b5b6278eacce8db9b977c4902b383666322dfb4ec",
           "sha256_after_build": "d3a7278ecc51dd3010eb911b5b6278eacce8db9b977c4902b383666322dfb4ec",
           "source_unchanged_during_build": true,

@@ -60,9 +60,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/ClassicalActionWave.lean`
+### Lean: `fm/lean/Math/Analysis/ClassicalActionWave.lean`
 
-- file: [lean4/ClassicalActionWave.lean](../../../../../../lean4/ClassicalActionWave.lean)
+- file: [fm/lean/Math/Analysis/ClassicalActionWave.lean](../../../../../../lean4/ClassicalActionWave.lean)
 - sha256 (`bytes`): `bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb`
 - cited in: node.source
 - replay: `verified`

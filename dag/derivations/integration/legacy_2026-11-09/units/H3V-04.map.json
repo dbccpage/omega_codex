@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PointedRelation.lean:self_loop_countermodel (related self-loop; different statement)"
+    "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:self_loop_countermodel (related self-loop; different statement)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Shows the loop-free hypothesis of m1_iff_m2 cannot be dropped; decide-sized countermodel."
@@ -367,7 +367,7 @@
    ],
    "omega_counterpart": {
     "kind": "dag_node",
-    "ref": "DER-18 (lean4/InternalMetatheory.lean:strict_measure_no_return; strict, append-only analogue)"
+    "ref": "DER-18 (fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return; strict, append-only analogue)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Monotone-measure unreachability on a concrete change system; extends DER-18 from strict append-only to weakly monotone with removals."
@@ -460,7 +460,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObstructionReadings.lean",
+    "fm/lean/WitnessedDifference/ObstructionReadings.lean",
     "docs/wdp_obstruction_readings_verification.json",
     "dag node addition (DERIVED) child of TFQ-0537 and DER-09"
    ],
@@ -508,7 +508,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObstructionReadings.lean (rename section) or lean4/WitnessedDifference/ChangeRename.lean"
+    "fm/lean/WitnessedDifference/ObstructionReadings.lean (rename section) or lean4/WitnessedDifference/ChangeRename.lean"
    ],
    "dag_attach": [
     "TFQ-0537"
@@ -530,7 +530,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ObstructionReadings.lean (cost-measure section)",
+    "fm/lean/WitnessedDifference/ObstructionReadings.lean (cost-measure section)",
     "dag/derivations/06_wdp/h3v7n5qf_cost_measure_witness.md"
    ],
    "dag_attach": [

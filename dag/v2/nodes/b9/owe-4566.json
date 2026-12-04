@@ -3,7 +3,7 @@
     {
       "content_sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24566. Recovered claim (low value): Reordering slots, adding a protected slot, changing the source identity or the protected bytes are each refused. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean (sha256 2ed294751b42), *_refused. A check exists (woland/ProtectedRewrite.lean:changed_protected_bytes_refused) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c7072d75e8fe2a95e9b851ab053fccdcc4d7f442a464c462787bd675ff321c42",
+  "statement": "Discharged by DER-24566. Recovered claim (low value): Reordering slots, adding a protected slot, changing the source identity or the protected bytes are each refused. Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean (sha256 2ed294751b42), *_refused. A check exists (woland/ProtectedRewrite.lean:changed_protected_bytes_refused) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6694e4f591b2e54bbac35b2e0b5de1ccae51d09cc5815e0011ae882ce1db4beb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

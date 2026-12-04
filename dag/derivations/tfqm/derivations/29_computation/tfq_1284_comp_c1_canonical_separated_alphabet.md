@@ -37,11 +37,11 @@ canonicalRegime_pairwise is a theorem for all n by cases on which of two distinc
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::canonicalRegime_pairwise`
-- `lean4/GenesisComputation.lean::canonicalRegime_four_pairwise_decide`
-- `lean4/GenesisComputation.lean::two_marks_without_forms_collapsed`
-- `lean4/GenesisComputation.lean::unarySep_iff`
-- `lean4/GenesisComputation.lean::pairwiseSeparated_iff`
+- `fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise`
+- `fm/lean/Studies/GenesisComputation.lean::canonicalRegime_four_pairwise_decide`
+- `fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed`
+- `fm/lean/Studies/GenesisComputation.lean::unarySep_iff`
+- `fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::pairwise_separated`
@@ -67,4 +67,4 @@ canonicalRegime_pairwise is a theorem for all n by cases on which of two distinc
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:56-66`
-  - `lean4/GenesisComputation.lean:214-232`
+  - `fm/lean/Studies/GenesisComputation.lean:214-232`

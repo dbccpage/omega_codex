@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CurvatureRefinement.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CurvatureRefinement.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
       "sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CurvatureRefinement.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CurvatureRefinement.lean",
+        "path": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
         "sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CurvatureRefinement.lean (2174 lines, 113483 bytes): 62 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean (2174 lines, 113483 bytes): 62 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "4357e44a5546b4798e5278f10237b130e8a0a75628d3ecf3439175ed1f8adad9"
+    },
+    {
+      "bytes": 2736,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean\",\n    \"sha256\": \"839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CurvatureRefinement.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean\",\n      \"sha256\": \"839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean (2174 lines, 113483 bytes): 62 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FullTurn\",\n    \"q_le_refl\",\n    \"q_le_trans\",\n    \"q_le_of_lt\",\n    \"q_lt_of_le_of_lt\",\n    \"q_lt_of_lt_of_le\",\n    \"q_add_le_add\",\n    \"q_sub_le_sub_right\",\n    \"q_sub_le_sub_left\",\n    \"q_mul_le_mul_of_nonneg_left\",\n    \"q_mul_le_mul_of_nonneg_right\",\n    \"q_mul_le_mul\",\n    \"q_div_le_div_of_le_left\",\n    \"q_div_le_div_of_le_right\",\n    \"q_div_le_iff\",\n    \"q_le_div_iff\",\n    \"q_div_lt_iff\",\n    \"q_natToQ_pos\",\n    \"q_natToQ_nonneg\",\n    \"q_natToQ_le\",\n    \"q_natToQ_add\",\n    \"q_natToQ_mul\",\n    \"q_intToQ_le\",\n    \"q_le_nat_exists\",\n    \"triXA\",\n    \"triXB\",\n    \"triXC\",\n    \"triYSq\",\n    \"lifted_triangle_complex_identity\",\n    \"closed_surface_gauss_bonnet_full_turn\",\n    \"tetrahedron_gauss_bonnet_two_full_turns\",\n    \"torusLinkLen\",\n    \"torusFaceAreaSq\",\n    \"torusFaceAreaQuad\",\n    \"torusAltitudeQuad\",\n    \"torus_cap_intrinsic_data_in_quadExt3\",\n    \"torus_cap_global_deficit_zero\",\n    \"torus_cap_apex_curvature_blowup\",\n    \"torus_cap_blowup_unbounded\",\n    \"torus_cap_distance_distortion_le\",\n    \"normSq3\",\n    \"stereoNorth\",\n    \"stereoSouth\",\n    \"eqParam\",\n    \"rotQuad\",\n    \"hemiEqSite\",\n    \"hemiNorthGridSite\",\n    \"one_add_sq_pos\",\n    \"stereoNorth_on_sphere\",\n    \"stereoSouth_on_sphere\",\n    \"eqParam_on_sphere\",\n    \"rotQuad_preserves_norm_and_z\",\n    \"hemiEqSite_on_sphere\",\n    \"sqDist3_expand\",\n    \"stereo_chord_sq_eq\",\n    \"eqParam_chord_sq_eq\",\n    \"eqParam_step_bounds\",\n    \"north_grid_min_z\",\n    \"supporting_normal_eq_zone_upper\",\n    \"convex_face_link_sq_le\",\n    \"convex_face_sin_sq_ge\",\n    \"eq_zone_lower_voronoi_dominance\",\n    \"symmetric_hemisphere_deficit_split\",\n    \"hemisphere_two_sided_discrepancy\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
+          "sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CurvatureRefinement.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
+            "sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean (2174 lines, 113483 bytes): 62 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FullTurn",
+          "q_le_refl",
+          "q_le_trans",
+          "q_le_of_lt",
+          "q_lt_of_le_of_lt",
+          "q_lt_of_lt_of_le",
+          "q_add_le_add",
+          "q_sub_le_sub_right",
+          "q_sub_le_sub_left",
+          "q_mul_le_mul_of_nonneg_left",
+          "q_mul_le_mul_of_nonneg_right",
+          "q_mul_le_mul",
+          "q_div_le_div_of_le_left",
+          "q_div_le_div_of_le_right",
+          "q_div_le_iff",
+          "q_le_div_iff",
+          "q_div_lt_iff",
+          "q_natToQ_pos",
+          "q_natToQ_nonneg",
+          "q_natToQ_le",
+          "q_natToQ_add",
+          "q_natToQ_mul",
+          "q_intToQ_le",
+          "q_le_nat_exists",
+          "triXA",
+          "triXB",
+          "triXC",
+          "triYSq",
+          "lifted_triangle_complex_identity",
+          "closed_surface_gauss_bonnet_full_turn",
+          "tetrahedron_gauss_bonnet_two_full_turns",
+          "torusLinkLen",
+          "torusFaceAreaSq",
+          "torusFaceAreaQuad",
+          "torusAltitudeQuad",
+          "torus_cap_intrinsic_data_in_quadExt3",
+          "torus_cap_global_deficit_zero",
+          "torus_cap_apex_curvature_blowup",
+          "torus_cap_blowup_unbounded",
+          "torus_cap_distance_distortion_le",
+          "normSq3",
+          "stereoNorth",
+          "stereoSouth",
+          "eqParam",
+          "rotQuad",
+          "hemiEqSite",
+          "hemiNorthGridSite",
+          "one_add_sq_pos",
+          "stereoNorth_on_sphere",
+          "stereoSouth_on_sphere",
+          "eqParam_on_sphere",
+          "rotQuad_preserves_norm_and_z",
+          "hemiEqSite_on_sphere",
+          "sqDist3_expand",
+          "stereo_chord_sq_eq",
+          "eqParam_chord_sq_eq",
+          "eqParam_step_bounds",
+          "north_grid_min_z",
+          "supporting_normal_eq_zone_upper",
+          "convex_face_link_sq_le",
+          "convex_face_sin_sq_ge",
+          "eq_zone_lower_voronoi_dominance",
+          "symmetric_hemisphere_deficit_split",
+          "hemisphere_two_sided_discrepancy"
+        ]
+      },
+      "sha256": "ba6a5db7efa6802900efa03a5d48947e4f31d9d59c647f921a14bf56d9587026"
     }
   ],
-  "current_contract": "4357e44a5546b4798e5278f10237b130e8a0a75628d3ecf3439175ed1f8adad9",
-  "current_scoring": "411cffca1eb43897918bdaed0bd5b73a38556f2487dd8441a71cddeb07c8247b",
+  "current_contract": "ba6a5db7efa6802900efa03a5d48947e4f31d9d59c647f921a14bf56d9587026",
+  "current_scoring": "6c0f0ff712845bc78212147086f63e1b065295b11080c7297f9128ebdafbe07e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "411cffca1eb43897918bdaed0bd5b73a38556f2487dd8441a71cddeb07c8247b"
+    },
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean\",\n    \"sha256\": \"839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean\",\n      \"sha256\": \"839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 19,\n    \"line_count\": 2174,\n    \"size_bytes\": 113483,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 62\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
+          "sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
+            "sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 19,
+          "line_count": 2174,
+          "size_bytes": 113483,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 62
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "6c0f0ff712845bc78212147086f63e1b065295b11080c7297f9128ebdafbe07e"
     }
   ]
 }

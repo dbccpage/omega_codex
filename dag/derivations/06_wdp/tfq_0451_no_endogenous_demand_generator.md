@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `d2dfaec3-d3a3-59e1-ba78-27c8c6ba1ff4`  
 > **Parent Derivation(s)**: TFQ-0450  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`lean4/WitnessedDifference/WdpBatch7.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`fm/lean/WitnessedDifference/WdpBatch7.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_and_sn.py` (`all_pairs_count`)  
 
 ---
@@ -63,8 +63,8 @@ Establish finite bound $n(n-1)/2$ on total demand and demonstrate termination at
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch7`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch7.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch7Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch7.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch7.allPairsCount`

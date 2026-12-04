@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ProtectedCharacterQuotient.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ProtectedCharacterQuotient.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ProtectedCharacterQuotient",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_protected_character_quotient_verification.json",

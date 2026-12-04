@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+  "artifact": "fm/lean/QuantumReadouts.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "path": "fm/lean/QuantumReadouts.lean",
       "sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/QuantumReadouts.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "path": "fm/lean/QuantumReadouts.lean",
         "sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeTwo/QuantumReadouts.lean (285 lines, 11968 bytes): 23 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/QuantumReadouts.lean (285 lines, 11968 bytes): 23 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -148,10 +148,87 @@
         ]
       },
       "sha256": "9c9033d41a7994e51abeebd9dcdcf0fedf0b50ce920d1ac4ce886cc86783d505"
+    },
+    {
+      "bytes": 1968,
+      "original_paths": [
+        "fm/lean/QuantumReadouts.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/QuantumReadouts.lean\",\n    \"sha256\": \"a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/QuantumReadouts.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/QuantumReadouts.lean\",\n      \"sha256\": \"a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/QuantumReadouts.lean (285 lines, 11968 bytes): 23 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"diamond_and_gate\",\n    \"Sparse\",\n    \"atEntry\",\n    \"threePatchD\",\n    \"threePatchQ\",\n    \"coupledVD\",\n    \"coupledVQ\",\n    \"coupledProjectionD\",\n    \"coupledProjectionQ\",\n    \"echelonRank\",\n    \"fixtureRanks\",\n    \"observer_ranks\",\n    \"minkowski_trace_and_reported_counts\",\n    \"sqrt_two_bounded_denominator\",\n    \"extended_registry_minimum\",\n    \"c500_scoped_blocks\",\n    \"cycle_minimum\",\n    \"cycle_orbits\",\n    \"rotationPower\",\n    \"rotation_and_norm\",\n    \"rational_roots\",\n    \"finite_carrier_dimension\",\n    \"carrier_projector_ranks\",\n    \"sector_idempotence\",\n    \"mask\",\n    \"mix\",\n    \"three_site_order\",\n    \"pair_membership\",\n    \"renamed_obstruction\",\n    \"five_divides_square_root\",\n    \"no_rational_square_five\",\n    \"import_boundary\",\n    \"dynamics\",\n    \"conjugation_trace\",\n    \"pauliI\",\n    \"pauliX\",\n    \"realY\",\n    \"pauliZ\",\n    \"diagFour\",\n    \"channelTerms\",\n    \"choiRank\",\n    \"fourSquareWitness\",\n    \"eight_kraus_censuses\",\n    \"split_weight_outer\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/QuantumReadouts.lean",
+          "sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/QuantumReadouts.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/QuantumReadouts.lean",
+            "sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/QuantumReadouts.lean (285 lines, 11968 bytes): 23 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "diamond_and_gate",
+          "Sparse",
+          "atEntry",
+          "threePatchD",
+          "threePatchQ",
+          "coupledVD",
+          "coupledVQ",
+          "coupledProjectionD",
+          "coupledProjectionQ",
+          "echelonRank",
+          "fixtureRanks",
+          "observer_ranks",
+          "minkowski_trace_and_reported_counts",
+          "sqrt_two_bounded_denominator",
+          "extended_registry_minimum",
+          "c500_scoped_blocks",
+          "cycle_minimum",
+          "cycle_orbits",
+          "rotationPower",
+          "rotation_and_norm",
+          "rational_roots",
+          "finite_carrier_dimension",
+          "carrier_projector_ranks",
+          "sector_idempotence",
+          "mask",
+          "mix",
+          "three_site_order",
+          "pair_membership",
+          "renamed_obstruction",
+          "five_divides_square_root",
+          "no_rational_square_five",
+          "import_boundary",
+          "dynamics",
+          "conjugation_trace",
+          "pauliI",
+          "pauliX",
+          "realY",
+          "pauliZ",
+          "diagFour",
+          "channelTerms",
+          "choiRank",
+          "fourSquareWitness",
+          "eight_kraus_censuses",
+          "split_weight_outer"
+        ]
+      },
+      "sha256": "1aee4975532afb53ebdc40df1c41dc52102f46040dabbedfe642fae3d641813a"
     }
   ],
-  "current_contract": "9c9033d41a7994e51abeebd9dcdcf0fedf0b50ce920d1ac4ce886cc86783d505",
-  "current_scoring": "d8af24a60f0a885dd734b5bb44e6076fc936dc0d02c465b6f977f97e19ef3f05",
+  "current_contract": "1aee4975532afb53ebdc40df1c41dc52102f46040dabbedfe642fae3d641813a",
+  "current_scoring": "2abe2b97b509abed9f83c231b6cbb992f55e49daf8e567b8142897873e48e760",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -205,6 +282,56 @@
         "score_token": null
       },
       "sha256": "d8af24a60f0a885dd734b5bb44e6076fc936dc0d02c465b6f977f97e19ef3f05"
+    },
+    {
+      "bytes": 996,
+      "original_paths": [
+        "fm/lean/QuantumReadouts.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/QuantumReadouts.lean\",\n    \"sha256\": \"a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/QuantumReadouts.lean\",\n      \"sha256\": \"a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 21,\n    \"line_count\": 285,\n    \"size_bytes\": 11968,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 23\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/QuantumReadouts.lean",
+          "sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/QuantumReadouts.lean",
+            "sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 21,
+          "line_count": 285,
+          "size_bytes": 11968,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 23
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2abe2b97b509abed9f83c231b6cbb992f55e49daf8e567b8142897873e48e760"
     }
   ]
 }

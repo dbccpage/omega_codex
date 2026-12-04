@@ -93,7 +93,7 @@ For T6, any readout-preserving, update-invariant setoid on one machine admits a 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteDistinction`
-- **Source File**: `lean4/WitnessedDifference/FiniteDistinction.lean`
+- **Source File**: `fm/lean/FiniteDistinction.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_distinction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

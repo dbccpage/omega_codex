@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ArbitraryDegreePolynomialReduction.lean",
+  "artifact": "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ArbitraryDegreePolynomialReduction.lean",
+      "path": "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean",
       "sha256": "512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166",
       "language": "Lean 4"
     },
@@ -24,7 +24,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ArbitraryDegreePolynomialReduction.lean at sha256 512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean at sha256 512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -33,7 +33,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ArbitraryDegreePolynomialReduction.lean",
+        "path": "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean",
         "sha256": "512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166"
       }
     ]
@@ -208,10 +208,54 @@
       "original_paths": [
         "lean4/Tfqm/ArbitraryDegreePolynomialReduction.lean"
       ]
+    },
+    {
+      "bytes": 1434,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean\",\n    \"sha256\": \"512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ArbitraryDegreePolynomialReduction\",\n  \"symbols\": [\n    \"one_pow_int\",\n    \"sphere_power_reduction\",\n    \"deg4_frame_additive_factorization\",\n    \"deg4_modulo_circle_ideal\",\n    \"deg4_reduction_on_circle\",\n    \"arbitrary_degree_reduction\",\n    \"deg4_explicit_reduction\",\n    \"deg6_explicit_reduction\",\n    \"deg8_explicit_reduction\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean at sha256 512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean\",\n      \"sha256\": \"512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean",
+          "sha256": "512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ArbitraryDegreePolynomialReduction",
+        "symbols": [
+          "one_pow_int",
+          "sphere_power_reduction",
+          "deg4_frame_additive_factorization",
+          "deg4_modulo_circle_ideal",
+          "deg4_reduction_on_circle",
+          "arbitrary_degree_reduction",
+          "deg4_explicit_reduction",
+          "deg6_explicit_reduction",
+          "deg8_explicit_reduction",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean at sha256 512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean",
+            "sha256": "512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166"
+          }
+        ]
+      },
+      "sha256": "0e6054afaf543565ba14a08f5aaadf8a57ecbfd8f28a8e4c3837ecbf33ec3370"
     }
   ],
-  "current_contract": "543f237f47d832edf25af878a67db364e96902f73565948c4c2dea6dd5236d98",
-  "current_scoring": "8fb6de218d6490394f1a6fb3127b5783c5d4276ad889a77cf663a6195f12950f",
+  "current_contract": "0e6054afaf543565ba14a08f5aaadf8a57ecbfd8f28a8e4c3837ecbf33ec3370",
+  "current_scoring": "fc43c82e4a721d2e3ec98256369521487dff67e06ab0c5ccd455ec5a9054022a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -427,6 +471,57 @@
       "original_paths": [
         "lean4/Tfqm/ArbitraryDegreePolynomialReduction.lean"
       ]
+    },
+    {
+      "bytes": 1196,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean\",\n    \"sha256\": \"512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 86,\n    \"size_bytes\": 4324,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 10\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean\",\n      \"sha256\": \"512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean",
+          "sha256": "512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 86,
+          "size_bytes": 4324,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 10
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ArbitraryDegreePolynomialReduction.lean",
+            "sha256": "512066654b4159d76951d65d05d478cb08a20e1ce7191f97bf900d039bb75166"
+          }
+        ]
+      },
+      "sha256": "fc43c82e4a721d2e3ec98256369521487dff67e06ab0c5ccd455ec5a9054022a"
     }
   ]
 }

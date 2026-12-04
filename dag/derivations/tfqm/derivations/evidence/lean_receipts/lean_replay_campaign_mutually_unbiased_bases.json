@@ -591,7 +591,7 @@
           "MUB6-SZOLLOSI-TWO-CIRCULANT": "PROVED_LEAN",
           "MUB6-TAO-MATRIX-CHM": "PROVED_LEAN"
         },
-        "source": "lean4/MasterClassification.lean",
+        "source": "fm/lean/Studies/MasterClassification.lean",
         "sha256": "33931a23852e3d1a0743bc4a4c49dc07bac3a389f3a019b1c90cf244aacda0e6",
         "sha256_after_build": "33931a23852e3d1a0743bc4a4c49dc07bac3a389f3a019b1c90cf244aacda0e6",
         "source_unchanged_during_build": true,

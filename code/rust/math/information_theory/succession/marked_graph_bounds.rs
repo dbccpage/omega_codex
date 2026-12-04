@@ -1,6 +1,6 @@
 //! DER-16041 (`MARKED-GRAPH-BOUNDS`).
 //!
-//! Finite census of `lean4/WitnessedDifference/MarkedGraphBounds.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/MarkedGraphBounds.lean`.
 //! The Lean file is not changed. `within_bound`, `variety_envelope`,
 //! `asymmetric_iff_told_apart`, `component_iso_extends`,
 //! `maximum_every_large_order`, and `graph_every_large_order` stay there.

@@ -1,6 +1,6 @@
 //! DER-16213 (`DISJOINTMATRIX`).
 //!
-//! Finite census of `lean4/WitnessedDifference/DisjointMatrix.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/DisjointMatrix.lean`.
 //! The Lean file is not changed. `calibrated_scale` stays there.
 //! This census does not range over every integer matrix and does not
 //! range over every natural number. No floating value is formed.

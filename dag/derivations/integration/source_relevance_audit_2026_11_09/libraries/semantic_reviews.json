@@ -5,31 +5,31 @@
   "relevance_meaning": "Worth retaining as a scoped reference, idea source or explicit error specimen; not proof acceptance and not authorization for a new reconstruction slice.",
   "current_omega_context_inspected": [
     {
-      "file": "lean4/WitnessedDifference/Core.lean",
+      "file": "fm/lean/Core.lean",
       "extent": "lines 1-140"
     },
     {
-      "file": "lean4/WitnessedDifference/Boundaries.lean",
+      "file": "fm/lean/WitnessedDifference/Boundaries.lean",
       "extent": "whole file"
     },
     {
-      "file": "lean4/WitnessedDifference/WitnessedReasoning.lean",
+      "file": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean",
       "extent": "lines 1-100"
     },
     {
-      "file": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "file": "fm/lean/BehavioralQuotient.lean",
       "extent": "lines 1-130"
     },
     {
-      "file": "lean4/WitnessedDifference/ObserverDescent.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean",
       "extent": "whole file"
     },
     {
-      "file": "lean4/WitnessedDifference/Obstruction.lean",
+      "file": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
       "extent": "lines 1-110"
     },
     {
-      "file": "lean4/WitnessedDifference/IdentificationObstruction.lean",
+      "file": "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean",
       "extent": "lines 1-100"
     }
   ],

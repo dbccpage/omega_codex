@@ -1,19 +1,19 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
+  "artifact": "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
       "sha256": "5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773",
       "language": "Lean 4"
     },
     "contract_urn": "urn:tfqm:lean4:DerivationSources:Lggr:N11ArchivePapers:VolumeI:SourceCensus",
     "symbols": [],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean at sha256 5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean at sha256 5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -22,13 +22,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
+        "path": "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
         "sha256": "5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773"
       }
     ]
   },
-  "current_contract": "9f82123929e71e060c6c5ecc4c1f4d0d7fff5e02ae0bc1e182e825c613f73815",
-  "current_scoring": "f65dfc64cbbe486e29bcf54b1361ecd852de99558a6a29d803df8ac99ff682ec",
+  "current_contract": "106e8bd144a1f4494dc4ecd1e3d17f8b8e11291bf1391e18694ea9c8c1847182",
+  "current_scoring": "a7e8442b822dfbea8f0b2413f64927807e72368489250a8078946178f3df6350",
   "contract_history": [
     {
       "sha256": "d82c11e0b1795bf4ac2a01798bf7d465ce09e616a8070b8597802ee11b50efda",
@@ -95,6 +95,39 @@
       "original_paths": [
         "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean"
       ]
+    },
+    {
+      "bytes": 1235,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean\",\n    \"sha256\": \"5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Lggr:N11ArchivePapers:VolumeI:SourceCensus\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean at sha256 5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean\",\n      \"sha256\": \"5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
+          "sha256": "5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Lggr:N11ArchivePapers:VolumeI:SourceCensus",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean at sha256 5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
+            "sha256": "5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773"
+          }
+        ]
+      },
+      "sha256": "106e8bd144a1f4494dc4ecd1e3d17f8b8e11291bf1391e18694ea9c8c1847182"
     }
   ],
   "scoring_history": [
@@ -199,6 +232,57 @@
       "original_paths": [
         "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean"
       ]
+    },
+    {
+      "bytes": 1253,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean\",\n    \"sha256\": \"5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 206,\n    \"size_bytes\": 23147,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean\",\n      \"sha256\": \"5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
+          "sha256": "5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 206,
+          "size_bytes": 23147,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/SourceCensus.lean",
+            "sha256": "5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773"
+          }
+        ]
+      },
+      "sha256": "a7e8442b822dfbea8f0b2413f64927807e72368489250a8078946178f3df6350"
     }
   ]
 }

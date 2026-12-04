@@ -4,7 +4,7 @@
   "checked_at": "2026-10-25",
   "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
   "result": "Narrowed to three concrete one-hole list moves and the map merge01. The 2026-10-25 lake build of ComputationC2Step3NotWordStep exited 0. Printed axioms are empty or propext, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
-  "proof_boundary": "This receipt records that lean4/ComputationC2Step3NotWordStep.lean type-checks against the sealed kernel. The recorded moves are [0] to [0, 1], [0, 1] to [0, 1, 0, 1], and [0, 1] to [0], plus merge01 on 0 and 1 and on every other natural number. No encoding of every Genesis Step3 state is in the theorem statements. The node stays OPEN.",
+  "proof_boundary": "This receipt records that fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean type-checks against the sealed kernel. The recorded moves are [0] to [0, 1], [0, 1] to [0, 1, 0, 1], and [0, 1] to [0], plus merge01 on 0 and 1 and on every other natural number. No encoding of every Genesis Step3 state is in the theorem statements. The node stays OPEN.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -25,7 +25,7 @@
       {
         "module": "ComputationC2Step3NotWordStep",
         "dag_node": "COMP-C2-STEP3-NOT-WORD-STEP",
-        "source": "lean4/ComputationC2Step3NotWordStep.lean",
+        "source": "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean",
         "sha256": "5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560",
         "sha256_after_build": "5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560",
         "source_unchanged_during_build": true,

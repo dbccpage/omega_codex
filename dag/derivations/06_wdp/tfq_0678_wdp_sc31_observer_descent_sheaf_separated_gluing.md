@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `496fb76b-299a-5376-99b0-5fd626d58402`  
 > **Parent Derivation(s)**: TFQ-0677  
-> **Lean 4 Correspondence**: `WitnessedDifference.ObserverDescent` (`lean4/WitnessedDifference/ObserverDescent.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ObserverDescent` (`fm/lean/Math/WitnessedDifference/ObserverDescent.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/observer_descent.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ObserverDescent`
-- **Source File**: `lean4/WitnessedDifference/ObserverDescent.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ObserverDescent.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ObserverDescent.sheaf_iff_existence_and_separated`

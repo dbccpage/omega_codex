@@ -4,9 +4,9 @@
  "corrections": [
   {"id": "L57-textbook-03/search-cost1-floor", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
    "evidence": "Omega MinimalSeparation.cost1_insufficient_general is R2L4-only, single Item4, no newRuleAll; source version is any regime with forms=insts=[] plus cost1_insufficient_F. DER-07 states L only."},
-  {"id": "L57-textbook-03/search-cost1-floor", "field": "omega_counterpart", "old": "lean4/MinimalSeparation.lean:cost1_insufficient_general", "new": "partial: lean4/MinimalSeparation.lean:cost1_insufficient_general (reading L only); no R2F4 cost-1 theorem in Omega",
+  {"id": "L57-textbook-03/search-cost1-floor", "field": "omega_counterpart", "old": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general", "new": "partial: fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general (reading L only); no R2F4 cost-1 theorem in Omega",
    "evidence": "grep for '¬ validResponse4 R2F4' and cost1 in lean4/ finds only the R2L4 theorem at MinimalSeparation.lean:370."},
-  {"id": "L57-textbook-03/countdown-horizon-countermodel", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/WdpBatch3.lean:general_horizon_sharp_collision", "new": "nearest analog: lean4/WitnessedDifference/BridgeObligationReductions.lean:sliding_window_memory_retention_and_full_history_shortfall",
+  {"id": "L57-textbook-03/countdown-horizon-countermodel", "field": "omega_counterpart", "old": "fm/lean/WitnessedDifference/WdpBatch3.lean:general_horizon_sharp_collision", "new": "nearest analog: fm/lean/WitnessedDifference/BridgeObligationReductions.lean:sliding_window_memory_retention_and_full_history_shortfall",
    "evidence": "Sliding-window theorem has histories agreeing in a w-window yet distinct; same window-vs-whole gap, different carrier. Clipped-count collision is unrelated. INTEGRATE_LEAN stands, low value."},
   {"id": "L57-textbook-03/search-stop-reasons", "field": "omega_counterpart", "old": "none", "new": "doc: education/4_genesis_primitives/levels/level_09_readings_branch_closure.md (partial)",
    "evidence": "level_09 already states a node-guard-stopped run and a closed continuation are different objects; the guard-is-not-a-hard-cap (40 edges, 14 frontier_guard) detail is new, so INTEGRATE_DOC stays."}

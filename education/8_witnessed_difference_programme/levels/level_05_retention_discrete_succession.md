@@ -145,7 +145,7 @@ no-selection results of [Level 02](level_02_residuals_obstructions.md) and the f
 `WDP-CH03-P02` of [Level 04](level_04_boundary_separation_contraction.md). It covers only the parameter-free
 equivariant setting. The broader declared finite relational classification is proved separately in Appendix J. Standalone `RelationalRetention.lean` covers part of that result; it does not mechanize the entire row.
 
-**A Lean milestone (§6.5, item 2).** `lean4/WitnessedDifference/Succession.lean`
+**A Lean milestone (§6.5, item 2).** `fm/lean/WitnessedDifference/Succession.lean`
 defines an `IncidencePacket` of immediate incidences, witnesses `K11Witness`
 built by `edge` and `join` (nonempty paths), `ConstitutiveOrder` as the
 existence of such a witness, the admission condition `M3` (no self-incidence,

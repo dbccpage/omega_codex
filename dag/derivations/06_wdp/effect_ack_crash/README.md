@@ -16,7 +16,7 @@ The proof concerns one local process crash and the declared recovery observation
 ## Checks
 
 ```powershell
-lake env lean lean4/WitnessedDifference/EffectAckCrash.lean
+lake env lean fm/lean/WitnessedDifference/EffectAckCrash.lean
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.EffectAckCrash --verify-receipt
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_effect_ack_crash
 ```

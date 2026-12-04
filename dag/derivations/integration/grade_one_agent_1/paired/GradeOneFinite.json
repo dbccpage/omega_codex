@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeOneFinite.lean",
+  "source": "fm/lean/Math/Reasoning/GradeOneFinite.lean",
   "source_sha256": "5681b9b96bc485807060c46057b05afcd7ef8809f827fab8a3e908f9ecd94bc6",
   "direct_imports": {},
   "import_closure": {},

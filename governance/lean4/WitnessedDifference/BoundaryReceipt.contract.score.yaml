@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/BoundaryReceipt.lean",
+  "artifact": "fm/lean/BoundaryReceipt.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/BoundaryReceipt.lean",
+      "path": "fm/lean/BoundaryReceipt.lean",
       "sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BoundaryReceipt.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/BoundaryReceipt.lean",
+        "path": "fm/lean/BoundaryReceipt.lean",
         "sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/BoundaryReceipt.lean (59 lines, 1694 bytes): 4 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/BoundaryReceipt.lean (59 lines, 1694 bytes): 4 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -78,10 +78,52 @@
         ]
       },
       "sha256": "df502fe613d73381f4c2b3d3bdc75daa388ecdc5d85df17f6ca1a10f3a9fab47"
+    },
+    {
+      "bytes": 1183,
+      "original_paths": [
+        "fm/lean/BoundaryReceipt.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/BoundaryReceipt.lean\",\n    \"sha256\": \"8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/BoundaryReceipt.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/BoundaryReceipt.lean\",\n      \"sha256\": \"8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/BoundaryReceipt.lean (59 lines, 1694 bytes): 4 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Receipt\",\n    \"markBytes\",\n    \"receive\",\n    \"receiptEvent\",\n    \"receiveEvent\",\n    \"receive_exact\",\n    \"received_event_exact\",\n    \"refused_frame_emits_nothing\",\n    \"receipt_prefixed_replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/BoundaryReceipt.lean",
+          "sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BoundaryReceipt.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/BoundaryReceipt.lean",
+            "sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/BoundaryReceipt.lean (59 lines, 1694 bytes): 4 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Receipt",
+          "markBytes",
+          "receive",
+          "receiptEvent",
+          "receiveEvent",
+          "receive_exact",
+          "received_event_exact",
+          "refused_frame_emits_nothing",
+          "receipt_prefixed_replay"
+        ]
+      },
+      "sha256": "bb68b1f30533af5ba05c738ce7943e405545539450a9322a59c94bc3acc51625"
     }
   ],
-  "current_contract": "df502fe613d73381f4c2b3d3bdc75daa388ecdc5d85df17f6ca1a10f3a9fab47",
-  "current_scoring": "31e4d9d93563f55724a3039d7a8115e56507630741268b6e376f0a8c87e1e934",
+  "current_contract": "bb68b1f30533af5ba05c738ce7943e405545539450a9322a59c94bc3acc51625",
+  "current_scoring": "09798ac8832c03f676ec9dde87880d25e3d4d8c97e39da1ec22d6956121cde4c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -135,6 +177,56 @@
         "score_token": null
       },
       "sha256": "31e4d9d93563f55724a3039d7a8115e56507630741268b6e376f0a8c87e1e934"
+    },
+    {
+      "bytes": 992,
+      "original_paths": [
+        "fm/lean/BoundaryReceipt.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/BoundaryReceipt.lean\",\n    \"sha256\": \"8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/BoundaryReceipt.lean\",\n      \"sha256\": \"8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 59,\n    \"size_bytes\": 1694,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/BoundaryReceipt.lean",
+          "sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/BoundaryReceipt.lean",
+            "sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 59,
+          "size_bytes": 1694,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "09798ac8832c03f676ec9dde87880d25e3d4d8c97e39da1ec22d6956121cde4c"
     }
   ]
 }

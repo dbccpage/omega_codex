@@ -28,9 +28,9 @@ Each is a pair of rfl facts about two constant-style policy values; the content 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy`
-- `lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy`
+- `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification`
 
 ### Rust Certifiers
 - *none*
@@ -52,6 +52,6 @@ Each is a pair of rfl facts about two constant-style policy values; the content 
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/DirectTM.lean:261-264`
-  - `lean4/AuthIncompleteness/TapeControl.lean:159-162`
-  - `lean4/AuthIncompleteness/Replay.lean:281-284`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:261-264`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:159-162`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:281-284`

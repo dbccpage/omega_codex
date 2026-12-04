@@ -44,7 +44,7 @@ fn paper001_fixtures_recompute() {
 #[test]
 fn paper001_axioms_and_node_ids() {
     harness::check_module(
-        "lean4/CognitiveWarfare/Paper001Contextual.lean",
+        "fm/lean/CognitiveWarfare/Paper001Contextual.lean",
         "CognitiveWarfare.Paper001Contextual",
         "Paper001Contextual",
         33,

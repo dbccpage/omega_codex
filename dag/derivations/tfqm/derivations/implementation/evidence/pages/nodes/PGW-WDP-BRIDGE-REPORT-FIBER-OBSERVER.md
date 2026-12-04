@@ -64,9 +64,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/ReportFiberDescent.lean`
+### Lean: `fm/lean/Math/InformationTheory/ReportFiberDescent.lean`
 
-- file: [lean4/ReportFiberDescent.lean](../../../../../../lean4/ReportFiberDescent.lean)
+- file: [fm/lean/Math/InformationTheory/ReportFiberDescent.lean](../../../../../../lean4/ReportFiberDescent.lean)
 - sha256 (`bytes`): `10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json (ReportFiberDescent), receipt dag/derivations/evidence/lean_receipts/pr_380_round2_replay.json (ReportFiberDescent), record TFQ-0556
 - replay: `verified`

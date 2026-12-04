@@ -333,7 +333,7 @@ def test_g3_t6_packet_budget_omission_manifest_symbol_spans_and_summary_collisio
     assert stale_api.is_err()
 
     # 3. Symbol/line span indexing on real Lean & Rust repository files
-    lean_rel = "lean4/WitnessedDifference/LocalCompatibility.lean"
+    lean_rel = "fm/lean/LocalCompatibility.lean"
     lean_spans = extract_symbol_line_spans((REPO_ROOT / lean_rel).read_text(encoding="utf-8"), file_path=lean_rel)
     assert any(s.symbol_name == "three_window_frustrated_parity_obstruction" and s.line_start > 0 for s in lean_spans)
 

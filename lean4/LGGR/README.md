@@ -1,6 +1,6 @@
 # LGGR Lean 4 Formalizations (`LGGR` / Volume VII)
 
-> **In Omega Codex (imported 2026-11-16).** This directory is a standalone Lake package pinned to Lean `v4.33.0`. The root [Lake configuration](../../lakefile.toml) also exposes `LGGR.PrimitiveDifference` and `LGGR.LggrVIII` through the narrow `LggrQuotientSource` target. The standalone `PrimitiveDifference` uses namespace `OmegaCore`. Omega's own `lean4/PrimitiveDifference.lean` uses a separate namespace. From the repository root:
+> **In Omega Codex (imported 2026-11-16).** This directory is a standalone Lake package pinned to Lean `v4.33.0`. The root [Lake configuration](../../lakefile.toml) also exposes `LGGR.PrimitiveDifference` and `LGGR.LggrVIII` through the narrow `LggrQuotientSource` target. The standalone `PrimitiveDifference` uses namespace `OmegaCore`. Omega's own `fm/lean/PrimitiveDifference.lean` uses a separate namespace. From the repository root:
 >
 > ```console
 > lake -d lean4/LGGR build
@@ -55,4 +55,4 @@ Building `CheckAxioms` runs `#print axioms` on all 15 theorems in [`LggrVII.lean
 
 `OmegaWorld.LGGRWitness` wraps the primitive-difference pair obstruction in two type classes. `ExactLGGRWitness` compares observer outputs by equality; `SetoidLGGRWitness` compares them modulo supplied setoids. An instance must already supply the two source points, their `ZeroRel` proof, local congruence and global separation. The module has no generic instance and does no search; its only instances are the Bool regressions. `CheckAxioms` prints the axioms of its seven declarations, which use at most `propext`, `Classical.choice` and `Quot.sound`.
 
-The grades follow the_symbol_game `SCORING.md` v2.0.0. The re-homing report is `reports/lean4_rehoming_2026-10-27/report.md` in the project files. FQM `lean4/WorldLGGRWitness.lean` holds the same code, with the namespace renamed to `ObserverWorld` and the docs stripped.
+The grades follow the_symbol_game `SCORING.md` v2.0.0. The re-homing report is `reports/lean4_rehoming_2026-10-27/report.md` in the project files. FQM `fm/lean/Studies/WorldLGGRWitness.lean` holds the same code, with the namespace renamed to `ObserverWorld` and the docs stripped.

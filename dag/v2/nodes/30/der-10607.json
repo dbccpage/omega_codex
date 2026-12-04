@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/SuppressionCorrection.lean",
+      "file": "fm/lean/CognitiveWarfare/SuppressionCorrection.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.SuppressionCorrection",
       "receipt_path": "dag/derivations/cw_migration/evidence/suppression_correction_verification.json",

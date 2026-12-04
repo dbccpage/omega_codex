@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Bipartite no-signalling marginals, PR-box nonlocality, and signalling contrast (`DER-12611`). Mirrors `lean4/WitnessedDifference/NoSignallingCore.lean`: - exact unnormalized integer weight tab...",
+    "purpose": "Bipartite no-signalling marginals, PR-box nonlocality, and signalling contrast (`DER-12611`). Mirrors `fm/lean/NoSignallingCore.lean`: - exact unnormalized integer weight tab...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "BipartiteBox",
@@ -75,9 +75,50 @@
         ]
       },
       "sha256": "39727d0ff76802ba2d7b4f81492009da4b79659dbb6cae182379318a2cedb7cc"
+    },
+    {
+      "bytes": 1329,
+      "original_paths": [
+        "code/rust/src/spine/information/no_signalling_core.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/no_signalling_core.rs\",\n    \"sha256\": \"291ac3a1632884430d634f42eb37a92acce7dccdde01b149689793848a5d68c3\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-no_signalling_core.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Bipartite no-signalling marginals, PR-box nonlocality, and signalling contrast (`DER-12611`). Mirrors `fm/lean/NoSignallingCore.lean`: - exact unnormalized integer weight tab...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BipartiteBox\",\n    \"setting_total\",\n    \"is_valid_box\",\n    \"alice_marginal\",\n    \"bob_marginal\",\n    \"satisfies_no_signalling\",\n    \"correlator_num\",\n    \"chsh_num\",\n    \"pr_box\",\n    \"signalling_box\",\n    \"deterministic_local_box\",\n    \"setting_total_checked\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/no_signalling_core.rs",
+          "sha256": "291ac3a1632884430d634f42eb37a92acce7dccdde01b149689793848a5d68c3"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-no_signalling_core.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Bipartite no-signalling marginals, PR-box nonlocality, and signalling contrast (`DER-12611`). Mirrors `fm/lean/NoSignallingCore.lean`: - exact unnormalized integer weight tab...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BipartiteBox",
+          "setting_total",
+          "is_valid_box",
+          "alice_marginal",
+          "bob_marginal",
+          "satisfies_no_signalling",
+          "correlator_num",
+          "chsh_num",
+          "pr_box",
+          "signalling_box",
+          "deterministic_local_box",
+          "setting_total_checked"
+        ]
+      },
+      "sha256": "98bc696d5af067efd7f996b949b787f5eda89b8e7b3efa5603e661bb76c579ce"
     }
   ],
-  "current_contract": "39727d0ff76802ba2d7b4f81492009da4b79659dbb6cae182379318a2cedb7cc",
+  "current_contract": "98bc696d5af067efd7f996b949b787f5eda89b8e7b3efa5603e661bb76c579ce",
   "current_scoring": "ddd3a5908c1a2cffea0ef4adbb800ee6d4e01c564894a7d86ef221291117a2e2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

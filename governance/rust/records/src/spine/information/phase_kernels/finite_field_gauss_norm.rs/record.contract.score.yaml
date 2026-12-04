@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Exact finite-field Gauss-sum norm and odd-characteristic complete MUB checks. Mirrors `lean4/PhaseKernels/FiniteFieldGaussNorm.lean` (Slice 1 port of GRH's `GaussSumModulusOfLattice.gauss_abs`...",
+    "purpose": "Exact finite-field Gauss-sum norm and odd-characteristic complete MUB checks. Mirrors `fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean` (Slice 1 port of GRH's `GaussSumModulusOfLattice.gauss_abs`...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "ExplicitFinField",
@@ -87,9 +87,56 @@
         ]
       },
       "sha256": "fcb147a10caa620cb56714bba39ed13bb70248517ce992d06f70d9333976b347"
+    },
+    {
+      "bytes": 1481,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs\",\n    \"sha256\": \"ebd41cf91dead5cd7ef23735f10e5d34b5cdfaac4c25b362edccd5be72d9cd0a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-finite_field_gauss_norm.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact finite-field Gauss-sum norm and odd-characteristic complete MUB checks. Mirrors `fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean` (Slice 1 port of GRH's `GaussSumModulusOfLattice.gauss_abs`...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ExplicitFinField\",\n    \"cyclic_group_gauss_norm_and_radical\",\n    \"from_poly\",\n    \"add\",\n    \"neg\",\n    \"sub\",\n    \"mul\",\n    \"inv\",\n    \"trace\",\n    \"canonical\",\n    \"psi_exp\",\n    \"linear_char_sum\",\n    \"quad_gauss_sum\",\n    \"quad_gauss_norm_sq\",\n    \"chirp_inner\",\n    \"chirp_inner_norm_sq\",\n    \"std_chirp_inner\",\n    \"verify_complete_mub_suite\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs",
+          "sha256": "ebd41cf91dead5cd7ef23735f10e5d34b5cdfaac4c25b362edccd5be72d9cd0a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-finite_field_gauss_norm.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact finite-field Gauss-sum norm and odd-characteristic complete MUB checks. Mirrors `fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean` (Slice 1 port of GRH's `GaussSumModulusOfLattice.gauss_abs`...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ExplicitFinField",
+          "cyclic_group_gauss_norm_and_radical",
+          "from_poly",
+          "add",
+          "neg",
+          "sub",
+          "mul",
+          "inv",
+          "trace",
+          "canonical",
+          "psi_exp",
+          "linear_char_sum",
+          "quad_gauss_sum",
+          "quad_gauss_norm_sq",
+          "chirp_inner",
+          "chirp_inner_norm_sq",
+          "std_chirp_inner",
+          "verify_complete_mub_suite"
+        ]
+      },
+      "sha256": "90e14de5d372247187a80914d6c2183e31b69b55ffa4d181ba078a6cffbcd763"
     }
   ],
-  "current_contract": "fcb147a10caa620cb56714bba39ed13bb70248517ce992d06f70d9333976b347",
+  "current_contract": "90e14de5d372247187a80914d6c2183e31b69b55ffa4d181ba078a6cffbcd763",
   "current_scoring": "03eb8959ae914aa1eebf4ae73161bbe09f5c193a2689b0dde6f56199c4a0d768",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -32,7 +32,7 @@ What the slice establishes is narrow: it counts distinct declared observing acto
 
 ## Slice 1, built
 
-`lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean`, 36 theorems, no imports, axioms within `propext` and `Quot.sound`. Actors are `Fin size`, so `heard` cannot name an actor outside the civ and every query names an actor of it. Headline results:
+`fm/lean/CognitiveWarfare/TestCiv/WitnessIndependence.lean`, 36 theorems, no imports, axioms within `propext` and `Quot.sound`. Actors are `Fin size`, so `heard` cannot name an actor outside the civ and every query names an actor of it. Headline results:
 
 - `star_one_witness`: one observer and any number `n` of repeaters; each repeater has exactly 1 origin.
 - `fan_k_witnesses`: `k` anonymous sources, one outlet in uniform, `n` repeaters; each repeater has exactly `k` origins, for every `k` and `n`. `six_sources_thousand_repeaters` is the instance `k = 6`, `n = 1000`: 1007 actors, 6 origins.

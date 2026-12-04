@@ -168,7 +168,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean:checkStep_sound"
+    "ref": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean:checkStep_sound"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has a sound Horn-step checker (TFQ-0691) but no clausal RUP checker; RUP-step soundness is a small core-Lean extension of that pattern."
@@ -186,7 +186,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves the parity identity only on the 4-edge square; general edge-list handshake XOR lemma is missing. Same as PFP-47/gauss-law-sector-dim."
@@ -202,7 +202,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:fin_collision_of_lt"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:fin_collision_of_lt"
    },
    "verdict": "DUPLICATE",
    "reason": "Semantics is Omega's pigeonhole (fin_collision_of_lt; cf. L57-textbook-04/choice-free-pigeonhole). Proof size is not tested at these sizes."

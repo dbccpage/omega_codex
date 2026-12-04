@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "file": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIGlobalFailure",
       "receipt_path": "dag/derivations/09_information/der_9122/evidence/lean.json",

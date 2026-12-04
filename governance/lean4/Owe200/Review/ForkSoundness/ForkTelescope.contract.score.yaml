@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/ForkSoundness/ForkTelescope.lean",
+  "artifact": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/ForkSoundness/ForkTelescope.lean",
+      "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean",
       "sha256": "d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824",
       "language": "Lean 4"
     },
@@ -19,7 +19,7 @@
       "checked_forall"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/ForkSoundness/ForkTelescope.lean at sha256 d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824.",
+      "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean at sha256 d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -28,13 +28,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/ForkSoundness/ForkTelescope.lean",
+        "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean",
         "sha256": "d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824"
       }
     ]
   },
-  "current_contract": "0d346ecc560731db6bdcd2e5ebb4288c004864bc80ffe083a27ee31c2314003c",
-  "current_scoring": "3e666178c96ecf9421516df4a15b7121bf20666470f60ef15385f1270303b8bd",
+  "current_contract": "fb2d3aad6546176da1dacdebc92f6790f1aefb94aa34d53f1b022f74cff78660",
+  "current_scoring": "99c6c870e479ff932a4abea888c3a80d4e7f499fbc6eb8374c921e3215404d68",
   "contract_history": [
     {
       "sha256": "946b20018bb1d89dad67a468989cf5166f91980238b97b6e24118587eb6018fe",
@@ -113,6 +113,45 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkSoundness/ForkTelescope.lean"
       ]
+    },
+    {
+      "bytes": 1230,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean\",\n    \"sha256\": \"d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:ForkSoundness:ForkTelescope\",\n  \"symbols\": [\n    \"PointAt\",\n    \"forall_point\",\n    \"universeOf\",\n    \"context\",\n    \"checked_forall\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean at sha256 d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean\",\n      \"sha256\": \"d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean",
+          "sha256": "d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:ForkSoundness:ForkTelescope",
+        "symbols": [
+          "PointAt",
+          "forall_point",
+          "universeOf",
+          "context",
+          "checked_forall"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean at sha256 d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean",
+            "sha256": "d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824"
+          }
+        ]
+      },
+      "sha256": "fb2d3aad6546176da1dacdebc92f6790f1aefb94aa34d53f1b022f74cff78660"
     }
   ],
   "scoring_history": [
@@ -217,6 +256,57 @@
       "original_paths": [
         "lean4/Owe200/Review/ForkSoundness/ForkTelescope.lean"
       ]
+    },
+    {
+      "bytes": 1199,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean\",\n    \"sha256\": \"d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 57,\n    \"size_bytes\": 2606,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean\",\n      \"sha256\": \"d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean",
+          "sha256": "d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 57,
+          "size_bytes": 2606,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/ForkSoundness/ForkTelescope.lean",
+            "sha256": "d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824"
+          }
+        ]
+      },
+      "sha256": "99c6c870e479ff932a4abea888c3a80d4e7f499fbc6eb8374c921e3215404d68"
     }
   ]
 }

@@ -47,7 +47,7 @@ const TABLE: &[Mutation] = &[
 fn harness() -> Harness {
     Harness {
         timeout: true,
-        ..Harness::new("lean4/WitnessedDifference/UnitCalibration.lean", "UnitCalibrationMutant.lean")
+        ..Harness::new("fm/lean/Math/WitnessedDifference/UnitCalibration.lean", "UnitCalibrationMutant.lean")
     }
 }
 

@@ -673,7 +673,7 @@
    "sources": [
     "PFP:code/rust/core_quantum_physics/src/branch_finegraining.rs:285"
    ],
-   "best_copy": "TFQM:lean4/RationalSector.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/RationalSector.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -865,7 +865,7 @@
    "result_ids": [
     "pfp_quantum-0/finegraining-irrational-wall"
    ],
-   "twin": "TFQM:lean4/RationalSector.lean",
+   "twin": "TFQM:fm/lean/Math/QuantumInfo/RationalSector.lean",
    "reading_note": "read in full"
   },
   {

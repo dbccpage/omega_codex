@@ -1,7 +1,7 @@
 # The path sum on finite paths and its composition law (where action first appears, slice 4)
 
 Node DER-344. Lean module `WitnessedDifference.PathSum`
-(`lean4/WitnessedDifference/PathSum.lean`, 15 theorems, receipt
+(`fm/lean/Math/WitnessedDifference/PathSum.lean`, 15 theorems, receipt
 `dag/derivations/08_succession/evidence/lean_receipts/wdp_path_sum_verification.json`). Rust mirror
 `code/rust/src/spine/succession/path_sum.rs`. Spine rung 3 (Succession).
 

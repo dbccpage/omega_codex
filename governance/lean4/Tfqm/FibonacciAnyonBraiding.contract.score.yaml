@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FibonacciAnyonBraiding.lean",
+  "artifact": "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FibonacciAnyonBraiding.lean",
+      "path": "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean",
       "sha256": "b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "non_commuting_precludes_simultaneous_diagonalization"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FibonacciAnyonBraiding.lean at sha256 b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean at sha256 b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,7 +31,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FibonacciAnyonBraiding.lean",
+        "path": "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean",
         "sha256": "b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259"
       }
     ]
@@ -158,10 +158,52 @@
       "original_paths": [
         "lean4/Tfqm/FibonacciAnyonBraiding.lean"
       ]
+    },
+    {
+      "bytes": 1362,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean\",\n    \"sha256\": \"b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FibonacciAnyonBraiding\",\n  \"symbols\": [\n    \"BraidGroup2\",\n    \"commutatorHolonomy\",\n    \"artin_braid_relation_holds\",\n    \"commutator_nontrivial_of_non_commuting\",\n    \"GoldenRatioDimension\",\n    \"leakageMassNumerator\",\n    \"fibonacci_leakage_is_positive\",\n    \"non_commuting_precludes_simultaneous_diagonalization\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean at sha256 b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean\",\n      \"sha256\": \"b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean",
+          "sha256": "b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FibonacciAnyonBraiding",
+        "symbols": [
+          "BraidGroup2",
+          "commutatorHolonomy",
+          "artin_braid_relation_holds",
+          "commutator_nontrivial_of_non_commuting",
+          "GoldenRatioDimension",
+          "leakageMassNumerator",
+          "fibonacci_leakage_is_positive",
+          "non_commuting_precludes_simultaneous_diagonalization"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean at sha256 b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean",
+            "sha256": "b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259"
+          }
+        ]
+      },
+      "sha256": "d1fb74dbeb1ffba4d038f0a163db994ae5f8535c129a32cb137c4d87433656aa"
     }
   ],
-  "current_contract": "ae8fc4f82439bedecbe8fc71542939816592c072ebb6fb1a20c94fdab4510fa3",
-  "current_scoring": "4aacc7f07311ff6f80398a8fb89171b6a3ca18de652b606539ce2fb194a4c5bc",
+  "current_contract": "d1fb74dbeb1ffba4d038f0a163db994ae5f8535c129a32cb137c4d87433656aa",
+  "current_scoring": "ef3ff433f164e7f087c9cc02bec80cf4cee866b2b20ef61a78a67aafcbcbe6cd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -318,6 +360,57 @@
       "original_paths": [
         "lean4/Tfqm/FibonacciAnyonBraiding.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean\",\n    \"sha256\": \"b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 62,\n    \"size_bytes\": 1999,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean\",\n      \"sha256\": \"b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean",
+          "sha256": "b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 62,
+          "size_bytes": 1999,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FibonacciAnyonBraiding.lean",
+            "sha256": "b8ef5e6d752f87c719ad58882c4deaa88372f6432de5d80b82d557aadaaee259"
+          }
+        ]
+      },
+      "sha256": "ef3ff433f164e7f087c9cc02bec80cf4cee866b2b20ef61a78a67aafcbcbe6cd"
     }
   ]
 }

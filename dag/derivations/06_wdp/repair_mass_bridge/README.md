@@ -90,7 +90,7 @@ more cycles, and a general complex phase construction remain open.
 
 ## Checks
 
-    lake env lean lean4/WitnessedDifference/RepairMassBridge.lean
+    lake env lean fm/lean/Math/WitnessedDifference/RepairMassBridge.lean
     cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_repair_mass_bridge -- --nocapture
 
 Pinned Lean checks 22 public statements. The linked receipt records the

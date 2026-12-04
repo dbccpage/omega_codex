@@ -7,7 +7,7 @@ C1 changes no existing source, archive, manifest, DAG node, or spine rung.
 
 ## Required reading completed
 
-- `lean4/PrimitiveDifference.lean`.
+- `fm/lean/PrimitiveDifference.lean`.
 - From `lean4/WitnessedDifference/`: `PointingFloor.lean`,
   `Beginning.lean`, `TwonessSupply.lean`, `PointingExtraction.lean`,
   `PointedInitiality.lean`, `MorphismClasses.lean`, `NineReadings.lean`,

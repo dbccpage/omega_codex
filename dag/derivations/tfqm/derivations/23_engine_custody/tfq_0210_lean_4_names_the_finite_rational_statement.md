@@ -27,7 +27,7 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`absent: no local lean twin located for external:sha256:4f7a7f70818cb0181144f1793d1fc650d83fe6a15b86afe1530ead2a064e63be`](../../lean4/)
-- [`lean4/FiniteDensity.lean`](../../lean4/)
+- [`fm/lean/Math/QuantumInfo/FiniteDensity.lean`](../../lean4/)
 - [`lean4/ExactRatBasic.lean`](../../../lean4/ExactRatBasic.lean)
 - [`absent: no local lean twin located for external:sha256:fa138464a47b0fe8c8163b9ac1f3c690215350943ffa16316bf0f63650f45efc`](../../lean4/)
 

@@ -360,7 +360,7 @@ fn lean_matches_rust_on_every_observer_row() {
         String::from_utf8(output.stdout).expect("UTF-8 Lake output")
     };
     run_lake(&["build", "WitnessedDifference.ObserverReadout"]);
-    let census = run_lake(&["env", "lean", "--run", "lean4/ObserverReadoutCensus.lean"]);
+    let census = run_lake(&["env", "lean", "--run", "fm/lean/ProofChecks/ObserverReadoutCensus.lean"]);
     let mut rows = census.lines();
     for first in VALUES {
         for second in VALUES {

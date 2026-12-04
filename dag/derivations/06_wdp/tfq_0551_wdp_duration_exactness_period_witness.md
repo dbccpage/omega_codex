@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `15dfcca5-03d7-5e92-8e37-3d03d8729d14`  
 > **Parent Derivation(s)**: TFQ-0550  
-> **Lean 4 Correspondence**: `WitnessedDifference.History` (`lean4/WitnessedDifference/History.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.History` (`fm/lean/Math/WitnessedDifference/History.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch07_duration_clocks.py` (`evaluate_ch07`)  
 
 ---
@@ -60,7 +60,7 @@ Distinguish between path-dependent durations and exact potential-driven clock ti
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Succession`
-- **Source File**: `lean4/WitnessedDifference/Succession.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Succession.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FinitePath.duration_append`

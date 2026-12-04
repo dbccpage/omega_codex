@@ -1,4 +1,4 @@
-//! Statement mutations for `lean4/WitnessedDifference/FiniteCorrespondenceGate.lean`
+//! Statement mutations for `fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean`
 //! (`DER-15009`, Gate 0 / `H_correspondence`) that must fail to compile.
 //!
 //! Each mutation drops a required hypothesis or flips a theorem conclusion so that the
@@ -11,7 +11,7 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const GATE0_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/FiniteCorrespondenceGate.lean",
+    "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean",
     "FiniteCorrespondenceGateMutant.lean",
 );
 

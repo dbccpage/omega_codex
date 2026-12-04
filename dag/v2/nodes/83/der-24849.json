@@ -37,7 +37,7 @@
     {
       "content_sha256": "e543c190b20d092c7de63b21908071480f8a29d41dd1c271765b8948d4ae65f6",
       "kind": "local_disk",
-      "path": "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
+      "path": "fm/lean/Math/Reasoning/GradeTwo/RationalEntropy.lean",
       "role": "document_reference"
     },
     {

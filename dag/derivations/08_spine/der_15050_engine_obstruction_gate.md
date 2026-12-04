@@ -6,7 +6,7 @@ stage: "08_spine"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.EngineObstructionGate"
-lean_file: "lean4/WitnessedDifference/EngineObstructionGate.lean"
+lean_file: "fm/lean/WitnessedDifference/EngineObstructionGate.lean"
 parents:
   - "DER-13000"
   - "DER-13002"
@@ -98,7 +98,7 @@ Let `n : Nat` and let `Q, A : Type` carry `[DecidableEq Q]` and `[DecidableEq A]
 ## 2. Lean 4 Correspondence and Dependencies
 
 Module: `WitnessedDifference.EngineObstructionGate`
-(`lean4/WitnessedDifference/EngineObstructionGate.lean`).
+(`fm/lean/WitnessedDifference/EngineObstructionGate.lean`).
 Dependencies verified via `#print axioms` on all 35 exported theorems: strictly within
 `{propext, Quot.sound}` (zero Mathlib, zero `Classical.choice`, zero `sorry`, zero `admit`,
 zero `native_decide`).

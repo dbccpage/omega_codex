@@ -27,8 +27,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Seven AtpuC5Circuit Lean theorems plus a generated TSV-netlist equality theorem Read in dag/derivations/integration/omega_products_2026-11-13/s4/README.md (sha256 00c1f073253d), Delivered path. A check exists (lean4/Atpu/AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3431f1a0354d22c4b00628e514dc1c74c4b3e88017c094265e416f5ef4341466",
+  "statement": "Recovered claim (medium value): Seven AtpuC5Circuit Lean theorems plus a generated TSV-netlist equality theorem Read in dag/derivations/integration/omega_products_2026-11-13/s4/README.md (sha256 00c1f073253d), Delivered path. A check exists (fm/lean/Atpu/AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6c184065ea0726ba16075a14c3b5f490b8570728e80141ff6cb9fea0176c63b1",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {

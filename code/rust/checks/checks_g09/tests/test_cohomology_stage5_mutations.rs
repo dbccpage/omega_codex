@@ -1,9 +1,9 @@
 //! Statement mutations across the four Stage 5 Lean modules (`DER-14500`, `DER-14501`,
 //! `DER-14502`, `DER-14503`) that must fail to compile:
-//! - `lean4/WitnessedDifference/GraphTallyCohomology.lean`
-//! - `lean4/WitnessedDifference/CechContextCohomology.lean`
-//! - `lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean`
-//! - `lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean`
+//! - `fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean`
+//! - `fm/lean/Math/WitnessedDifference/CechContextCohomology.lean`
+//! - `fm/lean/WitnessedDifference/LocalGlobalObstructionSchema.lean`
+//! - `fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean`
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false. All four unmutated modules are compiled first as
@@ -15,22 +15,22 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const GRAPH_COHOM_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+    "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
     "GraphTallyCohomologyMutant.lean",
 );
 
 const CECH_COHOM_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/CechContextCohomology.lean",
+    "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
     "CechContextCohomologyMutant.lean",
 );
 
 const OBSTRUCTION_SCHEMA_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+    "fm/lean/WitnessedDifference/LocalGlobalObstructionSchema.lean",
     "LocalGlobalObstructionSchemaMutant.lean",
 );
 
 const SIMPLICIAL_SLICE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+    "fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean",
     "SimplicialCochainComplexSliceMutant.lean",
 );
 

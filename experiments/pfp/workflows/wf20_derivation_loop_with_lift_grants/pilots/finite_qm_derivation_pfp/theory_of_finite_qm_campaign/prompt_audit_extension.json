@@ -67,7 +67,7 @@
             "sha256": "84c8c1b6a38f31091aeb711de1f63307e482cf77086ab2f0d23f2b9359519b6f"
           },
           {
-            "path": "lean4/SectorFormHermitian.lean",
+            "path": "fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean",
             "sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
           },
           {
@@ -114,15 +114,15 @@
             "sha256": "c1049f591250df2dfcb3f87f2f7a8c4e2b3ba51949d08f86a3d53d23fcf82b42"
           },
           {
-            "path": "lean4/FiniteWignerKernel.lean",
+            "path": "fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean",
             "sha256": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab"
           },
           {
-            "path": "lean4/FiniteWignerSimilarity.lean",
+            "path": "fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean",
             "sha256": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37"
           },
           {
-            "path": "lean4/FiniteWignerTheorem.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
             "sha256": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292"
           }
         ]
@@ -455,11 +455,11 @@
             "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
           },
           {
-            "path": "lean4/BornGaussianRationalNoColouring.lean",
+            "path": "fm/lean/BornGaussianRationalNoColouring.lean",
             "sha256": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778"
           },
           {
-            "path": "lean4/BornGaussianTomographyReduction.lean",
+            "path": "fm/lean/BornGaussianTomographyReduction.lean",
             "sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a"
           }
         ]
@@ -494,11 +494,11 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/BornGaussianParallelogramRigidity.lean",
+            "path": "fm/lean/BornGaussianParallelogramRigidity.lean",
             "sha256": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2"
           },
           {
-            "path": "lean4/GleasonBornCompletion.lean",
+            "path": "fm/lean/GleasonBornCompletion.lean",
             "sha256": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646"
           },
           {
@@ -506,7 +506,7 @@
             "sha256": "72f3eaf6b95f5efaaca94bf90fb639b6849659b869c74ae6df03b3c912743ccc"
           },
           {
-            "path": "lean4/GleasonGaussianBridge.lean",
+            "path": "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
             "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
           },
           {
@@ -545,11 +545,11 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/BornGaussianTomographyReduction.lean",
+            "path": "fm/lean/BornGaussianTomographyReduction.lean",
             "sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a"
           },
           {
-            "path": "lean4/GleasonGaussianBridge.lean",
+            "path": "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
             "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
           }
         ]
@@ -584,7 +584,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/BornGaussianRationalFrameObstruction.lean",
+            "path": "fm/lean/BornGaussianRationalFrameObstruction.lean",
             "sha256": "5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2"
           },
           {
@@ -666,15 +666,15 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/BornGaussianTomographyReduction.lean",
+            "path": "fm/lean/BornGaussianTomographyReduction.lean",
             "sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a"
           },
           {
-            "path": "lean4/GleasonBornCompletion.lean",
+            "path": "fm/lean/GleasonBornCompletion.lean",
             "sha256": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646"
           },
           {
-            "path": "lean4/GleasonGaussianBridge.lean",
+            "path": "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
             "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
           }
         ]
@@ -873,7 +873,7 @@
             "sha256": "7c95054c8ed2af2299d98d4404899f01e083069ed60a2d2ee2e2b5a5175fd7a2"
           },
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -912,7 +912,7 @@
             "sha256": "06a4d41d42e28da3886868943ab03ad5f3098f97a117c48d1c11a3b5c60c02ec"
           },
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1187,7 +1187,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1226,7 +1226,7 @@
             "sha256": "dbbfb0560514e1f51a6065baeb6e5dfbd6dc86ba687900d73076be0d099c2a9b"
           },
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1261,7 +1261,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1296,7 +1296,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1331,7 +1331,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1366,7 +1366,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1401,7 +1401,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1501,7 +1501,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1536,7 +1536,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1571,7 +1571,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1636,7 +1636,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1671,7 +1671,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1706,7 +1706,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQFTAndGravity.lean",
+            "path": "fm/lean/FiniteQFTAndGravity.lean",
             "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1"
           }
         ]
@@ -1741,7 +1741,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQFTAndGravity.lean",
+            "path": "fm/lean/FiniteQFTAndGravity.lean",
             "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1"
           }
         ]
@@ -1776,7 +1776,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1811,7 +1811,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1850,7 +1850,7 @@
             "sha256": "9bddcc4986b5b29ff1387b321242c7bf078099d9f30e1ea1fc4d565c21e60385"
           },
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1919,11 +1919,11 @@
             "sha256": "ed3ad301a3dedafdcafd81663da3eba52ca3aa83f49edbefc5cbaa3dfe9f9463"
           },
           {
-            "path": "lean4/FiniteQFTAndGravity.lean",
+            "path": "fm/lean/FiniteQFTAndGravity.lean",
             "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1"
           },
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -1992,7 +1992,7 @@
             "sha256": "17bcabade444e0b5624ece6f0960e9d789842118cb331cf3e11e2d5b48c243e4"
           },
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -2845,7 +2845,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQFTAndGravity.lean",
+            "path": "fm/lean/FiniteQFTAndGravity.lean",
             "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1"
           }
         ]
@@ -5478,7 +5478,7 @@
             "sha256": "9111d9c82247cc2f1e8176b0a0285a788fcd1d2bc6cd2c1d3be81f84f431d235"
           },
           {
-            "path": "lean4/FiniteQFTAndGravity.lean",
+            "path": "fm/lean/FiniteQFTAndGravity.lean",
             "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1"
           }
         ]
@@ -5580,7 +5580,7 @@
             "sha256": "03ee3b321f674486d53e17615cf87e647022b85d938817dcb389068b4428893f"
           },
           {
-            "path": "lean4/FiniteQFTAndGravity.lean",
+            "path": "fm/lean/FiniteQFTAndGravity.lean",
             "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1"
           }
         ]
@@ -5853,7 +5853,7 @@
             "sha256": "847f1fc1386da04441491f4862781239c7b07e7886d169a2a9fac8b7eb2cff8e"
           },
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -5957,7 +5957,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -5996,7 +5996,7 @@
             "sha256": "dbc94153b7dc61cd2b9dca961a252fb52615a613bf936b0d2786bc8797a0021d"
           },
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -6066,7 +6066,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/DualWitness.lean",
+            "path": "fm/lean/Math/QuantumInfo/DualWitness.lean",
             "sha256": "b69a5a5b0f7e69541787915ccd48e7b29b687e04a54d838b556936e034e7f7f7"
           }
         ]
@@ -6101,7 +6101,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -6476,7 +6476,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/DualWitness.lean",
+            "path": "fm/lean/Math/QuantumInfo/DualWitness.lean",
             "sha256": "b69a5a5b0f7e69541787915ccd48e7b29b687e04a54d838b556936e034e7f7f7"
           }
         ]
@@ -6646,7 +6646,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -7145,7 +7145,7 @@
             "sha256": "847f1fc1386da04441491f4862781239c7b07e7886d169a2a9fac8b7eb2cff8e"
           },
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -7240,7 +7240,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/FiniteQM.lean",
+            "path": "fm/lean/FiniteQM.lean",
             "sha256": "94cde0a3e760e5f17f309b950f2a02cfa40c895c8523a3986ab93123d7bd2759"
           }
         ]
@@ -7344,7 +7344,7 @@
             "sha256": "847f1fc1386da04441491f4862781239c7b07e7886d169a2a9fac8b7eb2cff8e"
           },
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -7379,11 +7379,11 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/DualWitness.lean",
+            "path": "fm/lean/Math/QuantumInfo/DualWitness.lean",
             "sha256": "b69a5a5b0f7e69541787915ccd48e7b29b687e04a54d838b556936e034e7f7f7"
           },
           {
-            "path": "lean4/FiniteDensity.lean",
+            "path": "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
             "sha256": "e62172019a4407f5101e62681d2139ff9fa2a7201e4424ad8b0a6143f5eae763"
           }
         ]
@@ -12610,7 +12610,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/SwitchingNormalForm.lean",
+            "path": "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean",
             "sha256": "e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05"
           }
         ]
@@ -12645,7 +12645,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/MeronCharacter.lean",
+            "path": "fm/lean/Math/FermionSign/MeronCharacter.lean",
             "sha256": "bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d"
           }
         ]
@@ -12745,11 +12745,11 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/TensorComposition.lean",
+            "path": "fm/lean/TensorComposition.lean",
             "sha256": "f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926"
           },
           {
-            "path": "lean4/TensorCoordinates.lean",
+            "path": "fm/lean/TensorCoordinates.lean",
             "sha256": "9f218b9f0a2898ecf2e8307d63ea986089407afe9ac81944a254db1655b3bcba"
           },
           {
@@ -12823,15 +12823,15 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/TensorComposition.lean",
+            "path": "fm/lean/TensorComposition.lean",
             "sha256": "f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926"
           },
           {
-            "path": "lean4/TensorOperationalCone.lean",
+            "path": "fm/lean/TensorOperationalCone.lean",
             "sha256": "087b80fa37cb33daa2e357d59e4c1d076feabdd7b8cdc01f5e78686b10c1c7c0"
           },
           {
-            "path": "lean4/TensorReachability.lean",
+            "path": "fm/lean/TensorReachability.lean",
             "sha256": "7c0eedbf908441983f51d2f431b01ca335087b44754b35a9db1ccea1f40bd38e"
           },
           {
@@ -12921,15 +12921,15 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/TensorEffectCone.lean",
+            "path": "fm/lean/TensorEffectCone.lean",
             "sha256": "e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70"
           },
           {
-            "path": "lean4/TensorEffectOrder.lean",
+            "path": "fm/lean/TensorEffectOrder.lean",
             "sha256": "7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52"
           },
           {
-            "path": "lean4/TensorMeasurements.lean",
+            "path": "fm/lean/TensorMeasurements.lean",
             "sha256": "41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9"
           }
         ]
@@ -12964,11 +12964,11 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/TensorEffectOrder.lean",
+            "path": "fm/lean/TensorEffectOrder.lean",
             "sha256": "7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52"
           },
           {
-            "path": "lean4/TensorMeasurements.lean",
+            "path": "fm/lean/TensorMeasurements.lean",
             "sha256": "41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9"
           }
         ]
@@ -13003,7 +13003,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/TensorMeasurements.lean",
+            "path": "fm/lean/TensorMeasurements.lean",
             "sha256": "41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9"
           }
         ]
@@ -13038,7 +13038,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13228,7 +13228,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13638,7 +13638,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13673,7 +13673,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13708,7 +13708,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13808,7 +13808,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13847,7 +13847,7 @@
             "sha256": "000828b04ba50dedc39a4bd6cbf36734e50e36bc80cf05bfe5cb8f5b229ac477"
           },
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13882,7 +13882,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -13921,7 +13921,7 @@
             "sha256": "000828b04ba50dedc39a4bd6cbf36734e50e36bc80cf05bfe5cb8f5b229ac477"
           },
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -14025,7 +14025,7 @@
             "sha256": "000828b04ba50dedc39a4bd6cbf36734e50e36bc80cf05bfe5cb8f5b229ac477"
           },
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -14064,7 +14064,7 @@
             "sha256": "000828b04ba50dedc39a4bd6cbf36734e50e36bc80cf05bfe5cb8f5b229ac477"
           },
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -14164,7 +14164,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -14238,7 +14238,7 @@
             "sha256": "000828b04ba50dedc39a4bd6cbf36734e50e36bc80cf05bfe5cb8f5b229ac477"
           },
           {
-            "path": "lean4/RaveraDfmFiniteToContinuum.lean",
+            "path": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
             "sha256": "70687535990869370ddb6ec8b17a080e48992047692f26fbb478703b631c1cdf"
           }
         ]
@@ -17324,7 +17324,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/MasterClassification.lean",
+            "path": "fm/lean/Studies/MasterClassification.lean",
             "sha256": "cbfd11e4e0038f1a3deb5c51c8079d1c28f7e5fad3d189b3296239b50507ccc3"
           }
         ]
@@ -17359,7 +17359,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/MasterClassification.lean",
+            "path": "fm/lean/Studies/MasterClassification.lean",
             "sha256": "cbfd11e4e0038f1a3deb5c51c8079d1c28f7e5fad3d189b3296239b50507ccc3"
           }
         ]
@@ -17394,7 +17394,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/MasterClassification.lean",
+            "path": "fm/lean/Studies/MasterClassification.lean",
             "sha256": "cbfd11e4e0038f1a3deb5c51c8079d1c28f7e5fad3d189b3296239b50507ccc3"
           },
           {
@@ -17433,7 +17433,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/MasterClassification.lean",
+            "path": "fm/lean/Studies/MasterClassification.lean",
             "sha256": "cbfd11e4e0038f1a3deb5c51c8079d1c28f7e5fad3d189b3296239b50507ccc3"
           }
         ]
@@ -17468,7 +17468,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/MasterClassification.lean",
+            "path": "fm/lean/Studies/MasterClassification.lean",
             "sha256": "cbfd11e4e0038f1a3deb5c51c8079d1c28f7e5fad3d189b3296239b50507ccc3"
           }
         ]
@@ -18673,7 +18673,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/MasterClassification.lean",
+            "path": "fm/lean/Studies/MasterClassification.lean",
             "sha256": "cbfd11e4e0038f1a3deb5c51c8079d1c28f7e5fad3d189b3296239b50507ccc3"
           }
         ]
@@ -19298,7 +19298,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19337,7 +19337,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19372,7 +19372,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19411,7 +19411,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19450,7 +19450,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19489,7 +19489,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19528,7 +19528,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19602,7 +19602,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19641,7 +19641,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19684,7 +19684,7 @@
             "sha256": "621d2d700649c84f955bd44669cd180b35fa86e3d78ccc3ea12b71e5d5dc43f6"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19723,11 +19723,11 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisCompTM.lean",
+            "path": "fm/lean/Studies/GenesisCompTM.lean",
             "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19801,7 +19801,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19836,7 +19836,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19871,7 +19871,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -19910,7 +19910,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisCompTM.lean",
+            "path": "fm/lean/Studies/GenesisCompTM.lean",
             "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c"
           }
         ]
@@ -19945,7 +19945,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompTM.lean",
+            "path": "fm/lean/Studies/GenesisCompTM.lean",
             "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c"
           }
         ]
@@ -19980,11 +19980,11 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompTM.lean",
+            "path": "fm/lean/Studies/GenesisCompTM.lean",
             "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -20023,7 +20023,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisCompTM.lean",
+            "path": "fm/lean/Studies/GenesisCompTM.lean",
             "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c"
           }
         ]
@@ -20058,7 +20058,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompUniv.lean",
+            "path": "fm/lean/Studies/GenesisCompUniv.lean",
             "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3"
           }
         ]
@@ -20093,7 +20093,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompUniv.lean",
+            "path": "fm/lean/Studies/GenesisCompUniv.lean",
             "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3"
           }
         ]
@@ -20128,7 +20128,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompUniv.lean",
+            "path": "fm/lean/Studies/GenesisCompUniv.lean",
             "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3"
           }
         ]
@@ -20163,7 +20163,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompUniv.lean",
+            "path": "fm/lean/Studies/GenesisCompUniv.lean",
             "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3"
           }
         ]
@@ -20233,7 +20233,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompUniv.lean",
+            "path": "fm/lean/Studies/GenesisCompUniv.lean",
             "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3"
           }
         ]
@@ -20268,7 +20268,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/GenesisCompUniv.lean",
+            "path": "fm/lean/Studies/GenesisCompUniv.lean",
             "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3"
           }
         ]
@@ -20307,7 +20307,7 @@
             "sha256": "09676fc37ba6af1b92f2a3ed2f01036dd09afdb1fb377e75c8554ec78b5e27f1"
           },
           {
-            "path": "lean4/GenesisCompUniv.lean",
+            "path": "fm/lean/Studies/GenesisCompUniv.lean",
             "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3"
           }
         ]
@@ -20381,7 +20381,7 @@
             "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
           },
           {
-            "path": "lean4/GenesisComputation.lean",
+            "path": "fm/lean/Studies/GenesisComputation.lean",
             "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
           }
         ]
@@ -20485,11 +20485,11 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcConcatenation.lean",
+            "path": "fm/lean/Math/Computation/QcConcatenation.lean",
             "sha256": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63"
           },
           {
-            "path": "lean4/QcRepairQueue.lean",
+            "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
             "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267"
           }
         ]
@@ -20528,7 +20528,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcRepairQueue.lean",
+            "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
             "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267"
           }
         ]
@@ -20567,7 +20567,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcConcatenation.lean",
+            "path": "fm/lean/Math/Computation/QcConcatenation.lean",
             "sha256": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63"
           }
         ]
@@ -20641,7 +20641,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcConcatenation.lean",
+            "path": "fm/lean/Math/Computation/QcConcatenation.lean",
             "sha256": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63"
           }
         ]
@@ -20680,7 +20680,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcConcatenation.lean",
+            "path": "fm/lean/Math/Computation/QcConcatenation.lean",
             "sha256": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63"
           }
         ]
@@ -20754,7 +20754,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcEntropySink.lean",
+            "path": "fm/lean/Math/QuantumInfo/QcEntropySink.lean",
             "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2"
           }
         ]
@@ -20793,7 +20793,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcEntropySink.lean",
+            "path": "fm/lean/Math/QuantumInfo/QcEntropySink.lean",
             "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2"
           }
         ]
@@ -20836,7 +20836,7 @@
             "sha256": "06c68a7ea5e207d83a2211bb0c7960efb974cffc68ec30ea3c94042d8e903b0e"
           },
           {
-            "path": "lean4/QcSelfObstruction.lean",
+            "path": "fm/lean/Studies/QcSelfObstruction.lean",
             "sha256": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83"
           }
         ]
@@ -20875,7 +20875,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcSelfObstruction.lean",
+            "path": "fm/lean/Studies/QcSelfObstruction.lean",
             "sha256": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83"
           }
         ]
@@ -20944,7 +20944,7 @@
             "sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3"
           },
           {
-            "path": "lean4/QcRepairQueue.lean",
+            "path": "fm/lean/Math/Computation/QcRepairQueue.lean",
             "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267"
           }
         ]
@@ -21384,7 +21384,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/DirectTM.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
             "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a"
           }
         ]
@@ -21419,7 +21419,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/DirectTM.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
             "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a"
           }
         ]
@@ -21454,7 +21454,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/DirectTM.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
             "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a"
           }
         ]
@@ -21489,7 +21489,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/TokenCode.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
             "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a"
           }
         ]
@@ -21524,7 +21524,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/TokenCode.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
             "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a"
           }
         ]
@@ -21559,7 +21559,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/TokenCode.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
             "sha256": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a"
           }
         ]
@@ -21594,7 +21594,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/Core.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Core.lean",
             "sha256": "28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce"
           }
         ]
@@ -21629,7 +21629,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/GlobalLift.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
             "sha256": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b"
           }
         ]
@@ -21664,7 +21664,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean",
             "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49"
           }
         ]
@@ -21699,7 +21699,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/Terminal.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
             "sha256": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99"
           }
         ]
@@ -21734,7 +21734,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/Terminal.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
             "sha256": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99"
           }
         ]
@@ -21769,7 +21769,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/Terminal.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
             "sha256": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99"
           }
         ]
@@ -21804,7 +21804,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/TapeControl.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean",
             "sha256": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8"
           }
         ]
@@ -21839,15 +21839,15 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/DirectTM.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
             "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a"
           },
           {
-            "path": "lean4/AuthIncompleteness/Replay.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
             "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362"
           },
           {
-            "path": "lean4/AuthIncompleteness/TapeControl.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean",
             "sha256": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8"
           }
         ]
@@ -21882,7 +21882,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean",
             "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd"
           }
         ]
@@ -21917,7 +21917,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean",
             "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd"
           }
         ]
@@ -21952,7 +21952,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/Replay.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
             "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362"
           }
         ]
@@ -21987,7 +21987,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/Replay.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
             "sha256": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362"
           }
         ]
@@ -22022,7 +22022,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/Externality.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/Externality.lean",
             "sha256": "dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f"
           }
         ]
@@ -22057,7 +22057,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/PDModels.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
             "sha256": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d"
           }
         ]
@@ -22092,7 +22092,7 @@
         ],
         "local_sources": [
           {
-            "path": "lean4/AuthIncompleteness/PDBridge.lean",
+            "path": "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean",
             "sha256": "660b990da5b35b9d764737e6b2f0effd5db1751fa4fd8783697c83508923ca2f"
           }
         ]

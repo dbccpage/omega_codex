@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/UniversalRetention.lean",
+      "file": "fm/lean/Math/WitnessedDifference/UniversalRetention.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.UniversalRetention",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16107.json",

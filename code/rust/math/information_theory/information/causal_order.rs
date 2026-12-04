@@ -1,6 +1,6 @@
 //! Causal order, boost invariance of the forward cone, and spacelike non-transitivity (`DER-12610`).
 //!
-//! Mirrors `lean4/WitnessedDifference/CausalOrder.lean`:
+//! Mirrors `fm/lean/Math/WitnessedDifference/CausalOrder.lean`:
 //! - finite strict posets and bounded step reachability (`reach_in`), rank-increasing acyclicity,
 //!   and the 3-vertex cycle counterexample;
 //! - `(1+1)` rational events `(t, x)` with lightcone factorization `dt^2 - dx^2 = (dt - dx)(dt + dx)`;

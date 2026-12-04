@@ -1,6 +1,6 @@
 //! Summary sufficiency, answer preservation, and insufficient-summary refusal (`DER-13002`, Milestone 10.3).
 //!
-//! Mirrors `lean4/Reasoning/SummarySufficiency.lean`:
+//! Mirrors `fm/lean/SummarySufficiency.lean`:
 //! - a summary map `sigma : Raw -> Sum` is sufficient for `q : Raw -> Ans` iff `q` is constant on
 //!   every fibre of `sigma` (`sigma(x) == sigma(y) => q(x) == q(y)`);
 //! - when sufficient, a unique quotient evaluator `q_hat` on `Im(sigma)` satisfies `q_hat(sigma(x)) == q(x)`;

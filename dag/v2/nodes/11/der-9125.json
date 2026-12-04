@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "file": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LocalCalculus",
       "receipt_path": "dag/derivations/09_information/der_9125/evidence/lean.json",

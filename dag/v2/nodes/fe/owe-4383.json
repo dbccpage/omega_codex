@@ -3,7 +3,7 @@
     {
       "content_sha256": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24383. Recovered claim (low value): A Unit-valued packet shape cannot decode semantic truth on {faithful, silentMutation} (packet_shape_forgets_semantic_truth); instance of the fibre criterion Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean (sha256 4fededd39a87), lines 100-112. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "269382d1a7aac5c97c24780f95d270f2c1dc6b2d026570f4888865840afecb49",
+  "statement": "Discharged by DER-24383. Recovered claim (low value): A Unit-valued packet shape cannot decode semantic truth on {faithful, silentMutation} (packet_shape_forgets_semantic_truth); instance of the fibre criterion Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean (sha256 4fededd39a87), lines 100-112. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "959edaecc36bccd2db1d5fd26b7658f73e2d3df61a45805fbc0b27b519d467d4",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

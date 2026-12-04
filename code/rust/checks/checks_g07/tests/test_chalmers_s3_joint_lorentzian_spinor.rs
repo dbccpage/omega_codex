@@ -1,5 +1,5 @@
 //! Exact zero-float mainline integration replay for Slice 3 (`DER-16579`):
-//! `lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean`.
+//! `fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean`.
 //!
 //! Replays the shared 1+3 simplicial interval table (`lSq`), 24 pentachora with Sylvester `(3, 1)`
 //! Lorentzian inertia checks and `(2, 2)` / lapse-tilt / asymmetric-table hostile rejections,
@@ -576,7 +576,7 @@ fn strip_lean_comments(src: &str) -> String {
 #[test]
 fn mainline_lean_module_and_receipt_integrity() {
     let root = repo_root();
-    let lean_rel = "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean";
+    let lean_rel = "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean";
     let receipt_rel = "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json";
     let lean_bytes = std::fs::read(root.join(lean_rel)).expect("mainline JointLorentzianCausalSpinor.lean must exist");
     let lean_src = std::str::from_utf8(&lean_bytes).expect("valid UTF-8");

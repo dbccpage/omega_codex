@@ -1,19 +1,19 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/H3SeedThirdFourth.lean",
+  "source": "fm/lean/WitnessedDifference/H3SeedThirdFourth.lean",
   "source_sha256": "cd57266b9604456ae89d12443e54b33d189b5f2834e045b8644647a577a06e61",
   "direct_imports": {
-    "lean4/WitnessedDifference/AdditiveReachContainment.lean": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
+    "fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
   },
   "import_closure": {
-    "lean4/InternalMetatheory.lean": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
-    "lean4/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
-    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
-    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-    "lean4/WitnessedDifference/AdditiveReachContainment.lean": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    "fm/lean/Studies/InternalMetatheory.lean": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+    "fm/lean/Studies/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+    "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "fm/lean/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+    "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

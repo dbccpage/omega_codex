@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
+  "source": "fm/lean/Math/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
   "source_sha256": "d2d8230d7a23854f019c11355fabfdcc83060cb060ce8d92ee426e040aa36f79",
   "direct_imports": {},
   "import_closure": {},

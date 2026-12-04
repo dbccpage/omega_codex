@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:strict_rank_excludes_cycle"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean:strict_rank_excludes_cycle"
    },
    "verdict": "DUPLICATE",
    "reason": "Strict-rank-excludes-cycle already proved generically in Omega; this is an instance with N as rank."
@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Abstract descent exists in Omega; the concrete swap-cycle collapse instance is new and small."
@@ -85,7 +85,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:presentation_descent_signature"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:presentation_descent_signature"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Instance of Omega descent obstruction; include in same small module as the 2-cycle."
@@ -101,7 +101,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope, coboundary_trivial_holonomy"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:holonomy_telescope, coboundary_trivial_holonomy"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves coboundary holonomy telescopes and vanishes on closed walks."
@@ -151,7 +151,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Small, true lemma: invariant-and-anti-invariant Int observable vanishes. Not in Omega in this form; one decl."
@@ -186,7 +186,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Trace-commutation facts on a toy State; Omega has schedule/commutation machinery already."
@@ -216,7 +216,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:strict_rank_excludes_cycle"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean:strict_rank_excludes_cycle"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as seventh_constructor native acyclicity; generic Omega lemma covers it."
@@ -249,7 +249,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:presentation_descent_signature"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:presentation_descent_signature"
    },
    "verdict": "DUPLICATE",
    "reason": "Same content as seventh_constructor obstruction; one copy suffices."
@@ -347,7 +347,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Omega AdmissionReplay/DER-33 already carries admission replay; this carrier is a control."
@@ -364,7 +364,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentReports.lean:refinement_transfers"
+    "ref": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:refinement_transfers"
    },
    "verdict": "REFERENCE",
    "reason": "Instance of Omega coarse-to-fine refinement transfer; the specific carrier need not be reconstructed."

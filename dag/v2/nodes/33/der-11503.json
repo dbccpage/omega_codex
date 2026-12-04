@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/RootOrderForced.lean",
+      "file": "fm/lean/Math/PhaseKernels/RootOrderForced.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.RootOrderForced",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/root_order_forced/evidence/lean.json",
@@ -89,8 +89,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/RootOrderForced.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext; the censuses are decided by decide +kernel). Shift-invariant kernels K(x, y) = z^(c(y - x)) on Z/N with c(0) = 0 and z of exact order M; mass keeping is decided as divisibility of every row-pairing count polynomial by Phi_M (characteristic-zero terms). Decided: Phi_12, Phi_8 and Phi_6 (phi_checks); N = 2, M up to 16: keepers exist exactly when 4 divides M, two of them, inside the order-4 subgroup, none self-composing; N = 3, M up to 12: exactly when 3 divides M, six of them, all self-composing, all inside order 3; N = 5, M up to 6: only M = 5, twenty, all self-composing, inside order 5; five sixth roots can sum to zero; N = 4, M up to 8: keepers at every even M, none self-composing, with the rival circ(1, 1, 1, -1). Rust replays the larger ranges, N = 2 to M = 24, N = 3 to 30, N = 5 to 20 and N = 7 to 14 (Rust only); the p = 5 keepers are exactly a d^2 + b d; N = 4, 6, 8 keep mass without self-composing, and their phases leave the small subgroups as M grows (N = 8, M = 8: 32 of 64 use order 8). These are bounded censuses: no reduction from an arbitrary M to the tested bounds is given, and that stays owed as OWE-9501. Four statement mutations fail to compile.",
-  "statement_sha256": "d5fafbedec768347d52b763d9ec84738b4bbc7c7d65d5dece03ee26ff64b44b3",
+  "statement": "In fm/lean/Math/PhaseKernels/RootOrderForced.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext; the censuses are decided by decide +kernel). Shift-invariant kernels K(x, y) = z^(c(y - x)) on Z/N with c(0) = 0 and z of exact order M; mass keeping is decided as divisibility of every row-pairing count polynomial by Phi_M (characteristic-zero terms). Decided: Phi_12, Phi_8 and Phi_6 (phi_checks); N = 2, M up to 16: keepers exist exactly when 4 divides M, two of them, inside the order-4 subgroup, none self-composing; N = 3, M up to 12: exactly when 3 divides M, six of them, all self-composing, all inside order 3; N = 5, M up to 6: only M = 5, twenty, all self-composing, inside order 5; five sixth roots can sum to zero; N = 4, M up to 8: keepers at every even M, none self-composing, with the rival circ(1, 1, 1, -1). Rust replays the larger ranges, N = 2 to M = 24, N = 3 to 30, N = 5 to 20 and N = 7 to 14 (Rust only); the p = 5 keepers are exactly a d^2 + b d; N = 4, 6, 8 keep mass without self-composing, and their phases leave the small subgroups as M grows (N = 8, M = 8: 32 of 64 use order 8). These are bounded censuses: no reduction from an arbitrary M to the tested bounds is given, and that stays owed as OWE-9501. Four statement mutations fail to compile.",
+  "statement_sha256": "fc8d512b5b04b1f9b902d417c0e0fbd471c881b531f76d1234e2a68620206687",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -20,7 +20,7 @@
       {
         "module": "KitaevSectorBlock",
         "dag_node": "FSP-KITAEV-HONEYCOMB-SOLUTION",
-        "source": "lean4/KitaevSectorBlock.lean",
+        "source": "fm/lean/Math/FermionSign/KitaevSectorBlock.lean",
         "sha256": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
         "sha256_after_build": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
         "source_unchanged_during_build": true,

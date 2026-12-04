@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/BookedPhase/Unitarity.lean",
+  "artifact": "fm/lean/Math/BookedPhase/Unitarity.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/BookedPhase/Unitarity.lean",
+      "path": "fm/lean/Math/BookedPhase/Unitarity.lean",
       "sha256": "3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294",
       "language": "Lean 4"
     },
@@ -47,7 +47,7 @@
       "one_toffoli_sq"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/BookedPhase/Unitarity.lean at sha256 3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294.",
+      "Source identity and static declaration census bound to fm/lean/Math/BookedPhase/Unitarity.lean at sha256 3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -56,13 +56,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/BookedPhase/Unitarity.lean",
+        "path": "fm/lean/Math/BookedPhase/Unitarity.lean",
         "sha256": "3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294"
       }
     ]
   },
-  "current_contract": "df2547e39add72900c511d635704bfc7d7922b7c2587dcf93b8d236ab20ea725",
-  "current_scoring": "3ea0d3e5e3bb4d134cf1aafce89575dfdfb98cf96de036e294414be3a3278ec4",
+  "current_contract": "f3ef3661346f3361e40c4437e5391670000e8071495e84abcb7fd8d9713d9d0e",
+  "current_scoring": "8db2a27f996ecc5eeabc7b1ed31851a7165df26be701516367c79d37ac77255f",
   "contract_history": [
     {
       "sha256": "df2547e39add72900c511d635704bfc7d7922b7c2587dcf93b8d236ab20ea725",
@@ -130,6 +130,73 @@
       "original_paths": [
         "lean4/BookedPhase/Unitarity.lean"
       ]
+    },
+    {
+      "bytes": 1619,
+      "original_paths": [
+        "fm/lean/Math/BookedPhase/Unitarity.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/BookedPhase/Unitarity.lean\",\n    \"sha256\": \"3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:BookedPhase:Unitarity\",\n  \"symbols\": [\n    \"isum_append\",\n    \"isum_map\",\n    \"isum_add\",\n    \"isum_neg\",\n    \"isum_comm\",\n    \"count_one\",\n    \"delta_isum\",\n    \"reindex\",\n    \"invol_sum\",\n    \"getB_eq\",\n    \"set_self\",\n    \"getB_set_same\",\n    \"nsum\",\n    \"gn_ipow\",\n    \"norm_phase\",\n    \"norm_cx\",\n    \"gn_pm\",\n    \"count_set\",\n    \"set_sum\",\n    \"norm_h\",\n    \"run_norm\",\n    \"isum_const\",\n    \"basis_norm\",\n    \"isum_flat\",\n    \"choi_norm\",\n    \"equivOne\",\n    \"equivOne_correct\",\n    \"one_ccz_sq\",\n    \"one_ccz_not_id\",\n    \"one_hh\",\n    \"one_sh3\",\n    \"one_s_not_id\",\n    \"one_toffoli_sq\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/BookedPhase/Unitarity.lean at sha256 3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/BookedPhase/Unitarity.lean\",\n      \"sha256\": \"3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/BookedPhase/Unitarity.lean",
+          "sha256": "3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:BookedPhase:Unitarity",
+        "symbols": [
+          "isum_append",
+          "isum_map",
+          "isum_add",
+          "isum_neg",
+          "isum_comm",
+          "count_one",
+          "delta_isum",
+          "reindex",
+          "invol_sum",
+          "getB_eq",
+          "set_self",
+          "getB_set_same",
+          "nsum",
+          "gn_ipow",
+          "norm_phase",
+          "norm_cx",
+          "gn_pm",
+          "count_set",
+          "set_sum",
+          "norm_h",
+          "run_norm",
+          "isum_const",
+          "basis_norm",
+          "isum_flat",
+          "choi_norm",
+          "equivOne",
+          "equivOne_correct",
+          "one_ccz_sq",
+          "one_ccz_not_id",
+          "one_hh",
+          "one_sh3",
+          "one_s_not_id",
+          "one_toffoli_sq"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/BookedPhase/Unitarity.lean at sha256 3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/BookedPhase/Unitarity.lean",
+            "sha256": "3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294"
+          }
+        ]
+      },
+      "sha256": "f3ef3661346f3361e40c4437e5391670000e8071495e84abcb7fd8d9713d9d0e"
     }
   ],
   "scoring_history": [
@@ -183,6 +250,57 @@
       "original_paths": [
         "lean4/BookedPhase/Unitarity.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Math/BookedPhase/Unitarity.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/BookedPhase/Unitarity.lean\",\n    \"sha256\": \"3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 374,\n    \"size_bytes\": 17154,\n    \"theorem_count\": 31,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/BookedPhase/Unitarity.lean\",\n      \"sha256\": \"3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/BookedPhase/Unitarity.lean",
+          "sha256": "3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 374,
+          "size_bytes": 17154,
+          "theorem_count": 31,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/BookedPhase/Unitarity.lean",
+            "sha256": "3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294"
+          }
+        ]
+      },
+      "sha256": "8db2a27f996ecc5eeabc7b1ed31851a7165df26be701516367c79d37ac77255f"
     }
   ]
 }

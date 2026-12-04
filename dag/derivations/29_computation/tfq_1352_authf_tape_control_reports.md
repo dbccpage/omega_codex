@@ -31,10 +31,10 @@ Each is a two-witness split-fibre argument on the six presentations; axiom-free.
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider`
-- `lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider`
-- `lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters`
-- `lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract`
+- `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider`
+- `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider`
+- `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters`
+- `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract`
 
 ### Rust Certifiers
 - *none*
@@ -56,8 +56,8 @@ Each is a two-witness split-fibre argument on the six presentations; axiom-free.
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/TapeControl.lean:154-157`
-  - `lean4/AuthIncompleteness/TapeControl.lean:149-152`
-  - `lean4/AuthIncompleteness/TapeControl.lean:166-178`
-  - `lean4/AuthIncompleteness/TapeControl.lean:182-194`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:154-157`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:149-152`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:166-178`
+  - `fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:182-194`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:82-82`

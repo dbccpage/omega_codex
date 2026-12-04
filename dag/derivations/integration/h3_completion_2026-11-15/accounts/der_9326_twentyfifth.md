@@ -1,6 +1,6 @@
 # DER-9326
 
-Map, record, and rename on one integer table. The entries are the fixture `blindThree` in `lean4/WitnessedDifference/TriangleBlindness.lean`. `Blind3` is that blindness predicate cut to the six ordered triples on terms 0, 1, and 2. The zero-loop rank `C(n - 1, 2)` stays the finite account on DER-9302, clause witnessed-by-existing, not a new theorem. The Rust test calls `cone_rank` and `pair_count`. It does not build a second rank.
+Map, record, and rename on one integer table. The entries are the fixture `blindThree` in `fm/lean/Math/WitnessedDifference/TriangleBlindness.lean`. `Blind3` is that blindness predicate cut to the six ordered triples on terms 0, 1, and 2. The zero-loop rank `C(n - 1, 2)` stays the finite account on DER-9302, clause witnessed-by-existing, not a new theorem. The Rust test calls `cone_rank` and `pair_count`. It does not build a second rank.
 
 full_recovery_honest: no
 
@@ -8,7 +8,7 @@ Equality with Phi_1 stays OWE-37. That open admission is not required for Map, R
 
 Source pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38.
 
-Lean module: `lean4/WitnessedDifference/H3DischargeTwentyfifth.lean`.
+Lean module: `fm/lean/WitnessedDifference/H3DischargeTwentyfifth.lean`.
 Namespace: `WitnessedDifference.H3DischargeTwentyfifth`.
 No imports. `autoImplicit` is false. The equality kept open above is not named in the Lean file.
 

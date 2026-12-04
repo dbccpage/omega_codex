@@ -31,8 +31,8 @@ encoded_instance_reduction has the same type as reach_problem_not_computable. Ea
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompUniv.lean::reach_problem_not_computable`
-- `lean4/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction`
+- `fm/lean/Studies/GenesisCompUniv.lean::reach_problem_not_computable`
+- `fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction`
 
 ### Rust Certifiers
 - *none*
@@ -55,5 +55,5 @@ encoded_instance_reduction has the same type as reach_problem_not_computable. Ea
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:129-134`
-  - `lean4/GenesisCompUniv.lean:329-339`
-  - `lean4/ComputationC7EncodedInstanceReduction.lean:13-17`
+  - `fm/lean/Studies/GenesisCompUniv.lean:329-339`
+  - `fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean:13-17`

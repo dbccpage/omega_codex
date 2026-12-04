@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `9d5ebb25-04e8-583f-ab49-c55dc9e9d729`  
 > **Parent Derivation(s)**: TFQ-0639  
-> **Lean 4 Correspondence**: `WitnessedDifference.GuardedHistoryCoherence` (`lean4/WitnessedDifference/GuardedHistoryCoherence.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.GuardedHistoryCoherence` (`fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/history_coherence.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GuardedHistoryCoherence`
-- **Source File**: `lean4/WitnessedDifference/GuardedHistoryCoherence.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.GuardedHistoryCoherence.helper_swap_preserves_run`

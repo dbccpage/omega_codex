@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldResidualGrowth.lean",
+  "artifact": "fm/lean/Math/Tfqm/WorldResidualGrowth.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldResidualGrowth.lean",
+      "path": "fm/lean/Math/Tfqm/WorldResidualGrowth.lean",
       "sha256": "7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldResidualGrowth.lean at sha256 7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldResidualGrowth.lean at sha256 7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,7 +36,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldResidualGrowth.lean",
+        "path": "fm/lean/Math/Tfqm/WorldResidualGrowth.lean",
         "sha256": "7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789"
       }
     ]
@@ -217,10 +217,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldResidualGrowth.lean"
       ]
+    },
+    {
+      "bytes": 1449,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WorldResidualGrowth.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WorldResidualGrowth.lean\",\n    \"sha256\": \"7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldResidualGrowth\",\n  \"symbols\": [\n    \"normalSpeedZero\",\n    \"accelerationL1\",\n    \"barAUpper\",\n    \"IsIntermediateScaled\",\n    \"exactNormalSpeedAtThreeFifths\",\n    \"escapingLowerAtThreeFifths\",\n    \"escapingUpperAtThreeFifths\",\n    \"threshold_is_one_tenth\",\n    \"intermediate_probe_is_strict\",\n    \"exact_normal_sandwich\",\n    \"clearedNormalNumerator\",\n    \"affine_speed_from_parameters\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldResidualGrowth.lean at sha256 7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WorldResidualGrowth.lean\",\n      \"sha256\": \"7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WorldResidualGrowth.lean",
+          "sha256": "7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldResidualGrowth",
+        "symbols": [
+          "normalSpeedZero",
+          "accelerationL1",
+          "barAUpper",
+          "IsIntermediateScaled",
+          "exactNormalSpeedAtThreeFifths",
+          "escapingLowerAtThreeFifths",
+          "escapingUpperAtThreeFifths",
+          "threshold_is_one_tenth",
+          "intermediate_probe_is_strict",
+          "exact_normal_sandwich",
+          "clearedNormalNumerator",
+          "affine_speed_from_parameters",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WorldResidualGrowth.lean at sha256 7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WorldResidualGrowth.lean",
+            "sha256": "7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789"
+          }
+        ]
+      },
+      "sha256": "ebd8333a6ff93bcfca860446ade4f8d238854193f0737eabd2f6d5a17dad0e41"
     }
   ],
-  "current_contract": "881342528276e252a8acb9ba9903dd74bd128443fe252c232ce83203126ad2d6",
-  "current_scoring": "c1a7c7705da8d5b5b6ece3a625931ebc0fa887b1e07d0f95322f021788b0ea3d",
+  "current_contract": "ebd8333a6ff93bcfca860446ade4f8d238854193f0737eabd2f6d5a17dad0e41",
+  "current_scoring": "0148a5afeda51079dea124c122048d1a7211c3570ef5788b9a7edc81e0a2983f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -436,6 +483,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldResidualGrowth.lean"
       ]
+    },
+    {
+      "bytes": 1166,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WorldResidualGrowth.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WorldResidualGrowth.lean\",\n    \"sha256\": \"7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 50,\n    \"size_bytes\": 1674,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WorldResidualGrowth.lean\",\n      \"sha256\": \"7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WorldResidualGrowth.lean",
+          "sha256": "7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 50,
+          "size_bytes": 1674,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WorldResidualGrowth.lean",
+            "sha256": "7f1b29a20c2b83fbb0efe61026c7e50e35b8e5b4f0c9123e26e47dcf43ad2789"
+          }
+        ]
+      },
+      "sha256": "0148a5afeda51079dea124c122048d1a7211c3570ef5788b9a7edc81e0a2983f"
     }
   ]
 }

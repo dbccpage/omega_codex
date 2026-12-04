@@ -50,7 +50,7 @@ fn harness() -> Harness {
     Harness {
         timeout: true,
         ..Harness::new(
-            "lean4/WitnessedDifference/GaussianReadout.lean",
+            "fm/lean/Math/WitnessedDifference/GaussianReadout.lean",
             "GaussianReadoutMutant.lean",
         )
     }

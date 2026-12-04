@@ -154,7 +154,7 @@
       "zero_one_valuations_count": 0
     },
     "internal_triple_frames_count": 26,
-    "lean_file": "lean4/BornGaussianRationalNoColouring.lean",
+    "lean_file": "fm/lean/BornGaussianRationalNoColouring.lean",
     "pair_completion_frames_count": 82,
     "pair_completions_outside_box_count": 54,
     "total_frame_declarations": 108

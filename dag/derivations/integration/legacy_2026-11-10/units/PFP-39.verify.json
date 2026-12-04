@@ -1,11 +1,11 @@
 {"unit": "PFP-39", "checked": 15,
  "corrections": [
   {"id": "PFP-39/cec-active-obstruction", "field": "omega_counterpart",
-   "old": "lean_decl lean4/ZeroEquivalence.lean:ZeroRel; lean4/PrimitiveDifference.lean:identified_witness_violates_irrefl",
+   "old": "lean_decl fm/lean/Studies/ZeroEquivalence.lean:ZeroRel; fm/lean/PrimitiveDifference.lean:identified_witness_violates_irrefl",
    "new": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/DiffInterface.lean:ActiveObstruction,unretained_not_active,distinguished_not_active; Completion.lean:obstC_conditions_independent (registry L57-paper-misc/diff-interface-zero-rel-pipeline)",
    "evidence": "Atlas genesis already has retained/protected/zero conjunction with independence countermodels; registry marks it INTEGRATE_LEAN. Keep verdict but integrate once with that claim."},
   {"id": "PFP-39/cec-terminal-trichotomy", "field": "omega_counterpart",
-   "old": "lean_decl lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (different trichotomy)",
+   "old": "lean_decl fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (different trichotomy)",
    "new": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/DiffInterface.lean:closure_preserves_old_distinctions,closure_kills_demanded; Completion.lean:rule1_repair_or_extension,retraction_breaks_preservation",
    "evidence": "The claimed substantive Lean content (extension preserves old separations, resolves demand; repair-or-extension) exists in atlas genesis copies of 19L57G1, not yet in lean4/."},
   {"id": "PFP-39/stage-spectral-scope-guards", "field": "statement",

@@ -31,7 +31,7 @@ The changes in the 24 commits from 6e4f3244 to 50570523, as follows.
   - VAR-SMOLIN-FINITE-N-DEPARTURES (TFQ-2647)
 
   That makes 15 changed nodes. No existing node changed status.
-- Lean: `lean4/VarietyFisher.lean`, `lean4/ClassicalActionCounterexamples.lean` and `lean4/VarietyGraph.lean`, plus their import `lean4/ClassicalActionWave.lean`.
+- Lean: `lean4/VarietyFisher.lean`, `lean4/ClassicalActionCounterexamples.lean` and `fm/lean/Math/Combinatorics/VarietyGraph.lean`, plus their import `fm/lean/Math/Analysis/ClassicalActionWave.lean`.
 - Rust crates:
   - `code/rust/src/classical_action_wave`
   - `code/rust/src/variety_graph`
@@ -272,7 +272,7 @@ Each attack is one edit in review_attack, then `least_action_replay --check --ro
 | A17 | repository-root `rust-toolchain.toml` added | 0 | not noticed |
 | A18 | `governance/policy.json` edited | 0 | not noticed (documented) |
 | A19 | variety_graph companion yaml edited | 0 | not noticed (documented) |
-| A20 | `lean4/ClassicalActionWave.lean` edited | 1 | StaleReceipt in the Lean receipt |
+| A20 | `fm/lean/Math/Analysis/ClassicalActionWave.lean` edited | 1 | StaleReceipt in the Lean receipt |
 | A21 | the harness's own lib.rs edited | 0 | not noticed (the harness does not bind itself) |
 | A22 | symlink `.rs` added in variety_graph | 1 | refused |
 | A23 | root package `src/lib.rs` edited | 0 | correct: it is not a dependency |

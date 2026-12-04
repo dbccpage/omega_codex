@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ComputationC7EncodedInstanceReduction.lean`
+### Lean: `fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean`
 
-- file: [lean4/ComputationC7EncodedInstanceReduction.lean](../../../../../../lean4/ComputationC7EncodedInstanceReduction.lean)
+- file: [fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean](../../../../../../lean4/ComputationC7EncodedInstanceReduction.lean)
 - sha256 (`bytes`): `c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c7-encoded-instance-reduction_lean_replay.json (ComputationC7EncodedInstanceReduction), receipt dag/derivations/evidence/lean_receipts/pr_384_round2_replay.json (ComputationC7EncodedInstanceReduction), record TFQ-1310
 - replay: `verified`
@@ -58,9 +58,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/GenesisCompUniv.lean`
+### Lean: `fm/lean/Studies/GenesisCompUniv.lean`
 
-- file: [lean4/GenesisCompUniv.lean](../../../../../../lean4/GenesisCompUniv.lean)
+- file: [fm/lean/Studies/GenesisCompUniv.lean](../../../../../../lean4/GenesisCompUniv.lean)
 - sha256 (`bytes`): `966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3`
 - cited in: node.lean, node.source, record TFQ-1310
 - replay: `verified`

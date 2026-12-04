@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "file": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteHermitianization",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_hermitianization_verification.json",

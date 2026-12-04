@@ -34,7 +34,7 @@
     "code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs": "dfae69c9d91fa88ecfe1f041c4a5e6a9cd8033f333fd096a058b1c7a3e1368d0",
     "dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json": "9761aa070c2cb9277e54ff42d33acee1939eb3822d7fc73f3b3005b864a8c47a",
     "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
-    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+    "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

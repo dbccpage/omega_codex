@@ -23,7 +23,7 @@ unchanged; only the namespace is new.
 
 ## §2. Statement
 
-`lean4/BlackHoles/HappyMincut.lean` (core only, no imports, axioms: propext only; both by
+`fm/lean/HappyMincut.lean` (core only, no imports, axioms: propext only; both by
 `decide`, about 50 s):
 
 | Theorem | Content |

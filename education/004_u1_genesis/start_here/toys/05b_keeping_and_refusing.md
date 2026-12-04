@@ -20,20 +20,20 @@ Each card is an **admission**: it either gives a next page or is **refused**. A 
 ## What the project actually establishes
 | Plain statement | Status | Where |
 |---|---|---|
-| The partial replay equals the project's own list-of-moves function. | PROVED: `replay_eq_applyDelta` | `lean4/AdmissionReplay.lean` |
+| The partial replay equals the project's own list-of-moves function. | PROVED: `replay_eq_applyDelta` | `fm/lean/Studies/AdmissionReplay.lean` |
 | A list reaches a page exactly when a typed history with those events exists. | PROVED: `accepted_iff_history` | same |
 | A list is refused exactly when no successful history exists. | PROVED: `refusal_iff_no_history` | same |
 | A repeated fact is accepted and unchanged; a bad fact is refused. | PROVED: `accepted_idle_not_refusal` | same |
 | Composing histories adds event prices (any supplied natural-number prices). | PROVED: `composed_cost` | same |
 | Wrong order and malformed admissions refuse. | PROVED: `invalid_order_refuses`, `malformed_refuses` | same |
-| Each accepted card keeps the page or strictly raises its size measure; no accepted list returns to a changed earlier page. | PROVED: `applyItem4_keep_or_grow`, `applyDelta4_cycle_eq`, `properStep4_no_return` | `lean4/AdmissionAcyclicity.lean` |
+| Each accepted card keeps the page or strictly raises its size measure; no accepted list returns to a changed earlier page. | PROVED: `applyItem4_keep_or_grow`, `applyDelta4_cycle_eq`, `properStep4_no_return` | `fm/lean/Studies/AdmissionAcyclicity.lean` |
 | No accepted card list removes a fact; no list maps one left-fact page to the other. | PROVED: `applyDelta4_retains_instance`, `no_admission_reversal4` | same |
-| On a duplicate, "silent" equals "meta marker"; "fact" changes state but not the item list; the reify modes add an item; the tag separates the two reify modes. | PROVED: `silent_eq_metaMarker`, `fact_state_changes_on_dup`, `reifyUntagged_grows_carrier_on_dup`, `tag_separates_reified_modes` | `lean4/RetentionAndRefusal.lean` |
+| On a duplicate, "silent" equals "meta marker"; "fact" changes state but not the item list; the reify modes add an item; the tag separates the two reify modes. | PROVED: `silent_eq_metaMarker`, `fact_state_changes_on_dup`, `reifyUntagged_grows_carrier_on_dup`, `tag_separates_reified_modes` | `fm/lean/RetentionAndRefusal.lean` |
 | Of the 1024 tiny memory rules in the finite setup, 16 pass the two-step retention test and 4 are drift-free and symmetric; one idle-flip rule passes one step but flips later. | PROVED: `oq03_retaining_count_eq_16`, `oq03_drift_free_symmetric_count_eq_4`, `rt02_idle_drift_flips_on_two_steps` | same |
-| Every correct decision tree costs at least V(C) in the worst case; a tree attaining it exists when V(C) is finite. | PROVED: `V_le_wc`, `optimalTree_spec` | `lean4/PricedObservation.lean` |
+| Every correct decision tree costs at least V(C) in the worst case; a tree attaining it exists when V(C) is finite. | PROVED: `V_le_wc`, `optimalTree_spec` | `fm/lean/Math/InformationTheory/PricedObservation.lean` |
 | Four-state example: fixed optimum 7, adaptive optimum 4, ask A first. | PROVED: `fourState_fixed`, `fourState_adaptive`, `fourState_first` | same |
 | Adaptive cost never exceeds fixed cost. | PROVED: `adaptiveOpt_le_fixedOpt` | same |
-| Guarded refinement commutes with projection at zero admission and retention cost, in a simplified model. | PROVED, with the status DERIVED_CONDITIONALLY in the graph: `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost` (DER-12) | `lean4/RetentionAndRefusal.lean` |
+| Guarded refinement commutes with projection at zero admission and retention cost, in a simplified model. | PROVED, with the status DERIVED_CONDITIONALLY in the graph: `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost` (DER-12) | `fm/lean/RetentionAndRefusal.lean` |
 | The bridge from the prose guard to the pinned legacy world, in full generality. | OWED: OWE-12 | `dag/derivation_dag.json` |
 | Matching the Lean priced model to the Rust reference engine. | OWED: written as OBL-04 in `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md`, no graph node; the module has no DAG node yet | `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md` |
 | Move set, step-history rules and retention bit are taken as given. | ADMITTED: `M3_step_history_dynamics`, `S4_retention_state_bit`, `S5_additive_cost_target` (listed in the graph) | `dag/derivation_dag.json` |
@@ -63,11 +63,11 @@ The pricing statements, with task, class and measure. Fixed problem: the task is
 - **Adaptive tree**: a plan that picks each next look from the last result.
 
 ## Where this lives
-- [lean4/RetentionAndRefusal.lean](../../../../lean4/RetentionAndRefusal.lean)
-- [lean4/AdmissionReplay.lean](../../../../lean4/AdmissionReplay.lean)
-- [lean4/AdmissionAcyclicity.lean](../../../../lean4/AdmissionAcyclicity.lean)
+- [fm/lean/RetentionAndRefusal.lean](../../../../lean4/RetentionAndRefusal.lean)
+- [fm/lean/Studies/AdmissionReplay.lean](../../../../lean4/AdmissionReplay.lean)
+- [fm/lean/Studies/AdmissionAcyclicity.lean](../../../../lean4/AdmissionAcyclicity.lean)
 - [dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md](../../../../dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md)
 - [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../../../../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md)
-- [lean4/PricedObservation.lean](../../../../lean4/PricedObservation.lean)
-- [lean4/InternalMetatheory.lean](../../../../lean4/InternalMetatheory.lean) (strict-measure no-return; guard regressions)
+- [fm/lean/Math/InformationTheory/PricedObservation.lean](../../../../lean4/PricedObservation.lean)
+- [fm/lean/Studies/InternalMetatheory.lean](../../../../lean4/InternalMetatheory.lean) (strict-measure no-return; guard regressions)
 - [dag/derivation_dag.json](../../../../dag/derivation_dag.json) (DER-09 to DER-12, DER-33, DER-93, OWE-12)

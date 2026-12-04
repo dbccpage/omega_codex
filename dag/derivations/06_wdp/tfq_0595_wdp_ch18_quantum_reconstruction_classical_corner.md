@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `85536bbe-60ac-52d0-a876-6541d7b18c9c`  
 > **Parent Derivation(s)**: TFQ-0594  
-> **Lean 4 Correspondence**: `WitnessedDifference.ReconstructionClassification` (`lean4/WitnessedDifference/ReconstructionClassification.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ReconstructionClassification` (`fm/lean/Math/WitnessedDifference/ReconstructionClassification.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch18_quantum_audit.py` (`evaluate_ch18`)  
 
 ---
@@ -62,7 +62,7 @@ Audit the exact boundary where classical reversible stochastic dynamics ends and
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ReconstructionClassification`
-- **Source File**: `lean4/WitnessedDifference/ReconstructionClassification.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ReconstructionClassification.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ReconstructionClassification.negative_indicator_no_classical_realization`

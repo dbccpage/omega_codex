@@ -1,6 +1,6 @@
 """Unit, negative, integration, end-to-end, and mutation tests.
 
-Origin: lean4/FiniteQM.lean theorem car_clifford_nilpotency_and_occupation_projector.
+Origin: fm/lean/FiniteQM.lean theorem car_clifford_nilpotency_and_occupation_projector.
 Claim: urn:omega:fqm:majorana:car-nilpotency-witness:v1
 AuthorityEffect: None
 Mutation-Kills: 8 non-equivalent source mutants, executed by code/python/src/majorana/test_majorana_control.py.
@@ -286,7 +286,7 @@ _PACKAGE_PATH = Path(__file__).resolve().with_name("__init__.py")
 
 
 PRINT_TEXT = '0\n'
-ORIGIN_REL = 'lean4/FiniteQM.lean'
+ORIGIN_REL = 'fm/lean/FiniteQM.lean'
 ORIGIN_MARKER = 'theorem car_clifford_nilpotency_and_occupation_projector'
 CLAIM = 'urn:omega:fqm:majorana:car-nilpotency-witness:v1'
 EXPECTED = 0

@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `1339dd05-26d5-5bf4-92d6-00047e85a2b6`  
 > **Parent Derivation(s)**: TFQ-0451  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`lean4/WitnessedDifference/WdpBatch7.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch7` (`fm/lean/WitnessedDifference/WdpBatch7.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_and_sn.py` (`DemandAccount`)  
 
 ---
@@ -59,8 +59,8 @@ Formally bundle and verify clauses (a) through (f) at the terminal fixpoint.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch7`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch7.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch7Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch7.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch7Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch7.sealed_terminal_clauses_a_to_f_bundle`

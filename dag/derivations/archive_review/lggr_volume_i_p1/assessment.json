@@ -62,7 +62,7 @@
     {
       "id": "DER-162",
       "title": "Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing",
-      "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "receipt": "dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json",
       "theorems": [
         "delta_trichotomy",
@@ -129,7 +129,7 @@
     {
       "id": "DER-364",
       "title": "LGGR I B2: exact five-trace fixture with reused source proofs and rational rates",
-      "source": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "source": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
       "receipt": "dag/derivations/09_information/der_364/evidence/lean_adapter.json",
       "theorems": [
         "fixture_length",
@@ -155,7 +155,7 @@
     {
       "id": "DER-9105",
       "title": "LGGR I E1: exact sample rates and kernel-error normalization",
-      "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "source": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json",
       "theorems": [
         "qAbs_zero_iff",
@@ -193,7 +193,7 @@
     {
       "id": "DER-9106",
       "title": "LGGR I E2: pass-count gap equals the signed defect sum",
-      "source": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "source": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json",
       "theorems": [
         "source_local",
@@ -213,7 +213,7 @@
     {
       "id": "DER-9122",
       "title": "LGGR I E18: global-failure partition and exact source count transport",
-      "source": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "source": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
       "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json",
       "theorems": [
         "sample_count_eq_global_pass_add_global_failure",

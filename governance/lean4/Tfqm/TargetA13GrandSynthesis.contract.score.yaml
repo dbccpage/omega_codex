@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetA13GrandSynthesis.lean",
+  "artifact": "fm/lean/Tfqm/TargetA13GrandSynthesis.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetA13GrandSynthesis.lean",
+      "path": "fm/lean/Tfqm/TargetA13GrandSynthesis.lean",
       "sha256": "c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "target_a13_grand_synthesis_master"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetA13GrandSynthesis.lean at sha256 c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TargetA13GrandSynthesis.lean at sha256 c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,7 +47,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetA13GrandSynthesis.lean",
+        "path": "fm/lean/Tfqm/TargetA13GrandSynthesis.lean",
         "sha256": "c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb"
       }
     ]
@@ -249,10 +249,68 @@
       "original_paths": [
         "lean4/Tfqm/TargetA13GrandSynthesis.lean"
       ]
+    },
+    {
+      "bytes": 2104,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetA13GrandSynthesis.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetA13GrandSynthesis.lean\",\n    \"sha256\": \"c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetA13GrandSynthesis\",\n  \"symbols\": [\n    \"in\",\n    \"GrandSynthesisTripod\",\n    \"grand_synthesis_tripod_assembly\",\n    \"construct_grand_synthesis_tripod\",\n    \"construct_grand_synthesis_tripod_variety\",\n    \"ClassCoveredByTree\",\n    \"g2_of_canonical_global_cover\",\n    \"g2_variety_of_canonical_global_cover\",\n    \"mub6_grand_synthesis_conditional\",\n    \"mub6_grand_synthesis_conditional_no_fourth_basis\",\n    \"mub6_grand_synthesis_no_complete_mub6\",\n    \"mub6_grand_synthesis_no_complete_mub6_variety\",\n    \"mub6_grand_synthesis_no_complete_mub6_bridged\",\n    \"has_fourth_basis_iff_system_root\",\n    \"SmaleRootCertificate\",\n    \"smale_root_yields_fourth_basis\",\n    \"mub6_decisive_bifurcation_synthesis\",\n    \"mub6_decisive_bifurcation_canonical_synthesis\",\n    \"connection_to_moduli_reduction_theorem\",\n    \"connection_to_moduli_reduction_via_zerorel_variety\",\n    \"connection_to_moduli_reduction_grand_synthesis\",\n    \"connection_to_no_complete_mub6_of_global_cover_bridge\",\n    \"mub6_conjecture3_szollosi_closure_synthesis\",\n    \"target_a13_grand_synthesis_master\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TargetA13GrandSynthesis.lean at sha256 c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetA13GrandSynthesis.lean\",\n      \"sha256\": \"c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetA13GrandSynthesis.lean",
+          "sha256": "c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetA13GrandSynthesis",
+        "symbols": [
+          "in",
+          "GrandSynthesisTripod",
+          "grand_synthesis_tripod_assembly",
+          "construct_grand_synthesis_tripod",
+          "construct_grand_synthesis_tripod_variety",
+          "ClassCoveredByTree",
+          "g2_of_canonical_global_cover",
+          "g2_variety_of_canonical_global_cover",
+          "mub6_grand_synthesis_conditional",
+          "mub6_grand_synthesis_conditional_no_fourth_basis",
+          "mub6_grand_synthesis_no_complete_mub6",
+          "mub6_grand_synthesis_no_complete_mub6_variety",
+          "mub6_grand_synthesis_no_complete_mub6_bridged",
+          "has_fourth_basis_iff_system_root",
+          "SmaleRootCertificate",
+          "smale_root_yields_fourth_basis",
+          "mub6_decisive_bifurcation_synthesis",
+          "mub6_decisive_bifurcation_canonical_synthesis",
+          "connection_to_moduli_reduction_theorem",
+          "connection_to_moduli_reduction_via_zerorel_variety",
+          "connection_to_moduli_reduction_grand_synthesis",
+          "connection_to_no_complete_mub6_of_global_cover_bridge",
+          "mub6_conjecture3_szollosi_closure_synthesis",
+          "target_a13_grand_synthesis_master"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TargetA13GrandSynthesis.lean at sha256 c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetA13GrandSynthesis.lean",
+            "sha256": "c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb"
+          }
+        ]
+      },
+      "sha256": "f14087136dfa7fba131f39f302a9301fb7e5578077bd3013654658557b0e1513"
     }
   ],
-  "current_contract": "000b05b5b6e942005481cbac7eefab64ee2171a3ad5b539138fa3530771342c0",
-  "current_scoring": "714132e5f4477667a867bec1cbfb80a3a08b4f2f225e297b273ae5f88d2f0d36",
+  "current_contract": "f14087136dfa7fba131f39f302a9301fb7e5578077bd3013654658557b0e1513",
+  "current_scoring": "e6892c0f38c7c19cce3802dc39bce895f47c5263acd38dada01fafb067979517",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -468,6 +526,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetA13GrandSynthesis.lean"
       ]
+    },
+    {
+      "bytes": 1167,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetA13GrandSynthesis.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetA13GrandSynthesis.lean\",\n    \"sha256\": \"c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 442,\n    \"size_bytes\": 22399,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetA13GrandSynthesis.lean\",\n      \"sha256\": \"c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetA13GrandSynthesis.lean",
+          "sha256": "c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 442,
+          "size_bytes": 22399,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetA13GrandSynthesis.lean",
+            "sha256": "c15922d3bff09d5b334fb5b07336c5044afdadfe262c4302ea9eaebc76079cbb"
+          }
+        ]
+      },
+      "sha256": "e6892c0f38c7c19cce3802dc39bce895f47c5263acd38dada01fafb067979517"
     }
   ]
 }

@@ -1060,7 +1060,7 @@
         "OmegaCodex.PrimitiveDifference.identified_witness_violates_irrefl",
         "OmegaCodexExperiment.fixture_two_slot_energy_collapse"
       ],
-      "lean_file": "lean4/PrimitiveDifference.lean",
+      "lean_file": "fm/lean/PrimitiveDifference.lean",
       "node": "DER-01",
       "note": "DER-01 in dag/derivation_dag.json binds code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs; spine/distinction.rs is in the same DER-01..05 rung-2 module.",
       "rust_module_and_functions_used": [
@@ -1083,7 +1083,7 @@
         "OmegaCodexExperiment.fixture_slope_not_recoverable_from_energy_quotient",
         "OmegaCodexExperiment.fixture_pair_obstruction_H_vs_HS"
       ],
-      "lean_file": "lean4/ZeroEquivalence.lean",
+      "lean_file": "fm/lean/Studies/ZeroEquivalence.lean",
       "node": "DER-05",
       "rust_module_and_functions_used": [
         "code/rust/src/spine/distinction.rs::{FinKernel, unary_congruent, unary_factor}",
@@ -1102,7 +1102,7 @@
         "OmegaCodexExperiment.fixture_polynomial_slope",
         "OmegaCodexExperiment.fixture_values_at_q0_m1_k1"
       ],
-      "lean_file": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean",
       "node": "DER-9133",
       "rust_module_and_functions_used": [
         "code/rust/src/spine/information/ordered_field_calculus.rs::{Q, rational, Polynomial::value, Polynomial::derivative}"
@@ -1118,7 +1118,7 @@
         "WitnessedDifference.BehavioralQuotient.BehavioralEq",
         "OmegaCodexExperiment.fixture_identity_never_separates"
       ],
-      "lean_file": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "lean_file": "fm/lean/BehavioralQuotient.lean",
       "node": "DER-39",
       "rust_module_and_functions_used": [
         "code/rust/src/presentation/observers/behavioral.rs::Moore::{new, observe, step, behavioral_partition, distinguishing_word, bounded_eq_by_words, is_readout_congruence, quotient_by, behavioral_quotient, comparison_map}"
@@ -1140,7 +1140,7 @@
         "OmegaCodexExperiment.fixture_one_shift_separates_shortest",
         "OmegaCodexExperiment.compression_pullback_behavioralEq_iff"
       ],
-      "lean_file": "lean4/OmegaCodex/Presentation.lean",
+      "lean_file": "fm/lean/Math/OmegaCodex/Presentation.lean",
       "node": "DER-600",
       "note": "In dag/derivation_dag.json at 4f1dcb24, DER-600.artifacts.doc_refs lists docs/codex_spine.md while dag/derivations/06_wdp_presentation/der_600_codex_presentation_sameness_decided_and_priced.md is also present; BehavioralQuotient/behavioral.rs is linked as a rust_adapter.",
       "rust_module_and_functions_used": [

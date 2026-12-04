@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ObligationMonoid.lean",
+  "artifact": "fm/lean/Math/Tfqm/ObligationMonoid.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ObligationMonoid.lean",
+      "path": "fm/lean/Math/Tfqm/ObligationMonoid.lean",
       "sha256": "b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5",
       "language": "Lean 4"
     },
@@ -62,7 +62,7 @@
       "overdischarge_instance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ObligationMonoid.lean at sha256 b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ObligationMonoid.lean at sha256 b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -71,13 +71,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ObligationMonoid.lean",
+        "path": "fm/lean/Math/Tfqm/ObligationMonoid.lean",
         "sha256": "b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5"
       }
     ]
   },
-  "current_contract": "4a7fbf01f6996e5c3e0d099963ebe8fc7d2b0b40bac5ac03ec08df22e2e1aaaa",
-  "current_scoring": "7d74ecce6592985cb234a71a01b0f475490569672563f54b6e731b176e9851a2",
+  "current_contract": "0ca3d637dc71011a4921604b640a406ac887cb3679a84a1fd4e35da9130ef250",
+  "current_scoring": "70f0cccd18cc5d4d7b385d88750adc95205ab72d34f5eee7e67aba4139890821",
   "contract_history": [
     {
       "sha256": "d6ceb03da27a4412cd0a8f6ebcceb535c6d8f7e7d1e43e50227a3be527d7386d",
@@ -307,6 +307,88 @@
       "original_paths": [
         "lean4/Tfqm/ObligationMonoid.lean"
       ]
+    },
+    {
+      "bytes": 1992,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ObligationMonoid.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ObligationMonoid.lean\",\n    \"sha256\": \"b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ObligationMonoid\",\n  \"symbols\": [\n    \"Ob\",\n    \"combine_apply\",\n    \"combine_assoc\",\n    \"combine_comm\",\n    \"combine_empty\",\n    \"combine_cancel\",\n    \"no_inverse\",\n    \"single\",\n    \"lift\",\n    \"lift_single\",\n    \"vec_eq_sum_singles\",\n    \"lift_unique\",\n    \"Ev\",\n    \"evOb\",\n    \"trace\",\n    \"trace_nil\",\n    \"trace_append\",\n    \"trace_cons\",\n    \"trace_total\",\n    \"trace_terms\",\n    \"trace_assertions\",\n    \"trace_destructive\",\n    \"ValidFresh\",\n    \"cost_floor\",\n    \"valid_fresh_order_blind\",\n    \"trace_swap\",\n    \"event_table_not_injective\",\n    \"combineB\",\n    \"combineB_assoc\",\n    \"Ledger\",\n    \"Ledger.Valid\",\n    \"Res\",\n    \"discharge\",\n    \"discharge_valid\",\n    \"discharge_ok_iff\",\n    \"discharge_never_generated\",\n    \"over_discharge_needs_generated\",\n    \"Op\",\n    \"step\",\n    \"run\",\n    \"empty_valid\",\n    \"step_valid\",\n    \"run_valid\",\n    \"run_from_empty_valid\",\n    \"genB\",\n    \"genB_valid\",\n    \"genB_none_iff\",\n    \"overdischarge_instance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/ObligationMonoid.lean at sha256 b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ObligationMonoid.lean\",\n      \"sha256\": \"b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ObligationMonoid.lean",
+          "sha256": "b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ObligationMonoid",
+        "symbols": [
+          "Ob",
+          "combine_apply",
+          "combine_assoc",
+          "combine_comm",
+          "combine_empty",
+          "combine_cancel",
+          "no_inverse",
+          "single",
+          "lift",
+          "lift_single",
+          "vec_eq_sum_singles",
+          "lift_unique",
+          "Ev",
+          "evOb",
+          "trace",
+          "trace_nil",
+          "trace_append",
+          "trace_cons",
+          "trace_total",
+          "trace_terms",
+          "trace_assertions",
+          "trace_destructive",
+          "ValidFresh",
+          "cost_floor",
+          "valid_fresh_order_blind",
+          "trace_swap",
+          "event_table_not_injective",
+          "combineB",
+          "combineB_assoc",
+          "Ledger",
+          "Ledger.Valid",
+          "Res",
+          "discharge",
+          "discharge_valid",
+          "discharge_ok_iff",
+          "discharge_never_generated",
+          "over_discharge_needs_generated",
+          "Op",
+          "step",
+          "run",
+          "empty_valid",
+          "step_valid",
+          "run_valid",
+          "run_from_empty_valid",
+          "genB",
+          "genB_valid",
+          "genB_none_iff",
+          "overdischarge_instance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/ObligationMonoid.lean at sha256 b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ObligationMonoid.lean",
+            "sha256": "b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5"
+          }
+        ]
+      },
+      "sha256": "0ca3d637dc71011a4921604b640a406ac887cb3679a84a1fd4e35da9130ef250"
     }
   ],
   "scoring_history": [
@@ -458,6 +540,57 @@
       "original_paths": [
         "lean4/Tfqm/ObligationMonoid.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/ObligationMonoid.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/ObligationMonoid.lean\",\n    \"sha256\": \"b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 370,\n    \"size_bytes\": 15272,\n    \"theorem_count\": 32,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 48\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/ObligationMonoid.lean\",\n      \"sha256\": \"b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/ObligationMonoid.lean",
+          "sha256": "b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 370,
+          "size_bytes": 15272,
+          "theorem_count": 32,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 48
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/ObligationMonoid.lean",
+            "sha256": "b5afec8bddd5021a809a91368fa00e26538962fce7a27f1e1acd08f3e79ac1c5"
+          }
+        ]
+      },
+      "sha256": "70f0cccd18cc5d4d7b385d88750adc95205ab72d34f5eee7e67aba4139890821"
     }
   ],
   "legacy_paths": {

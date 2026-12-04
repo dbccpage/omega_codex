@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `713187e7-9f5b-504f-b4bb-14dfd54fda0d`  
 > **Parent Derivation(s)**: TFQ-0653  
-> **Lean 4 Correspondence**: `WitnessedDifference.ExactProgressQuotient` (`lean4/WitnessedDifference/ExactProgressQuotient.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ExactProgressQuotient` (`fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/exact_progress.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ExactProgressQuotient`
-- **Source File**: `lean4/WitnessedDifference/ExactProgressQuotient.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ExactProgressQuotient.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ExactProgressQuotient.fiber_laws_construct_exact`

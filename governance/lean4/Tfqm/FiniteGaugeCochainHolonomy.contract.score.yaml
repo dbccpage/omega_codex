@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FiniteGaugeCochainHolonomy.lean",
+  "artifact": "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FiniteGaugeCochainHolonomy.lean",
+      "path": "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean",
       "sha256": "2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04",
       "language": "Lean 4"
     },
@@ -49,7 +49,7 @@
       "combinatorial_coboundary_metric_free_vs_yang_mills_action_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FiniteGaugeCochainHolonomy.lean at sha256 2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean at sha256 2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -58,7 +58,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FiniteGaugeCochainHolonomy.lean",
+        "path": "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean",
         "sha256": "2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04"
       }
     ]
@@ -291,10 +291,79 @@
       "original_paths": [
         "lean4/Tfqm/FiniteGaugeCochainHolonomy.lean"
       ]
+    },
+    {
+      "bytes": 2152,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean\",\n    \"sha256\": \"2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FiniteGaugeCochainHolonomy\",\n  \"symbols\": [\n    \"Vertex0Chain\",\n    \"Edge1Chain\",\n    \"plaquetteBoundary2\",\n    \"edgeBoundary1\",\n    \"chain_boundary_squared_zero_on_plaquette\",\n    \"sharedEdgeMultiplicity\",\n    \"shared_edge_cancellation_two_plaquettes\",\n    \"Vertex0Cochain\",\n    \"Edge1Cochain\",\n    \"coboundary0\",\n    \"abelianGaugeTransform\",\n    \"coboundary1\",\n    \"abelian_cochain_coboundary_squared_zero\",\n    \"abelian_curvature_gauge_invariant\",\n    \"Cube1Cochain\",\n    \"cubeCurvatureCoboundary2\",\n    \"abelian_bianchi_identity_cube\",\n    \"Mat2Int\",\n    \"mat2Id\",\n    \"mat2Mul\",\n    \"mat2Trace\",\n    \"gaugeTransformLink\",\n    \"plaquetteHolonomy\",\n    \"mat2Mul_assoc\",\n    \"mat2Mul_id_left\",\n    \"mat2Mul_id_right\",\n    \"nonabelian_holonomy_conjugation_identity\",\n    \"nonabelian_wilson_loop_trace_gauge_invariant\",\n    \"shearUpper\",\n    \"shearLower\",\n    \"abelian_vs_nonabelian_fork_commutator_witness\",\n    \"finiteCochainCardinality\",\n    \"weightedPlaquetteAction\",\n    \"finite_cochain_cardinality_and_quotient_bound\",\n    \"combinatorial_coboundary_metric_free_vs_yang_mills_action_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean at sha256 2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean\",\n      \"sha256\": \"2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean",
+          "sha256": "2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FiniteGaugeCochainHolonomy",
+        "symbols": [
+          "Vertex0Chain",
+          "Edge1Chain",
+          "plaquetteBoundary2",
+          "edgeBoundary1",
+          "chain_boundary_squared_zero_on_plaquette",
+          "sharedEdgeMultiplicity",
+          "shared_edge_cancellation_two_plaquettes",
+          "Vertex0Cochain",
+          "Edge1Cochain",
+          "coboundary0",
+          "abelianGaugeTransform",
+          "coboundary1",
+          "abelian_cochain_coboundary_squared_zero",
+          "abelian_curvature_gauge_invariant",
+          "Cube1Cochain",
+          "cubeCurvatureCoboundary2",
+          "abelian_bianchi_identity_cube",
+          "Mat2Int",
+          "mat2Id",
+          "mat2Mul",
+          "mat2Trace",
+          "gaugeTransformLink",
+          "plaquetteHolonomy",
+          "mat2Mul_assoc",
+          "mat2Mul_id_left",
+          "mat2Mul_id_right",
+          "nonabelian_holonomy_conjugation_identity",
+          "nonabelian_wilson_loop_trace_gauge_invariant",
+          "shearUpper",
+          "shearLower",
+          "abelian_vs_nonabelian_fork_commutator_witness",
+          "finiteCochainCardinality",
+          "weightedPlaquetteAction",
+          "finite_cochain_cardinality_and_quotient_bound",
+          "combinatorial_coboundary_metric_free_vs_yang_mills_action_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean at sha256 2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean",
+            "sha256": "2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04"
+          }
+        ]
+      },
+      "sha256": "e648ce9392aad280a9f0cf1a368589b8f41cd2b3e07e87d6925a6c52c411efab"
     }
   ],
-  "current_contract": "ef9b7c620f09fcffa506eb2b8e021a6ecd3a7a911bf403042c1fdb78d1380414",
-  "current_scoring": "622822f1eb83a2ac7342b057cc0196432c84b96a0b522bbf2452dc69c59214fd",
+  "current_contract": "e648ce9392aad280a9f0cf1a368589b8f41cd2b3e07e87d6925a6c52c411efab",
+  "current_scoring": "2d7d860c4b7b45e0fdaac23f5a153ffb6982672ac5a4cd0d5d06f13fa2d29727",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0009-registration": "9449dda3a52dc27a0f03579bdb87cde10e68e5d18b3437f402308015531856bb",
@@ -549,6 +618,57 @@
       "original_paths": [
         "lean4/Tfqm/FiniteGaugeCochainHolonomy.lean"
       ]
+    },
+    {
+      "bytes": 1183,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean\",\n    \"sha256\": \"2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 386,\n    \"size_bytes\": 18117,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean\",\n      \"sha256\": \"2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean",
+          "sha256": "2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 386,
+          "size_bytes": 18117,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FiniteGaugeCochainHolonomy.lean",
+            "sha256": "2ec015ee16a4277b4a44729dbe3e8ecfcb1aceea5b4e1b3740f761501b647a04"
+          }
+        ]
+      },
+      "sha256": "2d7d860c4b7b45e0fdaac23f5a153ffb6982672ac5a4cd0d5d06f13fa2d29727"
     }
   ]
 }

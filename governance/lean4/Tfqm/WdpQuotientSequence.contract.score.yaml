@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WdpQuotientSequence.lean",
+  "artifact": "fm/lean/Math/Tfqm/WdpQuotientSequence.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WdpQuotientSequence.lean",
+      "path": "fm/lean/Math/Tfqm/WdpQuotientSequence.lean",
       "sha256": "2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866",
       "language": "Lean 4"
     },
@@ -50,7 +50,7 @@
       "gamma_bound_fails_instance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WdpQuotientSequence.lean at sha256 2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpQuotientSequence.lean at sha256 2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -59,13 +59,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WdpQuotientSequence.lean",
+        "path": "fm/lean/Math/Tfqm/WdpQuotientSequence.lean",
         "sha256": "2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866"
       }
     ]
   },
-  "current_contract": "f6ef98bd3e4eaf5856a502fe7ba3c166c81a76cf498c3ce248e9b533e31d0729",
-  "current_scoring": "599a1d7311b801a4899ddc376592b55b6cef97704ed7338ea94db8745e1b5d04",
+  "current_contract": "ad469f1ddb4641e0a7e91c467421556b79fd7737d8ed95f198b579e46d322143",
+  "current_scoring": "99988aefe73c9643cb871cf508bbeb430f4fc2fee2e9f49d41f7b5bca48bfc87",
   "contract_history": [
     {
       "sha256": "e92a39e8abc1efedc00ca015e3d034903045e41efc649878494199f4bba4fea8",
@@ -263,6 +263,76 @@
       "original_paths": [
         "lean4/Tfqm/WdpQuotientSequence.lean"
       ]
+    },
+    {
+      "bytes": 1807,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WdpQuotientSequence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WdpQuotientSequence.lean\",\n    \"sha256\": \"2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WdpQuotientSequence\",\n  \"symbols\": [\n    \"Q1\",\n    \"kappa\",\n    \"range_kappa\",\n    \"pi\",\n    \"incl\",\n    \"exact_sequence\",\n    \"finrank_sequence\",\n    \"phi\",\n    \"phi_fixes_H\",\n    \"phi_induces_id\",\n    \"phi_inverse\",\n    \"phi_section_iff\",\n    \"no_natural_section\",\n    \"section_unique_of_subsingleton\",\n    \"exists_unique_invariant_section_of_trivial\",\n    \"m_d0\",\n    \"m_d1\",\n    \"m_cl\",\n    \"window_instance_no_natural_section\",\n    \"Diag\",\n    \"diag\",\n    \"diag_unique\",\n    \"IsPhi\",\n    \"isPhi_zero_iff\",\n    \"seminorm_instance\",\n    \"wl1\",\n    \"gamma2\",\n    \"rcost\",\n    \"IsPhiM\",\n    \"opbound_of_columns\",\n    \"columns_of_opbound\",\n    \"gamma2_repair\",\n    \"gamma_le_opnorm_phi\",\n    \"gamma_at_minimiser_le\",\n    \"gamma2_nonneg\",\n    \"gamma_bound_fails_instance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpQuotientSequence.lean at sha256 2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WdpQuotientSequence.lean\",\n      \"sha256\": \"2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WdpQuotientSequence.lean",
+          "sha256": "2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WdpQuotientSequence",
+        "symbols": [
+          "Q1",
+          "kappa",
+          "range_kappa",
+          "pi",
+          "incl",
+          "exact_sequence",
+          "finrank_sequence",
+          "phi",
+          "phi_fixes_H",
+          "phi_induces_id",
+          "phi_inverse",
+          "phi_section_iff",
+          "no_natural_section",
+          "section_unique_of_subsingleton",
+          "exists_unique_invariant_section_of_trivial",
+          "m_d0",
+          "m_d1",
+          "m_cl",
+          "window_instance_no_natural_section",
+          "Diag",
+          "diag",
+          "diag_unique",
+          "IsPhi",
+          "isPhi_zero_iff",
+          "seminorm_instance",
+          "wl1",
+          "gamma2",
+          "rcost",
+          "IsPhiM",
+          "opbound_of_columns",
+          "columns_of_opbound",
+          "gamma2_repair",
+          "gamma_le_opnorm_phi",
+          "gamma_at_minimiser_le",
+          "gamma2_nonneg",
+          "gamma_bound_fails_instance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/WdpQuotientSequence.lean at sha256 2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WdpQuotientSequence.lean",
+            "sha256": "2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866"
+          }
+        ]
+      },
+      "sha256": "ad469f1ddb4641e0a7e91c467421556b79fd7737d8ed95f198b579e46d322143"
     }
   ],
   "scoring_history": [
@@ -414,6 +484,57 @@
       "original_paths": [
         "lean4/Tfqm/WdpQuotientSequence.lean"
       ]
+    },
+    {
+      "bytes": 1169,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/WdpQuotientSequence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/WdpQuotientSequence.lean\",\n    \"sha256\": \"2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 418,\n    \"size_bytes\": 19349,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 36\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/WdpQuotientSequence.lean\",\n      \"sha256\": \"2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/WdpQuotientSequence.lean",
+          "sha256": "2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 418,
+          "size_bytes": 19349,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 36
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/WdpQuotientSequence.lean",
+            "sha256": "2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866"
+          }
+        ]
+      },
+      "sha256": "99988aefe73c9643cb871cf508bbeb430f4fc2fee2e9f49d41f7b5bca48bfc87"
     }
   ],
   "legacy_paths": {

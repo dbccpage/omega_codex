@@ -205,8 +205,8 @@
         "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md"
       ],
       "lean": [
-        "lean4/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
-        "lean4/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
+        "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
+        "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
       ],
       "rust": [],
       "imported_structure": [],
@@ -334,18 +334,18 @@
         "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md"
       ],
       "lean": [
-        "lean4/ComputabilityRiceTheoremImport.lean::beh00",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh01",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh10",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh11",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh20",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh21",
-        "lean4/ComputabilityRiceTheoremImport.lean::id0",
-        "lean4/ComputabilityRiceTheoremImport.lean::id1",
-        "lean4/ComputabilityRiceTheoremImport.lean::id2",
-        "lean4/ComputabilityRiceTheoremImport.lean::z0",
-        "lean4/ComputabilityRiceTheoremImport.lean::z1",
-        "lean4/ComputabilityRiceTheoremImport.lean::z2"
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh00",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh01",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh10",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh11",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh20",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh21",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id0",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id1",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id2",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z0",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z1",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z2"
       ],
       "rust": [],
       "imported_structure": [
@@ -428,18 +428,18 @@
       "statement": "A DTM0 machine is a designated halt state with a finite, left-biased list of rows (state, scanned symbol, next state, written symbol, move) over the two-symbol alphabet blank and marked; a configuration is a state, an integer head and a total tape Int to symbol; execute runs at most the stated fuel and returns halted, stuck or fuelExhausted.",
       "source": [
         "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
-        "lean4/AuthIncompleteness/DirectTM.lean",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
       ],
       "rust": [],
       "imported_structure": [
@@ -468,11 +468,11 @@
       "statement": "For every DTM0 machine and configuration, step returns halted exactly when the configuration's state equals the machine's halt state, and execute then returns halted at every fuel budget.",
       "source": [
         "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
-        "lean4/AuthIncompleteness/DirectTM.lean"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
       ],
       "rust": [],
       "imported_structure": [],
@@ -492,14 +492,14 @@
       "statement": "On the three named fixtures, writeAndHaltMachine writes a mark and reaches its halt state in one transition, the empty-rule machine is stuck at its first step, and the one-row self-loop machine returns fuelExhausted with the looped configuration after one unit of fuel.",
       "source": [
         "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
-        "lean4/AuthIncompleteness/DirectTM.lean"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
       ],
       "rust": [],
       "imported_structure": [],
@@ -522,14 +522,14 @@
       "statement": "A machine code is the halt-state token followed by complete five-token frames (state, scanned tag, next state, written tag, move tag) with tags 0 and 1 for symbols and 0, 1, 2 for moves; decodeMachine consumes the whole list and returns none on an empty list, a truncated frame or an invalid tag.",
       "source": [
         "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
-        "lean4/AuthIncompleteness/TokenCode.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
       ],
       "rust": [],
       "imported_structure": [],
@@ -549,13 +549,13 @@
       "statement": "For every DTM0 machine m, decodeMachine (encodeMachine m) = some m, supported by the tag round trips decodeTapeSymbol_encodeTapeSymbol and decodeMove_encodeMove and the rule-list round trip decodeRules_encodeRules.",
       "source": [
         "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
-        "lean4/AuthIncompleteness/TokenCode.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
       ],
       "rust": [],
       "imported_structure": [],
@@ -579,13 +579,13 @@
       "statement": "decodeMachine returns none on the four named lists [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3].",
       "source": [
         "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
-        "lean4/AuthIncompleteness/TokenCode.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
       ],
       "rust": [],
       "imported_structure": [],
@@ -605,13 +605,13 @@
       "statement": "For the one-bit Packet type with validity equal to its bit, no function from Unit to Bool satisfies authorize (receipt p) = valid p for all p, while the identity report admits such a function.",
       "source": [
         "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
-        "lean4/AuthIncompleteness/Core.lean",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
       ],
       "rust": [],
       "imported_structure": [],
@@ -631,15 +631,15 @@
       "statement": "Given a map from source instances to proposals that preserves the source predicate as proposal validity, and closure of the allowed proposal deciders under precomposition with that map, a source predicate with no allowed total decider yields a proposal validity predicate with no allowed total decider.",
       "source": [
         "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
-        "lean4/AuthIncompleteness/GlobalLift.lean"
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
       ],
       "rust": [],
       "imported_structure": [],
@@ -664,14 +664,14 @@
       "statement": "With Computable as the allowed class on both sides, a source predicate with no computable total decider and a computable validity-preserving map give proposal validity with no computable total decider; for the source predicate that program c halts on input n this is Mathlib's ComputablePred.halting_problem.",
       "source": [
         "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
-        "lean4/AuthIncompleteness/MathlibBridge.lean",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
       ],
       "rust": [],
       "imported_structure": [],
@@ -694,12 +694,12 @@
       "statement": "For a terminalizer into authorized, rejected, unresolved that is acceptance-sound and acceptance-complete for a validity predicate, the Boolean that is true exactly on authorized decides the predicate; if that Boolean lies in an allowed class with no total decider, the terminalizer cannot be both.",
       "source": [
         "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
-        "lean4/AuthIncompleteness/Terminal.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
       ],
       "rust": [],
       "imported_structure": [],
@@ -719,11 +719,11 @@
       "statement": "If a terminalizer never rejects a valid proposal and never returns unresolved, every valid proposal is authorized; with an allowed acceptance bit and no allowed total decider, acceptance-soundness, rejection-soundness and closure cannot all hold.",
       "source": [
         "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
-        "lean4/AuthIncompleteness/Terminal.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
       ],
       "rust": [],
       "imported_structure": [],
@@ -747,12 +747,12 @@
       "statement": "On Bool with validity equal to the bit, the terminalizer sending true to authorized and false to rejected is acceptance-sound, acceptance-complete, rejection-sound and closed.",
       "source": [
         "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
-        "lean4/AuthIncompleteness/Terminal.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
       ],
       "rust": [],
       "imported_structure": [],
@@ -772,14 +772,14 @@
       "statement": "In the tape-control model with cells blank and marked and outcomes advance, stay, halt, no function of the control outcome and no function of the always-unread report equals contentContract on every presentation, and the read token blank is given opposite verdicts by the two supplied semantic adapters.",
       "source": [
         "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
-        "lean4/AuthIncompleteness/TapeControl.lean",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
       ],
       "rust": [],
       "imported_structure": [],
@@ -802,14 +802,14 @@
       "statement": "In the DTM0 model, the tape-control model and the replay model, a halted or verified outcome receives different terminal values from two supplied policies: acceptHalted versus leaveAllOpen, acceptHalt versus rejectAll, and authorizeOnVerified versus leaveVerifiedOpen.",
       "source": [
         "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
-        "lean4/AuthIncompleteness/DirectTM.lean",
-        "lean4/AuthIncompleteness/TapeControl.lean",
-        "lean4/AuthIncompleteness/Replay.lean"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
       ],
       "rust": [],
       "imported_structure": [],
@@ -829,14 +829,14 @@
       "statement": "The four-configuration transition table maps every configuration to one that cleanTerminalContract accepts, so it preserves that contract, and it does not preserve markedCellContract because runningMarked is accepted while its successor runningBlank is not.",
       "source": [
         "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
-        "lean4/AuthIncompleteness/TapeTransition.lean",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
       ],
       "rust": [],
       "imported_structure": [],
@@ -859,13 +859,13 @@
       "statement": "On the four configurations the identity report is adequate for markedCellContract, whereas the control-outcome report is not, because haltedBlank and haltedMarked both report stay and the contract separates them, so no function of the control outcome decides the contract.",
       "source": [
         "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
-        "lean4/AuthIncompleteness/TapeTransition.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
       ],
       "rust": [
         "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation"
@@ -887,13 +887,13 @@
       "statement": "In the finite structural replay model, if replay of a receipt on an observed submission returns replayed with some outcome, then the observed submission equals the submission bound in the receipt.",
       "source": [
         "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
-        "lean4/AuthIncompleteness/Replay.lean",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
       ],
       "rust": [],
       "imported_structure": [],
@@ -913,15 +913,15 @@
       "statement": "Under authorizeTrueRoot, verify returns contractRejected for the invalid submission that sets selfPass, returns bindingRejected for the checker, contract-version and schema-version substitutions, issues a receipt that replays the valid submission as verified, and rejects the invalid payload as a substitution.",
       "source": [
         "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
-        "lean4/AuthIncompleteness/Replay.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
       ],
       "rust": [],
       "imported_structure": [],
@@ -941,13 +941,13 @@
       "statement": "For the presentation with identity report and equal source and evaluator sites, a report-only authorization exists; for the presentation with a Unit report and distinct sites, none exists.",
       "source": [
         "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
-        "lean4/AuthIncompleteness/Externality.lean",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
       ],
       "rust": [],
       "imported_structure": [],
@@ -967,14 +967,14 @@
       "statement": "Over the minimal Bool analogue of a primitive difference with two unequal marks, identityExtension and rejectingExtension give different validity and terminal values at the same carrier point.",
       "source": [
         "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
-        "lean4/AuthIncompleteness/PDModels.lean",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
       ],
       "rust": [],
       "imported_structure": [],
@@ -994,15 +994,15 @@
       "statement": "For a primitive difference P and a Bool validity that differs on some ZeroRel P class, no function on the canonical quotient report pdProj P agrees with validity everywhere; a ZeroRel-constant validity has a quotient decision.",
       "source": [
         "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
-        "lean4/AuthIncompleteness/PDBridge.lean",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
       ],
       "rust": [],
       "imported_structure": [
@@ -1054,8 +1054,8 @@
         "code/rust/src/auth_incompleteness/carrier_candidates.rs"
       ],
       "lean": [
-        "lean4/CarrierAdmissionGate.lean::directCeilings",
-        "lean4/CarrierAdmissionGate.lean::directNotSelected"
+        "fm/lean/Studies/CarrierAdmissionGate.lean::directCeilings",
+        "fm/lean/Studies/CarrierAdmissionGate.lean::directNotSelected"
       ],
       "rust": [
         "code/rust/src/auth_incompleteness/carrier_candidates.rs::validate_record",
@@ -1307,8 +1307,8 @@
       ],
       "id": "TFQ-1333",
       "lean4": [
-        "lean4/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
-        "lean4/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
+        "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
+        "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
       ],
       "local_id": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
       "name": "One closed length-delimited request and one missing header",
@@ -1425,18 +1425,18 @@
       ],
       "id": "TFQ-1337",
       "lean4": [
-        "lean4/ComputabilityRiceTheoremImport.lean::beh00",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh01",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh10",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh11",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh20",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh21",
-        "lean4/ComputabilityRiceTheoremImport.lean::id0",
-        "lean4/ComputabilityRiceTheoremImport.lean::id1",
-        "lean4/ComputabilityRiceTheoremImport.lean::id2",
-        "lean4/ComputabilityRiceTheoremImport.lean::z0",
-        "lean4/ComputabilityRiceTheoremImport.lean::z1",
-        "lean4/ComputabilityRiceTheoremImport.lean::z2"
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh00",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh01",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh10",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh11",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh20",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh21",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id0",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id1",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id2",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z0",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z1",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z2"
       ],
       "local_id": "AUTH-RICE-THEOREM-IMPORT",
       "name": "Rice theorem imported for the programs of a Turing-complete language",
@@ -1513,25 +1513,25 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
-        "lean4/AuthIncompleteness/DirectTM.lean:44-50",
-        "lean4/AuthIncompleteness/DirectTM.lean:57-60",
-        "lean4/AuthIncompleteness/DirectTM.lean:64-66",
-        "lean4/AuthIncompleteness/DirectTM.lean:70-74",
-        "lean4/AuthIncompleteness/DirectTM.lean:91-92",
-        "lean4/AuthIncompleteness/DirectTM.lean:120-126",
-        "lean4/AuthIncompleteness/DirectTM.lean:130-140",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:44-50",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:57-60",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:64-66",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:70-74",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:91-92",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:120-126",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:130-140",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:84-84"
       ],
       "id": "TFQ-1340",
       "lean4": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
       ],
       "local_id": "AUTHF-DTM0-RULE-MACHINE",
       "name": "DTM0 finite-rule machine with total integer tape and fuel-bounded evaluator",
@@ -1553,13 +1553,13 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
-        "lean4/AuthIncompleteness/DirectTM.lean:206-214",
-        "lean4/AuthIncompleteness/DirectTM.lean:218-227"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:206-214",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:218-227"
       ],
       "id": "TFQ-1341",
       "lean4": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
       ],
       "local_id": "AUTHF-DTM0-HALT-IFF-STATE",
       "name": "DTM0 step reports halted exactly in the designated halt state",
@@ -1581,19 +1581,19 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
-        "lean4/AuthIncompleteness/DirectTM.lean:230-233",
-        "lean4/AuthIncompleteness/DirectTM.lean:236-239",
-        "lean4/AuthIncompleteness/DirectTM.lean:256-258",
-        "lean4/AuthIncompleteness/DirectTM.lean:243-245",
-        "lean4/AuthIncompleteness/DirectTM.lean:249-252"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:230-233",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:236-239",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:256-258",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:243-245",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:249-252"
       ],
       "id": "TFQ-1342",
       "lean4": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
       ],
       "local_id": "AUTHF-DTM0-FIXTURES",
       "name": "DTM0 write-and-halt, stuck and self-loop fixtures",
@@ -1615,19 +1615,19 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
-        "lean4/AuthIncompleteness/TokenCode.lean:65-67",
-        "lean4/AuthIncompleteness/TokenCode.lean:70-72",
-        "lean4/AuthIncompleteness/TokenCode.lean:76-92",
-        "lean4/AuthIncompleteness/TokenCode.lean:96-97",
-        "lean4/AuthIncompleteness/TokenCode.lean:100-105"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:65-67",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:70-72",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:76-92",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:96-97",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:100-105"
       ],
       "id": "TFQ-1343",
       "lean4": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
       ],
       "local_id": "AUTHF-DTM1-TOKEN-GRAMMAR",
       "name": "DTM1 List Nat token grammar for DTM0 machines",
@@ -1649,17 +1649,17 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
-        "lean4/AuthIncompleteness/TokenCode.lean:108-110",
-        "lean4/AuthIncompleteness/TokenCode.lean:113-115",
-        "lean4/AuthIncompleteness/TokenCode.lean:118-127",
-        "lean4/AuthIncompleteness/TokenCode.lean:131-135"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:108-110",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:113-115",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:118-127",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:131-135"
       ],
       "id": "TFQ-1344",
       "lean4": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
       ],
       "local_id": "AUTHF-DTM1-ROUNDTRIP",
       "name": "DTM1 decode after encode recovers every DTM0 machine",
@@ -1681,17 +1681,17 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
-        "lean4/AuthIncompleteness/TokenCode.lean:138-140",
-        "lean4/AuthIncompleteness/TokenCode.lean:143-145",
-        "lean4/AuthIncompleteness/TokenCode.lean:148-150",
-        "lean4/AuthIncompleteness/TokenCode.lean:153-155"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:138-140",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:143-145",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:148-150",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:153-155"
       ],
       "id": "TFQ-1345",
       "lean4": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
       ],
       "local_id": "AUTHF-DTM1-MALFORMED-CODES",
       "name": "DTM1 rejects empty, truncated and invalid-tag codes",
@@ -1713,16 +1713,16 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
-        "lean4/AuthIncompleteness/Core.lean:78-82",
-        "lean4/AuthIncompleteness/Core.lean:86-90",
-        "lean4/AuthIncompleteness/Core.lean:97-100",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean:78-82",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean:86-90",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean:97-100",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:78-78"
       ],
       "id": "TFQ-1346",
       "lean4": [
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
       ],
       "local_id": "AUTHF-SELF-RECEIPT-TOY",
       "name": "A constant receipt cannot decide a one-bit packet contract",
@@ -1744,21 +1744,21 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
-        "lean4/AuthIncompleteness/GlobalLift.lean:35-37",
-        "lean4/AuthIncompleteness/GlobalLift.lean:41-43",
-        "lean4/AuthIncompleteness/GlobalLift.lean:47-50",
-        "lean4/AuthIncompleteness/GlobalLift.lean:54-60",
-        "lean4/AuthIncompleteness/GlobalLift.lean:64-81",
-        "lean4/AuthIncompleteness/GlobalLift.lean:86-97"
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:35-37",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:41-43",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:47-50",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:54-60",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:64-81",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:86-97"
       ],
       "id": "TFQ-1347",
       "lean4": [
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
       ],
       "local_id": "AUTHF-CLASS-RELATIVE-TRANSPORT",
       "name": "Class-relative transport of a no-total-decider premise through a reduction",
@@ -1780,18 +1780,18 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
-        "lean4/AuthIncompleteness/MathlibBridge.lean:32-39",
-        "lean4/AuthIncompleteness/MathlibBridge.lean:42-47",
-        "lean4/AuthIncompleteness/MathlibBridge.lean:51-57",
-        "lean4/AuthIncompleteness/MathlibBridge.lean:66-69",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:32-39",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:42-47",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:51-57",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:66-69",
         "atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md:85-91"
       ],
       "id": "TFQ-1348",
       "lean4": [
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
       ],
       "local_id": "AUTHF-MATHLIB-HALTING-BRIDGE",
       "name": "Class-relative transport instantiated with Mathlib computability for halting",
@@ -1813,15 +1813,15 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
-        "lean4/AuthIncompleteness/Terminal.lean:80-84",
-        "lean4/AuthIncompleteness/Terminal.lean:88-101",
-        "lean4/AuthIncompleteness/Terminal.lean:106-116"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:80-84",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:88-101",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:106-116"
       ],
       "id": "TFQ-1349",
       "lean4": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
       ],
       "local_id": "AUTHF-TERMINAL-ACCEPT-BIT",
       "name": "An acceptance-sound and acceptance-complete terminalizer yields a total decider",
@@ -1843,13 +1843,13 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
-        "lean4/AuthIncompleteness/Terminal.lean:120-132",
-        "lean4/AuthIncompleteness/Terminal.lean:139-151"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:120-132",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:139-151"
       ],
       "id": "TFQ-1350",
       "lean4": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
       ],
       "local_id": "AUTHF-TERMINAL-CLOSED-TWO-SIDED",
       "name": "A rejection-sound terminalizer with no unresolved case is acceptance-complete",
@@ -1871,15 +1871,15 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
-        "lean4/AuthIncompleteness/Terminal.lean:155-155",
-        "lean4/AuthIncompleteness/Terminal.lean:160-162",
-        "lean4/AuthIncompleteness/Terminal.lean:187-195"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:155-155",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:160-162",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:187-195"
       ],
       "id": "TFQ-1351",
       "lean4": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
       ],
       "local_id": "AUTHF-TERMINAL-BOOL-FIXTURE",
       "name": "A closed two-sided sound terminalizer exists for the Bool predicate",
@@ -1901,18 +1901,18 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
-        "lean4/AuthIncompleteness/TapeControl.lean:154-157",
-        "lean4/AuthIncompleteness/TapeControl.lean:149-152",
-        "lean4/AuthIncompleteness/TapeControl.lean:166-178",
-        "lean4/AuthIncompleteness/TapeControl.lean:182-194",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:154-157",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:149-152",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:166-178",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:182-194",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:82-82"
       ],
       "id": "TFQ-1352",
       "lean4": [
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
       ],
       "local_id": "AUTHF-TAPE-CONTROL-REPORTS",
       "name": "Control-only and unread reports cannot decide the tape-control content contract",
@@ -1934,15 +1934,15 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
-        "lean4/AuthIncompleteness/DirectTM.lean:261-264",
-        "lean4/AuthIncompleteness/TapeControl.lean:159-162",
-        "lean4/AuthIncompleteness/Replay.lean:281-284"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:261-264",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:159-162",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:281-284"
       ],
       "id": "TFQ-1353",
       "lean4": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
       ],
       "local_id": "AUTHF-HALT-NOT-POLICY",
       "name": "A syntactic halt or verified outcome does not select a terminal policy",
@@ -1964,18 +1964,18 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
-        "lean4/AuthIncompleteness/TapeTransition.lean:119-125",
-        "lean4/AuthIncompleteness/TapeTransition.lean:129-132",
-        "lean4/AuthIncompleteness/TapeTransition.lean:136-139",
-        "lean4/AuthIncompleteness/TapeTransition.lean:142-147",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:119-125",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:129-132",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:136-139",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:142-147",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:83-83"
       ],
       "id": "TFQ-1354",
       "lean4": [
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
       ],
       "local_id": "AUTHF-TRANSITION-INVARIANTS",
       "name": "Four-configuration table: one preserved contract and one violated contract",
@@ -1997,17 +1997,17 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
-        "lean4/AuthIncompleteness/TapeTransition.lean:159-171",
-        "lean4/AuthIncompleteness/TapeTransition.lean:175-180",
-        "lean4/AuthIncompleteness/TapeTransition.lean:185-189",
-        "lean4/AuthIncompleteness/TapeTransition.lean:194-202"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:159-171",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:175-180",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:185-189",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:194-202"
       ],
       "id": "TFQ-1355",
       "lean4": [
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
       ],
       "local_id": "AUTHF-TRANSITION-ADEQUACY",
       "name": "Full-configuration report is adequate for the marked-cell contract; the control report is not",
@@ -2031,16 +2031,16 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
-        "lean4/AuthIncompleteness/Replay.lean:148-151",
-        "lean4/AuthIncompleteness/Replay.lean:162-169",
-        "lean4/AuthIncompleteness/Replay.lean:270-279",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:148-151",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:162-169",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:270-279",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:86-86"
       ],
       "id": "TFQ-1356",
       "lean4": [
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
       ],
       "local_id": "AUTHF-REPLAY-BOUND-SUBMISSION",
       "name": "Replay succeeds only on the submission bound in the receipt",
@@ -2062,21 +2062,21 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
-        "lean4/AuthIncompleteness/Replay.lean:244-246",
-        "lean4/AuthIncompleteness/Replay.lean:248-250",
-        "lean4/AuthIncompleteness/Replay.lean:252-254",
-        "lean4/AuthIncompleteness/Replay.lean:256-258",
-        "lean4/AuthIncompleteness/Replay.lean:260-263",
-        "lean4/AuthIncompleteness/Replay.lean:265-268"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:244-246",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:248-250",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:252-254",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:256-258",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:260-263",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:265-268"
       ],
       "id": "TFQ-1357",
       "lean4": [
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
       ],
       "local_id": "AUTHF-REPLAY-SUBSTITUTIONS",
       "name": "Finite replay model rejects self-pass and substituted checker, contract and schema",
@@ -2098,16 +2098,16 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
-        "lean4/AuthIncompleteness/Externality.lean:67-71",
-        "lean4/AuthIncompleteness/Externality.lean:92-95",
-        "lean4/AuthIncompleteness/Externality.lean:99-105",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean:67-71",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean:92-95",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean:99-105",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:81-81"
       ],
       "id": "TFQ-1358",
       "lean4": [
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
       ],
       "local_id": "AUTHF-LOGICAL-EXTERNALITY",
       "name": "Site labels: co-location is enough and separation is not",
@@ -2129,18 +2129,18 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
-        "lean4/AuthIncompleteness/PDModels.lean:36-42",
-        "lean4/AuthIncompleteness/PDModels.lean:60-62",
-        "lean4/AuthIncompleteness/PDModels.lean:66-68",
-        "lean4/AuthIncompleteness/PDModels.lean:84-95",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:36-42",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:60-62",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:66-68",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:84-95",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:79-79"
       ],
       "id": "TFQ-1359",
       "lean4": [
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
       ],
       "local_id": "AUTHF-PD-EXTENSION-NONUNIQUE",
       "name": "Two authorization extensions over one Bool primitive-difference analogue",
@@ -2162,19 +2162,19 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
-        "lean4/AuthIncompleteness/PDBridge.lean:56-67",
-        "lean4/AuthIncompleteness/PDBridge.lean:71-81",
-        "lean4/AuthIncompleteness/PDBridge.lean:86-93",
-        "lean4/AuthIncompleteness/PDBridge.lean:95-101",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:56-67",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:71-81",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:86-93",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:95-101",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:80-80"
       ],
       "id": "TFQ-1360",
       "lean4": [
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
       ],
       "local_id": "AUTHF-PD-QUOTIENT-BRIDGE",
       "name": "Primitive-difference quotient report cannot decide a ZeroRel-splitting validity",
@@ -2230,8 +2230,8 @@
       ],
       "id": "TFQ-1362",
       "lean4": [
-        "lean4/CarrierAdmissionGate.lean::directCeilings",
-        "lean4/CarrierAdmissionGate.lean::directNotSelected"
+        "fm/lean/Studies/CarrierAdmissionGate.lean::directCeilings",
+        "fm/lean/Studies/CarrierAdmissionGate.lean::directNotSelected"
       ],
       "local_id": "AUTHF-CARRIER-ADMISSION-GATE",
       "name": "Direct candidate ceilings and a false selected flag",
@@ -2489,7 +2489,7 @@
       "mechanism": "The definition carries no input encoding, no unbounded-run semantics, no halting predicate and no comparison with Mathlib Turing.TM0; fuel exhaustion is a bounded-evaluator result and not non-halting.",
       "source": [
         "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
-        "lean4/AuthIncompleteness/DirectTM.lean"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean"
       ]
     },
     {
@@ -2502,7 +2502,7 @@
       "mechanism": "This fixes what a declared halt means in DTM0; it is not a statement about halting of runs and selects no terminal policy.",
       "source": [
         "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
-        "lean4/AuthIncompleteness/DirectTM.lean"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean"
       ]
     },
     {
@@ -2516,7 +2516,7 @@
       "mechanism": "The self-loop result is exhaustion of one unit of fuel; no theorem says the loop never halts, and no fixture exceeds three rows.",
       "source": [
         "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
-        "lean4/AuthIncompleteness/DirectTM.lean"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean"
       ]
     },
     {
@@ -2530,7 +2530,7 @@
       "mechanism": "Tokens are natural numbers, not bytes; there is no configuration or input encoding and no parser-to-execution agreement.",
       "source": [
         "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
-        "lean4/AuthIncompleteness/TokenCode.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
       ]
     },
     {
@@ -2543,7 +2543,7 @@
       "mechanism": "Only decode after encode is stated; injectivity of decode on arbitrary lists and encode after decode are not stated.",
       "source": [
         "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
-        "lean4/AuthIncompleteness/TokenCode.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
       ]
     },
     {
@@ -2556,7 +2556,7 @@
       "mechanism": "Four named inputs only; no theorem characterizes the full domain of decodeMachine.",
       "source": [
         "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
-        "lean4/AuthIncompleteness/TokenCode.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
       ]
     },
     {
@@ -2569,7 +2569,7 @@
       "mechanism": "A toy instance of the split-fibre obstruction; it says nothing about receipts in general.",
       "source": [
         "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
-        "lean4/AuthIncompleteness/Core.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean"
       ]
     },
     {
@@ -2582,7 +2582,7 @@
       "mechanism": "The allowed classes and the source no-decider premise are supplied; no computability class, halting-style source theorem or Rice reduction is instantiated.",
       "source": [
         "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
-        "lean4/AuthIncompleteness/GlobalLift.lean"
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean"
       ]
     },
     {
@@ -2595,7 +2595,7 @@
       "mechanism": "Halting is the only source predicate instantiated; no Rice instance, no extensional property of encoded DTM0 programs and no computable reduction from DTM0 to Nat.Partrec.Code is given.",
       "source": [
         "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
-        "lean4/AuthIncompleteness/MathlibBridge.lean"
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean"
       ]
     },
     {
@@ -2609,7 +2609,7 @@
       "mechanism": "The no-total-decider premise and the membership of the acceptance bit in the allowed class are hypotheses; neither is discharged.",
       "source": [
         "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
-        "lean4/AuthIncompleteness/Terminal.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
       ]
     },
     {
@@ -2622,7 +2622,7 @@
       "mechanism": "The result leaves three options (an unsound acceptance, an unsound rejection, or an unresolved case) and does not say any of them must occur for a particular predicate.",
       "source": [
         "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
-        "lean4/AuthIncompleteness/Terminal.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
       ]
     },
     {
@@ -2635,7 +2635,7 @@
       "mechanism": "A decidable one-bit predicate only; it shows closed terminalization is not forbidden without a no-decider premise.",
       "source": [
         "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
-        "lean4/AuthIncompleteness/Terminal.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
       ]
     },
     {
@@ -2648,7 +2648,7 @@
       "mechanism": "The contract and adapters are supplied examples; the model is not the full Turing-machine model.",
       "source": [
         "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
-        "lean4/AuthIncompleteness/TapeControl.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean"
       ]
     },
     {
@@ -2661,8 +2661,8 @@
       "mechanism": "Existence of two policies only; no policy is selected or justified.",
       "source": [
         "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
-        "lean4/AuthIncompleteness/DirectTM.lean",
-        "lean4/AuthIncompleteness/TapeControl.lean"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean"
       ]
     },
     {
@@ -2675,7 +2675,7 @@
       "mechanism": "Two supplied Boolean contracts on one finite table; nothing is said about transition systems in general.",
       "source": [
         "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
-        "lean4/AuthIncompleteness/TapeTransition.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean"
       ]
     },
     {
@@ -2688,7 +2688,7 @@
       "mechanism": "A finite adequacy example; whether any report is adequate for a semantic property of arbitrary programs is not addressed.",
       "source": [
         "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
-        "lean4/AuthIncompleteness/TapeTransition.lean"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean"
       ]
     },
     {
@@ -2701,7 +2701,7 @@
       "mechanism": "Equality is structural equality of a finite record, not a digest; verifier soundness and custody are not modelled.",
       "source": [
         "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
-        "lean4/AuthIncompleteness/Replay.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean"
       ]
     },
     {
@@ -2714,7 +2714,7 @@
       "mechanism": "Six rfl facts on five named submissions; the model does not prove that every substitution is caught.",
       "source": [
         "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
-        "lean4/AuthIncompleteness/Replay.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean"
       ]
     },
     {
@@ -2727,7 +2727,7 @@
       "mechanism": "Site is an unused finite label; the statement carries no custody, security or independence content.",
       "source": [
         "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
-        "lean4/AuthIncompleteness/Externality.lean"
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean"
       ]
     },
     {
@@ -2740,7 +2740,7 @@
       "mechanism": "The analogue is not the J011 interface and no naturality statement about all primitive differences follows.",
       "source": [
         "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
-        "lean4/AuthIncompleteness/PDModels.lean"
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean"
       ]
     },
     {
@@ -2753,7 +2753,7 @@
       "mechanism": "Not built here: the file imports J011_minimal_publication, whose source is absent from this repository, so the recorded proof is unreplayed.",
       "source": [
         "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
-        "lean4/AuthIncompleteness/PDBridge.lean"
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean"
       ]
     },
     {
@@ -2915,31 +2915,31 @@
     "dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json": "3397a254d738d69c5e2d437110c96bd06d246eeb",
     "dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json": "d836f38dca437f84511df26c3755d819369f97a8",
     "dag/derivations/evidence/lean_receipts/campaign_authf-carrier-admission-gate_lean_replay.json": "e7d173771fdedabc6d54fd2975145ac9ac7f300a",
-    "lean4/AuthIncompleteness/Core.lean": "40c615bf138f614228c137a86c9dcaea8185b5f5",
-    "lean4/AuthIncompleteness/DirectTM.lean": "d4c5362a7ca74fa0b4ed8a89067a88e911efd3b2",
-    "lean4/AuthIncompleteness/Externality.lean": "ce3496b011e05da8c717b61de15499150805e7c2",
-    "lean4/AuthIncompleteness/GlobalLift.lean": "834b55d8eff0a71271cc2c15f2277a27572fd995",
-    "lean4/AuthIncompleteness/MathlibBridge.lean": "dbc6f56219a1915e9a662c41c7cbbc162c8a1500",
-    "lean4/AuthIncompleteness/PDBridge.lean": "83a80b621f9648a0f1ed3f3f07320effff384c6b",
-    "lean4/AuthIncompleteness/PDModels.lean": "cadffb3d91b26264bc24729c07aa78b9db04c676",
-    "lean4/AuthIncompleteness/Replay.lean": "c0cf0dce419af9e9110d48f3f0953bad120c3eec",
-    "lean4/AuthIncompleteness/TapeControl.lean": "7542c675e5c3de6ed3f5a0b41f06fe9108990182",
-    "lean4/AuthIncompleteness/TapeTransition.lean": "9d5cc252dd4fa696ab0f7c38659c00c018e07807",
-    "lean4/AuthIncompleteness/Terminal.lean": "800a6c5a4ab508d2f8f39a63331ec182ba0a9e7a",
-    "lean4/AuthIncompleteness/TokenCode.lean": "92f4e255e85dd500c267da5d6ddf9e7234ca3099",
+    "fm/lean/Authorization/AuthIncompleteness/Core.lean": "40c615bf138f614228c137a86c9dcaea8185b5f5",
+    "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean": "d4c5362a7ca74fa0b4ed8a89067a88e911efd3b2",
+    "fm/lean/Authorization/AuthIncompleteness/Externality.lean": "ce3496b011e05da8c717b61de15499150805e7c2",
+    "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean": "834b55d8eff0a71271cc2c15f2277a27572fd995",
+    "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean": "dbc6f56219a1915e9a662c41c7cbbc162c8a1500",
+    "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean": "83a80b621f9648a0f1ed3f3f07320effff384c6b",
+    "fm/lean/Authorization/AuthIncompleteness/PDModels.lean": "cadffb3d91b26264bc24729c07aa78b9db04c676",
+    "fm/lean/Authorization/AuthIncompleteness/Replay.lean": "c0cf0dce419af9e9110d48f3f0953bad120c3eec",
+    "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean": "7542c675e5c3de6ed3f5a0b41f06fe9108990182",
+    "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean": "9d5cc252dd4fa696ab0f7c38659c00c018e07807",
+    "fm/lean/Authorization/AuthIncompleteness/Terminal.lean": "800a6c5a4ab508d2f8f39a63331ec182ba0a9e7a",
+    "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean": "92f4e255e85dd500c267da5d6ddf9e7234ca3099",
     "lean4/CarrierAdmissionGate.contract.score.yaml": "0520489ab5c38d5241120790e59525d364b4a395",
-    "lean4/CarrierAdmissionGate.lean": "6c405467f428e5f0210479dd4ff3de24b3020d13",
+    "fm/lean/Studies/CarrierAdmissionGate.lean": "6c405467f428e5f0210479dd4ff3de24b3020d13",
     "lean4/ComputabilityDtm2InputRequestPlanned.contract.score.yaml": "cd1880d3ad3ff2851a17364262ba1f331a891a47",
-    "lean4/ComputabilityDtm2InputRequestPlanned.lean": "f2c3edcf28339463e964766ba162775a230755ee",
+    "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean": "f2c3edcf28339463e964766ba162775a230755ee",
     "lean4/ComputabilityRiceTheoremImport.contract.score.yaml": "8cf6c097b83fc4596597982b8e0834edcf4ab3e3",
-    "lean4/ComputabilityRiceTheoremImport.lean": "089ece39cd5dd5197cf6925a26a4269f31087945"
+    "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean": "089ece39cd5dd5197cf6925a26a4269f31087945"
   },
   "record_header_differences": [],
   "adapted_link_counts": {},
   "historical_lean_receipts": [
     {
       "file": "dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json",
-      "source": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+      "source": "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean",
       "contract": "lean4/ComputabilityDtm2InputRequestPlanned.contract.score.yaml",
       "sha256": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651",
       "axioms": {
@@ -2949,7 +2949,7 @@
     },
     {
       "file": "dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json",
-      "source": "lean4/ComputabilityRiceTheoremImport.lean",
+      "source": "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean",
       "contract": "lean4/ComputabilityRiceTheoremImport.contract.score.yaml",
       "sha256": "1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117",
       "axioms": {
@@ -3005,7 +3005,7 @@
     },
     {
       "file": "dag/derivations/evidence/lean_receipts/campaign_authf-carrier-admission-gate_lean_replay.json",
-      "source": "lean4/CarrierAdmissionGate.lean",
+      "source": "fm/lean/Studies/CarrierAdmissionGate.lean",
       "contract": "lean4/CarrierAdmissionGate.contract.score.yaml",
       "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
       "axioms": {

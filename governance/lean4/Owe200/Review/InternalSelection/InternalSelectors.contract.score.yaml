@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/InternalSelection/InternalSelectors.lean",
+  "artifact": "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/InternalSelection/InternalSelectors.lean",
+      "path": "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean",
       "sha256": "d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "conleche_function"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/InternalSelection/InternalSelectors.lean at sha256 d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df.",
+      "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean at sha256 d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,13 +31,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/InternalSelection/InternalSelectors.lean",
+        "path": "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean",
         "sha256": "d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df"
       }
     ]
   },
-  "current_contract": "d3cfca1b2304bd3355895096d6521d994aad1594d08a1e40950e73e6938fe674",
-  "current_scoring": "b5cf9cad9ec965535a5d21d7c868e7b1ceb74c6dabe98a528f2e8e1327b210c8",
+  "current_contract": "4c206f85c1bc6680ee68b4938491059dcb2c6615d4120aa69add08ffc306981b",
+  "current_scoring": "101d0a5496c1f2233f208219dfacbd955a32782816e9cfeac8baca64e8da2465",
   "contract_history": [
     {
       "sha256": "2570330734a30b5645cf44febacec1a49c0e526c478fdd60b8246ec1addbec2e",
@@ -122,6 +122,48 @@
       "original_paths": [
         "lean4/Owe200/Review/InternalSelection/InternalSelectors.lean"
       ]
+    },
+    {
+      "bytes": 1329,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean\",\n    \"sha256\": \"d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:InternalSelection:InternalSelectors\",\n  \"symbols\": [\n    \"Total\",\n    \"Selects\",\n    \"pick\",\n    \"pick_spec\",\n    \"section_of_presented\",\n    \"selector_boundary\",\n    \"conleche_graph\",\n    \"conleche_function\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean at sha256 d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean\",\n      \"sha256\": \"d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean",
+          "sha256": "d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:InternalSelection:InternalSelectors",
+        "symbols": [
+          "Total",
+          "Selects",
+          "pick",
+          "pick_spec",
+          "section_of_presented",
+          "selector_boundary",
+          "conleche_graph",
+          "conleche_function"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean at sha256 d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean",
+            "sha256": "d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df"
+          }
+        ]
+      },
+      "sha256": "4c206f85c1bc6680ee68b4938491059dcb2c6615d4120aa69add08ffc306981b"
     }
   ],
   "scoring_history": [
@@ -226,6 +268,57 @@
       "original_paths": [
         "lean4/Owe200/Review/InternalSelection/InternalSelectors.lean"
       ]
+    },
+    {
+      "bytes": 1215,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean\",\n    \"sha256\": \"d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 68,\n    \"size_bytes\": 3354,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean\",\n      \"sha256\": \"d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean",
+          "sha256": "d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 68,
+          "size_bytes": 3354,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/InternalSelection/InternalSelectors.lean",
+            "sha256": "d6f70489b271278de51637a7bc9f7658c091a9d9f4eb1e0f160f9bc9ba4e74df"
+          }
+        ]
+      },
+      "sha256": "101d0a5496c1f2233f208219dfacbd955a32782816e9cfeac8baca64e8da2465"
     }
   ]
 }

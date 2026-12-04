@@ -189,7 +189,7 @@ fn tiny_budget_is_unresolved_not_a_pass() {
 
 #[test]
 fn lean_bindings_name_declarations_in_the_module() {
-    let lean = std::fs::read_to_string(repo_root().join("lean4/OmegaCodex/ReadoutDescent.lean")).unwrap();
+    let lean = std::fs::read_to_string(repo_root().join("fm/lean/Math/OmegaCodex/ReadoutDescent.lean")).unwrap();
     let p = zmod_packet(N_MAX, EXISTS_MAX, BUDGET, true);
     let mut names: Vec<&str> = p.claims.iter().map(|c| c.lean_theorem.as_str()).collect();
     names.sort();
@@ -258,7 +258,7 @@ fn histogram_outcomes_match_direct_evaluation() {
 
 #[test]
 fn histogram_lean_bindings_name_declarations() {
-    let lean = std::fs::read_to_string(repo_root().join("lean4/OmegaCodex/HistogramDescent.lean")).unwrap();
+    let lean = std::fs::read_to_string(repo_root().join("fm/lean/OmegaCodex/HistogramDescent.lean")).unwrap();
     let p = histogram_packet(HIST_L_MAX, BUDGET);
     let mut names: Vec<&str> = p.claims.iter().map(|c| c.lean_theorem.as_str()).collect();
     names.sort();
@@ -353,7 +353,7 @@ fn run_004_matches_offset_enumeration_and_the_general_theorem() {
 
 #[test]
 fn run_004_binding_and_parameters() {
-    let lean = std::fs::read_to_string(repo_root().join("lean4/OmegaCodex/ReadoutDescent.lean")).unwrap();
+    let lean = std::fs::read_to_string(repo_root().join("fm/lean/Math/OmegaCodex/ReadoutDescent.lean")).unwrap();
     assert!(lean.contains("theorem compression_exists_iff_general "));
     for c in &zmod_exists_packet(EXISTS_N_MAX, BUDGET).claims {
         assert_eq!(c.lean_theorem, "compression_exists_iff_general");

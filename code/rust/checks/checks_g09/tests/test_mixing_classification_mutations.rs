@@ -57,7 +57,7 @@ const TABLE: &[Mutation] = &[
 fn harness() -> Harness {
     Harness {
         timeout: true,
-        ..Harness::new("lean4/WitnessedDifference/MixingClassification.lean", "MixingClassificationMutant.lean")
+        ..Harness::new("fm/lean/MixingClassification.lean", "MixingClassificationMutant.lean")
     }
 }
 

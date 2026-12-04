@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean",
+      "file": "fm/lean/Math/WitnessedDifference/AttainedCarrierCoordinateLift.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
       "receipt_path": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/evidence/lean.json",

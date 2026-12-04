@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ObserverReadout.lean",
+      "file": "fm/lean/WitnessedDifference/ObserverReadout.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ObserverReadout",
       "receipt_path": "dag/derivations/06_wdp/observer_readout/evidence/observer_readout_verification.json",
@@ -20,7 +20,7 @@
     {
       "content_sha256": "74f99dbf38500c5abd6002e67714c6b724ac99f2f1f4a741562c10163b688e5f",
       "kind": "local_disk",
-      "path": "lean4/ObserverReadoutCensus.lean",
+      "path": "fm/lean/ProofChecks/ObserverReadoutCensus.lean",
       "role": "secondary_lean_source"
     },
     {

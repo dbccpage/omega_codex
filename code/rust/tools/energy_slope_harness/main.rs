@@ -909,7 +909,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "atlas_heading": "## DER-01 · Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution",
                 "atlas_path": "atlas/atlas_claim_ledger.md",
                 "derivation_path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-                "lean_file": "lean4/PrimitiveDifference.lean",
+                "lean_file": "fm/lean/PrimitiveDifference.lean",
                 "lean_declarations_used": [
                     "OmegaCodex.PrimitiveDifference.S2",
                     "OmegaCodex.PrimitiveDifference.Irrefl",
@@ -930,7 +930,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "atlas_heading": "## DER-05 · Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination",
                 "atlas_path": "atlas/atlas_claim_ledger.md",
                 "derivation_path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
-                "lean_file": "lean4/ZeroEquivalence.lean",
+                "lean_file": "fm/lean/Studies/ZeroEquivalence.lean",
                 "lean_declarations_used": [
                     "OmegaCodex.ZeroEquivalence.Kernel",
                     "OmegaCodex.ZeroEquivalence.zeroSetoid",
@@ -951,7 +951,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "atlas_heading": "## DER-9133 · LGGR F2: local minima and Horner derivatives",
                 "atlas_path": "atlas/atlas_claim_ledger.md",
                 "derivation_path": "dag/derivations/09_information/f2_minimum_polynomial/README.md",
-                "lean_file": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+                "lean_file": "fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean",
                 "lean_declarations_used": [
                     "F2MinimumPolynomial.polynomial",
                     "F2MinimumPolynomial.polynomialDerivative",
@@ -969,7 +969,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "atlas_heading": "## DER-39 · Witnessed-Difference Finite-Word Behavioral Equivalence, Bounded Refinement Stabilization, and Coarsest Observable Quotient",
                 "atlas_path": "atlas/atlas_claim_ledger.md",
                 "derivation_path": "dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md",
-                "lean_file": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+                "lean_file": "fm/lean/BehavioralQuotient.lean",
                 "lean_declarations_used": [
                     "WitnessedDifference.BehavioralQuotient.run",
                     "WitnessedDifference.BehavioralQuotient.BehavioralEq",
@@ -985,7 +985,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "atlas_heading": "## DER-600 · One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
                 "atlas_path": "atlas/atlas_claim_ledger.md",
                 "derivation_path": "dag/derivations/06_wdp/der_600_codex_presentation_sameness_decided_and_priced.md",
-                "lean_file": "lean4/OmegaCodex/Presentation.lean",
+                "lean_file": "fm/lean/Math/OmegaCodex/Presentation.lean",
                 "lean_declarations_used": [
                     "OmegaCodex.Presentation.Presentation",
                     "OmegaCodex.Presentation.Pointed",

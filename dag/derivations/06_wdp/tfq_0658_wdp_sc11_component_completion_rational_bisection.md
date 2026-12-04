@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `89ec526b-bc99-53d7-ac9b-147f50cdb3b4`  
 > **Parent Derivation(s)**: TFQ-0657  
-> **Lean 4 Correspondence**: `WitnessedDifference.ComponentCompletion` (`lean4/WitnessedDifference/ComponentCompletion.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ComponentCompletion` (`fm/lean/Math/WitnessedDifference/ComponentCompletion.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/component_completion.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ComponentCompletion`
-- **Source File**: `lean4/WitnessedDifference/ComponentCompletion.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ComponentCompletion.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ComponentCompletion.inv_start`

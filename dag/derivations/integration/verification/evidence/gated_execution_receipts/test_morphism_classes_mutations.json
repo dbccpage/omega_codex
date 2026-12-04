@@ -28,8 +28,8 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_morphism_classes_verification.json": "669d74f581ad7d0364956348d9fdb32f4b09d54e22bdb02a795b6eecc987880f",
-    "lean4/WitnessedDifference/MorphismClasses.lean": "5d3f6b92065efb8885b492b1577dced8fb21f9b1a31201e39877510fba4e41fa",
-    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "fm/lean/Math/WitnessedDifference/MorphismClasses.lean": "5d3f6b92065efb8885b492b1577dced8fb21f9b1a31201e39877510fba4e41fa",
+    "fm/lean/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
     "tests/test_morphism_classes_mutations.py": "42f425ee71b9ce18a52c8a0498f8a6ab85037b2b143866d9fa7052bed7952f13"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

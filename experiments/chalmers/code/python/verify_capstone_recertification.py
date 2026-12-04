@@ -90,8 +90,8 @@ TRACKED_RECERTIFICATION_FILES = (
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/code/python/verify_capstone_recertification.py",
     SYNTHESIS_RELPATH,
-    "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
-    "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+    "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+    "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
     "experiments/chalmers/lean4/review/JointConstraintResidual.lean",
     "experiments/chalmers/lean4/review/CausalPresheafReadout.lean",
     "experiments/chalmers/lean4/review/ForkCNonCircularIndependence.lean",
@@ -902,9 +902,9 @@ class CapstoneRecertificationTests(unittest.TestCase):
                 verify_receipt_payload_file(bad_status_p, summary, synthetic_tracked, synthetic_receipts)
 
             bad_hash = copy.deepcopy(base_payload)
-            orig = bad_hash["tracked_sha256"]["lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean"]
+            orig = bad_hash["tracked_sha256"]["fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean"]
             flipped = ("1" if orig[0] != "1" else "2") + orig[1:]
-            bad_hash["tracked_sha256"]["lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean"] = flipped
+            bad_hash["tracked_sha256"]["fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean"] = flipped
             bad_hash_p = tmp_root / "bad_hash.json"
             bad_hash_p.write_text(json.dumps(bad_hash, indent=2) + "\n", encoding="utf-8", newline="\n")
             with self.assertRaises(RecertificationError):

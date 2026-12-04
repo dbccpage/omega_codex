@@ -3,7 +3,7 @@
     {
       "content_sha256": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean",
+      "path": "fm/lean/Math/Algebra/ExactRat/Linear.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16568. Recovered claim (low value): det [[x]] = x and det [[a,b],[c,d]] = a*d - b*c for the Laplace-expansion det over QN (det_one_by_one, det_two_by_two) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean (sha256 97c308cfdd71), lines 57-63. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+  "statement": "Discharged by DER-16568. Recovered claim (low value): det [[x]] = x and det [[a,b],[c,d]] = a*d - b*c for the Laplace-expansion det over QN (det_one_by_one, det_two_by_two) Read in fm/lean/Math/Algebra/ExactRat/Linear.lean (sha256 97c308cfdd71), lines 57-63. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2e2cc58ee59d51321f1fc1e09ca3463ab45277f5fcdaf92d398994b4aa3c754d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

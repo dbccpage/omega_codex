@@ -8,13 +8,13 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.ConeIntervalCalibration`
-//!   (`lean4/WitnessedDifference/ConeIntervalCalibration.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean`)
 //! - `WitnessedDifference.NonabelianCurvatureShadow`
-//!   (`lean4/WitnessedDifference/NonabelianCurvatureShadow.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean`)
 //! - `WitnessedDifference.ScalarWalkStepCohomology`
-//!   (`lean4/WitnessedDifference/ScalarWalkStepCohomology.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean`)
 //! - `WitnessedDifference.DyadicThreadTopologyPrices`
-//!   (`lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean`)
+//!   (`fm/lean/DyadicThreadTopologyPrices.lean`)
 //!
 //! Legacy source: none. Integers only; zero floats; 100% checked arithmetic,
 //! bounds-checked slice indexing, and `try_from` conversions returning [`Refused`].

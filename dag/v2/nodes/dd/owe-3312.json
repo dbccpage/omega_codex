@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16397. Recovered claim (medium value): AtpuC5Circuit.flat_iff_assembles: both face outputs zero iff EditableChordSquare.Assembles h (propext) Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), flat_iff_assembles. A check exists (lean4/Atpu/AtpuC5Circuit.lean:flat_iff_assembles) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "4404096c3705bd598fae94f465cb3d3213145e0e1701429b8fa0fd9074ec79bf",
+  "statement": "Discharged by DER-16397. Recovered claim (medium value): AtpuC5Circuit.flat_iff_assembles: both face outputs zero iff EditableChordSquare.Assembles h (propext) Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), flat_iff_assembles. A check exists (fm/lean/Atpu/AtpuC5Circuit.lean:flat_iff_assembles) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "faac494ab53812275c32426ed7bde151f632c30521910d9bb2eb0b7491e3a88a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -94,7 +94,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
             "env",
             "lean",
             "--run",
-            "lean4/Atpu/AtpuC5Census.lean",
+            "fm/lean/Atpu/AtpuC5Census.lean",
         ],
     );
     assert!(ok, "{out}");
@@ -133,7 +133,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         .collect::<Vec<_>>()
         .join("\n");
     assert!(netlist_statement.starts_with("netlist_matches :"));
-    let source = text(&root.join("lean4/Atpu/AtpuC5Circuit.lean"));
+    let source = text(&root.join("fm/lean/Atpu/AtpuC5Circuit.lean"));
     for word in ["sorry", "axiom ", "unsafe ", "partial ", "native_decide"] {
         assert!(!source.contains(word), "forbidden proof token: {word}");
     }
@@ -230,7 +230,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
     let mut hashes = BTreeMap::new();
     closure(
         &root,
-        "lean4/Atpu/AtpuC5Census.lean",
+        "fm/lean/Atpu/AtpuC5Census.lean",
         &mut hashes,
     );
     for file in [

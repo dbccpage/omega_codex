@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PrimitiveContextFloor.lean",
+      "file": "fm/lean/WitnessedDifference/PrimitiveContextFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PrimitiveContextFloor",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_context_floor_verification.json",

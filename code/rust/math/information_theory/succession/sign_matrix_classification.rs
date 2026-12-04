@@ -1,6 +1,6 @@
 //! DER-16218 (`SIGNMATRIXCLASSIFICATION`).
 //!
-//! Finite census of `lean4/WitnessedDifference/SignMatrixClassification.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/SignMatrixClassification.lean`.
 //! `MixingClassification.lean` is unchanged, and so is the classification
 //! file. `classification` and `exists_iff_orthogonal` stay in Lean for every
 //! `n` at least 2 and every nonnegative readout. Nonnegativity of `qf` on

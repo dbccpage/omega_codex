@@ -213,7 +213,7 @@ Paths are relative to the monograph package
 
 | Row | Status | Ledger evidence | Lean | Executable binding | Notebook |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `WDP-CH13-D01` | Definition | P; C | none exact; `MeasurementPacket` in `lean4/WitnessedDifference/Measurement.lean` is a strictly narrower packet, per `CLAIM_MAP.md` | `code/witnessed_difference/measurement.py`, tested by `code/unit_tests/test_observation_measurement.py`, `code/integration_tests/test_observer_measurement_pipeline.py`, `code/injection_tests/test_mutation_recovery.py` | `040_observation_to_measurement.ipynb` |
+| `WDP-CH13-D01` | Definition | P; C | none exact; `MeasurementPacket` in `fm/lean/WitnessedDifference/Measurement.lean` is a strictly narrower packet, per `CLAIM_MAP.md` | `code/witnessed_difference/measurement.py`, tested by `code/unit_tests/test_observation_measurement.py`, `code/integration_tests/test_observer_measurement_pipeline.py`, `code/injection_tests/test_mutation_recovery.py` | `040_observation_to_measurement.ipynb` |
 | `WDP-CH13-C01` | Conditional result | P | none; `CLAIM_MAP.md` says interval-order transport is not formalized, and `MeasurementPacket.uncertainty_fields_nonnegative` proves only a narrower nonnegativity obligation | none | none |
 | `WDP-CH13-O01` | Conditional result | P; C; N | no full-row Lean proof | calibration_composition.py; omega_measurement::affine_calibration; omega_wdp::calibration_adapter | Appendix I; current supplement |
 | `WDP-CH13-N01` | Nonclaim | P; C | none | `code/witnessed_difference/measurement.py`: a `Measurement` cannot carry an authority effect; tested by `code/unit_tests/test_observation_measurement.py` | `040_observation_to_measurement.ipynb` |

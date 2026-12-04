@@ -65,8 +65,8 @@ use std::io::Write;
 
 pub const LABEL: &str = "FINITE_COMPUTATION";
 pub const SOURCE: &str = "PFP@8050c66900899771766f33e8f5fdd200b7dd9120";
-pub const LEAN_GB: &str = "lean4/WitnessedDifference/DiscreteGaussBonnet.lean";
-pub const LEAN_CQ: &str = "lean4/WitnessedDifference/ComponentQuantum.lean";
+pub const LEAN_GB: &str = "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean";
+pub const LEAN_CQ: &str = "fm/lean/ComponentQuantum.lean";
 pub const FIELDS: [&str; 4] = ["cells", "hinges", "squared_lengths", "vertices"];
 
 pub type Q = BigRational;

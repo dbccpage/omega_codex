@@ -40,10 +40,10 @@ edgeAbsent states the index split for every natural L at least 2 and every bulk 
 - `atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::KitaevSweetSpotChain`
 - `atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::mzm_boundary_decoupling`
 - `atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::disjoint_majorana_pair_commute`
-- `lean4/KitaevChainImport.lean::KitaevChainImport.edgeAbsent`
-- `lean4/KitaevChainImport.lean::KitaevChainImport.edgeWitness`
-- `lean4/KitaevChainImport.lean::KitaevChainImport.insidePoint`
-- `lean4/KitaevChainImport.lean::KitaevChainImport.outsidePoint`
+- `fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.edgeAbsent`
+- `fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.edgeWitness`
+- `fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.insidePoint`
+- `fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.outsidePoint`
 
 ### Rust Certifiers
 - *none*

@@ -89,8 +89,8 @@ Each slice adds append-only hunks. The integrator merges them serially in S-id o
 | S03 | Constructive Newman lemma | lean | WitnessedDifference/LocalToGlobalConfluence.lean | – | DER-31, DER-35 |
 | S04 | Apartness schema prices | lean | WitnessedDifference/ApartnessSchemaPrices.lean | – | DER-05, DER-01 |
 | S05 | Signed boundary cancellation, all dims | lean | WitnessedDifference/GeneralBoundaryCancellation.lean | – | DER-13, DER-30 |
-| S06 | Requirement channel | lean | lean4/RequirementChannel.lean | InternalMetatheory | DER-16, OWE-04 |
-| S07 | Regime4 admission acyclicity | lean | lean4/AdmissionAcyclicity.lean | MinimalSeparation, InternalMetatheory | DER-33, DER-18 |
+| S06 | Requirement channel | lean | fm/lean/Studies/RequirementChannel.lean | InternalMetatheory | DER-16, OWE-04 |
+| S07 | Regime4 admission acyclicity | lean | fm/lean/Studies/AdmissionAcyclicity.lean | MinimalSeparation, InternalMetatheory | DER-33, DER-18 |
 | S08 | Cabello 18-ray parity | lean | WitnessedDifference/CabelloParity.lean | – | IMG-04, TFQ-0596 |
 | S09 | Stale DAG statement corrections | dag_nodes | dag/derivation_dag.json (text only), research/reviews/2026-11-09-dag-node-text-corrections.md | – | DER-70/72/73/74/16/17/40/41/43 |
 | S10 | Seed 22/23/25 orbit and deciding-set check | check | scripts/check_pair_excess_counts.py, tests/test_pair_excess_counts.py | – | DER-71, S02 |
@@ -113,12 +113,12 @@ Notes for wave 1:
 | S13 | Seed-23 cost = L1 obstruction distance (gen3_iff_same3, carrier translation to Φ₁ owed); seed-22 swap/rename | S02 | WitnessedDifference/GaugeCostDistance.lean |
 | S14 | Triangle blindness and cone deciding sets | – | WitnessedDifference/TriangleBlindness.lean |
 | S15 | Ninth/seventh pair change cost = size; two-relation additivity | – | WitnessedDifference/TwoRelationChangeCost.lean |
-| S16 | Coloured capacity bound and G1 exclusion (with collision-existence lemma) | – | lean4/LocalStrategyCapacity.lean |
+| S16 | Coloured capacity bound and G1 exclusion (with collision-existence lemma) | – | fm/lean/LocalStrategyCapacity.lean |
 | S17 | Family knowledge (exceeds_iff, correspondence, ballot) | – | WitnessedDifference/FamilyKnowledge.lean |
 | S20 | Pointed initiality, unique maps from d2 | – | WitnessedDifference/PointedInitiality.lean |
 | S21 | Nine readings matrix (Bl cells OPEN) | S04 | WitnessedDifference/NineReadings.lean |
-| S22 | Rule-coverage blindness and Regime4 rival | – | lean4/RuleCoverageBlindness.lean |
-| S23 | Regime4 renaming, Iso4 symm/trans, collapse4/separable4 transport | – | lean4/Regime4Renaming.lean |
+| S22 | Rule-coverage blindness and Regime4 rival | – | fm/lean/Studies/RuleCoverageBlindness.lean |
+| S23 | Regime4 renaming, Iso4 symm/trans, collapse4/separable4 transport | – | fm/lean/Studies/Regime4Renaming.lean |
 | S24 | RungRegime wf/wfCtx and sealed-style Iso (from atlas Minimality.Iso) | – | WitnessedDifference/RungIso.lean |
 | S25 | Fix WdpBatch9.primaryObservable (E2/E7/E9) and WdpBatch12.ruleObsCount (E8/E9); re-receipt | S09 | WdpBatch9.lean, WdpBatch12.lean plus a correction note |
 | S26 | Discrete Noether ladder (finite Int identity only) | – | WitnessedDifference/DiscreteNoetherLadder.lean |
@@ -126,7 +126,7 @@ Notes for wave 1:
 | S29 | Seat-redundancy robustness | – | WitnessedDifference/ObserverRedundancy.lean |
 | S30 | Observer visibility, core-only | – | WitnessedDifference/ObserverVisibility.lean |
 | S31 | Invariant-readout multiplicity ≤ N/2+1 (standalone node, not IMG-03 progress) | – | WitnessedDifference/PhaseMultiplicity.lean |
-| S34 | Horn soundness transfer | – | lean4/HornSoundnessTransfer.lean |
+| S34 | Horn soundness transfer | – | fm/lean/Math/Logic/HornSoundnessTransfer.lean |
 | S35 | Finite commutator trace, all n | – | WitnessedDifference/FiniteCommutatorTrace.lean |
 
 ### Wave 3: needs wave 2

@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality (equality-form Ax=b only)"
+    "ref": "fm/lean/EmpiricalRepair.lean:weak_duality (equality-form Ax=b only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has equality-form Int weak duality and matching_certificate_optimal; the inequality form (y>=0 pairs with Ax<=b) is missing and reuses transpose_pairing."
@@ -150,7 +150,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
    },
    "verdict": "DUPLICATE",
    "reason": "Same argument: a cycle z (down z=0) with f(z)!=0 forbids f exact. Omega states it over Int linear maps; Q needs only denominator clearing."
@@ -311,7 +311,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/WitnessedDifference/RootGaugeNormalization.lean (DER-47)"
+    "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; fm/lean/WitnessedDifference/RootGaugeNormalization.lean (DER-47)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has zero holonomy of coboundaries and the spanning-tree gauge normal form with chord holonomies; propagation is their algorithm."
@@ -329,7 +329,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle); WdpBatch4.lean:weighted_l1_weak_duality_triangle (triangle)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle); WdpBatch4.lean:weighted_l1_weak_duality_triangle (triangle)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves the triangle and 4-cycle cases only; the arbitrary-length list version with stated task, class and cost is a short general lemma."

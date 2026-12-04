@@ -7,7 +7,7 @@
     "archive_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_tag_colouring_verification.json",
     "archive_sha256": "9761aa070c2cb9277e54ff42d33acee1939eb3822d7fc73f3b3005b864a8c47a",
     "direct_omega_dependencies": {
-      "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+      "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
     },
     "native_implicit_init": true,
     "rust_imports": [

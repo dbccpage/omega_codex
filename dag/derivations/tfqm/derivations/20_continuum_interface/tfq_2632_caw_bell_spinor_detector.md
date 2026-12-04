@@ -18,9 +18,9 @@ Existing kernel-checked theorems in CHSHNormAdmission.lean (deterministic_local_
 
 Lean:
 
-- `lean4/CHSHNormAdmission.lean::CHSHNormAdmission.deterministic_local_bound`
-- `lean4/CHSHNormAdmission.lean::CHSHNormAdmission.positive_mixture_bound`
-- `lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l2_attainment`
+- `fm/lean/CHSHNormAdmission.lean::CHSHNormAdmission.deterministic_local_bound`
+- `fm/lean/CHSHNormAdmission.lean::CHSHNormAdmission.positive_mixture_bound`
+- `fm/lean/CHSHNormAdmission.lean::CHSHNormAdmission.l2_attainment`
 
 Exact checks:
 

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+      "file": "fm/lean/Math/Reasoning/DiagonalResidualCounterexample.lean",
       "kind": "lean_decl",
       "module": "Reasoning.DiagonalResidualCounterexample",
       "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.replay-2026-11-24.json",

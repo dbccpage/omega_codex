@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
       "sha256": "a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f",
       "language": "Lean 4"
     },
@@ -19,7 +19,7 @@
       "nonempty_algebraicGtmurLossLedgerContract_of_hilbertContract"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/AlgebraicGtmurLossLedgerContract.lean at sha256 a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean at sha256 a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -28,7 +28,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
         "sha256": "a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f"
       }
     ]
@@ -149,10 +149,49 @@
       "original_paths": [
         "lean4/Tfqm/AlgebraicGtmurLossLedgerContract.lean"
       ]
+    },
+    {
+      "bytes": 1364,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean\",\n    \"sha256\": \"a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:AlgebraicGtmurLossLedgerContract\",\n  \"symbols\": [\n    \"AlgebraicGtmurLossLedgerContract\",\n    \"same_basis_zeroRel\",\n    \"cross_basis_unbiased_eval\",\n    \"algebraicHilbertBasisTransportGtmurLossLedgerContract\",\n    \"nonempty_algebraicGtmurLossLedgerContract_of_hilbertContract\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean at sha256 a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean\",\n      \"sha256\": \"a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
+          "sha256": "a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:AlgebraicGtmurLossLedgerContract",
+        "symbols": [
+          "AlgebraicGtmurLossLedgerContract",
+          "same_basis_zeroRel",
+          "cross_basis_unbiased_eval",
+          "algebraicHilbertBasisTransportGtmurLossLedgerContract",
+          "nonempty_algebraicGtmurLossLedgerContract_of_hilbertContract"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean at sha256 a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
+            "sha256": "a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f"
+          }
+        ]
+      },
+      "sha256": "2333f3d958f3dc491f76e1f2c29178b12a503c02a88b1144b7d8f26ba98acffc"
     }
   ],
-  "current_contract": "e2842524d6b4e143252282f6150539c2964d30c4bc1d75df4a0555c0fd3d51a7",
-  "current_scoring": "b380aa897f81c0b72a900814469ebae59bdb56e6ad8aca3738ae6260c42c1f08",
+  "current_contract": "2333f3d958f3dc491f76e1f2c29178b12a503c02a88b1144b7d8f26ba98acffc",
+  "current_scoring": "1f2eaea305ef9fe20e88564490bda274c6dac35b40e59fedeeec5b989bd13946",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -309,6 +348,57 @@
       "original_paths": [
         "lean4/Tfqm/AlgebraicGtmurLossLedgerContract.lean"
       ]
+    },
+    {
+      "bytes": 1200,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean\",\n    \"sha256\": \"a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 111,\n    \"size_bytes\": 4755,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean\",\n      \"sha256\": \"a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
+          "sha256": "a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 111,
+          "size_bytes": 4755,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/AlgebraicGtmurLossLedgerContract.lean",
+            "sha256": "a5e8640d4e52302f44903d72f7b856b4a78c50ad695e9aff7c154ab2e07ba27f"
+          }
+        ]
+      },
+      "sha256": "1f2eaea305ef9fe20e88564490bda274c6dac35b40e59fedeeec5b989bd13946"
     }
   ]
 }

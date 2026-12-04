@@ -3,7 +3,7 @@
     {
       "content_sha256": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
       "kind": "local_disk",
-      "path": "lean4/CognitiveWarfare/Source/Institution.lean",
+      "path": "fm/lean/CognitiveWarfare/Source/Institution.lean",
       "role": "document_reference"
     },
     {

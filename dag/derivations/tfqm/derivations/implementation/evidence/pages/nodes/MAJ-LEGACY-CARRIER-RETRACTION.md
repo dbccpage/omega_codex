@@ -57,9 +57,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/MajoranaLegacyCarrierRetraction.lean`
+### Lean: `fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean`
 
-- file: [lean4/MajoranaLegacyCarrierRetraction.lean](../../../../../../lean4/MajoranaLegacyCarrierRetraction.lean)
+- file: [fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean](../../../../../../lean4/MajoranaLegacyCarrierRetraction.lean)
 - sha256 (`bytes`): `81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_maj-legacy-carrier-retraction_lean_replay.json (MajoranaLegacyCarrierRetraction), receipt dag/derivations/evidence/lean_receipts/pr_382_round2_replay.json (MajoranaLegacyCarrierRetraction), record TFQ-1154
 - replay: `verified`

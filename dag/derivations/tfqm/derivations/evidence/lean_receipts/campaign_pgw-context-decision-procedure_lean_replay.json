@@ -22,7 +22,7 @@
       {
         "module": "GenesisContextDecision",
         "dag_node": "PGW-CONTEXT-DECISION-PROCEDURE",
-        "source": "lean4/GenesisContextDecision.lean",
+        "source": "fm/lean/Studies/GenesisContextDecision.lean",
         "source_commit": "6cdc1d9eade109f77b9884491039bddccf22afcd",
         "sha256": "b7d4a08565d18dacd9f3d4f82aa953360601a80ed7ede33392b9d477622f81ed",
         "exit_code": 0,
@@ -154,7 +154,7 @@
       {
         "module": "GenesisComputation",
         "dag_node": "dependency:GenesisComputation",
-        "source": "lean4/GenesisComputation.lean",
+        "source": "fm/lean/Studies/GenesisComputation.lean",
         "source_commit": "6cdc1d9eade109f77b9884491039bddccf22afcd",
         "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
         "exit_code": 0,

@@ -1,6 +1,6 @@
 //! Myrheim-Meyer ordering fraction, tie-reporting dimension classifier, Hasse cover, and Mobius inversion (`DER-12612`).
 //!
-//! Mirrors `lean4/WitnessedDifference/MyrheimMeyer.lean`:
+//! Mirrors `fm/lean/Math/WitnessedDifference/MyrheimMeyer.lean`:
 //! - exact strict relation count on the `n x n` 2D causal diamond (`N = n^2` vertices):
 //!   `4 * C_strict(n) = n^2 (n - 1) (n + 3)`, total unordered pairs `P(n) = n^2 (n^2 - 1) / 2`,
 //!   and exact ordering fraction `r(n) = (n + 3) / (2 (n + 1))` for `n >= 2`;

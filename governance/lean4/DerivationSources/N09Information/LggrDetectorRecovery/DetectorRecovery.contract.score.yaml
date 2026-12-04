@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+  "artifact": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
       "sha256": "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4",
       "language": "Lean 4"
     },
@@ -32,7 +32,7 @@
       "copied_needs_passing_peer"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean at sha256 dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4.",
+      "Source identity and static declaration census bound to fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean at sha256 dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -41,13 +41,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+        "path": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
         "sha256": "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"
       }
     ]
   },
-  "current_contract": "c39c5b58feba4b86e1025cfb11caaec3ba18e3313b9185048a71ce84dc3e9a00",
-  "current_scoring": "bdfb835bfa88975ebd9e233ba0065aace9838c608890134a482a5e099a1ab018",
+  "current_contract": "c114a643c7acdbb9352c8e1b2bcbb0b876c995b68c626c5eb49e128c2247643d",
+  "current_scoring": "277ef102c99c50c20c4b2b157aafd918fa68e73f0d8942a5bb845ab3e4e92080",
   "contract_history": [
     {
       "sha256": "d5febac3fe85c82b8687856e85b775036ef2aeb1017068404bad7305951c5ab3",
@@ -152,6 +152,58 @@
       "original_paths": [
         "lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean"
       ]
+    },
+    {
+      "bytes": 1622,
+      "original_paths": [
+        "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean\",\n    \"sha256\": \"dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:LggrDetectorRecovery:DetectorRecovery\",\n  \"symbols\": [\n    \"toOmega\",\n    \"count_transport\",\n    \"ngd_transport\",\n    \"lrgr_transport\",\n    \"failure_transport\",\n    \"recover_H2a\",\n    \"failure_partition\",\n    \"recover_H2b\",\n    \"absent_red_counts\",\n    \"egd_transport\",\n    \"pgd_transport\",\n    \"egd_partition\",\n    \"recover_H2c\",\n    \"delta_transport\",\n    \"recover_H1_aligned\",\n    \"recover_H1_copied\",\n    \"recover_H1_constants\",\n    \"copied_needs_passing_peer\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean at sha256 dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean\",\n      \"sha256\": \"dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+          "sha256": "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:LggrDetectorRecovery:DetectorRecovery",
+        "symbols": [
+          "toOmega",
+          "count_transport",
+          "ngd_transport",
+          "lrgr_transport",
+          "failure_transport",
+          "recover_H2a",
+          "failure_partition",
+          "recover_H2b",
+          "absent_red_counts",
+          "egd_transport",
+          "pgd_transport",
+          "egd_partition",
+          "recover_H2c",
+          "delta_transport",
+          "recover_H1_aligned",
+          "recover_H1_copied",
+          "recover_H1_constants",
+          "copied_needs_passing_peer"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean at sha256 dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+            "sha256": "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"
+          }
+        ]
+      },
+      "sha256": "c114a643c7acdbb9352c8e1b2bcbb0b876c995b68c626c5eb49e128c2247643d"
     }
   ],
   "scoring_history": [
@@ -256,6 +308,57 @@
       "original_paths": [
         "lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean"
       ]
+    },
+    {
+      "bytes": 1230,
+      "original_paths": [
+        "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean\",\n    \"sha256\": \"dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 126,\n    \"size_bytes\": 6006,\n    \"theorem_count\": 17,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 18\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean\",\n      \"sha256\": \"dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+          "sha256": "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 126,
+          "size_bytes": 6006,
+          "theorem_count": 17,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 18
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean",
+            "sha256": "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"
+          }
+        ]
+      },
+      "sha256": "277ef102c99c50c20c4b2b157aafd918fa68e73f0d8942a5bb845ab3e4e92080"
     }
   ]
 }
