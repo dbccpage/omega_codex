@@ -118,17 +118,17 @@ HEAVY_BUILD_COMMS: frozenset[str] = frozenset(
 )
 
 M5_CLEAN_MARKDOWN_TARGETS: tuple[str, ...] = (
-    "experiments/computation/papers/paper.md",
-    "experiments/computation/papers/paper_claim_ledger.md",
-    "experiments/computation/papers/paper_change_log.md",
-    "experiments/computation/witnessed_difference_erasure/paper.md",
-    "experiments/computation/witnessed_difference_erasure/paper_change_log.md",
+    "experiments/computation/papers/from_u0_to_computation_paper.md",
+    "experiments/computation/papers/from_u0_to_computation_paper_claim_ledger.md",
+    "experiments/computation/papers/from_u0_to_computation_paper_change_log.md",
+    "experiments/computation/papers/witnessed_difference_erasure_paper.md",
+    "experiments/computation/papers/witnessed_difference_erasure_paper_change_log.md",
     "dag/derivations/29_computation/der_signed_tensor_crossing_note.md",
     "experiments/chalmers/paper.md",
 )
 
 M5_DIFF_SCOPED_MARKDOWN_TARGETS: tuple[str, ...] = (
-    "experiments/computation/p_vs_np_and_eth_from_genesis.md",
+    "experiments/computation/papers/p_vs_np_and_eth_from_genesis.md",
     "experiments/computation/COMPUTATION_EVIDENCE_INDEX.md",
     "atlas/external_lean_sources.md",
 )
@@ -3298,7 +3298,7 @@ def verify_fi07_evidence(ctx: E2EContext, payload: dict[str, Any]) -> dict[str, 
 
     lean_p = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     rust_p = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs")
-    paper_p = ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md")
+    paper_p = ctx.repo_root.joinpath("experiments", "computation", "papers", "from_u0_to_computation_paper.md")
     require(lean_p.is_file(), f"Missing {lean_p}")
     require(rust_p.is_file(), f"Missing {rust_p}")
     require(paper_p.is_file(), f"Missing {paper_p}")
@@ -3923,6 +3923,17 @@ def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
     sources_dir = repo_root.joinpath(
         "experiments", "computation", "docs"
     )
+    papers_dir = repo_root.joinpath(
+        "experiments", "computation", "papers"
+    )
+    moved_manifest_sources = {
+        "computation_proofs.md": "computation_proofs_frozen.md",
+        "from_first_mark_to_quantum_computing.md": "from_first_mark_to_quantum_computing_frozen.md",
+        "p_vs_np_and_eth_from_genesis.md": "p_vs_np_and_eth_from_genesis_frozen.md",
+        "perplexity_p_np_2026_11_23_receipt.md": "perplexity_p_np_2026_11_23_receipt.md",
+        "pequalnp_and_external_lean_2026_11_24_receipt.md": "pequalnp_and_external_lean_2026_11_24_receipt.md",
+        "u0_to_a_bit.md": "u0_to_a_bit.md",
+    }
     m1_path = sources_dir.joinpath("SHA256_MANIFEST.json")
     m2_path = sources_dir.joinpath("ADDENDUM_SHA256_MANIFEST.json")
     require(m1_path.is_file(), f"Missing {m1_path}")
@@ -3959,7 +3970,12 @@ def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
             relative_source = Path(rel_p).relative_to(
                 "experiments/computation/from_u0_to_computation/sources"
             )
-            fpath = sources_dir.joinpath(relative_source)
+            moved_name = moved_manifest_sources.get(relative_source.as_posix())
+            fpath = (
+                papers_dir.joinpath(moved_name)
+                if moved_name is not None
+                else sources_dir.joinpath(relative_source)
+            )
             require(fpath.is_file(), f"Missing frozen source file {fpath}")
             raw = fpath.read_bytes()
             require(b"\r" not in raw, f"Frozen file {rel_p} contains CRLF")

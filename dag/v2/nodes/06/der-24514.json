@@ -24,7 +24,7 @@
     {
       "content_sha256": "a43d86627d2e138e32cb9058e19155b6a92f620448f56c8dbfa257bb4489b950",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/BoundAxioms.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/BoundAxioms.lean",
       "role": "document_reference"
     }
   ],

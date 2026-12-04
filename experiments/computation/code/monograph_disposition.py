@@ -19,31 +19,32 @@ REPO = Path(__file__).resolve().parents[3]
 REGISTER = "experiments/computation/monograph_disposition.jsonl"
 SUPPORT_MAP = "experiments/computation/monograph_support.jsonl"
 SUPPORT_CODE = "experiments/computation/code/monograph_support.py"
-LIVE = "experiments/computation/paper.md"
+PAPERS = "experiments/computation/papers/"
+LIVE = PAPERS + "paper.md"
 HISTORICAL = (
-    "experiments/computation/papers/paper.md",
-    "experiments/computation/witnessed_difference_erasure/paper.md",
+    PAPERS + "from_u0_to_computation_paper.md",
+    PAPERS + "witnessed_difference_erasure_paper.md",
 )
 INTAKE = "experiments/computation/docs/"
 POINTER = "experiments/z_jhc/README.md"
 CHAPTER_SOURCE = {
     "experiments/computation/COMPUTATION_REVIEW.md",
-    "experiments/computation/docs/u0_to_a_bit.md",
+    PAPERS + "u0_to_a_bit.md",
     "experiments/computation/docs/what_is_a_classical_computation.md",
     "experiments/computation/docs/what_is_classical_computation.md",
-    INTAKE + "fugu.md",
+    PAPERS + "fugu.md",
     INTAKE + "pfp_classical_computation/what_is_computation.md",
     INTAKE + "witnessed_internal_transition.md",
 }
 WORDING_PRESSURE = {
-    INTAKE + "chatgpt_vs_jeremy_what_is_a_computation.md",
-    INTAKE + "classical_computation_definitions.md",
-    INTAKE + "deepseek.md",
-    INTAKE + "gemini_carbon_high.md",
+    PAPERS + "chatgpt_vs_jeremy_what_is_a_computation.md",
+    PAPERS + "classical_computation_definitions.md",
+    PAPERS + "deepseek.md",
+    PAPERS + "gemini_carbon_high.md",
 }
 EXTERNAL_NOTES = {
-    "experiments/computation/docs/p_vs_np_and_eth_from_genesis.md",
-    "experiments/computation/p_vs_np_and_eth_from_genesis.md",
+    PAPERS + "p_vs_np_and_eth_from_genesis_frozen.md",
+    PAPERS + "p_vs_np_and_eth_from_genesis.md",
     "experiments/computation/sources/google_cogentic_release.json",
 }
 AXIOM_AUDITS = {
@@ -225,9 +226,11 @@ def check_rows(rows: list[dict], tracked: list[str], root: Path | None = None) -
         if extra:
             errors.append(f"not tracked: {extra[0]}")
     papers = sorted(path for path in tracked if path.rsplit("/", 1)[-1] == "paper.md")
-    expected = sorted((LIVE, *HISTORICAL))
-    if papers != expected:
-        errors.append("paper.md set is not the live manuscript plus the two historical companions")
+    if papers != [LIVE]:
+        errors.append("paper.md set is not solely the live manuscript")
+    for historical_path in HISTORICAL:
+        if historical_path not in tracked:
+            errors.append(f"missing historical manuscript {historical_path}")
     by_path = {item.get("path"): item for item in rows}
     live = by_path.get(LIVE)
     if live is None or live.get("class") != "LIVE_MANUSCRIPT":

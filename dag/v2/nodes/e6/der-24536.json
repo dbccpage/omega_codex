@@ -24,7 +24,7 @@
     {
       "content_sha256": "da3b39b3ad8f29161fafd2c8008023b3a3880f6d7eb9083ca13baf9741bd5a50",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SignedTotals.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SignedTotals.lean",
       "role": "document_reference"
     }
   ],

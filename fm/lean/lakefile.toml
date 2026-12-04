@@ -76,9 +76,8 @@ defaultFacets = ["extraDep"]
 name = "SpineReplays"
 roots = [
   "AdditiveTensorCompletion",
-  "CayleyStep",
   "DaggerObserverPairing",
-  "FiniteHermitianization",
+  "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
   "HappyMincut",
   "MatrixAdapter",
@@ -91,7 +90,18 @@ roots = [
 ]
 
 [[lean_lib]]
+name = "QuantumPhysics"
+srcDir = "sciences/physics/quantum"
+roots = ["GleasonRationalPlane"]
+
+[[lean_lib]]
 name = "SpineReferences"
+roots = []
+needs = ["SpineReferenceModules", "+GleasonRationalPlane"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "SpineReferenceModules"
 roots = [
   "ActivationScore",
   "AdmissionReplay",
@@ -271,7 +281,6 @@ roots = [
   "GleasonContinuumDevelopment",
   "GleasonContinuumShadow",
   "GleasonGaussianBridge",
-  "GleasonRationalPlane",
   "GleasonRealSphere",
   "GraphGenesis",
   "GraphTallyCohomology",
@@ -621,18 +630,19 @@ roots = [
   "Computation.SourceCoding",
   "Computation.TuringRewriting",
   "FiniteToContinuum.DyadicDualThreads",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.QiMatrixCayley",
 ]
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
-srcDir = "ImportAliases"
-roots = ["PhaseKernels.QiMatrixCayley", "WitnessedDifference.F2.DyadicSchedules"]
+srcDir = "Compatibility"
+roots = ["WitnessedDifference.F2.DyadicSchedules"]
 needs = ["CheckpointMathSources"]
 
 [[lean_lib]]
 name = "CheckpointMathSources"
 roots = [
-  "QiMatrixCayley",
   "WitnessedDifference.DyadicPresentation",
   "WitnessedDifference.DyadicSchedules",
   "WitnessedDifference.ShadowPhaseBlindDescent",

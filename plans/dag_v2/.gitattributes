@@ -1,6 +1,0 @@
-# Preserve captured planning editions and source exhibit byte for byte.
-implementation_plan*.md -text -whitespace
-plan_0*.md -text -whitespace
-implementation_plan_v2_inputs/** -text -whitespace
-source_prompt.txt -text -whitespace
-dag_heatmap_review.html -text -whitespace

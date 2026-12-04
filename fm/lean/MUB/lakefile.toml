@@ -1,0 +1,48 @@
+name = "MUBMathlib"
+srcDir = ".."
+defaultTargets = ["MUBCore", "MUBFullBridge", "MUBN6Full"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "MUBCore"
+roots = [
+  "MUB.IsolatedWall",
+  "MUB.CenterGramBridge",
+  "MUB.IsolatedLocus",
+  "MUB.QuaternionicObstructions",
+  "MUB.CenterLocus",
+  "MUB.QuaternionicMUB6",
+]
+
+[[input_file]]
+name = "compactCoverJson"
+path = "v_eq_iu_compact_cover.json"
+
+[[lean_lib]]
+name = "MUBFullBridge"
+needs = ["compactCoverJson"]
+roots = [
+  "MUB.MubBridge",
+  "MUB.HermitianSylvester",
+  "MUB.RankLift",
+  "MUB.IsolatedWallGlobal",
+  "MUB.RaysAndCharts",
+  "MUB.BraPerturbation",
+  "MUB.QuaternionicBridge",
+  "MUB.CompactCoverCore",
+  "MUB.CompactCoverGluing",
+  "MUB.CompactCoverLoader",
+  "MUB.CompactCoverData",
+  "MUB.CompactCover",
+]
+
+[[lean_lib]]
+name = "MUBN6Full"
+roots = ["MUB.MUBN6Full", "MUB.Smoke"]

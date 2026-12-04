@@ -29,7 +29,7 @@
     {
       "content_sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+      "path": "fm/lean/Archive/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
       "role": "document_reference"
     }
   ],

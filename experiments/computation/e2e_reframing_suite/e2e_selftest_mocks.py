@@ -692,15 +692,21 @@ def _stage_mock_pass_repo(
         "lean-toolchain",
         "experiments/computation/COMPUTATION_REVIEW.md",
         "experiments/computation/COMPUTATION_EVIDENCE_INDEX.md",
-        "experiments/computation/p_vs_np_and_eth_from_genesis.md",
-        "experiments/computation/from_first_mark_to_quantum_computing.md",
-        "experiments/computation/computation_proofs.md",
+        "experiments/computation/papers/p_vs_np_and_eth_from_genesis.md",
+        "experiments/computation/papers/from_first_mark_to_quantum_computing.md",
+        "experiments/computation/papers/computation_proofs.md",
+        "experiments/computation/papers/computation_proofs_frozen.md",
+        "experiments/computation/papers/from_first_mark_to_quantum_computing_frozen.md",
+        "experiments/computation/papers/p_vs_np_and_eth_from_genesis_frozen.md",
+        "experiments/computation/papers/perplexity_p_np_2026_11_23_receipt.md",
+        "experiments/computation/papers/pequalnp_and_external_lean_2026_11_24_receipt.md",
+        "experiments/computation/papers/u0_to_a_bit.md",
         "/".join(("experiments", "computation", "code", "tier1_lean_spec_spotcheck.py")),
         "experiments/computation/tier1_lean_spec_spotcheck_2026-11-26.md",
         "experiments/computation/tier1_lean_spec_spotcheck_receipt.json",
         "atlas/external_lean_sources.md",
-        "experiments/computation/witnessed_difference_erasure/paper_change_log.md",
-        "experiments/computation/witnessed_difference_erasure/paper_claim_ledger.md",
+        "experiments/computation/papers/witnessed_difference_erasure_paper_change_log.md",
+        "experiments/computation/papers/witnessed_difference_erasure_paper_claim_ledger.md",
         "fm/lean/Math/Computation/SignedSumCount.lean",
         "fm/lean/Math/Computation/StandardTapeClasses.lean",
         "lean4/OmegaCodex/WitnessedPackageComposition.lean",
@@ -889,7 +895,16 @@ def _stage_mock_pass_repo(
         "    ap.parse_args()\n"
         "    u0_dir = Path(__file__).resolve().parent.parent\n"
         "    docs_dir = u0_dir.joinpath('docs')\n"
-        "    paper = u0_dir.joinpath('papers', 'paper.md')\n"
+        "    papers_dir = u0_dir.joinpath('papers')\n"
+        "    moved_man = {\n"
+        "        'computation_proofs.md': 'computation_proofs_frozen.md',\n"
+        "        'from_first_mark_to_quantum_computing.md': 'from_first_mark_to_quantum_computing_frozen.md',\n"
+        "        'p_vs_np_and_eth_from_genesis.md': 'p_vs_np_and_eth_from_genesis_frozen.md',\n"
+        "        'perplexity_p_np_2026_11_23_receipt.md': 'perplexity_p_np_2026_11_23_receipt.md',\n"
+        "        'pequalnp_and_external_lean_2026_11_24_receipt.md': 'pequalnp_and_external_lean_2026_11_24_receipt.md',\n"
+        "        'u0_to_a_bit.md': 'u0_to_a_bit.md',\n"
+        "    }\n"
+        "    paper = papers_dir.joinpath('from_u0_to_computation_paper.md')\n"
         "    txt = paper.read_text(encoding='utf-8')\n"
         "    low = txt.lower()\n"
         "    for w in HYPE:\n"
@@ -917,7 +932,8 @@ def _stage_mock_pass_repo(
         "        man = json.loads(docs_dir.joinpath(man_name).read_text(encoding='utf-8'))\n"
         "        for f_ent in man.get('files', []):\n"
         "            rel = Path(f_ent['relative_path']).relative_to('experiments/computation/from_u0_to_computation/sources')\n"
-        "            fp = docs_dir.joinpath(rel)\n"
+        "            moved_n = moved_man.get(rel.as_posix())\n"
+        "            fp = papers_dir.joinpath(moved_n) if moved_n is not None else docs_dir.joinpath(rel)\n"
         "            if hashlib.sha256(fp.read_bytes()).hexdigest() != f_ent['sha256']:\n"
         "                raise SystemExit(1)\n"
         "    return 0\n\n"
@@ -1134,7 +1150,7 @@ def _stage_mock_pass_repo(
         serialize_json_deterministic_lf({"schema_version": "1.0.0", "total_dag_nodes": 4802})
     )
 
-    u0_dir.joinpath("paper.md").write_text(
+    u0_dir.joinpath("from_u0_to_computation_paper.md").write_text(
         "# From U0 to Computation\n\n"
         "## Ledger Bindings\n\n"
         "Tracks `U0C-01`, `U0C-29`, `U0C-40`, and `U0C-41`.\n\n"
@@ -1157,28 +1173,28 @@ def _stage_mock_pass_repo(
         "## Discovery, Projection, and Reconstruction\n\n"
         "Unifies discovery, projection, and reconstruction on shared terms. "
         "Conditional `#4-SAT` transfer gives `2^{O(n/\\sqrt{\\log n})}` with explicit `n > 10^{10,000}` and `10^8` practical-SAT disclaimers. "
-        "See [claim ledger](paper_claim_ledger.md#claim-ledger).\n",
+        "See [claim ledger](from_u0_to_computation_paper_claim_ledger.md#claim-ledger).\n",
         encoding="utf-8",
         newline="\n",
     )
-    u0_dir.joinpath("paper_claim_ledger.md").write_text(
+    u0_dir.joinpath("from_u0_to_computation_paper_claim_ledger.md").write_text(
         "# Claim Ledger\n\n"
         "| Claim ID | Section | Summary | Status | DAG | Witness | Checks |\n"
         "|---|---|---|---|---|---|---|\n"
-        "| `U0C-01` | 1 | Mark | DERIVED | DER-01 | [paper](paper.md#ledger-bindings) | clean |\n"
-        "| `U0C-29` | 5 | SignedSumCount | DERIVED | DER-193 | [paper](paper.md#ledger-bindings) | clean |\n"
-        "| `U0C-40` | 6 | Open P vs NP | OPEN | OWE-51 | [paper](paper.md#vp-and-vnp-resource-geometry) | clean |\n"
-        "| `U0C-41` | 7 | SignedTensorCrossing | DERIVED | DER-193 | [paper](paper.md#common-tensor-mechanism) | clean |\n",
+        "| `U0C-01` | 1 | Mark | DERIVED | DER-01 | [paper](from_u0_to_computation_paper.md#ledger-bindings) | clean |\n"
+        "| `U0C-29` | 5 | SignedSumCount | DERIVED | DER-193 | [paper](from_u0_to_computation_paper.md#ledger-bindings) | clean |\n"
+        "| `U0C-40` | 6 | Open P vs NP | OPEN | OWE-51 | [paper](from_u0_to_computation_paper.md#vp-and-vnp-resource-geometry) | clean |\n"
+        "| `U0C-41` | 7 | SignedTensorCrossing | DERIVED | DER-193 | [paper](from_u0_to_computation_paper.md#common-tensor-mechanism) | clean |\n",
         encoding="utf-8",
         newline="\n",
     )
-    u0_dir.joinpath("paper_change_log.md").write_text(
+    u0_dir.joinpath("from_u0_to_computation_paper_change_log.md").write_text(
         "# Change Log\n\nAdded signed tensor reframing slice on shared terms.\n",
         encoding="utf-8",
         newline="\n",
     )
 
-    eth_file = mock_repo.joinpath("experiments", "computation", "p_vs_np_and_eth_from_genesis.md")
+    eth_file = mock_repo.joinpath("experiments", "computation", "papers", "p_vs_np_and_eth_from_genesis.md")
     eth_file.write_text(
         eth_file.read_text(encoding="utf-8")
         + "\n## Conditional Sparse Cubic Transfer\n\n"
@@ -1197,14 +1213,14 @@ def _stage_mock_pass_repo(
     )
 
     mock_repo.joinpath(
-        "experiments", "computation", "witnessed_difference_erasure", "paper.md"
+        "experiments", "computation", "papers", "witnessed_difference_erasure_paper.md"
     ).write_text(
         "# Witnessed Difference Erasure\n\nCross-references signed tensor crossing reframing on shared terms.\n",
         encoding="utf-8",
         newline="\n",
     )
     wde_log = mock_repo.joinpath(
-        "experiments", "computation", "witnessed_difference_erasure", "paper_change_log.md"
+        "experiments", "computation", "papers", "witnessed_difference_erasure_paper_change_log.md"
     )
     wde_log.write_text(
         wde_log.read_text(encoding="utf-8")
@@ -1218,7 +1234,7 @@ def _stage_mock_pass_repo(
     ch_file.write_text(
         "# Chalmers Capstone\n\n"
         "Links signed tensor reframing to `CS-01` and `DER-16579` computation and readout leg "
-        "([computation monograph](../computation/papers/paper.md#common-tensor-mechanism)), "
+        "([computation monograph](../computation/papers/from_u0_to_computation_paper.md#common-tensor-mechanism)), "
         "while keeping shared matter and geometry dynamics (`SD-08D` backreaction) separate.\n",
         encoding="utf-8",
         newline="\n",
@@ -1919,7 +1935,7 @@ def run_hermetic_selftest(
             edge_mock.write_bytes(orig_edge)
 
         # 3. M_FI03: Remove lower-bound triple from [AKK22] prose in paper.md
-        paper_mock = mock_repo.joinpath("experiments", "computation", "papers", "paper.md")
+        paper_mock = mock_repo.joinpath("experiments", "computation", "papers", "from_u0_to_computation_paper.md")
         orig_paper = paper_mock.read_bytes()
         try:
             txt_p = orig_paper.decode("utf-8").replace("comparison class", "model family")
@@ -2287,8 +2303,8 @@ def run_hermetic_selftest(
 
         # 30. M_ADV_A31_P03C_COMPANION_HYGIENE: forbidden hype + legacy term in companion M5 docs
         comp_targets = [
-            mock_repo.joinpath("experiments", "computation", "p_vs_np_and_eth_from_genesis.md"),
-            mock_repo.joinpath("experiments", "computation", "papers", "paper_change_log.md"),
+            mock_repo.joinpath("experiments", "computation", "papers", "p_vs_np_and_eth_from_genesis.md"),
+            mock_repo.joinpath("experiments", "computation", "papers", "from_u0_to_computation_paper_change_log.md"),
             mock_repo.joinpath("experiments", "computation", "COMPUTATION_EVIDENCE_INDEX.md"),
             mock_repo.joinpath("atlas", "external_lean_sources.md"),
         ]
@@ -2393,7 +2409,7 @@ def run_hermetic_selftest(
 
         # 36. M_ADV_P03J2_CARD_LEDGER_LINKS_AND_FLOAT: broken link in claim card/ledger + float in receipt
         ledger_mock = mock_repo.joinpath(
-            "experiments", "computation", "papers", "paper_claim_ledger.md"
+            "experiments", "computation", "papers", "from_u0_to_computation_paper_claim_ledger.md"
         )
         rec_mock = mock_repo.joinpath(
             "experiments", "computation", "docs", "evidence", "signed_tensor_reframing_receipt.json"

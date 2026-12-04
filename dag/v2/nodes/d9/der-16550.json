@@ -30,7 +30,7 @@
     {
       "content_sha256": "7c0a1c1eb7298e42051fdf8def344269097d2f24c9de3fc9d35bf8df8e2615f1",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RuleBridge.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/RuleBridge.lean",
       "role": "document_reference"
     }
   ],

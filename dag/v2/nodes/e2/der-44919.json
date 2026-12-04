@@ -33,7 +33,7 @@
     {
       "content_sha256": "53232e3d79f40d90d4240daee38616c10d2a0ba008964c53f556e4f23d862a82",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/EndogenousFidelityGenerator.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/EndogenousFidelityGenerator.lean",
       "role": "document_reference"
     }
   ],

@@ -1,5 +1,7 @@
 # Slice 2 lean4 ownership audit
 
+The [source ownership register](../../../fm/lean/SourceTaxonomy.md) joins the Slice 2 review to the DAG, Atlas, physical transfers and exact duplicate inventory.
+
 The input is the Git tree at `37ca8550acf142eed9ef6b0f68d6805dc4382019`.
 The audit reads every tracked Lean source under `lean4` and checks its
 checkout bytes against the Git blob before scanning. The catalogue includes

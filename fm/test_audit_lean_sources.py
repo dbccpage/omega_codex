@@ -8,7 +8,23 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, lake_builds_module, scoped_sources, verify_upstream
+from audit_lean_sources import (
+    PACKAGE,
+    before_quantum_placement,
+    check_lake_roots,
+    check_mub_source_map,
+    check_nested_sources,
+    check_research_spine,
+    check_review_inputs,
+    check_source_walk,
+    checkpoint_sources,
+    current_checkpoint_path,
+    lake_builds_module,
+    lake_sources,
+    module_name,
+    scoped_sources,
+    verify_upstream,
+)
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -16,6 +32,72 @@ class CosmosAuditTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
         cls.graph_path = PACKAGE / cls.manifest["graph"]
+
+    def test_quantum_library_preserves_the_public_gleason_module(self):
+        module = "GleasonRationalPlane"
+        former = module + ".lean"
+        relative = "sciences/physics/quantum/" + former
+        location = PACKAGE / relative
+        config = (PACKAGE / "lakefile.toml").read_bytes()
+        libraries = tomllib.loads(config.decode())["lean_lib"]
+        owners = [lib for lib in libraries if lake_builds_module(lib, module)]
+        self.assertEqual([lib["name"] for lib in owners], ["QuantumPhysics"])
+        self.assertEqual(lake_sources(PACKAGE, owners)[module], location)
+        self.assertEqual(module_name(relative), module)
+        self.assertEqual(current_checkpoint_path(former), relative)
+        binding = self.manifest["files"]["spine/sources/lean4/Tfqm/" + former]
+        self.assertEqual(hashlib.sha256(location.read_bytes()).hexdigest(), binding["flat_sha256"])
+        self.assertFalse((PACKAGE / former).exists())
+        aggregate = next(lib for lib in libraries if lib["name"] == "SpineReferences")
+        self.assertEqual(aggregate["needs"], ["SpineReferenceModules", "+GleasonRationalPlane"])
+        old = tomllib.loads(before_quantum_placement(config).decode())["lean_lib"]
+        old_spine = next(lib for lib in old if lib["name"] == "SpineReferences")
+        new_spine = next(lib for lib in libraries if lib["name"] == "SpineReferenceModules")
+        self.assertEqual(set(old_spine["roots"]), set(new_spine["roots"]) | {module})
+        with self.assertRaisesRegex(ValueError, "SpineReferences"):
+            before_quantum_placement(config.replace(
+                b'"SpineReferenceModules", "+GleasonRationalPlane"', b'"SpineReferenceModules"'
+            ))
+
+    def test_checkpoint_rejects_a_second_flat_measurement_source(self):
+        former = "GleasonRationalPlane.lean"
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            source = package / current_checkpoint_path(former)
+            source.parent.mkdir(parents=True)
+            source.write_text("theorem main : True := trivial\n")
+            (package / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "QuantumPhysics"\nsrcDir = "sciences/physics/quantum"\n'
+                'roots = ["GleasonRationalPlane"]\n'
+            )
+            recorded = {source.relative_to(package).as_posix(): former}
+            self.assertEqual(checkpoint_sources(package, recorded), {former: source})
+            for shadow in (source.read_text(), "theorem divergent : True := trivial\n"):
+                (package / former).write_text(shadow)
+                with self.assertRaisesRegex(ValueError, "Multiple FM sources for GleasonRationalPlane"):
+                    checkpoint_sources(package, recorded)
+
+    def test_root_and_checkpoint_share_the_reviewed_cayley_sources(self):
+        root = PACKAGE.parents[1]
+        moves = json.loads((root / "dag/derivations/lean_receipt_relocations.json").read_bytes())
+        for name, checkpoint_path in (("CayleyStep", "CayleyStep.lean"),
+                                      ("QiMatrixCayley", "PhaseKernels/QiMatrixCayley.lean")):
+            module = "PhaseKernels." + name
+            old_root = "lean4/PhaseKernels/" + name + ".lean"
+            canonical = "fm/lean/Math/PhaseKernels/" + name + ".lean"
+            with self.subTest(module=module):
+                for old in (old_root, "fm/lean/" + checkpoint_path):
+                    self.assertEqual(moves[old], canonical)
+                    self.assertFalse((root / old).exists(), old)
+                if name == "QiMatrixCayley":
+                    self.assertEqual(moves["fm/lean/QiMatrixCayley.lean"], canonical)
+                    self.assertFalse((PACKAGE / "QiMatrixCayley.lean").exists())
+                    self.assertFalse((PACKAGE / "ImportAliases" / checkpoint_path).exists())
+                for package in (root, PACKAGE):
+                    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+                    owners = [lib for lib in libs if lake_builds_module(lib, module)]
+                    self.assertEqual(len(owners), 1)
+                    self.assertEqual(lake_sources(package, owners)[module], root / canonical)
 
     def test_u1_target_builds_every_registered_proof(self):
         config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
@@ -115,19 +197,93 @@ class CosmosAuditTests(unittest.TestCase):
                         check_nested_sources(package)
                     path.unlink()
 
+    def test_mub_full_bridge_uses_its_own_root_and_the_registered_shared_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            shared = package / "MUB/Example.lean"
+            shared.parent.mkdir(parents=True)
+            shared.touch()
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.Example"]\n'
+            )
+            bridge = package / "MUB"
+            local = bridge / "MubBridge.lean"
+            local.parent.mkdir(parents=True, exist_ok=True)
+            local.touch()
+            manifest = bridge / "lakefile.toml"
+            config = ('[[lean_lib]]\nname = "MUBFullBridge"\nroots = ["MubBridge"]\n'
+                      '[[lean_lib]]\nname = "MUBCore"\nsrcDir = ".."\nroots = ["MUB.Example"]\n')
+            manifest.write_text(config)
+            check_nested_sources(package)
+            manifest.write_text(config.replace('srcDir = ".."', 'srcDir = "."'))
+            with self.assertRaisesRegex(ValueError, "must reuse the registered source for MUB.Example"):
+                check_nested_sources(package)
+            manifest.write_text(config)
+            local.with_name("Unregistered.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
+                check_nested_sources(package)
+
     def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm/lean"
-            isolated = package / "MUBN6Full"
+            isolated = package / "MUB"
             isolated.mkdir(parents=True)
             (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Example"\n')
             with self.assertRaisesRegex(ValueError, "Example.lean"):
                 check_nested_sources(package)
             (isolated / "Example.lean").touch()
             check_nested_sources(package)
-            (isolated / "Extra.lean").touch()
+            extra = isolated / "Extra.lean"
+            extra.touch()
             with self.assertRaisesRegex(ValueError, "Extra.lean"):
                 check_nested_sources(package)
+            extra.unlink()
+            stray = package / "MUBN6Full" / "Example.lean"
+            stray.parent.mkdir(parents=True)
+            stray.touch()
+            with self.assertRaisesRegex(ValueError, "MUBN6Full/Example.lean"):
+                check_nested_sources(package)
+
+    def test_isolated_root_must_be_buildable_in_its_own_library(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp) / "fm/lean"
+            isolated = package / "MUB"
+            isolated.mkdir(parents=True)
+            (isolated / "Example.lean").touch()
+            manifest = isolated / "lakefile.toml"
+            manifest.write_text('[[lean_lib]]\nname = "Example"\nglobs = []\n')
+            with self.assertRaisesRegex(ValueError, "cannot build its declared root Example"):
+                check_nested_sources(package)
+            manifest.write_text('[[lean_lib]]\nname = "Example"\n')
+            check_nested_sources(package)
+            manifest.write_text('srcDir = "Sources"\n[[lean_lib]]\nname = "Example"\n')
+            with self.assertRaisesRegex(ValueError, "misplaced Mathlib MUB source"):
+                check_nested_sources(package)
+            (isolated / "Sources").mkdir()
+            (isolated / "Example.lean").rename(isolated / "Sources/Example.lean")
+            with self.assertRaisesRegex(ValueError, "misplaced Mathlib MUB source"):
+                check_nested_sources(package)
+
+    def test_core_library_globs_cannot_claim_a_nested_mathlib_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            package = root / "fm/lean"
+            isolated = package / "MUB"
+            isolated.mkdir(parents=True)
+            (isolated / "Smoke.lean").touch()
+            (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Smoke"\n')
+            for manifest, directory in [(root / "lakefile.toml", "fm/lean"), (package / "lakefile.toml", ".")]:
+                with self.subTest(manifest=manifest):
+                    library = f'[[lean_lib]]\nname = "Shadow"\nsrcDir = "{directory}"\nroots = []\n'
+                    manifest.write_text(library + 'globs = ["MUB.*"]\n')
+                    with self.assertRaisesRegex(ValueError, r"Shadow claims isolated source .* as MUB\.Smoke"):
+                        check_nested_sources(package)
+                    # The same wildcard under a different source directory owns a different file.
+                    manifest.write_text(library.replace(f'srcDir = "{directory}"', 'srcDir = "Elsewhere"')
+                                        + 'globs = ["MUB.*"]\n')
+                    check_nested_sources(package)
+                    manifest.unlink()
 
     def test_flat_mub_pairing_matches_its_published_import(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -136,15 +292,15 @@ class CosmosAuditTests(unittest.TestCase):
             flat = package / "MUB/SzollosiLaurentPairing.lean"
             flat.parent.mkdir(parents=True)
             flat.write_text("def pairing := 1")
-            published = repo / "lean4/Tfqm/SzollosiLaurentPairing.lean"
+            published = package / "Compatibility/Tfqm/SzollosiLaurentPairing.lean"
             published.parent.mkdir(parents=True)
             published.write_text("def pairing := 2")
             (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "MUBPairingSource"\nsrcDir = "lean4"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n'
+                '[[lean_lib]]\nname = "MUBPairingImplementation"\nsrcDir = "fm/lean"\nroots = ["MUB.SzollosiLaurentPairing"]\n\n[[lean_lib]]\nname = "MUBPairingSource"\nsrcDir = "fm/lean/Compatibility"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n'
             )
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
                 check_nested_sources(package)
-            published.write_bytes(flat.read_bytes())
+            published.write_text("import MUB.SzollosiLaurentPairing\n")
             manifest = repo / "lakefile.toml"
             pairing = manifest.read_text()
             for claim in ('roots = ["Tfqm.SzollosiLaurentPairing"]', 'roots = ["Tfqm"]', 'globs = "Tfqm.+"'):

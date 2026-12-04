@@ -1320,6 +1320,94 @@ mod tests {
     }
 
     #[test]
+    fn f6_symbolic_laurent_rejects_i8_and_i64_wrap_and_handles_symmetric_unpruned_zeros() {
+        let mono = |exp: (i8, i8, i8, i8), coeff: (i64, i64)| Laurent4ZOmega::from([(exp, coeff)]);
+        let empty_basis = || -> [[Laurent4ZOmega; 6]; 6] {
+            std::array::from_fn(|_| std::array::from_fn(|_| Laurent4ZOmega::new()))
+        };
+
+        // 1. Full 6x6 i8-wrap witness: shared_col = [x_1^{-100}, x_1^{56}, 1, 1, 1, 1],
+        //    cross_col = [x_1^{100}, -1, 0, 0, 0, 0]. Exact cross inner products are
+        //    x_1^{200} - x_1^{-56} and x_1^{-200} - x_1^{56} (both nonzero, unlike mod-256 i8 wrap).
+        let shared_col: [Laurent4ZOmega; 6] = [
+            mono((-100, 0, 0, 0), (1, 0)),
+            mono((56, 0, 0, 0), (1, 0)),
+            mono((0, 0, 0, 0), (1, 0)),
+            mono((0, 0, 0, 0), (1, 0)),
+            mono((0, 0, 0, 0), (1, 0)),
+            mono((0, 0, 0, 0), (1, 0)),
+        ];
+        let cross_col: [Laurent4ZOmega; 6] = [
+            mono((100, 0, 0, 0), (1, 0)),
+            mono((0, 0, 0, 0), (-1, 0)),
+            Laurent4ZOmega::new(),
+            Laurent4ZOmega::new(),
+            Laurent4ZOmega::new(),
+            Laurent4ZOmega::new(),
+        ];
+        let wrap_basis: [[Laurent4ZOmega; 6]; 6] = [
+            shared_col.clone(),
+            shared_col.clone(),
+            shared_col,
+            cross_col.clone(),
+            cross_col.clone(),
+            cross_col,
+        ];
+        assert_eq!(
+            check_f6_symbolic_laurent_obstruction(&wrap_basis, &wrap_basis),
+            (true, false)
+        );
+        assert_eq!(
+            laurent4_inner_product(&wrap_basis[0], &wrap_basis[3]),
+            Laurent4Product::from([
+                ((200, 0, 0, 0), (BigInt::from(1), BigInt::from(0))),
+                ((-56, 0, 0, 0), (BigInt::from(-1), BigInt::from(0))),
+            ])
+        );
+        assert_eq!(
+            laurent4_inner_product(&wrap_basis[3], &wrap_basis[0]),
+            Laurent4Product::from([
+                ((-200, 0, 0, 0), (BigInt::from(1), BigInt::from(0))),
+                ((56, 0, 0, 0), (BigInt::from(-1), BigInt::from(0))),
+            ])
+        );
+
+        // 2. (1i64 << 32) multiplication-wrap witness: exact cross-block inner product is 2^64 != 0.
+        let mut mul_a = empty_basis();
+        let mut mul_b = empty_basis();
+        mul_a[0][0] = mono((0, 0, 0, 0), (1i64 << 32, 0));
+        mul_b[3][0] = mono((0, 0, 0, 0), (1i64 << 32, 0));
+        assert_eq!(
+            laurent4_inner_product(&mul_a[0], &mul_b[3]),
+            Laurent4Product::from([((0, 0, 0, 0), (BigInt::from(1u128 << 64), BigInt::from(0)))])
+        );
+        assert!(!check_f6_symbolic_laurent_obstruction(&mul_a, &mul_b).1);
+
+        // 3. (0, i64::MIN) conjugate witness in Z[omega]: conj(-2^63 * omega) = 2^63 + 2^63 * omega.
+        let mut conj_a: [Laurent4ZOmega; 6] = std::array::from_fn(|_| Laurent4ZOmega::new());
+        let mut conj_one: [Laurent4ZOmega; 6] = std::array::from_fn(|_| Laurent4ZOmega::new());
+        conj_a[0] = mono((i8::MIN, 0, 0, 0), (0, i64::MIN));
+        conj_one[0] = mono((0, 0, 0, 0), (1, 0));
+        let two_63 = BigInt::from(1u128 << 63);
+        assert_eq!(
+            laurent4_inner_product(&conj_a, &conj_one),
+            Laurent4Product::from([((128, 0, 0, 0), (two_63.clone(), two_63))])
+        );
+        assert_eq!(
+            laurent4_inner_product(&conj_a, &conj_a),
+            Laurent4Product::from([((0, 0, 0, 0), (BigInt::from(1u128 << 126), BigInt::from(0)))])
+        );
+
+        // 4. Symmetric unpruned (0, 0) entry on one side of a matching symbolic F_6 chart pair.
+        let sym_a = build_f6_chart_symbolic_laurent(false);
+        let mut sym_b = build_f6_chart_symbolic_laurent(true);
+        sym_b[0][0].insert((1, 0, 0, 0), (0, 0));
+        sym_b[3][0].insert((0, 1, 0, 0), (0, 0));
+        assert_eq!(check_f6_symbolic_laurent_obstruction(&sym_a, &sym_b), (true, true));
+        assert_eq!(check_f6_symbolic_laurent_obstruction(&sym_b, &sym_a), (true, true));
+    }
+
+    #[test]
     fn f6_symbolic_laurent_negative_control_detects_lower_right_sign_perturbation() {
         let sym1 = build_f6_chart_symbolic_laurent(false);
         let mut sym2 = build_f6_chart_symbolic_laurent(true);
@@ -1374,4 +1462,27 @@ mod tests {
             [4_000_000_000_000_000_000, 6, 6]
         ));
     }
+
+    #[test]
+    fn combinatorics_mub_operator_configuration_prime_vs_composite_contrast() {
+        use engine_combinatorics::mub_configurations::{MubConfigError, MubOperatorConfiguration};
+
+        for p in [2usize, 3, 5, 7, 11, 13] {
+            let cfg = MubOperatorConfiguration::canonical_prime(p)
+                .unwrap_or_else(|e| panic!("canonical_prime({p}) failed: {e}"));
+            assert_eq!(cfg.dim(), p);
+            assert_eq!(cfg.num_bases(), p + 1);
+            assert!(cfg.is_complete());
+            let total_ops: usize = cfg.bundles().iter().map(Vec::len).sum();
+            assert_eq!(total_ops, p * p - 1);
+        }
+
+        for d in [4usize, 6, 9, 10] {
+            assert_eq!(
+                MubOperatorConfiguration::canonical_prime(d),
+                Err(MubConfigError::InvalidDimension)
+            );
+        }
+    }
 }
+

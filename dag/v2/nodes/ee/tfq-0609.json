@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/Factorization/ShortTimeJets.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.Factorization.ShortTimeJets",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_short_time_jets_verification.json",

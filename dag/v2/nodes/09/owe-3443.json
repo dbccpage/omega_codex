@@ -3,7 +3,7 @@
     {
       "content_sha256": "cdeeede50c899a8ff20262213c0e5d441fb004fb8a7952c1e7e8ac59fce1ecc9",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4/LpStrictConvexity.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4/LpStrictConvexity.lean",
       "role": "document_reference"
     },
     {

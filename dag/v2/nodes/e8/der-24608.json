@@ -24,7 +24,7 @@
     {
       "content_sha256": "8d394dec235cb6b21c34720f4422ddd6c4cf95b8d48dbcfdbb49c5c4377a029b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpDuality.lean",
+      "path": "fm/lean/Archive/RecoveredSources/L1NativeCohomology/L1cLpDuality.lean",
       "role": "document_reference"
     }
   ],

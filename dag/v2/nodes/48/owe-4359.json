@@ -3,7 +3,7 @@
     {
       "content_sha256": "54eb7a815ed7e6db69c45d765eb12d087f5ed0e4b4308aa27adae88e1c97c1ae",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/GrammarCeiling.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/GrammarCeiling.lean",
       "role": "document_reference"
     },
     {

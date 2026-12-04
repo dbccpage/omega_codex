@@ -3,7 +3,7 @@
     {
       "content_sha256": "093a78e4295db87030789e22bc4c890065cbbac6f16e8c9742b2f68f57262e3f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CoherenceTheorems.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CoherenceTheorems.lean",
       "role": "document_reference"
     },
     {

@@ -155,7 +155,8 @@ theorem unarySep_iff (r : Regime) (i j : Nat) :
   · rintro ⟨f, hf, h1, h2⟩; exact ⟨f, List.mem_range.1 hf, h1, h2⟩
 
 instance (r : Regime) (i j : Nat) : Decidable (UnarySep r i j) :=
-  decidable_of_iff _ (unarySep_iff r i j).symm
+  @decidable_of_iff _ _ (unarySep_iff r i j).symm
+    (@List.decidableBEx Nat _ (fun _ => inferInstance) (List.range r.forms.length))
 
 /-- Neither direction is told apart. -/
 def Collapsed (r : Regime) (i j : Nat) : Prop :=

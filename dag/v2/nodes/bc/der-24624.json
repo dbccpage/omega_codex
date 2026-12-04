@@ -25,7 +25,7 @@
     {
       "content_sha256": "a24959ada58dcd1745b874ebc802cd731153a51139bbc40b7d2857e28d9aa679",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivation.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivation.lean",
       "role": "document_reference"
     }
   ],

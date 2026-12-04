@@ -184,7 +184,7 @@ def _cf_07(ctx: E2EContext) -> dict[str, Any]:
     require_eq(payload["nonneg_rank_sum_lower_bound"], 64, "Nonnegative rank sum >= 64")
     certs = extract_certificates_summary(payload)
     prose = markdown_prose_preserving_lines(
-        ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md").read_text(
+        ctx.repo_root.joinpath("experiments", "computation", "papers", "from_u0_to_computation_paper.md").read_text(
             encoding="utf-8"
         )
     )
@@ -257,7 +257,7 @@ def _cf_12(ctx: E2EContext) -> dict[str, Any]:
     require_eq(lad1["unsplit_min_ops"], oc["unsplit"]["min_ops"], "Ladder2x2 unsplit 272")
     require_eq(lad1["branch_arith_ops"], oc["branch_arith_ops"], "Ladder2x2 branch ops 10304")
     prose = markdown_prose_preserving_lines(
-        ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md").read_text(
+        ctx.repo_root.joinpath("experiments", "computation", "papers", "from_u0_to_computation_paper.md").read_text(
             encoding="utf-8"
         )
     )
@@ -314,7 +314,7 @@ def _cf_15(ctx: E2EContext) -> dict[str, Any]:
     )
     require_eq(pr["bad_declarations"], [], "Zero Classical.choice in SignedTensorReframing")
     prose = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     ).read_text(encoding="utf-8")
     require_eq(check_pseudometric_separation_fence(prose), [], "Pseudometric separation fence")
     return {"zero_choice": True, "zero_nonsep_found": True}
@@ -372,7 +372,7 @@ def _cf_18(ctx: E2EContext) -> dict[str, Any]:
     require(db["dedup_00"]["cnf_nodup"] is True, "dedup_00.cnf_nodup is True")
     require_eq(db["dedup_00"]["signed_sum"], od["dedup_00"]["signed_sum"], "[[0,0]] deduplicated S=0")
     ledger_p = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper_claim_ledger.md"
     )
     require(ledger_p.is_file(), f"Missing {ledger_p}")
     require_eq(validate_markdown_relative_links(ctx.repo_root, ledger_p), [], "Ledger relative links")
@@ -406,7 +406,7 @@ def _cf_19(ctx: E2EContext) -> dict[str, Any]:
 def _cf_20(ctx: E2EContext) -> dict[str, Any]:
     ch_path = ctx.repo_root.joinpath("experiments", "chalmers", "paper.md")
     u0_path = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     )
     require_eq(validate_markdown_relative_links(ctx.repo_root, ch_path), [], "Chalmers links")
     require_eq(validate_markdown_relative_links(ctx.repo_root, u0_path), [], "U0 links")
@@ -495,10 +495,10 @@ def _cf_24(ctx: E2EContext) -> dict[str, Any]:
         ctx, ctx.repo_root.joinpath(*rel_card.split("/")), rel_card
     )
     ledger_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper_claim_ledger.md"
     ).read_text(encoding="utf-8")
     paper_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     ).read_text(encoding="utf-8")
     for m_id in ("U0C-01", "U0C-29", "U0C-40", "U0C-41"):
         require(m_id in ledger_txt and m_id in paper_txt, f"Claim {m_id} tied between ledger and paper")
@@ -507,7 +507,7 @@ def _cf_24(ctx: E2EContext) -> dict[str, Any]:
 
 def _cf_25(ctx: E2EContext) -> dict[str, Any]:
     paper_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     ).read_text(encoding="utf-8")
     prose = markdown_prose_preserving_lines(paper_txt)
     require(

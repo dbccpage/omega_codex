@@ -1,0 +1,414 @@
+{
+  "schema_version": "1.0.0",
+  "authority_effect": "None",
+  "program": "experiments/mub_derivations",
+  "baseline_git_head": "989e849756",
+  "merged_prs": [848, 881, 892, 900, 901, 903],
+  "related_dags": [
+    "experiments/product_paper_ripper/mub6_classification/2_dag.json",
+    "experiments/mub_derivations/mub6/research/mub6_roadmap.md",
+    "experiments/mub_derivations/inventory/dag_nodes.tsv"
+  ],
+  "target_question": "Establish N(6) = 3 (equivalently N(6) < 4 given certified N(6) >= 3) and extract experiments/mub_derivations as a standalone Apache-2.0 / CC BY 4.0 dual-language (Rust + Python + Lean 4) repository.",
+  "nodes": [
+    {
+      "id": "DAG-01",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-01", "MUB-19", "MUB-23"],
+      "title": "Constructive complex MUB triplets in dimension six (N(6) >= 3)",
+      "holds_on": [
+        "Standard complex inner product on C^6",
+        "Exact cyclotomic ring Z[zeta_6] for F_2 x F_3 / Tao triple T_0 and unit-modulus circulant phases for Szollosi family"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/OpenAIFiniteBridge.lean",
+        "fm/lean/MUB/TensorComposition.lean",
+        "fm/lean/MUB/TwoCirculant.lean",
+        "code/rust/math/mub/openai_bridge.rs",
+        "experiments/mub_derivations/code/python/mub_invariant_systems.py"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "DAG-02",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-04"],
+      "title": "Agreement margin exclusion bridge (m(T) > 1/6 excludes a fourth unbiased basis)",
+      "holds_on": [
+        "Three orthonormal bases of C^6",
+        "Fourth unit vector v unbiased to all 18 basis rays satisfies p_{Bj}(v) = 1/6 and C_T(v) = 1/6"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/AgreementMargin.lean",
+        "code/rust/math/mub/agreement.rs"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "DAG-03",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-01", "MUB-08"],
+      "title": "Isolated Tao triple wall m(T_0) = (24 - sqrt(6))/120 > 1/6, 72 attaining rays, and 177-box first-quadrant cover",
+      "holds_on": [
+        "Tao isolated triple T_0 over Z[zeta_6]",
+        "441x441 Gram ratio bounds checked in zero-float Rust and conditional core-only Lean bridges"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/IsolatedWall.lean",
+        "fm/lean/MUB/IsolatedLocus.lean",
+        "code/rust/math/mub/isolated_wall.rs",
+        "code/rust/math/mub/published_ratios.rs",
+        "code/rust/math/mub/isolated_locus.rs"
+      ],
+      "depends_on": ["DAG-01"]
+    },
+    {
+      "id": "DAG-04",
+      "kind": "certificate",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-02", "MUB-16"],
+      "title": "Szollosi center T_1 Bareiss Gram proof and continuous family floor m(T) >= E_- > 6671528671451 / 39062500000000 > 1/6",
+      "holds_on": [
+        "Two-parameter Szollosi family on the closed fundamental sector",
+        "Hydrated T1-center-proof.zip and family-minimum.zip replayed in zero-float Rust"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/CenterLocus.lean",
+        "fm/lean/MUB/CenterGramBridge.lean",
+        "code/rust/math/mub/t1_center_gram.rs",
+        "code/rust/math/mub/family_bounds.rs",
+        "experiments/product_paper_ripper/one_equator_three_axes/evidence/center-integer.json"
+      ],
+      "depends_on": ["DAG-01"]
+    },
+    {
+      "id": "DAG-05",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-06"],
+      "title": "800-corner invariant separation of F_6 and S_6 plus 225 cross-ratio mod-24 phase-invariant spectra",
+      "holds_on": [
+        "Unnormalized order-six complex Hadamard representatives over Z[zeta_6] / Z[zeta_24]",
+        "400 unordered 3x3 corners per matrix and 225 2x2 cross-ratio quartets modulo 24"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/ExceptionalCorners.lean",
+        "code/rust/math/mub/exceptional_corners.rs",
+        "experiments/product_paper_ripper/mub6_classification/8_checks.py"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "DAG-06",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-05", "MUB-18"],
+      "title": "Universal odd-dilation two-circulant character cancellation and Jaswal Appendix A.2 Exception #3",
+      "holds_on": [
+        "Signed adjoint two-circulant block form with six unit-modulus phases",
+        "Odd integer dilation m (with 3 not dividing m on F^T(x,y))"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/TwoCirculant.lean",
+        "fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean",
+        "code/rust/math/mub/two_circulant.rs",
+        "code/rust/math/mub/jaswal_appendix_a2.rs"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "DAG-07",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-11", "MUB-12", "MUB-19", "MUB-20", "MUB-21", "MUB-22", "MUB-23", "MUB-24"],
+      "title": "Imported OpenAI Lean upper bound N(6) <= 5 and core-only finite bridges",
+      "holds_on": [
+        "Standard complex Hilbert space of dimension six",
+        "Finite algebraic bridge hypotheses in OpenAIFiniteBridge.lean"
+      ],
+      "evidence_paths": [
+        "fm/lean/Math/Analysis/MutuallyUnbiased/Results/Bounds.lean",
+        "fm/lean/MUB/OpenAIFiniteBridge.lean",
+        "fm/lean/MUB/PrimePowerOddChar.lean",
+        "fm/lean/MUB/SmallDimensionMUB.lean",
+        "fm/lean/MUB/TaoLaurentRing.lean",
+        "fm/lean/MUB/CombinatorialGluing.lean"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "DAG-08",
+      "kind": "firewall",
+      "status": "ENFORCED",
+      "claim_ids": ["MUB-09", "MUB-25"],
+      "title": "Quarantine of R6 (L=2 defect proxy) and R7 (coordinate sampling) as NOT_A_CERTIFICATE",
+      "holds_on": [
+        "Explicit counterexamples showing truncated defect proxies and finite point samples cannot certify continuum nonexistence"
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/paper_claim_ledger.md",
+        "experiments/mub_derivations/mub6/research/mub6_roadmap.md",
+        "code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "CT-01",
+      "kind": "audit",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-03"],
+      "upstream_refs": ["CT-account"],
+      "title": "Cardenes Wuttig-Tindall 2,775 seed-ID scope audit and 383,829-cell Fourier-shell receipt check",
+      "holds_on": [
+        "Retained balls.tsv, seed-summary.json, and fourier-shell.json digests at NoFourMUBS commit ab10f340db18562797139a8e8cd2abc72aaf9fb4"
+      ],
+      "evidence_paths": [
+        "experiments/product_paper_ripper/mub6_classification/8_checks.py",
+        "experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv",
+        "experiments/product_paper_ripper/mub6_classification/evidence/seed-summary.json",
+        "experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json"
+      ],
+      "depends_on": ["DAG-05"]
+    },
+    {
+      "id": "NEXT-CT-1",
+      "kind": "milestone",
+      "status": "PARTIAL",
+      "claim_ids": ["MUB-03"],
+      "upstream_refs": ["CT-class"],
+      "title": "Seed 2312 passed the upstream verifier and invalid-leaf control; independent Rust replay remains open",
+      "holds_on": [
+        "Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations",
+        "Negative control mutating a valid leaf and confirming verifier refusal"
+      ],
+      "evidence_paths": ["experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json"],
+      "depends_on": ["CT-01"]
+    },
+    {
+      "id": "NEXT-CT-2",
+      "kind": "milestone",
+      "status": "OPEN",
+      "claim_ids": ["MUB-03"],
+      "upstream_refs": ["CT-class"],
+      "title": "Replay all 402 CWT subdivision trees (2,775 seed balls) and recompute all 383,829 Fourier-shell cells locally",
+      "holds_on": [
+        "Zero unresolved leaves across all 402 trees and all 383,829 shell cells under exact rational/interval arithmetic"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["NEXT-CT-1"]
+    },
+    {
+      "id": "NEXT-CT-3",
+      "kind": "theorem",
+      "status": "OPEN",
+      "claim_ids": ["MUB-03"],
+      "upstream_refs": ["CT-reconstruction", "CT-connected", "CT-atlas"],
+      "title": "Certify CWT 4-phase reconstruction, non-Tao quotient connectedness, and seed-ball + Fourier chart coverage",
+      "holds_on": [
+        "Strict-corner hypotheses away from F_6 and S_6",
+        "Interval chart handoffs covering the connected non-Tao component"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["NEXT-CT-2", "DAG-05"]
+    },
+    {
+      "id": "J-01",
+      "kind": "audit",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-03"],
+      "upstream_refs": ["J-partition"],
+      "title": "Jaswal 1,565 surviving ID partition across 9 deposited lists",
+      "holds_on": [
+        "Deposited jaswal-assembly-lists.zip under CC BY 4.0"
+      ],
+      "evidence_paths": [
+        "experiments/product_paper_ripper/mub6_classification/8_checks.py",
+        "experiments/product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip"
+      ],
+      "depends_on": ["DAG-06"]
+    },
+    {
+      "id": "OPT-J-1",
+      "kind": "milestone",
+      "status": "DEFERRED",
+      "claim_ids": ["MUB-03"],
+      "upstream_refs": ["J-clock", "J-cover", "J-class"],
+      "title": "Optional backup route: replay Jaswal 8,630 seed cover certificates and order-3 clock characterization",
+      "holds_on": [
+        "Only needed if Route CT or Route W encounters an unresolved gap"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["J-01"]
+    },
+    {
+      "id": "W-01",
+      "kind": "certificate_engine",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-10", "MUB-25"],
+      "title": "Standalone Apache-2.0 zero-float mub_n6_cover certifier, isolated Lean MUBN6Full package, and six-seed DitaTorus replay",
+      "holds_on": [
+        "Exact rational interval arithmetic over [0,1]^12 and explicit tile-vs-full-domain separation"
+      ],
+      "evidence_paths": [
+        "code/rust/math/mub_n6_cover/src/lib.rs",
+        "fm/lean/MUB/MUBN6Full.lean"
+      ],
+      "depends_on": ["DAG-05"]
+    },
+    {
+      "id": "NEXT-W-1",
+      "kind": "milestone",
+      "status": "OPEN",
+      "claim_ids": ["MUB-03", "MUB-25"],
+      "upstream_refs": ["G1"],
+      "title": "Close Roadmap G1 parameterization coverage and emit a full-domain CoverCertificate verified by MUBN6Full",
+      "holds_on": [
+        "Every complex Hadamard pair in C^6 maps into the covered parameter domain or certified exceptional corners"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["W-01"]
+    },
+    {
+      "id": "GOAL-EXH",
+      "kind": "convergence_gate",
+      "status": "OPEN_GATE",
+      "claim_ids": ["MUB-03"],
+      "title": "Exhaustive C^6 triplet classification or direct quartet nonextension cover (satisfied by ANY ONE of NEXT-CT-3, NEXT-W-1, or OPT-J-1)",
+      "holds_on": [
+        "Disjunctive closure: at least one complete moduli/subdivision route replayed from source equations without R6/R7 heuristics"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["NEXT-CT-3", "NEXT-W-1", "OPT-J-1"],
+      "dependency_mode": "any_one_route_suffices"
+    },
+    {
+      "id": "GOAL-N6-EQ-3",
+      "kind": "main_theorem",
+      "status": "TARGET",
+      "claim_ids": ["MUB-01", "MUB-02", "MUB-03", "MUB-04", "MUB-16"],
+      "title": "Maximum mutually unbiased bases in complex dimension six is N(6) = 3",
+      "holds_on": [
+        "Constructive existence N(6) >= 3 (DAG-01)",
+        "Strict floor m(T) > 1/6 on T_0 (DAG-03) and continuous Szollosi family (DAG-04) bridged via DAG-02",
+        "Exhaustive triplet coverage or direct quartet exclusion (GOAL-EXH)"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["DAG-01", "DAG-02", "DAG-03", "DAG-04", "GOAL-EXH"]
+    },
+    {
+      "id": "H6-01",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-07"],
+      "title": "Constructive right-quaternionic quartet in H^6 (N_H(6) >= 4)",
+      "holds_on": [
+        "Right quaternionic Hilbert inner product and Erlwein's explicit four bases"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/QuaternionicMUB6.lean",
+        "code/rust/math/mub/quaternionic_quartet.rs"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "H6-02",
+      "kind": "certificate",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-07", "MUB-17"],
+      "title": "384 isolated unbiased ray obstructions and 40,922-interval full-circle v = iu compact cover in H^6",
+      "holds_on": [
+        "384 certified isolated rays and equal-sign v = iu circle pair on S^1"
+      ],
+      "evidence_paths": [
+        "code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs",
+        "fm/lean/MUB/QuaternionicObstructions.lean",
+        "fm/lean/MUB/MubBridge.lean"
+      ],
+      "depends_on": ["H6-01"]
+    },
+    {
+      "id": "H6-03",
+      "kind": "milestone",
+      "status": "OPEN",
+      "claim_ids": ["MUB-07", "MUB-17"],
+      "title": "Opposite-sign / mixed circle-pair obstructions and global unbiased ray classification in H^6",
+      "holds_on": [
+        "Remaining circle-pair loci and unclassified unbiased rays outside the 384+8 catalog"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["H6-02"]
+    },
+    {
+      "id": "D10-01",
+      "kind": "theorem",
+      "status": "CERTIFIED",
+      "claim_ids": ["MUB-08", "MUB-13", "MUB-14", "MUB-15"],
+      "title": "Dimension-ten stationary wall 0.977554..., 72,000-element Clifford stabilizer, Z_6^2 Weyl cap, and d=12->24 lift",
+      "holds_on": [
+        "Named 2x5 product basis triple in C^10, 460-digit Newton precision, product Clifford group, and Pauli code sector"
+      ],
+      "evidence_paths": [
+        "fm/lean/MUB/DimensionTenStabilizer.lean",
+        "fm/lean/MUB/WeylHeisenbergD6.lean"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "REFAC-00",
+      "kind": "deliverable",
+      "status": "COMPLETE",
+      "claim_ids": [],
+      "title": "M5 unified monograph, 25-claim ledger, attribution/license register, and 429-entry disposition ledger",
+      "holds_on": [
+        "100% SHA-256 reconciliation across 429 live entries and 607 historical PIN manifest rows"
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/paper.md",
+        "experiments/mub_derivations/paper_claim_ledger.md",
+        "experiments/mub_derivations/ATTRIBUTION_AND_LICENSES.md",
+        "experiments/mub_derivations/monograph_disposition.jsonl"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "REFAC-01",
+      "kind": "refactoring",
+      "status": "READY_FOR_CODEX",
+      "claim_ids": [],
+      "title": "Decompose and eliminate 0_mub_invariant_systems, 1_mub_omega_extension, and 2_mub_invariant_systems_20261201 into clean topical mub_derivations subdirectories",
+      "holds_on": [
+        "Preserved SHA-256 provenance map and explicit Noah Erlwein (Apache-2.0 / CC BY 4.0) + Jeremy H. Carroll attribution"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["REFAC-00"]
+    },
+    {
+      "id": "REFAC-02",
+      "kind": "refactoring",
+      "status": "READY_FOR_CODEX",
+      "claim_ids": [],
+      "title": "100% Rust <-> Python calculation parity and standalone Apache-2.0 Rust + Lean duplication inside experiments/mub_derivations",
+      "holds_on": [
+        "Zero PolyForm-Noncommercial-1.0.0 crate dependencies in standalone experiments/mub_derivations/code/rust",
+        "Automated parity tests between standalone mub_derivations and omega_codex code/rust/math/mub + fm/lean/MUB"
+      ],
+      "evidence_paths": [],
+      "depends_on": ["REFAC-01", "REFAC-03"]
+    },
+    {
+      "id": "REFAC-03",
+      "kind": "compliance",
+      "status": "READY_FOR_CODEX",
+      "claim_ids": [],
+      "title": "Recent web literature search (Nov-Dec 2026) and retention of the NoFourMUBS MIT notice",
+      "holds_on": [
+        "Retain the upstream MIT copyright and permission notice with the distributed verification materials"
+      ],
+      "evidence_paths": [],
+      "depends_on": []
+    }
+  ]
+}

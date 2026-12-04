@@ -30,7 +30,7 @@
     {
       "content_sha256": "f9cc8da1bf683a91dbf7c7b3db23f0bc08cd49b3d170c06a701ed4381d769400",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean",
       "role": "document_reference"
     }
   ],

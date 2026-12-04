@@ -1,0 +1,43 @@
+{
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "authority_effect": "None",
+  "source_revision": "958b21ce6e9a283bee3d61d15e0c316e1127ecf2",
+  "updates": [
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v18/test_f2_fundamental_calculus.json",
+      "current_receipt_sha256": "e1397a257df9ba491561b3c27ea82133a54d015b36f8e6b8a5d50ebb2734a9c6",
+      "execution_revision": "958b21ce6e9a283bee3d61d15e0c316e1127ecf2",
+      "node_id": "DER-9702",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v17/test_f2_fundamental_calculus.json",
+      "superseded_receipt_sha256": "d3c3429aa90fd19b2c7109c5f21db5569faee354ba33621e8d1bae68ab891993",
+      "reason": "Replay with four compositional assurance math modules at their registered source paths."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v18/test_f2_dyadic_schedules.json",
+      "current_receipt_sha256": "8f6567e214907d8471d056b234c7ae1849b90e197fd8a1251befc66002d2d46f",
+      "execution_revision": "958b21ce6e9a283bee3d61d15e0c316e1127ecf2",
+      "node_id": "DER-9703",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_dyadic_schedules.json",
+      "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v17/test_f2_dyadic_schedules.json",
+      "superseded_receipt_sha256": "6b86f073e55e2b7dce45a11585c5f4f955d4cc7f1e5cb4b0cca5d712a60e5372",
+      "reason": "Replay with four compositional assurance math modules at their registered source paths."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v18/test_f2_score_bounds.json",
+      "current_receipt_sha256": "86edfea63433c106468a6c8460eb8852efdbcd7640858961fdcc77d09438037f",
+      "execution_revision": "958b21ce6e9a283bee3d61d15e0c316e1127ecf2",
+      "node_id": "DER-9705",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_score_bounds.json",
+      "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v17/test_f2_score_bounds.json",
+      "superseded_receipt_sha256": "a6f3398aab1cb5047e3448de6cf6dfc00351df725122c8d8d35601146c2ac41a",
+      "reason": "Replay with four compositional assurance math modules at their registered source paths."
+    }
+  ]
+}
