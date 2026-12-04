@@ -2352,6 +2352,7 @@ dependencies = [
  "num-rational",
  "num-traits",
  "serde",
+ "serde_json",
  "sha2 0.10.9",
 ]
 
@@ -3394,6 +3395,7 @@ dependencies = [
 name = "tfqm_gleason_checks"
 version = "0.1.0"
 dependencies = [
+ "codex_check_common",
  "governance",
  "hex",
  "num-bigint",
@@ -3401,6 +3403,7 @@ dependencies = [
  "num-rational",
  "num-traits",
  "regex",
+ "serde",
  "serde_json",
  "sha2 0.10.9",
 ]

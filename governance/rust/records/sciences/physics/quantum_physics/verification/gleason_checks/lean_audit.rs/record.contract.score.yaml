@@ -1,32 +1,48 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "code/rust/src/gleason_checks/src/lean_audit.rs",
+  "artifact": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
   "assurance": "Score written by the assessor against the current source bytes; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "artifact": {
       "language": "Rust",
-      "path": "code/rust/src/gleason_checks/src/lean_audit.rs",
-      "sha256": "1379e905d2156b6fe71601ab80ce37481b97d8a0daaf888b2763bfffba3231e3"
+      "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+      "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
     },
     "authority_effect": "None",
     "boundaries": [
-      "Text checks of the 19 pinned Lean modules, the three pinned Lake files and a Lean output file; it does not run Lean or replay the kernel, and it has been checked against synthetic Lean output only.",
-      "No f32 or f64 in this file; text, regular expressions and sha256 only.",
-      "Graded L4D against SCORING.md; no higher grade is claimed."
+      "The audit checks 19 named sources, three project files and supplied Lean output. Output replay does not run Lean or prove a theorem.",
+      "The historical TFQM project uses its three archived inputs. The imported Lakefile must agree with its DAG and Lean registrations. Any surviving project copies must match the owner, including a restored nested Lakefile. Sphere copies must likewise match their registered owner.",
+      "The nonnumeric text and raw-digest paths use no floating-point computation."
     ],
     "contract_id": "tfqm-gleason-checks-lean-audit-v1",
     "evidence": [
       {
-        "path": "code/rust/src/gleason_checks/src/lean_audit.rs",
-        "sha256": "1379e905d2156b6fe71601ab80ce37481b97d8a0daaf888b2763bfffba3231e3"
+        "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+        "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
       },
       {
-        "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
-        "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+        "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs",
+        "sha256": "7c84c21ba95690ddc77864574d43ef0bb90c5983d41eb169cf81ffc577d28ac4"
       },
       {
-        "path": "governance/tfqm/SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+        "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+      },
+      {
+        "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt",
+        "sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50"
+      },
+      {
+        "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/missing_report.input.txt",
+        "sha256": "8adf2151fd644901fc96150c652be4c68fd37f34b7cd505b48615da09d17c4fc"
+      },
+      {
+        "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/sorry_ax.input.txt",
+        "sha256": "732dd3c99f306f3194b6716905d769097d80dd40660afb92763f8f723c78f69a"
+      },
+      {
+        "path": "experiments/pfp/SCORING.md",
+        "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
       }
     ],
     "operations": {
@@ -38,11 +54,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
-    "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
+    "rebind_note": "Sphere relocations preserve the original receipt keys. Omega replays the TFQM producer's three project inputs and supplied compiler output. The integrated host refuses receipt updates. Earlier assessments bind their original bytes.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "1379e905d2156b6fe71601ab80ce37481b97d8a0daaf888b2763bfffba3231e3",
-    "subject": "code/rust/src/gleason_checks/src/lean_audit.rs"
+    "source_sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e",
+    "subject": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs"
   },
   "contract_history": [
     {
@@ -242,10 +258,76 @@
         "subject": "code/rust/src/gleason_checks/src/lean_audit.rs"
       },
       "sha256": "ba751498e022b88b7344cb96f363093e3c167e9cda0fd8c11931cc5d05043d37"
+    },
+    {
+      "bytes": 3256,
+      "original_paths": [
+        "governance/rust/records/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs/record.contract.score.yaml#sphere-source-homes"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n    \"sha256\": \"9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"The audit checks 19 named sources, three project files and supplied Lean output. Output replay does not run Lean or prove a theorem.\",\n    \"The historical TFQM project uses its three archived inputs. The imported Lakefile must agree with its DAG and Lean registrations. Any surviving project copies must match the owner, including a restored nested Lakefile. Sphere copies must likewise match their registered owner.\",\n    \"The nonnumeric text and raw-digest paths use no floating-point computation.\"\n  ],\n  \"contract_id\": \"tfqm-gleason-checks-lean-audit-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n      \"sha256\": \"9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e\"\n    },\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"7c84c21ba95690ddc77864574d43ef0bb90c5983d41eb169cf81ffc577d28ac4\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt\",\n      \"sha256\": \"bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/missing_report.input.txt\",\n      \"sha256\": \"8adf2151fd644901fc96150c652be4c68fd37f34b7cd505b48615da09d17c4fc\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/sorry_ax.input.txt\",\n      \"sha256\": \"732dd3c99f306f3194b6716905d769097d80dd40660afb92763f8f723c78f69a\"\n    },\n    {\n      \"path\": \"experiments/pfp/SCORING.md\",\n      \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).\",\n  \"rebind_note\": \"Sphere relocations preserve the original receipt keys. Omega replays the TFQM producer's three project inputs and supplied compiler output. The integrated host refuses receipt updates. Earlier assessments bind their original bytes.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e\",\n  \"subject\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+          "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "The audit checks 19 named sources, three project files and supplied Lean output. Output replay does not run Lean or prove a theorem.",
+          "The historical TFQM project uses its three archived inputs. The imported Lakefile must agree with its DAG and Lean registrations. Any surviving project copies must match the owner, including a restored nested Lakefile. Sphere copies must likewise match their registered owner.",
+          "The nonnumeric text and raw-digest paths use no floating-point computation."
+        ],
+        "contract_id": "tfqm-gleason-checks-lean-audit-v1",
+        "evidence": [
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+            "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
+          },
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs",
+            "sha256": "7c84c21ba95690ddc77864574d43ef0bb90c5983d41eb169cf81ffc577d28ac4"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt",
+            "sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/missing_report.input.txt",
+            "sha256": "8adf2151fd644901fc96150c652be4c68fd37f34b7cd505b48615da09d17c4fc"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/sorry_ax.input.txt",
+            "sha256": "732dd3c99f306f3194b6716905d769097d80dd40660afb92763f8f723c78f69a"
+          },
+          {
+            "path": "experiments/pfp/SCORING.md",
+            "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
+        "rebind_note": "Sphere relocations preserve the original receipt keys. Omega replays the TFQM producer's three project inputs and supplied compiler output. The integrated host refuses receipt updates. Earlier assessments bind their original bytes.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e",
+        "subject": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs"
+      },
+      "sha256": "8c767f46d9f188f25e6163a7f548efb7082d4c45e043ac8191f39f501a121440"
     }
   ],
-  "current_contract": "ba751498e022b88b7344cb96f363093e3c167e9cda0fd8c11931cc5d05043d37",
-  "current_scoring": "7bef3794036423fc2d0a17e0511fc6d820d55d381341338e109bfa7aa7c3cdbd",
+  "current_contract": "8c767f46d9f188f25e6163a7f548efb7082d4c45e043ac8191f39f501a121440",
+  "current_scoring": "348f56d5edb4c56c98bfc7901f046bc9a884705b925a24c04872a8904f180d0e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -517,6 +599,87 @@
         "score_token": "L4D"
       },
       "sha256": "7bef3794036423fc2d0a17e0511fc6d820d55d381341338e109bfa7aa7c3cdbd"
+    },
+    {
+      "bytes": 4544,
+      "original_paths": [
+        "governance/rust/records/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs/record.contract.score.yaml#sphere-source-homes"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n    \"sha256\": \"9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e\"\n  },\n  \"assessment_id\": \"gleason-sphere-source-homes-src\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The receipt retains its historical module paths and project keys. The imported Lakefile must match the exact DAG layout row and registered Lean source owner.\",\n    \"G2\": \"The implementation compares raw source bytes, SHA-256 strings, exact declaration names and axiom names.\",\n    \"G3\": \"Typed failures cover invalid registry, missing or conflicting source and project copies, linked owners and unpinned local imports. Omega rejects the update before writing to the producer receipt.\",\n    \"G4\": \"For source blobs a8361f90cf4d8dd7561d9b8f0278dba4334ebe80 and 0cbbc08c955e9b60ac71eed91d652951e26fd1ac, cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_gleason_checks --test lean_audit passed 35 tests. The ignored committed_expectation_pins_the_current_sources test passed separately with --ignored --exact. From the Omega root, gleason-checks lean-audit verify with the archived 17b lean_output.stdout.txt checked 1,078 declarations and exited 0. The two changed transcripts each exited 1 for the affected declaration, one for its missing report and one for the unexpected sorryAx axiom. Running update on the same archived output exited 1 and preserved the imported receipt byte for byte (SHA-256 00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5). These checks replay previously supplied compiler output.\",\n    \"G5\": \"The sphere resolver uses exact reviewed paths, and the project pin loop selects one three-file project. The previous edition retains its own timing and mutation evidence.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-12-04T05:19:05+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n      \"sha256\": \"9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e\"\n    },\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"7c84c21ba95690ddc77864574d43ef0bb90c5983d41eb169cf81ffc577d28ac4\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt\",\n      \"sha256\": \"bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/missing_report.input.txt\",\n      \"sha256\": \"8adf2151fd644901fc96150c652be4c68fd37f34b7cd505b48615da09d17c4fc\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/sorry_ax.input.txt\",\n      \"sha256\": \"732dd3c99f306f3194b6716905d769097d80dd40660afb92763f8f723c78f69a\"\n    },\n    {\n      \"path\": \"experiments/pfp/SCORING.md\",\n      \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"The lowest completed gate is D.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"A typed Rust audit with scoped commands, explicit source and project byte bindings, and exercised failure controls. The latest tests recheck the archived transcript on the cited terms.\",\n  \"open_higher_grade_findings\": [\n    \"The historical mutation campaign belongs to an earlier source edition. These checks evaluate supplied Lean output and do not execute Lean.\"\n  ],\n  \"previous_assessment_sha256\": \"7bef3794036423fc2d0a17e0511fc6d820d55d381341338e109bfa7aa7c3cdbd\",\n  \"profile\": \"Non-Numeric\",\n  \"rebind_note\": \"Sphere relocations preserve the original receipt keys. Omega replays the TFQM producer's three project inputs and supplied compiler output. The integrated host refuses receipt updates. Earlier assessments bind their original bytes.\",\n  \"rubric\": {\n    \"path\": \"experiments/pfp/SCORING.md\",\n    \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+          "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
+        },
+        "assessment_id": "gleason-sphere-source-homes-src",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The receipt retains its historical module paths and project keys. The imported Lakefile must match the exact DAG layout row and registered Lean source owner.",
+          "G2": "The implementation compares raw source bytes, SHA-256 strings, exact declaration names and axiom names.",
+          "G3": "Typed failures cover invalid registry, missing or conflicting source and project copies, linked owners and unpinned local imports. Omega rejects the update before writing to the producer receipt.",
+          "G4": "For source blobs a8361f90cf4d8dd7561d9b8f0278dba4334ebe80 and 0cbbc08c955e9b60ac71eed91d652951e26fd1ac, cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_gleason_checks --test lean_audit passed 35 tests. The ignored committed_expectation_pins_the_current_sources test passed separately with --ignored --exact. From the Omega root, gleason-checks lean-audit verify with the archived 17b lean_output.stdout.txt checked 1,078 declarations and exited 0. The two changed transcripts each exited 1 for the affected declaration, one for its missing report and one for the unexpected sorryAx axiom. Running update on the same archived output exited 1 and preserved the imported receipt byte for byte (SHA-256 00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5). These checks replay previously supplied compiler output.",
+          "G5": "The sphere resolver uses exact reviewed paths, and the project pin loop selects one three-file project. The previous edition retains its own timing and mutation evidence."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-12-04T05:19:05+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+            "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
+          },
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs",
+            "sha256": "7c84c21ba95690ddc77864574d43ef0bb90c5983d41eb169cf81ffc577d28ac4"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt",
+            "sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/missing_report.input.txt",
+            "sha256": "8adf2151fd644901fc96150c652be4c68fd37f34b7cd505b48615da09d17c4fc"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/sorry_ax.input.txt",
+            "sha256": "732dd3c99f306f3194b6716905d769097d80dd40660afb92763f8f723c78f69a"
+          },
+          {
+            "path": "experiments/pfp/SCORING.md",
+            "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "The lowest completed gate is D.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "A typed Rust audit with scoped commands, explicit source and project byte bindings, and exercised failure controls. The latest tests recheck the archived transcript on the cited terms.",
+        "open_higher_grade_findings": [
+          "The historical mutation campaign belongs to an earlier source edition. These checks evaluate supplied Lean output and do not execute Lean."
+        ],
+        "previous_assessment_sha256": "7bef3794036423fc2d0a17e0511fc6d820d55d381341338e109bfa7aa7c3cdbd",
+        "profile": "Non-Numeric",
+        "rebind_note": "Sphere relocations preserve the original receipt keys. Omega replays the TFQM producer's three project inputs and supplied compiler output. The integrated host refuses receipt updates. Earlier assessments bind their original bytes.",
+        "rubric": {
+          "path": "experiments/pfp/SCORING.md",
+          "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "348f56d5edb4c56c98bfc7901f046bc9a884705b925a24c04872a8904f180d0e"
     }
   ]
 }

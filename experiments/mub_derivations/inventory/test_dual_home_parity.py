@@ -14,6 +14,19 @@ class StandalonePackages(unittest.TestCase):
         self.assertEqual(modules["Tfqm.SzollosiLaurentPairing"].relative_to(parity.LEAN),
                          Path("Compatibility/Tfqm/SzollosiLaurentPairing.lean"))
 
+    def test_both_crates_must_belong_to_the_default_test_run(self):
+        project = parity.HERE / "code/rust"
+        names = ["mub_n6_cover", "omega-comparison"]
+        packages = [dict(name=name, id=name, license="Apache-2.0", source=None,
+                         manifest_path=str(project / name / "Cargo.toml")) for name in names]
+        graph = dict(packages=packages, workspace_members=names, workspace_default_members=names)
+        self.assertEqual(parity.check_dependencies(graph, project), 2)
+        for field in ("workspace_members", "workspace_default_members"):
+            for missing in names:
+                with self.subTest(field=field, missing=missing):
+                    changed = {**graph, field: [name for name in names if name != missing]}
+                    with self.assertRaisesRegex(ValueError, field):
+                        parity.check_dependencies(changed, project)
 
     def test_external_path_dependency_is_refused(self):
         project = parity.HERE / "code/rust"

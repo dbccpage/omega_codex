@@ -120,6 +120,11 @@ def check_dependencies(metadata, workspace):
             manifest = Path(package["manifest_path"])
             if not manifest.resolve().is_relative_to(workspace.resolve()) or package["license"] != "Apache-2.0":
                 raise ValueError(f"invalid local dependency: {package['name']}")
+    expected = {workspace.resolve() / name / "Cargo.toml" for name in ("mub_n6_cover", "omega-comparison")}
+    manifests = {package["id"]: Path(package["manifest_path"]).resolve() for package in metadata["packages"]}
+    for field in ("workspace_members", "workspace_default_members"):
+        if {manifests[member] for member in metadata[field]} != expected:
+            raise ValueError(f"{field} must include exactly the cover and comparison crates")
     return len(metadata["packages"])
 
 

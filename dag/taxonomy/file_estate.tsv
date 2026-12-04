@@ -12525,9 +12525,11 @@ code/rust/math/mub/README.md	rust		no-direct-reference
 code/rust/math/mub/agreement.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/archive_io.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/balanced_words.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/bin/ct_seed_geometry.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/center_locus.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/center_witness.txt	rust		no-direct-reference		
 code/rust/math/mub/check_center_witness.py	rust		no-direct-reference		
+code/rust/math/mub/ct_center_sides.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cube_fibers.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/exceptional_corners.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/family_bounds.rs	rust	snake-case	no-direct-reference		
@@ -30669,6 +30671,8 @@ experiments/mub_derivations/archive/originals/e7d912051fb91611a402578555c364fe31
 experiments/mub_derivations/archive/originals/ef3075ddd7922126b8257e37d23c3784d7a4cd71fa445961f3049da7d9ceff0a	experiments		no-direct-reference		
 experiments/mub_derivations/archive/source_manifest.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/check_parity.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/ct_center_sides.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/ct_seed_geometry.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/.gitignore	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/cerebras_v001.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/d10_census_receipt.py	experiments		no-direct-reference		
@@ -30685,7 +30689,19 @@ experiments/mub_derivations/code/python/d10/d10_symmetry_characterize.py	experim
 experiments/mub_derivations/code/python/mub_invariant_systems.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/reference.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/sources.yaml	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/Cargo.lock	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/Cargo.toml	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/README.md	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_invariant_systems.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/Cargo.toml	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/DESIGN.md	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/src/bin/mub_n6_cover.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/src/cover_tree.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/src/dita_torus_global.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/src/hadamard.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/src/interval.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/src/lib.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/tests/fixtures/dita_fourier_tile.json	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/omega-comparison/.gitignore	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/omega-comparison/Cargo.toml	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/omega-comparison/PROVENANCE.md	experiments		no-direct-reference		
@@ -30723,12 +30739,14 @@ experiments/mub_derivations/grok_research_prompt.md	experiments		no-direct-refer
 experiments/mub_derivations/inventory/README.md	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/build.py	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/check_decomposition_bijection.py	experiments		no-direct-reference		
+experiments/mub_derivations/inventory/check_dual_home_parity.py	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/dag_evidence.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/dag_nodes.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/language_maps.py	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/lean_intake.txt	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/rust.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/test_build.py	experiments		no-direct-reference		
+experiments/mub_derivations/inventory/test_dual_home_parity.py	experiments		no-direct-reference		
 experiments/mub_derivations/kits/LICENSE-APACHE-2.0	experiments		no-direct-reference		
 experiments/mub_derivations/kits/LICENSE-CC-BY-4.0	experiments		no-direct-reference		
 experiments/mub_derivations/kits/d10-upgrade/CITATION.md	experiments		no-direct-reference		
@@ -30874,6 +30892,56 @@ experiments/mub_derivations/kits/one-equator-three-axes/manifest.json	experiment
 experiments/mub_derivations/kits/one-equator-three-axes/proofs/T1-center-proof.zip	experiments		no-direct-reference		
 experiments/mub_derivations/kits/one-equator-three-axes/provenance/component-checksums.json	experiments		no-direct-reference		
 experiments/mub_derivations/kits/one-equator-three-axes/verify.py	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/.gitignore	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/AgreementMargin.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/BraPerturbation.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CenterGramBridge.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CenterLocus.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CombinatorialGluing.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CompactCover.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CompactCoverCore.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CompactCoverData.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CompactCoverGluing.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CompactCoverLoader.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CoverTreeSoundness.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/CubeFibers.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/DimensionTenStabilizer.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/ExceptionalCorners.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/FiniteCornerReduction.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/FramePotential.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/HermitianSylvester.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/IntervalSoundness.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/IsolatedLocus.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/IsolatedWall.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/IsolatedWallGlobal.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/MUBN6Full.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/Model.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/MubBridge.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/OpenAIFiniteBridge.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/PrimePowerOddChar.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/QuaternionicBridge.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/QuaternionicMUB6.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/QuaternionicObstructions.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/RankLift.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/RaysAndCharts.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/ReflectedSlices.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/SmallDimensionMUB.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/Smoke.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/SzollosiLaurentPairing.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/TaoLaurentRing.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/TensorComposition.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/TwoCirculant.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/WeylHeisenbergD6.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/dita_torus_global_cover.json	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/dita_torus_lean_slice.json	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/lake-manifest.json	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/lakefile.toml	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/lean-toolchain	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/MUB/v_eq_iu_compact_cover.json	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/README.md	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/Tfqm/SzollosiLaurentPairing.lean	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/lakefile.toml	experiments		no-direct-reference		
+experiments/mub_derivations/lean4/lean-toolchain	experiments		no-direct-reference		
 experiments/mub_derivations/lean4/sources.yaml	experiments		no-direct-reference		
 experiments/mub_derivations/manuscript/one-equator-three-axes/One_equator_three_axes.pdf	experiments		no-direct-reference		
 experiments/mub_derivations/manuscript/one-equator-three-axes/README.md	experiments		no-direct-reference		
@@ -67536,7 +67604,9 @@ experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/fig
 experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/figures/figure-3.png	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/LICENSE	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/leaves.tar	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/seed-chart.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/tree.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json	experiments		no-direct-reference		
@@ -69443,11 +69513,9 @@ fm/lean/Generator.lean	lean	pascal-case	no-direct-reference
 fm/lean/GenericLevelTopology.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GenesisConstruction.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonBornCompletion.lean	lean	pascal-case	no-direct-reference		
-fm/lean/GleasonComplexSphere.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonContinuumDevelopment.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonContinuumShadow.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonGaussianBridge.lean	lean	pascal-case	no-direct-reference		
-fm/lean/GleasonRealSphere.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GraphGenesis.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GraphTallyCohomology.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Handoffs/CosmosBeginning/CosmosBeginningChecks.lean	lean	pascal-case	no-direct-reference		
@@ -251291,6 +251359,8 @@ fm/lean/Math/QuantitativeVanDerWaerden.lean	lean	pascal-case	no-direct-reference
 fm/lean/Math/QuantumInfo/CptpCompletePositivity.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/DecoherenceFunctionalGram.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/EverettForkingTree.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/QuantumInfo/GleasonComplexSphere.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/QuantumInfo/GleasonRealSphere.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/InformationProductBoundary.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/Measurements/BornUniquenessIntegerSlice.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/Measurements/EffectFrameBusch.lean	lean	pascal-case	no-direct-reference		
@@ -260913,12 +260983,10 @@ lean4/GenesisCompUniv.lean	lean	pascal-case	no-direct-reference
 lean4/GenesisComputation.lean	lean	pascal-case	no-direct-reference		
 lean4/GenesisContextDecision.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonBornCompletion.lean	lean	pascal-case	no-direct-reference		
-lean4/GleasonComplexSphere.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonContinuumDevelopment.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonContinuumShadow.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonGaussianBridge.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonImport.lean	lean	pascal-case	no-direct-reference		
-lean4/GleasonRealSphere.lean	lean	pascal-case	no-direct-reference		
 lean4/GradeTwo/AgentTwo.lean	lean	pascal-case	direct-reference	DER-24295,DER-24296,DER-24297,DER-24298,DER-24299,DER-24300,DER-24301,DER-24302,DER-24303,DER-24304,DER-24358,DER-24560,DER-24561,DER-24562,DER-24563	finite-state-behavior,formal-verification,group-theory,proof-theory,relational-structures,sets-and-relations,type-theory
 lean4/GradeTwo/CallerBoundChild.lean	lean	pascal-case	direct-reference	DER-36099	finite-state-behavior,formal-verification
 lean4/GradeTwo/FiniteLedgers.lean	lean	pascal-case	direct-reference	DER-24876,DER-24877	discrete-optimization,enumeration,variational-calculus

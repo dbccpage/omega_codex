@@ -1,6 +1,6 @@
 name = "tfqm_born_readout"
 version = "0.1.0"
-defaultTargets = ["TFQMBornReadout"]
+defaultTargets = ["TFQMBornReadout", "GleasonSpheres"]
 
 [[require]]
 name = "mathlib"
@@ -24,7 +24,10 @@ roots = [
   "BornHermitianTraceRepresentation",
   "BornLinearExtension",
   "GleasonBornCompletion",
-  "GleasonComplexSphere",
   "GleasonGaussianBridge",
-  "GleasonRealSphere",
 ]
+
+[[lean_lib]]
+name = "GleasonSpheres"
+srcDir = "../../fm/lean/Math/QuantumInfo"
+roots = ["GleasonComplexSphere", "GleasonRealSphere"]
