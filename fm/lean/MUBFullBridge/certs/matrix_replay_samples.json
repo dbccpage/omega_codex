@@ -1,0 +1,110 @@
+{
+  "checked_source_revision": "299854bac00949d60e3c196564659acc2de3d699",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "scalar_deposit_sha256": "db548f56be67ffd6f3a056a890d1b49293d6d1cb3cd10ac53b8420cdde716ca7",
+  "matrix_manifest_sha256": "b9ded236a306034e30cfa9ca63dcbbe1f2e36010cc3f8574ed75441b8c5afd7a",
+  "deposited_cells": 40922,
+  "kernel_checked_cells": 9,
+  "unreplayed_cells": 40913,
+  "ranges": [
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc0Rows0To0.checked",
+      "arc": 0,
+      "first": 0,
+      "inputs_sha256": "a1a25702f40c182c3a60d4304b229fd74fe7c179bdcc056ff48b86488ee2b20d",
+      "olean_sha256": "3c0ef26eb6a2bf184666769cb9f68abdbcfdee0655900eefaab69768eeac6adc",
+      "shard_sha256": "1a16fdfe5ded1f742262c7d88e949f0d5739649275461a2c733997e8690bb026",
+      "source_only": false,
+      "source_sha256": "225d3cb607f8021eea967a77f51848803e53310867f53d91db779425ebf10444",
+      "stop": 1
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc0Rows1To1.checked",
+      "arc": 0,
+      "first": 1,
+      "inputs_sha256": "95dcf3303f030b98d4abd4d767eb040d0d03fc165d45c3fa9d38a702c55881a7",
+      "olean_sha256": "fd1a085b3ce6a2cf5d1f2e621e9a5c2a032c6d492323364be3ba131f5e91216e",
+      "shard_sha256": "1a16fdfe5ded1f742262c7d88e949f0d5739649275461a2c733997e8690bb026",
+      "source_only": false,
+      "source_sha256": "48fd55b865a4855554710b3a8ed7207c6798d5e8cf3c7497a56a353ad3862de6",
+      "stop": 2
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc1Rows0To0.checked",
+      "arc": 1,
+      "first": 0,
+      "inputs_sha256": "a870b0e9c71a291511b3e1f92cdf54e1ca2b163cd55eb6f00c7af6d91f0919b3",
+      "olean_sha256": "cf52148ac4b96d852f978ec361bcbd0777293bdead512c0aec7727226f0b5b6c",
+      "shard_sha256": "ce24e3440917b0c3320e1248b49453e4892e3a6b56eda802a36fd57146cd74ec",
+      "source_only": false,
+      "source_sha256": "c9ef6e52aa9c37077430a1d133d136b9ef8212b6acb48d1404819556e931302c",
+      "stop": 1
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc2Rows0To0.checked",
+      "arc": 2,
+      "first": 0,
+      "inputs_sha256": "a870b0e9c71a291511b3e1f92cdf54e1ca2b163cd55eb6f00c7af6d91f0919b3",
+      "olean_sha256": "b28c7fc6ef483738c9d0bb3bccfc2f89e8cbe4a2fcb4fec9fd0d5f566d0543e4",
+      "shard_sha256": "c386020cf835253f9c37a4a88d6722817da641e2eb2934b40b7dab8b88160357",
+      "source_only": false,
+      "source_sha256": "cf28f8567878df49a157fb01413beb4a9bd29ff8012ed3af63cca3d2a53c8149",
+      "stop": 1
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc3Rows0To0.checked",
+      "arc": 3,
+      "first": 0,
+      "inputs_sha256": "a870b0e9c71a291511b3e1f92cdf54e1ca2b163cd55eb6f00c7af6d91f0919b3",
+      "olean_sha256": "11db2de50d396c1e2285dc7388432cfe8aa0634c5324bed9af7dbe7ac4cb95c4",
+      "shard_sha256": "d5d16c2ecb3ddb03c6cdc3d857cc678ef6033a76901660cb7c3e14e6176457ee",
+      "source_only": false,
+      "source_sha256": "e695701c59872ba1c4e633085a669adc258219f9cf4c161c9fa19ab7adb4c99d",
+      "stop": 1
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc4Rows0To0.checked",
+      "arc": 4,
+      "first": 0,
+      "inputs_sha256": "a870b0e9c71a291511b3e1f92cdf54e1ca2b163cd55eb6f00c7af6d91f0919b3",
+      "olean_sha256": "22b5909e7e2fc85942ea384d7a2ac9f1629ed5284ffece11af6dc113a1838da3",
+      "shard_sha256": "716c5d60ac2e65e7f2c7017df472d2ddf1ede3caa167bce5143dad158eda8a35",
+      "source_only": false,
+      "source_sha256": "ebe6d0c91b46320a16c54f2cf4e9fc4b8a153cc5dc27894bc63834222cb8878f",
+      "stop": 1
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc5Rows0To0.checked",
+      "arc": 5,
+      "first": 0,
+      "inputs_sha256": "a870b0e9c71a291511b3e1f92cdf54e1ca2b163cd55eb6f00c7af6d91f0919b3",
+      "olean_sha256": "a06e7cfe5d744b6f8febb0592c2aef1ec025c7ea394e911df192dfe2a0dd0de6",
+      "shard_sha256": "36c37b4128a6be46caf4f535f00b5ae88ab2976f49948d869c1333ef60f078f0",
+      "source_only": false,
+      "source_sha256": "33af5085fc1209f1d154247060ff8d0f3cd572d69b19b157205b1ef7ffe8a616",
+      "stop": 1
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc6Rows0To0.checked",
+      "arc": 6,
+      "first": 0,
+      "inputs_sha256": "a870b0e9c71a291511b3e1f92cdf54e1ca2b163cd55eb6f00c7af6d91f0919b3",
+      "olean_sha256": "3d7fc26e65dda675663e40fee3f8cc60fa14397824c7e9c7b15a75b2c0c768d0",
+      "shard_sha256": "e692b25c50f030f0226e1e2f6d01c1054ff11013ed1024c31bb1c4e7fdeec661",
+      "source_only": false,
+      "source_sha256": "c8d0ba19000dff32d9d03cc5f17bdd549caf944c603cff719b511a4394ff7bdd",
+      "stop": 1
+    },
+    {
+      "theorem": "MUBFullBridge.MatrixEvidence.Arc7Rows0To0.checked",
+      "arc": 7,
+      "first": 0,
+      "inputs_sha256": "a870b0e9c71a291511b3e1f92cdf54e1ca2b163cd55eb6f00c7af6d91f0919b3",
+      "olean_sha256": "b6eca283fb6850fa76f10de9f6c60eb8c5ea6391a6b8f7ab6319c4b1344756a1",
+      "shard_sha256": "bfe532b9a5337c0af30f65aa1c7dac4e7a21f5a61596f7bf4074be4eb5dc96fc",
+      "source_only": false,
+      "source_sha256": "b4359b7f7c96c1f18ae5f52788d005eb53cfbde9bf0472eb3ee5dc28eadc472a",
+      "stop": 1
+    }
+  ]
+}
