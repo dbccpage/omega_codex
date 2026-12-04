@@ -2231,11 +2231,11 @@ mod tests {
 
     fn repo_cert_path() -> PathBuf {
         PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../fm/lean/MUBFullBridge/certs/v_eq_iu_compact_cover.json")
+            .join("../../../../fm/lean/MUB/v_eq_iu_compact_cover.json")
     }
 
     #[test]
-    #[ignore = "explicitly regenerates fm/lean/MUBFullBridge/certs/v_eq_iu_compact_cover.json"]
+    #[ignore = "explicitly regenerates fm/lean/MUB/v_eq_iu_compact_cover.json"]
     fn generate_compact_cover_cert_file() {
         let opts = CompactCoverOptions::default();
         let path = repo_cert_path();

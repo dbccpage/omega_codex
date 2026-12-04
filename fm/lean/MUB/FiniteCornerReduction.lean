@@ -2,7 +2,7 @@
 # Generalized 3x3 Invertible-Block Forced-Corner Reduction
 
 Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero `native_decide`,
-zero custom declarations). AuthorityEffect: None.
+zero user-defined axioms). AuthorityEffect: None.
 
 Ported and generalized from `fm/lean/MUB/Mub6FiniteCornerReduction.lean`
 (historical copy preserved byte-identical). Establishes the block-cancellation

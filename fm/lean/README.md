@@ -2,6 +2,8 @@
 
 The [Lean source ownership guide](SourceTaxonomy.md) traces the 3,587-source `lean4/` cohort to its purpose, DAG and Atlas links, existing copies and current home.
 
+The [sciences index](sciences/README.md) follows the Rust disciplines. [Quantum physics](sciences/physics/quantum/README.md) is the Lean home for TFQM and Gleason work on physical measurements.
+
 The [third-party licenses and attributions](licenses/README.md) identify the upstream sources used in this Lean collection.
 
 The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) follows the local verdict through its acceptance law, binary channels and rational matrix readouts. The [bridge comparison](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum_bridges.json) records the checked instances under their original edge IDs.
@@ -13,9 +15,8 @@ and the seven forwarding modules for earlier clients. The
 package also builds 13 modules from `Math/` and four from
 `WitnessedDifference/`. The other 535 modules live in this directory. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
-The original declaration namespaces are preserved. The earlier dyadic import
-`WitnessedDifference.F2.DyadicSchedules` forwards to
-`WitnessedDifference.DyadicSchedules`. [Dyadic schedules](WitnessedDifference/DyadicSchedules.lean)
+The original declaration namespaces are preserved.
+The [Dyadic schedules proof](WitnessedDifference/DyadicSchedules.lean) is the source for `WitnessedDifference.DyadicSchedules`. The shared [compatibility import](Compatibility/WitnessedDifference/F2/DyadicSchedules.lean) preserves the published `WitnessedDifference.F2.DyadicSchedules` name.
 
 Run this command from the repository root.
 

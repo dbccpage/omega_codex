@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import CHECKPOINT_SOURCE_MOVES, PACKAGE, check_scoped_build, current_checkpoint_path, inspect
+from audit_lean_sources import CHECKPOINT_FORWARDER_MOVES, PACKAGE, check_scoped_build, current_checkpoint_path, inspect
 
 
 class SpineBuildReceiptTests(unittest.TestCase):
@@ -30,8 +30,7 @@ class SpineBuildReceiptTests(unittest.TestCase):
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(PACKAGE.parent.parent / relative, destination)
         config_files = ["lakefile.toml", "lake-manifest.json", "lean-toolchain"]
-        forwarders = ["ImportAliases/" + old for old in CHECKPOINT_SOURCE_MOVES]
-        for name in config_files + forwarders:
+        for name in [*config_files, *CHECKPOINT_FORWARDER_MOVES.values()]:
             (cls.package / name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(PACKAGE / name, cls.package / name)
         (cls.package / "verification").mkdir()
@@ -94,10 +93,12 @@ class SpineBuildReceiptTests(unittest.TestCase):
         self.assertIn("fm/lean/" + new, self.run["scoped_source_paths"])
         self.assertIn("fm/lean/ImportAliases/" + old, self.run["scoped_source_paths"])
         self.assertEqual(current_checkpoint_path("fm/lean/" + old), "fm/lean/" + new)
+        self.assertEqual(current_checkpoint_path("fm/lean/ImportAliases/" + old), "fm/lean/Compatibility/" + old)
+        self.assertFalse((self.package / "ImportAliases").exists())
         self.assertFalse((self.package / old).exists())
         for path, error in (
             (self.package / new, "Scoped build source digest differs"),
-            (self.package / "ImportAliases" / old, "compatibility import differs"),
+            (self.package / "Compatibility" / old, "compatibility import differs"),
         ):
             with self.subTest(path=path):
                 original = path.read_bytes()

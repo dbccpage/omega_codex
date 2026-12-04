@@ -2,7 +2,7 @@
 # Tensor Composition Uniqueness and Bilinear Rival Exclusion
 
 Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero `native_decide`,
-zero custom declarations). AuthorityEffect: None.
+zero user-defined axioms). AuthorityEffect: None.
 
 Self-contained unification of `CompositionTensorMub.lean`,
 `SolutionFqTensorLuRivalExclusion.lean`, `BilinearProduct.lean`,
