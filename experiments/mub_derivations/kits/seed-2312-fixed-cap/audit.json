@@ -1,0 +1,67 @@
+{
+  "parent_bins": 13473,
+  "parent_inside": 182,
+  "parent_vertices": 551,
+  "parent_edges": 21373,
+  "children": 16,
+  "child_bin_total": 216865,
+  "child_inside_total": 2885,
+  "parent_original_cap_outside_six_cliques": 0,
+  "parent_enlarged_cap_hit": "by_inclusion",
+  "neighboring_seeds": {
+    "seed-2343": {
+      "status": "forced_hit",
+      "six_cliques": 0
+    },
+    "seed-2206": {
+      "status": "inconclusive",
+      "six_cliques": 233723
+    },
+    "seed-1912": {
+      "status": "inconclusive",
+      "six_cliques": 57477
+    },
+    "seed-2343-pad-7": {
+      "status": "forced_hit",
+      "six_cliques": 0
+    },
+    "seed-2206-pad-7": {
+      "status": "forced_hit",
+      "six_cliques": 0
+    },
+    "seed-1912-pad-7": {
+      "status": "inconclusive",
+      "six_cliques": 1461
+    }
+  },
+  "center": [
+    128,
+    14,
+    0,
+    126,
+    114
+  ],
+  "half_width": [
+    8,
+    8,
+    22,
+    6,
+    4
+  ],
+  "phase_denominator": 192,
+  "squared_overlap_floor": "1042837849/1792336896",
+  "rust_checked": true,
+  "planted_clique_detected": true,
+  "full_width_rejected": true,
+  "self_comparison_squared_sum": "5/6",
+  "signoffs": {
+    "examples": {
+      "A": "p",
+      "B": null
+    },
+    "histories": 216,
+    "pairwise_one": 48,
+    "eligible": 24,
+    "ineligible": 24
+  }
+}

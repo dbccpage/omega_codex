@@ -6,6 +6,8 @@ This collection unifies **Noah Erlwein’s** (Invariant Systems, ORCID `0009-000
 
 Read the [unified 7-part program monograph](paper.md), [program DAG and frontier roadmap](MUB_DERIVATIONS_DAG.md) ([JSON](mub_derivations_dag.json)), [25-claim ledger](paper_claim_ledger.md), [attribution and license register](ATTRIBUTION_AND_LICENSES.md), [machine-readable disposition ledger](monograph_disposition.jsonl), and [change log and native recovery record](paper_change_log.md). The [zero-float Rust math library](../../code/rust/math/mub/README.md) and the [Lean `v4.33.0` library](../../fm/lean/MUB/README.md) (**20 active core-only `MUB.*` roots**, `538` public theorems, zero Mathlib, zero `sorry`, plus the separate [MUB Mathlib package](../../fm/lean/MUB/lakefile.toml) for the MUBN6Full and MUBFullBridge targets) are the implementation entry points.
 
+One forced ray region excludes a fourth basis on Cárdenes Wuttig–Tindall seeds 2312, 2343 and 2206. [One-page proof](kits/seed-2312-fixed-cap/one-page.md) · [Graph receipts and replay](kits/seed-2312-fixed-cap/README.md)
+
 [Build the standalone Lean packages](lean4/README.md) · [Run the standalone Rust workspace](code/rust/README.md)
 
 The [system inventory](system_inventory.md) traces the pre-import Rust/Lean code and M1–M4 migrations. The [Grok research handoff](grok_research_prompt.md) uses the [Rust–DAG crosswalk](inventory/README.md) and [source archive](archive/README.md) to connect historical sources to the derivation graph.
