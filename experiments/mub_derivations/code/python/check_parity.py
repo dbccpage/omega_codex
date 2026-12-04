@@ -20,7 +20,7 @@ def compare(arguments):
     for home in available_homes():
         output = subprocess.check_output([*command(home), *arguments])
         actual = json.loads(output)
-        if actual != expected:
+        if json.dumps(actual, sort_keys=True) != json.dumps(expected, sort_keys=True):
             raise ValueError(f"{arguments}: {home} Rust {actual!r} differs from Python {expected!r}")
     print("PASS", arguments[0])
 
@@ -34,8 +34,8 @@ def reject(arguments):
         raise ValueError(f"Python accepted {arguments}")
     for home in available_homes():
         proc = subprocess.run([*command(home), *arguments], capture_output=True)
-        if proc.returncode == 0:
-            raise ValueError(f"{home} accepted {arguments}")
+        if proc.returncode != 1 or proc.stdout or not proc.stderr.strip():
+            raise ValueError(f"{home} did not refuse {arguments}: {proc!r}")
     print("PASS rejected", arguments[0])
 
 
