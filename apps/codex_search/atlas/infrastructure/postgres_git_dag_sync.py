@@ -28,6 +28,7 @@ from apps.codex_search.atlas.infrastructure.git_dag_projection import (
     PROJECTION_VERSION,
     canonical_bytes,
     committed_dag,
+    locator_binding,
     sha256,
 )
 from apps.codex_studio.backend.domain.models.corpus import AtlasFileDescriptor
@@ -469,29 +470,11 @@ def _edge_rows(projection: Any) -> Iterable[dict]:
 def _locator_rows(projection: Any) -> Iterable[dict]:
     for identifier, node in sorted(projection.v2.items()):
         for ordinal, artifact in enumerate(node["artifacts"]):
-            path = (
-                artifact.get("path")
-                if artifact["kind"] == "local_disk"
-                else artifact.get("file")
+            bound_path, actual, expected, health = locator_binding(
+                artifact, projection.entries, projection.current_path
             )
-            expected = artifact.get("content_sha256") or artifact.get("source_sha256")
-            bound_path = (
-                artifact.get("receipt_path")
-                if artifact["kind"] == "rust_check"
-                else path
-            )
-            if artifact["kind"] == "rust_check":
-                expected = artifact.get("bound_sha256")
-            health = "UNVERIFIED_EXTERNAL"
-            if bound_path:
-                actual = projection.current_path(bound_path)
-                health = "MISSING" if actual not in projection.entries else "PRESENT"
-                if (
-                    expected
-                    and health == "PRESENT"
-                    and projection.digest(actual) != expected
-                ):
-                    raise ValueError(f"Locator bytes differ: {identifier} {bound_path}")
+            if expected and health == "PRESENT" and projection.digest(actual) != expected:
+                raise ValueError(f"Locator bytes differ: {identifier} {bound_path}")
             yield {
                 "snapshot_revision": projection.revision,
                 "target_kind": "node",

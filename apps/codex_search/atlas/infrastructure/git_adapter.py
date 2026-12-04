@@ -93,7 +93,7 @@ class SubprocessGitRepository:
 
     @contextmanager
     def open_snapshot_blobs(
-        self, revision: str
+        self, revision: str, *, regular_only: bool = False
     ) -> Iterator[Result[Tuple[dict[str, bytes], Callable[[str], bytes]], Refusal]]:
         try:
             entries = subprocess.check_output(["git", "ls-tree", "-rz", revision], cwd=self._root)
@@ -104,8 +104,8 @@ class SubprocessGitRepository:
         for entry in entries.split(b"\0"):
             if entry:
                 meta, path = entry.split(b"\t", 1)
-                _, kind, oid = meta.split()
-                if kind == b"blob":
+                mode, kind, oid = meta.split()
+                if kind == b"blob" and (not regular_only or mode in (b"100644", b"100755")):
                     blobs[path.decode("utf-8")] = oid
         with subprocess.Popen(
             ["git", "cat-file", "--batch"],

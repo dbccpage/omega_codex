@@ -82,3 +82,30 @@ Each node carries one **primary** subject and zero or more **secondary** subject
 4. **Subject-scoped retrieval (`omega_memory.py`):**
    - `get-result <descriptive_slug>` resolves a claim directly by its taxonomy slug.
    - `search <query> --subject <filter>` and `work-queue --subject <filter>` call `omega_memory.hybrid_search_claims_filtered(...)` (or the `eligible_claims` CTE in `PostgresResearchMemoryStore`), which filters by `descriptive_slug`, `primary_subject_key/code`, `claim_subjects` key/system/code/label substring, or hierarchical code prefixes (`MSC2020`, `ACM_CCS`, `MeSH`) **inside** both `fts` and `vec` CTEs before `LIMIT` so higher-ranked results in unrelated fields never crowd out matches in the requested subject.
+
+## 6. Trace a claim to its Lean and Rust sources
+
+Run the crosswalk from the repository root with Git and PyYAML available. Every selector reads regular files from one commit, including in a sparse checkout. The output includes the resolved commit. For a historical replay replace `HEAD` with a commit hash.
+
+```sh
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --atlas-claim TFQ-0324
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --dag-id TFQ-0323 --dag-id TFQ-0324
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --source code/rust/math/mub/cube_fibers.rs
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair MUB-11
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair TFQ-0324 --postgres
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary --postgres
+```
+
+| Question | Evidence to inspect |
+| --- | --- |
+| Which paper claim is registered? | `atlas_links` retains the master ledger, its own map revision, and the recorded primary, claim-specific or contextual relation. A reviewed experiment claim carries its own ledger path and ID. |
+| What does the DAG claim, and on which terms? | Each node returns its statement, statement digest, `holds_on`, reviewed subjects and typed artifacts. The `document_reference` rows locate its derivation and other cited documents. |
+| Where do the source bytes live? | Each typed locator carries the recorded spelling, resolved physical location and available digest evidence. A Rust check may pin its execution receipt. The summary counts primary Lean proofs and Rust implementations by their explicit roles on each node. |
+| Which governance record covers those bytes? | `current` and `relocated` require matching active contract and score payloads. The report lists candidate envelopes for ambiguous, invalid or stale bindings. A missing binding gives the next governance review a concrete source. |
+| Do the programs agree on the stated terms? | A reviewed pair names declarations, source digests, evidence, terms and a counterexample or control. Inspect its scope and run the cited checks before extending its result. [Pair records](../../operations/dag/taxonomy/reviewed_language_pairs.json) |
+| Is the native data published? | `--postgres` compares the commit with its sealed local PostgreSQL edition, including native statements, subject assignments, review and artifact locators. A missing edition, difference or selection with no native nodes returns a nonzero status. [Database guide](../../apps/codex_search/atlas/README.md) |
+
+At `989e849756e9dfb976a74e56076a57766b768463`, 422 of 4,802 native nodes recorded both a primary Lean proof and a Rust implementation. Of these, 397 had a matching DAG source digest and a binding to governance for at least one file on each side. A further 562 had a primary Lean proof and a Rust check with no registered Rust implementation.
+
+For `TFQ-0324`, the reviewed Lean result concerns Boolean validity and a supplied section. Rust evaluates the corresponding finite tables. The mixed-fiber control detects a section that fails to recover validity on the opposite input. For the experiment-ledger claim `MUB-11`, the cited Lean/Rust replay checks both exact moments on all 462 six-entry histograms. Its native DAG registration and governance remain open. A completed L4D assessment additionally requires evidence for each of the five scoring gates. [Scoring rubric](../../experiments/pfp/SCORING.md)
