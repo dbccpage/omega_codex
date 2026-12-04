@@ -605,6 +605,8 @@ pub fn replay(job: &str, rest: &[String]) -> Result<Option<Value>, String> {
             "gamma1": crate::balanced_words::gamma1_permutations(),
             "gamma2": crate::balanced_words::gamma2_permutations(),
         })),
+        ("quadrant", []) => Ok(crate::quadrant::replay()?),
+        ("product-ceilings", []) => Ok(json!(crate::product_ceilings::replay()?)),
         ("openai-bridge", []) => {
             let report = crate::openai_bridge::verify_openai_finite_bridge()?;
             if !report.accepted {

@@ -52,9 +52,6 @@ fn replay(args: &[String]) -> Result<Value, String> {
     let Some((job, rest)) = args.split_first() else {
         return Err(usage_text().into());
     };
-    if let Some(report) = omega_mub_math::cli::replay(job, rest)? {
-        return Ok(report);
-    }
     match (job.as_str(), rest) {
         ("product-ceilings", []) => Ok(json!(replay_product_ceilings()?)),
         ("indirect-attainment", []) => Ok(json!(replay_indirect_wall_attainment()?)),
@@ -80,12 +77,12 @@ fn replay(args: &[String]) -> Result<Value, String> {
         ("all", [root]) => {
             Ok(json!(replay_invariant_systems(Path::new(root)).map_err(|error| error.to_string())?))
         }
-        _ => Err(usage_text().into()),
+        _ => omega_mub_math::cli::replay(job, rest)?.ok_or_else(|| usage_text().into()),
     }
 }
 
 fn usage_text() -> &'static str {
-    "usage: mub_invariant_systems isolated-wall [--psd-dir EVIDENCE_DIR] | published-ratios <EVIDENCE_DIR | --v13-zip V13_ZIP> | t1-center-gram [ZIP_PATH] | isolated-locus [KIT_ZIP] [--q-file PATH | --v13-zip PATH] | family-bounds [--mode boundary|maximum|minimum|all] [KITS_DIR] | quaternionic-obstructions [--mode fixed-pair|regular|pairs|circles|all] [VERIF_PKG_DIR] | quaternionic-v-eq-iu-interval [--cover | T_LO T_HI] | jaswal-appendix-a2 | exceptional-corners | openai-bridge | d10-summary [DPS] [--with-pslq] | center-locus | frame-potential | cube-fibers | quaternionic-quartet | two-circulant | agreement-margin FLOOR RADIUS CALIBRATION | attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT"
+    "usage: mub_invariant_systems isolated-wall [--psd-dir EVIDENCE_DIR] | published-ratios <EVIDENCE_DIR | --v13-zip V13_ZIP> | t1-center-gram [ZIP_PATH] | isolated-locus [KIT_ZIP] [--q-file PATH | --v13-zip PATH] | family-bounds [--mode boundary|maximum|minimum|all] [KITS_DIR] | quaternionic-obstructions [--mode fixed-pair|regular|pairs|circles|all] [VERIF_PKG_DIR] | quaternionic-v-eq-iu-interval [--cover | T_LO T_HI] | jaswal-appendix-a2 | exceptional-corners | tao-cross-ratios [JSON] | balanced-words | openai-bridge | d10-summary [DPS] [--with-pslq] | center-locus | frame-potential | cube-fibers | quaternionic-quartet | two-circulant | agreement-margin FLOOR RADIUS CALIBRATION | attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT"
 }
 
 fn main() -> ExitCode {

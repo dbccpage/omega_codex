@@ -99,7 +99,7 @@ def main():
     compare(["quaternionic-quartet"])
     compare(["two-circulant"])
     compare(["frame-potential"])
-    for job in ("exceptional-corners", "balanced-words", "tao-cross-ratios"):
+    for job in ("exceptional-corners", "balanced-words", "tao-cross-ratios", "product-ceilings", "quadrant", "center-locus"):
         compare([job])
     rephased = [[x + 7*r - 11*c + 24*(r*c-9) for c, x in enumerate(row)]
                 for r, row in enumerate(exceptional.TAO_CHART)]

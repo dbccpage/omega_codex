@@ -320,6 +320,7 @@ groups:
     - "experiments/mub_derivations/lean4/MUB/SzollosiLaurentPairing.lean"
     - "experiments/mub_derivations/lean4/MUB/TaoLaurentRing.lean"
     - "experiments/mub_derivations/lean4/MUB/TensorComposition.lean"
+    - "experiments/mub_derivations/lean4/MUB/Tests/CubeFibersOracle.lean"
     - "experiments/mub_derivations/lean4/MUB/TwoCirculant.lean"
     - "experiments/mub_derivations/lean4/MUB/WeylHeisenbergD6.lean"
     - "experiments/mub_derivations/lean4/Tfqm/SzollosiLaurentPairing.lean"

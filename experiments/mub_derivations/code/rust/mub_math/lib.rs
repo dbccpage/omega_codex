@@ -15,6 +15,8 @@ pub mod isolated_locus;
 pub mod isolated_wall;
 pub mod jaswal_appendix_a2;
 pub mod openai_bridge;
+pub mod product_ceilings;
+pub mod quadrant;
 pub mod published_ratios;
 pub mod quaternionic_obstructions;
 pub mod quaternionic_quartet;

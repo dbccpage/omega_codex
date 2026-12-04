@@ -61,7 +61,7 @@ def standalone_math_source(source, relative):
         data = re.sub(r'(env!\("CARGO_MANIFEST_DIR"\)\)\s*\.ancestors\(\)\s*\.nth\()4(\))', r'\g<1>3\2', data)
     # Package-relative paths are three levels below the detached collection.
     data = data.replace("../../../../experiments/mub_derivations/", "../../../")
-    data = data.replace('.join("experiments/mub_derivations/', '.join("')
+    data = re.sub(r'(\.join\(\s*")experiments/mub_derivations/', r'\1', data)
     data = data.replace("../../../../fm/lean/MUB/", "../../../lean4/MUB/")
     data = data.replace("../../../../../lean-toolchain", "../../../../lean4/lean-toolchain")
     return data.encode("utf-8")
@@ -134,6 +134,10 @@ def check(write=False):
         for actual in (cover_home / dirname).rglob("*"):
             if actual.is_file() and actual not in files:
                 errors.append(f"extra standalone cover file: {actual.relative_to(HERE)}")
+    math_home = HERE / "code/rust/mub_math"
+    for actual in math_home.rglob("*.rs"):
+        if actual not in files and actual != math_home / "arithmetic.rs":
+            errors.append(f"unregistered standalone Rust source: {actual.relative_to(HERE)}")
     if errors:
         raise ValueError("\n".join(errors))
     return sum(p.suffix == ".lean" for p in files)

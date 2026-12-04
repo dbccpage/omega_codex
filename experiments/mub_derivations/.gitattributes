@@ -17,3 +17,5 @@ lean4/MUB/** -text
 lean4/Tfqm/** -text
 code/rust/mub_n6_cover/** -text
 code/rust/mub_n6_cover/DESIGN.md -whitespace
+code/rust/mub_math/** -text
+code/rust/mub_math/openai_bridge.rs whitespace=-blank-at-eof

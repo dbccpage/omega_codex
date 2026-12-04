@@ -6,7 +6,10 @@ import json
 import re
 import sys
 
+import center_locus
 import exceptional
+import product_ceilings
+import quadrant
 
 # Coordinates in the integral basis (1, exp(i*pi/3)).
 ROOTS = ((1, 0), (0, 1), (-1, 1), (-1, 0), (0, -1), (1, -1))
@@ -237,7 +240,7 @@ def report(arguments):
         return {name: sorted([weight if i in plus else -weight for i in range(6)]
                              for plus in combinations(range(6), 3))
                 for name, weight in (("gamma1", 1), ("gamma2", 3))}
-    jobs = {"exceptional-corners": exceptional.corners, "cube-fibers": cube_fibers, "frame-potential": frame_potential,
+    jobs = {"center-locus": center_locus.report, "quadrant": quadrant.report, "product-ceilings": product_ceilings.report, "exceptional-corners": exceptional.corners, "cube-fibers": cube_fibers, "frame-potential": frame_potential,
             "quaternionic-quartet": quartet, "two-circulant": two_circulant}
     if len(arguments) == 1 and arguments[0] in jobs:
         return jobs[arguments[0]]()
