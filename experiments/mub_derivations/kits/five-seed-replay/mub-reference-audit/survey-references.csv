@@ -1,0 +1,429 @@
+﻿publisher_reference,citation,doi
+1,"S. Aaronson. ``The NEW ten most annoying questions in quantum computing'' (May 13th, 2014). Shtetl-Optimized blog post.",
+2,"K. Abdukhalikov, E. Bannai, and S. Suda. ``Association schemes related to universally optimal configurations, Kerdock codes and extremal Euclidean line-sets''. J. Comb. Theory, Ser. A 116, 434 (2009).",10.1016/j.jcta.2008.07.002
+3,"K. Abdukhalikov. ``Symplectic spreads, planar functions, and mutually unbiased bases''. J. Algebr. Comb. 41, 1055 (2015).",10.1007/s10801-014-0565-y
+4,"L. Accardi. ``Some trends and problems in quantum probability''. In L. Accardi, A. Frigerio, and V. Gorini, editors, Quantum Probability and Applications to the Quantum Theory of Irreversible Processes. Pages 1–19. Springer (1984).",10.1007/bfb0071706
+5,"R. B. A. Adamson and A. M. Steinberg. ``Improving quantum state estimation with mutually unbiased bases''. Phys. Rev. Lett. 105, 030406 (2010).",10.1103/physrevlett.105.030406
+6,S. S. Agaian. ``Hadamard Matrices and Applications''. Springer LNM. (1985).,10.1515/9781400842902-003
+7,"E. A. Aguilar, J. J. Borkała, P. Mironowicz, and M. Pawłowski. ``Connections between mutually unbiased bases and quantum random access codes''. Phys. Rev. Lett. 121, 050501 (2018).",10.1103/PhysRevLett.121.050501
+8,"G. Alber and C. Charnes. ``Mutually unbiased bases: A group and graph theoretical approach''. Phys. Scr. 94, 014007 (2018).",10.1088/1402-4896/aaecad
+9,"W. Alltop. ``Complex sequences with low periodic correlations''. IEEE Trans. Inform. Theory 26, 350 (1980).",10.1109/tit.1980.1056185
+10,A. Ambainis and J. Emerson. ``Quantum $t$-designs: $t$-wise independence in the quantum world''. In Twenty-Second Annual Conference on IEEE Computational Complexity. Pages 129–140. IEEE (2007).,10.1109/ccc.2007.26
+11,"A. Ambainis, A. Nayak, A. Ta-Shma, and U. Vazirani. ``Dense quantum coding and a lower bound for 1-way quantum automata''. In Proceedings of the thirty-first annual ACM symposium on Theory of computing. Pages 376–383. Association for Computing Machinery (1999).",10.1145/301250.301347
+12,"I. Amburg, R. Sharma, D. M. Sussman, and W. K. Wootters. ``States that `look the same' with respect to every basis in a mutually unbiased set''. J. Math. Phys. 55, 122206 (2014).",10.1063/1.4904317
+13,"O. Andersson and I. Bengtsson. ``Clifford tori and unbiased vectors''. Rep. Math. Phys. 79, 33 (2017).",10.1016/s0034-4877(17)30019-8
+14,"D. M. Appleby, I. Bengtsson, and H. B. Dang. ``Galois unitaries, mutually unbiased bases, and MUB-balanced states'' (2014). arXiv:1409.7987.",10.48550/arXiv.1409.7987
+15,"D. M. Appleby, H. B. Dang, and C. A. Fuchs. ``Symmetric informationally-complete quantum states as analogues to orthonormal bases and minimum-uncertainty states''. Entropy 16, 1484 (2014).",10.3390/e16031484
+16,"D. M. Appleby. ``Symmetric informationally complete measurements of arbitrary rank''. Opt. Spectrosc. 103, 416 (2007).",10.1134/s0030400x07090111
+17,"M. Appleby, I. Bengtsson, M. Grassl, M. Harrison, and G. McConnell. ``SIC-POVMs from Stark units: Prime dimensions $n^2+3$''. J. Math. Phys. 63, 112205 (2022).",10.1063/5.0083520
+18,"M. Appleby, T.-Y. Chien, S. Flammia, and S. Waldron. ``Constructing exact symmetric informationally complete measurements from numerical solutions''. J. Phys. A: Math. Theor. 51, 165302 (2018).",10.1088/1751-8121/aab4cd
+19,"P. K. Aravind. ``Solution to the king's problem in prime power dimensions''. Z. Naturforsch. A 58, 85 (2003).",10.1515/zna-2003-2-302
+20,"C. Archer. ``There is no generalization of known formulas for mutually unbiased bases''. J. Math. Phys. 46, 022106 (2005).",10.1063/1.1829153
+21,"M. Aschbacher, A. M. Childs, and P. Wocjan. ``The limitations of nice mutually unbiased bases''. J. Algebr. Comb. 25, 111 (2007).",10.1007/s10801-006-0002-y
+22,"V. G. Avella, J. Czartowski, D. Goyeneche, and K. Życzkowski. ``Cyclic measurements and simplified quantum state tomography''. Quantum 9, 1763 (2025).",10.22331/q-2025-06-04-1763
+23,A. Azarchs. ``Entropic uncertainty relations for incomplete sets of mutually unbiased observables'' (2004). arXiv:quant-ph/0412083.,10.48550/arXiv.quant-ph/0412083
+24,J. Backelin. ``Square multiples $n$ give infinitely many cyclic $n$-roots''. Stockholms Universitet (1989).,
+25,"J. Bae, A. Bera, D. Chruściński, B. C. Hiesmayr, and D. McNulty. ``How many mutually unbiased bases are needed to detect bound entangled states?''. J. Phys. A: Math. Theor. 15, 505303 (2022).",10.1088/1751-8121/acaa16
+26,"J. Bae, B. C. Hiesmayr, and D. McNulty. ``Linking entanglement detection and state tomography via quantum 2-designs''. New J. Phys. 21, 013012 (2019).",10.1088/1367-2630/aaf8cf
+27,"K. Baek, A. Sohbi, J. Lee, J. Kim, and H. Nha. ``Quantifying coherence of quantum measurements''. New J. Phys. 22, 093019 (2020).",10.1088/1367-2630/abad7e
+28,"R. Balan, B. G. Bodmann, P. G. Casazza, and D. Edidin. ``Painless reconstruction from magnitudes of frame coefficients''. J. Fourier Anal. Appl. 15, 488 (2009).",10.1007/s00041-009-9065-1
+29,"M. A. Ballester and S. Wehner. ``Entropic uncertainty relations and locking: Tight bounds for mutually unbiased bases''. Phys. Rev. A 75, 022319 (2007).",10.1103/PhysRevA.75.022319
+30,"A. S. Bandeira, N. Doppelbauer, and D. Kunisky. ``Dual bounds for the positive definite functions approach to mutually unbiased bases''. Sampl. Theory Signal Process. Data Anal. 20, 18 (2022).",10.1007/s43670-022-00033-7
+31,"S. Bandyopadhyay, P. O. Boykin, V. Roychowdhury, and F. Vatan. ``A new proof for the existence of mutually unbiased bases''. Algorithmica 34, 512 (2002).",10.1007/s00453-002-0980-7
+32,"S. Bandyopadhyay and P. Mandayam. ``Operational measure of incompatibility of noncommuting observables''. Phys. Rev. A 87, 042120 (2013).",10.1103/physreva.87.042120
+33,"T. Banica, J. Bichon, and J.-M. Schlenker. ``Representations of quantum permutation algebras''. J. Funct. Anal. 257, 2864 (2009).",10.1016/j.jfa.2009.04.013
+34,"T. Banica and R. Nicoara. ``Quantum groups and Hadamard matrices''. Panamer. Math. J. 17, 1 (2007).",10.48550/arXiv.math/0610529
+35,T. Banica. ``Invitation to Hadamard matrices'' (2019). arXiv:1910.06911.,10.48550/arXiv.1910.06911
+36,H. Barnum. ``Information-disturbance tradeoff in quantum measurement on the uniform ensemble and on the mutually unbiased bases'' (2002). arXiv:quant-ph/0205155.,10.48550/arXiv.quant-ph/0205155
+37,"S. Barrera Acevedo, H. Dietrich, and C. Lionis. ``New families of quaternionic Hadamard matrices''. Des. Codes Cryptogr.Page 1 (2024).",10.1007/s10623-024-01401-1
+38,"N. Barros e Sá and I. Bengtsson. ``Families of complex Hadamard matrices''. Lin. Alg. Appl. 438, 2929 (2013).",10.1016/j.laa.2012.10.029
+39,"K. Bartkiewicz, A. Černoch, K. Lemr, A. Miranowicz, and F. Nori. ``Experimental temporal steering and security of quantum key distribution with mutually-unbiased bases''. Phys. Rev. A 93, 062345 (2016).",10.1103/PhysRevA.93.062345
+40,"T. Baumgratz, M. Cramer, and M. B. Plenio. ``Quantifying coherence''. Phys. Rev. Lett. 113, 140401 (2014).",10.1103/PhysRevLett.113.140401
+41,"J. Bavaresco, M. T. Quintino, L. Guerini, T. O. Maciel, D. Cavalcanti, and M. T. Cunha. ``Most incompatible measurements for robust steering tests''. Phys. Rev. A 96, 022110 (2017).",10.1103/PhysRevA.96.022110
+42,A. Beales and S. Weigert. ``Mutually unbiased bases in multi-partite continuous-variable systems''. Unpublished (2024).,
+43,"K. Beauchamp and R. Nicoara. ``Orthogonal maximal abelian $*$-subalgebras of the $6\times6$ matrices''. Lin. Alg. Appl. 428, 1833 (2008).",10.48550/arXiv.math/0609076
+44,"H. Bechmann-Pasquinucci and A. Peres. ``Quantum cryptography with 3-state systems''. Phys. Rev. Lett. 85, 3313 (2000).",10.1103/PhysRevLett.85.3313
+45,"A. Belovs and J. Smotrovs. ``A criterion for attaining the Welch bounds with applications for mutually unbiased bases''. In J. Calmet, W. Geiselmann, and J. Müller-Quade, editors, Mathematical Methods in Computer Science. Pages 50–69. Springer (2008).",10.1007/978-3-540-89994-5_6
+46,"A. Bendersky, F. Pastawski, and J. P. Paz. ``Selective and efficient estimation of parameters for quantum process tomography''. Phys. Rev. Lett. 100, 190403 (2008).",10.1103/physrevlett.100.190403
+47,"R. Beneduci, T. J. Bullock, P. Busch, C. Carmeli, T. Heinosaari, and A. Toigo. ``Operational link between mutually unbiased bases and symmetric informationally complete positive operator-valued measures''. Phys. Rev. A 88, 032312 (2013).",10.1103/PhysRevA.88.032312
+48,"I. Bengtsson, K. Blanchfield, and A. Cabello. ``A Kochen–Specker inequality from a SIC''. Phys. Lett. A 376, 374 (2012).",10.1016/j.physleta.2011.12.011
+49,"I. Bengtsson, W. Bruzda, Å. Ericsson, J.-Å. Larsson, W. Tadej, and K. Życzkowski. ``Mutually unbiased bases and Hadamard matrices of order six''. J. Math. Phys. 48, 052106 (2007).",10.1063/1.2716990
+50,"I. Bengtsson and Å. Ericsson. ``Mutually unbiased bases and the complementarity polytope''. Open Syst. Inf. Dyn. 12, 107 (2005).",10.1007/s11080-005-5721-3
+51,"I. Bengtsson, M. Grassl, and G. McConnell. ``SIC-POVMs from Stark units: Dimensions $n^2+3= 4p$, $p$ prime''. J. Math. Phys. 66, 082202 (2025).",10.1063/5.0212617
+52,I. Bengtsson and K. Życzkowski. ``On discrete structures in finite Hilbert spaces'' (2017). arXiv:1701.07902.,10.48550/arXiv.1701.07902
+53,"I. Bengtsson. ``MUBs, polytopes, and finite geometries''. AIP Conf. Proc. 750, 63 (2005).",10.1063/1.1874558
+54,"I. Bengtsson. ``Three ways to look at mutually unbiased bases''. AIP Conf. Proc. 889, 40 (2007).",10.1063/1.2713445
+55,"I. Bengtsson. ``From SICs and MUBs to Eddington''. J. Phys. Conf. Ser. 254, 012007 (2010).",10.1088/1742-6596/254/1/012007
+56,"C. H. Bennett and G. Brassard. ``Quantum cryptography: Public-key distribution and coin tossing''. In Proceedings of IEEE International Conference on Computers, Systems and Signal Processing. Pages 175–179. IEEE (1984).",10.1016/j.tcs.2014.05.025
+57,"M. V. Berry and J. P. Keating. ``The Riemann zeros and eigenvalue asymptotics''. SIAM Rev. 41, 236 (1999).",10.1137/S0036144598347497
+58,"D. Best and H. Kharaghani. ``Unbiased complex Hadamard matrices and bases''. Cryptogr. Commun. 2, 199 (2010).",10.48550/arXiv.1209.4315
+59,"P. Biran, M. Entov, and L. Polterovich. ``Calabi quasimorphisms for the symplectic ball''. Commun. Contemp. Math. 6, 793 (2004).",10.1142/s0219199704001525
+60,"G. Björck and R. Fröberg. ``A faster way to count the solutions of inhomogeneous system of algebraic equations, with applications to cyclic $n$-roots''. J. Symbolic Comput. 12, 329 (1991).",10.1016/S0747-7171(08)80153-8
+61,"G. Björck and B. Saffari. ``New classes of finite unimodular sequences with unimodular Fourier transforms. Circulant Hadamard matrices with complex entries''. C. R. Acad. Sci. 320, 319 (1995).",
+62,"G. Björck. ``Functions of modulus 1 on $\mathbb{Z}_n$ whose Fourier transforms have constant modulus, and `cyclic $n$-roots'''. In J. S. Byrnes and J. L. Byrnes, editors, Recent Advances in Fourier Analysis and Its Applications. Pages 131–140. Springer (1985).",10.1007/978-94-009-0665-5_10
+63,"A. Blokhuis, D. Jungnickel, and B. Schmidt. ``Proof of the prime power conjecture for projective planes of order $n$ with abelian collineation groups of order $n^2$''. Proc. Amer. Math. Soc. 130, 1473 (2002).",10.1090/S0002-9939-01-06388-2
+64,"R. Blume-Kohout. ``MUBs in infinite dimensions: The problematic analogy between ${L}^{2}(\mathbb{R})$ and $\mathbb{C}^{d}$'' (2008). Talk presented at ‘‘Seeking SICs: A Workshop on Quantum Frames and Designs’’ (Ontario, Canada).",
+65,"B. Bodmann and J. Haas. ``Maximal orthoplectic fusion frames from mutually unbiased bases and block designs''. Proc. Amer. Math. Soc. 146, 2601 (2018).",10.1090/proc/13956
+66,"N. Bohr. ``The quantum postulate and the recent development of atomic theory''. Nature 121, 580 (1928).",10.1038/121580a0
+67,"A. Bondal and I. Zhdanovskiy. ``Orthogonal pairs and mutually unbiased bases''. J. Math. Sci. 216, 23 (2016).",10.1007/s10958-016-2885-z
+68,"J. J. Borkała, C. Jebarathinam, S. Sarkar, and R. Augusiak. ``Device-independent certification of maximal randomness from pure entangled two-qutrit states using non-projective measurements''. Entropy 24, 350 (2022).",10.3390/e24030350
+69,"M. Born. ``Zur Quantenmechanik der Stoßvorgänge''. Z. Phys. 37, 863 (1926).",10.1007/BF01397477
+70,A. Botero and Y. Aharonov. ``The `mean king's problem' with continuous variables'' (2007). arXiv:0710.2952.,10.48550/arXiv.0710.2952
+71,"F. Bouchard et al. ``Experimental investigation of high-dimensional quantum key distribution protocols with twisted photons''. Quantum 2, 111 (2018).",10.22331/q-2018-12-04-111
+72,"P. O. Boykin, M. Sitharam, M. Tarifi, and P. Wocjan. ``Real mutually unbiased bases'' (2005). arXiv:quant-ph/0502024.",10.48550/arXiv.quant-ph/0502024
+73,"P. O. Boykin, M. Sitharam, P. H. Tiep, and P. Wocjan. ``Mutually unbiased bases and orthogonal decompositions of Lie algebras''. Quantum Inf. Comput. 7, 371 (2007).",10.26421/QIC7.4-6
+74,"S. Brandsen, M. Dall'Arno, and A. Szymusiak. ``Communication capacity of mixed quantum $t$-designs''. Phys. Rev. A 94, 022335 (2016).",10.1103/physreva.94.022335
+75,"S. L. Braunstein and P. Van Loock. ``Quantum information with continuous variables''. Rev. Mod. Phys. 77, 513 (2005).",10.1103/RevModPhys.77.513
+76,"S. Bravyi and J. A. Smolin. ``Unextendible maximally entangled bases''. Phys. Rev. A 84, 042306 (2011).",10.1103/PhysRevA.84.042306
+77,"S. Brierley, S. Weigert, and I. Bengtsson. ``All mutually unbiased bases in dimensions two to five''. Quantum Inf. Comput. 10, 803 (2010).",10.26421/qic10.9-10-6
+78,"S. Brierley and S. Weigert. ``Maximal sets of mutually unbiased quantum states in dimension 6''. Phys. Rev. A 78, 042312 (2008).",10.1103/PhysRevA.78.042312
+79,"S. Brierley and S. Weigert. ``Constructing mutually unbiased bases in dimension six''. Phys. Rev. A 79, 052316 (2009).",10.1103/PhysRevA.79.052316
+80,"S. Brierley and S. Weigert. ``Mutually unbiased bases and semi-definite programming''. J. Phys. Conf. Ser. 254, 012008 (2010).",10.1088/1742-6596/254/1/012008
+81,S. Brierley. ``Quantum key distribution highly sensitive to eavesdropping'' (2009). arXiv:0910.2578.,10.48550/arXiv.0910.2578
+82,"R. H. Bruck and H. J. Ryser. ``The nonexistence of certain finite projective planes''. Canad. J. Math. 1, 9 (1949).",10.4153/cjm-1949-009-2
+83,"C. Brukner and A. Zeilinger. ``Information and fundamental elements of the structure of quantum theory''. In L. Castell and O. Ischebeck, editors, Time, Quantum and Information. Pages 323–354. Springer (2003).",10.1007/978-3-662-10557-3_21
+84,"W. Bruzda, W. Tadej, and K. Życzkowski. ``Complex Hadamard Matrices — a Catalog'' (2025). Online Catalog (since 2006).",
+85,"D. Bruß. ``Optimal eavesdropping in quantum cryptography with six states''. Phys. Rev. Lett. 81, 3018 (1998).",10.1103/physrevlett.81.3018
+86,"B. Buchberger. ``A theoretical basis for the reduction of polynomials to canonical forms''. ACM SIGSAM Bulletin 10, 19 (1976).",10.1145/1088216.1088219
+87,"P. Busch and P. J. Lahti. ``The complementarity of quantum observables: Theory and experiments''. Riv. Nuovo Cimento 18, 1 (1995).",10.1007/BF02743814
+88,"P. Busch. ``Unsharp reality and joint measurements for spin observables''. Phys. Rev. D 33, 2253 (1986).",10.1103/physrevd.33.2253
+89,"P. Busch. ``Informationally complete sets of physical quantities''. Int. J. Theor. Phys. 30, 1217 (1991).",10.1007/bf00671008
+90,"A. T. Butson. ``Generalized Hadamard matrices''. Proc. Amer. Math. Soc. 13, 894 (1962).",10.1090/S0002-9939-1962-0142557-0
+91,"P. Butterley and W. Hall. ``Numerical evidence for the maximum number of mutually unbiased bases in dimension six''. Phys. Lett. A 369, 5 (2007).",10.1016/j.physleta.2007.04.059
+92,"A. R. Calderbank, P. J. Cameron, W. M. Kantor, and J. J. Seidel. ``$\mathbb{Z}_4$-Kerdock codes, orthogonal spreads, and extremal Euclidean line-sets''. Proc. Lond. Math. Soc. 75, 436 (1997).",10.1112/S0024611597000403
+93,"P. J. Cameron and J. J. Seidel. ``Quadratic forms over GF(2)''. Indag. Math. 35, 1 (1973).",10.1016/b978-0-12-189420-7.50028-1
+94,"B. Canturk and Z. Gedik. ``Optimal upper bound of entropic uncertainty relation for mutually unbiased bases''. Phys. A: Stat. Mech. Appl. 582, 126275 (2021).",10.1016/j.physa.2021.126275
+95,"D. Cariello. ``Completely reducible maps in quantum information theory''. IEEE Trans. Inform. Theory 62, 1721 (2016).",10.1109/tit.2016.2535176
+96,"D. Cariello. ``Schmidt rank constraints in quantum information theory''. Lett. Math. Phys. 111, 1 (2021).",10.1007/s11005-021-01434-w
+97,"C. Carmeli, G. Cassinelli, and A. Toigo. ``Constructing extremal compatible quantum observables by means of two mutually unbiased bases''. Found. Phys. 49, 532 (2019).",10.1007/s10701-019-00274-y
+98,"C. Carmeli, T. Heinosaari, and A. Toigo. ``Informationally complete joint measurements on finite quantum systems''. Phys. Rev. A 85, 012109 (2012).",10.1103/physreva.85.012109
+99,"C. Carmeli, T. Heinosaari, and A. Toigo. ``Quantum incompatibility witnesses''. Phys. Rev. Lett. 122, 130402 (2019).",10.1103/physrevlett.122.130402
+100,"G. Cassinelli and V. S. Varadarajan. ``On Accardi's notion of complementary observables''. Infin. Dimens. Anal. Quantum Probab. Relat. Top. 5, 135 (2002).",10.1142/S0219025702000754
+101,"D. Cavalcanti and P. Skrzypczyk. ``Quantum steering: A review with focus on semidefinite programming''. Rep. Prog. Phys. 80, 024001 (2016).",10.1088/1361-6633/80/2/024001
+102,"N. J. Cerf, M. Bourennane, A. Karlsson, and N. Gisin. ``Security of quantum key distribution using $d$-level systems''. Phys. Rev. Lett. 88, 127902 (2002).",10.1103/PhysRevLett.88.127902
+103,C. H. Chan and M. Xiong. ``Spectral distribution of random matrices from mutually unbiased bases'' (2019). arXiv:1912.10031.,10.48550/arXiv.1912.10031
+104,"H. H. Chan and B.-G. Englert. ``Multiplicative functions arising from the study of mutually unbiased bases''. N. Z. J. Math. 51, 65 (2021).",10.53733/99
+105,"B. Chen and S.-M. Fei. ``Unextendible maximally entangled bases and mutually unbiased bases''. Phys. Rev. A 88, 034301 (2013).",10.1103/physreva.88.034301
+106,"B. Chen, T. Ma, and S.-M. Fei. ``Entanglement detection using mutually unbiased measurements''. Phys. Rev. A 89, 064302 (2014).",10.1103/physreva.89.064302
+107,"L. Chen and L. Yu. ``Product states and Schmidt rank of mutually unbiased bases in dimension six''. J. Phys. A: Math. Theor. 50, 475304 (2017).",10.1088/1751-8121/aa8f9e
+108,"L. Chen and L. Yu. ``Mutually unbiased bases in dimension six containing a product-vector basis''. Quant. Inf. Proc. 17, 198 (2018).",10.1007/s11128-018-1964-0
+109,"L. Chen and D. Ž. Ðoković. ``Orthogonal product bases of four qubits''. J. Phys. A: Math. Theor. 50, 395301 (2017).",10.1088/1751-8121/aa8546
+110,"L. Chen. ``On $6\times 6$ complex Hadamard matrices containing two nonintersecting identical $3\times 3$ submatrices''. Linear Multilinear Algebra 70, 7856 (2022).",10.1080/03081087.2021.2014775
+111,"X. Chen, M. Liang, M. Hu, and L. Chen. ``${H}_2$-reducible matrices in six-dimensional mutually unbiased bases''. Quant. Inf. Proc. 20, 353 (2021).",10.1007/s11128-021-03278-8
+112,"X. Cheng and Y. Shang. ``New bounds of mutually unbiased maximally entangled bases in $\mathbb{C}^d\otimes\mathbb{C}^{kd}$''. Quant. Inf. & Comput. 18, 1152 (2018).",10.26421/qic18.13-14-6
+113,"T.-Y. Chien and S. Waldron. ``A characterization of projective unitary equivalence of finite frames and applications''. SIAM J. Discret. Math. 30, 976 (2016).",10.1137/15m1042140
+114,"C.-H. Cho. ``Holomorphic discs, spin structures, and Floer cohomology of the Clifford torus''. Int. Math. Res. Not. 2004, 1803 (2004).",10.1155/S1073792804132716
+115,"S. Chowla, P. Erdös, and E. G. Straus. ``On the maximal number of pairwise orthogonal Latin squares of a given order''. Canad. J. Math. 12, 204 (1960).",10.4153/CJM-1960-017-2
+116,"D. Chruściński, G. Sarbicki, and F. Wudarski. ``Entanglement witnesses from mutually unbiased bases''. Phys. Rev. A 97, 032318 (2018).",10.1103/PhysRevA.97.032318
+117,"O. Chterental and D. Ž. Ðoković. ``On orthostochastic, unistochastic and qustochastic matrices''. Lin. Alg. Appl. 428, 1178 (2008).",10.1016/j.laa.2007.09.022
+118,"D. Chu. ``Polyphase codes with good periodic correlation properties''. IEEE Trans. Inform. Theory 18, 531 (1972).",10.1109/TIT.1972.1054840
+119,"S. Cifuentes, N. Ciancaglini, G. Bellomo, S. Figueira, and A. Bendersky. ``Towards exact algorithmic proofs of maximal mutually unbiased bases sets in arbitrary integer dimension'' (2023). arXiv:2309.12399.",10.48550/arXiv.2309.12399
+120,"M. P. Colomer, L. Mortimer, I. Frérot, M. Farkas, and A. Acín. ``Three numerical approaches to find mutually unbiased bases using Bell inequalities''. Quantum 6, 778 (2022).",10.22331/q-2022-08-17-778
+121,"J. Czartowski, D. Goyeneche, M. Grassl, and K. Życzkowski. ``Isoentangled mutually unbiased bases, symmetric quantum measurements, and mixed-state designs''. Phys. Rev. Lett. 124, 090503 (2020).",10.1103/physrevlett.124.090503
+122,"J. Czartowski, D. Goyeneche, and K. Życzkowski. ``Entanglement properties of multipartite informationally complete quantum measurements''. J. Phys. A: Math. Theor. 51, 305302 (2018).",10.1088/1751-8121/aac973
+123,"V. D'Ambrosio, F. Cardano, E. Karimi, E. Nagali, E. Santamato, L. Marrucci, and F. Sciarrino. ``Test of mutually unbiased bases for six-dimensional photonic quantum systems''. Sci. Rep. 3, 2726 (2013).",10.1038/srep02726
+124,"P. Delsarte, J. M. Goethals, and J. J. Seidel. ``Bounds for systems of lines and Jacobi polynomials''. Philips Res. Rep. 30, 105 (1975).",10.1016/B978-0-12-189420-7.50020-7
+125,"P. Delsarte. ``Bounds for unrestricted codes, by linear programming''. Philips Res. Rep. 27, 272 (1972).",
+126,P. Dembowski. ``Finite Geometries''. Springer Science & Business Media. (2012).,10.1007/978-3-642-62012-6
+127,"S. Designolle, M. Farkas, and J. Kaniewski. ``Incompatibility robustness of quantum measurements: A unified framework''. New J. Phys. 21, 113053 (2019).",10.1088/1367-2630/ab5020
+128,"S. Designolle, P. Skrzypczyk, F. Fröwis, and N. Brunner. ``Quantifying measurement incompatibility of mutually unbiased bases''. Phys. Rev. Lett. 122, 050402 (2019).",10.1103/physrevlett.122.050402
+129,"D. Deutsch. ``Uncertainty in quantum measurements''. Phys. Rev. Lett. 50, 631 (1983).",10.1103/PhysRevLett.50.631
+130,"P. Diţă. ``Some results on the parametrization of complex Hadamard matrices''. J. Phys. A: Math. Gen. 37, 5355 (2004).",10.1088/0305-4470/37/20/008
+131,"M. Doda, M. Pivoluska, and M. Plesch. ``Choice of mutually unbiased bases and outcome labeling affecting measurement outcome secrecy''. Phys. Rev. A 103, 032206 (2021).",10.1103/physreva.103.032206
+132,"F. Dupuis, P. Lamontagne, and L. Salvail. ``Fiat-Shamir for proofs lacks a proof even in the presence of shared entanglement''. Quantum 8, 1568 (2024).",10.22331/q-2024-12-17-1568
+133,"T. Durt, B.-G. Englert, I. Bengtsson, and K. Życzkowski. ``On mutually unbiased bases''. Int. J. Quantum Inf. 8, 535 (2010).",10.1142/S0219749910006502
+134,"A. Einstein, B. Podolsky, and N. Rosen. ``Can quantum-mechanical description of physical reality be considered complete?''. Phys. Rev. 47, 777 (1935).",10.1103/PhysRev.47.777
+135,"A. K. Ekert. ``Quantum cryptography based on Bell’s theorem''. Phys. Rev. Lett. 67, 661 (1991).",10.1103/PhysRevLett.67.661
+136,"C. Eltschka, M. Huber, S. Morelli, and J. Siewert. ``The shape of higher-dimensional state space: Bloch-ball analog for a qutrit''. Quantum 5, 485 (2021).",10.22331/q-2021-06-29-485
+137,"B. G. Englert and Y. Aharonov. ``The mean king's problem: Prime degrees of freedom''. Phys. Lett. A 284, 1 (2001).",10.1016/S0375-9601(01)00271-7
+138,"J. Evans, R. Duncan, A. Lang, and P. Panangaden. ``Classifying all mutually unbiased bases in Rel'' (2009). arXiv:0909.4453.",10.48550/arXiv.0909.4453
+139,"M. Farkas, N. Guerrero, J. Cariñe, G. Cañas, and G. Lima. ``Self-testing mutually unbiased bases in higher dimensions with space-division multiplexing optical fiber technology''. Phys. Rev. Appl. 55, 014028 (2021).",10.1103/physrevapplied.15.014028
+140,"M. Farkas, J. Kaniewski, and A. Nayak. ``Mutually unbiased measurements, Hadamard matrices, and superdense coding''. IEEE Trans. Inf. Theory 69, 3814 (2023).",10.1109/TIT.2023.3269524
+141,"M. Farkas and J. Kaniewski. ``Self-testing mutually unbiased bases in the prepare-and-measure scenario''. Phys. Rev. A 99, 032316 (2019).",10.1103/physreva.99.032316
+142,M. Farkas. ``$n$-fold unbiased bases: An extension of the MUB condition'' (2017). arXiv:1706.04446.,10.48550/arXiv.1706.04446
+143,J. C. Faugère. ``A new efficient algorithm for computing Gröbner bases without reduction to zero (${F}_5$)''. In Proceedings of the 2002 International Symposium on Symbolic and Algebraic Computation. Pages 75–83. Association for Computing Machinery (2002).,10.1145/780506.780516
+144,"A. Fernández-Pérez, A. B. Klimov, and C. Saavedra. ``Quantum process reconstruction based on mutually unbiased basis''. Phys. Rev. A 83, 052332 (2011).",10.1103/physreva.83.052332
+145,"M. Fickus and B. R. Mayo. ``Mutually unbiased equiangular tight frames''. IEEE Trans. Inf. Theory 67, 1656 (2020).",10.1109/tit.2020.3042735
+146,"M. Fickus and C. A. Schmitt. ``Harmonic equiangular tight frames comprised of regular simplices''. Lin. Alg. Appl. 586, 130 (2020).",10.1016/j.laa.2019.10.019
+147,R. A. Fisher. ``The Design of Experiments''. Oliver & Boyd. (1935).,
+148,"J. K. Fitzsimons, M. A. Osborne, S. J. Roberts, and J. F. Fitzsimons. ``Improved stochastic trace estimation using mutually unbiased bases'' (2016). arXiv:1608.00117.",10.48550/arXiv.1608.00117
+149,"J. Fourier. ``Théorie Analytique de la Chaleur''. Chez Firmin Didot, Père et Fils. (1822).",
+150,"C. A. Fuchs, M. C. Hoang, and B. C. Stacey. ``The SIC question: History and state of play''. Axioms 6, 21 (2017).",10.3390/axioms6030021
+151,"H. Führ and Z. Rzeszotnik. ``On biunimodular vectors for unitary matrices''. Lin. Alg. Appl. 484, 86 (2015).",10.1016/j.laa.2015.06.019
+152,"A. Garcia, J. L. Romero, and A. B. Klimov. ``Generation of bases with definite factorization for an $n$-qubit system and mutually unbiased sets construction''. J. Phys. A: Math. Theor. 43, 385301 (2010).",10.1088/1751-8113/43/38/385301
+153,"A. García and P. C. López. ``Unextendible sets of mutually unbiased basis obtained from complete subgraphs''. Mathematics 9, 1388 (2021).",10.3390/math9121388
+154,"K. S. Gibbons, M. J. Hoffman, and W. K. Wootters. ``Discrete phase space based on finite fields''. Phys. Rev. A 70, 062101 (2004).",10.1103/physreva.70.062101
+155,"D. Giovannini, J. Romero, J. Leach, A. Dudley, A. Forbes, and M. J. Padgett. ``Characterization of high-dimensional entangled systems via mutually unbiased measurements''. Phys. Rev. Lett. 110, 143601 (2013).",10.1103/PhysRevLett.110.143601
+156,O. Giroud. Private communication (2019).,
+157,"C. Godsil and A. Roy. ``Equiangular lines, mutually unbiased bases, and spin models''. Eur. J. Comb. 30, 246 (2009).",10.1016/j.ejc.2008.01.002
+158,"M. Goryca, M. Koperski, P. Wojnar, T. Smoleński, T. Kazimierczuk, A. Golnik, and P. Kossacki. ``Coherent precession of an individual 5/2 spin''. Phys. Rev. Lett. 113, 227202 (2014).",10.1103/PhysRevLett.113.227202
+159,F. Q. Gouvêa. ``p-adic Numbers: An Introduction''. Springer. (2003).,10.23943/princeton/9780691202082.003.0002
+160,R. Gow. ``Generation of mutually unbiased bases as powers of a unitary matrix in 2-power dimensions'' (2007). arXiv:math/0703333.,10.48550/arXiv.math/0703333
+161,R. Gow. ``Real mutually unbiased bases and representations of groups of odd order by real scaled Hadamard matrices of 2-power size'' (2017). arXiv:1410.4059.,
+162,"D. Goyeneche and S. Gómez. ``Mutually unbiased bases with free parameters''. Phys. Rev. A 92, 062325 (2015).",10.1103/PhysRevA.92.062325
+163,"D. Goyeneche. ``Mutually unbiased triplets from non-affine families of complex Hadamard matrices in dimension 6''. J. Phys. A: Math. Theor. 46, 105301 (2013).",10.1088/1751-8113/46/10/105301
+164,M. Grassl. Private communication (2024).,
+165,"M. Grassl, D. McNulty, L. Mišta Jr, and T. Paterek. ``Small sets of complementary observables''. Phys. Rev. A 95, 012118 (2017).",10.1103/PhysRevA.95.012118
+166,M. Grassl. ``On SIC-POVMs and MUBs in dimension 6'' (2004). arXiv:quant-ph/0406175.,
+167,M. Grassl. ``Small unextendible sets of mutually unbiased bases (MUBs)'' (2016). Talk presented at ‘‘Discrete structures in Quantum Mechanics’’ (Linköpings Universitet).,
+168,"M. A. Graydon and D. M. Appleby. ``Quantum conical designs''. J. Phys. A: Math. Theor. 49, 085301 (2016).",10.1088/1751-8113/49/8/085301
+169,"G. R. W. Greaves, J. W. Iverson, J. Jasper, and D. G. Mixon. ``Frames over finite fields: basic theory and equiangular lines in unitary geometry''. Finite Fields and Their Applications 77, 101954 (2022).",10.1016/j.ffa.2021.101954
+170,"S. Gribling and S. Polak. ``Mutually unbiased bases: Polynomial optimization and symmetry''. Quantum 8, 1318 (2024).",10.22331/q-2024-04-30-1318
+171,"D. Gross, K. Audenaert, and J. Eisert. ``Evenly distributed unitaries: On the structure of unitary designs''. J. Math. Phys. 48, 052104 (2007).",10.1063/1.2716992
+172,"Y. Guo, S. Du, X. Li, and S. Wu. ``Entangled bases with fixed Schmidt number''. J. Phys. A: Math. Theor. 48, 245301 (2015).",10.1088/1751-8113/48/24/245301
+173,"Y. Guo and S. Wu. ``Quantum correlation exists in any non-product state''. Sci. Rep. 4, 7179 (2014).",10.1038/srep07179
+174,"U. Haagerup. ``Orthogonal maximal abelian $*$-subalgebras of the $n\times n$ matrices and cyclic $n$-roots''. In S. Doplicher, editor, Operator algebras and quantum field theory. Pages 296–322. Int. Press, Cambridge (1997).",
+175,U. Haagerup. ``Cyclic $p$-roots of prime lengths $p$ and related complex Hadamard matrices'' (2008). arXiv:0803.2629.,10.48550/arXiv.0803.2629
+176,"J. Hadamard. ``Résolution d'une question relative aux déterminants''. Bull. Sci. Math. 17, 240 (1893).",
+177,"J. L. Hall and A. Rao. ``Mutually orthogonal Latin squares from the inner products of vectors in mutually unbiased bases''. J. Phys. A: Math. Theor. 43, 135302 (2010).",10.1088/1751-8113/43/13/135302
+178,"J. L. Hall and A. Rao. ``Comment on `Mutually unbiased bases, orthogonal Latin squares, and hidden-variable models'''. Phys. Rev. A 83, 036101 (2011).",10.1103/physreva.83.036101
+179,"N. Hao, Z.-H. Li, H.-Y. Bai, and C.-M. Bai. ``A new quantum secret sharing scheme based on mutually unbiased bases''. Int. J. Theor. Phys. 58, 1249 (2019).",10.1007/s10773-019-04016-8
+180,"A. Hayashi, M. Horibe, and T. Hashimoto. ``Mean king's problem with mutually unbiased bases and orthogonal Latin squares''. Phys. Rev. A 71, 052331 (2005).",10.1103/PhysRevA.71.052331
+181,"J. J. Healy and K. B. Wolf. ``Discrete canonical transforms that are Hadamard matrices''. J. Phys. A: Math. Theor. 44, 265302 (2011).",10.1088/1751-8113/44/26/265302
+182,"A. Hedayat and W. D. Wallis. ``Hadamard matrices and their applications''. Ann. Stat. 6, 1184 (1978).",10.1214/aos/1176344370
+183,"T. Heinosaari, T. Miyadera, and M. Ziman. ``An invitation to quantum incompatibility''. J. Phys. A: Math. Theor. 49, 123001 (2016).",10.1088/1751-8113/49/12/123001
+184,"O. Hesse. ``Über die Wendepuncte der Curven dritter Ordnung''. J. Reine Angew. Math. 1844, 97 (1844).",10.1515/crll.1844.28.97
+185,"B. C. Hiesmayr and W. Löffler. ``Complementarity reveals bound entanglement of two twisted photons''. New J. Phys. 15, 083036 (2013).",10.1088/1367-2630/15/8/083036
+186,"B. C. Hiesmayr, D. McNulty, S. Baek, S. S. Roy, J. Bae, and D. Chruściński. ``Detecting entanglement can be more effective with inequivalent mutually unbiased bases''. New J. Phys. 23, 093018 (2021).",10.1088/1367-2630/ac20ea
+187,L. M. Higginbotham and C. T. Worley. ``On some quaternionic Hadamard matrices of small order'' (2021). arXiv:2112.09613.,10.48550/arXiv.2112.09613
+188,"M. Hillery, V. Bužek, and A. Berthiaume. ``Quantum secret sharing''. Phys. Rev. A 59, 1829 (1999).",10.1103/PhysRevA.59.1829
+189,"S. G. Hoggar. ``$t$-designs in projective spaces''. Eur. J. Comb. 3, 233 (1982).",10.1016/S0195-6698(82)80035-8
+190,"W. H. Holzmann, H. Kharaghani, and W. Orrick. ``On the real unbiased Hadamard matrices''. Contemp. Math. 531, 243 (2010).",10.1090/conm/531/10471
+191,K. J. Horadam. ``Hadamard Matrices and Their Applications''. Princeton University Press. (2012).,10.1515/9781400842902
+192,"M. Horibe, A. Hayashi, and T. Hashimoto. ``Solution to the king’s problem with observables that are not mutually complementary''. Phys. Rev. A 71, 032337 (2005).",10.1103/physreva.71.032337
+193,"P. Horodecki, Ł. Rudnicki, and K. Życzkowski. ``Five open problems in quantum information theory''. PRX Quantum 3, 010101 (2022).",10.1103/prxquantum.3.010101
+194,"Z. Hou, G. Xiang, D. Dong, C.-F. Li, and G.-C. Guo. ``Realization of mutually unbiased bases for a qubit with only one wave plate: Theory and experiment''. Opt. Express 23, 10018 (2015).",10.1364/oe.23.010018
+195,"M. Hu, L. Chen, and Y. Sun. ``Mutually unbiased bases containing a complex Hadamard matrix of Schmidt rank three''. Proc. R. Soc. A 476, 20190754 (2020).",10.1098/rspa.2019.0754
+196,"M.-L. Hu, S.-Q. Shen, and H. Fan. ``Maximum coherence in the optimal basis''. Phys. Rev. A 96, 052309 (2017).",10.1103/physreva.96.052309
+197,"C.-J. Huang et al. ``Nonlocality, steering, and quantum state tomography in a single experiment''. Phys. Rev. Lett. 127, 020401 (2021).",10.1103/PhysRevLett.127.020401
+198,"H.-Y. Huang, R. Kueng, and J. Preskill. ``Predicting many properties of a quantum system from very few measurements''. Nat. Phys. 16, 1050 (2020).",10.1038/s41567-020-0932-7
+199,"M. Idel and M. M. Wolf. ``Sinkhorn normal form for unitary matrices''. Lin. Alg. Appl. 471, 76 (2015).",10.1016/j.laa.2014.12.031
+200,"T. Ikuta, S. Akibue, Y. Yonezu, T. Honjo, H. Takesue, and K. Inoue. ``Scalable implementation of $(d+1)$ mutually unbiased bases for $d$-dimensional quantum key distribution''. Phys. Rev. Res. 4, L042007 (2022).",10.1103/PhysRevResearch.4.L042007
+201,"J. T. Iosue, T. C. Mooney, A. Ehrenberg, and A. V. Gorshkov. ``Projective toric designs, quantum state designs, and mutually unbiased bases''. Quantum 8, 1546 (2024).",10.22331/q-2024-12-03-1546
+202,"J. T. Iosue, K. Sharma, M. J. Gullans, and V. V. Albert. ``Continuous-variable quantum state designs: Theory and applications''. Phys. Rev. X 14, 011013 (2024).",10.1103/PhysRevX.14.011013
+203,"I. D. Ivanović. ``Geometrical description of quantal state determination''. J. Phys. A: Math. Gen. 14, 3241 (1981).",10.1088/0305-4470/14/12/019
+204,"I. D. Ivanović. ``An inequality for the sum of entropies of unbiased quantum measurements''. J. Phys. A: Math. Gen. 25, L363 (1992).",10.1088/0305-4470/25/7/014
+205,"P. Jaming, M. Matolcsi, P. Móra, F. Szöllősi, and M. Weiner. ``A generalized Pauli problem and an infinite family of MUB-triplets in dimension 6''. J. Phys. A: Math. Theor. 42, 245305 (2009).",10.1088/1751-8113/42/24/245305
+206,"P. Jaming, M. Matolcsi, and P. Móra. ``The problem of mutually unbiased bases in dimension 6''. Cryptogr. Commun. 2, 211 (2010).",10.1007/s12095-010-0023-1
+207,J. Jedwab and L. Yen. ``An infinite family of strongly unextendible mutually unbiased bases in $\mathbb{C}^{2^{2h}}$'' (2016). arXiv:1604.04797.,10.48550/arXiv.1604.04797
+208,"P. Jordan. ``Über eine neue Begründung der Quantenmechanik''. Z. Phys. 40, 809 (1927).",10.1007/BF01390903
+209,"A. Kalev and J. Bae. ``Optimal approximate transpose map via quantum designs and its applications to entanglement detection''. Phys. Rev. A 87, 062314 (2013).",10.1103/physreva.87.062314
+210,"A. Kalev and G. Gour. ``Mutually unbiased measurements in finite dimensions''. New J. Phys. 16, 053038 (2014).",10.1088/1367-2630/16/5/053038
+211,"J. Kaniewski, I. Šupić, J. Tura, F. Baccari, A. Salavrakos, and R. Augusiak. ``Maximal nonlocality from maximal entanglement and mutually unbiased bases, and self-testing of two-qutrit quantum systems''. Quantum 3, 198 (2019).",10.22331/q-2019-10-24-198
+212,"W. K. Kantor. ``MUBs inequivalence and affine planes''. J. Math. Phys. 53, 032204 (2012).",10.1063/1.3690050
+213,"W. M. Kantor. ``Spreads, translation planes and Kerdock sets. I''. SIAM J. on Algebraic Discrete Methods 3, 151 (1982).",10.1137/0603015
+214,"W. M. Kantor. ``Quaternionic line-sets and quaternionic Kerdock codes''. Lin. Alg. Appl. 226, 749–779 (1995).",10.1016/0024-3795(95)00549-7
+215,"W. M. Kantor. ``On maximal symplectic partial spreads''. Adv. Geom. 17, 453 (2017).",10.1515/advgeom-2017-0033
+216,"W. Kantor and M. Williams. ``Symplectic semifield planes and $\mathbb{Z}_4$–linear codes''. Trans. Amer. Math. Soc. 356, 895 (2004).",10.1090/S0002-9947-03-03401-9
+217,"W. Kantor. ``On the inequivalence of generalized Preparata codes''. IEEE Trans. Inform. Theory 29, 345 (1983).",10.1109/tit.1983.1056676
+218,"B. R. Karlsson. ``Two-parameter complex Hadamard matrices for ${N}=6$''. J. Math. Phys. 50, 082104 (2009).",10.1063/1.3198230
+219,"B. R. Karlsson. ``${H}_2$-reducible complex Hadamard matrices of order 6''. Lin. Alg. Appl. 434, 239 (2011).",10.1016/j.laa.2010.08.021
+220,"B. R. Karlsson. ``Three-parameter complex Hadamard matrices of order 6''. Lin. Alg. Appl. 434, 247 (2011).",10.1016/j.laa.2010.08.020
+221,"S. Kechrimparis and S. Weigert. ``Heisenberg uncertainty relation for three canonical observables''. Phys. Rev. A 90, 062118 (2014).",10.1103/physreva.90.062118
+222,"M. J. Kewming, S. Shrapnel, A. G. White, and J. Romero. ``Hiding ignorance using high dimensions''. Phys. Rev. Lett. 124, 250401 (2020).",10.1103/physrevlett.124.250401
+223,"H. Kharaghani, S. Sasani, and S. Suda. ``Mutually unbiased Bush-type Hadamard matrices and association schemes''. Elec. J. Combin. 22, 1 (2015).",10.37236/4915
+224,M. Khatirinejad Fard. ``Regular structures of lines in complex spaces''. PhD thesis. Simon Fraser University. (2008).,
+225,"M. R. Kibler. ``Variations on a theme of Heisenberg, Pauli and Weyl''. J. Phys. A: Math. Theor. 41, 375302 (2008).",10.1088/1751-8113/41/37/375302
+226,"G. Kimura, H. Tanaka, and M. Ozawa. ``Solution to the mean king's problem with mutually unbiased bases for arbitrary levels''. Phys. Rev. A 73, 050301 (2006).",10.1103/PhysRevA.73.050301
+227,"J. Kiukas, D. McNulty, and J.-P. Pellonpää. ``Amount of quantum coherence needed for measurement incompatibility''. Phys. Rev. A 105, 012205 (2022).",10.1103/physreva.105.012205
+228,"A. Klappenecker, M. Rötteler, I. E. Shparlinski, and A. Winterhof. ``On approximately symmetric informationally complete positive operator-valued measures and related systems of quantum states''. J. Math. Phys. 46, 082104 (2005).",10.1063/1.1998831
+229,"A. Klappenecker and M. Rötteler. ``Constructions of mutually unbiased bases''. In G. L. Mullen, A. Poli, and H. Stichtenoth, editors, Finite Fields and Applications. Pages 137–144. Springer LNCS (2004).",10.1007/978-3-540-24633-6_10
+230,A. Klappenecker and M. Rötteler. ``Mutually unbiased bases are complex projective 2-designs''. In Proceedings of IEEE International Symposium on Information Theory. Pages 1740–1744. IEEE (2005).,10.1109/ISIT.2005.1523643
+231,"A. B. Klimov, L. L. Sánchez-Soto, and H. de Guise. ``A complementarity-based approach to phase in finite-dimensional quantum systems''. J. Opt. B 7, 283 (2005).",10.1088/1464-4266/7/9/008
+232,"M. Kläy, C. Randall, and D. Foulis. ``Tensor products and probability weights''. Int. J. Theor. Phys. 26, 199 (1987).",10.1007/bf00668911
+233,"E. Knill. ``Group representations, error bases and quantum codes'' (1996). arXiv:quant-ph/9608049.",10.48550/arXiv.quant-ph/9608049
+234,"T. Koen. ``The geometry of generalized Pauli operators of $n$-qudit Hilbert space, and an application to MUBs''. EPL 86, 60005 (2009).",10.1209/0295-5075/86/60005
+235,"M. Kolountzakis, M. Matolcsi, and M. Weiner. ``An application of positive definite functions to the problem of MUBs''. Proc. Amer. Math. Soc. 146, 1143 (2018).",10.1090/proc/13829
+236,"K. Korzekwa, D. Jennings, and T. Rudolph. ``Operational constraints on state-dependent formulations of quantum error-disturbance trade-off relations''. Phys. Rev. A 89, 052108 (2014).",10.1103/physreva.89.052108
+237,"A. I. Kostrikin, I. A. Kostrikin, and V. A. Ufnarovskii. ``Orthogonal decompositions of simple Lie algebras (type $A_n$)''. Trudy Mat. Inst. Steklov 158, 105 (1981).",10.1515/9783110901757.141
+238,A. I. Kostrikin and P. H. Tiep. ``Orthogonal Decompositions and Integral Lattices''. de Gruyter. (1994).,10.1515/9783110901757
+239,"K. Kraus. ``Complementary observables and uncertainty relations''. Phys. Rev. D 35, 3070 (1987).",10.1103/physrevd.35.3070
+240,O. Krueger and R. F. Werner. ``Some open problems in quantum information theory'' (2005). arXiv:quant-ph/0504166. Updated list available at https://oqp.iqoqi.oeaw.ac.at/.,
+241,R. Kueng and D. Gross. ``Qubit stabilizer states are complex projective 3-designs'' (2015). arXiv:1510.02767.,10.48550/arXiv.1510.02767
+242,"A. Kumar, S. Maitra, and C. S. Mukherjee. ``On approximate real mutually unbiased bases in square dimension''. Cryptogr. Commun. 13, 321 (2021).",10.1007/s12095-020-00468-6
+243,"A. Kumar, S. Maitra, and S. Roy. ``Almost perfect mutually unbiased bases that are sparse''. J. Stat. Theory Pract. 18, 61 (2024).",10.1007/s42519-024-00414-2
+244,"G. Kuperberg. ``Numerical cubature from Archimedes' hat-box theorem''. SIAM J. Numer. Anal. 44, 908 (2006).",10.1137/040615584
+245,"C. W. H. Lam, L. Thiel, and S. Swiercz. ``The non-existence of finite projective planes of order 10''. Canad. J. Math. 41, 1117 (1989).",10.4153/cjm-1989-049-4
+246,"C. W. H. Lam. ``The search for a finite projective plane of order 10''. Am. Math. Mon. 98, 305 (1991).",10.2307/2323798
+247,"J. B. Lasserre. ``Global optimization with polynomials and the problem of moments''. SIAM J. Optim. 11, 796 (2001).",10.1137/s1052623400366802
+248,"J. Lawrence. ``Entanglement patterns in mutually unbiased basis sets''. Phys. Rev. A 84, 022338 (2011).",10.1103/physreva.84.022338
+249,"N. LeCompte, W. J. Martin, and W. Owens. ``On the equivalence between real mutually unbiased bases and a certain class of association schemes''. Eur. J. Comb. 31, 1499 (2010).",10.1016/j.ejc.2009.11.014
+250,"M. Leifer and C. Duarte. ``Noncontextuality inequalities from antidistinguishability''. Phys. Rev. A 101, 062113 (2020).",10.1103/physreva.101.062113
+251,"V. I. Levenshtein. ``Bounds on the maximal cardinality of a code with bounded modulus of the inner product''. In Soviet Math. Dokl. Volume 25, pages 526–531. (1982).",
+252,"T. Li, L.-M. Lai, S.-M. Fei, and Z.-X. Wang. ``Mutually unbiased measurement based entanglement witnesses''. Int. J. Theor. Phys. 58, 3973 (2019).",10.1007/s10773-019-04263-9
+253,"Z. Li, Y.-G. Han, and H. Zhu. ``Efficient verification of bipartite pure states''. Phys. Rev. A 100, 032316 (2019).",10.1103/physreva.100.032316
+254,"M. Liang, L. Chen, F. Long, and X. Qiu. ``Some special complex Hadamard matrices of order six'' (2021). arXiv:2110.12206.",10.48550/arXiv.2110.12206
+255,"M. Liang, L. Chen, F. Long, and X. Qiu. ``The non-${H}_2$-reducible matrices and some special complex Hadamard matrices''. Quant. Inf. Proc. 23, 1 (2024).",10.1007/s11128-024-04482-y
+256,"M. Liang, M. Hu, L. Chen, and X. Chen. ``The ${H}_2$-reducible matrix in four six-dimensional mutually unbiased bases''. Quant. Inf. Proc. 18, 352 (2019).",10.1007/s11128-019-2467-3
+257,"M. Liang, M. Hu, Y. Sun, L. Chen, and X. Chen. ``Real entries of complex Hadamard matrices and mutually unbiased bases in dimension six''. Linear Multilinear Algebra 69, 2908 (2021).",10.1080/03081087.2019.1699497
+258,"G. Lima, L. Neves, R. Guzmán, E. S. Gómez, W.A.T. Nogueira, A. Delgado, A. Vargas, and C. Saavedra. ``Experimental quantum tomography of photonic qudits via mutually unbiased basis''. Optics Express 19, 3542–3552 (2011).",10.1364/OE.19.003542
+259,"S. Lisi. ``Given two basis sets for a finite Hilbert space, does an unbiased vector exist?'' (2011). Mathematics Stack Exchange.",
+260,"J. Liu, M. Yang, and K. Feng. ``Mutually unbiased maximally entangled bases in $\mathbb{C}^d\otimes\mathbb{C}^d$''. Quant. Inf. Proc. 16, 159 (2017).",10.1007/s11128-017-1608-9
+261,"E. Lubkin. ``Entropy of an $n$-system from its correlation with a $k$-reservoir''. J. Math. Phys. 19, 1028 (1978).",10.1063/1.523763
+262,"J. M. Lukens, N. T. Islam, C. C. W. Lim, and D. J. Gauthier. ``Reconfigurable generation and measurement of mutually unbiased bases for time-bin qudits''. Appl. Phys. Lett. 112, 111102 (2018).",10.1063/1.5024318
+263,"L. Luo, X. Li, and Y. Tao. ``Two types of maximally entangled bases and their mutually unbiased property in $\mathbb{C}^d\otimes\mathbb{C}^{d'}$''. Int. J. Theor. Phys. 55, 5069 (2016).",10.1007/s10773-016-3128-2
+264,"Y.-H. Luo et al. ``Quantum teleportation in high dimensions''. Phys. Rev. Lett. 123, 070505 (2019).",10.1103/PhysRevLett.123.070505
+265,"X. Lü, P. Raynal, and B.-G. Englert. ``Mutually unbiased bases for the rotor degree of freedom''. Phys. Rev. A 85, 052316 (2012).",10.1103/physreva.85.052316
+266,"H. Maassen and J. B. M. Uffink. ``Generalized entropic uncertainty relations''. Phys. Rev. Lett. 60, 1103 (1988).",10.1103/PhysRevLett.60.1103
+267,"L. Maccone, D. Bruß, and C. Macchiavello. ``Complementarity and correlations''. Phys. Rev. Lett. 114, 130401 (2015).",10.1103/PhysRevLett.114.130401
+268,"H. Mack, M. Bienert, F. Haug, M. Freyberger, and W. P. Schleich. ``Wave packets can factorize numbers''. Phys. Status Solidi B 233, 408 (2002).",10.1002/1521-3951(200210)233:3<408::aid-pssb408>3.0.co;2-n
+269,"M. Mafu et al. ``Higher-dimensional orbital-angular-momentum-based quantum key distribution with mutually unbiased bases''. Phys. Rev. A 88, 032305 (2013).",10.1103/physreva.88.032305
+270,"P. Mandayam, S. Bandyopadhyay, M. Grassl, and W. K. Wootters. ``Unextendible mutually unbiased bases from Pauli classes''. Quant. Inf. Comput. 14, 0823–0844 (2014).",10.48550/arXiv.1302.3709
+271,"M. Matolcsi, Á. K. Matszangosz, D. Varga, and M. Weiner. ``Triplets of mutually unbiased bases''. J. Algebr. Comb. 63, 26 (2026).",10.1007/s10801-026-01506-x
+272,"M. Matolcsi, I. Z. Ruzsa, and M. Weiner. ``Real and complex unbiased Hadamard matrices'' (2012). arXiv:1201.0631.",
+273,"M. Matolcsi and F. Szöllősi. ``Towards a classification of $6\times 6$ complex Hadamard matrices''. Open Syst. Inf. Dyn. 15, 93 (2008).",10.1142/S1230161208000092
+274,"M. Matolcsi and M. Weiner. ``An improvement on the Delsarte-type LP-bound with application to MUBs''. Open Syst. Inf. Dyn. 22, 1550001 (2015).",10.1142/S1230161215500018
+275,"M. Matolcsi and M. Weiner. ``A rigidity property of complete systems of mutually unbiased bases''. Open Syst. Inf. Dyn. 28, 2150012 (2021).",10.1142/s1230161221500128
+276,"M. Matolcsi. ``A Fourier analytic approach to the problem of mutually unbiased bases''. Studia Sci. Math. Hungar. 49, 482 (2012).",10.1556/sscmath.49.2012.4.1221
+277,"Á. K. Matszangosz and F. Szöllősi. ``A characterization of complex Hadamard matrices appearing in families of MUB triplets''. Des. Codes Cryptogr. 92, 4313–4333 (2024).",10.1007/s10623-024-01503-w
+278,"A. Maxwell and S. Brierley. ``On properties of Karlsson Hadamards and sets of mutually unbiased bases in dimension six''. Lin. Alg. Appl. 466, 296 (2015).",10.1016/j.laa.2014.10.017
+279,"G. McConnell and D. Gross. ``Efficient 2-designs from bases exist''. Quantum Inf. Comput. 8, 734 (2008).",10.26421/qic8.8-9-4
+280,"G. McConnell, H. Spencer, and A. Tahir. ``Evidence for and against Zauner's MUB conjecture in $\mathbb{C}^6$''. Quantum Inf. Comput. 21, 721 (2021).",10.26421/QIC21.9-10-1
+281,"D. McNulty, F. B. Maciejewski, and M. Oszmaniec. ``Estimating quantum Hamiltonians via joint measurements of noisy noncommuting observables''. Phys. Rev. Lett. 130, 100801 (2023).",10.1103/PhysRevLett.130.100801
+282,"D. McNulty, B. Pammer, and S. Weigert. ``Mutually unbiased product bases for multiple qudits''. J. Math. Phys. 57, 032202 (2016).",10.1063/1.4943301
+283,"D. McNulty and S. Weigert. ``All mutually unbiased product bases in dimension 6''. J. Phys. A: Math. Theor. 45, 135307 (2012).",10.1088/1751-8113/45/13/135307
+284,"D. McNulty and S. Weigert. ``Isolated Hadamard matrices from mutually unbiased product bases''. J. Math. Phys. 53, 122202 (2012).",10.1063/1.4764884
+285,"D. McNulty and S. Weigert. ``On the impossibility to extend triples of mutually unbiased product bases in dimension six''. Int. J. Quant. Inf. 10, 1250056 (2012).",10.1142/S0219749912500566
+286,"D. McNulty and S. Weigert. ``The limited role of mutually unbiased product bases in dimension 6''. J. Phys. A: Math. Theor. 45, 102001 (2012).",10.1088/1751-8113/45/10/102001
+287,"D. McNulty and S. Weigert. ``Comment on ‘Product states and Schmidt rank of mutually unbiased bases in dimension six'''. J. Phys. A: Math. Theor. 58, 168001 (2025).",10.1088/1751-8121/adcb07
+288,"M. Mirhosseini et al. ``High-dimensional quantum cryptography with twisted light''. New J. Phys. 17, 033033 (2015).",10.1088/1367-2630/17/3/033033
+289,"K. Mordasewicz and J. Kaniewski. ``Quantifying incompatibility of quantum measurements through non-commutativity''. J. Phys. A: Math. Theor. 55, 265302 (2022).",10.1088/1751-8121/ac71eb
+290,"A. Munemasa and Y. Watatani. ``Orthogonal pairs of $*$-subalgebras and association schemes''. C. R. Acad. Sci. 314, 329 (1992).",
+291,B. Musto and J. Vicary. ``Quantum Latin squares and unitary error bases'' (2015). arXiv:1504.02715.,10.48550/arXiv.1504.02715
+292,"B. Musto. ``Constructing mutually unbiased bases from quantum Latin squares''. EPTCS 236, 81–93 (2017).",10.4204/EPTCS.236.8
+293,J. Myrheim. ``Quantum mechanics on a real Hilbert space'' (1999). arXiv:quant-ph/9905037.,10.48550/arXiv.quant-ph/9905037
+294,"H. Nan, Y.-H. Tao, L.-S. Li, and J. Zhang. ``Unextendible maximally entangled bases and mutually unbiased bases in $\mathbb{C}^d\otimes\mathbb{C}^{d'}$''. Int. J. Theor. Phys. 54, 927 (2015).",10.1007/s10773-014-2288-1
+295,"M. Nathanson and M. B. Ruskai. ``Pauli diagonal channels constant on axes''. J. Phys. A: Math. Theor. 40, 8171 (2007).",10.1088/1751-8113/40/28/s22
+296,M. Navara and K. Svozil. ``Construction of Kochen-Specker sets from mutually unbiased bases'' (2025). arXiv:2509.08636.,10.48550/arXiv.2509.08636
+297,"M. Navascués, S. Pironio, and A. Acín. ``SDP relaxations for non-commutative polynomial optimization''. In M. F. Anjos and J. B. Lasserre, editors, Handbook on Semidefinite, Conic and Polynomial Optimization. Pages 601–634. Springer (2012).",10.1007/978-1-4614-0769-0
+298,"M. Navascués and T. Vértesi. ``Bounding the set of finite dimensional quantum correlations''. Phys. Rev. Lett. 115, 020501 (2015).",10.1103/PhysRevLett.115.020501
+299,"R. Nicoară. ``A finiteness result for commuting squares of matrix algebras''. J. Operator Theory 55, 295 (2006).",10.48550/arXiv.math/0404301
+300,"S. Nietert, Z. Szilágyi, and M. Weiner. ``Rigidity and a common framework for mutually unbiased bases and $k$-nets''. J. Comb. Des. 28, 869 (2020).",10.1002/jcd.21750
+301,"H. Nizamidin, T. Ma, and S.-M. Fei. ``A note on mutually unbiased unextendible maximally entangled bases in $\mathbb{C}^2\otimes\mathbb{C}^3$''. Int. J. Theor. Phys. 54, 326 (2015).",10.1007/s10773-014-2227-1
+302,"M. Oszmaniec and T. Biswas. ``Operational relevance of resource theories of quantum measurements''. Quantum 3, 133 (2019).",10.22331/q-2019-04-26-133
+303,"R. E. A. C. Paley. ``On orthogonal matrices''. Stud. Appl. Math. 12, 311 (1933).",10.1002/sapm1933121311
+304,"K. R. Parthasarathy. ``On estimating the state of a finite level quantum system''. Infin. Dimens. Anal. Quantum Probab. Relat. Top. 7, 607 (2004).",10.1142/S0219025704001797
+305,"M. H. Partovi. ``Entropic formulation of uncertainty for quantum measurements''. Phys. Rev. Lett. 50, 1883 (1983).",10.1103/PhysRevLett.50.1883
+306,"T. Paterek, B. Dakić, and Č. Brukner. ``Mutually unbiased bases, orthogonal Latin squares, and hidden-variable models''. Phys. Rev. A 79, 012109 (2009).",10.1103/PhysRevA.79.012109
+307,"M. K. Patra. ``Quantum state determination: estimates for information gain and some exact calculations''. J. Phys. A: Math. Theor. 40, 10887 (2007).",10.1088/1751-8113/40/35/011
+308,"E. C. Paul, S. P. Walborn, D. S. Tasca, and Ł. Rudnicki. ``Mutually unbiased coarse-grained measurements of two or more phase-space variables''. Phys. Rev. A 97, 052103 (2018).",10.1103/PhysRevA.97.052103
+309,"J. P. Paz, A. J. Roncaglia, and M. Saraceno. ``Qubits in phase space: Wigner-function approach to quantum-error correction and the mean-king problem''. Phys. Rev. A 72, 012309 (2005).",10.1103/physreva.72.012309
+310,"D. Petz. ``Complementarity in quantum systems''. Rep. Math. Phys. 59, 209 (2007).",10.1016/S0034-4877(07)00010-9
+311,"A. O. Pittenger and M. H. Rubin. ``Mutually unbiased bases, generalized spin matrices and separability''. Lin. Alg. Appl. 390, 255 (2004).",10.1016/j.laa.2004.04.025
+312,"S. Popa. ``Orthogonal pairs of $*$-subalgebras in finite von Neumann algebras''. J. Operator Theory 9, 253 (1983).",
+313,"Z. Puchała, Ł. Rudnicki, K. Chabuda, M. Paraniak, and K. Życzkowski. ``Certainty relations, mutual entanglement, and nondisplaceable manifolds''. Phys. Rev. A 92, 032109 (2015).",10.1103/physreva.92.032109
+314,"F. C. Pérez, V. G. Avella, and D. Goyeneche. ``Mutually unbiased frames''. Quantum 6, 851 (2022).",10.22331/q-2022-11-03-851
+315,"M. T. Quintino, T. Vértesi, and N. Brunner. ``Joint measurability, Einstein-Podolsky-Rosen steering, and Bell nonlocality''. Phys. Rev. Lett. 113, 160402 (2014).",10.1103/PhysRevLett.113.160402
+316,"A. E. Rastegin. ``Uncertainty relations for MUBs and SIC-POVMs in terms of generalized entropies''. Eur. Phys. J. D 67, 269 (2013).",10.1140/epjd/e2013-40453-2
+317,"A. E. Rastegin. ``On uncertainty relations and entanglement detection with mutually unbiased measurements''. Open Syst. Inf. Dyn. 22, 1550005 (2015).",10.1142/s1230161215500055
+318,"P. Raynal, X. Lü, and B. G. Englert. ``Mutually unbiased bases in six dimensions: The four most distant bases''. Phys. Rev. A 83, 062303 (2011).",10.1103/physreva.83.062303
+319,"M. Reimpell and R. F. Werner. ``Meaner king uses biased bases''. Phys. Rev. A 75, 062334 (2007).",10.1103/PhysRevA.75.062334
+320,"J. M. Renes, R. Blume-Kohout, A. J. Scott, and C. M. Caves. ``Symmetric informationally complete quantum measurements''. J. Math. Phys. 45, 2171 (2004).",10.1063/1.1737053
+321,"J. L. Romero, G. Björk, A. B. Klimov, and L. L. Sánchez-Soto. ``Structure of the sets of mutually unbiased bases for ${N}$ qubits''. Phys. Rev. A 72, 062310 (2005).",10.1103/physreva.72.062310
+322,"A. Roy and A. J. Scott. ``Weighted complex projective 2-designs from bases: optimal state determination by orthogonal measurements''. J. Math. Phys. 48, 072110 (2007).",10.1063/1.2748617
+323,"D. Rumsfeld. ``Press conference at NATO headquarters, Brussels, Belgium'' (2002). 6 June 2002, NATO transcript.",
+324,K. Sabbagh. ``Dr. Riemann's Zeros''. Atlantic Books. (2002).,
+325,"M. Salehi, S. J. Akhtarshenas, M. Sarbishaei, and H. Jaghouri. ``Mutually unbiased measurements with arbitrary purity''. Quant. Inf. Proc. 20, 1 (2021).",10.1007/s11128-021-03340-5
+326,"M. Saniga, M. Planat, and H. Rosu. ``Mutually unbiased bases and finite projective planes''. J. Opt. B Quantum Semiclass. Opt. 6, L19 (2004).",10.1088/1464-4266/6/9/L01
+327,"D. Sarwate. ``Bounds on crosscorrelation and autocorrelation of sequences''. IEEE Trans. Inform. Theory 25, 720 (1979).",10.1109/TIT.1979.1056116
+328,"V. Scarani, H. Bechmann-Pasquinucci, N. J. Cerf, M. Dušek, N. Lütkenhaus, and M. Peev. ``The security of practical quantum key distribution''. Rev. Mod. Phys. 81, 1301 (2009).",10.1103/RevModPhys.81.1301
+329,"F. Schlögl. ``Die Mannigfaltigkeit informationsfremder Zustände in der Quantentheorie''. Z. Phys. 159, 411 (1960).",10.1007/BF01337542
+330,"E. Schrödinger. ``Die gegenwärtige Situation in der Quantenmechanik''. Naturwiss. 23, 844 (1935).",10.1007/BF01491987
+331,"J. Schwinger. ``Unitary operator bases''. Proc. Nat. Acad. Sci. U.S.A. 46, 570 (1960).",10.1073/pnas.46.4.570
+332,"A. J. Scott. ``Tight informationally complete quantum measurements''. J. Phys. A: Math. Theor. 39, 13507 (2006).",10.1088/0305-4470/39/43/009
+333,"A. J. Scott. ``Optimizing quantum process tomography with unitary 2-designs''. J. Phys. A: Math. Theor. 41, 055308 (2008).",10.1088/1751-8113/41/5/055308
+334,A. J. Scott. ``SICs: Extending the list of solutions'' (2017). arXiv:1703.03993.,10.48550/arXiv.1703.03993
+335,"A. Sehrawat and A. B. Klimov. ``Unitarily inequivalent mutually unbiased bases for $n$ qubits''. Phys. Rev. A 90, 062308 (2014).",10.1103/physreva.90.062308
+336,"L. Serino, G. Chesi, B. Brecht, L. Maccone, C. Macchiavello, and C. Silberhorn. ``Complementarity-based complementarity: The choice of mutually unbiased observables shapes quantum uncertainty relations''. Phys. Rev. Res. 7, 033152 (2025).",10.1103/v24q-sl6n
+337,"P. D. Seymour and T. Zaslavsky. ``Averaging sets: A generalization of mean values and spherical designs''. Adv. Math. 52, 213 (1984).",10.1016/0001-8708(84)90022-7
+338,"J. S. Shaari, R. N. M. Nasir, and S. Mancini. ``Mutually unbiased unitary bases''. Phys. Rev. A 94, 052328 (2016).",10.1103/PhysRevA.94.052328
+339,"M. Shalaby and A. Vourdas. ``Weak mutually unbiased bases''. J. Phys. A: Math. Theor. 45, 052001 (2012).",10.1088/1751-8113/45/5/052001
+340,"F. Shi, Y. Shen, L. Chen, and X. Zhang. ``Bounds on the number of mutually unbiased entangled bases''. Quant. Inf. Proc. 19, 383 (2020).",10.1007/s11128-020-02890-4
+341,P. W. Shor. ``Algorithms for quantum computation: Discrete logarithms and factoring''. In Proceedings 35th Annual Symposium on Foundations of Computer Science. Pages 124–134. IEEE (1994).,10.1109/SFCS.1994.365700
+342,"I. E. Shparlinski and A. Winterhof. ``Constructions of approximately mutually unbiased bases''. In J. R. Correa, A. Hevia, and M. Kiwi, editors, LATIN 2006: Theoretical Informatics. Pages 793–799. (2006).",10.1007/11682462_72
+343,"T. L. Silva, Ł. Rudnicki, D. S. Tasca, and S. P. Walborn. ``Discretized continuous quantum-mechanical observables that are neither continuous nor discrete''. Phys. Rev. Res. 4, 013060 (2022).",10.1103/PhysRevResearch.4.013060
+344,"K. Siudzińska. ``Geometry of generalized Pauli channels''. Phys. Rev. A 101, 062323 (2020).",10.1103/PhysRevA.101.062323
+345,"A. J. Skinner, V. A. Newell, and R. Sanchez. ``Unbiased bases (Hadamards) for six-level systems: Four ways from Fourier''. J. Math. Phys. 50, 012107 (2009).",10.1063/1.3059166
+346,"Y.-Y. Song, G.-J. Zhang, L.-S. Xu, and Y.-H. Tao. ``Mutually unbiased unextendible maximally entangled bases in $\mathbb{C}^d\otimes\mathbb{C}^{d+1}$''. Int. J. Theor. Phys. 57, 3785 (2018).",10.1007/s10773-018-3891-3
+347,"C. Spengler, M. Huber, S. Brierley, T. Adaktylos, and B. C. Hiesmayr. ``Entanglement detection via mutually unbiased bases''. Phys. Rev. A 86, 022311 (2012).",10.1103/physreva.86.022311
+348,"C. Spengler and B. Kraus. ``Graph-state formalism for mutually unbiased bases''. Phys. Rev. A 88, 052323 (2013).",10.1103/physreva.88.052323
+349,"Q. P. Stefano, I. Perito, J. J. M. Varga, L. Rebón, and C. Iemmi. ``Experimental characterization of quantum processes: A selective and efficient method in arbitrary finite dimensions''. Phys. Rev. A 103, 052438 (2021).",10.1103/physreva.103.052438
+350,"A. Streltsov, G. Adesso, and M. B. Plenio. ``Quantum coherence as a resource''. Rev. Mod. Phys. 89, 041003 (2017).",10.1103/RevModPhys.89.041003
+351,"A. Streltsov, H. Kampermann, S. Wölk, M. Gessner, and D. Bruß. ``Maximal coherence and the resource theory of purity''. New J. Phys. 20, 053058 (2018).",10.1088/1367-2630/aac484
+352,"E. C. G. Stueckelberg. ``Quantum theory in real Hilbert space''. Helv. Phys. Acta 33, 458 (1960).",
+353,G. Svetlichny. ``Feynman's integral is about mutually unbiased bases'' (2007). arXiv:0708.3079.,10.48550/arXiv.0708.3079
+354,"J. J. Sylvester. ``Thoughts on inverse orthogonal matrices, simultaneous signsuccessions, and tessellated pavements in two or more colours, with applications to Newton's rule, ornamental tile-work, and the theory of numbers''. Phil. Mag. 34, 461 (1867).",10.1080/14786446708639914
+355,"J. J. Sylvester. ``Note on a proposed addition to the vocabulary of ordinary arithmetic''. Nature 37, 152 (1887).",10.1038/037152b0
+356,"F. Szöllősi. ``A two-parameter family of complex Hadamard matrices of order 6 induced by hypocycloids''. Proc. Amer. Math. Soc. 138, 921 (2010).",10.1090/S0002-9939-09-10102-8
+357,"F. Szöllősi. ``Complex Hadamard matrices of order 6: A four-parameter family''. J. Lond. Math. Soc. 85, 616 (2012).",10.1112/jlms/jdr052
+358,"A. Szántó. ``Complementary decompositions and unextendible mutually unbiased bases''. Lin. Alg. Appl. 496, 392 (2016).",10.1016/j.laa.2016.02.010
+359,"J. Sánchez-Ruiz. ``Improved bounds in the entropic uncertainty and certainty relations for complementary observables''. Phys. Lett. A 201, 125 (1995).",10.1016/0375-9601(95)00219-S
+360,"G. N. M. Tabia, V. S. R. Bavana, S.-X. Yang, and Liang Y.-C. ``Bell inequality violations with random mutually unbiased bases''. Phys. Rev. A 106, 012209 (2022).",10.1103/physreva.106.012209
+361,"W. Tadej and K. Życzkowski. ``A concise guide to complex Hadamard matrices''. Open Syst. Inf. Dyn. 13, 133 (2006).",10.1007/s11080-006-8220-2
+362,"T. Tao. ``Fuglede's conjecture is false in 5 and higher dimensions''. Math. Res. Lett. 11, 251 (2004).",10.48550/arXiv.math/0306134
+363,"Y. Tao, H. Nan, J. Zhang, and S. Fei. ``Mutually unbiased maximally entangled bases in $\mathbb{C}^d\otimes\mathbb{C}^{kd}$''. Quant. Inf. Proc. 14, 2291 (2015).",10.1007/s11128-015-0980-6
+364,"D. S. Tasca, P. Sánchez, S. P. Walborn, and Ł. Rudnicki. ``Mutual unbiasedness in coarse-grained continuous variables''. Phys. Rev. Lett. 120, 040403 (2018).",10.1103/PhysRevLett.120.040403
+365,"A. Tavakoli, I. Bengtsson, N. Gisin, and J. M. Renes. ``Compounds of symmetric informationally complete measurements and their application in quantum key distribution''. Phys. Rev. Res. 2, 043122 (2020).",10.1103/physrevresearch.2.043122
+366,"A. Tavakoli, M. Farkas, D. Rosset, J.-D. Bancal, and J. Kaniewski. ``Mutually unbiased bases and symmetric informationally complete measurements in Bell experiments''. Sci. Adv. 7, eabc3847 (2021).",10.1126/sciadv.abc3847
+367,"A. Tavakoli, A. Hameedi, B. Marques, and M. Bourennane. ``Quantum random access codes using single $d$-level systems''. Phys. Rev. Lett. 114, 170502 (2015).",10.1103/physrevlett.114.170502
+368,"A. Tavakoli, I. Herbauts, M. Żukowski, and M. Bourennane. ``Secret sharing with a single $d$-level quantum system''. Phys. Rev. A 92, 030302 (2015).",10.1103/PhysRevA.92.030302
+369,"A. Tavakoli, J. Kaniewski, T. Vertesi, D. Rosset, and N. Brunner. ``Self-testing quantum states and measurements in the prepare-and-measure scenario''. Phys. Rev. A 98, 062307 (2018).",10.1103/PhysRevA.98.062307
+370,"L. Tendick, M. Kliesch, H. Kampermann, and D. Bruß. ``Distance-based resource quantification for sets of quantum measurements''. Quantum 7, 1003 (2023).",10.22331/q-2023-05-15-1003
+371,"K. Thas. ``Unextendible mutually unbiased bases (after Mandayam, Bandyopadhyay, Grassl and Wootters)''. Entropy 18, 395 (2016).",10.3390/e18110395
+372,"K. Thas. ``On the mathematical foundations of mutually unbiased bases''. Quant. Inf. Proc. 17, 25 (2018).",10.1007/s11128-017-1794-5
+373,G. C. Thiang. ``Some attempts at proving the non-existence of a full set of mutually unbiased bases in dimension 6'' (2010). arXiv:1012.3147.,10.48550/arXiv.1012.3147
+374,"J. Tolar and G. Chadzitaskos. ``Feynman's path integral and mutually unbiased bases''. J. Phys. A: Math. Theor. 42, 245306 (2009).",10.1088/1751-8113/42/24/245306
+375,R. J. Turyn. ``Complex Hadamard Matrices''. In Proceedings of the Calgary International Conference on Combinatorial Structures and Their Applications. Pages 435–437. Calgary (1970). Gordon and Breach.,
+376,"R. Uola, T. Moroder, and O. Gühne. ``Joint measurability of generalized measurements implies classicality''. Phys. Rev. Lett. 113, 160403 (2014).",10.1103/physrevlett.113.160403
+377,"L. Vaidman, Y. Aharonov, and D. Z. Albert. ``How to ascertain the values of $\sigma_x, \sigma_y$, and $\sigma_z$ of a spin-$1/2$ particle''. Phys. Rev. Lett. 58, 1385 (1987).",10.1103/PhysRevLett.58.1385
+378,"V. S. Vladimirov, I. V. Volovich, and E. I. Zelenov. ``p-adic Analysis and Mathematical Physics''. World Scientific. (1994).",10.1142/1581
+379,N. Vyas and R. Alleaume. ``Everlasting secure key agreement with performance beyond QKD in a quantum computational hybrid security model'' (2020). arXiv:2004.10173.,10.48550/arXiv.2004.10173
+380,S. F. D. Waldron. ``An Introduction to Finite Tight Frames''. Springer. (2018).,10.1007/978-0-8176-4815-2
+381,"S. Waldron. ``A sharpening of the Welch bounds and the existence of real and complex spherical $ t $–designs''. IEEE Trans. Inf. Theory 63, 6849 (2017).",10.1109/TIT.2017.2696020
+382,S. Waldron. ``A variational characterisation of projective spherical designs over the quaternions'' (2020). arXiv:2011.08439.,10.48550/arXiv.2011.08439
+383,S. Waldron. ``Tight frames over the quaternions and equiangular lines'' (2020). arXiv:2006.06126.,10.48550/arXiv.2006.06126
+384,"J. Wallis. ``Complex Hadamard matrices''. Linear Multilinear Algebra 1, 257 (1973).",10.1080/03081087308817024
+385,"G. Wang, M.-Y. Niu, and F.-W. Fu. ``Two new constructions of approximately mutually unbiased bases''. Int. J. Quantum Inf. 16, 1850038 (2018).",10.1142/s0219749918500387
+386,"K. Wang and Z.-J. Zheng. ``Constructing entanglement witnesses from two mutually unbiased bases''. Int. J. Theor. Phys. 60, 274 (2021).",10.1007/s10773-020-04689-6
+387,"Y. Wang and W. Cui. ``Classical shadow tomography with mutually unbiased bases''. Phys. Rev. A 109, 062406 (2024).",10.1103/physreva.109.062406
+388,"S. Wehner and A. Winter. ``Entropic uncertainty relations–a survey''. New J. Phys. 12, 025009 (2010).",10.1088/1367-2630/12/2/025009
+389,"S. Weigert and T. Durt. ``Affine constellations without mutually unbiased counterparts''. J. Phys. A: Math. Theor. 43, 402002 (2010).",10.1088/1751-8113/43/40/402002
+390,"S. Weigert and M. Wilkinson. ``Mutually unbiased bases for continuous variables''. Phys. Rev. A 78, 020303 (2008).",10.1103/PhysRevA.78.020303
+391,"M. Weiner. ``A gap for the maximum number of mutually unbiased bases''. Proc. Amer. Math. Soc. 141, 1963 (2013).",10.1090/s0002-9939-2013-11487-5
+392,"L. Welch. ``Lower bounds on the maximum cross correlation of signals''. IEEE Trans. Inform. Theory 20, 397 (1974).",10.1109/tit.1974.1055219
+393,"R. F. Werner. ``All teleportation and dense coding schemes''. J. Phys. A: Math. Gen. 34, 7081 (2001).",10.1088/0305-4470/34/35/332
+394,H. Weyl. ``Gruppentheorie und Quantenmechanik''. S. Hirzel. (1928).,10.1002/ange.19290421908
+395,H. Weyl. ``The Theory of Groups and Quantum Mechanics''. Dover. (1950).,
+396,"S. Wiesner. ``Conjugate coding''. ACM Sigact News 15, 78 (1983).",10.1145/1008908.1008920
+397,"M. Wieśniak, T. Paterek, and A. Zeilinger. ``Entanglement in mutually unbiased bases''. New J. Phys. 13, 053047 (2011).",10.1088/1367-2630/13/5/053047
+398,"H. M. Wiseman, S. J. Jones, and A. C. Doherty. ``Steering, entanglement, nonlocality, and the Einstein-Podolsky-Rosen paradox''. Phys. Rev. Lett. 98, 140402 (2007).",10.1103/PhysRevLett.98.140402
+399,"B. Wittmann et al. ``Loophole-free Einstein-Podolsky-Rosen experiment via quantum steering''. New J. Phys. 14, 053030 (2012).",10.1088/1367-2630/14/5/053030
+400,"P. Wocjan and T. Beth. ``New construction of mutually unbiased bases in square dimensions''. Quantum Inf. Comput. 5, 93 (2005).",10.26421/qic5.2-1
+401,"W. K. Wootters and B. D. Fields. ``Optimal state-determination by mutually unbiased measurements''. Ann. Phys. 191, 363 (1989).",10.1016/0003-4916(89)90322-9
+402,W. K. Wootters and D. M. Sussman. ``Discrete phase space and minimum-uncertainty states'' (2007). arXiv:0704.1277.,10.48550/arXiv.0704.1277
+403,"W. K. Wootters. ``Quantum measurements and finite geometry''. Found. Phys. 36, 112 (2006).",10.1007/s10701-005-9008-x
+404,"G. Wu and M. G. Parker. ``A complementary construction using mutually unbiased bases''. Cryptogr. Commun. 6, 3 (2014).",10.1007/s12095-013-0095-9
+405,"S. Wu, S. Yu, and K. Mølmer. ``Entropic uncertainty relation for mutually unbiased bases''. Phys. Rev. A 79, 022104 (2009).",10.1103/physreva.79.022104
+406,"D. Xu. ``Construction of mutually unbiased maximally entangled bases through permutations of Hadamard matrices''. Quant. Inf. Proc. 16, 1 (2017).",10.1007/s11128-017-1534-x
+407,"W.-Z. Yan, Y. Li, Z. Hou, H. Zhu, G.-Y. Xiang, C.-F. Li, and G.-C. Guo. ``Experimental demonstration of inequivalent mutually unbiased bases''. Phys. Rev. Lett. 132, 080202 (2024).",10.1103/PhysRevLett.132.080202
+408,"Y. Yao, G. H. Dong, L. Ge, M. Li, and C. P. Sun. ``Maximal coherence in a generic basis''. Phys. Rev. A 94, 062339 (2016).",10.1103/physreva.94.062339
+409,"I.-C. Yu, F.-L. Lin, and C.-Y. Huang. ``Quantum secret sharing with multilevel mutually (un) biased bases''. Phys. Rev. A 78, 012344 (2008).",10.1103/physreva.78.012344
+410,"Y. Zang, Z. Tian, H.-J. Zuo, and S.-M. Fei. ``Mutually unbiased maximally entangled bases from difference matrices''. J. Phys. A: Math. Theor. 55, 415204 (2022).",10.1088/1751-8121/ac9200
+411,"G. Zauner. ``Orthogonale lateinische Quadrate und Anordnungen, verallgemeinerte Hadamard-Matrizen und unabhängigkeit in der Quanten-Wahrscheinlichkeitstheorie''. Master's thesis. Universität Wien. (1991).",
+412,G. Zauner. ``Quantendesigns. Grundzüge einer nichtkommutativen Designtheorie''. PhD thesis. Universität Wien. (1999).,
+413,"G. Zauner. ``Quantum designs: Foundations of a noncommutative design theory''. Int. J. Quantum Inf. 9, 445 (2011).",10.1142/s0219749911006776
+414,"E. Zelenov. ``On geometry of $p$-adic coherent states and mutually unbiased bases''. Entropy 25, 902 (2023).",10.3390/e25060902
+415,"Q. Zeng, B. Wang, P. Li, and X. Zhang. ``Experimental high-dimensional Einstein-Podolsky-Rosen steering''. Phys. Rev. Lett. 120, 030401 (2018).",10.1103/PhysRevLett.120.030401
+416,"J. Zhang, H. Nan, Y.-H. Tao, and S.-M. Fei. ``Mutually unbiasedness between maximally entangled bases and unextendible maximally entangled systems in $\mathbb{C}^2\otimes\mathbb{C}^{2^k}$''. Int. J. Theor. Phys. 55, 886 (2016).",10.1007/s10773-015-2731-y
+417,"H. Zhao, L. Zhang, S.-M. Fei, and N. Jing. ``Constructing mutually unbiased bases from unextendible maximally entangled bases''. Rep. Math. Phys. 85, 105 (2020).",10.1016/s0034-4877(20)30013-6
+418,"H. Zhu, M. Hayashi, and L. Chen. ``Universal steering criteria''. Phys. Rev. Lett. 116, 070403 (2016).",10.1103/PhysRevLett.116.070403
+419,"H. Zhu and M. Hayashi. ``Optimal verification and fidelity estimation of maximally entangled states''. Phys. Rev. A 99, 052346 (2019).",10.1103/physreva.99.052346
+420,"H. Zhu. ``Mutually unbiased bases as minimal Clifford covariant 2-designs''. Phys. Rev. A 91, 060301 (2015).",10.1103/PhysRevA.91.060301
+421,"H. Zhu. ``Quantum measurements in the light of quantum state estimation''. PRX Quantum 3, 030306 (2022).",10.1103/prxquantum.3.030306
+422,F. M. de Oliveira Filho and F. Vallentin. ``Mathematical optimization for packing problems'' (2014). arXiv:1403.1166.,10.48550/arXiv.1403.1166
+423,"P. de la Harpe and V. R. F. Jones. ``Paires de sous-algèbres semi-simples fortement réguliers''. C. R. Acad. Sci. 311, 147 (1990).",
+424,"W. van Dam and M. Howard. ``Bipartite entangled stabilizer mutually unbiased bases as maximum cliques of Cayley graphs''. Phys. Rev. A 84, 012117 (2011).",10.1103/physreva.84.012117
+425,W. van Dam and A. Russell. ``Mutually unbiased bases for quantum states defined over $p$-adic numbers'' (2011). arXiv:1109.0060.,10.48550/arXiv.1109.0060
+426,"J. von Neumann. ``Die Eindeutigkeit der Schrödingerschen Operatoren''. Math. Ann. 104, 570 (1931).",10.1007/BF01457956
+427,J. von Neumann. ``Mathematische Grundlagen der Quantenmechanik''. Springer-Verlag. (1932).,10.1007/978-3-642-61409-5
+428,J. von Neumann. ``Mathematical Foundations of Quantum Mechanics''. Princeton University Press. (1955).,10.1515/9781400889921

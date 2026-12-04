@@ -1,0 +1,711 @@
+{
+  "as_of": "2026-12-04 America/New_York",
+  "requests": {
+    "arxiv": {
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22mutually+unbiased%22+OR+abs%3A%22mutually+unbiased+bases%22%29+AND+%28ti%3A%22dimension+six%22+OR+ti%3A%22dimension+6%22+OR+ti%3A%22six+dimensions%22+OR+ti%3A%22C%5E6%22+OR+abs%3A%22dimension+six%22+OR+abs%3A%22dimension+6%22+OR+abs%3A%22order+six%22+OR+abs%3A%22six+dimensions%22%29&start=0&max_results=500&sortBy=submittedDate&sortOrder=descending",
+      "status": "200",
+      "bytes": 79018,
+      "raw_sha256": "843a3561e13460c0bc9b5cabc680ea10a927730a4bc5e7731cc2e4d2f79e89dc",
+      "retrieved_rows": 45,
+      "index_total": 45
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works?query.bibliographic=mutually+unbiased+bases+dimension+six&rows=100&filter=until-pub-date%3A2026-12-04&select=DOI%2Ctitle%2Cpublished%2Cauthor",
+      "status": "200",
+      "bytes": 53193,
+      "raw_sha256": "d4f4486fb7eeaf5596227f85861700801f4759b647e04bee5333bf48d5e45340",
+      "retrieved_rows": 100,
+      "index_total": 353997
+    },
+    "openalex": {
+      "url": "https://api.openalex.org/works?search=%22mutually+unbiased+bases%22+AND+%28%22dimension+six%22+OR+%22dimension+6%22%29&filter=to_publication_date%3A2026-12-04&per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 24637,
+      "raw_sha256": "77da07b5985810957cae647542f91dd96cb61a5eda9e66d96168b0ad40327330",
+      "retrieved_rows": 100,
+      "index_total": 301
+    },
+    "datacite": {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%28%22mutually+unbiased+bases%22+OR+%22MUB6%22+OR+%22unbiased+bases%22%29+AND+%28titles.title%3A%28%22dimension+six%22+OR+%22dimension+6%22+OR+%22six+dimensions%22%29+OR+descriptions.description%3A%28%22dimension+six%22+OR+%22dimension+6%22%29%29&page%5Bsize%5D=250",
+      "status": "200",
+      "bytes": 165003,
+      "raw_sha256": "03c5b29135f274abbc2a69aaf6f28328f94a4ead3ff82a3dd9a776b0c439c5c4",
+      "retrieved_rows": 48,
+      "index_total": 48
+    },
+    "s2forward": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.06917/citations?limit=100&fields=title,externalIds,year,url",
+      "status": "200",
+      "bytes": 1058,
+      "raw_sha256": "e1f47f488e3652c8c671e3075c9111f6eea934ed6f6d25757ef685414ac0dac6",
+      "retrieved_rows": 3,
+      "index_total": null
+    },
+    "cwtHTML": {
+      "url": "https://arxiv.org/html/2611.06917v1",
+      "status": "200",
+      "bytes": 1260918,
+      "raw_sha256": "94f8b7cf45065ee4842c1f573d4b92be513c643cdc6148e42d69ee4103ba3b90"
+    },
+    "oaiList": {
+      "url": "https://api.github.com/repos/openai/math/contents/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026",
+      "status": "200",
+      "bytes": 5148,
+      "raw_sha256": "26b598bf88b56bae4905c2dd8a62a91e59022288b664e66184668bb30a1a4916"
+    },
+    "jaswal": {
+      "url": "https://manvirjaswal.github.io/papers/mub-dimension-6/",
+      "status": "200",
+      "bytes": 9026,
+      "raw_sha256": "b135c83af65b83e2a6cd0c208bc813cc96320501c2223e43e53c703833d18b91"
+    },
+    "sun": {
+      "url": "https://arxiv.org/html/2610.12180",
+      "status": "200",
+      "bytes": 1354866,
+      "raw_sha256": "7bd35c09c46a6468e8ba6afa159bcdfe11105f5d2512e81e402785351bb50662"
+    },
+    "cwt-repo": {
+      "url": "https://api.github.com/repos/JoeyT1994/NoFourMUBS/releases/latest",
+      "status": "200",
+      "bytes": 13142,
+      "raw_sha256": "56a0758477c674dd5dbb07877aa436bfea6b5c89aa92527fdc2170bab576c949"
+    },
+    "erlwein": {
+      "url": "https://zenodo.org/api/records/24805044",
+      "status": "200",
+      "bytes": 7202,
+      "raw_sha256": "32378470c5effdbee1b3a3ad0e209309a8b2ef5d30b2a7258349b9911564deaf"
+    },
+    "jaswal-deposit": {
+      "url": "https://zenodo.org/api/records/23255857",
+      "status": "200",
+      "bytes": 6386,
+      "raw_sha256": "7b83c228006fc8723f88fabb9145e6dc3e689e8a8081c1bdec2267b27c6dcc8b"
+    },
+    "oa-cwt": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2611.06917",
+      "status": "200",
+      "bytes": 16565,
+      "raw_sha256": "f7b2f05b5bf2b0a9b810234eaa8133815c7399d15f004c9ff0d79468e32ea25e"
+    },
+    "oai-pdf": {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026.pdf",
+      "status": "200",
+      "bytes": 817737,
+      "raw_sha256": "b4cc74c840c902494d589b51c8e9706490f37cf2735e69a0486122131c6b7446"
+    },
+    "jaswal-pdf": {
+      "url": "https://manvirjaswal.github.io/papers/mub-dimension-6/jaswal-mub6.pdf",
+      "status": "200",
+      "bytes": 1179378,
+      "raw_sha256": "ad73ec96755c85f39450a3e7e7395b1ba89dbb88f79ea53b7cea239e8fea7d64"
+    },
+    "jaswal2-pdf": {
+      "url": "https://manvirjaswal.github.io/papers/mub-triplets/jaswal-mub6-triplets.pdf",
+      "status": "200",
+      "bytes": 1336522,
+      "raw_sha256": "3bf535cb3fbbdd18bd3ba7bcd9bf2b87ca9866e29850f0f24c9dd9eb38e51165"
+    },
+    "grassl-pdf": {
+      "url": "https://arxiv.org/pdf/quant-ph/0406175",
+      "status": "200",
+      "bytes": 204685,
+      "raw_sha256": "2a27888cfad2dc0af2c4ca0d379ccd3be8e2e50ef77cec88bb90d03843bbb6d5"
+    },
+    "jmm-pdf": {
+      "url": "https://arxiv.org/pdf/1201.0640",
+      "status": "200",
+      "bytes": 189041,
+      "raw_sha256": "9774903e7c90ce7501ac5119dd588c4011dee64fbe0c6d8526b60b214fd9784e"
+    },
+    "brierley-pdf": {
+      "url": "https://arxiv.org/pdf/0901.4051",
+      "status": "200",
+      "bytes": 1509532,
+      "raw_sha256": "cbffb83eb170a46a004a7bc5043ad8f1f82d39e56c4bae9323e74466fa6bb4e1"
+    },
+    "mmvw-pdf": {
+      "url": "https://arxiv.org/pdf/2503.14752",
+      "status": "200",
+      "bytes": 488806,
+      "raw_sha256": "abd2aecb4d54f926f1d496b9ae81afac4e3464789f2e132cfafd299801837421"
+    },
+    "sun-pdf": {
+      "url": "https://arxiv.org/pdf/2610.12180",
+      "status": "200",
+      "bytes": 450270,
+      "raw_sha256": "08fa7039a8e8fcaa6405920d3cd152978120cf7a79d0a142794b2b83d6fa0373"
+    },
+    "cwt2-pdf": {
+      "url": "https://arxiv.org/pdf/2609.40311",
+      "status": "200",
+      "bytes": 405895,
+      "raw_sha256": "f8f6a5b390be809d10d06da91a4c7ee277584535867a5c50f1bb4d0287f66bf6"
+    },
+    "gribling-pdf": {
+      "url": "https://arxiv.org/pdf/2111.05698",
+      "status": "200",
+      "bytes": 1093459,
+      "raw_sha256": "890241aa4db4725f1c1a526737e0b1307118c7a43c14b2cea6d37842e74b249b"
+    },
+    "yang-pdf": {
+      "url": "https://arxiv.org/pdf/2611.19809",
+      "status": "200",
+      "bytes": 447545,
+      "raw_sha256": "3c6dab324ca0027c075ce811a6c59087192a7e878eadb8d1c01a7cf24ef9a29e"
+    },
+    "product-pdf": {
+      "url": "https://arxiv.org/pdf/1203.6887",
+      "status": "200",
+      "bytes": 187716,
+      "raw_sha256": "643a51265a3088e028c19e5389035aeb5a2e7eb7b8f83e7e1b3027fc559cde4b"
+    },
+    "pompetzki": {
+      "url": "https://zenodo.org/api/records/17918687",
+      "status": "410",
+      "bytes": 394,
+      "raw_sha256": "54ad8df40fa2fca2415a3fe61448db38d8e847fab21140c72d86c0d2ac17c181"
+    },
+    "rms": {
+      "url": "https://zenodo.org/api/records/24803795",
+      "status": "200",
+      "bytes": 6604,
+      "raw_sha256": "72e2208a5b2f26ccf6a3726a859b7d3a8a66fe7a6caea470fda61c79bd983f7f"
+    },
+    "recent-claim": {
+      "url": "https://zenodo.org/api/records/18960905",
+      "status": "200",
+      "bytes": 5830,
+      "raw_sha256": "93bf62487008e1a70df516617cd1d27461d92c9becb347957aeb50ca1dc4af86"
+    },
+    "jaswal-latest": {
+      "url": "https://zenodo.org/api/records/23255857/versions/latest",
+      "status": "200",
+      "bytes": 6386,
+      "raw_sha256": "7b83c228006fc8723f88fabb9145e6dc3e689e8a8081c1bdec2267b27c6dcc8b"
+    },
+    "crooks": {
+      "url": "https://raw.githubusercontent.com/gecrooks/mub6/main/PROOF_SKELETON.md",
+      "status": "200",
+      "bytes": 19780,
+      "raw_sha256": "1aa57ea81eb78a9b0dcb0075485274384225ae268e8fdaf87be34eba1cc45c9a"
+    },
+    "eri-files": {
+      "url": "https://zenodo.org/api/records/24805044/files",
+      "status": "200",
+      "bytes": 3062,
+      "raw_sha256": "dcc81908ff6618747daa43eb32eff40f1bba952869dc37f4e91e5840d9dcdcbb"
+    },
+    "openalex2": {
+      "url": "https://api.openalex.org/works?search=%22mutually+unbiased+bases%22+AND+%28%22dimension+six%22+OR+%22dimension+6%22%29&filter=to_publication_date%3A2026-12-04&per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count&page=2",
+      "status": "200",
+      "bytes": 25246,
+      "raw_sha256": "7ffe07b089d4678d41d5b18a38b9ef5e6be9e3c1bd1c50aa0b97df298cc4e3ea",
+      "retrieved_rows": 100,
+      "index_total": 301
+    },
+    "openalex3": {
+      "url": "https://api.openalex.org/works?search=%22mutually+unbiased+bases%22+AND+%28%22dimension+six%22+OR+%22dimension+6%22%29&filter=to_publication_date%3A2026-12-04&per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count&page=3",
+      "status": "200",
+      "bytes": 24798,
+      "raw_sha256": "8db8d0be810b7fe9b4de45d07b59b4174d60956139a87d8379df10eb2fa3404f",
+      "retrieved_rows": 100,
+      "index_total": 301
+    },
+    "openalex4": {
+      "url": "https://api.openalex.org/works?search=%22mutually+unbiased+bases%22+AND+%28%22dimension+six%22+OR+%22dimension+6%22%29&filter=to_publication_date%3A2026-12-04&per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count&page=4",
+      "status": "200",
+      "bytes": 1854,
+      "raw_sha256": "6d68a1cd97a2b7413404394a1d86b6302b84168fb5164ea6b3c6041a9ec69d53",
+      "retrieved_rows": 1,
+      "index_total": 301
+    },
+    "oa-forward": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW7225345419%2Cto_publication_date%3A2026-12-04&per_page=200",
+      "status": "200",
+      "bytes": 69797,
+      "raw_sha256": "f6ee912274131cf6a3229c5d63b3dc40510f1c5dae57998fd46a0feb6cdd5e2f",
+      "retrieved_rows": 4,
+      "index_total": 4
+    },
+    "arxiv2": {
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22mutually+unbiased%22+OR+ti%3A%22MUBs%22+OR+ti%3A%22MUB-triplets%22+OR+ti%3A%22unbiased+vectors%22+OR+ti%3A%22biunimodular%22+OR+ti%3A%22Hadamard+matrices%22%29+AND+%28all%3A%22dimension+six%22+OR+all%3A%22dimension+6%22+OR+all%3A%22order+six%22+OR+all%3A%22order+6%22+OR+all%3A%22Fourier+family%22+OR+all%3A%22six+dimensions%22+OR+all%3A%22Zauner%22%29&start=0&max_results=500&sortBy=submittedDate&sortOrder=descending",
+      "status": "200",
+      "bytes": 100178,
+      "raw_sha256": "df516122965d6fd37f597ce30b009cf66647dbf7ac930d61bda85f30aeb717ac",
+      "retrieved_rows": 57,
+      "index_total": 57
+    },
+    "dc2": {
+      "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28MUB6+OR+%22unbiased+bases%22+OR+%22four+MUBs%22+OR+%22three+axes%22+OR+%22Zauner%22+OR+%22Hadamard+matrices%22%29+AND+%28titles.title%3A%28six+OR+%22MUB6%22+OR+quartet+OR+%22Zauner%22+OR+%22three+axes%22%29+OR+descriptions.description%3A%28%22dimension+six%22+OR+%22order+six%22%29%29%29+AND+publicationYear%3A%5B2025+TO+2026%5D&page%5Bsize%5D=500",
+      "status": "200",
+      "bytes": 985559,
+      "raw_sha256": "f85c313ff13571878790c0c1e52250ab9b7023cd91e93329f48b3c3e409aa5aa",
+      "retrieved_rows": 132,
+      "index_total": 132
+    },
+    "pauli-pdf": {
+      "url": "https://arxiv.org/pdf/0902.0882",
+      "status": "200",
+      "bytes": 383734,
+      "raw_sha256": "f06106a71ddeb5cb4a4bd96d082334a189e1a4fe15b0d3ea4bdcd672dfa37b7b"
+    },
+    "bengtsson-pdf": {
+      "url": "https://chaos.if.uj.edu.pl/~karol/pdf/BBELTZ07.pdf",
+      "status": "200",
+      "bytes": 187397,
+      "raw_sha256": "694fe96b1a029e96073ae7625490cb85995dea431b88ad16b2b36b45dfb604f7"
+    },
+    "delsarte-pdf": {
+      "url": "https://arxiv.org/pdf/1409.7194",
+      "status": "200",
+      "bytes": 161851,
+      "raw_sha256": "c43e21301f22b6bc2ef4a1d5ad929c7350e9fd8cfddadd0f056a1bea4c622366"
+    },
+    "quartet-family": {
+      "url": "https://zenodo.org/api/records/23051062",
+      "status": "200",
+      "bytes": 6601,
+      "raw_sha256": "9a786ba157276872eaf1fc310237497994fa814511fe30832d3dbcbc09952eb8"
+    },
+    "crooks-results": {
+      "url": "https://raw.githubusercontent.com/gecrooks/mub6/main/RESULTS.md",
+      "status": "200",
+      "bytes": 65369,
+      "raw_sha256": "64c6d1505a2855cff3487be33eacd39a0efa124dd4c4da4b5affe91e60532be0"
+    },
+    "rerun": {
+      "url": "https://api.github.com/repos/maximusrufus/mub6-certified-rerun",
+      "status": "200",
+      "bytes": 5960,
+      "raw_sha256": "99f806fc8685964394d1eb4610c20ae48e4c3ad399a08ec65a2a3b8183c15f15"
+    },
+    "survey": {
+      "url": "https://api.crossref.org/works/10.22331/q-2026-04-01-2051",
+      "status": "200",
+      "bytes": 107234,
+      "raw_sha256": "4e55b72f95089e736a35274b333b6079c91e386e43d4bc45891913aa64aad905"
+    },
+    "oai-versions": {
+      "url": "https://api.github.com/repos/openai/math/commits?path=preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026&per_page=8",
+      "status": "200",
+      "bytes": 4333,
+      "raw_sha256": "f2866ce67329d03fbe528dac22efdabd6aa2f95f25ab119f19e85d30e2363487"
+    },
+    "anchor-pauli": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1088/1751-8113/42/24/245305",
+      "status": "200",
+      "bytes": 24524,
+      "raw_sha256": "1993cd92b8c4d9fdbb5af3db64b068f6361d9dd8dfce53a33526c3f3ea6960a4"
+    },
+    "citing-pauli-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW2090904996%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 20279,
+      "raw_sha256": "72a877e248270b415c1e88414759d8614cfe9a7b13292df87e5c1c54bc2d6d58",
+      "retrieved_rows": 85,
+      "index_total": 85
+    },
+    "anchor-bengtsson": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1063/1.2716990",
+      "status": "200",
+      "bytes": 24382,
+      "raw_sha256": "df9ff5460d0b5840f6ce3ff92330c0555176f350f88db361bda9213d36393dbc"
+    },
+    "citing-bengtsson-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW1983735761%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 35438,
+      "raw_sha256": "2819e41381e5628303798a9c862df4a2d57e1d02bea2d9b08b5d717ffb213c6d",
+      "retrieved_rows": 152,
+      "index_total": 152
+    },
+    "anchor-grassl": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.quant-ph/0406175",
+      "status": "200",
+      "bytes": 12198,
+      "raw_sha256": "9e7bc08317445c2534e718635922c91368f468b910d9a4c492043c4c0eeac805"
+    },
+    "citing-grassl-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW1509167021%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 46553,
+      "raw_sha256": "ebe861eb4da7df04c54a7e11ede795d4bf86e24cb7670892f860bdddf2868b3b",
+      "retrieved_rows": 200,
+      "index_total": 200
+    },
+    "anchor-brierley": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1103/PhysRevA.79.052316",
+      "status": "200",
+      "bytes": 16802,
+      "raw_sha256": "cc5c16b700269ea612ba0f942936247731aef572aeb6ed26aae3dc9251a1e374"
+    },
+    "citing-brierley-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW2053155664%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 29458,
+      "raw_sha256": "d1f64d794b38863fd01c4b9a0f4a3f2fc19f888c7939278a2dfc2ac251c15bf4",
+      "retrieved_rows": 120,
+      "index_total": 120
+    },
+    "anchor-mmvw": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10801-026-01506-x",
+      "status": "200",
+      "bytes": 21957,
+      "raw_sha256": "ef94dbde9481cacd8c375f788f817aa035222434cebd0aab85042094d3af602b"
+    },
+    "citing-mmvw-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW7133526932%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 2774,
+      "raw_sha256": "13329f4f3fe6c4c0c6c30388c785bbdbf40c99ef75a76c231856982c65ef7b52",
+      "retrieved_rows": 7,
+      "index_total": 7
+    },
+    "anchor-sun": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2610.12180",
+      "status": "200",
+      "bytes": 14497,
+      "raw_sha256": "6f025323bcb1aa548ba85cdf576a66a34023f3d9c32a61661c88f2c15d684f0c"
+    },
+    "citing-sun-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW7221066930%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 1611,
+      "raw_sha256": "41a3349cd0c4ebb63de8fc9c028b530a8f4c47d0accf481dc053301755022660",
+      "retrieved_rows": 2,
+      "index_total": 2
+    },
+    "anchor-jaswal": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.23533384",
+      "status": "200",
+      "bytes": 14963,
+      "raw_sha256": "13ccc068f75ed1debda2dda99b65828ab926c87586ce1afeeae460800e69af78"
+    },
+    "citing-jaswal-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW7221788712%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 1378,
+      "raw_sha256": "823f48caee5f0234c7de29a88da345713dc98f19ab107115d7a9f4052a97883d",
+      "retrieved_rows": 1,
+      "index_total": 1
+    },
+    "anchor-openai": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.83295/dgrj-mhcp",
+      "status": "200",
+      "bytes": 9403,
+      "raw_sha256": "a241d7aa64601dc69b33a8c8197e4a05fc0159f49119a7f82ba803a0ec2ead9b"
+    },
+    "citing-openai-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW7224999891%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 2583,
+      "raw_sha256": "f24bbe6abac2d56f5d79d6dc47ae094c45262db618ff6330d3907c9d2f202557",
+      "retrieved_rows": 6,
+      "index_total": 6
+    },
+    "anchor-survey": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.22331/q-2026-04-01-2051",
+      "status": "200",
+      "bytes": 29847,
+      "raw_sha256": "688d7b8ddbeb95dd0b607c90af04a7925d673e8c98df2ba5a6e404ce47d6f99d"
+    },
+    "citing-survey-1": {
+      "url": "https://api.openalex.org/works?filter=cites%3AW4404347940%2Cto_publication_date%3A2026-12-04&per_page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ccited_by_count",
+      "status": "200",
+      "bytes": 11906,
+      "raw_sha256": "3f2e0339503f0e959ff6f0d763831b4ad1b825e4e592eaed419da3b22c4cbe7d",
+      "retrieved_rows": 45,
+      "index_total": 45
+    },
+    "anonymous-pdf": {
+      "url": "https://zenodo.org/api/records/23051062/files/paper.pdf/content",
+      "status": "200",
+      "bytes": 471803,
+      "raw_sha256": "5e51f767196179530b37374d97e2100593e6a5a88b672477e4eedf0c16121025"
+    },
+    "erlwein-pdf": {
+      "url": "https://zenodo.org/api/records/24805044/files/One_equator_three_axes.pdf/content",
+      "status": "200",
+      "bytes": 203674,
+      "raw_sha256": "bcd7ce537bf3f9a515a0c80355c1628bd8941c46d54e1a4acbb8eca2dcf464ad"
+    },
+    "rms-pdf": {
+      "url": "https://zenodo.org/api/records/24803795/files/ext_openquantumproblems_13_mutuallyunbiasedbases_dim1_9b75f6.pdf/content",
+      "status": "200",
+      "bytes": 103044,
+      "raw_sha256": "2be5e7233b21ba6151d2353007064a964666a45dfa6b0b2f8c8b42e9e9de6b2c"
+    },
+    "bound-review": {
+      "url": "https://arxiv.org/html/2410.23997",
+      "status": "200",
+      "bytes": 2457947,
+      "raw_sha256": "b493b52a80aff0bb455d745fc597eab18a1ff1fadd3230e3d6c802a1a397f220"
+    },
+    "survey-pdf": {
+      "url": "https://arxiv.org/pdf/2410.23997",
+      "status": "200",
+      "bytes": 2213987,
+      "raw_sha256": "a655fecb11ebf5be1293ae6cf264942ad060acf252b7ca79c6ef95971e1df620"
+    },
+    "yang-lean": {
+      "url": "https://zenodo.org/api/records/24026452",
+      "status": "200",
+      "bytes": 5320,
+      "raw_sha256": "1414cc7a0281e97197881757041562f58eb96622df6672d712b8670881c010ba"
+    },
+    "oa-zenodo": {
+      "url": "https://api.datacite.org/dois/10.83295/dgrj-mhcp",
+      "status": "200",
+      "bytes": 6748,
+      "raw_sha256": "ba10095d28a51a3d031b8452314a6ef0798f1f4bb56a39f97d72fe6d7568c01c"
+    },
+    "cwt-stage": {
+      "url": "https://raw.githubusercontent.com/JoeyT1994/NoFourMUBS/ab10f340db18562797139a8e8cd2abc72aaf9fb4/proof/atlas/STAGEC.md",
+      "status": "200",
+      "bytes": 9448,
+      "raw_sha256": "f38369fb3dba409e2bc69ca771226efd995fbf32bd7ead102a3c366d4153c0ac"
+    },
+    "cwt-checker": {
+      "url": "https://raw.githubusercontent.com/JoeyT1994/NoFourMUBS/ab10f340db18562797139a8e8cd2abc72aaf9fb4/proof/atlas/stagec.py",
+      "status": "200",
+      "bytes": 22790,
+      "raw_sha256": "b3233a132762d601b2537a6f85693c84e2314cbed6b268c48ab4ac62d2e6edc5"
+    },
+    "cwt-cover": {
+      "url": "https://raw.githubusercontent.com/JoeyT1994/NoFourMUBS/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PhaseCover/README.md",
+      "status": "200",
+      "bytes": 4244,
+      "raw_sha256": "8e6bc26bbc6a30b38f3f893471395a764914498e5d24f7bc78e1e6d7aa80855f"
+    },
+    "cwt-errata": {
+      "url": "https://raw.githubusercontent.com/JoeyT1994/NoFourMUBS/ab10f340db18562797139a8e8cd2abc72aaf9fb4/QuartetExclusion/ROUNDING.md",
+      "status": "200",
+      "bytes": 2967,
+      "raw_sha256": "c6be2dff492b151a25b02bd988f20e0eb51d1db68b36b0ca50a5001aef5d9a22"
+    },
+    "cwt-issues": {
+      "url": "https://api.github.com/search/issues?q=repo%3AJoeyT1994%2FNoFourMUBS+is%3Aissue&per_page=100",
+      "status": "200",
+      "bytes": 4912,
+      "raw_sha256": "ac139bd09eb045b5e2311f5dd72e33b1af4bb95c11724b68675d7579d8851941"
+    },
+    "oai-issues": {
+      "url": "https://api.github.com/search/issues?q=repo%3Aopenai%2Fmath+%22mutually+unbiased%22&per_page=100",
+      "status": "200",
+      "bytes": 4932,
+      "raw_sha256": "22b9cf66346cb84c5ba51f01982b1987556c5f8bb4a70b2ccb86e7dce78a897c"
+    },
+    "repo-history": {
+      "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "status": "200",
+      "bytes": 5674,
+      "raw_sha256": "badbb8f33483c3ff2b41a062e9cf328d3214a8b38b3af7a3ce8fabce9166155d"
+    },
+    "official-scope": {
+      "url": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/266.md",
+      "status": "200",
+      "bytes": 2093,
+      "raw_sha256": "3141714e25026b26a4028e27ee001e70295310bad4290b5a8f7c9fd546e8a174"
+    },
+    "direct-locals": {
+      "url": "https://raw.githubusercontent.com/JoeyT1994/NoFourMUBS/ab10f340db18562797139a8e8cd2abc72aaf9fb4/QuartetExclusion/README.md",
+      "status": "200",
+      "bytes": 3360,
+      "raw_sha256": "3ddc29a482ce9ef8e1762c4b78655ea569794da21dc1e1766c7c78838cdf4571"
+    },
+    "full-check": {
+      "url": "https://raw.githubusercontent.com/maximusrufus/mub6-certified-rerun/main/README.md",
+      "status": "200",
+      "bytes": 10302,
+      "raw_sha256": "277666a50d2dd90e94998071dc28b1b0ee4b23bb700c145163a6b31fe7baefaa"
+    },
+    "clique-transversal": {
+      "url": "https://dmtcs.episciences.org/453",
+      "status": "200",
+      "bytes": 129187,
+      "raw_sha256": "6a7d5d0a16f137cc8ea916dd4012f2b4bb00b809645b6b355d6a985e4b3c90b3"
+    },
+    "arxiv-recent": {
+      "url": "https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202611010000+TO+202612042359%5D+AND+%28ti%3A%22unbiased+bases%22+OR+ti%3A%22Hadamard+matrices%22+OR+ti%3A%22mutually+unbiased%22+OR+ti%3A%22MUBs%22+OR+ti%3A%22biunimodular%22%29&start=0&max_results=500",
+      "status": "200",
+      "bytes": 19251,
+      "raw_sha256": "1b192562acc52771999601630e7220db9e1e995a37bee7c0c6a44a7f409559cd",
+      "retrieved_rows": 9,
+      "index_total": 9
+    },
+    "zen-full": {
+      "url": "https://zenodo.org/api/records/23533383",
+      "status": "200",
+      "bytes": 11245,
+      "raw_sha256": "b8ce0501d3924039a9e1b56214c2fc360fc834cac86c24f68df0a270fa611675"
+    },
+    "spectrum-recent": {
+      "url": "https://zenodo.org/api/records/24803795/versions/latest",
+      "status": "200",
+      "bytes": 6604,
+      "raw_sha256": "72e2208a5b2f26ccf6a3726a859b7d3a8a66fe7a6caea470fda61c79bd983f7f"
+    },
+    "wall": {
+      "url": "https://zenodo.org/api/records/21765388/versions/latest",
+      "status": "200",
+      "bytes": 6866,
+      "raw_sha256": "aad13a291f2c89bff00120ad339c0b10b6067e441db5056f50c94728f227d6dc"
+    },
+    "rms-info": {
+      "url": "https://zenodo.org/api/records/24803795",
+      "status": "200",
+      "bytes": 6604,
+      "raw_sha256": "72e2208a5b2f26ccf6a3726a859b7d3a8a66fe7a6caea470fda61c79bd983f7f"
+    },
+    "audit-archive": {
+      "url": "https://raw.githubusercontent.com/maximusrufus/mub6-certified-rerun/main/AUDIT_REPORT.md",
+      "status": "200",
+      "bytes": 6607,
+      "raw_sha256": "c818f7a886973c92168d2eea0baaabd5b532708198855412be3d48484bb321e7"
+    },
+    "family-replay": {
+      "url": "https://zenodo.org/records/23051062/files/REPLAY_RECEIPT.md?download=1",
+      "status": "200",
+      "bytes": 2376,
+      "raw_sha256": "f96d5023219ad0f8556feb45b9a5157ad2c44cc575badaab6f4f3dda1323747c"
+    },
+    "coregraph": {
+      "url": "https://api.crossref.org/works/10.3390/math11153325",
+      "status": "200",
+      "bytes": 14263,
+      "raw_sha256": "c7cf708a46c3f71a4b9fdabc5bd435d9561ea032d96b676ff037549f95d2c4ae"
+    },
+    "hadamard-pdf": {
+      "url": "https://arxiv.org/pdf/2608.18053",
+      "status": "200",
+      "bytes": 1903547,
+      "raw_sha256": "aa2fbb7199369f761f5b3d080776849cacacc6987cdd5160441d7aa8b8291a1d"
+    },
+    "mortar-pdf": {
+      "url": "https://arxiv.org/pdf/2308.01879",
+      "status": "200",
+      "bytes": 443716,
+      "raw_sha256": "a02585be84ebb99dbb49d70fd9965fdb45959f81e0d8961d1da1a44f1242c9dc"
+    },
+    "arxiv-cite": {
+      "url": "https://export.arxiv.org/api/query?id_list=quant-ph%2F0406175%2C1203.6887%2C1409.7194%2C2610.12180%2C2611.06917%2C2608.18053%2C2609.40311%2C2611.19809%2C2308.01879&max_results=50",
+      "status": "200",
+      "bytes": 17700,
+      "raw_sha256": "08679c3c4edd63ec95fbdbc3e6ca8b1e5a88677369d6d27266d37657c2f4312d"
+    },
+    "jaswal-triples-record": {
+      "url": "https://zenodo.org/api/records/23991331",
+      "status": "200",
+      "bytes": 6019,
+      "raw_sha256": "ec2847c07e7b0b6e2d15cce1becb5ecee0374fb04cb58bc63757d5baf8195ce4"
+    },
+    "doi-Bengtsson": {
+      "url": "https://api.crossref.org/works/10.1063/1.2716990",
+      "status": "200",
+      "bytes": 9051,
+      "raw_sha256": "3c48acd350b22126ea29b0e180be419d4ad978b4526844f65e6a571169d0500b"
+    },
+    "doi-JamingFourier": {
+      "url": "https://api.crossref.org/works/10.1088/1751-8113/42/24/245305",
+      "status": "200",
+      "bytes": 6644,
+      "raw_sha256": "6a7f751f082487bda901c663fccd92666d1cb20c3f9d39221483bb383d3e7f52"
+    },
+    "doi-JamingDiscretization": {
+      "url": "https://api.crossref.org/works/10.1007/s12095-010-0023-1",
+      "status": "200",
+      "bytes": 10210,
+      "raw_sha256": "267648e819d589b6a89fa196a8bc69e9bbf46ca4179e8a86e13707a90a384345"
+    },
+    "doi-BrierleyWeigert": {
+      "url": "https://api.crossref.org/works/10.1103/PhysRevA.79.052316",
+      "status": "200",
+      "bytes": 5401,
+      "raw_sha256": "fc61e9d7ecd72c577ccfb40d5669bbedadd259d8fe3676c5bc79b66106dbc858"
+    },
+    "doi-MMVW": {
+      "url": "https://api.crossref.org/works/10.1007/s10801-026-01506-x",
+      "status": "200",
+      "bytes": 14390,
+      "raw_sha256": "c5e599f9b28acdd77c23c0dd5f4c7c795cdae74c4be24b7c452285a8976313c0"
+    },
+    "doi-McNultyWeigertReview": {
+      "url": "https://api.crossref.org/works/10.22331/q-2026-04-01-2051",
+      "status": "200",
+      "bytes": 107234,
+      "raw_sha256": "4e55b72f95089e736a35274b333b6079c91e386e43d4bc45891913aa64aad905"
+    },
+    "doi-GriblingPolak": {
+      "url": "https://api.crossref.org/works/10.22331/q-2024-04-30-1318",
+      "status": "200",
+      "bytes": 22820,
+      "raw_sha256": "048d438ab4ab8969a5cc63ed6de943e82fa4d3375f660b2b406b377840582447"
+    },
+    "doi-Transversals": {
+      "url": "https://api.crossref.org/works/10.3390/math11153325",
+      "status": "200",
+      "bytes": 14263,
+      "raw_sha256": "c7cf708a46c3f71a4b9fdabc5bd435d9561ea032d96b676ff037549f95d2c4ae"
+    },
+    "doi-Szollosi": {
+      "url": "https://api.crossref.org/works/10.1090/S0002-9939-09-10102-8",
+      "status": "200",
+      "bytes": 13158,
+      "raw_sha256": "075030c9d1d25972936e7b7d189d0ec0ca7d73d2545144af9a58b7042829d514"
+    },
+    "identity-tree": {
+      "url": "https://api.github.com/repos/mio-qwq/math/git/trees/fec5d8f4603959c424695cdc86d09f03f062eeb3?recursive=1",
+      "status": "404",
+      "bytes": 110,
+      "raw_sha256": "8c177a38af7c68d455e9554231def022cc2bcf62c1d3dab3626aaf5c319a5e04"
+    },
+    "original-carroll": {
+      "url": "https://api.github.com/repos/dbccpage/theory_of_finite_quantum_mechanics/commits/eb88d0892bd5501c7065a1dab39eede2b657f1ca",
+      "status": "404",
+      "bytes": 118,
+      "raw_sha256": "c391981e33b3d73d489d22c8ae4da47417d407010e28de24ee4b1a1673554ba5"
+    },
+    "jaswal-citable-pdf": {
+      "url": "https://zenodo.org/records/23991331/files/jaswal-mub6-triplets.pdf?download=1",
+      "status": "200",
+      "bytes": 1336522,
+      "raw_sha256": "3bf535cb3fbbdd18bd3ba7bcd9bf2b87ca9866e29850f0f24c9dd9eb38e51165"
+    },
+    "carroll-archive": {
+      "url": "https://raw.githubusercontent.com/dbccpage/omega_codex/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/mub6/documentation/theorem_two_circulant_parity_pairing.md",
+      "status": "404",
+      "bytes": 14,
+      "raw_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+    }
+  },
+  "notes": [
+    "Rows across queries and pages may overlap. Crossref is relevance-ranked, first 100 only. OpenAlex openalex2 through openalex4 are pages of openalex.",
+    "The first forward OpenAlex URL form returned 404; the saved forward counts come from the corrected endpoint. The Pompetzki HTTP 410 is a tombstone.",
+    "No third-party full texts are redistributed. Raw SHA-256 identifies the bytes retrieved, and indexes will change."
+  ],
+  "attribution": {
+    "author": "Jeremy H. Carroll",
+    "github_account": "dbccpage",
+    "identity_basis": "identified by the user, also named on Zenodo record 21765389",
+    "jaswal_version": "Zenodo 23991331, v1",
+    "jaswal_pdf_sha256": "3bf535cb3fbbdd18bd3ba7bcd9bf2b87ca9866e29850f0f24c9dd9eb38e51165",
+    "author_site_pdf_same_bytes": true,
+    "pages": {
+      "credit_and_proposition": 58,
+      "bibliography_item_8": 73
+    },
+    "cited_historical_commit": "eb88d0892bd5501c7065a1dab39eede2b657f1ca",
+    "cited_original_repo_commit_http": 404,
+    "earlier_identity_case": "Jaswal reference 37, mio-qwq/math, October 8, 2026; record not retrievable using the historical GitHub locator on the audit date",
+    "preserved_archive_commit": "a59dcac023119dac02f14177618e533d7f21563c",
+    "archive_blob_verified_by_authenticated_GitHub_and_local_Git": "229449cb2c6eed0b51f73549005804c81574e9ca",
+    "archive_locator": "https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/mub6/documentation/theorem_two_circulant_parity_pairing.md"
+  },
+  "local_comparator": {
+    "artifact": "mub-five-seed-replay.zip",
+    "sha256": "320eb1b38e2edf0461accfb7bce13b53aa218056cfc2aec90b94abb8017fc043",
+    "checked": "five-seeds.json inventory inspected, no new seed computation in reference audit"
+  }
+}
