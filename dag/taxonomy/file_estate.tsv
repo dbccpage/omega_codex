@@ -12529,6 +12529,7 @@ code/rust/math/mub/bin/ct_seed_geometry.rs	rust	snake-case	no-direct-reference
 code/rust/math/mub/center_locus.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/center_witness.txt	rust		no-direct-reference		
 code/rust/math/mub/check_center_witness.py	rust		no-direct-reference		
+code/rust/math/mub/classification_records.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cli.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/ct_center_sides.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cube_fibers.rs	rust	snake-case	no-direct-reference		
@@ -30676,6 +30677,7 @@ experiments/mub_derivations/archive/originals/ef3075ddd7922126b8257e37d23c3784d7
 experiments/mub_derivations/archive/source_manifest.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/center_locus.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/check_parity.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/classification_records.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/ct_center_sides.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/ct_seed_geometry.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/.gitignore	experiments		no-direct-reference		
@@ -30719,6 +30721,7 @@ experiments/mub_derivations/code/rust/mub_math/balanced_words.rs	experiments		no
 experiments/mub_derivations/code/rust/mub_math/bin/ct_seed_geometry.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/center_locus.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/center_witness.txt	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/classification_records.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/cli.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/ct_center_sides.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/cube_fibers.rs	experiments		no-direct-reference		
@@ -30794,6 +30797,11 @@ experiments/mub_derivations/docs/omega-extension/mub_first_run_A_F.md	experiment
 experiments/mub_derivations/docs/source-catalog.md	experiments		no-direct-reference		
 experiments/mub_derivations/docs/verification-kits.md	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/SHA256SUMS	experiments		no-direct-reference		
+experiments/mub_derivations/evidence/classification/README.md	experiments		no-direct-reference		
+experiments/mub_derivations/evidence/classification/balls.tsv	experiments		no-direct-reference		
+experiments/mub_derivations/evidence/classification/fourier-shell.json	experiments		no-direct-reference		
+experiments/mub_derivations/evidence/classification/jaswal-assembly-lists.zip	experiments		no-direct-reference		
+experiments/mub_derivations/evidence/classification/seed-summary.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/LICENSE	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/leaves.tar	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/seed-chart.json	experiments		no-direct-reference		

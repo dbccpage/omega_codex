@@ -102,6 +102,9 @@ def expected_files():
                 files[cover_home / source.relative_to(COVER)] = source
     for name in ("LICENSE", "seed-chart.json", "tree.json", "leaves.tar"):
         files[HERE / "evidence/ct/b2312" / name] = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/b2312" / name
+    records = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence"
+    for name in ("balls.tsv", "fourier-shell.json", "seed-summary.json", "jaswal-assembly-lists.zip"):
+        files[HERE / "evidence/classification" / name] = records / name
     oracle = Path("MUB/Tests/CubeFibersOracle.lean")
     files[standalone / oracle] = LEAN / oracle
     math = ROOT / "code/rust/math/mub"
