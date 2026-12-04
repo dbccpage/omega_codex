@@ -11,12 +11,14 @@ use std::path::{Path, PathBuf};
 /// Paper directories are resolved through [`PAPER_COLLECTIONS`].
 /// `map` and `unmap` apply it before this table, so a paper path cannot fall
 /// through to `atlas/archive/papers`.
-const MAP: [(&str, &str); 15] = [
+const MAP: [(&str, &str); 17] = [
     ("dag/derivation_dag.json", "dag/derivations/lggr/derivation_dag.json"),
     ("dag/derivations", "dag/derivations/lggr"),
     ("atlas/archive/papers", LGGR_ARCHIVE),
     ("atlas/retired_code", "atlas/archive/120_lggr_retired_code"),
     ("atlas", "atlas"),
+    ("lean4/LggrVII.lean", "fm/lean/Math/LGGR/LggrVII.lean"),
+    ("lean4/LggrVIII.lean", "fm/lean/LGGR/LggrVIII.lean"),
     ("lean4", "lean4/LGGR"),
     ("code/rust/tests", "code/rust/tests/lggr"),
     ("code/rust/Cargo.toml", "code/rust/lggr/Cargo.toml"),
@@ -167,7 +169,7 @@ mod tests {
     #[test]
     fn map_round_trips() {
         for p in ["dag/derivation_dag.json", "dag/derivations/01_descent/x.json", "atlas/archive/papers/a.md",
-                  "atlas/retired_code/README.md", "atlas/atlas.md", "lean4/LggrVII.lean", "code/rust/src/lib.rs", "code/rust/tests/archive_review.rs", "code/rust/Cargo.toml",
+                  "atlas/retired_code/README.md", "atlas/atlas.md", "lean4/LggrVII.lean", "lean4/LggrVIII.lean", "code/rust/src/lib.rs", "code/rust/tests/archive_review.rs", "code/rust/Cargo.toml",
                   "README.md", "MANIFEST.sha256"] {
             assert_eq!(unmap(&map(p)), p, "{p}");
         }
