@@ -111,6 +111,11 @@ def minimum(directory=KITS):
         joined = read(folder, "boundary/chart/joined-5000.json")
         bracket = read(folder.parent/"MUB6-alpha1-global", "sharp-bracket.json")
         vertices = sum(1 for _ in (folder/"chart/vertices").glob("*/factor.json.gz"))
+        # Recompute with integer root proposals. The author's floating proposals
+        # give a slightly different, also valid, outward enclosure on this disk.
+        disk_lower = Fraction(subprocess.check_output(
+            [sys.executable, "-E", "-s", "-B", Path(__file__).with_name("family_disk.py"),
+             folder/"search/grid"], text=True).strip())
     lo, hi = map(Fraction, overall["probability_interval"])
     least = Fraction(overall["strict_outer_leaf_lower"])
     if not (Fraction(bracket["global_lower_probability"]) <= lo <= hi < least and disk["closed_disk_valid"]):
@@ -120,7 +125,7 @@ def minimum(directory=KITS):
                   tight_bracket_lower=str(Fraction(bracket["global_lower_probability"])),
                   disk_radius_squared=str(Fraction(disk["radius_squared"])),
                   disk_vertex_count=overall["disk_vertex_certificates"], disk_proved_cells=disk["proved"],
-                  disk_unresolved_cells=disk["unresolved"], disk_lower=str(Fraction(overall["disk_lower"])),
+                  disk_unresolved_cells=disk["unresolved"], disk_lower=str(disk_lower),
                   outer_strict_cells=overall["outer_strict_cells"], terminal_local_cells=overall["local_cells"],
                   largest_residual_coordinate=str(Fraction(overall["largest_residual_coordinate"])),
                   verified_chart_vertices=vertices, near_exterior_cards=overall["local_exterior_certificates"],
