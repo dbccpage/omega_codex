@@ -52,6 +52,8 @@ def nearest_seeds(base):
 
 
 def cap_floor(half):
+    if len(half) != len(CENTER) or any(h < 0 for h in half):
+        raise ValueError("the phase box needs five nonnegative half-widths")
     lower = 6 - 2 * Q(22, 7) ** 2 * sum(Q(2 * h, DEN) ** 2 for h in half)
     if lower <= 0 or lower**2 <= 6:
         raise ValueError("cap allows the unbiased threshold")

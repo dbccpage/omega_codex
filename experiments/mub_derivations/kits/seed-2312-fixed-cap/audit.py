@@ -98,12 +98,13 @@ def audit(folder, rust):
 
     floor = cap_floor(HALF)
     assert floor == Fraction(32293, 6 * 7056) ** 2 > Fraction(1, 6)
-    try:
-        cap_floor([DEN // 2] * 5)
-    except ValueError:
-        pass
-    else:
-        raise ValueError("accepted an unrestricted cap")
+    for invalid in ([DEN // 2] * 5, [15], [8] * 6, [8, 8, 22, 6, -4]):
+        try:
+            cap_floor(invalid)
+        except ValueError:
+            pass
+        else:
+            raise ValueError(f"accepted an invalid cap: {invalid}")
     differences = [Fraction(5, 6)] + 5 * [Fraction(-1, 6)]
     assert sum(differences) == 0 and sum(x * x for x in differences) == Fraction(5, 6)
 
