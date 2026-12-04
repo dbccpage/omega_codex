@@ -2,7 +2,7 @@
 # Small-Dimension MUB Constructions, Tomography Inversion, and Contextuality Obstructions
 
 Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero `native_decide`,
-zero custom declarations). AuthorityEffect: None.
+zero user-defined axioms). AuthorityEffect: None.
 
 Cleanly namespaced, warning-free synthesis of four small-dimension MUB modules
 (all historical intake copies preserved byte-identical):

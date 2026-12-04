@@ -5,7 +5,7 @@
 # Dimension-6 Weyl–Heisenberg Algebra over Z[zeta_6] and Z_6^2 Full-Line Cap = 3
 
 Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero `native_decide`,
-zero custom declarations). AuthorityEffect: None.
+zero user-defined axioms). AuthorityEffect: None.
 
 This module combines two exact finite dimension-6 Weyl–Heisenberg formalizations:
 1. Section 1 (ported cleanly from `fm/lean/MUB/Mub6WeylHeisenbergD6.lean` with
@@ -17,10 +17,8 @@ This module combines two exact finite dimension-6 Weyl–Heisenberg formalizatio
 2. Section 2 (Apache-2.0 derivative of Noah Erlwein / Invariant Systems' Zenodo
    `20682233` `public-export/lean/Mub6Lemmas/{RookBound,IChingBoardCap}.lean`,
    `Copyright (c) 2026 Invariant Systems`, licensed under the Apache License,
-   Version 2.0 per
-   `experiments/mub_derivations/0_mub_invariant_systems/public-export/LICENSE`;
-   also mirrored in `1_mub_omega_extension/public-export/`; historical deposits
-   preserved byte-identical): the `Z_6^2` Weyl phase-space order census
+   Version 2.0. The original bundle notice is retained at
+   `fm/lean/licenses/invariant-systems/LICENSE`): the `Z_6^2` Weyl phase-space order census
    (24/8/3/1), 12 full lines, seam incidence `24·1 + 8·3 + 3·4 + 1·12 = 72`,
    certified factor-board line sets `z2z3_lines_certified`, `3 × 4` CRT
    bijection `lines_crt`, sharp 7-rook collision defect bound (`≥ 11`),
