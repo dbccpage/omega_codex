@@ -25,8 +25,8 @@ def main():
 
         with PdfWriter() as edition:
             edition.append(Path(tmp) / "witnesses.pdf", outline_item=TITLE)
-            edition.append(HERE / "mub-forced-ray-one-page.pdf",
-                           outline_item="One forced ray excludes a fourth basis", import_outline=False)
+            edition.append(HERE / "mub-forced-cap-two-page-proof.pdf",
+                           outline_item="Forced rays at the six-dimensional Fourier pair", import_outline=False)
             edition.append(HERE.parent / "paper.pdf",
                            outline_item="A counterexample to the invariant subspace problem")
             edition.add_metadata({

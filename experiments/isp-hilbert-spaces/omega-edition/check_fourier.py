@@ -1,37 +1,72 @@
-"""Recompute both rows of the addendum's Fourier overlap table in exact radicals."""
+"""Verify Carroll's two Fourier certificates exactly in Q(12^(1/4), i)."""
 
+from collections import Counter
+from functools import cache
 from itertools import combinations, product
 
-from sympy import I, Rational, conjugate, expand, simplify, sqrt
+from sympy import I, QQ, Rational, root, sqrt
 
 
 def main():
-    root = sqrt(3)
-    z = (1 - root) / 2 + I * sqrt(root / 2)
-    eta = (-1 + I * root) / 2
-    b = (1, I * z, -z, -I, -conjugate(z), I * conjugate(z))
-    assert all(simplify(v * conjugate(v)) == 1 for v in b)
+    field = QQ.algebraic_field(root(12, 4), I)
+    u = field.from_sympy(root(12, 4))
+    imag = field.from_sympy(I)
+    s3 = u**2 / 2
+    d = (1 - s3 + imag * u) / 2
+    tau = (s3 + imag) / 2
+    omega = tau**2
+    b = (field.one, imag*d, -d, -imag, -field.one/d, imag/d)
+    # All entries are unit phases. Dephasing gives a unique tuple per ray.
+    def ray(entries):
+        return tuple(x / entries[0] for x in entries)
 
-    cross = [0, root / 6, 1 - root / 2, 2 * root / 3 - 1, 1 - root / 2, root / 6]
-    table = []
-    for m in range(3):
-        row = []
-        for r in range(6):
-            terms = [eta ** ((m * t) % 3) * conjugate(b[t]) * b[(t - r) % 6] for t in range(6)]
-            coefficient = expand(sum(terms) / 6)
-            row.append(simplify(expand(coefficient * conjugate(coefficient))))
-        assert row == ([1, 0, 0, 0, 0, 0] if m == 0 else cross)
-        table.append(row)
+    v = {(t, k): ray([b[(j-t) % 6] * omega**((k*j) % 6) for j in range(6)])
+         for t, k in product(range(6), repeat=2)}
+    g = {(s, k): ray([tau**((s*j*j + 2*k*j) % 12) for j in range(6)])
+         for s, k in product((1, -1), range(6))}
+    rays = set(v.values()) | set(g.values())
+    assert len(rays) == 48
+    fourier = [ray([omega**((j*k) % 6) for j in range(6)]) for k in range(6)]
 
-    threshold = Rational(1, 6)
-    bad_shifts = {r for r, overlap in enumerate(cross) if overlap <= threshold}
-    assert {0, 2, 4} <= bad_shifts
-    for shifts in product(range(6), repeat=3):
-        assert any(
-            table[j - i][(shifts[j] - shifts[i]) % 6] <= threshold
-            for i, j in combinations(range(3), 2)
-        )
-    print("18 exact overlaps checked. All 216 selections contain a pair at or below 1/6.")
+    @cache
+    def inverse(x):
+        return field.one / x
+
+    @cache
+    def overlap(x, y):
+        summands = [inverse(a) * b for a, b in zip(x, y)]
+        return sum(summands) * sum(map(inverse, summands)) / 36
+
+    threshold = field.one / 6
+    assert all(overlap(x, f) == threshold for x in rays for f in fourier)
+    rows = [{v[t, k] for k in range(6)} for t in range(6)]
+    columns = [{v[t, k] for t in range(6)} for k in range(6)]
+    signs = [{g[s, k] for k in range(6)} for s in (1, -1)]
+    parities = [{g[s, k] for s in (1, -1) for k in range(p, 6, 2)} for p in (0, 1)]
+    bases = rows + columns + signs + parities
+    assert len(set(map(frozenset, bases))) == 16
+    for basis in bases:
+        assert len(basis) == 6
+        assert all(overlap(x, y) == field.zero for x, y in combinations(basis, 2))
+    # Grassl's Theorem 2 supplies exhaustiveness of these 16 different bases.
+    W = {g[1, 0], g[-1, 1]} | {v[t, (t+1) % 6] for t in range(6)}
+    assert len(W) == 8 and all(len(W & basis) == 1 for basis in bases)
+    assert len(set.union(*rows, *signs)) == 8 * 6
+
+    values = [0, Rational(1, 3), sqrt(3)/6, (2-sqrt(3))/6,
+              (2-sqrt(3))/2, (7-4*sqrt(3))/3]
+    expected = Counter(dict(zip(map(field.convert, values), (2, 1, 10, 6, 6, 3))))
+    assert Counter(overlap(x, y) for x, y in combinations(W, 2)) == expected
+    assert min(abs(value-Rational(1, 6)) for value in values) == (3*sqrt(3)-5)/6
+
+    cap = (2-s3)/2
+    for labels in product(range(6), repeat=3):
+        chosen = [v[t, k] for t, k in zip((0, 2, 4), labels)]
+        pair_values = [overlap(x, y) for x, y in combinations(chosen, 2)]
+        assert any(value in (field.zero, cap) for value in pair_values)
+        if labels == (0, 2, 4):
+            assert all(value == cap for value in pair_values)
+    print("48 rays, 16 bases, 8 disjoint bases, 28 witness overlaps, 216 parity selections verified.")
 
 
 if __name__ == "__main__":
