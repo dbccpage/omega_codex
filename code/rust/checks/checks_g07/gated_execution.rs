@@ -201,10 +201,19 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 20;
+const CURRENT_RECEIPT_EDITION: u8 = 21;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
+}
+
+/// F2 status may fall back to a frozen edition. Its replay writes always use the current edition.
+fn recording_path(check: &str, root: &Path, current_requested: bool) -> PathBuf {
+    if current_requested || current_f2_manifest(check).is_some() {
+        new_current_receipt_path(check, root)
+    } else {
+        receipt_path(check, root)
+    }
 }
 
 fn current_receipt_path(check: &str, root: &Path) -> PathBuf {
@@ -299,9 +308,9 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 
 fn current_f2_manifest(check: &str) -> Option<String> {
     let (edition, family) = match check {
-        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (15, "f2_fundamental_calculus"),
-        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (15, "f2_dyadic_schedules"),
-        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (16, "f2_score_bounds"),
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (20, "f2_fundamental_calculus"),
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (20, "f2_dyadic_schedules"),
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (21, "f2_score_bounds"),
         _ => return None,
     };
     Some(format!("dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"))
@@ -1246,7 +1255,7 @@ fn ordered(v: &Value, keys: &[&str]) -> J {
 
 /// Run the gated check and write its receipt (fields in the order of [`RECEIPT_FIELDS`]).
 pub fn record(check: &str, root: &Path) -> Result<Value, String> {
-    record_at(check, root, &receipt_path(check, root))
+    record_at(check, root, &recording_path(check, root, false))
 }
 
 fn record_at(check: &str, root: &Path, path: &Path) -> Result<Value, String> {
@@ -1286,11 +1295,7 @@ pub fn main(args: &[String]) -> i32 {
         "record" | "record-current" | "replay" => {
             let [check] = rest else { return usage_error("exactly one check is required") };
             if cmd != "replay" {
-                let path = if cmd == "record-current" {
-                    new_current_receipt_path(check, &root)
-                } else {
-                    receipt_path(check, &root)
-                };
+                let path = recording_path(check, &root, cmd == "record-current");
                 match record_at(check, &root, &path) {
                     Ok(r) => {
                         println!("{}", ordered(&r, &["check", "result", "tests_run", "skipped", "failures", "errors"]).dumps(Style::PLAIN));
@@ -1568,6 +1573,14 @@ mod tests {
         ] {
             let files: BTreeSet<String> = bound_files(check, &[], &root).unwrap().into_iter().collect();
             let manifest = current_f2_manifest(check).unwrap();
+            let source = std::fs::read_to_string(root.join(check)).unwrap();
+            let pieces = lex_rust(&source);
+            let pins: Vec<_> = pieces.windows(2).filter_map(|pair| {
+                let [Piece::Code(before), Piece::Str(path)] = pair else { return None };
+                let declaration: String = before.split_whitespace().collect();
+                declaration.ends_with("constREPLAY_MANIFEST:&str=").then_some(path)
+            }).collect();
+            assert_eq!(pins, [&manifest], "{check}: direct test and gated recorder must select the same manifest");
             let value: Value = serde_json::from_slice(&std::fs::read(root.join(&manifest)).unwrap()).unwrap();
             assert!(files.contains(&manifest));
             for input in value["inputs"].as_array().unwrap() {
@@ -1670,6 +1683,29 @@ mod tests {
         assert_eq!(receipt["skipped"], 1);
         assert_eq!(receipt["worktree_clean_for_bound_files"], false);
         assert!(receipt_problems(&receipt, F2_CHECK, &[], &tmp.0).iter().any(|p| p.contains("bound files were not clean")));
+    }
+
+    #[test]
+    fn f2_recording_cannot_select_a_previous_edition_for_writing() {
+        let tmp = checks_g09::lean_mutation::TempDir::new("f2-recording-fallback");
+        for check in [
+            F2_CHECK,
+            "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+            "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
+        ] {
+            let prior = format!("{RECEIPT_DIR}/current/v{}/{}.json", CURRENT_RECEIPT_EDITION - 1, stem(check));
+            fixture_write(&tmp.0, &prior, "previous execution receipt");
+            assert_eq!(receipt_path(check, &tmp.0), tmp.0.join(&prior));
+            let target = new_current_receipt_path(check, &tmp.0);
+            assert_ne!(target, tmp.0.join(&prior));
+            assert_eq!(recording_path(check, &tmp.0, false), target);
+            assert_eq!(recording_path(check, &tmp.0, true), target);
+        }
+        let other = "code/rust/checks/checks_g07/tests/test_check_environment_axiom_census.rs";
+        let prior = format!("{RECEIPT_DIR}/current/{}.json", stem(other));
+        fixture_write(&tmp.0, &prior, "existing suite receipt");
+        assert_eq!(recording_path(other, &tmp.0, false), tmp.0.join(prior));
+        assert_eq!(recording_path(other, &tmp.0, true), new_current_receipt_path(other, &tmp.0));
     }
 
     #[test]
