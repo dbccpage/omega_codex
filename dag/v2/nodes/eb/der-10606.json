@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "0bf2e36a219aa287fa6780c20c02c1f6024357c593d549014cb9bc7d3a9d8752",
+      "bound_sha256": "96364fff1d3918a2961051fb199b835754307cd8f84821e2fa7d6bd6cd266c77",
       "crate": "inquiry-boundary",
       "file": "code/rust/cognitive_warfare/tests/blind_source_strong_control.rs",
       "kind": "rust_check",
