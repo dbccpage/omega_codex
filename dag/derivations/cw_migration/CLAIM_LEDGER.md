@@ -3087,7 +3087,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/capability_adequacy_verification.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md`
+  - **Dossier / source references**: `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/CognitiveWarfare/CapabilityAdequacy.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -3110,7 +3110,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md`, `experiments/institutional_dark_age/receipts/ast06_strong_comparison.json`
+  - **Dossier / source references**: `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md`, `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/receipts/ast06_strong_comparison.json`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`, `OWE-8040`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -3132,7 +3132,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/suppression_correction_verification.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md`, `experiments/institutional_dark_age/lean4/SourceAudit.lean`
+  - **Dossier / source references**: `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md`, `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/lean4/SourceAudit.lean`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/CognitiveWarfare/SuppressionCorrection.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -3153,7 +3153,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md`
+  - **Dossier / source references**: `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Supplied agreement term boundary (`bucket: OWED`, `status_detail: SUPPLIED_HOST_TERMS`). Holds by explicit agreement between the parties on terms (`ast06_shared_probe_fixture_terms`).
 
@@ -3175,7 +3175,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/observer_completion_verification.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md`, `experiments/institutional_dark_age/paper_claim_ledger.md`
+  - **Dossier / source references**: `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/when_a_joint_ban_leaves_every_panel_split/CAND-03_constrained_observer_completion_hierarchy.md`, `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/CognitiveWarfare/ObserverCompletion.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -3196,6 +3196,6 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/benchmark_warrant_verification.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md`, `experiments/institutional_dark_age/paper_claim_ledger.md`
+  - **Dossier / source references**: `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md`, `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/CognitiveWarfare/BenchmarkWarrant.lean`; no unconstructed continuum or external physical closure is claimed.

@@ -138577,7 +138577,7 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md"
         ]
       }
     },
@@ -138611,8 +138611,8 @@
           "code/rust/cognitive_warfare/bin/replay_ast06.rs"
         ],
         "doc_refs": [
-          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
-          "experiments/institutional_dark_age/receipts/ast06_strong_comparison.json"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md",
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/receipts/ast06_strong_comparison.json"
         ]
       }
     },
@@ -138643,8 +138643,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
-          "experiments/institutional_dark_age/lean4/SourceAudit.lean"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md",
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/lean4/SourceAudit.lean"
         ]
       }
     },
@@ -138672,7 +138672,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md"
         ]
       }
     },
@@ -138875,8 +138875,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md",
-          "experiments/institutional_dark_age/paper_claim_ledger.md"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/when_a_joint_ban_leaves_every_panel_split/CAND-03_constrained_observer_completion_hierarchy.md",
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md"
         ]
       }
     },
@@ -138906,8 +138906,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
-          "experiments/institutional_dark_age/paper_claim_ledger.md"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md"
         ]
       },
       "related_results": [

@@ -18,7 +18,7 @@ OUTPUT = FORMAL.parents[1]
 ROOT = OUTPUT.parents[1]
 SOURCE = OUTPUT / "lean4/PartialSender.lean"
 DARK = Path("experiments/institutional_dark_age")
-PROMOTION = DARK / "receipts/promotion"
+PROMOTION = Path("atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/receipts/promotion")
 ARCHIVE = Path("atlas/archive/004_cognitive_warfare_and_limits_of_knowing")
 INST = ARCHIVE / "030_institutions_that_can_know"
 BELL = ARCHIVE / "040_bell_positive_extensions_and_projection_residuals"
@@ -409,7 +409,7 @@ def audit_editions(base, env, lean, artifacts, fixture_imports):
         # The historical active file must not already be the submitted member. The working tree may be.
         demand(not any(line.startswith("theorem " + n) for line in historical_active),
                "Historical active source already contained " + n)
-    checked_fix = ROOT / queued
+    checked_fix = ROOT / edition_path(queued)
     # The original institutional receipt does not bind the current source bytes. A fresh
     # small check of that single file supplies current evidence for IDA-C03.
     import_scope = {}
@@ -429,14 +429,14 @@ def audit_editions(base, env, lean, artifacts, fixture_imports):
         current_axioms = parse_axioms(local["output"])
     demand(decl in current_axioms and all(x in {"propext", "Quot.sound"} for x in current_axioms[decl]), decl)
     example_source = (DARK / "lean4/ObserverCompletionModel.lean").as_posix()
-    checked_hash(ROOT / example_source, history["sources_sha256"][example_source])
+    checked_hash(ROOT / edition_path(example_source), history["sources_sha256"][example_source])
     for mod in ["lean4/CognitiveWarfare/ObserverCompletion.lean","lean4/CognitiveWarfare/BenchmarkWarrant.lean",
                 "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean"]:
         checked_hash(ROOT / mod, history["sources_sha256"][mod])
     scoring = {}
     for short in ["rsi_unanchored_self_score_improves_while_adequacy_degrades", "rsi_self_trace_indistinguishable_from_adequate_update"]:
         full = "Experiment.ObserverCompletionModel." + short
-        scoring[full] = {**theorem_header(lines(ROOT / example_source), short),
+        scoring[full] = {**theorem_header(lines(ROOT / edition_path(example_source)), short),
                          "axioms": checks["prexamples"]["axioms"][full]}
     return {**base, "id":"IK-RCT-FORMAL-03", "state":"Edition-specific source checks, with one current-source kernel run",
             "archived_institutions":{"receipt": (INST/"lean4/axiom_report.txt").as_posix(),

@@ -18,15 +18,15 @@
       ]
     },
     {
-      "content_sha256": "69c1d1f3249f7319961e115dd73632dfc1c0bb7c5719fce9fdb4c722cdcb959c",
+      "content_sha256": "128ff3f3a6c2ea2d441241e04b6582ac69109082e7eb7ae66957f2bbddd2cedb",
       "kind": "local_disk",
-      "path": "experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
+      "path": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2bfeed762dc5916b432df63e720e4c74a3b06ed3c4c771ec41ba8f84af6e9e17",
+      "content_sha256": "011f7738a0fb60bb3cdd3f68b9ce82cd02d4d18807ea8204d21d7f996d8ff436",
       "kind": "local_disk",
-      "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+      "path": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md",
       "role": "document_reference"
     }
   ],

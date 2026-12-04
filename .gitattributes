@@ -469,8 +469,8 @@ dag/derivations/evidence/ravera_dfm/dossier.json -text
 /dag/derivations/integration/mark_i_mark_ii_witness/** -text -whitespace
 /dag/derivations/cw_migration/source/** -text
 # Preserve source hashes in the institutional experiment receipts.
-experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean text eol=lf
-experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md text eol=lf
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/lean4/ObserverCompletionModel.lean text eol=lf
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md text eol=lf
 
 # Preserve the imported TFQM source bytes.
 /code/rust/src/tfqm_import/** -text
