@@ -8,7 +8,7 @@ Both compressed and raw checksums are recorded. A full run checks each witness
 in Rust before writing it and publishes the manifest after checking the row
 sequence and endpoints of all eight arcs.
 
-From the package directory:
+Run these commands from the package directory.
     python3 tools/export_witnesses.py /tmp/mub-witness-export
     python3 tools/witness_shards.py generate /tmp/mub-witness-export /tmp/mub-corpus
     python3 tools/witness_shards.py verify /tmp/mub-corpus

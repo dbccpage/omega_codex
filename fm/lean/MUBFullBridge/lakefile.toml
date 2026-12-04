@@ -22,9 +22,13 @@ roots = [
 name = "compactCoverJson"
 path = "certs/v_eq_iu_compact_cover.json"
 
+[[input_file]]
+name = "firstMatrixShard"
+path = "certs/matrix_evidence/arc-00/000000.mubws.zst"
+
 [[lean_lib]]
 name = "MUBFullBridge"
-needs = ["compactCoverJson"]
+needs = ["compactCoverJson", "firstMatrixShard"]
 roots = [
   "MUBFullBridge.Basic",
   "MUBFullBridge.HermitianSylvester",
@@ -37,5 +41,50 @@ roots = [
   "MUBFullBridge.CompactCoverGluing",
   "MUBFullBridge.CompactCoverLoader",
   "MUBFullBridge.CompactCoverData",
-  "MUBFullBridge.CompactCover"
+  "MUBFullBridge.CompactCover",
+  "MUBFullBridge.CellIndexTransport",
+  "MUBFullBridge.CellWitnessCoordinates",
+  "MUBFullBridge.CubicResidualSound",
+  "MUBFullBridge.ExteriorPerturbation",
+  "MUBFullBridge.MatrixEvidence",
+  "MUBFullBridge.MatrixEvidenceBinding",
+  "MUBFullBridge.MatrixEvidenceCell",
+  "MUBFullBridge.MatrixEvidenceChecks",
+  "MUBFullBridge.MatrixEvidenceLoader",
+  "MUBFullBridge.MatrixEvidenceReplay",
+  "MUBFullBridge.MatrixEvidenceShard",
+  "MUBFullBridge.MeasurementFrame",
+  "MUBFullBridge.MeasurementFrameRounding",
+  "MUBFullBridge.MeasurementRoundFromTable",
+  "MUBFullBridge.MidpointBraRounding",
+  "MUBFullBridge.MidpointBraRoundingCell",
+  "MUBFullBridge.NearestGridRounding",
+  "MUBFullBridge.PhysicalCellExclusion",
+  "MUBFullBridge.PhysicalCircleCover",
+  "MUBFullBridge.PhysicalCubicWitness",
+  "MUBFullBridge.PhysicalKernelCoordinates",
+  "MUBFullBridge.PhysicalStageTransport",
+  "MUBFullBridge.PhysicalTraceEvaluation",
+  "MUBFullBridge.RowTransportBounds",
+  "MUBFullBridge.SingleRoundMeasurements",
+  "MUBFullBridge.SingleRoundQuadrics",
+  "MUBFullBridge.SingleRoundReplay",
+  "MUBFullBridge.SingleRoundWitness",
+  "MUBFullBridge.TraceAndMeasurementTransport",
+  "MUBFullBridge.TraceRoundFromTable",
+  "MUBFullBridge.WitnessCellKernel",
+  "MUBFullBridge.WitnessGramBounds",
+  "MUBFullBridge.WitnessMatrixBounds",
+  "MUBFullBridge.WitnessStageLower",
+  "MUBFullBridge.WitnessStageReplay",
+  "MUBFullBridge.WitnessStages",
+  "MUBFullBridge.MatrixEvidenceRanges",
+  "MUBFullBridge.PhysicalRayProbe",
+  "MUBFullBridge.RoundChecksFromTables",
+  "MUBFullBridge.CubicResidualControl",
+  "MUBFullBridge.MeasurementFrameData",
+  "MUBFullBridge.MatrixEvidenceNeighbor",
+  "MUBFullBridge.PackedRowFirstCell",
+  "MUBFullBridge.PackedRows",
+  "MUBFullBridge.MatrixEvidencePackedReplay"
 ]

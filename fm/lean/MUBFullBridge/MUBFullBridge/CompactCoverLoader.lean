@@ -111,7 +111,10 @@ private initialize loaded : IO.Ref (Option (System.FilePath × Array ArcData)) �
 
 private def loadDeposit (fileName : String) : IO (Array ArcData) := do
   let some dir := (System.FilePath.mk fileName).parent | throw (IO.userError "missing source directory")
-  let path ← IO.FS.realPath (dir / ".." / "certs" / "v_eq_iu_compact_cover.json")
+  let nearby := dir / ".." / "certs" / "v_eq_iu_compact_cover.json"
+  let candidate ← if ← nearby.pathExists then pure nearby
+    else pure ((← IO.currentDir) / "certs" / "v_eq_iu_compact_cover.json")
+  let path ← IO.FS.realPath candidate
   if let some (p, data) ← loaded.get then
     if p == path then return data
   match decode (← IO.FS.readFile path) with
@@ -145,7 +148,7 @@ elab "depositArc " i:num " as " id:ident : command => do
     let p := num (block.foldl (fun acc r => max acc r[16]!) 0)
     let off := num start
     let name := mkIdent (id.getId.appendAfter s!"_block{k}")
-    elabCommand (← `(private noncomputable opaque $name : Cover $a $b $n $p :=
+    elabCommand (← `(private noncomputable def $name : Cover $a $b $n $p :=
       Cover.block (depositedRows% $i $off $n) (by decide +kernel)))
     leaves := leaves.push (← `($name))
   while leaves.size > 1 do
