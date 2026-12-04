@@ -92,6 +92,12 @@ def test_components_homology_and_obstructions():
     assert triangle["admits_retraction"] is False
 
 
+def test_retraction_sends_equal_inputs_to_the_same_chain():
+    with pytest.raises(checks.ChainHypothesisError, match="equal chains"):
+        checks.retraction_recovers_cycle((1,), (1,), (1,), (1,), (0,), (0,))
+    assert checks.retraction_recovers_cycle((1,), (2,), (2,), (1,), (1,), (1,)) == (1,)
+
+
 def test_fiber_descent_chsh_edges_and_grammar():
     descent = checks.fiber_descent({"x": "y", "x2": "y"}, {"x": "z", "x2": "z"})
     assert descent["constant_on_fibers"] is True

@@ -6,7 +6,9 @@ From the Omega Codex repository root, run the following command with Python 3 an
 python -B atlas/archive/000_genesis/code/replay.py
 ```
 
-Use `--python-only` for the six finite comparisons and axiom-report regression tests, or `--lean-only` for the formal examples. The script compiles each import in a fresh temporary directory and reads each version from its owner's `lean-toolchain`. It checks that the three S(n) source files in the [education strand](../../../../education/002_sn/lean4) match the [retained copies](../001_pregenesis_mssn/lean4), then compiles the education files for the [S(n) discharge](../002_sn_mssn/lean4/SnCarrierDischarge.lean).
+Use `--python-only` for the finite comparisons, archive controls and axiom-report regressions, or `--lean-only` for the formal examples. The [witness tower checks](../code/tests/test_witness_tower.py) cover finite tag minima, S(3) arity and endpoint exchange, fresh-unary S(4) closure, all coordinate projections of MUB seed 2312, and the overlap bound for the inner phase box. The archive runner reads the deposited MUB leaves directly. The [mirror and character replay](../../../../education/002_sn/code/check_mirror_witnesses.py) checks the four sign characters and the sixteen arbitrary sign tables. The S(n) package also has a [separate retraction regression](../002_sn_mssn/code/tests/test_sn_mssn_checks.py).
+
+The Lean replay compiles each import in a fresh temporary directory and reads each version from its owner's `lean-toolchain`. It checks that the three S(n) source files in the [education strand](../../../../education/002_sn/lean4) match the [retained copies](../001_pregenesis_mssn/lean4), then compiles the education files for the [S(n) discharge](../002_sn_mssn/lean4/SnCarrierDischarge.lean).
 
 | Question | Local Lean comparison | What is supplied |
 |---|---|---|

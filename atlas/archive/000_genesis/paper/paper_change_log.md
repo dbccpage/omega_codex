@@ -1,5 +1,9 @@
 # Omega Codex Eschaton change log
 
+## 4 December 2026
+
+Recorded Carroll's original distinction between the entire MSS-N system, the S(n) witness tower and the number of glyphs at each stage. The research account follows the same question into character descent, analytic zero detection and dimension-six mutually unbiased bases. It adds the endpoint-symmetric repair, the all-arity count and the fresh-unary closure calculation. A regression now rejects two different images for equal inputs in the finite chain-retraction checker. [Research account and sources](../docs/sn_mssn_witness_tower.md)
+
 ## 28 November 2026
 
 Consolidated the three manuscripts and reconciled their claim registers. The new edition adds a finite replay, a source-section concordance and explicit open questions about the primitive parties and their terms. The historical records below retain all six change-log bodies. Dates and statements of past verification refer to the program named above each extract.

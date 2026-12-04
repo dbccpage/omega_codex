@@ -308,6 +308,8 @@ def retraction_recovers_cycle(
         raise ChainHypothesisError("included cycle is not the claimed boundary")
     if retracted_included != cycle:
         raise ChainHypothesisError("section law failed")
+    if retracted_included != retracted_boundary:
+        raise ChainHypothesisError("equal chains have different images under the retraction")
     if retracted_boundary != boundary_of_retracted:
         raise ChainHypothesisError("retraction is not a chain map")
     return boundary_of_retracted

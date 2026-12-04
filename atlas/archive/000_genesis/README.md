@@ -8,6 +8,11 @@ result. The [change log](paper/paper_change_log.md) keeps the attributed edition
 history. The [section concordance](docs/sources.md) leads back to the earlier
 editions.
 
+Jeremy H. Carroll began S(n) and MSS-N by asking how many glyphs Genesis
+needs at each witnessed extension. Follow that question from one glyph on a
+page to the character test in Dirichlet GRH and the eight-ray witness in
+MUB(6). [S(n) and MSS-N · What forces a new glyph?](docs/sn_mssn_witness_tower.md)
+
 | Supporting sources | Contents |
 | --- | --- |
 | [U0 Eschaton archive](000_u0_eschaton/README.md) | Original prompts and responses, rehearsal protocols, finite checks, and the carrot exchanges |
