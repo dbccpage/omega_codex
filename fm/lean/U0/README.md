@@ -1,5 +1,7 @@
 # U0 — Metatheory Genesis
 
+<!-- markdownlint-configure-file { "MD013": false } -->
+
 New U0 Lean proofs belong directly in this directory. Register each module in the repository’s [`U0Studies` target](../../../lakefile.toml). The [running explanation](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md) follows the research in prose.
 
 ## Review U0 with U1 (Genesis)
@@ -47,4 +49,4 @@ The [one-retake proof](ConcernRetake.lean) imports `Participation`. After buildi
 
 Liv and Tom both kept take 7 for private review. Liv withdraws. If she keeps it again, both endorsements stand. If Tom also withdrew before Liv's new keep, his is still missing. A joint “no” fits both histories. Even two individual yes/no answers lose the ID that makes a later withdrawal valid.
 
-[DecisionMemory.lean](DecisionMemory.lean) proves that retaining the next filing ID and the current keep ID for each question suffices for every finite sequence of these filings. The [Woland study and U1 review](../../../experiments/u0_decision_memory/README.md) follow an actual schema check through withdrawal, revision and a disposable test action.
+[DecisionMemory.lean](DecisionMemory.lean) proves that retaining the next filing ID and the current keep ID for each question suffices for every finite sequence of these filings. The [Woland study and U1 review](../../../atlas/archive/000_genesis/000_u0_eschaton/decision_memory/README.md) follow an actual schema check through withdrawal, revision and a disposable test action.
