@@ -11,6 +11,7 @@ import exceptional
 import family_bounds
 import product_ceilings
 import quadrant
+import published_ratios
 
 # Coordinates in the integral basis (1, exp(i*pi/3)).
 ROOTS = ((1, 0), (0, 1), (-1, 1), (-1, 0), (0, -1), (1, -1))
@@ -235,6 +236,8 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
+    if arguments[:1] == ["published-ratios"]:
+        return published_ratios.report(arguments[1:])
     if arguments[:1] == ["family-archive-sample"] and len(arguments) <= 2:
         return family_bounds.sample(*arguments[1:])
     if arguments[:2] == ["family-bounds", "--mode"] and len(arguments) in (3, 4):
