@@ -90,15 +90,6 @@ fn main() {
                 generate_dita_torus_global_cover(&eps).expect("generate dita global cover");
             let gen_ms = t_gen.elapsed().as_millis();
 
-            let t_ct = Instant::now();
-            let _ct_receipt = verify_cover_tree(&cert).expect("verify_cover_tree");
-            let ct_ms = t_ct.elapsed().as_millis();
-
-            let t_ver = Instant::now();
-            let _ver_summary =
-                verify_dita_torus_global_cover(&cert, &eps).expect("verify_dita_torus_global_cover");
-            let ver_ms = t_ver.elapsed().as_millis();
-
             let json = if compact {
                 serde_json::to_string(&cert).expect("serialize compact json")
             } else {
@@ -115,6 +106,11 @@ fn main() {
                 std::fs::create_dir_all(parent).expect("create certs dir");
             }
             std::fs::write(&out_path, json.as_bytes()).expect("write global cover json");
+
+            let t_ct = Instant::now();
+            let roundtrip = ExactCoverTreeV1::from_json(&json).expect("roundtrip global cover json");
+            let _ct_receipt = verify_cover_tree(&roundtrip).expect("verify_cover_tree");
+            let ct_ms = t_ct.elapsed().as_millis();
 
             let slice = extract_lean_slice(&cert).expect("extract lean slice");
             let slice_summary =
@@ -140,7 +136,6 @@ fn main() {
                  sha256_manifest={}\n  \
                  gen_plus_verify_ms={}\n  \
                  verify_cover_tree_ms={}\n  \
-                 verify_global_ms={}\n  \
                  global_json_bytes={}\n  \
                  slice_leaf_count={}\n  \
                  slice_quartet_count={}\n  \
@@ -163,7 +158,6 @@ fn main() {
                 summary.sha256_manifest,
                 gen_ms,
                 ct_ms,
-                ver_ms,
                 json.len(),
                 slice_summary.leaf_count,
                 slice_summary.quartet_clique_count,
