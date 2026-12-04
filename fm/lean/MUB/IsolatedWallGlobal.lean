@@ -216,8 +216,8 @@ private lemma qutritVec_mub (b₁ b₂ : Fin 3) (hb : b₁ ≠ b₂) (m₁ m₂ 
     fin_cases m₁ <;> fin_cases m₂ <;>
     simp only [qutritVec, Fin.sum_univ_three, Fin.val_zero, Fin.val_one, Fin.val_two, invSqrt3C] <;>
     simp only [omegaC_pow_eq] <;>
-    norm_num [omegaPow] <;>
     rw [← Complex.normSq_eq_norm_sq, Complex.normSq_apply] <;>
+    norm_num [omegaPow] <;>
     · simp [omegaC, pow_two]
       try simp only [inv_sqrt3_eq]
       ring_nf
@@ -835,7 +835,7 @@ private lemma norm_sq_inner_v0_eq (b : Fin 3) (m : Fin 6) :
     simp only [Fin.sum_univ_three, star_add, star_mul]
     ring
   rw [hexp]
-  congr 1
+  apply congrArg Complex.re
   refine Finset.sum_congr rfl fun k _ => Finset.sum_congr rfl fun l _ => ?_
   rw [lamPair_eq k l]
 
@@ -1963,6 +1963,8 @@ theorem global_wall_lower_bound_of_veronese_sos
     linarith
   exact ⟨hC, hW⟩
 
+set_option maxRecDepth 32000 in
+set_option maxHeartbeats 3200000 in
 /-- Convenience wrapper combining `[C1]`–`[C3]` SDD congruence certification (`m = 370`, `k = 71`,
 `370 + 71 = 441`) directly with `global_wall_lower_bound_of_veronese_sos`. -/
 theorem global_wall_lower_bound_of_congruence_sos
