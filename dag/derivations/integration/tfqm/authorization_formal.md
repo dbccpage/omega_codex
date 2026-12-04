@@ -1,5 +1,7 @@
 # TFQM authorization proofs
 
+<!-- markdownlint-configure-file { "MD013": false } -->
+
 For every fixed natural-number input `n`, there is no total computable Boolean function that decides, for every Mathlib program code `c`, whether `Code.eval c n` halts. TFQM derives this from Mathlib's halting theorem. It also proves closure of computable Boolean decisions under precomposition with a computable reduction, transports the absence of a decider along such a reduction, and checks the identity reduction on halting. Applying the result to a different validity predicate requires its own computable reduction and both directions of predicate preservation. [Concrete Mathlib proofs](../../../../fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean)
 
 ## Source and builds
@@ -18,7 +20,7 @@ elan run leanprover/lean4:v4.33.0 lake -d lean4/TfqmAuth/Omega build
 Lean checked the signatures and printed the axioms of all 84 explicit theorems in the twelve authorization modules and the quotient theorem in `Core`. The receipt includes each full signature. Lake reported two source warnings on 4.35.0, covering the deprecated `if_neg` spelling in the replay module and the older module syntax of the Mathlib bridge. [Declaration and file receipt](authorization_formal_verification.json)
 
 | Axioms reported by Lean 4.35 | Theorems |
-|---|---:|
+| --- | ---: |
 | None | 55 |
 | `propext` | 21 |
 | `propext`, `Quot.sound` | 5 |
