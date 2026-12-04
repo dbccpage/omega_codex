@@ -8,7 +8,7 @@ fn reciprocal_power(power: u32) -> Q {
     Q::new(BigInt::one(), BigInt::one() << power)
 }
 
-fn cis(angle: &Q) -> Result<(Q, Q), String> {
+pub(super) fn cis(angle: &Q) -> Result<(Q, Q), String> {
     if angle.abs() > Q::from_integer(8.into()) {
         return Err("angle outside the certified Taylor range".into());
     }
@@ -24,7 +24,7 @@ fn cis(angle: &Q) -> Result<(Q, Q), String> {
     Ok((Q::new(real, scale.clone()), Q::new(imag, scale)))
 }
 
-fn inverse_norm(mut rows: Vec<Vec<Q>>) -> Option<Q> {
+pub(super) fn inverse(mut rows: Vec<Vec<Q>>) -> Option<Vec<Vec<Q>>> {
     let n = rows.len();
     for (i, row) in rows.iter_mut().enumerate() {
         row.extend((0..n).map(|j| if i == j { Q::one() } else { Q::zero() }));
@@ -46,7 +46,7 @@ fn inverse_norm(mut rows: Vec<Vec<Q>>) -> Option<Q> {
             }
         }
     }
-    rows.iter().map(|r| r[n..].iter().map(Q::abs).sum()).max()
+    Some(rows.into_iter().map(|row| row[n..].to_vec()).collect())
 }
 
 fn side_contracts(top: &[Q], bottom: &[Q]) -> Result<bool, String> {
@@ -70,9 +70,14 @@ fn side_contracts(top: &[Q], bottom: &[Q]) -> Result<bool, String> {
         }
         residual = residual.max(real.abs()).max(imag.abs());
     }
-    let Some(norm) = inverse_norm(jac) else {
+    let Some(inv) = inverse(jac) else {
         return Ok(false);
     };
+    let norm: Q = inv
+        .iter()
+        .map(|r| r.iter().map(Q::abs).sum())
+        .max()
+        .unwrap_or_default();
     let h = reciprocal_power(32);
     let eps = reciprocal_power(72);
     let six = Q::from_integer(6.into());

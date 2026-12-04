@@ -69,7 +69,7 @@ def check_geometry():
         print("PASS", label)
 
     check("seed-2312-geometry", packet, dict(seed=2312, scope="all", splits=1,
-          cells_contained=16, center_side_roots=32, center_unitary_completions=16, normal_form_leaves_replayed=0), 0)
+          cells_contained=16, center_side_roots=32, center_unitary_completions=16, whole_ball_side_branches=32, parent_side_overlaps=32, normal_form_leaves_replayed=0), 0)
     for value in ("0x0.0p+0", "-0x1.0p-10"):
         invalid_seed = copy.deepcopy(packet)
         invalid_seed["seed"]["r"] = value
@@ -107,7 +107,20 @@ def check_geometry():
     wrong_sign["seed"]["o"] *= -1
     for leaf in wrong_sign["leaves"]:
         leaf["chart"]["o"] *= -1
-    check("center_orientation_rejected", wrong_sign, dict(seed=2312, refusal="center_side_not_certified", cell=origin), 1)
+    check("center_orientation_rejected", wrong_sign, dict(seed=2312, refusal="parent_side_not_certified", cell=None), 1)
+    bad_tangent = copy.deepcopy(packet)
+    bad_tangent["leaves"][0]["horizontal_tangent"][4*(6+3)] = "0x1.0p+6"
+    check("whole_ball_side_rejected", bad_tangent, dict(seed=2312, refusal="whole_ball_side_not_certified", cell=origin), 1)
+    # An equivalent parent with columns 3 and 4 exchanged passes the parent
+    # contraction and orientation, but disagrees with this tree's fixed labels.
+    swapped = copy.deepcopy(packet)
+    for field, stride in (("parent_phases", 1), ("parent_tangent", 4)):
+        values = swapped[field]
+        for row in range(6):
+            start = (6*row+3)*stride
+            mid = start+stride
+            values[start:mid], values[mid:mid+stride] = values[mid:mid+stride], values[start:mid]
+    check("parent_labels_rejected", swapped, dict(seed=2312, refusal="parent_overlap_not_certified", cell=origin), 1)
     gap = copy.deepcopy(packet)
     # Bounds are stored in units of seed radius. Remove 10^-12 in chart coordinates.
     gap["leaves"][0]["bounds"][0][1] = str(-Fraction(1, 10**12) / geometry.rational(packet["seed"]["r"]))
