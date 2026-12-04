@@ -33,15 +33,15 @@
       ]
     },
     {
-      "content_sha256": "48cafa7a0d6581c1dd564f81e33922d5e53aade192e51d0bd81e19ba3eb8757f",
+      "content_sha256": "5e05ebaa7d9c4fcb6483618275e5d7a844935a31375505161cf28bb9531014cf",
       "kind": "local_disk",
-      "path": "experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md",
+      "path": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/when_a_joint_ban_leaves_every_panel_split/CAND-03_constrained_observer_completion_hierarchy.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2bfeed762dc5916b432df63e720e4c74a3b06ed3c4c771ec41ba8f84af6e9e17",
+      "content_sha256": "011f7738a0fb60bb3cdd3f68b9ce82cd02d4d18807ea8204d21d7f996d8ff436",
       "kind": "local_disk",
-      "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+      "path": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md",
       "role": "document_reference"
     }
   ],

@@ -14,7 +14,7 @@ Registered 13 standalone Lean 4.33.0 core modules (`CognitiveWarfare.Source.Unit
 
 ## Capability adequacy, paired source checks, and correction
 
-[DER-10605](atlas_claim_ledger.md#der-10605) registers the finite Lean criterion. [DER-10606](atlas_claim_ledger.md#der-10606) records the 27-case Rust comparison on [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) registers the distinct-voice classifier. The Rust desk seals paid evidence in process and rechecks the supplied pin on retry. [Replay and source audit](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md).
+[DER-10605](atlas_claim_ledger.md#der-10605) registers the finite Lean criterion. [DER-10606](atlas_claim_ledger.md#der-10606) records the 27-case Rust comparison on [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) registers the distinct-voice classifier. The Rust desk seals paid evidence in process and rechecks the supplied pin on retry. [Replay and source audit](archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md).
 
 ## LGGR Atlas Integration, Archive Consolidation, and Sub-DAG Registration (DER-16001..16038, OWE-8101..8132)
 

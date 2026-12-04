@@ -1,6 +1,6 @@
 # Actors, evidence and institutional correction
 
-A desk can possess the correct answer, send a faithful report and still leave a known error in the ledger. The ten manuscripts below follow different parts of that event. The two experimental starting points are [Institutional Darkening](../../../experiments/institutional_dark_age/paper.md) and [From a stored answer to an answer someone can use](../../../experiments/institutional_knowledge_transfer/research_report.md).
+A desk can possess the correct answer, send a faithful report and still leave a known error in the ledger. The ten manuscripts below follow different parts of that event. The two experimental starting points are [Institutional Darkening](institutional_darkening/paper.md) and [From a stored answer to an answer someone can use](../../../experiments/institutional_knowledge_transfer/research_report.md).
 
 | Manuscript | What it establishes on its terms |
 |---|---|
@@ -53,23 +53,32 @@ The November 20 checks passed for all ten manuscripts. The zero-error coding, mi
 
 ## Placement from Institutional Darkening
 
-These thirteen manuscripts restate claims already stated in [Institutional Darkening](../../../experiments/institutional_dark_age/paper.md). Each one keeps a single comparison class. They do not revise the ten manuscripts or the combined drafts above, and they do not add a declaration. The [claim ledger](../../../experiments/institutional_dark_age/paper_claim_ledger.md) remains the evidence index.
+These thirteen manuscripts restate claims already stated in [Institutional Darkening](institutional_darkening/paper.md). Each one keeps a single comparison class. They do not revise the ten manuscripts or the combined drafts above, and they do not add a declaration. The [claim ledger](institutional_darkening/paper_claim_ledger.md) remains the evidence index.
 
 | Manuscript | What it restates on its terms |
 | --- | --- |
-| [Three cases for a deterministic recoverability drop](three_cases_for_a_recoverability_drop.md) | On $\{L,M,R\}$, intake, sort, and sealed recover 2, then 1, then 0 of two named Boolean questions. Three cases are minimal for that drop. |
-| [What one ticketed review reaches, and when its append is sound](what_one_ticketed_review_reaches.md) | The delivered-ticket grid reaches six named disposition counts. A carried tab-and-lane retry appends on $M$ at one archive read in total. |
-| [Publication counts and desk recovery on a three-cut fixture](publication_counts_on_a_three_cut_fixture.md) | Assigned publication counts 1, 2, 3 sit beside desk recovery 2, 1, 0, while keyed intake still recovers both questions. |
-| [Recorded windows for capable and erased desks](recorded_windows_for_capable_and_erased_desks.md) | Capable and erased $M$ agree before the final review. Erased $M$ and erased $R$ agree through the recorded final outcome. |
-| [Keyed intake, reader access, and a protected root](keyed_intake_and_a_protected_root.md) | A keyed cumulative intake retains both answers. Four archive faults stay separate, and a protected pin rejects a store-local replacement. |
-| [When every pair separator still leaves a banned panel split](when_a_joint_ban_leaves_every_panel_split.md) | A panel decodes the target when it separates every unresolved pair. A joint ban can leave a split after every pair has a legal singleton separator. |
-| [Path and union bills on the four-world fixture](path_and_union_bills_on_four_worlds.md) | The displayed tree has unit path cost 2. Every exact decoder on that fixture uses all three unit-cost identities. |
-| [Equal full Boolean marginals with disjoint supports](disjoint_supports_with_equal_full_marginals.md) | The supports $\{00,11\}$ and $\{01,10\}$ are disjoint, and both full coordinate marginals equal $\{0,1\}$. |
-| [When benchmark warrant transfers to an external target](when_benchmark_warrant_transfers.md) | Benchmark warrant implies external warrant exactly on pair subsumption, with a conditional list transfer and one refining step. |
-| [When does a public report diagnose correction capability?](when_a_public_report_diagnoses_capability.md) | A declared Boolean capability is diagnosable from a declared report exactly when it is constant on that report's fibres. |
-| [Prescribed self-scores against external recovery](prescribed_self_scores_and_external_recovery.md) | Three specified reports carry scores 1, 2, 3, conflicts 1, 0, 0, and external recovery 2, 1, 0. |
-| [Named-scorer decisions on two synthetic fixture families](named_scorer_counts_on_two_fixture_families.md) | On 27 single-turn fixtures the three named scorers made 21, 3, and 0 wrong decisions. On eight three-turn trajectories the counts were 5, 2, and 0. |
-| [A checked public-media protocol with no collected articles](a_checked_media_protocol_with_zero_articles.md) | The prepared protocol has cohort cap 100, at least two annotators, and zero collected articles. |
+| [Three cases for a deterministic recoverability drop](three_cases_for_a_recoverability_drop/README.md) | On $\{L,M,R\}$, intake, sort, and sealed recover 2, then 1, then 0 of two named Boolean questions. Three cases are minimal for that drop. |
+| [What one ticketed review reaches, and when its append is sound](what_one_ticketed_review_reaches/README.md) | The delivered-ticket grid reaches six named disposition counts. A carried tab-and-lane retry appends on $M$ at one archive read in total. |
+| [Publication counts and desk recovery on a three-cut fixture](publication_counts_on_a_three_cut_fixture/README.md) | Assigned publication counts 1, 2, 3 sit beside desk recovery 2, 1, 0, while keyed intake still recovers both questions. |
+| [Recorded windows for capable and erased desks](recorded_windows_for_capable_and_erased_desks/README.md) | Capable and erased $M$ agree before the final review. Erased $M$ and erased $R$ agree through the recorded final outcome. |
+| [Keyed intake, reader access, and a protected root](keyed_intake_and_a_protected_root/README.md) | A keyed cumulative intake retains both answers. Four archive faults stay separate, and a protected pin rejects a store-local replacement. |
+| [When every pair separator still leaves a banned panel split](when_a_joint_ban_leaves_every_panel_split/README.md) | A panel decodes the target when it separates every unresolved pair. A joint ban can leave a split after every pair has a legal singleton separator. |
+| [Path and union bills on the four-world fixture](path_and_union_bills_on_four_worlds/README.md) | The displayed tree has unit path cost 2. Every exact decoder on that fixture uses all three unit-cost identities. |
+| [Equal full Boolean marginals with disjoint supports](disjoint_supports_with_equal_full_marginals/README.md) | The supports $\{00,11\}$ and $\{01,10\}$ are disjoint, and both full coordinate marginals equal $\{0,1\}$. |
+| [When benchmark warrant transfers to an external target](when_benchmark_warrant_transfers/README.md) | Benchmark warrant implies external warrant exactly on pair subsumption, with a conditional list transfer and one refining step. |
+| [When does a public report diagnose correction capability?](when_a_public_report_diagnoses_capability/README.md) | A declared Boolean capability is diagnosable from a declared report exactly when it is constant on that report's fibres. |
+| [Prescribed self-scores against external recovery](prescribed_self_scores_and_external_recovery/README.md) | Three specified reports carry scores 1, 2, 3, conflicts 1, 0, 0, and external recovery 2, 1, 0. |
+| [Named-scorer decisions on two synthetic fixture families](named_scorer_counts_on_two_fixture_families/README.md) | On 27 single-turn fixtures the three named scorers made 21, 3, and 0 wrong decisions. On eight three-turn trajectories the counts were 5, 2, and 0. |
+| [A checked public-media protocol with no collected articles](a_checked_media_protocol_with_zero_articles/README.md) | The prepared protocol has cohort cap 100, at least two annotators, and zero collected articles. |
+
+## Known-unknowns survey
+
+The [survey record](known_unknowns_survey/README.md) preserves all 23 candidate claims and their verifier decisions. Four reading editions organize the retained evidence by question.
+
+- [What a verified record can establish](limits_of_a_verified_record/README.md)
+- [What a public transcript can tell us about capability](capability_behind_a_public_transcript/README.md)
+- [When identification, evidence, and authority come apart](identity_evidence_and_authority/README.md)
+- [What changes when a route, witness, or cutoff changes](auditing_routes_and_shared_testimony/README.md)
 
 <a id="original-source-index"></a>
 

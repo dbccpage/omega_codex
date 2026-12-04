@@ -16,7 +16,7 @@ import tempfile
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-DARK = ROOT / "experiments/institutional_dark_age"
+DARK = ROOT / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening"
 IK = ROOT / "experiments/institutional_knowledge_transfer"
 
 

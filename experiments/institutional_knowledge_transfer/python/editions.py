@@ -15,6 +15,8 @@ INPUTS = [
 
 ARCHIVE = PurePosixPath("atlas/archive/004_cognitive_warfare_and_limits_of_knowing")
 RECORDED_ARCHIVE = PurePosixPath("atlas/archive/100_cognitive_warfare")
+DARKENING = ARCHIVE / "institutional_darkening"
+RECORDED_DARKENING = PurePosixPath("experiments/institutional_dark_age")
 FORMER_SOURCES = PurePosixPath("atlas/sources/cognitive_warfare")
 LGGR_ARCHIVE = PurePosixPath("atlas/archive/005_local_green_global_red_lggr")
 RECORDED_LGGR = PurePosixPath("atlas/archive/100_lggr")
@@ -24,7 +26,7 @@ OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source/lean4_owed_OWE
 
 def edition_path(name):
     path = PurePosixPath(name)
-    for old, current in ((FORMER_SOURCES, ARCHIVE), (RECORDED_ARCHIVE, ARCHIVE), (RECORDED_LGGR, LGGR_ARCHIVE)):
+    for old, current in ((RECORDED_DARKENING, DARKENING), (FORMER_SOURCES, ARCHIVE), (RECORDED_ARCHIVE, ARCHIVE), (RECORDED_LGGR, LGGR_ARCHIVE)):
         if path.is_relative_to(old):
             path = current / path.relative_to(old)
             break

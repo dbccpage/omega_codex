@@ -27,15 +27,15 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "95646bc006ae272075ddaea5becaedd5c1b30872dbe64e6ddfd06a4fcf8aedae",
+      "content_sha256": "e5b32faaa886845ba174ef2141fcbb11ddfe754c11dbb831f9704c5d41b07360",
       "kind": "local_disk",
-      "path": "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+      "path": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "00b6721a4657b111daeb99c5e6bfc4b3b458e1af1ec3f799f741ed114dc91005",
       "kind": "local_disk",
-      "path": "experiments/institutional_dark_age/receipts/ast06_strong_comparison.json",
+      "path": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/receipts/ast06_strong_comparison.json",
       "role": "document_reference"
     }
   ],
