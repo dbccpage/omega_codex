@@ -1,5 +1,7 @@
 # Primitive difference toward Hamilton and Noether
 
+The virtual-work derivation starts with the comparison `D` and zero test `Z` and develops discrete and continuous mechanics on explicit terms. [Derivation](virtual_work_from_difference.md) · [Finite Lean checks](lean4/VirtualWork.lean)
+
 Start with the [two-page v5 PDF](two_sheets_v5.pdf): nine picture strips on one A3 sheet and the mathematical assumptions on the other.
 
 - [Picture sheet](picture_sheet_v5.png) and [scalable SVG](picture_sheet_v5.svg)
