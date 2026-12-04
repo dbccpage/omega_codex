@@ -572,6 +572,11 @@ fn run_quaternionic_v_eq_iu_interval(rest: &[String]) -> Result<Value, String> {
 /// Run a mathematical verifier, returning None for a command supplied by another package.
 pub fn replay(job: &str, rest: &[String]) -> Result<Option<Value>, String> {
     let result = match (job, rest) {
+        ("circle-cover-bounds", [file]) => {
+            let bytes = std::fs::read(file).map_err(|e| e.to_string())?;
+            crate::quaternionic_obstructions::circles_compact_cover::replay_deposited_scalar_bounds(&bytes)
+                .map(|report| json!(report))
+        }
         ("classification-records", []) => {
             let directory = default_verif_pkg_dir()?.join("../../evidence/classification");
             crate::classification_records::replay(&directory)
