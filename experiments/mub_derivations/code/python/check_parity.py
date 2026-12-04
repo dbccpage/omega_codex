@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 import classification_records
+import circle_cover
 import ct_seed_geometry as geometry
 import exceptional
 import family_bounds
@@ -159,6 +160,19 @@ def check_records():
         reject(["classification-records", temp])
 
 
+def check_circle_cover():
+    compare(["circle-cover-bounds", str(circle_cover.CERT)])
+    raw = circle_cover.CERT.read_bytes()
+    with TemporaryDirectory() as temp:
+        path = Path(temp) / "changed.json"
+        for original, changed in ((b'"t_lo_num":"-1"', b'"t_lo_num":"0"'),
+                                  (b'"z_max":"100391102929931/100000000000000"', b'"z_max":"1/2"')):
+            if original not in raw:
+                raise ValueError("missing compact-cover control field")
+            path.write_bytes(raw.replace(original, changed, 1))
+            reject(["circle-cover-bounds", str(path)])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ct-seed-geometry", action="store_true", help="run only the seed 2312 geometry controls")
@@ -167,7 +181,11 @@ def main():
     parser.add_argument("--isolated-ranks", metavar="Q_OR_ZIP", help="also recompute the three Macaulay rank certificates")
     parser.add_argument("--isolated-psd", metavar="EVIDENCE_DIR", help="also replay the full June PSD certificate")
     parser.add_argument("--classification-records", action="store_true", help="only verify the deposited classification indices")
+    parser.add_argument("--circle-cover", action="store_true", help="only verify all equal-sign circle scalar bounds")
     args = parser.parse_args()
+    if args.circle_cover:
+        check_circle_cover()
+        return
     if args.classification_records:
         check_records()
         return
@@ -175,6 +193,7 @@ def main():
     if args.ct_seed_geometry:
         return
     check_records()
+    check_circle_cover()
     if args.published_ratios:
         compare(["published-ratios", args.published_ratios])
     with TemporaryDirectory() as directory:

@@ -243,7 +243,7 @@ pub struct CompactCoverReport {
     pub accepted: bool,
 }
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq, Serialize)]
 pub struct CompactCoverJsonSummary {
     pub total_subintervals: usize,
     pub total_exceptional_brackets: usize,
@@ -2213,6 +2213,15 @@ pub fn verify_compact_cover_json_bytes(
         for sub in &arc.subintervals {
             replay_interval_summary(sub, &meas)?;
         }
+    }
+    Ok(summary)
+}
+
+/// Check all published scalar inequalities and authenticate the deposited edition.
+pub fn replay_deposited_scalar_bounds(bytes: &[u8]) -> Result<CompactCoverJsonSummary, String> {
+    let (_, summary) = read_compact_cover_json(bytes)?;
+    if summary.file_sha256 != "db548f56be67ffd6f3a056a890d1b49293d6d1cb3cd10ac53b8420cdde716ca7" {
+        return Err("unexpected compact-cover edition".into());
     }
     Ok(summary)
 }

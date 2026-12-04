@@ -30678,6 +30678,7 @@ experiments/mub_derivations/archive/originals/ef3075ddd7922126b8257e37d23c3784d7
 experiments/mub_derivations/archive/source_manifest.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/center_locus.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/check_parity.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/circle_cover.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/classification_records.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/ct_center_sides.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/ct_seed_geometry.py	experiments		no-direct-reference		

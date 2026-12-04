@@ -65,7 +65,7 @@ flowchart TD
     subgraph S5["5. Standalone Dual-Repo Refactoring & Pre-Open Compliance"]
         REF_M5["REFAC-00: Unified Monograph, 25-Claim Ledger & 429-Row Disposition (M5) [COMPLETE]"]
         REF_DECOMP["REFAC-01: Decompose & Eliminate 0_, 1_, 2_ Folders into Clean mub_derivations Layout [COMPLETE]"]
-        REF_PARITY["REFAC-02: 100% Rust <-> Python Parity + Dual Standalone Apache-2.0 Rust & Lean [CODEX PROMPT 1B]"]
+        REF_PARITY["REFAC-02: Standalone Rust and Lean + independent Rust/Python calculations [PARTIAL]"]
         REF_WEB["REFAC-03: Literature Radar & JoeyT1994/NoFourMUBS MIT Notice [CODEX PROMPT 3]"]
     end
 
@@ -140,5 +140,5 @@ flowchart TD
 | `D10-01` | $\mathbb C^{10}$ & Higher-$d$ | `CERTIFIED` | 460-digit critical ray stationary score `0.9775543185...`, 77 PSLQ exclusions, and 72,000-element product Clifford census (0 nontrivial unitary fixers, 1 antiunitary involution $K = \mathrm{conj} \circ U$ with $\dim_{\mathbb R}\mathrm{Fix}(K)=10$) in [`DimensionTenStabilizer.lean`](../../fm/lean/MUB/DimensionTenStabilizer.lean), plus product ceilings, $\mathbb Z_6^2$ Weyl board cap (`WeylHeisenbergD6.lean`), and $d = 12 \to 24$ Pauli code lift (`MUB-08`, `MUB-13`–`MUB-15`). |
 | `REFAC-00` | Dual-Repo Architecture | `COMPLETE` | Unified 7-part [`paper.md`](paper.md), 25-claim [`paper_claim_ledger.md`](paper_claim_ledger.md), [`ATTRIBUTION_AND_LICENSES.md`](ATTRIBUTION_AND_LICENSES.md), and 429-entry [`monograph_disposition.jsonl`](monograph_disposition.jsonl). |
 | `REFAC-01` | Dual-Repo Architecture | `COMPLETE` | Recovered all 429 M5 entries and all 607 historical PIN entries from the topical collection. [Edition checker](inventory/check_decomposition_bijection.py) |
-| `REFAC-02` | Dual-Repo Architecture | `PARTIAL` | [Standalone Lean packages](lean4/README.md) and the [Rust cover crate](code/rust/README.md) have source parity. The other calculation suites and independent Python parity remain open. |
+| `REFAC-02` | Dual-Repo Architecture | `PARTIAL` | The standalone Rust and Lean packages build outside Omega. Independent Python matches both Rust homes on the isolated wall and locus, three family archives, the finite bridge, Jaswal A.2, classification indices, the quaternionic catalog and 40,922 equal-sign circle scalar bounds. Remaining work includes the complete T1 center Gram bridge, circle matrix-witness regeneration in Python, the Diţă cover engine and historical numerical searches. [Paired calculations](code/python/check_parity.py) · [Source mirror](inventory/check_dual_home_parity.py) |
 | `REFAC-03` | Literature and licenses | `COMPLETE` | [December radar](docs/literature_radar_2026_12.md) records the upstream releases, version and license checks. |

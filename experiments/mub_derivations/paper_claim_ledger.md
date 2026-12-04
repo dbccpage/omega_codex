@@ -278,6 +278,8 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 **Discharges / Extends** Discharges Target B2 (M2b) and incorporates the full-circle compact cover (`origin/main` `9d68f8048f`), eliminating discrete-sampling gaps along all four equal-sign $v = iu$ components.
 
+The independent Python scalar replay reads the deposited interval numerators and denominators, checks all eight closed chart partitions, and evaluates the conditioning, rounding, normalization and cubic inequalities on every interval. Its smallest strict margin is 296868097/50000000000000. Rust additionally regenerates the matrix witnesses in its full-cover test. The scalar comparison runs with `python3 -B experiments/mub_derivations/code/python/check_parity.py --circle-cover`. [Python verifier](code/python/circle_cover.py)
+
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Forged certificates violating $2 d_T < 1/2$ or relaxing the $1/8$ physical-trace threshold allow strict `z < 2` models (`neg_control_relaxing_one_eighth_permits_strict_z_lt_2_model`, `neg_control_relaxing_two_dT_half_permits_strict_z_lt_2_model`); (b) zero-length intervals fail the positive-length predicate; (c) other circle-pair loci and unclassified quaternionic rays lie outside the four $v = iu$ components.
 - `obstructs:` Promoting the $v = iu$ cover to a global nonexistence proof for a fifth $\mathbb H^6$ basis or claiming Lean has already replayed all 40,922 compact-cover intervals (`MubBridge.lean` proves only two smoke lemmas; Lean replay of the 40,922 intervals remains open).

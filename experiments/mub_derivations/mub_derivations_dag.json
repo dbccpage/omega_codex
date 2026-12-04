@@ -395,7 +395,7 @@
         "Zero PolyForm-Noncommercial-1.0.0 crate dependencies in standalone experiments/mub_derivations/code/rust",
         "Automated parity tests between standalone mub_derivations and omega_codex code/rust/math/mub + fm/lean/MUB"
       ],
-      "evidence_paths": ["experiments/mub_derivations/inventory/check_dual_home_parity.py", "experiments/mub_derivations/lean4/lakefile.toml", "experiments/mub_derivations/code/rust/Cargo.toml"],
+      "evidence_paths": ["experiments/mub_derivations/inventory/check_dual_home_parity.py", "experiments/mub_derivations/lean4/lakefile.toml", "experiments/mub_derivations/code/rust/Cargo.toml", "experiments/mub_derivations/code/python/check_parity.py", "experiments/mub_derivations/code/python/circle_cover.py"],
       "depends_on": ["REFAC-01", "REFAC-03"]
     },
     {
