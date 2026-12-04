@@ -14,8 +14,7 @@ package also builds 13 modules from `Math/` and four from
 `WitnessedDifference/`. The other 535 modules live in this directory. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
 The original declaration namespaces are preserved. The earlier dyadic import
-`WitnessedDifference.F2.DyadicSchedules` forwards to
-`WitnessedDifference.DyadicSchedules`. [Dyadic schedules](WitnessedDifference/DyadicSchedules.lean)
+The [Dyadic schedules proof](WitnessedDifference/DyadicSchedules.lean) is the source for `WitnessedDifference.DyadicSchedules`. The shared [compatibility import](Compatibility/WitnessedDifference/F2/DyadicSchedules.lean) preserves the published `WitnessedDifference.F2.DyadicSchedules` name.
 
 Run this command from the repository root.
 
