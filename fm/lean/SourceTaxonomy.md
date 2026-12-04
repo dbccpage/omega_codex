@@ -24,9 +24,9 @@ Nineteen older DAG source pins differ from the later `lean4` import. Sixteen poi
 
 The register accounts for all 908 historical paths. They resolve to 893 physical source bodies, including 158 that FM already held. The 301 TFQM statement/solution pairs cover 1,492 statement instances. Their frozen challenges include deliberately open proofs. Both roles and the raw bytes survive relocation.
 
-## Placement status at the first transfer
+## Placement status
 
-The register assigns a proposed home to every source in the cohort. Its first verified transfer accounts for 1,542 original paths. All 25 surviving Slice 2 decisions to reuse existing math sources have a physical FM home. Among the 2,045 paths still in `lean4/`, the next checks follow the reviewed role.
+The register assigns a proposed home to every source in the cohort. Verified transfers account for 1,543 original paths. All 25 surviving Slice 2 decisions to reuse existing math sources have a physical FM home. Among the 2,044 paths still in `lean4/`, the next checks follow the reviewed role.
 
 | Remaining source role | Paths | What the placement still needs |
 | --- | ---: | --- |
@@ -34,9 +34,13 @@ The register assigns a proposed home to every source in the cohort. Its first ve
 | Verification fixtures | 392 | Preserve the tested programme, expected failures and replay entry point. |
 | Applications or studies | 321 | Move the owning package with its registered targets and receipts. |
 | Mixed application and mathematics | 213 | Review named declaration boundaries and dependencies before extracting mathematics. |
-| Shared implementations | 62 | Resolve the public clients to one implementation and replay them together. |
+| Shared implementations | 61 | Resolve the public clients to one implementation and replay them together. |
 
-Eighty-six of these 2,045 paths already have an exact FM peer. Five transferred source identities still have a second body in a separately registered FM module. The check rejects three copies of a cohort body and any additional copy of a transferred historical body. Five proposed tensor destinations differ from their sources by import qualification. Inspect `proposed_existing_blob` and the declaration imports before using those destinations.
+Eighty-five of these 2,044 paths already have an exact FM peer. Five transferred source identities still have a second body in a separately registered FM module. The check rejects three copies of a cohort body and any additional copy of a transferred historical body. Five proposed tensor destinations differ from their sources by import qualification. Inspect `proposed_existing_blob` and the declaration imports before using those destinations.
+
+From the repository root, `lake -d fm/lean build QuantumPhysics` checks the public module `GleasonRationalPlane` used by both TFQM contract files for TFQ-1014. Its source has the same bytes as the reviewed TFQM edition. It proves that the specified binary frame function on nonzero rational 2-vectors is invariant under nonzero scaling, sums to one on orthogonal frames, and has no quadratic representation. Lean 4.33.0 reports `propext`, `Classical.choice` and `Quot.sound` for each of its five theorems. The two Rust controls check bounded integer rays and the witness `(1, 2)`, where the forced quadratic form gives `3/5` and the binary function gives `1`. [Lean proof](sciences/physics/quantum/GleasonRationalPlane.lean) · [TFQ-1014 derivation](../../dag/derivations/tfqm/derivations/10_finite_qm_core/tfq_1014_fq_gleason_d2_rational_plane_obstruction.md) · [Rust controls](../../code/rust/tests/finite_frame_and_quotient.rs)
+
+The Lean governance record binds the proof at its original TFQM path, which the relocation map resolves to the same FM bytes. The Rust governance record binds the current test source. [Lean record](../../governance/lean4/Tfqm/GleasonRationalPlane.contract.score.yaml) · [Rust record](../../governance/rust/records/tests/finite_frame_and_quotient.rs/record.contract.score.yaml)
 
 ## Reproduce the checks
 
