@@ -32,8 +32,7 @@ Reciprocal witnessing needs evidence for an occurrence on this occasion: the two
 From the repository root, with the pinned Lean 4.33.0 toolchain:
 
 ```sh
-lake -d fm/lean build +PartnerOrbitCoverage
-lake -d fm/lean env lean fm/lean/U1/PartnerWalkObservation.lean
+lake -d fm/lean lean fm/lean/U1/PartnerWalkObservation.lean
 ```
 
 | Theorem | Checked statement | Printed axiom dependencies |

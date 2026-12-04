@@ -950,13 +950,15 @@ def registered_study_sources(package: Path) -> set[Path]:
             if not source.is_file() or source.is_symlink() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
                 raise ValueError(f"Study source missing or changed: {home}")
             owners[relative] = digest
-    # Where the DAG predates the lean4 import, its frozen manifest binds the older bytes.
+    # The relocation ledger binds archived DAG editions and independently replayed proofs.
     layout = root / "dag/derivation_layout.tsv"
     if layout.is_file():
         with layout.open(encoding="utf-8", newline="") as stream:
             for row in csv.DictReader(stream, delimiter="\t"):
                 home = Path(row["current_path"])
-                if not home.is_relative_to("fm/lean/Archive/DagEditions"):
+                if not (home.is_relative_to("fm/lean/Archive/DagEditions")
+                        or home.is_relative_to("fm/lean/Authorization")
+                        or home == Path("fm/lean/U1/PartnerWalkObservation.lean")):
                     continue
                 source = root / home
                 if (".." in home.parts or row["kind"] != "lean-source"

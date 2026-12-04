@@ -63,7 +63,7 @@ roots = ["GenesisPrototype"]
 [[lean_lib]]
 name = "U1ContactChecks"
 srcDir = "U1"
-roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse", "BypassContact", "PartnerWalkObservation"]
+roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse", "BypassContact"]
 
 [[lean_lib]]
 # Each historical library builds its public import modules. This target builds both.
