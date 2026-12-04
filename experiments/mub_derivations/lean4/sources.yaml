@@ -14,8 +14,11 @@ groups:
     - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/lakefile.lean"
   "Additional named repository sources and comparisons":
     - "fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean"
+    - "fm/lean/MUB/HermitianSylvester.lean"
+    - "fm/lean/MUB/IsolatedWallGlobal.lean"
     - "fm/lean/MUB/MUBN6Full.lean"
     - "fm/lean/MUB/MubBridge.lean"
+    - "fm/lean/MUB/RankLift.lean"
     - "fm/lean/MUB/Smoke.lean"
     - "fm/lean/Math/ComparatorChallenges/MUBSix.lean"
   "MUB conformance test":

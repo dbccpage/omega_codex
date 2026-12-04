@@ -69545,10 +69545,12 @@ fm/lean/MUB/ExportSzollosiCoefficients.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/ExportSzollosiSystem.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/FiniteCornerReduction.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/FramePotential.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/HermitianSylvester.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/HilbertMubFamily.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/HilbertMubStructure.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/IsolatedLocus.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/IsolatedWall.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/IsolatedWallGlobal.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/KarlssonManifold.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/KarlssonVolumeObstruction.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/KernelReflectionKarlssonVolume.lean	lean	pascal-case	no-direct-reference		
@@ -69610,6 +69612,7 @@ fm/lean/MUB/PrimePowerOddChar.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/QuaternionicMUB6.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/QuaternionicObstructions.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/README.md	lean		no-direct-reference		
+fm/lean/MUB/RankLift.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SmallDimensionMUB.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Smoke.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SolutionFqTensorLuRivalExclusion.lean	lean	pascal-case	no-direct-reference		

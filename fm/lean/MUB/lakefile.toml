@@ -23,7 +23,7 @@ roots = [
 
 [[lean_lib]]
 name = "MUBFullBridge"
-roots = ["MUB.MubBridge"]
+roots = ["MUB.MubBridge", "MUB.HermitianSylvester", "MUB.RankLift", "MUB.IsolatedWallGlobal"]
 
 [[lean_lib]]
 name = "MUBN6Full"

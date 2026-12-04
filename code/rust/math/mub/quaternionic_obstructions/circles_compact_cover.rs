@@ -637,6 +637,15 @@ pub(crate) fn floor_sqrt_scaled_rat(
     Ok(BigRational::new(root, scale.clone()))
 }
 
+/// Sound exact upper bound `ceil(sqrt(2 * k_dim)) / (2 * S)` on the rounding error
+/// of `trace_covector_single_round_s` (which rounds `2 * k_dim` real/imag components
+/// independently within `1 / (2 * S)` each).
+pub(crate) fn dt_round_bound_rat(k_dim: usize) -> Result<BigRational, String> {
+    let s_bi = BigInt::from(S_SCALE);
+    let num = ceil_sqrt_bigint(&BigInt::from(2 * k_dim))?;
+    Ok(BigRational::new(num, BigInt::from(2) * s_bi))
+}
+
 // ---------------------------------------------------------------------------
 // Proposer + Independent Exact Verifier
 // ---------------------------------------------------------------------------
@@ -759,9 +768,8 @@ fn evaluate_stages_1_2(
 
     let z_max = ceil_s(&(&one / (&s_w_lo * &s_w_lo * &s_v_lo)));
 
-    // Trace covector error bound valid for all k_dim <= 28 (sqrt(28)/2 < 3).
-    let d_t_round_num = ceil_sqrt_bigint(&BigInt::from(k_dim))?;
-    let d_t_round = BigRational::new(d_t_round_num, BigInt::from(2) * &s_bi);
+    // Trace covector error bound: 2 * k_dim real components rounded within 1/(2S) => <= sqrt(2*k_dim)/(2S) (<= 4/S for k_dim <= 28).
+    let d_t_round = dt_round_bound_rat(k_dim)?;
     let d_t = ceil_s(
         &(&three
             * (&e_w * (&two * &w_norm + &e_w) * (&v_norm + &e_v) + &w_norm * &w_norm * &e_v)
@@ -834,10 +842,16 @@ fn propose_cubic_l_s_fast(
     let mut q_re = vec![0i64; q_rows * m2];
     let mut q_im = vec![0i64; q_rows * m2];
     for idx in 0..q_cub.re.len() {
-        let Ok(qr) = i64::try_from(rdiv_sym(q_cub.re[idx] * BF_SCALE, S_SCALE)) else {
+        let Some(qr_scaled) = q_cub.re[idx].checked_mul(BF_SCALE) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
-        let Ok(qi) = i64::try_from(rdiv_sym(q_cub.im[idx] * BF_SCALE, S_SCALE)) else {
+        let Some(qi_scaled) = q_cub.im[idx].checked_mul(BF_SCALE) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(qr) = i64::try_from(rdiv_sym(qr_scaled, S_SCALE)) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(qi) = i64::try_from(rdiv_sym(qi_scaled, S_SCALE)) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
         q_re[idx] = qr;
@@ -846,10 +860,16 @@ fn propose_cubic_l_s_fast(
     let mut t_re = vec![0i64; k];
     let mut t_im = vec![0i64; k];
     for i in 0..k {
-        let Ok(tr) = i64::try_from(rdiv_sym(t_cov.re[i] * BF_SCALE, S_SCALE)) else {
+        let Some(tr_scaled) = t_cov.re[i].checked_mul(BF_SCALE) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
-        let Ok(ti) = i64::try_from(rdiv_sym(t_cov.im[i] * BF_SCALE, S_SCALE)) else {
+        let Some(ti_scaled) = t_cov.im[i].checked_mul(BF_SCALE) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(tr) = i64::try_from(rdiv_sym(tr_scaled, S_SCALE)) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(ti) = i64::try_from(rdiv_sym(ti_scaled, S_SCALE)) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
         t_re[i] = tr;
@@ -971,10 +991,16 @@ fn propose_cubic_l_s_fast(
             if diag_j <= 0 {
                 return propose_cubic_l_s(t_cov, q_cub, k);
             }
-            let Ok(lr) = i64::try_from(rdiv_sym(dr.wrapping_mul(BF_SCALE), diag_j)) else {
+            let Some(dr_scaled) = dr.checked_mul(BF_SCALE) else {
                 return propose_cubic_l_s(t_cov, q_cub, k);
             };
-            let Ok(li) = i64::try_from(rdiv_sym(di.wrapping_mul(BF_SCALE), diag_j)) else {
+            let Some(di_scaled) = di.checked_mul(BF_SCALE) else {
+                return propose_cubic_l_s(t_cov, q_cub, k);
+            };
+            let Ok(lr) = i64::try_from(rdiv_sym(dr_scaled, diag_j)) else {
+                return propose_cubic_l_s(t_cov, q_cub, k);
+            };
+            let Ok(li) = i64::try_from(rdiv_sym(di_scaled, diag_j)) else {
                 return propose_cubic_l_s(t_cov, q_cub, k);
             };
             l_re[row_i + j] = lr;
@@ -1036,10 +1062,16 @@ fn propose_cubic_l_s_fast(
         let dr = pr * multi - rshift_bf(sr);
         let di = pi * multi - rshift_bf(si);
         let diag = l_re[row_d + d_idx] as i128;
-        let Ok(wr) = i64::try_from(rdiv_sym(dr.wrapping_mul(BF_SCALE), diag)) else {
+        let Some(dr_scaled) = dr.checked_mul(BF_SCALE) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
-        let Ok(wi) = i64::try_from(rdiv_sym(di.wrapping_mul(BF_SCALE), diag)) else {
+        let Some(di_scaled) = di.checked_mul(BF_SCALE) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(wr) = i64::try_from(rdiv_sym(dr_scaled, diag)) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(wi) = i64::try_from(rdiv_sym(di_scaled, diag)) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
         w_re[d_idx] = wr;
@@ -1063,10 +1095,16 @@ fn propose_cubic_l_s_fast(
         let dr = (w_re[i] as i128) - rshift_bf(sr);
         let di = (w_im[i] as i128) - rshift_bf(si);
         let diag = l_re[tri_idx(i, i)] as i128;
-        let Ok(yr) = i64::try_from(rdiv_sym(dr.wrapping_mul(BF_SCALE), diag)) else {
+        let Some(dr_scaled) = dr.checked_mul(BF_SCALE) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
-        let Ok(yi) = i64::try_from(rdiv_sym(di.wrapping_mul(BF_SCALE), diag)) else {
+        let Some(di_scaled) = di.checked_mul(BF_SCALE) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(yr) = i64::try_from(rdiv_sym(dr_scaled, diag)) else {
+            return propose_cubic_l_s(t_cov, q_cub, k);
+        };
+        let Ok(yi) = i64::try_from(rdiv_sym(di_scaled, diag)) else {
             return propose_cubic_l_s(t_cov, q_cub, k);
         };
         y_re[i] = yr;
@@ -1090,11 +1128,17 @@ fn propose_cubic_l_s_fast(
             }
             let vr = rshift_bf(sr);
             let vi = rshift_bf(si);
+            let Some(vr_scaled) = vr.checked_mul(S_SCALE) else {
+                return propose_cubic_l_s(t_cov, q_cub, k);
+            };
+            let Some(vi_scaled) = vi.checked_mul(S_SCALE) else {
+                return propose_cubic_l_s(t_cov, q_cub, k);
+            };
             l_s.set(
                 h,
                 r,
-                rshift_bf(vr * S_SCALE),
-                rshift_bf(vi * S_SCALE),
+                rshift_bf(vr_scaled),
+                rshift_bf(vi_scaled),
             );
         }
     }
@@ -1684,8 +1728,17 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
     let neg_one = BigRational::from_integer(BigInt::from(-1));
     let pos_one = BigRational::from_integer(BigInt::from(1));
     let one = BigRational::one();
+    let two = BigRational::from_integer(BigInt::from(2));
+    let three = BigRational::from_integer(BigInt::from(3));
+    let eight = BigRational::from_integer(BigInt::from(8));
+    let one_half = BigRational::new(BigInt::one(), BigInt::from(2));
+    let one_tenth = BigRational::new(BigInt::one(), BigInt::from(10));
+    let one_hundredth = BigRational::new(BigInt::one(), BigInt::from(100));
+    let seven_halves = BigRational::new(BigInt::from(7), BigInt::from(2));
     let eighth = BigRational::new(BigInt::one(), BigInt::from(8));
     let zero = BigRational::zero();
+    let s_bi = BigInt::from(S_SCALE);
+    let s_rat = BigRational::from_integer(s_bi.clone());
 
     // Verify exact S^1 endpoint stitching between East and West charts.
     if CayleyChart::East.point(&pos_one) != CayleyChart::West.point(&neg_one) {
@@ -1737,23 +1790,68 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                     arc.chart.tag()
                 ));
             }
+            if sub.rank == 0 || sub.rank > 20 || sub.k_dim != 28 - sub.rank {
+                return Err(format!(
+                    "subinterval {idx} invalid rank={} / k_dim={}",
+                    sub.rank, sub.k_dim
+                ));
+            }
+
             let g_w = parse_decimal_rational(&sub.g_w)?;
+            let e_w = parse_decimal_rational(&sub.e_w)?;
             let s_w_lo = parse_decimal_rational(&sub.s_w_lo)?;
             let g_v = parse_decimal_rational(&sub.g_v)?;
+            let e_v = parse_decimal_rational(&sub.e_v)?;
             let s_v_lo = parse_decimal_rational(&sub.s_v_lo)?;
+            let d_h = parse_decimal_rational(&sub.d_h)?;
             let d_t = parse_decimal_rational(&sub.d_t)?;
+            let d_q = parse_decimal_rational(&sub.d_q)?;
             let z_max = parse_decimal_rational(&sub.z_max)?;
+            let norm_l = parse_decimal_rational(&sub.norm_l)?;
+            let rem_e = parse_decimal_rational(&sub.rem_e)?;
             let margin = parse_decimal_rational(&sub.strict_margin)?;
 
-            if g_w >= BigRational::new(BigInt::one(), BigInt::from(100)) || s_w_lo <= zero {
+            if g_w < zero
+                || g_w >= one_hundredth
+                || e_w < zero
+                || e_w >= one_tenth
+                || s_w_lo <= zero
+                || (&s_w_lo + &e_w) * (&s_w_lo + &e_w) > &one - &g_w
+            {
                 return Err(format!("subinterval {idx} Stage 1 bound invalid"));
             }
-            if g_v >= BigRational::new(BigInt::one(), BigInt::from(100)) || s_v_lo <= zero {
+            if g_v < zero
+                || g_v >= one_hundredth
+                || e_v < zero
+                || e_v >= one_tenth
+                || s_v_lo <= zero
+                || (&s_v_lo + &e_v) * (&s_v_lo + &e_v) > &one - &g_v
+            {
                 return Err(format!("subinterval {idx} Stage 2 bound invalid"));
+            }
+            if d_h < zero || d_t < zero || d_q < zero || norm_l < zero || rem_e < zero {
+                return Err(format!("subinterval {idx} negative perturbation or residual bound"));
+            }
+            if z_max <= zero || &s_w_lo * &s_w_lo * &s_v_lo * &z_max < one {
+                return Err(format!("subinterval {idx} z_max under-bound"));
+            }
+            let d_t_round = dt_round_bound_rat(sub.k_dim)?;
+            let d_t_min = &three
+                * (&e_w * (&two * (&one + &g_w) + &e_w) * (&one + &g_v + &e_v)
+                    + (&one + &g_w) * (&one + &g_w) * &e_v)
+                + &d_t_round;
+            if d_t < d_t_min {
+                return Err(format!(
+                    "subinterval {idx} d_T={} < d_T_min={}",
+                    format_ratio(&d_t),
+                    format_ratio(&d_t_min)
+                ));
             }
             if &d_t * &z_max >= one {
                 return Err(format!("subinterval {idx} d_T * z_max >= 1"));
             }
+
+            let m2 = sub.k_dim * (sub.k_dim + 1) / 2;
             match sub.obstruction_kind {
                 ObstructionKind::Cubic => {
                     let cu = parse_decimal_rational(&sub.cube_upper_norm)?;
@@ -1762,6 +1860,42 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                             "subinterval {idx} cube_upper_norm={} >= 1/8",
                             format_ratio(&cu)
                         ));
+                    }
+                    let q_round = BigRational::new(
+                        ceil_sqrt_bigint(&BigInt::from(35 * m2))?,
+                        s_bi.clone(),
+                    );
+                    let d_q_min = &seven_halves * &e_v * (&two * (&one + &g_v) + &e_v) + &q_round;
+                    if d_q < d_q_min {
+                        return Err(format!("subinterval {idx} cubic d_Q below bound"));
+                    }
+                    let denom = &one - &d_t * &z_max;
+                    let denom_cube = denom.pow(3);
+                    let z_max_cube = z_max.pow(3);
+                    let rhs =
+                        (&z_max_cube * (&rem_e + &norm_l * &d_q)) / (&eight * &denom_cube);
+                    if cu < zero || cu < rhs {
+                        return Err(format!(
+                            "subinterval {idx} cube_upper_norm={} < algebraic bound {}",
+                            format_ratio(&cu),
+                            format_ratio(&rhs)
+                        ));
+                    }
+                    if let Some(z2_str) = &sub.cube_upper_z2 {
+                        if &two * &d_t >= one_half {
+                            return Err(format!(
+                                "subinterval {idx} cube_upper_z2 present when 2 * d_T >= 1/2"
+                            ));
+                        }
+                        let z2 = parse_decimal_rational(z2_str)?;
+                        let z2_rhs = &eight * (&rem_e + &norm_l * &d_q);
+                        if z2 < z2_rhs {
+                            return Err(format!(
+                                "subinterval {idx} cube_upper_z2={} < 8*(rem_e + norm_l*d_q)={}",
+                                format_ratio(&z2),
+                                format_ratio(&z2_rhs)
+                            ));
+                        }
                     }
                     if margin != &eighth - &cu || margin <= zero {
                         return Err(format!("subinterval {idx} strict_margin mismatch"));
@@ -1775,6 +1909,18 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                     let lhs = parse_decimal_rational(lhs_str)?;
                     if lhs >= one {
                         return Err(format!("subinterval {idx} quad_lhs >= 1"));
+                    }
+                    let round_pad =
+                        BigRational::from_integer(BigInt::from(2 * 70usize.max(m2))) / &s_rat;
+                    let d_q_min = &three * &e_v * (&two * (&one + &g_v) + &e_v) + &round_pad;
+                    if d_q < d_q_min {
+                        return Err(format!("subinterval {idx} quadratic d_Q below bound"));
+                    }
+                    let rhs = &rem_e + &norm_l * &d_q;
+                    if lhs < zero || lhs < rhs {
+                        return Err(format!(
+                            "subinterval {idx} quad_lhs < rem_e + norm_l * d_Q"
+                        ));
                     }
                     if margin != &one - &lhs || margin <= zero {
                         return Err(format!("subinterval {idx} quad margin mismatch"));
@@ -2518,6 +2664,131 @@ mod tests {
             err.contains("Cubic bound failed") || err.contains("Quadratic obstruction failed"),
             "unexpected bad L err: {err}"
         );
+
+        // 5. Under-bounded d_T (simulating old 2/S bug) must fail validate_compact_cover_report.
+        let mut bad_dt = base_report.clone();
+        let orig_dt = parse_decimal_rational(&bad_dt.arcs[0].subintervals[0].d_t).unwrap();
+        let under_dt = orig_dt - BigRational::new(BigInt::one(), BigInt::from(S_SCALE));
+        bad_dt.arcs[0].subintervals[0].d_t = format_ratio(&under_dt);
+        let err = validate_compact_cover_report(&bad_dt).unwrap_err();
+        assert!(err.contains("d_T="), "unexpected bad d_T err: {err}");
+
+        // 6. Lowering cube_upper_norm below the formula RHS must fail validate_compact_cover_report.
+        let mut bad_cu_rhs = base_report.clone();
+        bad_cu_rhs.arcs[0].subintervals[0].cube_upper_norm = "0/1".to_string();
+        bad_cu_rhs.arcs[0].subintervals[0].strict_margin = "1/8".to_string();
+        let err = validate_compact_cover_report(&bad_cu_rhs).unwrap_err();
+        assert!(
+            err.contains("algebraic bound"),
+            "unexpected bad cube_upper_norm RHS err: {err}"
+        );
+
+        // 7. Lowering z_max below 1 / (s_w_lo^2 * s_v_lo) must fail validate_compact_cover_report.
+        let mut bad_z = base_report.clone();
+        bad_z.arcs[0].subintervals[0].z_max = "1/2".to_string();
+        let err = validate_compact_cover_report(&bad_z).unwrap_err();
+        assert!(err.contains("z_max under-bound"), "unexpected bad z_max err: {err}");
+
+        // 8. Synthetic ObstructionKind::Quadratic positive + negative validation controls.
+        let mut quad_report = base_report.clone();
+        {
+            let qsub = &mut quad_report.arcs[0].subintervals[0];
+            let g_v = parse_decimal_rational(&qsub.g_v).unwrap();
+            let e_v = parse_decimal_rational(&qsub.e_v).unwrap();
+            let s_bi = BigInt::from(S_SCALE);
+            let s_rat = BigRational::from_integer(s_bi.clone());
+            qsub.rank = 19;
+            qsub.k_dim = 9;
+            let m2 = qsub.k_dim * (qsub.k_dim + 1) / 2;
+            assert_eq!(m2, 45);
+            let three = BigRational::from_integer(BigInt::from(3));
+            let two = BigRational::from_integer(BigInt::from(2));
+            let one = BigRational::one();
+            let round_pad =
+                BigRational::from_integer(BigInt::from(2 * 70usize.max(m2))) / &s_rat;
+            let dq_min = &three * &e_v * (&two * (&one + &g_v) + &e_v) + &round_pad;
+            let dq_ceil = ceil_rational_at(&dq_min, &s_bi);
+            let rem_e = mk(1, 4);
+            let norm_l = mk(1, 1);
+            let lhs = &rem_e + &norm_l * &dq_ceil;
+            assert!(lhs < one);
+            qsub.obstruction_kind = ObstructionKind::Quadratic;
+            qsub.d_q = format_ratio(&dq_ceil);
+            qsub.rem_e = format_ratio(&rem_e);
+            qsub.norm_l = format_ratio(&norm_l);
+            qsub.cube_upper_norm = "0/1".to_string();
+            qsub.cube_upper_z2 = None;
+            qsub.quad_lhs = Some(format_ratio(&lhs));
+            qsub.strict_margin = format_ratio(&(&one - &lhs));
+        }
+        quad_report.arcs[0].worst_cube_upper_norm = "0/1".to_string();
+        quad_report.arcs[0].min_strict_margin =
+            quad_report.arcs[0].subintervals[0].strict_margin.clone();
+        assert!(validate_compact_cover_report(&quad_report).is_ok());
+
+        let mut bad_quad_thresh = quad_report.clone();
+        bad_quad_thresh.arcs[0].subintervals[0].quad_lhs = Some("1/1".to_string());
+        let err = validate_compact_cover_report(&bad_quad_thresh).unwrap_err();
+        assert!(err.contains("quad_lhs >= 1"), "unexpected bad quad thresh err: {err}");
+
+        let mut bad_quad_rhs = quad_report.clone();
+        bad_quad_rhs.arcs[0].subintervals[0].quad_lhs = Some("1/4".to_string());
+        bad_quad_rhs.arcs[0].subintervals[0].strict_margin = "3/4".to_string();
+        let err = validate_compact_cover_report(&bad_quad_rhs).unwrap_err();
+        assert!(
+            err.contains("quad_lhs < rem_e + norm_l * d_Q"),
+            "unexpected bad quad rhs err: {err}"
+        );
+    }
+
+    #[test]
+    fn test_dt_round_bound_soundness_across_all_k_dims() {
+        let s_bi = BigInt::from(S_SCALE);
+        let two_s = BigInt::from(2) * &s_bi;
+        let two_s_rat = BigRational::from_integer(two_s.clone());
+        for k_dim in 1..=28 {
+            let bound = dt_round_bound_rat(k_dim).unwrap();
+            let scaled = &bound * &two_s_rat;
+            assert!(scaled.is_integer(), "expected integer numerator over 2S for k={k_dim}");
+            let num = scaled.numer().clone();
+            assert!(&num * &num >= BigInt::from(2 * k_dim));
+            let prev = &num - BigInt::one();
+            assert!(&prev * &prev < BigInt::from(2 * k_dim));
+        }
+        assert_eq!(
+            dt_round_bound_rat(12).unwrap(),
+            BigRational::new(BigInt::from(5), two_s.clone())
+        );
+        assert_eq!(
+            dt_round_bound_rat(28).unwrap(),
+            BigRational::new(BigInt::from(4), s_bi.clone())
+        );
+
+        // Replay Challenger's explicit (W, V) witness via trace_covector_single_round_s:
+        // W[0,0] = S/2, W[6,1] = S, V[0, 0..12] = (1, 1) => every entry rounds from 1/(2S) to 1/S,
+        // giving squared Euclidean error = 24 * (1/(2S))^2 = 6 / S^2 > (2/S)^2 while <= (5/(2S))^2.
+        let mut w_mat = CMatrixS::zeros(12, 8);
+        w_mat.set(0, 0, S_SCALE / 2, 0);
+        w_mat.set(6, 1, S_SCALE, 0);
+        let mut v_mat = CMatrixS::zeros(28, 12);
+        for col in 0..12 {
+            v_mat.set(0, col, 1, 1);
+        }
+        let t_cov = trace_covector_single_round_s(&w_mat, &v_mat).unwrap();
+        let exact_entry = BigRational::new(BigInt::one(), two_s);
+        let s_rat = BigRational::from_integer(s_bi.clone());
+        let mut sum_sq_err = BigRational::zero();
+        for col in 0..12 {
+            let (qr, qi) = t_cov.get(0, col);
+            let er = BigRational::from_integer(BigInt::from(qr)) / &s_rat - &exact_entry;
+            let ei = BigRational::from_integer(BigInt::from(qi)) / &s_rat - &exact_entry;
+            sum_sq_err += &er * &er + &ei * &ei;
+        }
+        let s2_bi = &s_bi * &s_bi;
+        assert_eq!(sum_sq_err, BigRational::new(BigInt::from(6), s2_bi.clone()));
+        assert!(sum_sq_err > BigRational::new(BigInt::from(4), s2_bi));
+        let bound_12 = dt_round_bound_rat(12).unwrap();
+        assert!(sum_sq_err <= &bound_12 * &bound_12);
     }
 
     #[test]
