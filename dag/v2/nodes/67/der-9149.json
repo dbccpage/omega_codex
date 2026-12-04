@@ -33,7 +33,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b747549a5a7ed188c5b63eea1969519caf2feb698638d60a4bb0d12fea3b9789",
+      "content_sha256": "02616f8484e5e1a3158c90ab7deefb49c54ef5232f0e93a14fc600bf8db888df",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
       "role": "document_reference"

@@ -132,7 +132,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44"
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5"
     },
     "rationale": "The Lean laws give scaling and disjoint additivity for a supplied weighted L1 expression and reduce a uniform-weight instance. The full uniqueness language in the DAG requires additional bridge evidence.",
     "reviewed_statement_sha256": "a3fc7281aa524af398bf2210be2028d9ee8d869a084c3298e01ccf9d35e0839b",

@@ -110,8 +110,9 @@ compute the minimum number of tag values.
 
 ## Lesson 6. Stage index is not Postnikov depth; lifts and partial retractions
 
-**After this lesson you can** explain why S(n) is not a Postnikov tower and use
-the typed retraction law.
+**After this lesson you can** explain how a changing component count would
+obstruct a fixed-space Postnikov tower under a realization that preserves
+that count, and use the typed retraction law.
 
 - Postnikov truncations of one space keep π_0, so "empty, then a point" cannot be
   successive truncations of one space. Use two indices, P_j(ρ(S(n))).

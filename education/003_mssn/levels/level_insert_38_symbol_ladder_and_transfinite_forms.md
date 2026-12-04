@@ -177,4 +177,4 @@ retraction. They do not mechanize every proposition in this note.
 The [Lean inventory](../lean4/README.md) distinguishes syntax sketches, supplied
 fixture checks and actual algebraic theorems. The executable construction from
 the canonical primitive history is described in the
-[WDP Genesis construction supplement](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md).
+[WDP Genesis construction supplement](../../../atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md).

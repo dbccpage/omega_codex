@@ -6,9 +6,9 @@ stage: "06_wdp"
 status: "SOURCE_RECORD"
 uuid: "e3ff16d7-f5d8-5b58-983b-34d9b2631e2b"
 parents:
-  - "TFQ-0518"
+  - "TFQ-0516"
 children:
-  - "TFQ-0521"
+  - "TFQ-0381"
 ledger_rows:
   - "MSSN-CH08-P01"
 lean_module: "WitnessedDifference.WdpBatch8"
@@ -16,92 +16,30 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch8.snPi0"
   - "WitnessedDifference.WdpBatch8.postnikov_preserves_pi0_refutes_sn_tower"
   - "WitnessedDifference.WdpBatch8.sn_stage_and_postnikov_depth_independent"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
-test_tiers:
-  unit: "code/rust/tests/port/wdp/modules.rs"
-  integration: "code/rust/tests/port/wdp.rs"
-  e2e: "code/rust/tests/port/wdp.rs"
-  mutation: "code/rust/tests/port/wdp/mutations.rs"
-claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# [TFQ-0520] sn-postnikov-refusal
+<!-- markdownlint-configure-file { "MD013": false, "MD025": {"front_matter_title": ""} } -->
 
-> **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
-> **UUID**: `e3ff16d7-f5d8-5b58-983b-34d9b2631e2b`  
-> **Parent Derivation(s)**: TFQ-0518  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch8` (`lean4/WitnessedDifference/WdpBatch8.lean`)  
-> **Python Mechanization**: `code/python/src/wdp/genesis_and_sn.py` (`verify_sn_postnikov_refusal`)  
+# TFQ-0520: Finite S(n) counts across stages
 
----
+- **Statement** The declared S(n) count is zero at stage 0 and one at stage 1. No natural number agrees with this count at every stage. At a fixed stage a supplied count agrees at all depths under the function that ignores the depth argument.
+- **Holds On (Terms)** The two checked statements use `S0_lean_core_host` and the declared functions `snPi0` and `postnikovPi0`. Applying the result to a topological tower requires a realization and evidence linking its component counts to `snPi0`.
+- **Discharges / Extends** The two values refute a fixed-count assignment for this model. If a realization of these stages has those component counts and is compared with a fixed-space tower preserving them, the differing counts obstruct that comparison.
+- **Counterexamples / Excluded Scope** The checked count argument applies to the declared function. A topological realization and the correspondence between its maps and the documented stages remain open.
+- **Lean / Rust / Receipt Pointers** The named Nat theorems in WdpBatch8 have empty axiom lists in the retained receipt. [Lean statements](../../../lean4/WitnessedDifference/WdpBatch8.lean#L31-L60) · [Recorded axiom receipt](evidence/lean_receipts/wdp_batch8_verification.json)
 
-## §1. Mathematical Statement
+countermodel: The declared stages 0 and 1 have counts 0 and 1. A separate constant assignment can send both stages to 1.
 
-### 1.1 Context & Scope
-The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space.
+obstructs: The first pair defeats a constant assignment to the declared counts. The second model defeats inferring differing component counts from the stage labels alone.
 
-### 1.2 Formal Mathematical Statement
-In algebraic topology, any Postnikov tower $P_j(X)$ of a single space $X$ preserves $\pi_0$ across all truncation levels $j \ge 0$: $\pi_0(P_j(X)) \cong \pi_0(X)$. In the discrete sequence $S(n)$, $\pi_0(S(0)) = 0$ (inert inscription) while $\pi_0(S(1)) = 1$ (single token). Because $0 \ne 1$, $S(n)$ cannot be a Postnikov truncation tower of a single space.
+The first theorem spells out the two defining values, their inequality, and
+the impossibility of extending either one to a fixed count at every stage.
+The second theorem is reflexivity after unfolding the function of stage and
+depth. The next evidence needed for the topological comparison is the
+realization, its maps and the term connecting its component counts to the
+declared finite function. [Source comparison](../integration/tfqm/stage_05_records.md) ·
+[Ledger disposition WDP-P001-017](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p001-017)
 
-### 1.3 Admitted Structural Imports
-- **Admitted**: Postnikov truncation functors and connected component counts $\pi_0$.
-
-### 1.4 Governing Obligation
-Establish that Postnikov towers preserve $\pi_0$ and deduce refusal of the Postnikov interpretation for $S(n)$.
-
-### 1.5 Claim Hygiene Scope
-1. **What it supports**: Refutation of the single-space Postnikov tower interpretation for $S(n)$.
-2. **What it does not support**: Refutation of multi-space or cosimplicial interpretations.
-3. **The narrowest defensible claim**: Postnikov towers preserve $\pi_0$; differing $\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.
-4. **The next test needed**: Evaluate $\pi_0$ across higher stages $S(n)$ for $n \ge 2$.
-
----
-
-## §2. Formal Proof Correspondence
-
-### 2.1 Lean 4 Module
-- **Module**: `WitnessedDifference.WdpBatch8`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch8.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch8Rep.lean`
-
-### 2.2 Primary Declarations & Theorems
-- `WitnessedDifference.WdpBatch8.snPi0`
-- `WitnessedDifference.WdpBatch8.postnikov_preserves_pi0_refutes_sn_tower`
-- `WitnessedDifference.WdpBatch8.sn_stage_and_postnikov_depth_independent`
-
-### 2.3 Axiom Audit & Proof Tactics
-All theorems in `WitnessedDifference.WdpBatch8` compile cleanly under standard classical foundations without unresolved obligations (`sorry`). Tactics rely on exact arithmetic, decision procedures (`decide`, `omega`), and structural induction over finite complexes.
-
----
-
-## §3. Computational Complexity / Mechanics
-
-### 3.1 Implementation
-- **Module**: `code/python/src/wdp/genesis_and_sn.py`
-- **Function**: `verify_sn_postnikov_refusal`
-
-### 3.2 Algorithmic Complexity
-Integer component comparison in $O(1)$ operations.
-
-### 3.3 Exact Arithmetic & Refusal Semantics
-Calculations are executed using exact rational arithmetic (`fractions.Fraction`) and integer combinatorics. Floating-point conversions are strictly barred by runtime type assertions. Refusal paths are typed using Railway-Oriented Programming (`Outcome[T]`).
-
----
-
-## §4. Falsification Criteria / Negative Controls
-
-### 4.1 Epistemic Falsification Boundary
-Constructing a topological space whose Postnikov tower has differing $\pi_0$ across levels refutes this derivation.
-
-### 4.2 Concrete Negative Controls & Countermodels
-Asserting $\pi_0(S(0)) = \pi_0(S(1))$ fails closed.
-
-### 4.3 Test Suite Integration
-- **Unit Test Tier**: `code/python/tests/unit/test_genesis_and_sn_unit.py`
-- **Integration Test Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
-- **E2E Test Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
-- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
-
-### 4.4 DAG Dependency Linkages
-- **Incoming Parent Nodes**: TFQ-0518
-- **Outgoing Downstream Nodes**: TFQ-0521
+The native DAG places this result in stage 06. The imported TFQM stage record
+preserves its own source statement and neighboring records. [Native DAG node](../../v2/nodes/fd/tfq-0520.json) ·
+[Stage 05 source dossier](../05_mssn_sn/tfq_0520_sn_postnikov_refusal.md)

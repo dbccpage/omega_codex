@@ -36,7 +36,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "556b2b14857edc89d002c4bc54ba9b85186b9dcd9e0ef6d9d9b0eb4b3d5be3d9",
+      "content_sha256": "0eb422c92d9c2d9b271a34edcc3d2808b05d0e08ac1072e83edc2d6679811744",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md",
       "role": "document_reference"

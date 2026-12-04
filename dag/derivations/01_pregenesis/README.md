@@ -8,9 +8,39 @@
 
 ## 1. Naming Rule and Folder Structure
 
-- **Naming Rule**: Node-prefixed snake_case derivation page `der_<node_number>_<stage_or_domain_slug>_<subject_slug>.md` (for example, `der_01_n03_n09_primitive_difference.md` in `01_pregenesis` identifies its DAG node ID and exact mathematical subject), paired with evidence receipts under `evidence/lean_receipts/<module>_verification.json` or subfolder packets `der_<id>_<slug>/`.
+- **Naming Rule**: Node-prefixed snake_case derivation page `der_<node_number>_<stage_or_domain_slug>_<subject_slug>.md` (for example, `der_01_n03_n09_primitive_difference.md` in `01_pregenesis` identifies its DAG node ID and exact mathematical subject), paired with the receipt path registered for the claim or a subfolder packet `der_<id>_<slug>/`. The linked path must resolve in the edition being read.
 - **Concrete Example in This Folder**: `der_01_n03_n09_primitive_difference.md`
 - **Preservation Policy**: Existing filenames, historical evidence packages, and relocated receipt targets registered in `dag/derivation_layout.tsv` and `dag/derivations/lean_receipt_relocations.json` are preserved in place so all historical commit bindings and relative fixture paths remain intact.
+
+## Reading the evidence across editions
+
+The [Pregenesis teaching strand](../../../education/001_pregenesis/README.md)
+distinguishes the three historical model runs from the two mathematical
+arguments they motivated. The [source register](../../../education/001_pregenesis/sources/README.md)
+links the reproduced prompts and responses to archived bytes. The
+[Genesis claim ledger](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-02)
+states the report-fiber theorem. The local
+[first-match Lean reconstruction](../../../education/001_pregenesis/lean4/ListedHistorySummary.lean)
+takes a supplied finite list and decidable equality of reports. A complete
+listing is a further term when the conclusion concerns the whole type.
+The older TFQ-0367 summary retains the open obligation in its heading.
+The [later TFQM evidence review](../tfqm/derivations/implementation/evidence/pages/nodes/PG-PREGEN-CONSTRUCTIVE-SUMMARY.md)
+records the bounded `PregenConstructive` re-derivation as `PROVED_LEAN`.
+
+For DER-01, read the [active proof account](der_01_n03_n09_primitive_difference.md)
+and [three-card lesson](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Primitive_Witness.md).
+The generic equivalence concerns a supplied relation. The unique counterpart
+belongs to a specified Boolean model. The occurrence of a reciprocal response
+on a particular occasion still needs its own evidence.
+
+Historical TFQ cards can refer to another repository or edition. A digest
+identifies a source version when the bytes and provenance are supplied.
+A generic source-directory link carries no theorem or execution evidence.
+
+The [DER-19 minimal-chain audit](der_19/evidence/minimal_chain/13_slices_and_dag_verification.md)
+is the preserved Campaign 3 Stage B report. Its ten internal links to the old
+source layout and its counts belong to that historical report. Use the
+current claim and receipt paths in the ledger below for present-day checks.
 
 ## 2. File Inventory by Role, Edition, and Status
 

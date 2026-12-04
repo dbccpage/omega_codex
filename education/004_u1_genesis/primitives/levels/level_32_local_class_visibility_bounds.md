@@ -24,4 +24,4 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** OB1_UNCHANGED: unrestricted repair channels are not quantified over. Read parked/local-registration status separately from theorem content.
 
-See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [actual source adapters](../research_extension/docs/source_fidelity.md).
+See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [source-adapter history](../_docs/genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).

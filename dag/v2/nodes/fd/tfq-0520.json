@@ -26,38 +26,16 @@
       ]
     },
     {
-      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
-      "crate": "checks_g02",
-      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
-      "kind": "rust_check",
-      "role": "rust_check",
-      "target": "bin:check_primitive_difference"
-    },
-    {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
-      "crate": "checks_g10",
-      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
-      "kind": "rust_check",
-      "role": "rust_check",
-      "target": "bin:check_wave2_and_po"
-    },
-    {
       "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5caee309753a650ef3a17a24607d40f56e28eb70f980ea1ebcc045715b58ca97",
+      "content_sha256": "64a02fdcc3a3dd1db12d22c7488fdf78858e3cd509a0d9f8850f3b12323e3df5",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0520_sn_postnikov_refusal.md",
       "role": "document_reference"
-    },
-    {
-      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
-      "kind": "local_disk",
-      "path": "code/rust/wdp/genesis_and_sn.rs",
-      "role": "tfq_primary_rust_module"
     }
   ],
   "bucket": "DERIVED",
@@ -71,7 +49,7 @@
   "id": "TFQ-0520",
   "incoming_edge_ids": [
     "EDGE::OWE-01::supplies_terms::TFQ-0520",
-    "EDGE::TFQ-0516::derives::TFQ-0520"
+    "EDGE::TFQ-0516::motivates_bridge::TFQ-0520"
   ],
   "layer": "6_WDP_CANONICAL_CHAPTER",
   "legacy_source_record": {
@@ -87,7 +65,7 @@
     "uuid": "e3ff16d7-f5d8-5b58-983b-34d9b2631e2b"
   },
   "outgoing_edge_ids": [
-    "EDGE::TFQ-0520::derives::TFQ-0381"
+    "EDGE::TFQ-0520::motivates_bridge::TFQ-0381"
   ],
   "research_map_refs": [
     "N14",
@@ -95,9 +73,9 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space. Postnikov towers preserve $\\pi_0$; differing $\\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.",
-  "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
-  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "statement": "The declared finite S(n) count is 0 at stage 0 and 1 at stage 1, so no natural number equals it at every stage. At fixed stage the declared count is independent of the separately supplied depth. A Postnikov comparison requires a topological realization whose component counts agree with this code and a fixed-space tower preserving those counts.",
+  "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
+  "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {
       "code": "55",
@@ -105,7 +83,7 @@
       "label": "Algebraic topology",
       "review_slug": "component-count-obstructs-postnikov-tower",
       "role": "primary",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
       "system": "MSC2020"
     },
     {
@@ -114,13 +92,13 @@
       "label": "General topology",
       "review_slug": "component-count-obstructs-postnikov-tower",
       "role": "secondary",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
-    "rationale": "The incompatible component counts rule out a tower preserving pi0. The Lean model compares the supplied counts with an abstract preservation term.",
-    "reviewed_statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+    "rationale": "The declared Nat counts are incompatible with a stage-constant Nat. A topological comparison additionally needs a realization and a component-count correspondence.",
+    "reviewed_statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
     "slug": "component-count-obstructs-postnikov-tower",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

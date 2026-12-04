@@ -2,27 +2,18 @@
 
 **AuthorityEffect:** None.
 
-Two of the six primary records remain in this folder: `design_derivation_v0.md` and
-`analysis_derivation_v1.md`. These four transcript markdown paths are absent.
-They were not opened, and no transcript prose was written for them:
+The design and analysis are kept here. The four preserved transcript and
+prompt files are in the Genesis archive. Their bytes are recorded in the
+[archive checksum manifest](../../../atlas/archive/000_genesis/003_u1_genesis/SHA256SUMS).
 
-- `trial_1_transcript.md`
-- `trial_2_transcript.md`
-- `full_replay_prompt_pack.md`
-- `full_replay_transcript.md`
-
-Lessons still name atlas `.txt` paths with those stems. Those four working-tree
-paths are also absent, so this page does not repoint at them. Do not cite the
-markdown paths as if they were present.
-
-| File | Original name | What it is |
+| File | Original name | What it contains |
 | --- | --- | --- |
-| `design_derivation_v0.md` | `omega_engine_derivation_v0.md` | The experimental design, written before any trial: principles, hidden comparison targets, pre-registered branches, controls. |
-| `trial_1_transcript.md` | `oe_prompt_and_response_deepseek_v0.0.md` | Absent. The atlas path `atlas/finite_obstruction_calculus/genesis/docs/sources/pre_genesis/sources/trial_1_transcript.txt` is also absent from this working tree. Not opened. |
-| `analysis_derivation_v1.md` | `omega_engine_derivation_v1.md` | Analysis of Trial 1 (lines 1 to 583) and of Trial 2 up to Result 16 (lines 585 to 1190). Written in the second person to the author; who wrote it is not recorded. |
-| `trial_2_transcript.md` | `oe_prompt_and_response_deepseek_v1.0.md` | Absent. The atlas path `atlas/finite_obstruction_calculus/genesis/docs/sources/pre_genesis/sources/trial_2_transcript.txt` is also absent from this working tree. Not opened. |
-| `full_replay_prompt_pack.md` | `oe_prompt_and_response_deepseek_v1.1.md` | Absent. The atlas path `atlas/finite_obstruction_calculus/genesis/docs/sources/pre_genesis/sources/full_replay_prompt_pack.txt` is also absent from this working tree. Not opened. |
-| `full_replay_transcript.md` | `oe_full_generator_results_v1.md` | Absent. The atlas path `atlas/finite_obstruction_calculus/genesis/docs/sources/pre_genesis/sources/full_replay_transcript.txt` is also absent from this working tree. Not opened. |
+| [design_derivation_v0.md](design_derivation_v0.md) | `omega_engine_derivation_v0.md` | The experimental design, written before any trial: principles, hidden comparison targets, pre-registered branches, controls. |
+| [analysis_derivation_v1.md](analysis_derivation_v1.md) | `omega_engine_derivation_v1.md` | Analysis of Trial 1 (lines 1 to 583) and of Trial 2 up to Result 16 (lines 585 to 1190). Written in the second person to the author; who wrote it is not recorded. |
+| [trial_1_transcript.txt](../../../atlas/archive/000_genesis/003_u1_genesis/docs/sources/pre_genesis/sources/trial_1_transcript.txt) | `oe_prompt_and_response_deepseek_v0.0.md` | Recorded Trial 1 prompts and responses. |
+| [trial_2_transcript.txt](../../../atlas/archive/000_genesis/003_u1_genesis/docs/sources/pre_genesis/sources/trial_2_transcript.txt) | `oe_prompt_and_response_deepseek_v1.0.md` | Recorded Trial 2 prompts and responses. |
+| [full_replay_prompt_pack.txt](../../../atlas/archive/000_genesis/003_u1_genesis/docs/sources/pre_genesis/sources/full_replay_prompt_pack.txt) | `oe_prompt_and_response_deepseek_v1.1.md` | Input packet supplied for the full-history replay. |
+| [full_replay_transcript.txt](../../../atlas/archive/000_genesis/003_u1_genesis/docs/sources/pre_genesis/sources/full_replay_transcript.txt) | `oe_full_generator_results_v1.md` | Recorded full-history replay responses. |
 
 What the record does not contain:
 

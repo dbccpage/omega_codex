@@ -57241,7 +57241,7 @@
     "rationale": "The Lean laws give scaling and disjoint additivity for a supplied weighted L1 expression and reduce a uniform-weight instance. The full uniqueness language in the DAG requires additional bridge evidence.",
     "comparison": {
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
       "basis": "shared-lean-declarations"
     }
   },
@@ -57275,7 +57275,7 @@
     "rationale": "The cost floor compares the declared candidate augmentations that separate the collapsed base under the given tariff. Six tied minima and two unary minima are fixture counts under the named measures.",
     "comparison": {
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
       "basis": "shared-lean-declarations"
     }
   },
@@ -57309,7 +57309,7 @@
     "rationale": "The two supplied census summaries for readings L and F have every branch classified as terminated. The assigned scope is the closed baseline.",
     "comparison": {
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
       "basis": "shared-lean-declarations"
     }
   },
@@ -57397,14 +57397,14 @@
   {
     "dag_id": "TFQ-0520",
     "code": "PGW-SN-POSTNIKOV-REFUSAL",
-    "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+    "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
     "primary": "algebraic-topology",
     "secondary": [
       "topology"
     ],
     "role": "impossibility",
     "slug": "component-count-obstructs-postnikov-tower",
-    "rationale": "The incompatible component counts rule out a tower preserving pi0. The Lean model compares the supplied counts with an abstract preservation term."
+    "rationale": "The declared Nat counts are incompatible with a stage-constant Nat. A topological comparison additionally needs a realization and a component-count correspondence."
   },
   {
     "dag_id": "TFQ-0536",
@@ -59537,7 +59537,7 @@
     "rationale": "The claimed matrix realification concerns multiplication and adjoints. The registered Lean declarations act on an integer Gaussian coordinate pair via a 2 by 2 block. They do not give the full rational 4 by 4 matrix map described in the DAG.",
     "comparison": {
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",
       "basis": "shared-lean-declarations"
     }
   },

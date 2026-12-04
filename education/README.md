@@ -24,7 +24,7 @@ renames and each edited file with its original and current sha256.
 
 | Folder | Stage | Files |
 | --- | --- | ---: |
-| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 first-person experience | 1 guide and 3 lessons, written here |
+| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 first-person experience | 1 guide and 6 lessons, written here |
 | [001_pregenesis](001_pregenesis/README.md) | Pre-Genesis | 22 imported |
 | [002_sn](002_sn/README.md) | S(n) | 97 imported |
 | [003_mssn](003_mssn/README.md) | MSS-N | 346 imported |
@@ -42,6 +42,8 @@ that ownership transferred, or that all included mathematics or code is correct.
 The three strands came from the numbered folders in the
 [pre-move education tree](https://github.com/dbccpage/omega_codex/tree/8fde2d2793a6e77f1d27480f93fa16d904efc966/education).
 The import manifest preserves their earlier locations and digests.
+
+For current links from the teaching strands to the DAG, the Atlas and the archived reviews, see the [Genesis evidence crosswalk](../atlas/archive/000_genesis/docs/evidence_crosswalk.md).
 
 ## Dependencies and replay limits
 

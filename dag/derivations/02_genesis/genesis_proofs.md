@@ -12,12 +12,20 @@
 
 ## Introduction
 
-This note gives written proofs of the results of the Pre-Genesis, Genesis, S(n), MSSN and
-witnessed-difference (WDP) stages that the derivation DAG (`dag/derivation_dag.json`) records as
-proved in Lean. Each section states one result, proves it, and names the Lean declarations that
-check it. The DAG identifier is on the line beginning *DAG node*.
+This note gives written proofs for selected Pre-Genesis, Genesis, S(n), MSSN,
+and witnessed-difference results. The lines marked *DAG node* preserve the
+original TFQM claim codes. Look up those codes in the pinned TFQM source graph
+nested under `source_graphs.tfqm` in the [canonical
+DAG](../../derivation_dag.json). Use each current node’s own artifacts and
+status for its verification claim. The [Genesis stage index](README.md) gives
+the source editions and current teaching entry points.
 
-The results are about finite models that the source papers declare: regimes of admitted data,
+The proof citations point to current file locations. A citation under
+`fm/lean/Archive/Tfqm` or `fm/lean/U1/Archive/Tfqm` identifies imported source
+text. Where a passage describes a separate finite check, its results are
+scoped to that check’s inputs.
+
+The results are about finite models that the source papers declare: regimes with registered data,
 forms and instances; finite states of terms and assertions; small cochain complexes. None of them
 derives these models from an inscription such as $\langle\rangle$, and where a DAG statement also
 reports engine runs or censuses, those counts are computations and are not proved here. Where the
@@ -63,12 +71,12 @@ summary on whose fibres $\sigma$ is constant suffices (§1.2, §1.3). The audit 
 illustrate this but are not an instance: the truncated window and the full replay received
 different inputs.
 
-Lean: `lean4/Imported/PreGenesisToMssn/Paper.lean::collapsed_observation_barrier`,
-`lean4/Imported/GenesisDerivation/Paper000.lean::separation_not_on_quotient`,
-`lean4/Imported/GenesisDerivation/Derivation/Quot.lean::quotient_barrier`,
-`lean4/Imported/PreGenesisToMssn/Observation.lean::collapsed_quotient_barrier`,
-`lean4/Imported/GenesisDerivation/Paper000.lean::insufficient_history_view`,
-`lean4/Imported/GenesisDerivation/Paper000.lean::no_factor_through_common_view`. The two-predicate
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::collapsed_observation_barrier`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Paper000.lean::separation_not_on_quotient`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Quot.lean::quotient_barrier`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Observation.lean::collapsed_quotient_barrier`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Paper000.lean::insufficient_history_view`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Paper000.lean::no_factor_through_common_view`. The two-predicate
 example is not in Lean.
 
 ### 1.2 The history and report criterion
@@ -96,13 +104,13 @@ The choice of $h_v$ in (1) is the only non-constructive step. In Lean it uses
 `Classical.choice` for an arbitrary report; whether choice is needed for arbitrary history types
 is not decided. For explicitly listed histories §1.3 avoids it.
 
-Lean: `lean4/Imported/PreGenesisToMssn/Paper.lean::history_report_criterion`,
-`lean4/Imported/PreGenesisToMssn/Paper.lean::history_factor_unique`,
-`lean4/Imported/SnMssn/Paper001.lean::exists_descent_of_constant`,
-`lean4/Imported/SnMssn/Paper001.lean::descent_unique`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/Descent.lean::function_descends_iff_fiber_constant`
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::history_report_criterion`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::history_factor_unique`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::exists_descent_of_constant`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::descent_unique`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Descent.lean::function_descends_iff_fiber_constant`
 (the surjective case),
-`lean4/Imported/WitnessedDifference/WitnessedDifference/ProposalAdmissionBridge.lean::factorization_iff_fiber_constancy`.
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/ProposalAdmissionBridge.lean::factorization_iff_fiber_constancy`.
 Part (3) is not in Lean.
 
 ### 1.3 A choice-free reconstruction for listed histories
@@ -121,9 +129,9 @@ $f(h_j)=\mathrm{recon}(r(h_j))=\mathrm{recon}(r(h_k))=f(h_k)$. $\square$
 The search for the least index replaces the choice in §1.2, so the argument uses no axiom. It
 says nothing about unlisted or infinite populations.
 
-Lean: `lean4/Imported/PregenesisEmptyMark/ListedHistorySummary.lean::PreMssnListed.listed_history_report_criterion`,
-`lean4/Imported/PregenesisEmptyMark/ListedHistorySummary.lean::PreMssnListed.recon_of_fiberConstant`,
-`lean4/Imported/PregenesisEmptyMark/ListedHistorySummary.lean::PreMssnListed.fiberConstant_of_recon`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PregenesisEmptyMark/ListedHistorySummary.lean::PreMssnListed.listed_history_report_criterion`,
+`fm/lean/U1/Archive/Tfqm/Imported/PregenesisEmptyMark/ListedHistorySummary.lean::PreMssnListed.recon_of_fiberConstant`,
+`fm/lean/U1/Archive/Tfqm/Imported/PregenesisEmptyMark/ListedHistorySummary.lean::PreMssnListed.fiberConstant_of_recon`.
 
 ### 1.4 Refinement by a supplied tag
 
@@ -142,8 +150,8 @@ proper colouring with colour set $\{0,1\}^b$. A two-colouring alternates along a
 walk of odd length returns to its start with the other colour. A complete graph on $m$ vertices
 needs $m$ distinct colours, so $2^b\ge m$. $\square$
 
-Lean: `lean4/Imported/PreGenesisToMssn/Paper.lean::refine_separates`,
-`lean4/Imported/SnMssn/Paper001.lean::supplied_tag_separates`. The colouring criterion is not in
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::refine_separates`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::supplied_tag_separates`. The colouring criterion is not in
 Lean, and nothing here finds a tag or bounds the cost of finding one.
 
 ### 1.5 Quotient retention
@@ -161,10 +169,10 @@ coarse class is $[x]_c=c([x]_f)$. $c([x]_f)=c([y]_f)$ means $x\approx_c y$, so i
 exactly that this implies $x\approx_f y$. Both sides of the composition send $[x]_f$ to $[x]_c$.
 The last claim restates the definitions. $\square$
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::collapseMap_surjective`,
-`lean4/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::collapseMap_injective_iff_reverse_refinement`,
-`lean4/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::collapseMap_compose`,
-`lean4/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::failed_identification_retains_two_classes`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::collapseMap_surjective`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::collapseMap_injective_iff_reverse_refinement`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::collapseMap_compose`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/QuotientRetention.lean::failed_identification_retains_two_classes`.
 
 ### 1.6 Faithful common descent and round trips
 
@@ -182,8 +190,8 @@ and $i\circ g=g=j$. $\square$
 So a failed round trip for a declared pair of translations rules out a faithful common carrier
 for that pair. Another pair of translations may still close.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/PresentationDescent.lean::faithful_descent_iff_round_trip_coherent`,
-`lean4/Imported/GenesisDerivation/Derivation/PresentationDescent.lean::faithful_descent_to_coherent`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/PresentationDescent.lean::faithful_descent_iff_round_trip_coherent`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/PresentationDescent.lean::faithful_descent_to_coherent`.
 
 ### 1.7 Lifts with a typed recovery
 
@@ -202,9 +210,9 @@ off-image point $1$. $\square$
 The DAG statement also mentions obstruction repair; no repair notion is defined, so nothing is
 proved about it.
 
-Lean: `lean4/Imported/PreGenesisToMssn/Paper.lean::old_image_injective`,
-`lean4/Imported/SnMssn/Paper001.lean::old_image_injective`,
-`lean4/Imported/SnMssn/Paper001.lean::off_image_not_implied`. The count is not in Lean.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::old_image_injective`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::old_image_injective`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::off_image_not_implied`. The count is not in Lean.
 
 ### 1.8 Free monoids on alphabets of different sizes
 
@@ -225,9 +233,9 @@ So a re-presentation of a numeral as an alphabet can be a bijection of sets but 
 isomorphism of the multiplication. The obstruction is the multiplicative structure, not the
 cardinality.
 
-Lean: `lean4/Imported/PreGenesisToMssn/Paper.lean::unequal_finite_alphabets_not_iso`,
-`lean4/Imported/SnMssn/Paper001.lean::no_free_monoid_iso`,
-`lean4/Imported/SnMssn/Paper001.lean::no_discrete_equivalence`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::unequal_finite_alphabets_not_iso`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::no_free_monoid_iso`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::no_discrete_equivalence`.
 
 ### 1.9 A chain retraction cannot kill a class
 
@@ -245,11 +253,11 @@ $p_1-p_0=r(p_1-p_0)=r(\partial e)=\partial r(e)=0$, since $C$ has no edges. For 
 cycle $e_{01}+e_{12}+e_{20}$ becomes the boundary of the face, and the same computation gives
 $0$ because the hollow triangle has no 2-cells. $\square$
 
-Lean: `lean4/Imported/PreGenesisToMssn/Paper.lean::chain_retraction_cannot_kill`,
-`lean4/Imported/PreGenesisToMssn/Homology.lean::induced_homology_injective`,
-`lean4/Imported/SnMssn/Paper001.lean::homology_injective_of_chain_retraction`,
-`lean4/Imported/SnMssn/Paper001.lean::two_point_retraction_impossible`,
-`lean4/Imported/SnMssn/Paper001.lean::triangle_retraction_impossible`. The two cases are checked
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::chain_retraction_cannot_kill`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Homology.lean::induced_homology_injective`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::homology_injective_of_chain_retraction`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::two_point_retraction_impossible`,
+`fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::triangle_retraction_impossible`. The two cases are checked
 on their coordinate vectors, not on full complexes.
 
 ### 1.10 Demand accounting
@@ -269,8 +277,8 @@ not, so the identity fails; if both fail the two defects can cancel. In natural-
 subtraction $|W|-|D|$ truncates at $0$ and can hide a failure of $D\subseteq W$. Births may
 coincide with discharged elements.
 
-Lean: `lean4/Imported/SnMssn/Paper001.lean::demand_accounting` (duplicate-free lists under the two
-hypotheses), `lean4/Imported/PreGenesisToMssn/Paper.lean::demand_accounting` (the filter form
+Lean: `fm/lean/Archive/Tfqm/Imported/SnMssn/Paper001.lean::demand_accounting` (duplicate-free lists under the two
+hypotheses), `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::demand_accounting` (the filter form
 $|\{a\in W:\neg\mathrm{disch}(a)\}|=|W|-|\{a\in W:\mathrm{disch}(a)\}|$). The general criterion is
 the written argument above.
 
@@ -302,17 +310,17 @@ Irreflexivity is therefore a declared ingredient, not a consequence of relatedne
 these statements derives the relation or its law from $\langle\rangle$.
 
 Lean:
-`lean4/Imported/WitnessedDifference/WitnessedDifference/PointedRelation.lean::pointed_relation_independence_fin`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/PointedRelation.lean::pointed_relation_independence`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::endpoints_apart`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::no_cut_on_subsingleton`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::identification_breaks_law`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Basic.lean::given_distinct`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Basic.lean::bra_not_derived`,
-`lean4/Imported/PreGenesisToMssn/Paper.lean::irreflexive_endpoints`,
-`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`,
-`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`,
-`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::single_oriented_witness_consistent`.
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/PointedRelation.lean::pointed_relation_independence_fin`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/PointedRelation.lean::pointed_relation_independence`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::endpoints_apart`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::no_cut_on_subsingleton`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/PrimitiveAdmissionFloor.lean::identification_breaks_law`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Basic.lean::given_distinct`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Basic.lean::bra_not_derived`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean::irreflexive_endpoints`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/PrimDiff.lean::single_oriented_witness_consistent`.
 The census of pointed relations on carriers of size at most 3 is a computation.
 
 ### 2.2 The pointed two-element graph
@@ -330,8 +338,8 @@ The map represents the chosen witness only: it says nothing about the other edge
 non-edges, and $D_2$ is initial among pointed structures with an asserted pair, not in a category
 of all systems.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::D2_initial_pointed`,
-`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/PrimDiff.lean::D2_initial_pointed`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`.
 
 ### 2.3 No point is fixed by every permutation
 
@@ -352,7 +360,7 @@ So a distinguished point is not free on a bare set: its price is one declared po
 not say that retention or observers cannot exist. The asymmetry-price frontier of the source
 (relative to an implementation class and a dependency preorder) is not formalized.
 
-Lean: `lean4/Imported/WitnessedDifference/WitnessedDifference/Symmetry.lean::no_fully_invariant_point`
+Lean: `fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Symmetry.lean::no_fully_invariant_point`
 (the first claim). The pointwise-stabiliser statement is the written argument above.
 
 ## 3. The Genesis regime model
@@ -392,12 +400,12 @@ $\square$
 Reading L (the inscription $\langle\rangle$ supplied but not admitted) and reading F
 ($\langle\rangle$ admitted as datum $0$) differ by one admission event, and both are kept.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`,
-`lean4/Imported/GenesisPrimitives/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_filter_supply`,
-`lean4/Imported/GenesisPrimitives/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_supply_only`.
-The array and source representations of `lean4/GenesisReplayRefinement.lean` restate
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisPrimitives/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_filter_supply`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisPrimitives/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_supply_only`.
+The array and source representations of `lean4/Tfqm/GenesisReplayRefinement.lean` restate
 these for the engine's five-field encoding (for example
-`lean4/GenesisReplayRefinement.lean::GenesisReplayRefinement.array_supply_erasure`);
+`lean4/Tfqm/GenesisReplayRefinement.lean::GenesisReplayRefinement.array_supply_erasure`);
 refinement of the Python and Rust programs is not claimed.
 
 ### 3.2 Collapse without instances
@@ -412,8 +420,8 @@ not depend on $d$. $\square$
 So at S(1), where $\langle a\rangle$ is supplied and possibly admitted, admission of a datum does
 not by itself increase what can be told apart; and supply alone changes nothing (§3.1).
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::collapsed_of_no_insts`,
-`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::collapsed_of_no_insts`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`.
 
 ### 3.3 Challenge 0: nothing derivable, and the second token
 
@@ -439,12 +447,12 @@ That no successor is internally forced at Challenge 0 is a property of the decla
 whose only state changes are external admissions; no forcing predicate is defined, so it is not a
 theorem.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::genesis_underivable`,
-`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::underivable_of_empty`,
-`lean4/Imported/GenesisDerivation/Derivation/Bridge.lean::single_token_carrier_bound`,
-`lean4/Imported/GenesisDerivation/Derivation/Bridge.lean::second_token_required`,
-`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`,
-`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::genesis_underivable`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::underivable_of_empty`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Bridge.lean::single_token_carrier_bound`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Bridge.lean::second_token_required`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`.
 
 ### 3.4 Challenge 2: admitted but collapsed
 
@@ -465,13 +473,13 @@ inscription need not increase internal expressive power. A collapsed pair is an 
 once a requirement or question demands that it be separated, as Challenge 3 does; a response must
 then change the regime (§3.6). The source does not decompose $\langle ab\rangle$ into $a$ and $b$.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2L_collapsed`,
-`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2F_collapsed`,
-`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::admission_without_expressive_increase`,
-`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::historyL_replays`,
-`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::historyF_replays`,
-`lean4/Imported/GenesisDerivation/Derivation/Quot.lean::barrier_R2L`,
-`lean4/Imported/GenesisDerivation/Derivation/Quot.lean::quot_barrier`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::R2L_collapsed`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::R2F_collapsed`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::admission_without_expressive_increase`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::historyL_replays`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Inertia.lean::historyF_replays`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Quot.lean::barrier_R2L`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Quot.lean::quot_barrier`.
 
 ### 3.5 The number of contexts
 
@@ -489,9 +497,9 @@ hole. This gives the recursion
 $c_{k+1}=(n+1)^k+n\,c_k$, $c_0=0$, whose solution is $c_k=(n+1)^k-n^k$. The two cases are
 disjoint and each is duplicate-free, so the list has no repetitions. $\square$
 
-Lean: `lean4/Imported/GenesisDerivation/Paper.lean::contextWords_length`,
-`lean4/Imported/GenesisDerivation/Paper.lean::contextWords_mem`,
-`lean4/Imported/GenesisDerivation/Paper.lean::contextWords_nodup`. The sum over forms is the written
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Paper.lean::contextWords_length`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Paper.lean::contextWords_mem`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Paper.lean::contextWords_nodup`. The sum over forms is the written
 corollary.
 
 ### 3.6 Cost two, and the shape of the minima
@@ -531,14 +539,14 @@ at $2$. $\square$
 The $\mu_2$ minimizer is a unary mark, not an edge. The counts of tied responses at item bound $2$
 and arity bound $2$ (6 in 3 classes in reading L, 10 in 5 in reading F) are engine enumerations.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::cost1_insufficient_general`,
-`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::mu1_minimum_not_unique`,
-`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::U0_not_iso_BL`,
-`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::deltaK_valid`,
-`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::deltaK_length`,
-`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::markK_pairwise_noniso`,
-`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::mu2_unique`,
-`lean4/Imported/GenesisDerivation/Derivation/MinimalityF.lean::mu2_unique_F`. Parts (2) and (3) are
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Minimality.lean::cost1_insufficient_general`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Minimality.lean::mu1_minimum_not_unique`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Minimality.lean::U0_not_iso_BL`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Minimality.lean::deltaK_valid`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Minimality.lean::deltaK_length`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Minimality.lean::markK_pairwise_noniso`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Minimality.lean::mu2_unique`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/MinimalityF.lean::mu2_unique_F`. Parts (2) and (3) are
 stated for $R_{2L}$ only.
 
 ### 3.7 A fresh mark always responds
@@ -558,8 +566,8 @@ every old separating context still separates. $\square$
 
 This is existence of a response to a supplied demand. It does not generate demands.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Progress.lean::mark_progress`,
-`lean4/Imported/GenesisDerivation/Derivation/Progress.lean::derivable_extend`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Progress.lean::mark_progress`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Progress.lean::derivable_extend`.
 
 ### 3.8 Policy terminals separate every pair
 
@@ -575,7 +583,7 @@ So an unguarded maximal run of the closure policy cannot stop on an unresolved p
 response. A bounded implementation can still stop at a search or resource limit, which is a
 different outcome.
 
-Lean: `lean4/Imported/GenesisDerivation/Paper.lean::policy_terminal_separates`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Paper.lean::policy_terminal_separates`.
 
 ### 3.9 Pruning: rules, unmentioned instances and fresh items
 
@@ -603,11 +611,11 @@ no instance and no rule, so its pluggings are never derivable. $\square$
 That the pruned cost-two enumeration contains every minimum is a bounded statement checked by
 computation, not proved here.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Progress.lean::separable_of_subrules`,
-`lean4/Imported/GenesisDerivation/Derivation/RuleBridge.lean::rule_item_never_minimal`,
-`lean4/Imported/GenesisDerivation/Derivation/Mention.lean::collapsed_append_unmentioning`,
-`lean4/Imported/GenesisDerivation/Derivation/Mention.lean::collapsed_fresh_datum`,
-`lean4/Imported/GenesisDerivation/Derivation/Mention.lean::collapsed_fresh_form`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Progress.lean::separable_of_subrules`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/RuleBridge.lean::rule_item_never_minimal`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Mention.lean::collapsed_append_unmentioning`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Mention.lean::collapsed_fresh_datum`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Mention.lean::collapsed_fresh_form`.
 
 ### 3.10 Collapse is invariant under renaming
 
@@ -624,10 +632,10 @@ instance $x$ is derivable in $R$ exactly when $\sigma x$ is derivable in $\sigma
 handled the same way. The count statement follows by counting along the bijection
 $L\to\sigma L$. Requirements do not enter collapse. $\square$
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/CountTransport.lean::collapsed_rename`,
-`lean4/Imported/GenesisDerivation/Derivation/CountTransport.lean::collapsedCount_rename`,
-`lean4/Imported/GenesisDerivation/Derivation/IsoCollapse.lean::collapsed_transport`,
-`lean4/Imported/GenesisDerivation/Derivation/FormTransport.lean::collapsed_renameDataForm`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/CountTransport.lean::collapsed_rename`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/CountTransport.lean::collapsedCount_rename`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/IsoCollapse.lean::collapsed_transport`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/FormTransport.lean::collapsed_renameDataForm`.
 
 ### 3.11 Least-pair selection is not equivariant
 
@@ -650,10 +658,10 @@ A selection rule that picks the least index pair therefore depends on the labell
 branches once per automorphism orbit of collapsed pairs. That the two same-index choices give
 non-isomorphic children is a computation.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::least_pair_selection_not_congruent`,
-`lean4/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::transStep_rename_fwd`,
-`lean4/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::transStep_image_total`,
-`lean4/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::validCount_rename`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::least_pair_selection_not_congruent`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::transStep_rename_fwd`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::transStep_image_total`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::validCount_rename`.
 
 ### 3.12 Lists and sets
 
@@ -670,10 +678,10 @@ notions. $\square$
 
 So two list representations of the same admitted sets cannot be told apart by these observables.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Ext.lean::derivable_ext`,
-`lean4/Imported/GenesisDerivation/Derivation/Ext.lean::collapsed_ext`,
-`lean4/Imported/GenesisDerivation/Derivation/Ext.lean::separable_ext`,
-`lean4/Imported/GenesisDerivation/Derivation/Ext.lean::validResponse_ext`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Ext.lean::derivable_ext`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Ext.lean::collapsed_ext`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Ext.lean::separable_ext`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Ext.lean::validResponse_ext`.
 
 ### 3.13 Canonical keys classify regimes
 
@@ -699,11 +707,11 @@ inverse of the other is an isomorphism, because the tuples list the arities, ins
 requirements as sets. A length-prefixed sequence of fixed-width words determines the sequence,
 so the byte encoding is injective. $\square$
 
-Lean: `lean4/Imported/GenesisDerivation/CanonicalMinimizer.lean::key_classification`,
-`lean4/Imported/GenesisDerivation/PaperCanonical.lean::serializedRelabel_sound`,
-`lean4/Imported/GenesisDerivation/PaperWire.lean::portableBytes_injective`,
-`lean4/Imported/GenesisDerivation/PaperSearch.lean::canonicalKey_attained`,
-`lean4/Imported/GenesisDerivation/PaperSearch.lean::canonicalBytes_classification`. The optimized
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/CanonicalMinimizer.lean::key_classification`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/PaperCanonical.lean::serializedRelabel_sound`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/PaperWire.lean::portableBytes_injective`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/PaperSearch.lean::canonicalKey_attained`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/PaperSearch.lean::canonicalBytes_classification`. The optimized
 Python and Rust searches are compared with this one by finite agreement, not by proof.
 
 ### 3.14 Runs do not return
@@ -726,11 +734,11 @@ differed from $s$ the second history could not return to $s$. (4) Collapse is tr
 The DAG node also reports 288 engine runs; that each run edge is such a history is read off the
 implementation, not proved.
 
-Lean: `lean4/Imported/GenesisDerivation/SecondRun/Run.lean::ereplay_elems_le`,
-`lean4/Imported/GenesisDerivation/SecondRun/Run.lean::ereplay_elems_lt_of_ne`,
-`lean4/Imported/GenesisDerivation/SecondRun/Run.lean::no_return`,
-`lean4/Imported/GenesisDerivation/SecondRun/Run.lean::cycle_regime_const`,
-`lean4/Imported/GenesisDerivation/SecondRun/Run.lean::not_separable_through`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/SecondRun/Run.lean::ereplay_elems_le`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/SecondRun/Run.lean::ereplay_elems_lt_of_ne`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/SecondRun/Run.lean::no_return`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/SecondRun/Run.lean::cycle_regime_const`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/SecondRun/Run.lean::not_separable_through`.
 
 ### 3.15 Endogenous demands, exogenous payments
 
@@ -760,10 +768,10 @@ So in this model demands keep arising, and they are paid for by imports from out
 or a non-finite declaration. The innovation counts of the sealed trees (53 and 83 unary mark
 edges) are computations to a fixed depth.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`,
-`lean4/Imported/GenesisDerivation/Derivation/Generator.lean::generation_never_dries`,
-`lean4/Imported/GenesisDerivation/Derivation/G1Class.lean::g1_class_exclusion`,
-`lean4/Imported/GenesisDerivation/Derivation/G1Class.lean::clears_does_not_imply_not_fires`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/Generator.lean::generation_never_dries`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/G1Class.lean::g1_class_exclusion`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/G1Class.lean::clears_does_not_imply_not_fires`.
 
 ### 3.16 A proposal record confers no execution
 
@@ -784,9 +792,9 @@ and retraction satisfy the left-inverse and preservation fields trivially. $\squ
 The record has no licence or activation field, it is one sufficient schema with no minimality
 property, and its cost is a declared natural number, not a derived cost.
 
-Lean: `lean4/Imported/GenesisDerivation/Derivation/GraphGenesis.lean::ProposalRecord`,
-`lean4/Imported/GenesisDerivation/Derivation/GraphGenesis.lean::proposal_confers_no_execution`,
-`lean4/Imported/GenesisDerivation/Derivation/GraphGenesis.lean::upProposal`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/GraphGenesis.lean::ProposalRecord`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/GraphGenesis.lean::proposal_confers_no_execution`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisDerivation/Derivation/GraphGenesis.lean::upProposal`.
 
 ### 3.17 The incidence reading and its Betti numbers
 
@@ -806,10 +814,10 @@ The interpretation is a construction choice, not extracted from the spelling of 
 The Lean covers this three-vertex complex only; for a general face-closed family the
 correspondence is a written argument.
 
-Lean: `lean4/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::cycle_rational_betti`,
-`lean4/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::filled_rational_betti`,
-`lean4/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::cycle_incidence_eq`,
-`lean4/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::filled_incidence_eq`.
+Lean: `fm/lean/Archive/Tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::cycle_rational_betti`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::filled_rational_betti`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::cycle_incidence_eq`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::filled_incidence_eq`.
 
 ## 4. The Genesis Ongoing seeds
 
@@ -839,9 +847,9 @@ the identity. $\square$
 So the three answers to an obstructed change are: refuse it, remove the obstruction, or build
 structure that avoids it.
 
-Lean: `lean4/Imported/GenesisOngoing/H3V7N5QF/Finite.lean::identify_legal_iff`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Finite.lean::adding_xrx_always_obstructed`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Answers.lean::remove_obstruction_first_or_last`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Finite.lean::identify_legal_iff`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Finite.lean::adding_xrx_always_obstructed`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Answers.lean::remove_obstruction_first_or_last`.
 
 ### 4.2 The fewest changes
 
@@ -869,11 +877,11 @@ remove $arb$, identify $1$ with $0$, and then add: $2+(|g|-1)=\mathrm{cost}_A(g)
 same count with two given assertions gives the constant $4$. Identification is the only change
 that alters the names, and it maps equal names to equal names. $\square$
 
-Lean: `lean4/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::fewest_changes_A`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::reach_by_edits`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Cost.lean::Reach.names_stay_merged`. The wire and source
-refinements of `lean4/GenesisOngoingRefinement.lean` (for example
-`lean4/GenesisOngoingRefinement.lean::GenesisOngoingRefinement.costA_exact`)
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::fewest_changes_A`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::reach_by_edits`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Cost.lean::Reach.names_stay_merged`. The wire and source
+refinements of `lean4/Tfqm/GenesisOngoingRefinement.lean` (for example
+`lean4/Tfqm/GenesisOngoingRefinement.lean::GenesisOngoingRefinement.costA_exact`)
 restate the bounds for the engine encoding.
 
 ### 4.3 Every finite legal state is reachable
@@ -893,9 +901,9 @@ least one term is a result under either beginning. Hence no statement about the 
 holds in one finite legal state and fails in another follows from the seed: this is the seed's
 expressive ceiling.
 
-Lean: `lean4/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::reach_by_edits`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::givenA_to_oneTerm`,
-`lean4/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::givenB_to_oneTerm`. The Lean witnesses fix
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::reach_by_edits`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::givenA_to_oneTerm`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Paths.lean::givenB_to_oneTerm`. The Lean witnesses fix
 the names at $0,1$ or $0,0$.
 
 ### 4.4 The second and third seeds: carrying maps and rewriting
@@ -924,15 +932,15 @@ sending $0,1$ to the names of $g$ and add the remaining terms and assertions. $\
 
 Under the base seed no carrying map exists for a removal, which un-asserts.
 
-Lean: `lean4/Imported/GenesisOngoing/Second/Carry.lean::Step3.carries`,
-`lean4/Imported/GenesisOngoing/Second/Carry.lean::Reach3.carries`,
-`lean4/Imported/GenesisOngoing/Second/Carry.lean::Reach3.obstruction_persists`,
-`lean4/Imported/GenesisOngoing/Third/Step.lean::Step2.toStep3`,
-`lean4/Imported/GenesisOngoing/Third/Step.lean::Reach2.toReach3`,
-`lean4/Imported/GenesisOngoing/Second/Rename.lean::Step3.rename`,
-`lean4/Imported/GenesisOngoing/Second/Rename.lean::Reach3.rename`,
-`lean4/Imported/GenesisOngoing/Second/Rename.lean::fewest_changes3_every_writing_A`,
-`lean4/Imported/GenesisOngoing/Second/Rename.lean::fewest_changes3_every_writing_B`. The Lean
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Carry.lean::Step3.carries`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Carry.lean::Reach3.carries`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Carry.lean::Reach3.obstruction_persists`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Third/Step.lean::Step2.toStep3`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Third/Step.lean::Reach2.toReach3`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Rename.lean::Step3.rename`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Rename.lean::Reach3.rename`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Rename.lean::fewest_changes3_every_writing_A`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Rename.lean::fewest_changes3_every_writing_B`. The Lean
 names run opposite to the seed numbers: `Step3` is the second seed's three-kind step.
 
 ### 4.5 The fourth seed: multiplicities only rise
@@ -949,9 +957,9 @@ kept), and containment is transitive. $\square$
 Taking supports gives a third-seed containment, so the third seed's conclusions hold on the
 supports.
 
-Lean: `lean4/Imported/GenesisOngoing/Fourth/Contain.lean::Reach4.mult_le`,
-`lean4/Imported/GenesisOngoing/Fourth/Contain.lean::Reach4.arb_mult_le`,
-`lean4/Imported/GenesisOngoing/Fourth/Contain.lean::Reach4.contains`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Contain.lean::Reach4.mult_le`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Contain.lean::Reach4.arb_mult_le`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Contain.lean::Reach4.contains`.
 
 ### 4.6 Two relations and the swap
 
@@ -966,10 +974,10 @@ A one-relation state embeds with the $s$-table zero.
 it acts on (a term addition or an identification acts on both tables in the same way), so its
 swap is a change of the same kind. The embedding statements hold by definition. $\square$
 
-Lean: `lean4/Imported/GenesisOngoing/Ninth/State.lean::swap9_swap`,
-`lean4/Imported/GenesisOngoing/Ninth/State.lean::proj_ofR9_false`,
-`lean4/Imported/GenesisOngoing/Ninth/State.lean::proj_ofR9_true`,
-`lean4/Imported/GenesisOngoing/Ninth/Reach.lean::reach9_swap`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/State.lean::swap9_swap`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/State.lean::proj_ofR9_false`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/State.lean::proj_ofR9_true`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/Reach.lean::reach9_swap`.
 
 ### 4.7 Leftover feedback does not terminate
 
@@ -986,8 +994,8 @@ leftover returns the state and the record to what they were, another cycle of tw
 
 These inserted cycles make the lengths of sequences reaching the same endpoint unbounded. They preserve that endpoint and do not lower the fewest changes to it; no comparison of all reachable states across different seeds follows from this padding argument.
 
-Lean: `lean4/Imported/GenesisOngoing/Sixteenth/Reach.lean::Reach16.unbounded`,
-`lean4/Imported/GenesisOngoing/Sixteenth/Reach.lean::admit_remove_unbounded`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixteenth/Reach.lean::Reach16.unbounded`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixteenth/Reach.lean::admit_remove_unbounded`.
 
 ### 4.8 H1: cancellation and the excess
 
@@ -1014,10 +1022,10 @@ additions. $\square$
 Here an addition can undo an addition (adding $xsy$ cancels $xry$), so the ninth seed's no-return
 for additions does not survive. The result counts for the unchosen readings are computations.
 
-Lean: `lean4/Imported/GenesisOngoingCore/Twentysecond/Same.lean::same_iff_excess`,
-`lean4/Imported/GenesisOngoingCore/Twentysecond/Same.lean::gen_iff_same`,
-`lean4/Imported/GenesisOngoingCore/Twentysecond/Plain.lean::plain_reduced`,
-`lean4/Imported/GenesisOngoingCore/Twentysecond/Cost.lean::fewest_changes`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Same.lean::same_iff_excess`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Same.lean::gen_iff_same`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Plain.lean::plain_reduced`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Cost.lean::fewest_changes`.
 
 ### 4.9 H2: raising and the gauge
 
@@ -1044,11 +1052,11 @@ $e(x,y)=e(x,0)-e(y,0)=g(x)-g(y)$. (4) $H$ has $e(0,1)=1=g(0)-g(1)$ with $g=(1,0)
 $G$ to $(3,\varnothing)$ must be matched by a change of $H$ with three terms, which can only add a
 term; the result needs $g(0)-g(1)=1$, $g(0)=g(2)$ and $g(1)=g(2)$, which is impossible. $\square$
 
-Lean: `lean4/Imported/GenesisOngoingCore/Twentythird/Raise.lean::excess_raise`,
-`lean4/Imported/GenesisOngoingCore/Twentythird/Same.lean::gen3_iff_same3`,
-`lean4/Imported/GenesisOngoingCore/Twentythird/Nothing.lean::Same3.around`,
-`lean4/Imported/GenesisOngoingCore/Twentythird/Nothing.lean::same3_nothing_iff`,
-`lean4/Imported/GenesisOngoingCore/Twentythird/Nothing.lean::step_of_same3_fails`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Raise.lean::excess_raise`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Same.lean::gen3_iff_same3`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Nothing.lean::Same3.around`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Nothing.lean::same3_nothing_iff`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Nothing.lean::step_of_same3_fails`.
 
 ### 4.10 H3: fills and holonomy
 
@@ -1078,12 +1086,12 @@ and two-way sums. Then apply §4.9(2). $\square$
 The rank counts of the sums around filled triples modulo raising (2 of 7 dimensions at three
 terms, 7 of 13 at four, 16 of 21 at five) come from a scratch computation and are not proved here.
 
-Lean: `lean4/Imported/GenesisOngoingCore/Twentyfourth/Same.lean::balances_iff`,
-`lean4/Imported/GenesisOngoingCore/Twentyfourth/Tell.lean::told_iff`,
-`lean4/Imported/GenesisOngoingCore/Twentyfifth/Balance.lean::nothing_balanced`,
-`lean4/Imported/GenesisOngoingCore/Twentyfifth/Balance.lean::told_iff`,
-`lean4/Imported/GenesisOngoingCore/Twentyfifth/Blind.lean::blind_three_iff`,
-`lean4/Imported/GenesisOngoingCore/Twentyfifth/Blind.lean::cone_decides`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentyfourth/Same.lean::balances_iff`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentyfourth/Tell.lean::told_iff`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentyfifth/Balance.lean::nothing_balanced`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentyfifth/Balance.lean::told_iff`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentyfifth/Blind.lean::blind_three_iff`,
+`fm/lean/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentyfifth/Blind.lean::cone_decides`.
 
 ## 5. The S(n) carrier
 
@@ -1118,21 +1126,21 @@ same image; a recovery would make the lift injective (§1.7). $\square$
 The refusal in (2) comes from the soundness of the retraction, not from the old-image law, which
 does not refuse (§1.7). The table in (3) is a declaration with no theorem tying it to the lift.
 
-Lean: `lean4/Imported/PreGenesisToMssn/SnCarrier.lean::BasePresentation`,
-`lean4/Imported/PreGenesisToMssn/SnCarrier.lean::sectionLift`,
-`lean4/Imported/PreGenesisToMssn/SnCarrier.lean::retractionDownMap`,
-`lean4/Imported/PreGenesisToMssn/SnTheorems.lean::old_image_base`,
-`lean4/Imported/PreGenesisToMssn/SnTheorems.lean::ground_carrier_empty`,
-`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`,
-`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::SnOffImage.accepted_only_from_section`,
-`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::sectionLift_injective`,
-`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::retraction_stage_strict`,
-`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::inImage_iff`,
-`lean4/SnCarrierPfp.lean::card_image_sectionLift`,
-`lean4/SnCarrierPfp.lean::table_ne_base_stage_two`,
-`lean4/SnCarrierPfp.lean::table_eq_base_stage_one_iff`,
-`lean4/SnCarrierPfp.lean::unrestricted_lift_not_injective`,
-`lean4/SnCarrierPfp.lean::refusal_token_round_trip_changes_input`.
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/SnCarrier.lean::BasePresentation`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/SnCarrier.lean::sectionLift`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/SnCarrier.lean::retractionDownMap`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/SnTheorems.lean::old_image_base`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/SnTheorems.lean::ground_carrier_empty`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::SnOffImage.accepted_only_from_section`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::sectionLift_injective`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::retraction_stage_strict`,
+`fm/lean/Archive/Tfqm/Imported/SymmetricGroupPresentations/SnOffImage.lean::inImage_iff`,
+`lean4/Tfqm/SnCarrierPfp.lean::card_image_sectionLift`,
+`lean4/Tfqm/SnCarrierPfp.lean::table_ne_base_stage_two`,
+`lean4/Tfqm/SnCarrierPfp.lean::table_eq_base_stage_one_iff`,
+`lean4/Tfqm/SnCarrierPfp.lean::unrestricted_lift_not_injective`,
+`lean4/Tfqm/SnCarrierPfp.lean::refusal_token_round_trip_changes_input`.
 
 ### 5.2 The obligation monoid
 
@@ -1174,9 +1182,9 @@ $T$, which is $2$. The kernel is read off the two coordinates. $\square$
 With $u=T^{\mathsf T}/2$ and $r=T$, $ru=I_2$ while $ur=P$: the declared questions that survive are
 those factoring through $T$. This supplies no native S(n) obstruction.
 
-Lean: `lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_section`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_kernel_iff`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::twice_project_square`
+Lean: `fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_section`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_kernel_iff`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::twice_project_square`
 (integer coefficients; the division by $2$ is the written step).
 
 ## 6. Cochains, circulation and the obstruction calculus
@@ -1205,13 +1213,13 @@ $(1,0,0)$ and predicts $-1$ on $ca$. The MSSN detector's active-obstruction pred
 definition the conjunction of four gates (retained, protected, observation declared, declared
 observation not separating); that factorization is a definitional identity.
 
-Lean: `lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_exact_iff`,
-`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_invariant`,
-`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::cycle_circulation_coboundary_vanishes`,
-`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::circulation_flux_obstruction`,
-`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::no_scalar_potential_for_unit_flux`,
-`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obstP_factors`,
-`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obst_of_gates`. The rational case is the same
+Lean: `fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_exact_iff`,
+`fm/lean/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_invariant`,
+`fm/lean/Archive/Tfqm/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::cycle_circulation_coboundary_vanishes`,
+`fm/lean/Archive/Tfqm/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::circulation_flux_obstruction`,
+`fm/lean/Archive/Tfqm/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::no_scalar_potential_for_unit_flux`,
+`fm/lean/Archive/Tfqm/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obstP_factors`,
+`fm/lean/Archive/Tfqm/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obst_of_gates`. The rational case is the same
 argument.
 
 ### 6.2 Weighted $\ell^1$ duality
@@ -1242,15 +1250,15 @@ So an $\ell^1$ minimizer need not be unique and need not be the harmonic residua
 also defines a categorical adjunction; the pair $d_0,d_0^{\mathsf T}$ is not one, and nothing here
 is claimed about adjunctions.
 
-Lean: `lean4/WeightedL1Duality.lean::weighted_l1_strong_duality`,
-`lean4/WeightedL1Duality.lean::e08_rational`,
-`lean4/WeightedL1Duality.lean::lp_strong_duality`,
-`lean4/WeightedL1Duality.lean::farkas`,
-`lean4/WeightedL1Duality.lean::certificate_optimal`,
-`lean4/WeightedL1Duality.lean::cyc_optimum`,
-`lean4/WeightedL1Duality.lean::cyc_residuals_differ`,
-`lean4/WeightedL1Duality.lean::cyc_harmonic`,
-`lean4/WeightedL1Duality.lean::adjunctionCochain_not_cycD_transpose`.
+Lean: `lean4/Tfqm/WeightedL1Duality.lean::weighted_l1_strong_duality`,
+`lean4/Tfqm/WeightedL1Duality.lean::e08_rational`,
+`lean4/Tfqm/WeightedL1Duality.lean::lp_strong_duality`,
+`lean4/Tfqm/WeightedL1Duality.lean::farkas`,
+`lean4/Tfqm/WeightedL1Duality.lean::certificate_optimal`,
+`lean4/Tfqm/WeightedL1Duality.lean::cyc_optimum`,
+`lean4/Tfqm/WeightedL1Duality.lean::cyc_residuals_differ`,
+`lean4/Tfqm/WeightedL1Duality.lean::cyc_harmonic`,
+`lean4/Tfqm/WeightedL1Duality.lean::adjunctionCochain_not_cycD_transpose`.
 `lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean::general_finite_certificate_optimality`
 states the certificate over integer lists, with an arbitrary coboundary map in place of $d_0$.
 
@@ -1285,11 +1293,11 @@ The splitting $Q^1\cong H^1\oplus\operatorname{im}d_1$ exists in finite dimensio
 chosen linear section, and (1) says it is not canonical with respect to these automorphisms of the
 extension. Naturality for automorphisms of the window is not covered.
 
-Lean: `lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_well_defined`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_exact_sequence`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_mk`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::closure_ratio_le_opnorm`,
-`lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::closure_ratio_nonneg`.
+Lean: `fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_well_defined`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_exact_sequence`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::kappa_mk`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::closure_ratio_le_opnorm`,
+`fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::closure_ratio_nonneg`.
 The Lean exactness is set-level on the literal quotient; the dimension count, (1) and (2) are the
 written argument.
 
@@ -1336,4 +1344,4 @@ oriented around the cycle, $(1,1,-1)$ in these coordinates, has $\Phi_1=3$ (cert
 $(1,1,-1)$, attained at $f=0$). Filling the triangle turns it into closure charge
 $|1+1+1|=3$ without changing $\Phi_1$. These hollow-case numbers are not in Lean.
 
-Lean: `lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::filled_triangle_signature`.
+Lean: `fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::filled_triangle_signature`.

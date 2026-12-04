@@ -120,9 +120,15 @@ constancy makes the answer independent of the chosen representative. The
 negative direction is the preceding theorem. Thus the required information
 is task-relative: a sufficient summary can replace the raw history. Values
 outside π(H) require a separate policy and may be refused.
-A proposal mechanizing this listed version in core Lean, with no choice axiom, is
-[`lean4/ListedHistorySummary.lean`](lean4/ListedHistorySummary.lean); see
-[`docs/listed_history_summary_note.md`](docs/listed_history_summary_note.md).
+The local Lean file implements this first-match construction for a supplied
+list and decidable equality of reports. Its off-image answer is `none`. To
+apply its factor theorem to every history in a type, the list must cover that
+type. The older TFQ-0367 summary still says the reconstruction was owed.
+The later TFQM source review records the independently reconstructed
+[`PregenConstructive`](../../lean4/Tfqm/PregenConstructive.lean) proof on
+these terms. See the [teaching Lean source](lean4/ListedHistorySummary.lean),
+the [scope note](docs/listed_history_summary_note.md), and the
+[atlas ledger’s broader report criterion](../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-02).
 
 ## 7. Context fidelity
 

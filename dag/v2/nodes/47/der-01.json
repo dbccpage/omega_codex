@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "eefacaf132e0e5d4857f66529ac17d53d5dbc9b3135bae4fefe15cb09d9bc4e5",
+      "content_sha256": "d6603c9fa0bba9b7217fa89a394717d6d4302881a3f9be27600a36cf1dad55f0",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
       "role": "document_reference"

@@ -24,6 +24,6 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** Use the separate WDP primitive-to-complex construction for its actual source/interpretation interface.
 
-See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [actual source adapters](../research_extension/docs/source_fidelity.md).
+See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [source-adapter history](../_docs/genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
 
 ![Admitted cochain models](../_images/genesis_18_discrete_cochain_fencing.svg)

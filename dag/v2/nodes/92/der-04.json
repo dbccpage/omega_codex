@@ -67,7 +67,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a62a15d3ed6fdf80c409ce76163e82858674ac490caba55f4493e4197d16213e",
+      "content_sha256": "13d686952b60e2b0118713de39f2d140986b8c2d0aad99f303dfe0753bd504b2",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
       "role": "document_reference"

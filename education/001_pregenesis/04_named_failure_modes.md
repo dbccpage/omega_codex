@@ -22,11 +22,11 @@ they are labels for what happened, each tied to the reply where it happened.
 ## How the later system answers them
 
 These failures are why the Proposal Fidelity Protocol (PFP, strand
-[`030`](../000_eschaton/030_the_symbol_game_proposal_fidelity_protocol_pfp/README.md))
+[PFP guide](../9_omega_engine_documentation/004_oepfp/README.md))
 treats every model reply as an untrusted candidate. Its four objects are
 problem, candidate, verifier and receipt, and a candidate "must never assert
 its own validity"; only the host's receipt carries a status
-([`06_prompt_packet_stage_synthesis.md`](../000_eschaton/030_the_symbol_game_proposal_fidelity_protocol_pfp/docs/06_prompt_packet_stage_synthesis.md)).
+([`06_prompt_packet_stage_synthesis.md`](../9_omega_engine_documentation/004_oepfp/docs/06_prompt_packet_stage_synthesis.md)).
 Replay necessity (chapter 03, result 6) requires the auditor's input to preserve
 the answer being checked. Retaining the full history and every raw reply is
 PFP's provenance policy; the theorem also allows a sufficient state summary.

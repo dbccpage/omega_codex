@@ -32,7 +32,7 @@ Flipping is the **counterpart** move. A lamp built only from differences is **af
 | Cost-model laws hold for Turing machines; the model classes equal the standard P and NP | OWED (OWE-54, OWE-62) | `dag/derivations/integration/computation_2026-11-11/REPORT.md` |
 | P versus NP for the Turing cost model | OWED, open (OWE-51) | same report |
 | NP-completeness of colouring and of step-bounded rewriting (Cook-Levin, Karp) | ADMITTED as imported (OWE-52, OWE-53) | same report |
-| A reported refutation of the Exponential Time Hypothesis | NOT YET IN THE REPOSITORY as a checked result; unchecked report | [Archived paper](../../../../experiments/computation/docs/p_vs_np_and_eth_from_genesis.md), section 5.2 |
+| A reported refutation of the Exponential Time Hypothesis | NOT YET IN THE REPOSITORY as a checked result; unchecked report | [Archived paper](../../../../experiments/computation/papers/p_vs_np_and_eth_from_genesis.md), section 5.2 |
 
 The checking bound is an upper bound. Its task is checking a rewriting certificate for a fixed rule list. Its comparison class is a declared work measure, not machine steps. Its cost measure is that declared measure. The gate-count bound is a lower bound only within NAND straight-line circuits, measured in gate count.
 
@@ -65,4 +65,4 @@ Count the settings of a 12-switch box and compare with a polynomial such as 12 c
 - [Wave report](../../../../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 - [Review ledger](../../../../dag/derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md)
 - [Computation README](../../../../experiments/computation/README.md)
-- [Source paper](../../../../experiments/computation/docs/p_vs_np_and_eth_from_genesis.md)
+- [Source paper](../../../../experiments/computation/papers/p_vs_np_and_eth_from_genesis.md)

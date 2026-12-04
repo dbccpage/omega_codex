@@ -36,4 +36,4 @@ cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_re
 cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_review/Cargo.toml --bin first_things_review -- openai "<LOCAL_ENV>" gpt-5.3-codex dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md "<FRESH_CODEX_RECEIPT>" 128000 high
 ```
 
-[Rust review client](../../../../code/rust/src/tools/first_things_review/main.rs) · [Claude model specification](https://platform.claude.com/docs/en/models/fable-5-2/overview) · [Codex model specification](https://developers.openai.com/api/docs/models/gpt-5.3-codex).
+[Rust review client](../../../../code/rust/tools/first_things_review/main.rs) · [Claude model specification](https://platform.claude.com/docs/en/models/fable-5-2/overview) · [Codex model specification](https://developers.openai.com/api/docs/models/gpt-5.3-codex).

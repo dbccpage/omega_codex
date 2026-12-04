@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0520::motivates_bridge::TFQ-0381",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0520",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Wave 1 reading order connects TFQ-0520 to TFQ-0381. These results have independent proof evidence.",
+  "note_sha256": "8ec19b471417c847b71fd43aa90f4ac1240b593fc8c858ad2deb7c03dd00b8a7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "TFQ-0381"
+}

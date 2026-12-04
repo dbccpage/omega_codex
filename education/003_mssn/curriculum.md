@@ -8,7 +8,7 @@ It is a side branch, not the next Genesis stage: "MSS-2 ≠ S(2)". The checkable
 core is one grammar file, a codec, and a short paper whose proofs you can do by
 hand. The 101-level atlas around it is a list of targets, not of results.
 
-**Prerequisite:** [`002_s_n`](../000_eschaton/002_s_n/curriculum.md).
+**Prerequisite:** [`002_s_n`](../002_sn/curriculum.md).
 **Main reading:** [Omega Codex Eschaton](../../atlas/archive/000_genesis/paper/paper.md),
 [`grammar/mssn.ebnf`](grammar/mssn.ebnf), [`reading_guide.md`](reading_guide.md),
 and the [publication review](publication_review.md).

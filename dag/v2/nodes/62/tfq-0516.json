@@ -86,7 +86,7 @@
     "uuid": "d59a360a-630d-51f0-984b-8cd671f1f702"
   },
   "outgoing_edge_ids": [
-    "EDGE::TFQ-0516::derives::TFQ-0520"
+    "EDGE::TFQ-0516::motivates_bridge::TFQ-0520"
   ],
   "research_map_refs": [
     "N14",

@@ -14,7 +14,7 @@ ledger_rows:
   - "N24"
 lean_module: "NONE"
 lean_theorems: []
-rust_oracle: "code/rust/checks/checks_g08/src/genesis_record.rs"
+rust_oracle: "code/rust/checks/checks_g08/genesis_record.rs"
 test_tiers:
   unit: "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
   integration: "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
@@ -45,7 +45,7 @@ original scope.
 
 - [Frozen archive](der_20_seed_audit/seed_audit_2026-11-01/README.md) and its two SHA-256 manifests.
 - [Publication inventory](der_20_seed_audit/migration_inventory.json) and [migration record](der_20_seed_audit/migration.md).
-- [Rust verifier](../../../code/rust/checks/checks_g08/src/genesis_record.rs) and [CLI](../../../code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs).
+- [Rust verifier](../../../code/rust/checks/checks_g08/genesis_record.rs) and [CLI](../../../code/rust/checks/checks_g08/bin/verify_genesis_record.rs).
 
 The verifier checks the inventory against the anchored Git snapshot and maps
 the inventory's original archive prefix to the relocated directory. It checks

@@ -85,7 +85,7 @@
   "id": "TFQ-0381",
   "incoming_edge_ids": [
     "EDGE::OWE-01::supplies_terms::TFQ-0381",
-    "EDGE::TFQ-0520::derives::TFQ-0381"
+    "EDGE::TFQ-0520::motivates_bridge::TFQ-0381"
   ],
   "layer": "6_WDP_CANONICAL_CHAPTER",
   "legacy_source_record": {
@@ -136,7 +136,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44"
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5"
     },
     "rationale": "The cost floor compares the declared candidate augmentations that separate the collapsed base under the given tariff. Six tied minima and two unary minima are fixture counts under the named measures.",
     "reviewed_statement_sha256": "1f481c451a650b954d27982369fcf92760f3e6821f4c8b737d9fd676ecf99a48",

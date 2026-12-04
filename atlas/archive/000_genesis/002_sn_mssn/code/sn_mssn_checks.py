@@ -13,7 +13,7 @@ import re
 
 PAPER_DIR = Path(__file__).resolve().parents[1]
 EBNF_PATH = PAPER_DIR / "code" / "grammar" / "mssn.ebnf"
-EDITION = PAPER_DIR.parents[1]
+EDITION = PAPER_DIR.parent / "paper"
 PAPER_PATH = EDITION / "paper.md"
 LEDGER_PATH = EDITION / "paper_claim_ledger.md"
 
