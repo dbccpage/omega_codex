@@ -297,31 +297,41 @@ fn representations_mub_cross_verify_d6_t0_and_f2_kron_f3_exact_parity_with_omega
         acc
     }
 
+    fn to_projectors(
+        bases: &[[[Cyc12; 6]; 6]; 3],
+        norms: [i64; 3],
+    ) -> Vec<Vec<BasicMatrix<Cyc24>>> {
+        bases
+            .iter()
+            .zip(norms)
+            .map(|(basis, norm)| {
+                let inv_norm = Cyc24::rat(rq(1, norm));
+                basis
+                    .iter()
+                    .map(|column| {
+                        let amplitudes = column.each_ref().map(lift_cyc12_to_cyc24);
+                        let mut projector = matrix::zeros::<Cyc24>(6, 6).unwrap();
+                        for (r, vr) in amplitudes.iter().enumerate() {
+                            for (c, vc) in amplitudes.iter().enumerate() {
+                                projector
+                                    .set(r, c, vr.mul(&vc.conj()).mul(&inv_norm))
+                                    .unwrap();
+                            }
+                        }
+                        projector
+                    })
+                    .collect()
+            })
+            .collect()
+    }
+
     let (t0_cyc12, norms) = omega_mub::openai_bridge::build_t0_triple_cyc12();
     assert_eq!(norms, [1, 6, 6]);
     assert!(omega_mub::openai_bridge::check_cyc12_mub_triple(
         &t0_cyc12, norms
     ));
 
-    // Convert unnormalized Cyc12 columns (with squared norm norms[b]) into exact 6x6 Cyc24 projectors.
-    let mut t0_projs = Vec::with_capacity(3);
-    for b in 0..3 {
-        let inv_norm = Cyc24::rat(rq(1, norms[b]));
-        let mut basis_projs = Vec::with_capacity(6);
-        for col in 0..6 {
-            let mut proj = matrix::zeros::<Cyc24>(6, 6).unwrap();
-            for r in 0..6 {
-                let vr = lift_cyc12_to_cyc24(&t0_cyc12[b][col][r]);
-                for c in 0..6 {
-                    let vc = lift_cyc12_to_cyc24(&t0_cyc12[b][col][c]);
-                    let entry = vr.mul(&vc.conj()).mul(&inv_norm);
-                    proj.set(r, c, entry).unwrap();
-                }
-            }
-            basis_projs.push(proj);
-        }
-        t0_projs.push(basis_projs);
-    }
+    let t0_projs = to_projectors(&t0_cyc12, norms);
 
     // Exact 18/18 projector parity with engine_quantum_physics::mub::composite_controls
     let ctrl_d6 = build_d6_product_three_mubs();
@@ -353,7 +363,7 @@ fn representations_mub_cross_verify_d6_t0_and_f2_kron_f3_exact_parity_with_omega
     assert_eq!(t0_projs, aligned);
 
     // MubSystem algebra + isolated_wall + openai_bridge agreement
-    let sys = MubSystem::try_new(6, t0_projs.clone()).expect("T_0 MubSystem");
+    let sys = MubSystem::try_new(6, t0_projs).expect("T_0 MubSystem");
     assert_eq!(
         sys.verify_projector_algebra().status,
         ProjectorAlgebraStatus::AlgebraVerified
@@ -380,12 +390,7 @@ fn representations_mub_cross_verify_d6_t0_and_f2_kron_f3_exact_parity_with_omega
         norms
     ));
 
-    let mut mutated_projs = t0_projs;
-    let bumped = mutated_projs[1][0]
-        .get_ref(0, 0)
-        .unwrap()
-        .add(&Cyc24::one());
-    mutated_projs[1][0].set(0, 0, bumped).unwrap();
+    let mutated_projs = to_projectors(&mutated_cyc12, norms);
     assert!(MubSystem::try_new(6, mutated_projs).is_err());
 }
 
@@ -522,4 +527,3 @@ fn representations_mub_cross_verify_d10_lower_control_and_ownership_contract() {
     let d10_summary = consolidate_d10_summary(460, false).expect("d=10 summary");
     assert_eq!(d10_summary.global_optimum_status, "OPEN");
 }
-

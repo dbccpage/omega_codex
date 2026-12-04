@@ -265,8 +265,8 @@ groups:
     - "fm/lean/MUB/ChallengeMub6TransitionBalanceSyzygy.lean"
     - "fm/lean/MUB/ChallengeMub6WordProjectorExtraction.lean"
   "contract support":
-    - "fm/lean/Verification/Tfqm/Contract/Group/Challenge0.lean"
-    - "fm/lean/Verification/Tfqm/Contract/Group/Solution0.lean"
+    - "fm/lean/ProofChecks/Tfqm/Contract/Group/Challenge0.lean"
+    - "fm/lean/ProofChecks/Tfqm/Contract/Group/Solution0.lean"
   "other repository source":
     - "fm/lean/GaussianIntQuantumReadout.lean"
   "other root Lean source":

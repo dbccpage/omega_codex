@@ -1,8 +1,8 @@
 /-!
-# Polymorphic Combinatorial Gluing, S(n) Carrier Rigidity, and Label Partition Bounds
+# Polymorphic Combinatorial Gluing, Two-Element Rigidity, and Label Partition Bounds
 
 Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero `native_decide`,
-zero `opaque`, zero custom declarations). AuthorityEffect: None.
+zero `opaque`, zero user-defined axioms). AuthorityEffect: None.
 
 Synthesizes three core combinatorial components with all historical `opaque`
 shells removed and explicit scope boundaries preserved:

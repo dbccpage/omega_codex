@@ -4,7 +4,7 @@ import Std
 # Complete `q + 1` Mutually Unbiased Bases in Odd Prime-Power Dimension (Core-Only)
 
 Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero `native_decide`,
-zero custom declarations). AuthorityEffect: None.
+zero user-defined axioms). AuthorityEffect: None.
 
 Full core-only port of `fm/lean/MUB/MubPrimePowerOddCharacteristic.lean`
 (historical Mathlib-dependent copy preserved byte-identical), extended with

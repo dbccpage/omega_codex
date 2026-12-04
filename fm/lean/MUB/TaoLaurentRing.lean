@@ -4,7 +4,7 @@ import Std
 # Core-Only Eisenstein Star-Ring Semantics for Tao Laurent Products & Conjecture 2(b) Parity
 
 Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero `native_decide`,
-zero custom declarations). AuthorityEffect: None.
+zero user-defined axioms). AuthorityEffect: None.
 
 Replaces the Mathlib `ℂ` layer of `fm/lean/MUB/MubTaoLaurent.lean` with a
 universal core-only `EisensteinStarRing R` structure instantiated on
