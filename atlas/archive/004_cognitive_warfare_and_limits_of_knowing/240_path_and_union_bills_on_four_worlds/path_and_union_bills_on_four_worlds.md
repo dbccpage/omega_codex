@@ -6,7 +6,7 @@ The displayed tree asks `group`, then `low` or `high`. Its unit path cost is 2, 
 
 The task, comparison class, and cost above apply only to this fixture and these three unit-cost identities. They are not a bound on other evaluators. The six global, per-fibre, and adaptive optima, and a general optimizer inequality, stay a written argument plus the solver contract. This manuscript does not state the joint-ban obstruction or the disjoint-support fact. Those are separate manuscripts.
 
-[Institutional Darkening, §7](../institutional_darkening/paper.md) · [IDA-P05](../institutional_darkening/paper_claim_ledger.md) · [`four_world_tree_cost_two`, `four_world_panel_requires_all_three`, `four_world_union_vs_path_billing`](../../../../lean4/CognitiveWarfare/ObserverCompletion.lean)
+[Institutional Darkening, §7](../institutional_darkening/paper.md) · [IDA-P05](../institutional_darkening/paper_claim_ledger.md) · [`four_world_tree_cost_two`, `four_world_panel_requires_all_three`, `four_world_union_vs_path_billing`](../../../../fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean)
 
 ## Supporting material
 

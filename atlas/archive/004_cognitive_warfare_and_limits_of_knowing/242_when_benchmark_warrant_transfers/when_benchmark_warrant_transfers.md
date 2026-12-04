@@ -12,7 +12,7 @@ Warrant means that equal reports inside a scope have equal target answers. For e
 
 The placement package asked for decidable equality on the carrier and both targets in all three statements. That package is stronger than the hypotheses of the second and third declarations. The transfers are proved under the hypotheses written on those declarations. No updater is constructed that meets the conditions. Sampling and a formal bridge to DER-14900 remain open. The finite self-score rows and the synthetic decision counts are not this result.
 
-[Institutional Darkening, §7.2](../institutional_darkening/paper.md) · [IDA-C10 through IDA-C12](../institutional_darkening/paper_claim_ledger.md) · [Benchmark warrant](../../../../lean4/CognitiveWarfare/BenchmarkWarrant.lean)
+[Institutional Darkening, §7.2](../institutional_darkening/paper.md) · [IDA-C10 through IDA-C12](../institutional_darkening/paper_claim_ledger.md) · [Benchmark warrant](../../../../fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean)
 
 ## Companion reading
 

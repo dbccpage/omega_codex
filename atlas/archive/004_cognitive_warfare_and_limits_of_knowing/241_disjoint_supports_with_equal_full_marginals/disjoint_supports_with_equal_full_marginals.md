@@ -6,7 +6,7 @@ The supports $\{00, 11\}$ and $\{01, 10\}$ are disjoint. Both full coordinate ma
 
 This is a support-membership fact. It supplies no probability vector, no $L_1$ residual, and no probe bill. It does not decode a target, so it is not part of the panel criterion or the four-world bill.
 
-[Institutional Darkening, §7](../institutional_darkening/paper.md) · [IDA-P09](../institutional_darkening/paper_claim_ledger.md) · [Observer completion](../../../../lean4/CognitiveWarfare/ObserverCompletion.lean)
+[Institutional Darkening, §7](../institutional_darkening/paper.md) · [IDA-P09](../institutional_darkening/paper_claim_ledger.md) · [Observer completion](../../../../fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean)
 
 ## Supporting material
 

@@ -1,6 +1,6 @@
 # CAND-03 · Observer completion
 
-DER-10608 registers the finite panel equivalence, tree agreement and explicit witnesses. Its only project import is `CognitiveWarfare.Source.AdaptiveQueries` (DER-10575). [Lean source](../../../../lean4/CognitiveWarfare/ObserverCompletion.lean) · [Axiom receipt](../../../../dag/derivations/cw_migration/evidence/lean_receipts/observer_completion_verification.json)
+DER-10608 registers the finite panel equivalence, tree agreement and explicit witnesses. Its only project import is `CognitiveWarfare.Source.AdaptiveQueries` (DER-10575). [Lean source](../../../../fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean) · [Axiom receipt](../../../../dag/derivations/cw_migration/evidence/lean_receipts/observer_completion_verification.json)
 
 | Claim | Declaration | Exact scope |
 |---|---|---|
