@@ -20,6 +20,8 @@ SOURCES = {
 }
 H = 1 << 20
 EPS = F(3, 2000)
+FOURIER_RADIUS = F(1, 200)
+ORIGIN = ((F(0), F(0)), (F(0), F(0)))
 TILES = {
     "reflected": ((F(-7,128),F(-5,96)), (F(11,96),F(15,128))),
     "near": ((F(-1,4096),F(0)), (F(0),F(1,4096))),
@@ -103,8 +105,25 @@ def cube_roots(p):
     return [((p,p),(0,0)),((-p//2,-p//2),w),((-p//2,-p//2),neg(w))]
 
 
-def padded(box):
-    return (H*(box[0]-EPS)).__floor__(), (H*(box[1]+EPS)).__ceil__()
+def padded(box, radius=EPS):
+    return (H*(box[0]-radius)).__floor__(), (H*(box[1]+radius)).__ceil__()
+
+
+def fourier_centered_references():
+    """The full entrywise Fourier box at radius 1/200, in the deposited gauge."""
+    p = 1 << 80
+    roots = cube_roots(p)
+    columns = []
+    for c in range(6):
+        column = []
+        for r in range(6):
+            re, im = roots[r*c % 3]
+            if c >= 3 and r >= 3:
+                re, im = neg(re), neg(im)
+            coords = [tuple(F(x, p) for x in component) for component in (re, neg(im))]
+            column.append(padded(coords[0], FOURIER_RADIUS) + padded(coords[1], FOURIER_RADIUS))
+        columns.append(column)
+    return columns
 
 
 def near_references(bits):
@@ -139,8 +158,9 @@ def reflected_references(source):
     return [[tuple(map(int,z[2:])) for z in rows[6*c:6*c+6]] for c in range(6)]
 
 
-def exact_collar_slack(tile, refs):
+def exact_collar_slack(tile, refs, parameters=None, radius=EPS):
     """Independently enclose the actual phases before the rectangular perturbation."""
+    parameters = TILES[tile] if parameters is None else parameters
     p,n=1<<80,4096
     omega=cube_roots(p)
     def point(t):
@@ -168,11 +188,11 @@ def exact_collar_slack(tile, refs):
         for r in range(6):
             j,k=r%3,c%3
             offset=F(j*k,3)+(F(1,2) if c>=3 and r>=3 else F(0))
-            a,b=TILES[tile][j-1] if c>=3 and j else (F(0),F(0))
+            a,b=parameters[j-1] if c>=3 and j else (F(0),F(0))
             # Conjugation negates and reverses the full phase interval.
             z=arc(-offset-b,-offset-a)
             for i,box in enumerate(z):
-                lo,hi=padded(box)
+                lo,hi=padded(box, radius)
                 ref=refs[c][r]
                 slacks.extend([lo-ref[2*i],ref[2*i+1]-hi])
     if len(slacks)!=144 or min(slacks)<0:
@@ -221,8 +241,8 @@ def write_input(target, labels, refs, depth=12):
             print(*re,*im,file=out)
 
 
-def check_one(exe,work,name,tile,refs,labels):
-    slack=exact_collar_slack(tile,refs)
+def check_one(exe,work,name,tile,refs,labels,parameters=None,radius=EPS):
+    slack=exact_collar_slack(tile,refs,parameters,radius)
     target=work/(name+".txt")
     write_input(target,labels,refs)
     run=subprocess.run([str(exe),str(target)],check=True,text=True,capture_output=True)
@@ -260,6 +280,9 @@ def main():
     ref=reflected_references(sources["ReflectedSlices.lean"])
     reflected=load_labels("reflected",sources["dita_torus_lean_slice.json"])
     near=load_labels("near",sources["dita_fourier_tile.json"])
+    # For both turn parameters in [-1/2048,1/2048], |exp(2πit)-1| ≤ 2π|t|.
+    if EPS + 2*F(22,7)/2048 >= FOURIER_RADIUS:
+        raise ValueError("symmetric parameter square exceeds the Fourier-centered collar")
     with TemporaryDirectory() as d:
         work=Path(d)
         exe=work/"coverage"
@@ -268,6 +291,8 @@ def main():
             "reflected":check_one(exe,work,"reflected","reflected",ref,reflected),
             "near":check_one(exe,work,"near","near",near_references(80),near),
             "near_20_bit_collar":check_one(exe,work,"near_20_bit_collar","near",near_references(20),near),
+            "fourier_centered":check_one(exe,work,"fourier_centered","near",fourier_centered_references(),
+                                        near,ORIGIN,FOURIER_RADIUS),
         }
         negative_controls(exe,work,reflected,ref)
     for key,data in reports.items():

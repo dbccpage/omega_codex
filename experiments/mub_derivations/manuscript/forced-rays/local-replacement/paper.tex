@@ -4,7 +4,7 @@
 \usepackage{lmodern,amsmath,amssymb,booktabs,microtype,xcolor}
 \usepackage[margin=0.92in]{geometry}
 \usepackage[colorlinks=true,urlcolor=blue!48!black,linkcolor=black]{hyperref}
-\hypersetup{pdftitle={Forced phase regions for six-dimensional mutually unbiased bases},pdfauthor={Jeremy H. Carroll}}
+\hypersetup{pdftitle={Local witnesses for six-dimensional mutually unbiased bases},pdfauthor={Jeremy H. Carroll}}
 \pdftrailerid{}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.45em}
@@ -14,25 +14,24 @@
 \newcommand{\RR}{\mathbb R}
 \begin{document}
 \begin{center}
-{\LARGE\bfseries Forced phase regions for six-dimensional\\[2pt] mutually unbiased bases}\\[0.65em]
+{\LARGE\bfseries Local witnesses for six-dimensional\\[2pt] mutually unbiased bases}\\[0.65em]
 {\large Jeremy H. Carroll}\\[0.2em]
 Omega Codex \quad $\cdot$ \quad Research draft
 \end{center}
 
 \textbf{Abstract.}
-For five closed seed balls in the six-dimensional Hadamard atlas of \CWT,
-every orthonormal basis unbiased to the represented reference pair has a ray
-in one explicit phase box. Two rays in an enclosing box have squared inner
-product at least $25/144$, exceeding $1/6$ by $1/144$. Two completing bases
-therefore cannot be mutually unbiased. We certify the hitting property on
-each whole ball by excluding six orthogonal rays from its exterior.
-On three of the five balls a second certificate starts with the exact
-surviving bins of the original atlas test. Five colors of the exterior
-labels suffice there. Their verification uses only first-order separation
-and integer arithmetic after the published bin cover. On two Fourier--Diţă parameter tiles, two products of phase regions give a strict
-cross-overlap gap of $1/40$ and $1/64$, respectively, throughout an entrywise
-collar of $3/2000$. Two products are necessary for the refined graph test on
-the deposited labels. All results concern specified reference pairs.
+Given two bases unbiased to the same reference pair in $\mathbb C^6$, we seek
+two rays whose squared overlap differs from $1/6$. On two Fourier--Diţă
+tiles the choice depends only on three possible four-bit records. Six
+unordered cases select one of two products of phase regions. A rational
+bound on a single squared modulus certifies a strict gap throughout each
+product, $1/40$ on the reflected tile and $1/64$ near Fourier. An independent
+ray cover extends the latter to the entrywise Fourier neighborhood of
+radius $1/200$, which contains the $3/2000$ collars of all parameter pairs
+in $[-1/2048,1/2048]^2$. On five closed seed balls of \CWT, one common
+phase box meets every completion and gives squared overlap at least $25/144$.
+On three of these balls five colors suffice to verify the hitting property
+on the original atlas bins. Each conclusion specifies its reference domain.
 
 \section{What the ray witnesses}
 
@@ -230,8 +229,8 @@ A sharper box comparison can certify additional safe pairs.
 A product $L\times R$ certifies a gap for any ray in $L$ against any
 ray in $R$. Allowing two such products lets different completing bases
 supply different sides. We use that extra choice on two whole parameter
-tiles in Section 5. The deposited labels remain fixed while the stronger
-phase-difference test changes the possible-unbiased edges.
+tiles in Section 5. The deposited labels remain fixed while the coordinatewise phase differences
+supply the cross-overlap bounds.
 
 \textbf{Relation to earlier work.} \CWT\ supply the global classification
 and local enclosures~\cite{cwt}. OpenAI's direct test searches for two
@@ -263,52 +262,31 @@ Near Fourier & $[-1/4096,0]$ & $[0,1/4096]$ & 68 & 310 & $1/64$\\
 \end{tabular}
 \end{center}
 
-\textit{A numerical Fourier neighborhood.}
-The near tile contains $a=b=0$. Any ordered normalized reference basis
-whose largest column distance from this center is at most $3/5000$
-inherits the $1/64$ gap: each unscaled entry error is at most
-$3\sqrt6/5000<3/2000$. The center is the standard Fourier matrix up to
-permutations. Write $r=3u+v$, $c=3s+t$. The row and column indices
-$j=3u+2v$, $k=3s+4t$ modulo 6 give $jk\equiv3us+2vt\pmod6$.
+\textit{A Fourier-centered extension.}
+At row 1 and column 3 (zero-based) the entry is $e^{2\pi i a}$.
+At the near endpoint its imaginary part moves by $\sin(2\pi/4096)>3/2000$.
+Even the unperturbed tile extends outside that centered box.
+A separate cover at $a=b=0$ passes for independent perturbations of
+$1/200$ to each real and imaginary entry. Since $|e^{2\pi it}-1|\le2\pi|t|$
+and $2\pi/2048+3/2000<1/200$, it covers the full collared square
+$[-1/2048,1/2048]^2$, sixteen times the original near-tile area.
+It also covers any ordered normalized basis within maximum column distance
+$1/500$ of the center, since $\sqrt6/500<1/200$. For $r=3u+v$, $c=3s+t$,
+the permutations $j=3u+2v$, $k=3s+4t$ modulo six identify this center with
+the standard Fourier matrix.
 
-\textit{Coverage.}
-Dephase a standard-flat ray, leaving five phases in $[0,1]^5$.
-The integer traversal accepts a closed cell if a whole label contains it
-or a column sum has unnormalized squared modulus strictly outside the
-target $6$. Otherwise it splits the cell into two closed halves. This
-gives an exhaustive cover including boundaries. On the reflected tile
-there are 1,559,022 excluded cells and 68,240 contained cells. On the
-near tile our tighter collar gives 727,483 and 16,538. A second outward
-enclosure gives 729,262 and 16,638. The supplied note records 728,186
-and 16,586. Each independent traversal reaches the full closed cube.
-The reference rectangles were also checked against the parameter arcs
-after padding all 36 entries.
+\textit{Which product supplies the rays?}
+Write a candidate's hits as four bits in order $L_1,R_1,L_2,R_2$.
+The multiplicities of $1100,0111,1011$ are $(3,9,0)$ and $(86,160,64)$.
+A candidate of type $1100$ supplies whichever side of product 1 its partner
+needs. If neither has this type, both meet both sides of product 2. For
+$0111$ paired with $1011$ either product works. This proves all six unordered
+type cases. The 78 and 48,205 individual candidate pairings follow by counting.
 
-\textit{The phase-difference test.}
-For $\Delta_j=\phi_j(v)-\phi_j(u)$, $\Delta_0=0$, set
-$S=\sum_{j=0}^5 e^{2\pi i\Delta_j}$. Then
-$|S|^2=36|\langle u,v\rangle|^2$. For the 32 directions
-$\theta_k=(k+1/2)/32$ in turns, bound each projection
-$\Re(e^{-2\pi i\theta_k}S)$ by $[l_k,h_k]$ using the six closed
-difference intervals. The nearest direction to a nonzero $S$ is within
-$\pi/32$ radians of its argument, giving
-\[
- \max(0,\max_k l_k)\ \le\ |S|\ \le\ \frac{\max_k h_k}{\cos(\pi/32)} .
-\]
-The zero case follows directly. These bounds alone certify both stated
-gaps and all candidate six-cliques. A second calculation reproduces the
-supplied 64-direction test by intersecting its bounds with
-$6+2\sum_{j<k}\cos(2\pi(\Delta_j-\Delta_k))$. It removes 320 of 864
-possible-unbiased edges on the reflected tile and 633 of 1,309 near Fourier.
-Six and eight possible-orthogonality edges are also removed. Every candidate
-six-clique survives.
-
-The following unions use the deposited zero-based label indices. Each
-label stands for its entire closed five-phase box.
 \begin{center}\small
 \begin{tabular}{lll}
 \toprule
-Region & Reflected & Near Fourier\\
+Region & Reflected label indices & Near-Fourier label indices\\
 \midrule
 $L_1$ & 24,41 & 8,10,21,23,41\\
 $R_1$ & 0,1,13,15,24,27,39,41,50 & 1,3,7,13,15,28,29,32,33,51,52,63,67\\
@@ -317,66 +295,78 @@ $R_2$ & 17,18,27,32,33,39,48 & 27,31,35,45,47,56,60,65\\
 \bottomrule
 \end{tabular}
 \end{center}
-The least guaranteed gap over these products in the 32-direction replay is
-greater than $0.0250865$ on the reflected tile and $0.0163617$ near Fourier.
 
-\textit{Two cases.} The supplied two products have the following basis-hit
-counts in the order $L_1,R_1,L_2,R_2$. For the reflected tile the counts
-of $1100,0111,1011$ are $3,9,0$. Near Fourier they are $86,160,64$.
-If either basis hits both sides of product 1, its partner hits at least one
-side. In the remaining case each basis hits both sides of product 2.
-This selects a cross pair with the certified gap in all 78 or 48,205
-unordered pairings, including equal candidates.
+\textit{One squared modulus.}
+For the five coordinatewise phase differences and $\Delta_0=0$, let
+$v_j=e^{2\pi i\Delta_j}$, regarded as a real two-vector. Then
+\[
+ 36|\langle u,v\rangle|^2=Q(v_0,\ldots,v_5),
+ \qquad Q=6+2\sum_{j<k} v_j\cdot v_k .
+\]
+An arc with midpoint angle $m$ and half-width $r<\pi/2$ in radians
+lies in the triangle with vertices $e^{i(m-r)}$, $e^{i(m+r)}$ and $e^{im}/\cos r$.
+The chord and the two endpoint tangents bound this triangle.
+Since $Q$ is affine in each vector, its extrema on the product of triangles
+occur at vertex tuples. The fixed zeroth coordinate leaves at most $3^5$
+tuples. Rational cosine bounds give $Q<6-36\eta$ or $Q>6+36\eta$ throughout
+each product of two labels. Of 67 ordered instances on the reflected tile,
+48 fall below and 19 above. Near Fourier the split is 90 and 39 out of 129.
+The smallest certified gaps exceed $0.0264424$ and $0.0163618$.
+Real and imaginary interval sums alone recover all candidate orthogonal
+six-cliques. The original projection checks remain available for comparison.
 
 \newpage
-\section{What requires two products, and what would give a global proof?}
+\section{Which parts of the witness extend?}
 
-\textit{A finite lower bound.}
-Fix the deposited labels, the exact candidate list, and the 64-direction
-possible-unbiased graph. Call a product certified if none of its cross
-pairs is an edge of that graph. Suppose one certified product $L\times R$
-handled every unordered pair of candidates in either orientation.
-Applying it to the diagonal pair $(C,C)$ forces \emph{each} candidate
-$C$ to meet \emph{both} $L$ and $R$.
+\textit{Projected ray coverage.}
+Fix the first four free phases. In column $c$ write the sum as
+$A_c+b_c z$, $z=x+iy$ the remaining unit phasor. Its constraint becomes
+$p_c x+q_c y=t_c$, with $p_c=2\Re(\overline A_c b_c)$,
+$q_c=-2\Im(\overline A_c b_c)$ and $t_c=6-|A_c|^2-|b_c|^2$.
+For $D=p_c^2+q_c^2>0$, the possible points are
+\[
+ (x,y)=\bigl(t_c(p_c,q_c)\ \pm\sqrt{D-t_c^2}\,(-q_c,p_c)\bigr)/D .
+\]
+A negative discriminant excludes the column. At zero the branches coincide.
+On each closed four-dimensional cell the checker takes the union of fifth-phase
+arcs from labels covering all four ranges. It bounds both branches on the
+complement, with the same $(x,y)$ constrained by all six columns. Any
+unresolved cell splits in one of the four base coordinates. Both original
+collars pass, with 817,679 and 295,330 terminal cells. The five-dimensional
+check of the larger $1/200$ Fourier box uses 1,560,813 terminals. Exact input
+bounds and negative controls are in the replay. Despite the lower cell counts,
+the projected verifier took longer on both original inputs.
 
-On each tile the replay exhibits two candidate cliques $A,B$. Choose
-$x\in A\cap L$ and $y\in B\cap L$. For each of the 36 choices of
-$(x,y)$ the replay exhibits a candidate $C$ for which every label $z\in C$
-has a possible-unbiased edge to $x$ or $y$. No member of that $C$ can
-belong to $R$. Two right-hand candidate lists suffice to supply these
-obstructions on the reflected tile, and seven suffice near Fourier.
-In the lexicographically sorted, zero-based six-clique list the left
-indices are $(2,3)$ and the right indices are $(5,8)$ on the reflected
-tile. Near Fourier they are $(193,202)$ and
-$(192,245,228,201,226,210,229)$. The explicit cliques and every edge test are in \texttt{region-pairs/}.
-Together with the constructions in Section 5, this proves that the
-minimum number of certified products is two on each of these finite
-problems. An unresolved edge represents a possible overlap. Finer phase
-boxes or stronger geometric estimates can change the minimum.
+\textit{When one product fails.}
+On either specified 64-direction possible-unbiased graph, require one product
+$L\times R$ to handle every pair, including $(C,C)$. Each candidate $C$
+must then hit both sides. On each tile two given candidates $A,B$ supply
+36 possible choices of $x\in A\cap L$, $y\in B\cap L$. For every choice the
+certificate supplies a candidate all of whose labels have an edge to $x$ or
+$y$, so it misses $R$. The two products in Section 5 attain this lower bound.
+Two different physical bases may have the same six labels. If any label is
+shared, its width below $1/8$ turn already gives $\Re\sum v_j>7/2$.
+Allowing this extra test leaves only 59 and 24,967 disjoint label-set pairs.
+The minimum above counts products for the original graph-only task.
 
-\textit{A sufficient global landing condition.}
-For a hypothetical quartet of unitary basis matrices $B_0,\ldots,B_3$,
-write $H_{ij}=\sqrt6\,B_i^*B_j$. There are six transitions for $i<j$.
-If any one has a representative in a certified local chart, expressing
-the other two bases in the same reference coordinates supplies the two
-completions that its certificate excludes. Hence it suffices to prove
-that every hypothetical quartet has at least one such transition.
-The constraints $H_{ij}H_{jk}=\sqrt6\,H_{ik}$ follow from unitarity.
-A change $B_i\mapsto B_iM_i$ acts by $H_{ij}\mapsto M_i^*H_{ij}M_j$.
-Using the same monomial $M_j$ at each occurrence of vertex $j$ preserves
-the identities when comparing charts. Proving that all six transitions
-cannot avoid the certified charts remains open for this route.
+\textit{A boundary for extension.}
+At $(a,b)=(1/2,0)$ swap Fourier rows 1 and 4. The correspondingly permuted
+product ray $(1,i)\otimes(1,\omega,\omega)/\sqrt6$, $\omega=e^{2\pi i/3}$,
+is unbiased to both references. Its dephased turns are
+$(0,7/12,1/3,1/4,1/3,7/12)$. Its coordinatewise circular sup-distance
+from the two label unions is $155/1536$ and $5/24$ turns, respectively.
+Thus a global chart argument using these labels must transport its coordinates
+or change its cover. For a hypothetical quartet $H_{ij}=\sqrt6 B_i^*B_j$,
+one of the six transitions landing in a certified chart would suffice.
+The identities $H_{ij}H_{jk}=\sqrt6 H_{ik}$ share the intermediate basis
+gauge. Universal landing remains open for this method.
 
-\textit{Formal and computational scope.}
-The standalone Lean replay independently uses rational Taylor bounds
-for the 32-direction computation and enumerates the candidate cliques.
-Lean also proves the signature implication and the conditional quartet
-landing theorem. The real phase-difference enclosure and the continuous
-C++ traversal have the soundness arguments above. Integrating these
-checks into the Mathlib theorem that consumes a certified ray plan and
-a sound edge checker remains open.
-
-\textit{Computational assistance.} Fugu Ultra v2.0 and Astra 6.2 assisted with certificate design and discovery. The published dependencies and the checks that accept each witness are listed in the replay package.
+\textit{Verification.}
+Python and Lean independently evaluated the 196 square-root-free product
+tests. Lean also checks the type cases and the conditional four-basis theorem.
+Continuous ray coverage is certified by integer computations with mathematical
+soundness arguments. Its end-to-end Mathlib integration remains open.
+Fugu Ultra v2.0 and Astra 6.2 assisted with earlier certificate discovery.
 
 {\small
 \begin{thebibliography}{9}\setlength{\itemsep}{0pt}

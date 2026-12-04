@@ -2,6 +2,17 @@ import ForcedRay
 
 namespace ForcedRay
 
+/-- Bits 0,1,2,3 record L₁,R₁,L₂,R₂. Thus 1100,0111,1011 encode 3,14,13. -/
+def crossesAt (a b bit : Nat) : Bool :=
+  (a.testBit bit && b.testBit (bit+1)) || (b.testBit bit && a.testBit (bit+1))
+
+theorem sixUnorderedCases (a b : Nat) (ha : a = 3 ∨ a = 14 ∨ a = 13)
+    (hb : b = 3 ∨ b = 14 ∨ b = 13) :
+    (crossesAt a b 0 || crossesAt a b 2) = true := by
+  rcases ha with rfl | rfl | rfl <;> rcases hb with rfl | rfl | rfl <;> decide
+
+#print axioms sixUnorderedCases
+
 private def Hits {Ray : Type} (p : Ray → Prop) (b : Fin 6 → Ray) := ∃ i, p (b i)
 
 /-- The three deposited bit strings all imply this weaker condition. -/

@@ -297,8 +297,8 @@
       "status": "LOCAL",
       "claim_ids": ["MUB-28"],
       "title": "Two products of phase regions exclude a quartet on two Fourier–Diţă collars",
-      "holds_on": ["Pinned closed parameter tiles, 3/2000 componentwise collar and full five-phase ray cover", "Two-product hitting on every deposited candidate pairing and the certified normalized gap"],
-      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/coverage-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/edge-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/regions.json"],
+      "holds_on": ["Pinned closed parameter tiles, 3/2000 componentwise collar and either full ray cover; Fourier-centered 1/200 box uses its own five-phase replay", "Two-product hitting on every deposited candidate pairing and the certified normalized gap"],
+      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/box-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/fiber-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/coverage-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/edge-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/regions.json"],
       "depends_on": []
     },
     {

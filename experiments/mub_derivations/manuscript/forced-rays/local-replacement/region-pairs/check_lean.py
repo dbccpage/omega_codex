@@ -1,4 +1,4 @@
-"""Run the two logic proofs and the independent 32-direction numerical Lean replay."""
+"""Run the logic proofs and independent numerical Lean replays for both overlap certificates."""
 import argparse
 import json
 import os
@@ -46,22 +46,23 @@ def main():
                 endpoints = [v for interval in phase[1:] for v in interval]
                 labels.extend(struct.pack("<B10H", mask, *endpoints))
             stream = work/"labels.bin"
-            stream.write_bytes(labels)
             q = spec["gap"].split("/")[1]
-            command = [lean, "--run", str(HERE/"CheckDirections.lean"), str(stream), q]
-            run = subprocess.run(command, check=True, text=True, capture_output=True, cwd=repo, env=env)
             types = expected["types"]
             want = [expected["32_direction_ortho_edges"], expected["cliques"],
                     *(types.get(k, 0) for k in ("1100", "0111", "1011"))]
-            require(list(map(int, run.stdout.split())) == want, "Lean angular replay differs")
-            print(name, " ".join(map(str,want)), flush=True)
-            if name == "reflected":
-                # All labels on both sides would promise a gap even across a possibly unbiased pair.
-                labels[::21] = bytes([15])*len(rays)
+            for mode in ([], ["--boxes"]):
                 stream.write_bytes(labels)
-                bad = subprocess.run(command, text=True, capture_output=True, cwd=repo, env=env)
-                require(bad.returncode != 0 and "region gap unresolved" in bad.stderr,
-                        "Lean accepted the forged all-label product")
+                command = [lean, "--run", str(HERE/"CheckDirections.lean"), *mode, str(stream), q]
+                run = subprocess.run(command, check=True, text=True, capture_output=True, cwd=repo, env=env)
+                require(list(map(int, run.stdout.split())) == want, "Lean overlap replay differs")
+                print(name, "boxes" if mode else "directions", *want, flush=True)
+                if name == "reflected":
+                    bad_labels = bytearray(labels)
+                    bad_labels[::21] = bytes([15])*len(rays)
+                    stream.write_bytes(bad_labels)
+                    bad = subprocess.run(command, text=True, capture_output=True, cwd=repo, env=env)
+                    require(bad.returncode != 0 and "region gap unresolved" in bad.stderr,
+                            "Lean accepted the forged all-label product")
 
 
 if __name__ == "__main__":

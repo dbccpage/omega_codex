@@ -8,7 +8,7 @@
 
 **What the paper replaces.** The five-color checks use no clique enumeration, possible-unbiased graph or second-order edge tests on the three direct bin streams. The five whole-ball checks use the tighter normal-form enclosure and exhaustive exterior graphs. The two sets of bin counts are deliberately reported with their producer. Completion of the global forced-ray method, comparison against all earlier proof costs and priority of the construction are open.
 
-**Two Fourier–Diţă tiles.** Two products of label regions cover every candidate pairing on each of the reflected and near-Fourier tiles, including the closed entrywise collar of 3/2000. Their squared-overlap gaps are strictly greater than 1/40 and 1/64. The same 32 projections certify both gaps. A finite obstruction shows two products are necessary for the refined graph on each set of labels. Both full-cube traversals passed. [Two-page note, exact bounds and replay commands](region-pairs/README.md)
+**Two Fourier–Diţă tiles.** Two products of label regions cover every candidate pairing on each of the reflected and near-Fourier tiles, including the closed entrywise collar of 3/2000. Their squared-overlap gaps are strictly greater than 1/40 and 1/64. Six signature cases and square-root-free triangle bounds certify both gaps. A four-dimensional projected replay covers each original tile. The 1/200 Fourier-centered box extends the near result to the collared square $[-1/2048,1/2048]^2$. A finite obstruction shows two products are necessary for the refined graph on each set of labels. Both full-cube traversals passed. [Two-page note, exact bounds and replay commands](region-pairs/README.md)
 
 ## Portable replay
 

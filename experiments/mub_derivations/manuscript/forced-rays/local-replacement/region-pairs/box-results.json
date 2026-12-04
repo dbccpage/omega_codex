@@ -1,0 +1,103 @@
+{
+  "sine_endpoint_lower_bound": "9882592097351797444305555732582217/6442450944000000000000000000000000000",
+  "tiles": {
+    "near_fourier": {
+      "all_candidate_pairings": 48205,
+      "candidate_types": {
+        "0111": 160,
+        "1011": 64,
+        "1100": 86
+      },
+      "disjoint_candidate_pairings": 24967,
+      "distinct_candidate_pairings": 47895,
+      "distinct_label_pairs": 129,
+      "midpoint": {
+        "above": 7,
+        "below": 82,
+        "unresolved": 40
+      },
+      "orthogonality_edges": 644,
+      "outside_label_distance_turns": "5/24",
+      "product_instances": 129,
+      "product_minima": [
+        {
+          "gap_at_least": "45624215/2415919104",
+          "labels": [
+            23,
+            15
+          ]
+        },
+        {
+          "gap_at_least": "1264927349/77309411328",
+          "labels": [
+            67,
+            31
+          ]
+        }
+      ],
+      "triangles": {
+        "above": 39,
+        "below": 90
+      }
+    },
+    "reflected": {
+      "all_candidate_pairings": 78,
+      "candidate_types": {
+        "0111": 9,
+        "1100": 3
+      },
+      "disjoint_candidate_pairings": 59,
+      "distinct_candidate_pairings": 66,
+      "distinct_label_pairs": 45,
+      "midpoint": {
+        "above": 17,
+        "below": 27,
+        "unresolved": 23
+      },
+      "orthogonality_edges": 212,
+      "outside_label_distance_turns": "155/1536",
+      "product_instances": 67,
+      "product_minima": [
+        {
+          "gap_at_least": "1068952325/25769803776",
+          "labels": [
+            24,
+            39
+          ]
+        },
+        {
+          "gap_at_least": "170354417/6442450944",
+          "labels": [
+            17,
+            27
+          ]
+        }
+      ],
+      "triangles": {
+        "above": 19,
+        "below": 48
+      }
+    }
+  },
+  "unordered_type_pairs": {
+    "0111/0111": [
+      2
+    ],
+    "0111/1011": [
+      1,
+      2
+    ],
+    "1011/1011": [
+      2
+    ],
+    "1100/0111": [
+      1
+    ],
+    "1100/1011": [
+      1
+    ],
+    "1100/1100": [
+      1
+    ]
+  }
+}

@@ -6,6 +6,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from box_products import midpoint_test, vertex_bounds, vertices
 from region_pairs import (
     KIT, ROOT, UNIT, candidates, check_pairings, cos_point, cosine, overlap_table,
     possible, read_tile, region_gaps, rule_out_one_product,
@@ -57,6 +58,26 @@ class RegionChecks(unittest.TestCase):
     def test_omitting_a_product_is_detected(self):
         with self.assertRaisesRegex(ValueError, "unexpected basis signature"):
             check_pairings(self.cands, [self.spec["regions"][0], [[],[]]])
+
+    def test_triangle_gap_includes_both_signs(self):
+        same = [(0,0)]*6
+        opposite = [(0,0),(512,512)]*3
+        self.assertEqual(vertex_bounds(same), (36,36))
+        self.assertEqual(vertex_bounds(opposite), (0,0))
+        self.assertEqual(midpoint_test(opposite, Fraction(1,6)), "unresolved")
+        self.assertEqual(midpoint_test(same, Fraction(1,40)), "above")
+        with self.assertRaisesRegex(ValueError, "positive cosine"):
+            vertices(-256,256)
+
+    def test_tangent_vertex_uses_multiaffine_value(self):
+        # Five phases zero, one free arc: Q=26+10 cos(t), including at its two endpoints.
+        d = [(0,0)]*5 + [(-128,128)]
+        lo, hi = vertex_bounds(d)
+        self.assertLess(lo, 34)
+        self.assertGreater(lo, 33)
+        self.assertTrue(36 < hi < 41)
+        # The tangent vertex is (√2,0); the squared sum there would exceed 41.
+        self.assertTrue(40 < hi < Fraction(40143,1000))
 
     def test_single_product_obstruction_needs_possible_edges(self):
         left, right = (self.spec[k] for k in ("single_product_left_cliques","single_product_right_cliques"))

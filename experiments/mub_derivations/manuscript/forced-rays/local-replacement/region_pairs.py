@@ -146,16 +146,22 @@ def region_gaps(table, regions, eta):
     return minima
 
 
+TYPES = ("1100", "0111", "1011")
+
+
+def product_choices(a, b):
+    return tuple(k // 2 + 1 for k in (0, 2)
+                 if a[k] == b[k+1] == "1" or b[k] == a[k+1] == "1")
+
+
 def check_pairings(cand, regions):
     signatures = ["".join("1" if set(c).intersection(side) else "0"
                           for sides in regions for side in sides) for c in cand]
-    require(set(signatures) <= {"1100", "0111", "1011"}, "unexpected basis signature")
-    checks = 0
-    for a, b in combinations_with_replacement(signatures, 2):
-        require(any((a[k] == b[k+1] == "1" or b[k] == a[k+1] == "1") for k in (0, 2)),
-                "candidate pair misses both products")
-        checks += 1
-    return dict(sorted(Counter(signatures).items())), checks
+    require(set(signatures) <= set(TYPES), "unexpected basis signature")
+    for a, b in combinations_with_replacement(TYPES, 2):
+        require(product_choices(a, b), "signature pair misses both products")
+    n = len(cand)
+    return dict(sorted(Counter(signatures).items())), n * (n + 1) // 2
 
 
 def rule_out_one_product(cand, unb, left, right):
