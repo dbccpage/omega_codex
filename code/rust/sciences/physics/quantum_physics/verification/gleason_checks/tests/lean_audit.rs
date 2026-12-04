@@ -621,6 +621,86 @@ fn sphere_move_keeps_logical_keys_and_verifies_current_bytes_and_imports() {
     assert!(pins(&root).unwrap_err().0.contains("duplicate field"));
 }
 
+fn move_continuum_sources(root: &Path) -> PathBuf {
+    let directory = "fm/lean/sciences/physics/quantum";
+    let target = root.join(directory);
+    std::fs::create_dir_all(&target).unwrap();
+    let mut moves = serde_json::Map::new();
+    for name in ["GleasonContinuumShadow.lean", "GleasonContinuumDevelopment.lean"] {
+        let key = format!("lean4/{name}");
+        let current = format!("{directory}/{name}");
+        std::fs::rename(root.join(&key), root.join(&current)).unwrap();
+        moves.insert(key, json!(current));
+        moves.insert(format!("fm/lean/{name}"), json!(current));
+    }
+    std::fs::write(root.join("dag/derivations/lean_receipt_relocations.json"), serde_json::to_vec(&moves).unwrap()).unwrap();
+    target
+}
+
+#[test]
+fn continuum_audit_and_operational_receipts_require_the_registered_sources() {
+    use tfqm_gleason_checks::{development, receipt::Receipt, shadow};
+    let root = make_root(&MODULE_SOURCE);
+    let historical = expectation(&root);
+    let expected = Receipt::Shadow.render(&root).unwrap();
+    let current = move_continuum_sources(&root);
+    assert_eq!(expectation(&root), historical);
+    assert!(verify(&root, &good_output(), &historical).unwrap().is_empty());
+    assert_eq!(Receipt::Shadow.render(&root).unwrap(), expected);
+    let reference = root.join("shadow.json");
+    std::fs::write(&reference, expected).unwrap();
+    let file = current.join("GleasonContinuumShadow.lean");
+    let original = std::fs::read(&file).unwrap();
+    std::fs::write(&file, [original.as_slice(), b"\n-- changed edition\n"].concat()).unwrap();
+    assert!(Receipt::Shadow.check_against(&root, &reference).unwrap_err().0.contains("drifted"));
+    let flat = root.join("fm/lean/GleasonContinuumShadow.lean");
+    std::fs::write(&flat, &original).unwrap();
+    assert!(shadow::verify_all(&root).unwrap_err().0.contains("conflicting continuum source bytes"));
+    std::fs::write(root.join(shadow::LEAN_MODULE), original).unwrap();
+    std::fs::remove_file(&file).unwrap();
+    assert!(shadow::verify_all(&root).unwrap_err().0.contains("missing fm/lean/sciences/physics/quantum"));
+    let development_path = current.join("GleasonContinuumDevelopment.lean");
+    std::fs::write(&development_path, [0xff]).unwrap();
+    assert!(development::part_f(&root).unwrap_err().0.contains("utf-8"));
+    std::fs::rename(development_path, root.join(development::LEAN_MODULE)).unwrap();
+    assert!(Receipt::Development.build(&root).unwrap_err().0.contains("missing fm/lean/sciences/physics/quantum"));
+}
+
+#[test]
+fn historical_spine_checks_the_development_edition_that_its_output_omits() {
+    use tfqm_gleason_checks::{development, receipt::{find_repo_root, Receipt}, spine};
+    let root = make_root(&MODULE_SOURCE);
+    let repo = find_repo_root(Path::new(env!("CARGO_MANIFEST_DIR"))).unwrap();
+    for key in [development::LEAN_MODULE, spine::LEAN_MODULE] {
+        std::fs::copy(codex_check_common::recorded_lean_path(&repo, key), root.join(key)).unwrap();
+    }
+    let producer = expectation(&root);
+    let physical = move_continuum_sources(&root).join("GleasonContinuumDevelopment.lean");
+    let original = std::fs::read(&physical).unwrap();
+    let changed = [original.as_slice(), b"\n-- edition tested by a different producer\n"].concat();
+    std::fs::write(&physical, &changed).unwrap();
+    // Independent producers can use an edited source that passes the Part F checks.
+    assert!(spine::five_node_synthesis(&root).is_ok());
+    import_tfqm_project(&root);
+    let sheet = root.join("dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json");
+    std::fs::create_dir_all(sheet.parent().unwrap()).unwrap();
+    let check = || spine::five_node_synthesis(&root);
+    assert!(check().unwrap_err().0.contains("missing producer audit"));
+    let mut edited_sheet = producer.clone();
+    edited_sheet["pins"][development::LEAN_MODULE] = json!(hex::encode(Sha256::digest(&changed)));
+    std::fs::write(root.join(EXPECTATION), serde_json::to_vec(&edited_sheet).unwrap()).unwrap();
+    std::fs::write(&sheet, serde_json::to_vec(&producer).unwrap()).unwrap();
+    assert!(check().unwrap_err().0.contains("stale TFQM producer pin"));
+    let stored = Receipt::Development.default_path(&repo);
+    assert!(Receipt::Development.check_against(&root, &stored).unwrap_err().0.contains("drifted"));
+    std::fs::write(physical, original).unwrap();
+    assert!(check().is_ok());
+    let mut wrong_family = producer;
+    wrong_family["schema_version"] = json!("unrelated");
+    std::fs::write(sheet, serde_json::to_vec(&wrong_family).unwrap()).unwrap();
+    assert!(check().unwrap_err().0.contains("invalid TFQM producer audit"));
+}
+
 #[test]
 fn malformed_dotted_identifiers_fail() {
     for bad in ["theorem .a : True := trivial\n", "theorem a. : True := trivial\n", "theorem a..b : True := trivial\n"] {

@@ -57,30 +57,37 @@ class CosmosAuditTests(unittest.TestCase):
         libraries = tomllib.loads(config.decode())["lean_lib"]
         aggregate = next(lib for lib in libraries if lib["name"] == "SpineReferences")
         self.assertEqual(aggregate["defaultFacets"], ["extraDep"])
-        self.assertEqual(aggregate["needs"], ["SpineReferenceModules", "+GleasonRationalPlane", "GleasonSpheres"])
+        self.assertEqual(aggregate["needs"], ["SpineReferenceModules", "+GleasonRationalPlane", "GleasonSpheres", "GleasonContinuum"])
         old = tomllib.loads(before_quantum_placement(config).decode())["lean_lib"]
         old_spine = next(lib for lib in old if lib["name"] == "SpineReferences")
         new_spine = next(lib for lib in libraries if lib["name"] == "SpineReferenceModules")
         spheres = next(lib for lib in libraries if lib["name"] == "GleasonSpheres")
+        continuum = next(lib for lib in libraries if lib["name"] == "GleasonContinuum")
         self.assertEqual(len(old_spine["roots"]), 437)
-        self.assertEqual(set(old_spine["roots"]), {*new_spine["roots"], "GleasonRationalPlane", *spheres["roots"]})
+        self.assertEqual(set(old_spine["roots"]),
+                         {*new_spine["roots"], "GleasonRationalPlane", *spheres["roots"], *continuum["roots"]})
         with self.assertRaisesRegex(ValueError, "SpineReferences"):
             before_quantum_placement(config.replace(
                 b'"SpineReferenceModules", "+GleasonRationalPlane"', b'"SpineReferenceModules"'
             ))
 
-    def test_sphere_imports_resolve_to_one_original_proof_in_both_packages(self):
+    def test_mathlib_gleason_imports_resolve_to_one_original_proof_in_both_packages(self):
         repository = PACKAGE.parents[1]
         readout = repository / "lean4/TfqmBornReadout"
-        sphere_names = {"GleasonRealSphere", "GleasonComplexSphere"}
+        homes = {
+            "GleasonRealSphere": ("GleasonSpheres", "Math/QuantumInfo"),
+            "GleasonComplexSphere": ("GleasonSpheres", "Math/QuantumInfo"),
+            "GleasonContinuumShadow": ("GleasonContinuum", "sciences/physics/quantum"),
+            "GleasonContinuumDevelopment": ("GleasonContinuum", "sciences/physics/quantum"),
+        }
         for project in (PACKAGE, readout):
             config = tomllib.loads((project / "lakefile.toml").read_text())
-            for module in sphere_names:
+            for module, (library, source_root) in homes.items():
                 with self.subTest(project=project, module=module):
                     filename = module + ".lean"
-                    physical = "Math/QuantumInfo/" + filename
+                    physical = source_root + "/" + filename
                     owners = [lib for lib in config["lean_lib"] if lake_builds_module(lib, module)]
-                    self.assertEqual([lib["name"] for lib in owners], ["GleasonSpheres"])
+                    self.assertEqual([lib["name"] for lib in owners], [library])
                     location = lake_sources(project, owners)[module].resolve()
                     self.assertEqual(location, PACKAGE / physical)
                     self.assertEqual(module_name(physical), module)
@@ -111,6 +118,22 @@ class CosmosAuditTests(unittest.TestCase):
         for module, dependency in (("GleasonGaussianBridge", "GleasonComplexSphere"),
                                    ("GleasonComplexSphere", "GleasonRealSphere")):
             self.assertIn("import " + dependency, without_comments(owners[module].read_text()).splitlines())
+
+    def test_continuum_imports_use_the_pinned_born_readout_project(self):
+        repository = PACKAGE.parents[1]
+        project = repository / "lean4/TfqmBornReadout"
+        config = tomllib.loads((project / "lakefile.toml").read_text())
+        self.assertNotIn("GleasonContinuum", config["defaultTargets"])
+        self.assertEqual(scoped_sources(PACKAGE, ["QuantumPhysics"]),
+                         {"fm/lean/sciences/physics/quantum/GleasonRationalPlane.lean"})
+        owners = lake_sources(project, config["lean_lib"])
+        expected = scoped_sources(project, config["defaultTargets"])
+        for module in ("GleasonContinuumShadow", "GleasonContinuumDevelopment"):
+            source = owners[module].resolve().relative_to(repository).as_posix()
+            self.assertNotIn(source, expected)
+            expected.add(source)
+            self.assertEqual(scoped_sources(project, ["+" + module]), expected)
+        self.assertEqual(scoped_sources(project, ["GleasonContinuum"]), expected)
 
     def test_standalone_math_keeps_its_quantum_info_module_names(self):
         math = PACKAGE / "Math"
