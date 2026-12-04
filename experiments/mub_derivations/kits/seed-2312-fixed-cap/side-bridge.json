@@ -1,0 +1,90 @@
+{
+  "tree_digest": "51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc",
+  "identities": {
+    "side_trace_terms": 79,
+    "side_product_terms": 811,
+    "corner_invariant_terms": [
+      31,
+      31,
+      205
+    ]
+  },
+  "geometry": {
+    "seed": 2312,
+    "scope": "all",
+    "splits": 1,
+    "cells_contained": 16,
+    "whole_ball_side_branches": 32,
+    "parent_side_overlaps": 32,
+    "center_side_roots": 32,
+    "center_unitary_completions": 16,
+    "normal_form_leaves_replayed": 0
+  },
+  "actual_signature_imaginary_signs": {
+    "0000": [
+      -1,
+      1
+    ],
+    "0001": [
+      -1,
+      1
+    ],
+    "0010": [
+      -1,
+      1
+    ],
+    "0011": [
+      -1,
+      1
+    ],
+    "0100": [
+      -1,
+      1
+    ],
+    "0101": [
+      -1,
+      1
+    ],
+    "0110": [
+      -1,
+      1
+    ],
+    "0111": [
+      -1,
+      1
+    ],
+    "1000": [
+      -1,
+      1
+    ],
+    "1001": [
+      -1,
+      1
+    ],
+    "1010": [
+      -1,
+      1
+    ],
+    "1011": [
+      -1,
+      1
+    ],
+    "1100": [
+      -1,
+      1
+    ],
+    "1101": [
+      -1,
+      1
+    ],
+    "1110": [
+      -1,
+      1
+    ],
+    "1111": [
+      -1,
+      1
+    ]
+  },
+  "flat_corner_dependency": "CWT W_zero + F_valid + flat_of_W at ab10f340"
+}
