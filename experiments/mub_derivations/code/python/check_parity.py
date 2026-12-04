@@ -11,33 +11,52 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
-import classification_records
-import circle_cover
 import ct_seed_geometry as geometry
-import exceptional
 import family_bounds
 from mub_invariant_systems import CANONICAL, COLLECTION, available_homes, command
-import quaternionic_obstructions
 import reference
 
 
+RETIRED_REPORTS = COLLECTION / "evidence/rust-replacement-parity.json"
+CLASSIFICATION_EVIDENCE = COLLECTION / "evidence/classification"
+CLASSIFICATION_INPUTS = ("balls.tsv", "fourier-shell.json", "seed-summary.json", "jaswal-assembly-lists.zip")
+CIRCLE_CERTIFICATE = COLLECTION / "lean4/MUB/v_eq_iu_compact_cover.json"
+QUATERNIONIC_ARCHIVES = {"fixed-pair": "fixed-pair-v1.4.zip", "regular": "quaternionic-regular.zip"}
+
+
+def retired_job(arguments):
+    if arguments[:2] == ["quaternionic-obstructions", "--mode"] and len(arguments) >= 3:
+        return " ".join(arguments[:3])
+    return arguments[0]
+
+
+def expected_report(arguments):
+    reports = json.loads(RETIRED_REPORTS.read_bytes())["reports"]
+    job = retired_job(arguments)
+    if job in reports:
+        return reports[job], "pinned parity report"
+    return reference.report(arguments), "Python"
+
+
 def compare(arguments):
-    expected = reference.report(arguments)
+    expected, source = expected_report(arguments)
     for home in available_homes():
         output = subprocess.check_output([*command(home), *arguments])
         actual = json.loads(output)
         if json.dumps(actual, sort_keys=True) != json.dumps(expected, sort_keys=True):
-            raise ValueError(f"{arguments}: {home} Rust {actual!r} differs from Python {expected!r}")
+            raise ValueError(f"{arguments}: {home} Rust {actual!r} differs from {source} {expected!r}")
     print("PASS", arguments[0])
 
 
 def reject(arguments):
-    try:
-        reference.report(arguments)
-    except (ValueError, ZeroDivisionError):
-        pass
-    else:
-        raise ValueError(f"Python accepted {arguments}")
+    reports = json.loads(RETIRED_REPORTS.read_bytes())["reports"]
+    if retired_job(arguments) not in reports:
+        try:
+            reference.report(arguments)
+        except (ValueError, ZeroDivisionError):
+            pass
+        else:
+            raise ValueError(f"Python accepted {arguments}")
     for home in available_homes():
         proc = subprocess.run([*command(home), *arguments], capture_output=True)
         if proc.returncode != 1 or proc.stdout or not proc.stderr.strip():
@@ -138,11 +157,11 @@ def check_geometry():
 
 
 def check_records():
-    compare(["classification-records"])
+    compare(["classification-records", str(CLASSIFICATION_EVIDENCE)])
     with TemporaryDirectory() as temp:
         folder = Path(temp)
-        for name in classification_records.DIGESTS:
-            shutil.copyfile(classification_records.EVIDENCE / name, folder / name)
+        for name in CLASSIFICATION_INPUTS:
+            shutil.copyfile(CLASSIFICATION_EVIDENCE / name, folder / name)
         table = folder / "balls.tsv"
         lines = table.read_bytes().splitlines(keepends=True)
         table.write_bytes(b"".join([lines[0], lines[2], *lines[2:]]))
@@ -155,7 +174,7 @@ def check_records():
         account["account"]["shell_tested"] -= 1
         shell.write_text(json.dumps(account))
         reject(["classification-records", temp])
-        shutil.copyfile(classification_records.EVIDENCE / shell.name, shell)
+        shutil.copyfile(CLASSIFICATION_EVIDENCE / shell.name, shell)
         archive_path = folder / "jaswal-assembly-lists.zip"
         with ZipFile(archive_path) as source:
             members = {name: source.read(name) for name in source.namelist()}
@@ -170,8 +189,8 @@ def check_records():
 
 
 def check_circle_cover():
-    compare(["circle-cover-bounds", str(circle_cover.CERT)])
-    raw = circle_cover.CERT.read_bytes()
+    compare(["circle-cover-bounds", str(CIRCLE_CERTIFICATE)])
+    raw = CIRCLE_CERTIFICATE.read_bytes()
     with TemporaryDirectory() as temp:
         path = Path(temp) / "changed.json"
         for original, changed in ((b'"t_lo_num":"-1"', b'"t_lo_num":"0"'),
@@ -242,7 +261,7 @@ def main():
         with TemporaryDirectory() as temp:
             directory = Path(temp) / "kits"
             directory.mkdir()
-            name = quaternionic_obstructions.ARCHIVES[mode][0]
+            name = QUATERNIONIC_ARCHIVES[mode]
             damaged = bytearray((family_bounds.KITS / name).read_bytes())
             damaged[len(damaged)//2] ^= 1
             (directory / name).write_bytes(damaged)
@@ -251,8 +270,9 @@ def main():
     compare(["frame-potential"])
     for job in ("exceptional-corners", "balanced-words", "tao-cross-ratios", "product-ceilings", "quadrant", "center-locus"):
         compare([job])
+    chart = json.loads(RETIRED_REPORTS.read_bytes())["control_inputs"]["tao_chart"]
     rephased = [[x + 7*r - 11*c + 24*(r*c-9) for c, x in enumerate(row)]
-                for r, row in enumerate(exceptional.TAO_CHART)]
+                for r, row in enumerate(chart)]
     compare(["tao-cross-ratios", json.dumps(rephased)])
     rephased[3][4] += 1
     for bad in (["tao-cross-ratios", json.dumps(rephased)], ["tao-cross-ratios", "[[]]"],

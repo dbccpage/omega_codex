@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None
 
-[Unified Monograph](paper.md) · [28-Claim Ledger](paper_claim_ledger.md) · [Machine-Readable DAG](mub_derivations_dag.json) · [Attribution & Licenses](ATTRIBUTION_AND_LICENSES.md) · [Classification Dissection DAG](../product_paper_ripper/mub6_classification/2_dag.json) · [Historical `mub6` Roadmap](mub6/research/mub6_roadmap.md)
+[Unified Monograph](paper.md) · [28-Claim Ledger](paper_claim_ledger.md) · [Machine-Readable DAG](derivations_dag.json) · [Attribution & Licenses](ATTRIBUTION_AND_LICENSES.md) · [Classification Dissection DAG](../product_paper_ripper/mub6_classification/2_dag.json) · [Historical `mub6` Roadmap](mub6/research/mub6_roadmap.md)
 
 This document records the dependency graph of the `experiments/mub_derivations` research program after the merge of PRs [#848](https://github.com/dbccpage/omega_codex/pull/848), [#881](https://github.com/dbccpage/omega_codex/pull/881), [#892](https://github.com/dbccpage/omega_codex/pull/892), [#900](https://github.com/dbccpage/omega_codex/pull/900), [#901](https://github.com/dbccpage/omega_codex/pull/901), and [#903](https://github.com/dbccpage/omega_codex/pull/903) for the M5 edition. The baseline at `436db19bbf4a` includes the [three-seed replay](https://github.com/dbccpage/omega_codex/pull/943) and the [fourth seed and eight-ray Fourier proof](https://github.com/dbccpage/omega_codex/pull/945). Every node states what has been certified in Lean 4 (`v4.33.0`, 20 core-only `MUB.*` roots with `538` public theorems and standard Lean kernel `axioms` $\subseteq \{\text{propext}, \text{Classical.choice}, \text{Quot.sound}\}$), zero-float Rust, and exact Python, the **terms** (`holds_on`) on which each result has force, and the remaining steps required to establish $N(6) = 3$ ($N(6) < 4$) independently in this repository and extract `mub_derivations` into a standalone dual-language repository.
 
@@ -71,7 +71,7 @@ flowchart TD
     subgraph S5["5. Standalone Dual-Repo Refactoring & Pre-Open Compliance"]
         REF_M5["REFAC-00: Unified Monograph, 25-Claim Ledger & 429-Row Disposition (M5) [COMPLETE]"]
         REF_DECOMP["REFAC-01: Decompose & Eliminate 0_, 1_, 2_ Folders into Clean mub_derivations Layout [COMPLETE]"]
-        REF_PARITY["REFAC-02: Standalone Rust and Lean + independent Rust/Python calculations [PARTIAL]"]
+        REF_PARITY["REFAC-02: Standalone Rust and Lean with verified Python retirements [PARTIAL]"]
         REF_WEB["REFAC-03: Literature Radar & JoeyT1994/NoFourMUBS MIT Notice [CODEX PROMPT 3]"]
     end
 
@@ -79,11 +79,11 @@ flowchart TD
     CT_ACC --> NEXT_CT1
     NEXT_CT1 --> NEXT_CT2
     NEXT_CT2 --> NEXT_CT3
-    NEXT_CT3 --> N_EXH
+    NEXT_CT3 --> CT_CHAIN["CWT cover and exclusion on every chart"] --> N_EXH
 
     N_TWOCIRC --> J_PART
     J_PART --> OPT_J1
-    OPT_J1 -.-> N_EXH
+    OPT_J1 -.-> J_CHAIN["Jaswal reduction and exclusion on every class"] -.-> N_EXH
 
     N_EXC --> W_ENG
     W_ENG --> NEXT_W1
@@ -138,11 +138,11 @@ flowchart TD
 | `OPT-J-1` | Route J (Backup) | `DEFERRED` | Replay Jaswal's `8,630` seed cover records, local descent lemmas (`J-cover`), and order-3 clock characterization (`J-clock`). **Deferred** unless Route CT encounters an obstruction, because a single verified classification settles `GOAL-EXH`. | `J-01` |
 | `W-01` | Route W (Internal) | `CERTIFIED` | Standalone Apache-2.0 zero-float interval certifier [`mub_n6_cover`](../../code/rust/math/mub_n6_cover/src/lib.rs) + isolated Lean reflection package [`MUBN6Full.lean`](../../fm/lean/MUB/MUBN6Full.lean) + six-seed `DitaTorus` replay receipt (`MUB-10`, `MUB-25`). | `DAG-05` |
 | `NEXT-W-1` | Route W (Internal) | `OPEN` | Close Roadmap `G1` (the coverage reduction from arbitrary complex Hadamard pairs $(H_1, H_2)$ in $\mathbb C^6$ to the parameterized Diţă / Karlsson domain plus exceptional corners) and emit a complete `CoverCertificate` checked by `MUBN6Full` in Lean. | `W-01` |
-| RAY-SEEDS | Forced rays | LOCAL | Each of the five whole-ball graphs has zero outside six-cliques. Three color certificates also work on the original atlas bin streams. [Five-seed replay](manuscript/forced-rays/local-replacement/README.md) [MUB-26 receipts](kits/seed-2312-fixed-cap/README.md) | CWT whole-seed enclosures |
+| RAY-SEEDS | Forced rays | LOCAL | Each of the five whole-ball graphs has zero outside six-cliques. Two completing bases therefore have a cross overlap greater than $1/4$. Three color certificates also work on the original atlas bin streams. [Five-seed replay](manuscript/forced-rays/local-replacement/README.md) [MUB-26 receipts](kits/seed-2312-fixed-cap/README.md) | CWT whole-seed enclosures |
 | RAY-FOURIER | Forced rays | LOCAL | Eight rays hit all 16 Fourier completions. Every mutual squared overlap avoids 1/6. [MUB-27 replay](kits/fourier-eight-rays/README.md) | Grassl’s Theorem 2 |
-| RAY-TILES | Forced rays | LOCAL | Both closed tiles have projected four-dimensional ray covers and square-root-free overlap certificates. Two products are necessary for the specified finite graphs. [MUB-28 replay](manuscript/forced-rays/local-replacement/region-pairs/README.md) | Pinned reflected and near-Fourier label covers |
+| RAY-TILES | Forced rays | LOCAL | Both closed tiles have projected four-dimensional ray covers and square-root-free overlap certificates. Two products are necessary and sufficient on each refined 64-direction graph. [MUB-28 replay](manuscript/forced-rays/local-replacement/region-pairs/README.md) | Pinned reflected and near-Fourier label covers |
 | NEXT-RAY-COVER | Forced rays | OPEN | Prove that some transition of every hypothetical quartet lands in a certified chart. [Conditional landing theorem](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean) | RAY-SEEDS, RAY-FOURIER, RAY-TILES |
-| `GOAL-EXH` | Convergence Gate | `OPEN_GATE` | **Exhaustive Triplet / Nonextension Coverage (`MUB-03`):** Satisfied as soon as one of `NEXT-CT-3`, `NEXT-W-1`, `OPT-J-1` or `NEXT-RAY-COVER` supplies an exhaustive argument on in-repo receipts. The direct route can cover one transition per hypothetical quartet. A classification route must exclude quartets in each class. | `NEXT-CT-3` *or* `NEXT-W-1` *or* `OPT-J-1` *or* `NEXT-RAY-COVER` |
+| **GOAL-EXH** | Convergence gate | OPEN | A complete route supplies both exhaustive coverage of its comparison class and exclusion on that class. The direct route can certify one transition per hypothetical quartet. | GOAL-CT-CHAIN, NEXT-W-1, GOAL-J-CHAIN, or NEXT-RAY-COVER |
 | `GOAL-N6-EQ-3` | Main complex dimension-six target | `TARGET` | The construction supplies three bases. A complete quartet exclusion supplies the upper bound. A quantitative global floor requires separate bounds and attainment. | `DAG-01`, `GOAL-EXH` |
 
 ### 3.3 Companion Frontiers (`H6-*`, `D10-*`) and Standalone Dual-Repo Track (`REFAC-*`)
@@ -157,3 +157,7 @@ flowchart TD
 | `REFAC-01` | Dual-Repo Architecture | `COMPLETE` | Recovered all 429 M5 entries and all 607 historical PIN entries from the topical collection. [Edition checker](inventory/check_decomposition_bijection.py) |
 | `REFAC-02` | Dual-Repo Architecture | `PARTIAL` | The standalone Rust and Lean packages build outside Omega. Independent Python matches both Rust homes on the isolated wall and locus, three family archives, the finite bridge, Jaswal A.2, classification indices, the quaternionic catalog and 40,922 equal-sign circle scalar bounds. Remaining work includes the complete T1 center Gram bridge, circle matrix-witness regeneration in Python, the Diţă cover engine and historical numerical searches. [Paired calculations](code/python/check_parity.py) · [Source mirror](inventory/check_dual_home_parity.py) |
 | `REFAC-03` | Literature and licenses | `COMPLETE` | [December radar](docs/literature_radar_2026_12.md) records the upstream releases, version and license checks. |
+
+### Local certificate and shortest open route
+
+The exact box hit on seeds 1912, 1923, 2206, 2312 and 2343 supplies cross overlap greater than $1/4$. Both projected covers have feasible denominator $D>8$. Both displayed products are edge-free on each refined 64-direction graph. The remaining global step of this route is universal landing for a single transition of every hypothetical quartet in a certified chart, with the shared intermediate-basis gauge. The CWT and Jaswal routes each require a complete reduction together with nonextension on every case the reduction uses. [Machine-readable terms and dependencies](derivations_dag.json)

@@ -53,6 +53,7 @@ groups:
     - "code/rust/math/mub_n6_cover/src/interval.rs"
     - "code/rust/math/mub_n6_cover/src/lib.rs"
   "Program interface and parity checks":
+    - "experiments/mub_derivations/code/rust/local-witness/main.rs"
     - "experiments/mub_derivations/code/rust/mub_invariant_systems.rs"
     - "experiments/mub_derivations/code/rust/mub_math/agreement.rs"
     - "experiments/mub_derivations/code/rust/mub_math/archive_io.rs"
@@ -460,4 +461,5 @@ groups:
     - "code/rust/wdp_engine/tests/derivation_controls/plan_qp_10.rs"
     - "code/rust/wdp_engine/tests/derivation_controls/plan_qp_c8.rs"
   "kits":
+    - "experiments/mub_derivations/kits/extremum-audit/circle/probe.rs"
     - "experiments/mub_derivations/kits/seed-2312-fixed-cap/graph_check.rs"

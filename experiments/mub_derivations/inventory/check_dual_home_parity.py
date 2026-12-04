@@ -107,6 +107,15 @@ def expected_files():
         files[HERE / "evidence/classification" / name] = records / name
     oracle = Path("MUB/Tests/CubeFibersOracle.lean")
     files[standalone / oracle] = LEAN / oracle
+    tracked = subprocess.check_output(
+        ["git", "ls-files", "-z", "--", "fm/lean/MUB"], cwd=ROOT).decode().split("\0")
+    for name in tracked:
+        if not name.endswith(".lean"):
+            continue
+        source = ROOT / name
+        relative = source.relative_to(bridge)
+        if standalone / "MUB" / relative not in files:
+            files[standalone / "reference/MUB" / relative] = source
     math = ROOT / "code/rust/math/mub"
     for source in math.rglob("*"):
         if source.is_file() and source.suffix in (".rs", ".txt", ".tsv"):
