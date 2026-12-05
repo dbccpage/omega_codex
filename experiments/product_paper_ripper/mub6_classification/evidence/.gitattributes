@@ -1,0 +1,8 @@
+# These deposited input bytes are authenticated and mirrored into the MUB replay.
+balls.tsv -text
+fourier-shell.json -text
+seed-summary.json -text
+jaswal-assembly-lists.zip -text
+b2312/LICENSE -text
+b2312/*.json -text
+b2312/leaves.tar -text

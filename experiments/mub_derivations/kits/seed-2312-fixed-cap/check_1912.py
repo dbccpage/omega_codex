@@ -8,6 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import fixed_cap
+from audit import receipt_directory
 
 
 def clique_count_and_intersection(adj):
@@ -48,7 +49,7 @@ def main():
          "b655ad35dcb9f5b90faa9525d1f233f7ebb73965c2ba4d7848d2a60081d2f113"),
     ]
     kit = Path(__file__).resolve().parent
-    narrow = [json.loads(line) for line in (kit / "neighbors-expanded.jsonl").read_text().splitlines()]
+    narrow = [json.loads(line) for line in (receipt_directory(kit) / "neighbors-expanded.jsonl").read_text().splitlines()]
     wide = json.loads((kit / "seed-1912-second-16.json").read_text())
     saved = {record["cell"]: record for record in [*narrow, wide]}
     saved_graphs = kit / "graphs"

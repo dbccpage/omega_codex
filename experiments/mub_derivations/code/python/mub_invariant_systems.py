@@ -23,7 +23,7 @@ def command(home=None):
         binary = os.environ.get("MUB_STANDALONE_SYSTEMS_BIN")
         if home is None and not binary:
             binary = os.environ.get("MUB_INVARIANT_SYSTEMS_BIN")
-        manifest, package = COLLECTION / "code/rust/Cargo.toml", "omega_mub_math"
+        manifest, package = COLLECTION / "code/Cargo.toml", "omega_mub_math"
     else:
         raise ValueError("MUB_RUST_HOME must be canonical or standalone")
     if binary:

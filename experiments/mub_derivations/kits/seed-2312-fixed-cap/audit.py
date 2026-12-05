@@ -94,19 +94,26 @@ def rust_count(adj, rust):
     return int(subprocess.check_output([rust, str(len(adj))], input=packed(adj)))
 
 
+def receipt_directory(folder):
+    if (folder / "parent.jsonl").is_file():
+        return folder
+    return folder.resolve().parents[1] / "docs" / "seed-2312-fixed-cap"
+
+
 def audit(folder, rust):
     if not __debug__:
         raise RuntimeError("run with Python assertions enabled")
-    parent = json.loads((folder / "parent.jsonl").read_text())
+    receipts = receipt_directory(folder)
+    parent = json.loads((receipts / "parent.jsonl").read_text())
     assert parent["cell"] == "parent"
     children = [
-        json.loads(s) for s in (folder / "fixed-cap.jsonl").read_text().splitlines()
+        json.loads(s) for s in (receipts / "fixed-cap.jsonl").read_text().splitlines()
     ]
     expected = ["".join(map(str, bits)) for bits in product((0, 1), repeat=4)]
     assert [r["cell"] for r in children] == expected
 
     neighbor_files = [
-        ([json.loads(s) for s in (folder / name).read_text().splitlines()], padding)
+        ([json.loads(s) for s in (receipts / name).read_text().splitlines()], padding)
         for name, padding in [("neighbors.jsonl", 0), ("neighbors-expanded.jsonl", 7)]
     ]
     widened = json.loads((folder / "seed-1912-second-16.json").read_text())

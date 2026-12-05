@@ -48,7 +48,7 @@ def validate_file(path, sha, size):
 
 
 def load_editions():
-    rows = [json.loads(line) for line in (PROJECT / "monograph_disposition.jsonl").read_bytes().splitlines()]
+    rows = [json.loads(line) for line in (PROJECT / "docs/monograph_disposition.jsonl").read_bytes().splitlines()]
     identities = sorted((r["path"], r["git_mode"], r["git_blob"], r["sha256"], r["bytes"]) for r in rows)
     if digest(json.dumps(identities, ensure_ascii=False, separators=(",", ":")).encode()) != M5_IDENTITIES:
         raise ValueError("Original M5 paths, modes or blob identities changed")

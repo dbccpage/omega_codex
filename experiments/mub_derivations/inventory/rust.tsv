@@ -76,10 +76,11 @@ code/rust/math/mub/isolated_locus.rs	dedicated code or tests	1085	mub	working tr
 code/rust/math/mub/isolated_wall.rs	dedicated code or tests	1	MUB	working tree	552780fdfc59d6c87286e67f692bccc4abf106ae688199d95db0d996a92b0a83	-	-
 code/rust/math/mub/jaswal_appendix_a2.rs	dedicated code or tests	4	Szöllősi	working tree	8b98d803a67f9c0bf601063e6ec5c5d01e5e0a14d49153677a3766dd0141f2bd	-	-
 code/rust/math/mub/lib.rs	dedicated code or tests	1	mutually unbiased	working tree	4155473646ce34b2c63c8f515cc68f2b74a4f41f79d8e6cfd81c721a4fd1b1d2	-	-
-code/rust/math/mub/n6_cover_cli.rs	dedicated code or tests	15	mub	working tree	0a8c0d4de590efe19c639bc4244c45e551b1fb516bfcb5a531d4b2438628064b	-	-
-code/rust/math/mub/n6_cover_lib.rs	dedicated code or tests	2	MUB	working tree	6172e384d22c021dbad438570b4a0a6f2afb9c5c5bb79de9cee48d181ee57939	-	-
+code/rust/math/mub/n6_cover_cli.rs	dedicated code or tests	15	mub	working tree	1724b52d35cfaa4ae45160271d794fd2391feb14a94b355ad35d7e69c1d4b634	-	-
+code/rust/math/mub/n6_cover_lib.rs	dedicated code or tests	2	MUB	working tree	a968b0048b696527978cbf4c71ad6916345b5a1ce65b92d8e44475372ba3f6da	-	-
 code/rust/math/mub/n6_cover_tree.rs	dedicated code or tests	939	MUB	working tree	7919dac9efcd43c406c509afd5389d6460001ed47a481052c898ecbef0dade3d	-	-
 code/rust/math/mub/n6_dita_torus_global.rs	dedicated code or tests	3	MUB	working tree	4550073e4a1760fdae8f010dd9bf8e399155d70907b03607dfcc2cd92ada7cb2	-	-
+code/rust/math/mub/n6_dita_witness.rs	dedicated code or tests	2	dita_torus	working tree	e6060ea9b86ae4adb1fcdc0f382517f00b59f0a64583d28b29f7db06a976b17c	-	-
 code/rust/math/mub/n6_hadamard.rs	dedicated code or tests	2	MUB	working tree	43f387cee727a52f17e79d71443ea868b3d42a685ac9de317b49ce0f41de8a03	-	-
 code/rust/math/mub/n6_interval.rs	dedicated code or tests	-	-	working tree	122d6f19b08f6f09673ebd054dea741f86916f491adf60099f732ec0380cf0fd	-	-
 code/rust/math/mub/openai_bridge.rs	dedicated code or tests	1	MUB	working tree	d3385ff4d4eecd4121035410a6dd51c8bcac7e553dbe002e31929501b6e16a52	-	-

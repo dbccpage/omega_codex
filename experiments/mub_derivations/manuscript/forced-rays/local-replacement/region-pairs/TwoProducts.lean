@@ -20,6 +20,36 @@ def TwoProductType {Ray : Type} (left right : Fin 2 → Ray → Prop) (b : Fin 6
   (Hits (left 0) b ∨ Hits (right 0) b) ∧
   ((Hits (left 0) b ∧ Hits (right 0) b) ∨ (Hits (left 1) b ∧ Hits (right 1) b))
 
+def selectProduct (b d : Bool) : Fin 2 := if b || d then 0 else 1
+
+/-- The bits report the first product's two hits. The side records supply indices. -/
+theorem oneBitProductWitness {Ray : Type} (left right : Fin 2 → Ray → Prop)
+    (b d : Fin 6 → Ray) (hb : TwoProductType left right b) (hd : TwoProductType left right d)
+    (bitB bitD : Bool)
+    (reportB : bitB = true ↔ Hits (left 0) b ∧ Hits (right 0) b)
+    (reportD : bitD = true ↔ Hits (left 0) d ∧ Hits (right 0) d) :
+    let p := selectProduct bitB bitD
+    ∃ i j, (left p (b i) ∧ right p (d j)) ∨ (right p (b i) ∧ left p (d j)) := by
+  dsimp
+  by_cases bothB : bitB = true
+  · rcases reportB.mp bothB with ⟨⟨i, hi⟩, ⟨k, hk⟩⟩
+    simp only [selectProduct, bothB, Bool.true_or, if_true]
+    rcases hd.1 with ⟨j, hj⟩ | ⟨j, hj⟩
+    · exact ⟨k, j, Or.inr ⟨hk, hj⟩⟩
+    · exact ⟨i, j, Or.inl ⟨hi, hj⟩⟩
+  · have falseB : bitB = false := Bool.eq_false_iff.mpr bothB
+    by_cases bothD : bitD = true
+    · rcases reportD.mp bothD with ⟨⟨j, hj⟩, ⟨k, hk⟩⟩
+      simp only [selectProduct, falseB, bothD, Bool.false_or, if_true]
+      rcases hb.1 with ⟨i, hi⟩ | ⟨i, hi⟩
+      · exact ⟨i, k, Or.inl ⟨hi, hk⟩⟩
+      · exact ⟨i, j, Or.inr ⟨hi, hj⟩⟩
+    · have falseD : bitD = false := Bool.eq_false_iff.mpr bothD
+      simp only [selectProduct, falseB, falseD, Bool.false_or, Bool.false_eq_true, if_false]
+      rcases hb.2.resolve_left (bothB ∘ reportB.mpr) with ⟨⟨i, hi⟩, _⟩
+      rcases hd.2.resolve_left (bothD ∘ reportD.mpr) with ⟨_, ⟨j, hj⟩⟩
+      exact ⟨i, j, Or.inl ⟨hi, hj⟩⟩
+
 theorem twoProductWitness {Ray : Type} (left right : Fin 2 → Ray → Prop)
     (b d : Fin 6 → Ray) (hb : TwoProductType left right b) (hd : TwoProductType left right d) :
     ∃ p i j, (left p (b i) ∧ right p (d j)) ∨ (right p (b i) ∧ left p (d j)) := by
@@ -41,6 +71,7 @@ theorem excludeWithTwoTypes {Ray : Type} (left right : Fin 2 → Ray → Prop)
   excludeWithRegionPairs left right ub sym safe b d (twoProductWitness left right b d hb hd)
 
 #print axioms twoProductWitness
+#print axioms oneBitProductWitness
 #print axioms excludeWithTwoTypes
 
 end ForcedRay

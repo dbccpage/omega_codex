@@ -52,16 +52,37 @@ theorem excludeQuartet {Ray Label : Type} (c : Certificate Ray Label)
 
 /-- If either orientation of a certified region pair hits both candidate bases,
     one cross overlap excludes unbiasedness. Use P = Fin 2 for two pairs. -/
-theorem excludeWithRegionPairs {Ray P : Type} (left right : P → Ray → Prop)
+theorem excludeWithRegionPairs {Ray P : Type} {d : Nat} (left right : P → Ray → Prop)
     (ub : Ray → Ray → Prop) (sym : ∀ x y, ub x y → ub y x)
     (safe : ∀ p x y, left p x → right p y → ¬ ub x y)
-    (B D : Fin 6 → Ray)
+    (B D : Fin d → Ray)
     (paired : ∃ p i j, (left p (B i) ∧ right p (D j)) ∨
                        (right p (B i) ∧ left p (D j))) :
     ¬ (∀ i j, ub (B i) (D j)) := by
   obtain ⟨p, i, j, h | h⟩ := paired
   · exact fun cross => safe p _ _ h.1 h.2 (cross i j)
   · exact fun cross => safe p _ _ h.2 h.1 (sym _ _ (cross i j))
+
+/-- An absent compatibility edge gives column indices in the original ordered
+    bases. The application supplies the label assignments and the meaning of `gap`. -/
+theorem crossGapOfCliques {Ray Label : Type} {d : Nat}
+    (ortho compatible : Label → Label → Prop)
+    (covers : Label → Ray → Prop) (gap : Ray → Ray → Prop)
+    (safe : ∀ a b x y, covers a x → covers b y → ¬ compatible a b → gap x y)
+    (excluded : ∀ a b : Fin d → Label,
+      (∀ i j, i ≠ j → ortho (a i) (a j)) →
+      (∀ i j, i ≠ j → ortho (b i) (b j)) → ¬ (∀ i j, compatible (a i) (b j)))
+    (B D : Fin d → Ray) (a b : Fin d → Label)
+    (hB : ∀ i, covers (a i) (B i)) (hD : ∀ i, covers (b i) (D i))
+    (oB : ∀ i j, i ≠ j → ortho (a i) (a j))
+    (oD : ∀ i j, i ≠ j → ortho (b i) (b j)) : ∃ i j, gap (B i) (D j) := by
+  apply Classical.byContradiction
+  intro noGap
+  apply excluded a b oB oD
+  intro i j
+  apply Classical.byContradiction
+  intro missing
+  exact noGap ⟨i, j, safe _ _ _ _ (hB i) (hD j) missing⟩
 
 /-- An existing cover can use a different local proof at selected indices. -/
 theorem replaceLocal {Point Index : Type} (region : Index → Point → Prop)
@@ -81,5 +102,6 @@ theorem capGap : 144 < 6 * 25 := by decide
 #print axioms hits
 #print axioms excludeQuartet
 #print axioms excludeWithRegionPairs
+#print axioms crossGapOfCliques
 #print axioms replaceLocal
 end ForcedRay

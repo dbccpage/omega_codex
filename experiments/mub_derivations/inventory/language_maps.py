@@ -6,10 +6,15 @@ import json
 from pathlib import Path
 import subprocess
 
+if __package__:
+    from .check_dual_home_parity import standalone_cover_path, standalone_math_path
+else:
+    from check_dual_home_parity import standalone_cover_path, standalone_math_path
+
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[1]
 EXPERIMENT = HERE.relative_to(ROOT).as_posix()
-DESTINATIONS = {"Rust": "code/rust", "Python": "code/python", "Lean": "lean4"}
+DESTINATIONS = {"Rust": "code/src", "Python": "code/python", "Lean": "lean4"}
 ENTRYPOINTS = {
     "Rust": "code/rust/sciences/physics/quantum_physics/mub/bin/mub_invariant_systems.rs",
     "Python": f"{EXPERIMENT}/code/python/mub_invariant_systems.py",
@@ -20,6 +25,16 @@ SUFFIXES = {".rs": "Rust", ".py": "Python", ".lean": "Lean"}
 
 def table(relative):
     return list(csv.DictReader(io.StringIO((ROOT / relative).read_text(encoding="utf-8")), delimiter="\t"))
+
+
+def rust_copies(groups):
+    for group, prefix, adapt in (
+        ("Repository MUB mathematics and certificate tests", "code/rust/math/mub", standalone_math_path),
+        ("Dimension-six cover verifier", "code/rust/math/mub", standalone_cover_path),
+    ):
+        for source in sorted(groups.get(group, [])):
+            destination = adapt(Path(source).relative_to(prefix))
+            yield source, f"{EXPERIMENT}/code/{destination.as_posix()}"
 
 
 def inventories():
@@ -45,6 +60,8 @@ def inventories():
             role = "Repository MUB mathematics and certificate tests"
         elif path.startswith("code/rust/sciences/physics/quantum_physics/mub/"):
             role = "Repository physics, native controls and command line"
+        elif path == "code/rust/wdp/ddc/mub_cochain.rs":
+            role = "WDP cochain obstruction search and proof obligations (engine_wdp)"
         elif path in lean:
             role = lean[path]
         elif path in rust:
@@ -72,6 +89,10 @@ def main():
         for role, paths in sorted(groups.items()):
             lines.append("  " + json.dumps(role, ensure_ascii=False) + ":")
             lines.extend("    - " + json.dumps(p, ensure_ascii=False) for p in sorted(paths))
+        if language == "Rust":
+            lines.append("copies:")
+            for source, destination in rust_copies(groups):
+                lines.append(f"  {json.dumps(source)}: {json.dumps(destination)}")
         content = "\n".join(lines) + "\n"
         target = HERE / DESTINATIONS[language] / "sources.yaml"
         if options.check:

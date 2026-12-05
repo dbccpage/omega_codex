@@ -39,6 +39,12 @@ For the midpoint test put $q=|z^c|^2$, $L=2\pi\sum_j(h_j+g_j)$ and $t_\pm=6\pm36
 
 The earlier 64-direction calculation reproduced the supplied loss of 320 and 633 possible-unbiased edges. The shifted 32-direction proof remains an independent comparison. The finite minimum uses the 64-direction masks. [Directional replay and original counts](edge-results.json)
 
+## Two products are still necessary with free shared-label rejection
+
+Fix those same masks and count safe products in either orientation. Give the checker a free rejection whenever the two candidate cliques share a label. There are 59 disjoint reflected pairs and 24,967 disjoint near-Fourier pairs. The lower bound already follows from the nine and seven deposited disjoint-pair constraints, respectively. For an uncovered pair the Rust verifier tries each choice of opposite labels. It retains a choice only if every cross pair in the growing product is safe. Any feasible product extends at least one of those branches. The two searches exhaust 97 and 213 distinct states. Removing any single constraint in either list restores feasibility on the reduced list. [Reflected constraints](../../../../code/tests/fixtures/local-witness/reflected.txt) · [Near-Fourier constraints](../../../../code/tests/fixtures/local-witness/near_fourier.txt) · [Rust replay](../../../../code/docs/local-witness.md)
+
+Each basis reports a bit for whether it hits both sides of product 1. Use that product if either bit is set. Every basis hits one of its sides, so the other basis can supply the opposite side. If both bits are unset, both bases hit both sides of product 2. The Rust check routes the 78 reflected pairs as 33 and 45, and the 48,205 near-Fourier pairs as 23,005 and 25,200. The hit records supply the actual ray indices. [One-bit Lean lemma](TwoProducts.lean) · [Authenticated short PDF](mub-two-region-pairs-replay.pdf)
+
 ## Why one product fails on these masks
 
 A certified product L×R must have every cross pair outside the refined possible-unbiased graph. To handle every unordered pair of candidate six-cliques, it must handle (C,C). Thus every candidate C must meet both L and R. On each tile we provide two left candidates A,B. For each of the 36 choices x∈A and y∈B, a listed right candidate consists entirely of labels possibly unbiased to x or y. If x and y belonged to L, that candidate could not meet R. Two right candidates suffice on the reflected tile and seven near Fourier. The lower bound uses all candidate cliques as the task and the pinned 64-direction edge relation as the criterion for a certifiable overlap. Some graph cliques or edges could be unrealizable by actual bases. This accounts for exactly what the count of two measures. [Witness lists](regions.json)
@@ -63,5 +69,7 @@ python -B replay_coverage.py
 python -B replay_fibers.py
 python -B check_lean.py --lean /path/to/lean
 ~~~
+
+The standalone Rust checker reconstructs the refined masks and checks the stronger minimum and selector with a single command. [Rust instructions](../../../../code/docs/local-witness.md)
 
 The raw label sources are `fm/lean/MUB/dita_torus_lean_slice.json` and `code/rust/math/mub/dita_fourier_tile.json`. The reflected collar comes from `fm/lean/MUB/ReflectedSlices.lean`. All three blob hashes at the research checkout agree with the supplied revision. The edge and cover drivers authenticate the file bytes before use. [Pinned repository](https://github.com/dbccpage/omega_codex/tree/68bf90c0f9fe2a04ff6f778a1254cb29b6b5d90f)

@@ -9,7 +9,7 @@ The integer replay covers every dephased standard-flat ray on both parameter til
 | Near Fourier, 20-bit collar construction | 729,262 | 16,638 | 40 | yes |
 | Fourier center, full 1/200 component radius | 1,502,758 | 58,055 | 51 | yes |
 
-The PDF reports 728,186 + 16,586 on the near tile. It supplies the parameter intervals and perturbation size. The integer endpoints of its near collar rectangles are unspecified. The two reruns above use identical labels, bisection order, ray tables and terminal priority. Different valid widths for the near collar rectangles alone change both counters. Each run hits every deposited label and proves its own complete cover.
+The replay edition reports the authenticated 80-bit near-Fourier count, 727,483 excluded and 16,538 contained. The supplied historical PDF reports 728,186 and 16,586 from a construction whose integer endpoints were unspecified. The two checked constructions above use identical labels, bisection order, ray tables and terminal priority. Different valid widths for the near collar rectangles change the counts. Each run hits every deposited label and closes its own cover. [Replay edition](mub-two-region-pairs-replay.pdf) · [Historical edition](mub-two-region-pairs.pdf)
 
 ## Run
 

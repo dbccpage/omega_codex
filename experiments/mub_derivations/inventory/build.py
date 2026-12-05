@@ -52,7 +52,7 @@ def save(directory, name, contents):
 
 @lru_cache(maxsize=1)
 def disposition_paths():
-    ledger = ROOT / PROJECT / "monograph_disposition.jsonl"
+    ledger = ROOT / PROJECT / "docs/monograph_disposition.jsonl"
     return {row["path"]: row["current_path"] for row in map(json.loads, ledger.read_bytes().splitlines())}
 
 
@@ -295,48 +295,57 @@ def lean_map(revision):
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
     signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
     moves = json.loads((ROOT / "dag/derivations/lean_receipt_relocations.json").read_bytes())
-    with (ROOT / "lean4/MUB/inventory.tsv").open(encoding="utf-8") as stream:
-        for row in csv.DictReader(stream, delimiter="\t"):
-            path = row["source_path"]
-            role = row["role"]
-            digest = hashlib.sha256(git("show", revision + ":" + path)).hexdigest()
+    # Replay the discovery survey at its original and relocated editions. The
+    # survey rows were retained in order when the live Lean paths moved.
+    def survey(commit):
+        raw = git("show", commit + ":lean4/MUB/inventory.tsv").decode("utf-8")
+        return csv.DictReader(StringIO(raw), delimiter="\t")
+
+    originals = survey("01b34a77066e94d1aab33bb08beca078c553d7f3")
+    relocated_rows = survey("8d68b6ba59990dd1f1d8f6d2c7a3d8cf5671ab69")
+    for original_row, row in zip(originals, relocated_rows, strict=True):
+        path = row["source_path"]
+        role = row["role"]
+        if any(original_row[k] != row[k] for k in ("role", "matched_by", "first_matching_line")):
+            raise ValueError(f"survey row mismatch for {path}")
+        digest = hashlib.sha256(git("show", revision + ":" + original_row["source_path"])).hexdigest()
+        if path in signed:
+            assert digest == signed[path]
+            status = "source-bound Dita receipt"
+        elif role in {"historical or evidence", "challenge", "solution", "contract support"}:
+            status = role if role == "historical or evidence" else "historical " + role
+        elif original_row["source_path"].startswith("lean4/Tfqm/"):
+            status = "TFQM source; inspect legacy imports and contracts"
+        else:
+            status = "inspect owning target, callers and MUB declaration"
+        # Locate historical sources by their original module path, independently
+        # of the generated TSV. Every relocated byte must match the survey pin.
+        current = moves.get(path, relocate_project_path(path))
+        original = ROOT / current
+        if path in intake:
+            intake.remove(path)
+            destination = ROOT / "fm/lean/Math" if path in signed else form
+            relative = Path(original_row["source_path"]).relative_to("lean4")
+            if relative.parts[0] == "Tfqm":
+                # Challenge and Solution use the same filenames in the historical package.
+                role_dir = relative.parts[1:3]
+                prefix = role_dir[1] if role_dir in {("Contract", "Challenge"), ("Contract", "Solution")} else ""
+                relative = Path(prefix + relative.name)
+            elif path == "lean4/DerivationSources/Integration/ReadyIntake50/OddCharacteristic/MubPrimePowerOddCharacteristic.lean":
+                relative = Path(relative.name)
+            candidate = destination / relative
+            current = candidate.relative_to(ROOT).as_posix()
+            if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
+                raise ValueError(f"Relocated MUB source missing or changed: {current}")
             if path in signed:
-                assert digest == signed[path]
-                status = "source-bound Dita receipt"
-            elif role in {"historical or evidence", "challenge", "solution", "contract support"}:
-                status = role if role == "historical or evidence" else "historical " + role
-            elif path.startswith("lean4/Tfqm/"):
-                status = "TFQM source; inspect legacy imports and contracts"
+                status = "registered under fm/lean/Math; " + status
             else:
-                status = "inspect owning target, callers and MUB declaration"
-            # Locate historical sources by their original module path, independently
-            # of the generated TSV. Every relocated byte must match the survey pin.
-            current = moves.get(path, relocate_project_path(path))
-            original = ROOT / current
-            if path in intake:
-                intake.remove(path)
-                destination = ROOT / "fm/lean/Math" if path in signed else form
-                relative = Path(path).relative_to("lean4")
-                if relative.parts[0] == "Tfqm":
-                    # Challenge and Solution use the same filenames in the historical package.
-                    role_dir = relative.parts[1:3]
-                    prefix = role_dir[1] if role_dir in {("Contract", "Challenge"), ("Contract", "Solution")} else ""
-                    relative = Path(prefix + relative.name)
-                elif path == "lean4/DerivationSources/Integration/ReadyIntake50/OddCharacteristic/MubPrimePowerOddCharacteristic.lean":
-                    relative = Path(relative.name)
-                candidate = destination / relative
-                current = candidate.relative_to(ROOT).as_posix()
-                if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
-                    raise ValueError(f"Relocated MUB source missing or changed: {current}")
-                if path in signed:
-                    status = "registered under fm/lean/Math; " + status
-                else:
-                    status = ("edition retained by source digest; " if path in moves else "historical package path retained; ") + status
-            if path in moves and current != moves[path]:
-                raise ValueError(f"MUB intake disagrees with the registered owner: {path}")
-            if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
-                raise ValueError(f"MUB source missing or changed: {current}")
-            rows.append((path, current, digest, role, status))
+                status = ("edition retained by source digest; " if path in moves else "historical package path retained; ") + status
+        if path in moves and current != moves[path]:
+            raise ValueError(f"MUB intake disagrees with the registered owner: {path}")
+        if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
+            raise ValueError(f"MUB source missing or changed: {current}")
+        rows.append((path, current, digest, role, status))
     if intake:
         raise ValueError(f"MUB intake absent from survey: {sorted(intake)}")
     relocated = {

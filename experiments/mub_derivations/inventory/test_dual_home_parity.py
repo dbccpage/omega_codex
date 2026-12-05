@@ -1,4 +1,6 @@
+from hashlib import sha256
 from pathlib import Path
+import subprocess
 import unittest
 
 from . import check_dual_home_parity as parity
@@ -8,6 +10,26 @@ class StandalonePackages(unittest.TestCase):
     def test_registered_packages_match(self):
         self.assertGreaterEqual(parity.check(), 20)
 
+    def test_crlf_checkout_preserves_replay_bytes(self):
+        paths = [
+            parity.HERE / "docs/mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl",
+            parity.CODE / "src/dita_witness.rs",
+            parity.CODE / "tests/fixtures/cube_fibers_lean.tsv",
+            parity.HERE / "lean4/reference/MUB/AuditMub6Axioms.lean",
+            parity.HERE / "archive/source_manifest.tsv",
+            parity.HERE.parent / "product_paper_ripper/mub6_classification/evidence/balls.tsv",
+        ]
+        for path in paths:
+            relative = path.relative_to(parity.ROOT).as_posix()
+            with self.subTest(path=relative):
+                index_entry = f":{relative}"
+                stored = subprocess.check_output(["git", "cat-file", "blob", index_entry], cwd=parity.ROOT)
+                checkout = subprocess.check_output(
+                    ["git", "-c", "core.autocrlf=true", "cat-file", "--filters", index_entry],
+                    cwd=parity.ROOT,
+                )
+                self.assertEqual(sha256(checkout).hexdigest(), sha256(stored).hexdigest())
+
     def test_pairing_uses_the_registered_compatibility_module(self):
         modules = parity.lean_modules(["MUB.TwoCirculant"])
         self.assertIn("MUB.SzollosiLaurentPairing", modules)
@@ -15,10 +37,10 @@ class StandalonePackages(unittest.TestCase):
                          Path("Compatibility/Tfqm/SzollosiLaurentPairing.lean"))
 
     def test_all_crates_must_belong_to_the_default_test_run(self):
-        project = parity.HERE / "code/rust"
+        project = parity.CODE
         names = ["mub_math", "mub_n6_cover", "omega-comparison"]
         packages = [dict(name=name, id=name, license="Apache-2.0", source=None,
-                         manifest_path=str(project / name / "Cargo.toml")) for name in names]
+                         manifest_path=str(project / "crates" / name / "Cargo.toml")) for name in names]
         graph = dict(packages=packages, workspace_members=names, workspace_default_members=names)
         self.assertEqual(parity.check_dependencies(graph, project), 3)
         for field in ("workspace_members", "workspace_default_members"):
@@ -29,7 +51,7 @@ class StandalonePackages(unittest.TestCase):
                         parity.check_dependencies(changed, project)
 
     def test_external_path_dependency_is_refused(self):
-        project = parity.HERE / "code/rust"
+        project = parity.CODE
         foreign = dict(name="external", source=None, license="Apache-2.0",
                        manifest_path=str(parity.ROOT / "code/rust/Cargo.toml"))
         with self.assertRaisesRegex(ValueError, "invalid local dependency"):

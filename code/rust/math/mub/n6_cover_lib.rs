@@ -10,6 +10,8 @@
 pub mod cover_tree;
 #[path = "n6_dita_torus_global.rs"]
 pub mod dita_torus_global;
+#[path = "n6_dita_witness.rs"]
+pub mod dita_witness;
 #[path = "n6_hadamard.rs"]
 pub mod hadamard;
 #[path = "n6_interval.rs"]
@@ -67,6 +69,6 @@ mod source_audit_tests {
                 }
             }
         }
-        assert!(scanned >= 6, "expected the library modules and CLI in the n6_ source set");
+        assert!(scanned >= 7, "expected the library modules and CLI in the n6_ source set");
     }
 }

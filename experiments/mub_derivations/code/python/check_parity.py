@@ -70,7 +70,7 @@ def check_geometry():
         if home == "canonical":
             manifest, variable = CANONICAL, "MUB_CT_GEOMETRY_BIN"
         else:
-            manifest, variable = COLLECTION / "code/rust/Cargo.toml", "MUB_STANDALONE_CT_GEOMETRY_BIN"
+            manifest, variable = COLLECTION / "code/Cargo.toml", "MUB_STANDALONE_CT_GEOMETRY_BIN"
         binary = os.environ.get(variable)
         commands[home] = [binary] if binary else [
             "cargo", "run", "--quiet", "--locked", "--offline", "--manifest-path",

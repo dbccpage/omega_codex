@@ -11,7 +11,8 @@ import tomllib
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[1]
 LEAN = ROOT / "fm/lean"
-MATH = ROOT / "code/rust/math/mub"
+COVER = ROOT / "code/rust/math/mub"
+CODE = HERE / "code"
 QUARTET_SHA = "7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c"
 
 
@@ -47,10 +48,29 @@ def lean_modules(roots):
     return found
 
 
+def standalone_math_path(relative):
+    name = relative.name
+    if relative.suffix != ".rs":
+        return Path("tests/fixtures") / name
+    if name == "lib.rs":
+        name = "mub_math.rs"
+    elif name in ("cube_fibers_lean.rs", "interval_lean.rs", "published_deposit.rs"):
+        name = "test_" + name
+    elif name.startswith("quaternionic_") and name not in ("quaternionic_obstructions.rs", "quaternionic_quartet.rs"):
+        name = name.removeprefix("quaternionic_")
+    return Path("src") / name
+
+
+def standalone_cover_path(relative):
+    name = relative.name.removeprefix("n6_")
+    name = {"cover_lib.rs": "mub_n6_cover_lib.rs", "cover_cli.rs": "mub_n6_cover.rs"}.get(name, name)
+    return Path("src") / name
+
+
 def standalone_math_source(source, relative):
     """Keep verifier arithmetic and assertions identical across their dependency namespaces."""
     data = source.read_text(encoding="utf-8")
-    namespace = "omega_mub_math::arithmetic::" if relative.stem in {"cube_fibers_lean", "interval_lean", "published_deposit"} else "crate::arithmetic::"
+    namespace = "omega_mub_math::arithmetic::" if standalone_math_path(relative).name.startswith("test_") else "crate::arithmetic::"
     for origin in ("engine_number_theory::", "engine_combinatorics::"):
         data = data.replace(origin, namespace)
     if relative.as_posix() == "lib.rs":
@@ -63,8 +83,44 @@ def standalone_math_source(source, relative):
     data = data.replace("../../../../experiments/mub_derivations/", "../../../")
     data = re.sub(r'(\.join\(\s*")experiments/mub_derivations/', r'\1', data)
     data = data.replace("../../../../fm/lean/MUB/", "../../../lean4/MUB/")
-    data = data.replace("../../../../lean-toolchain", "../../../lean4/lean-toolchain")
+    data = data.replace("../../../../../lean-toolchain", "../../../../lean4/lean-toolchain")
+    if relative == Path("quaternionic_obstructions.rs"):
+        data = data.replace('#[path = "quaternionic_', '#[path = "')
+    if relative == Path("ct_seed_geometry.rs"):
+        data = re.sub(r'^#\[path = ".*?\.rs"\]\n', "", data, flags=re.MULTILINE)
+    data = data.replace('include_str!("center_witness.txt")', 'include_str!("../tests/fixtures/center_witness.txt")')
+    if relative == Path("cube_fibers_lean.rs"):
+        data = data.replace('"cube_fibers_lean.tsv"', '"../tests/fixtures/cube_fibers_lean.tsv"')
+        data = data.replace('"../../../lean4/', '"../../lean4/')
+        data = data.replace('"../../../../lean-toolchain"', '"../../lean4/lean-toolchain"')
     return data.encode("utf-8")
+
+
+def standalone_cover_source(source, relative):
+    data = source.read_text(encoding="utf-8")
+    data = data.replace('include_str!("dita_fourier_tile.json")', 'include_str!("../tests/fixtures/dita_fourier_tile.json")')
+    data = data.replace('include_str!("DESIGN.md")', 'include_str!("../DESIGN.md")')
+    if relative.name != "n6_cover_lib.rs":
+        return data.encode("utf-8")
+    data = re.sub(r'^#\[path = "n6_.*?\.rs"\]\n', "", data, flags=re.MULTILINE)
+    start = data.index('        let manifest = PathBuf::from(env!("CARGO_MANIFEST_DIR"))')
+    end = data.index('        let tok_a', start)
+    data = data[:start] + '        let src_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../src");\n' + data[end:]
+    start = data.index('        let mut scanned = 0usize;')
+    audit = '''        for name in [
+            "mub_n6_cover_lib.rs", "mub_n6_cover.rs", "cover_tree.rs", "dita_torus_global.rs",
+            "dita_witness.rs", "hadamard.rs", "interval.rs",
+        ] {
+            let path = src_dir.join(name);
+            let source = std::fs::read_to_string(&path).expect("cover source is readable");
+            for token in forbidden {
+                assert!(!source.contains(token), "forbidden token {token} in {}", path.display());
+            }
+        }
+    }
+}
+'''
+    return (data[:start] + audit).encode("utf-8")
 
 
 def expected_files():
@@ -93,11 +149,8 @@ def expected_files():
                   if lib["name"] in ("MUBPairingSource", "MUBPairingImplementation"))).encode()
     if hashlib.sha256((bridge / "QuaternionicMUB6.lean").read_bytes()).hexdigest() != QUARTET_SHA:
         raise ValueError("the deposited QuaternionicMUB6 source digest differs")
-    cover_home = HERE / "code/rust/mub_n6_cover"
-    manifest = (MATH / "n6_cover/Cargo.toml").read_text(encoding="utf-8")
-    files[cover_home / "Cargo.toml"] = manifest.replace('path = "../n6_', 'path = "n6_').encode()
-    for source in [MATH / "DESIGN.md", MATH / "dita_fourier_tile.json", *MATH.glob("n6_*.rs")]:
-        files[cover_home / source.name] = source
+    files[CODE / "DESIGN.md"] = COVER / "DESIGN.md"
+    files[CODE / "tests/fixtures/dita_fourier_tile.json"] = COVER / "dita_fourier_tile.json"
     for name in ("LICENSE", "seed-chart.json", "parent-phases.json", "tree.json", "leaves.tar"):
         files[HERE / "evidence/ct/b2312" / name] = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/b2312" / name
     records = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence"
@@ -114,13 +167,22 @@ def expected_files():
         relative = source.relative_to(bridge)
         if standalone / "MUB" / relative not in files:
             files[standalone / "reference/MUB" / relative] = source
-    for source in MATH.iterdir():
-        if source.name.startswith("n6_"):
+    math = ROOT / "code/rust/math/mub"
+    math_paths = subprocess.check_output(
+        ["git", "ls-files", "-z", "--", str(math.relative_to(ROOT))], cwd=ROOT
+    ).decode().split("\0")
+    for name in math_paths:
+        source = ROOT / name
+        if source.suffix not in (".rs", ".txt", ".tsv"):
             continue
-        if source.is_file() and source.suffix in (".rs", ".txt", ".tsv"):
-            relative = source.relative_to(MATH)
-            target = HERE / "code/rust/mub_math" / relative
-            files[target] = standalone_math_source(source, relative) if source.suffix == ".rs" else source
+        if not source.is_file():
+            raise ValueError(f"missing canonical MUB source: {name}")
+        relative = source.relative_to(math)
+        if source.name.startswith("n6_") and source.suffix == ".rs":
+            files[CODE / standalone_cover_path(relative)] = standalone_cover_source(source, relative)
+            continue
+        target = CODE / standalone_math_path(relative)
+        files[target] = standalone_math_source(source, relative) if source.suffix == ".rs" else source
     return files
 
 
@@ -140,16 +202,6 @@ def check(write=False):
     for actual in (HERE / "lean4").rglob("*.lean"):
         if ".lake" not in actual.parts and actual not in files:
             errors.append(f"unregistered standalone module: {actual.relative_to(HERE)}")
-    cover_home = HERE / "code/rust/mub_n6_cover"
-    for actual in cover_home.rglob("*"):
-        if "target" in actual.relative_to(cover_home).parts:
-            continue
-        if actual.is_file() and actual.suffix in (".rs", ".json") and actual not in files:
-            errors.append(f"extra standalone cover file: {actual.relative_to(HERE)}")
-    math_home = HERE / "code/rust/mub_math"
-    for actual in math_home.rglob("*.rs"):
-        if actual not in files and actual != math_home / "arithmetic.rs":
-            errors.append(f"unregistered standalone Rust source: {actual.relative_to(HERE)}")
     if errors:
         raise ValueError("\n".join(errors))
     return sum(p.suffix == ".lean" for p in files)
@@ -166,7 +218,8 @@ def check_dependencies(metadata, workspace):
             manifest = Path(package["manifest_path"])
             if not manifest.resolve().is_relative_to(workspace.resolve()) or package["license"] != "Apache-2.0":
                 raise ValueError(f"invalid local dependency: {package['name']}")
-    expected = {workspace.resolve() / name / "Cargo.toml" for name in ("mub_math", "mub_n6_cover", "omega-comparison")}
+    members = config(workspace / "Cargo.toml")["workspace"]["members"]
+    expected = {workspace.resolve() / member / "Cargo.toml" for member in members}
     manifests = {package["id"]: Path(package["manifest_path"]).resolve() for package in metadata["packages"]}
     for field in ("workspace_members", "workspace_default_members"):
         if {manifests[member] for member in metadata[field]} != expected:
@@ -181,7 +234,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     count = check(args.write)
     if args.check_dependencies:
-        workspace = HERE / "code/rust"
+        workspace = CODE
         metadata = subprocess.check_output(["cargo", "metadata", "--offline", "--locked", "--format-version", "1"],
                                            cwd=workspace)
         print(f"{check_dependencies(json.loads(metadata), workspace)} permissively licensed Cargo packages")
