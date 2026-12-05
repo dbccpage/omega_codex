@@ -58,6 +58,7 @@ groups:
   "Program interface and parity checks":
     - "experiments/mub_derivations/code/src/agreement.rs"
     - "experiments/mub_derivations/code/src/apache_verifier.rs"
+    - "experiments/mub_derivations/code/src/approximate_triple_floor.rs"
     - "experiments/mub_derivations/code/src/archive_io.rs"
     - "experiments/mub_derivations/code/src/arithmetic.rs"
     - "experiments/mub_derivations/code/src/artifact_manifest.rs"
