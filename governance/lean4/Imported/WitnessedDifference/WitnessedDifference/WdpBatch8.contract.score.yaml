@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+  "artifact": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "path": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
       "sha256": "e84bd0c2fd2818f04754aab74635fc38a7564dd50587858d58de2ff60865983c"
     },
     "boundaries": [
@@ -15,7 +15,7 @@
     "contract_id": "imported-wdp-wdpbatch8-build-v1",
     "evidence": [
       {
-        "path": "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+        "path": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
         "sha256": "e84bd0c2fd2818f04754aab74635fc38a7564dd50587858d58de2ff60865983c"
       },
       {

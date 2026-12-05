@@ -53359,7 +53359,7 @@ files:
     gaussian_rat_one_plus_i_inverse, skew_complex_structure_two_orientations, incD0, incD1. Imports Init.Data.Rat,
     Init.Grind.Ordered.Rat, Imported.WitnessedDifference.WitnessedDifference.Core. Previously at lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean.
 - file_name: WdpBatch8.lean
-  location: fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean
+  location: fm/lean/WitnessedDifference/WdpBatch8Rat.lean
   summary: Lean module WdpBatch8. Extract the Gaussian-rational realification operations and algebraic laws into
     fm/lean/math/Imported/WitnessedDifference/Realification.lean. The closed-baseline genealogy and WDP branch-termination
     records stay in the chapter module for its legacy consumers. Named declarations include snPi0, postnikov_preserves_pi0_refutes_sn_tower,
