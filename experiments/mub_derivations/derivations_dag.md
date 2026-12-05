@@ -10,7 +10,7 @@ The Rust replay checks the phase cover and the strict cross-overlap gap. The cla
 
 ## Local proof route
 
-A single Fourier-family transition and the indexed cross witness suffice. A proof of that landing for quartets would remove the imported triple classification. The refined product minima measure the selection task on two fixed graphs.
+First establish that one of the six pairs of a hypothetical quartet reaches a region with a proved exclusion. The Fourier-family witness supplies one such exclusion. A local landing theorem would remove the imported triple classification. [What remains](docs/what_remains.md)
 
 Checked witness inputs are [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-RAY-COVER](#fourier-ray-cover), [FOURIER-INDEX-GAP](#fourier-index-gap). The open landing is [NEXT-RAY-COVER](#next-ray-cover). Together they supply the following route.
 
@@ -248,19 +248,27 @@ Lean reflects the displayed slice and assembles the theorem on supplied ray and 
 
 ## NEXT-W-1
 
-Mechanize Fourier–Diţă symmetry transport and the complete ray and clique witnesses
+Prove the indexed physical gap in Lean on the reflected tile, then on the entire Fourier family
 
 **Status** `OPEN`.
 
-**Holds On (Terms)** The Rust full-cover receipt and label gap must be connected to the concrete Mathlib matrix semantics in each active leaf.
+**Holds On (Terms)** On the 51-label reflected tile [-7/128, -5/96] × [11/96, 15/128] (turns), supply hroot for the five root arcs, hray : CertifiedRay sliceS sliceHconj labels rootArcs, and hclique for the concrete masks. · Ordered column-to-label assignments for two completing bases and a strict physical overlap gap on every omitted cross edge, including shared labels.
 
-**Paper claims** `MUB-03`, `MUB-25`.
+**Paper claims** `MUB-03`, `MUB-25`, `MUB-29`.
 
 **Dependencies** All listed terms. [FOURIER-INDEX-GAP](#fourier-index-gap), [FOURIER-TRANSPORT](#fourier-transport)
 
-Reflect or replace the complete ray checker and formalize the common unitary and conjugation transport. The open local landing term belongs to NEXT-RAY-COVER.
+The slice theorem concludes ¬ HasFourMUBExtension H on its cover, graph, parameter and collar terms. Lean already excludes the physical corner [0, 1/64]⁵.
 
-**Evidence** [MUBN6Full.md](../../fm/lean/MUB/MUBN6Full.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md)
+Cover [0, 1]⁵ on the reflected tile. Accept the authentic fixture and reject a correctly rehashed false one-label cover at geometry even when its graph passes. Use crossGapOfCliques to obtain original column indices whose squared overlap differs from 1/6 by more than 1/40,000.
+
+Compare a four-dimensional proof covering both fifth-phase branches with five-dimensional replay. The projected verifier used fewer terminal cells and took longer on both published examples. Extend the physical witness to all 725 active tiles and formalize index-preserving Fourier transport.
+
+Physical corner exclusion and conditional reflected-slice exclusion. `slice_collar_excludes_corner_box`, `slice_collar_no_four_mub_of_ray_cover`. [ReflectedSlices.lean](../../fm/lean/MUB/ReflectedSlices.lean)
+
+Ordered clique labels give indices once each omitted edge has a physical gap. `crossGapOfCliques`. [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean)
+
+**Evidence** [MUBN6Full.md](../../fm/lean/MUB/MUBN6Full.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [ReflectedSlices.lean](../../fm/lean/MUB/ReflectedSlices.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [reflected.txt](code/tests/fixtures/local-witness/reflected.txt) · [paper.tex](manuscript/forced-rays/local-replacement/paper.tex) · [what_remains.md](docs/what_remains.md)
 
 ## RAY-SEEDS
 
@@ -306,21 +314,23 @@ Both closed 3/2000 component collars have complete ray covers. The square-root-f
 
 ## NEXT-RAY-COVER
 
-Prove that every hypothetical quartet has a Fourier-family transition
+Land one of the six transitions of a hypothetical quartet in a locally excluded region
 
 **Status** `OPEN`.
 
-**Holds On (Terms)** Transitions of one hypothetical complex dimension-six quartet, with common intermediate bases in transition products. · A local classification or direct landing proof supplies a Fourier-equivalent pair on the closed-domain transport terms.
+**Holds On (Terms)** Four pairwise mutually unbiased bases in complex dimension six, with the same intermediate bases in the transition identities. · For some r < s, one permitted ambient transformation carries all four bases together, placing the selected pair in a region with a proved local exclusion and preserving its two completions.
 
 **Paper claims** `MUB-03`, `MUB-29`.
 
 The Route C count concerns abstract labels. Its separate complete-family theorem takes a seven-basis chart landing as a term. The four-basis transition is the obligation here.
 
-Prove a landing theorem for quartets directly. The existing Fourier-family witness supplies the exclusion once the landing is proved.
+Derive the landing term of noFourOfTransitionLanding using quartet-specific constraints. The six transition identities give no established bound forcing a pair into the Fourier collar. The size of a sufficient supplementary atlas remains open.
 
 The archived Route C Lean result excludes a complete seven-basis family on its supplied certified triple-landing terms. `FourierTripleLandingPremise`, `no_complete_mub6_of_fourier_triple_landing`. [RouteCFourierLandingBypass.lean](../../fm/lean/Tfqm/RouteCFourierLandingBypass.lean)
 
-**Evidence** [proof-tasks.md](manuscript/forced-rays/proof-tasks.md) · [RouteCFourierLandingBypass.lean](../../fm/lean/Tfqm/RouteCFourierLandingBypass.lean)
+A covered pair and its local exclusion rule out a quartet on the supplied landing term. `noFourOfTransitionLanding`. [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
+
+**Evidence** [proof-tasks.md](manuscript/forced-rays/proof-tasks.md) · [RouteCFourierLandingBypass.lean](../../fm/lean/Tfqm/RouteCFourierLandingBypass.lean) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean) · [what_remains.md](docs/what_remains.md)
 
 ## GOAL-EXH
 
@@ -520,7 +530,7 @@ Exclude a quartet by locally supplied Fourier landing and the indexed witness
 
 **Dependencies** All listed terms. [NEXT-RAY-COVER](#next-ray-cover), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap)
 
-Supply the Fourier landing locally. The general Lean composition theorem currently takes the landing and the reference-pair exclusion as terms.
+For this Fourier route, instantiate NEXT-RAY-COVER with the certified Fourier region. A landing proof that also uses supplementary regions must supply their quartet exclusions.
 
 **Evidence** [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
 
