@@ -16,7 +16,7 @@ A quantitative witness for any four orthonormal bases in complex dimension six
 
 Q6-WITNESS supplies δ = 10^(-6400·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms.
 
-1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair. The rotated-triple counterexample excludes a uniform collision-floor argument at 1/40. The four-basis gap at that tolerance remains open.
+1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair. The rotated-triple counterexample excludes a uniform collision-floor argument at 1/40. The four-basis gap at that tolerance remains open. The direct-product benchmark (BENCH-DIRECT-PRODUCT) gives the unrestricted minimum an upper bound of 1/18.
 
 For a proof independent of the imported symmetry coverage, certify a rational δ strictly below the minimum of the largest of 216 discrepancies over U(6)⁴. Equivalently, for every triple whose 108 internal entries are in the closed δ-band, prove that the unit vectors with all 18 readings in that band contain no orthonormal basis. Refining enclosures of the original entries until one clears δ returns the indices.
 
@@ -96,13 +96,29 @@ A rotated orthonormal triple refutes the proposed uniform 1/40 collision floor
 
 **Paper claims** `MUB-04`.
 
-The exact maximum internal discrepancy is 14/591. One unit state gives m(T) ≤ C_T(v) = 37454688212/220178010375, below 409/2400 by 2154060461/7045696332000.
+The exact maximum internal discrepancy is 14/591. One unit state gives m(T) ≤ C_T(v) = 37454688212/220178010375, below 409/2400 by 2154060461/7045696332000. For a real rotation pair (c,s) ≠ (0,0), the maximum internal discrepancy is |cs|/[3(c²+s²)], attained at column zero of H.
 
 This refutes every uniform floor L > 409/2400 on that class. The state itself has discrepancy 31/1230 at column 1 of R. Excluding an entire orthonormal fourth basis at 1/40 remains open.
 
 Rust checks the Gram matrices, cross probabilities, state normalization and all three collision sums. `verify_approximate_triple_floor`. [approximate_triple_floor.rs](code/src/approximate_triple_floor.rs)
 
 **Evidence** [approximate_triple_floor_counterexample.md](docs/approximate_triple_floor_counterexample.md) · [approximate_triple_floor.rs](code/src/approximate_triple_floor.rs) · [what_remains.md](docs/what_remains.md)
+
+## BENCH-DIRECT-PRODUCT
+
+Sharp discrepancy for four direct qubit–qutrit product bases
+
+**Status** `PROVED`.
+
+**Holds On (Terms)** Minimize the largest absolute discrepancy from 1/6 across all 216 cross-basis probabilities. · Each of the four bases is a Cartesian product of a qubit basis and a qutrit basis in the same factorization of ℂ⁶.
+
+**Paper claims** `MUB-30`.
+
+The Bloch Gram bound forces a squared product overlap of at least 2/9. Tetrahedral qubit axes paired with four mutually unbiased qutrit bases give exactly 108 probabilities of 1/9 and 108 of 2/9 in the integer Rust replay. The restricted minimum is 1/18.
+
+This example proves Δ₆ ≤ 1/18 for arbitrary bases. The unrestricted four-basis question at 1/40 remains open.
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [direct-product-replay.md](quantitative-gap/direct-product-replay.md) · [paper_claim_ledger.md](paper_claim_ledger.md)
 
 ## DAG-03
 
@@ -480,7 +496,7 @@ Recorded M5 source custody and its thematic monograph
 
 **Holds On (Terms)** Original SHA-256 identities of 429 M5 entries and all 607 earlier PIN manifest rows.
 
-The live disposition index preserves all 429 M5 source identities and all 607 PIN references. The present ledger has 29 claims.
+The live disposition index preserves all 429 M5 source identities and all 607 PIN references. The present ledger has 30 claims.
 
 **Evidence** [paper.md](paper.md) · [paper_claim_ledger.md](paper_claim_ledger.md) · [attribution_and_licenses.md](attribution_and_licenses.md) · [monograph_disposition.jsonl](docs/monograph_disposition.jsonl)
 

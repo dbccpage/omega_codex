@@ -16,6 +16,20 @@ $$
 
 **Lean / Rust / receipt pointers.** The bound above is proved on imported terms. The two independent routes below remain open. Either would suffice with full input coverage and a strict gap at original indices. [Dependency graph](../derivations_dag.md#goal-global-gap)
 
+## A sharp benchmark for four direct tensor-product bases
+
+**Statement.** The minimum of $D(B)$ over four direct tensor-product bases in $\mathbb C^2\otimes\mathbb C^3$ is $1/18$. In particular $\Delta_6\le 1/18$.
+
+**Holds on (terms).** Use one common tensor factorization. Each basis $B_r$ consists of all six products of one qubit basis and one qutrit basis. The cost $D(B)$ uses all 216 cross-basis probabilities, as above.
+
+**Discharges / extends.** Let $n_r\in\mathbb R^3$ be the four unit Bloch axes of the qubit bases. Their Gram matrix $G$ has trace four and rank at most three. Hence $\operatorname{tr}(G^2)\ge 16/3$. After subtracting the four diagonal squares, at least one off-diagonal entry has $|n_r\cdot n_s|\ge 1/3$. For that pair the largest qubit transition probability is $(1+|n_r\cdot n_s|)/2\ge 2/3$. Some qutrit transition probability is at least $1/3$ because each row sums to one. The Cartesian product includes the columns realizing both choices, so its probability is at least $2/9$, a discrepancy of at least $1/18$.
+
+For equality choose the four axes $(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)$ divided by $\sqrt3$. Distinct axes have dot product $-1/3$, giving qubit probabilities $1/3$ and $2/3$. For the qutrit, take the coordinate basis and the three bases with columns $u_{a,b}(x)=3^{-1/2}\omega^{ax^2+bx}$, where $a,b,x\in\mathbb Z/3$ and $\omega=e^{2\pi i/3}$. For fixed $a$ the columns are orthonormal by Fourier orthogonality. For distinct $a,c$, square the modulus of the unnormalized overlap sum and group terms by $h=x-y$. The $h=0$ term contributes three. Each $h\ne0$ term sums to zero over $y$ because $2(a-c)h\ne0\bmod 3$. Thus every qutrit cross probability is $1/3$.
+
+**Counterexamples / excluded scope.** This quadruple rules out a universal *strict* discrepancy bound of $1/18$. The matching lower bound uses the independent choice of the two factor columns. For unrestricted bases this example gives the upper bound above. Feasibility at $1/40$ is the separate question below.
+
+**Lean / Rust / receipt pointers.** GLM‑5.3 Flash suggested the product construction in its 5 December 2026 review. Each of the six basis pairs has two qubit outcomes of each overlap value across the four column pairs, repeated for all nine qutrit column pairs. Exact enumeration gives 108 probabilities of $1/9$ and 108 of $2/9$. The rank argument above supplies the minimum over the stated class. [Executable Rust replay](../quantitative-gap/direct-product-replay.md) · [Unrestricted target and witness](../quantitative-gap/proof.md)
+
 ## The fourth-basis obligation
 
 Fix one explicit rational $\delta>0$. Take **every** ordered triple $T=(B_0,B_1,B_2)$ for which all 108 internal discrepancies are at most $\delta$. Form the set of unit vectors whose 18 readings against that triple are in the closed band,
