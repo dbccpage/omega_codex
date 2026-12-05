@@ -152,7 +152,7 @@ def _compare(connection, selected, result, tree):
     ):
         artifacts[identifier][ordinal] = tuple(locator)
 
-    moves = locator_moves(tree.locator_paths, tree.read)
+    moves = locator_moves(tree.read)
 
     def current_path(path):
         return moves.get(path, path)

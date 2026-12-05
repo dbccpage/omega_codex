@@ -38,10 +38,5 @@ chemistry.
 
 ## Relocation record
 
-The [discipline ledger](../../physics_inventory/relocation_map.jsonl) records
-the first relocation; the
-[flattening ledger](../../physics_inventory/flattening_map.jsonl) maps those
-intermediate locations to the final folders. The DAG evidence checker and
-Atlas use both ledgers to look up recorded paths. The original inventory,
-migration scripts, and validation report are available at the
+The original relocation records, migration scripts, and validation report are available at the
 [publication commit](https://github.com/dbccpage/omega_codex/tree/f93c3b893ced4b0ba0b20ea955aa6211a51a95dd/code/rust/physics_inventory).

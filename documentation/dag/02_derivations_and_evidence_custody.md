@@ -71,9 +71,7 @@ python apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations
 
 ### 3.2 Rust Implementations, Checks, and `gated_execution_receipt/2`
 
-Rust evidence separates **implementations** (e.g., `code/rust/src/spine/...`, `wdp_engine/...`) from **checks** (`code/rust/src/checks/<crate>/...` or `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/...`). Path changes from Rust moves and crate flattening are tracked in:
-- `code/rust/physics_inventory/relocation_map.jsonl` (`from` → `to`)
-- `code/rust/physics_inventory/flattening_map.jsonl` (`source` → `target`)
+Rust evidence separates **implementations** (e.g., `code/rust/src/spine/...`, `wdp_engine/...`) from **checks** (`code/rust/src/checks/<crate>/...` or `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/...`). Rust receipts that relied on the retired relocation and flattening ledgers need a current binding before their evidence can verify.
 
 When `GitDagProjection.rust_receipt_matches()` evaluates a `rust_check` artifact, it enforces fail-closed verification of `schema: "omega_codex.gated_execution_receipt/2"`:
 1. Receipt file exists in the committed tree and its SHA-256 matches `artifact.bound_sha256` (if specified).

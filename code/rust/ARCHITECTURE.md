@@ -199,10 +199,9 @@ committed cryptographic receipts:
 
 The user-authorized physics reorganization and source-folder removal changed
 these filesystem locations. Historical receipts and manifests retain their
-original paths and hashes. The two relocation ledgers in
-code/rust/physics_inventory map those recorded identities to current files;
-they do not constitute fresh receipt replay. Affected receipt and governance
-binding updates remain follow-up work.
+original paths and hashes. Rust receipts that relied on the retired physics
+ledgers need a current path and a matching digest for verification.
+Affected receipt and governance binding updates remain follow-up work.
 
 ---
 
