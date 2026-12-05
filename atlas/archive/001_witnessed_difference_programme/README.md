@@ -207,3 +207,5 @@ and [verification receipt](manifests/witnessed_reasoning_verification.json).
 General source refinement, dynamics, physical reconstruction and institutional
 interpretation remain open in the reconciled planner. This is not a claim that
 every derivation in the research programme has been completed or published.
+
+The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) points here for the report that preserves a difference; it does not replace this programme.

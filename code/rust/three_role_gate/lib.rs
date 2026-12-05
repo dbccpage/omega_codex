@@ -24,10 +24,21 @@
 use serde_json::{Map, Value};
 use std::collections::BTreeSet;
 
+pub mod action;
+pub mod omitted_edge;
+
 pub const AUTHORITY_EFFECT: &str = "None";
 pub const OBSERVER_COMPONENTS: [&str; 5] = ["kernel", "admissibility", "norm", "terminal", "layer"];
-pub const PACKET_FIELDS: [&str; 8] =
-    ["claim_id", "scope", "proposer", "evaluator", "authorizer", "observer", "authority_root", "policy"];
+pub const PACKET_FIELDS: [&str; 8] = [
+    "claim_id",
+    "scope",
+    "proposer",
+    "evaluator",
+    "authorizer",
+    "observer",
+    "authority_root",
+    "policy",
+];
 pub const BINDING_FIELDS: [&str; 2] = ["identifier", "principal"];
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -62,7 +73,12 @@ impl RolePolicy {
         }
     }
     pub fn parse(text: &str) -> Option<Self> {
-        [RolePolicy::PairwiseDistinct, RolePolicy::SelfAttestedPermitted].into_iter().find(|p| p.as_str() == text)
+        [
+            RolePolicy::PairwiseDistinct,
+            RolePolicy::SelfAttestedPermitted,
+        ]
+        .into_iter()
+        .find(|p| p.as_str() == text)
     }
 }
 
@@ -143,7 +159,10 @@ pub struct PacketShapeError {
 pub type Shape<T> = Result<T, PacketShapeError>;
 
 fn refuse<T>(reason: RefusalReason, detail: impl Into<String>) -> Shape<T> {
-    Err(PacketShapeError { reason, detail: detail.into() })
+    Err(PacketShapeError {
+        reason,
+        detail: detail.into(),
+    })
 }
 
 fn blank(s: &str) -> bool {
@@ -153,25 +172,44 @@ fn blank(s: &str) -> bool {
 fn require_str(payload: &Map<String, Value>, field: &str, place: &str) -> Shape<String> {
     match payload.get(field) {
         None => refuse(RefusalReason::MissingField, format!("{place}.{field}")),
-        Some(Value::String(s)) if blank(s) => refuse(RefusalReason::EmptyIdentifier, format!("{place}.{field}")),
+        Some(Value::String(s)) if blank(s) => {
+            refuse(RefusalReason::EmptyIdentifier, format!("{place}.{field}"))
+        }
         Some(Value::String(s)) => Ok(s.clone()),
-        Some(_) => refuse(RefusalReason::MalformedPacket, format!("{place}.{field} is not a string")),
+        Some(_) => refuse(
+            RefusalReason::MalformedPacket,
+            format!("{place}.{field} is not a string"),
+        ),
     }
 }
 
-fn require_mapping<'a>(payload: &'a Map<String, Value>, field: &str, place: &str) -> Shape<&'a Map<String, Value>> {
+fn require_mapping<'a>(
+    payload: &'a Map<String, Value>,
+    field: &str,
+    place: &str,
+) -> Shape<&'a Map<String, Value>> {
     match payload.get(field) {
         None => refuse(RefusalReason::MissingField, format!("{place}.{field}")),
         Some(Value::Object(m)) => Ok(m),
-        Some(_) => refuse(RefusalReason::MalformedPacket, format!("{place}.{field} is not a mapping")),
+        Some(_) => refuse(
+            RefusalReason::MalformedPacket,
+            format!("{place}.{field} is not a mapping"),
+        ),
     }
 }
 
 fn reject_unknown(payload: &Map<String, Value>, allowed: &[&str], place: &str) -> Shape<()> {
-    let unknown: BTreeSet<&str> = payload.keys().map(String::as_str).filter(|k| !allowed.contains(k)).collect();
+    let unknown: BTreeSet<&str> = payload
+        .keys()
+        .map(String::as_str)
+        .filter(|k| !allowed.contains(k))
+        .collect();
     if !unknown.is_empty() {
         let names: Vec<&str> = unknown.into_iter().collect();
-        return refuse(RefusalReason::UnknownField, format!("{place}: {}", names.join(", ")));
+        return refuse(
+            RefusalReason::UnknownField,
+            format!("{place}: {}", names.join(", ")),
+        );
     }
     Ok(())
 }
@@ -188,10 +226,17 @@ impl RoleBinding {
     pub fn new(role: Role, identifier: &str, principal: &str) -> Shape<Self> {
         for (field, value) in BINDING_FIELDS.iter().zip([identifier, principal]) {
             if blank(value) {
-                return refuse(RefusalReason::EmptyIdentifier, format!("{}.{field}", role.as_str()));
+                return refuse(
+                    RefusalReason::EmptyIdentifier,
+                    format!("{}.{field}", role.as_str()),
+                );
             }
         }
-        Ok(RoleBinding { role, identifier: identifier.to_string(), principal: principal.to_string() })
+        Ok(RoleBinding {
+            role,
+            identifier: identifier.to_string(),
+            principal: principal.to_string(),
+        })
     }
 
     pub fn from_mapping(role: Role, payload: &Map<String, Value>) -> Shape<Self> {
@@ -213,18 +258,33 @@ pub struct ObserverDeclaration {
 }
 
 impl ObserverDeclaration {
-    pub fn new(kernel: &str, admissibility: &str, norm: &str, terminal: &str, layer: &str) -> Shape<Self> {
+    pub fn new(
+        kernel: &str,
+        admissibility: &str,
+        norm: &str,
+        terminal: &str,
+        layer: &str,
+    ) -> Shape<Self> {
         let values = [kernel, admissibility, norm, terminal, layer];
         if let Some(i) = values.iter().position(|v| blank(v)) {
             return refuse(RefusalReason::UndeclaredObserver, OBSERVER_COMPONENTS[i]);
         }
         let [kernel, admissibility, norm, terminal, layer] = values.map(str::to_string);
-        Ok(ObserverDeclaration { kernel, admissibility, norm, terminal, layer })
+        Ok(ObserverDeclaration {
+            kernel,
+            admissibility,
+            norm,
+            terminal,
+            layer,
+        })
     }
 
     pub fn from_mapping(payload: &Map<String, Value>) -> Shape<Self> {
         reject_unknown(payload, &OBSERVER_COMPONENTS, "observer")?;
-        if let Some(missing) = OBSERVER_COMPONENTS.iter().find(|c| !payload.contains_key(**c)) {
+        if let Some(missing) = OBSERVER_COMPONENTS
+            .iter()
+            .find(|c| !payload.contains_key(**c))
+        {
             return refuse(RefusalReason::UndeclaredObserver, *missing);
         }
         let mut values = Vec::with_capacity(5);
@@ -264,13 +324,21 @@ impl ProvenancePacket {
         authority_root: &str,
         policy: RolePolicy,
     ) -> Shape<Self> {
-        let slots = [("proposer", &proposer, Role::Proposer), ("evaluator", &evaluator, Role::Evaluator), ("authorizer", &authorizer, Role::Authorizer)];
+        let slots = [
+            ("proposer", &proposer, Role::Proposer),
+            ("evaluator", &evaluator, Role::Evaluator),
+            ("authorizer", &authorizer, Role::Authorizer),
+        ];
         for (name, binding, role) in slots {
             if binding.role != role {
                 return refuse(RefusalReason::MalformedPacket, format!("{name} binding"));
             }
         }
-        for (field, value) in [("claim_id", claim_id), ("scope", scope), ("authority_root", authority_root)] {
+        for (field, value) in [
+            ("claim_id", claim_id),
+            ("scope", scope),
+            ("authority_root", authority_root),
+        ] {
             if blank(value) {
                 return refuse(RefusalReason::EmptyIdentifier, field);
             }
@@ -299,12 +367,31 @@ impl ProvenancePacket {
         };
         let claim_id = require_str(payload, "claim_id", "packet")?;
         let scope = require_str(payload, "scope", "packet")?;
-        let proposer = RoleBinding::from_mapping(Role::Proposer, require_mapping(payload, "proposer", "packet")?)?;
-        let evaluator = RoleBinding::from_mapping(Role::Evaluator, require_mapping(payload, "evaluator", "packet")?)?;
-        let authorizer = RoleBinding::from_mapping(Role::Authorizer, require_mapping(payload, "authorizer", "packet")?)?;
-        let observer = ObserverDeclaration::from_mapping(require_mapping(payload, "observer", "packet")?)?;
+        let proposer = RoleBinding::from_mapping(
+            Role::Proposer,
+            require_mapping(payload, "proposer", "packet")?,
+        )?;
+        let evaluator = RoleBinding::from_mapping(
+            Role::Evaluator,
+            require_mapping(payload, "evaluator", "packet")?,
+        )?;
+        let authorizer = RoleBinding::from_mapping(
+            Role::Authorizer,
+            require_mapping(payload, "authorizer", "packet")?,
+        )?;
+        let observer =
+            ObserverDeclaration::from_mapping(require_mapping(payload, "observer", "packet")?)?;
         let authority_root = require_str(payload, "authority_root", "packet")?;
-        ProvenancePacket::new(&claim_id, &scope, proposer, evaluator, authorizer, observer, &authority_root, policy)
+        ProvenancePacket::new(
+            &claim_id,
+            &scope,
+            proposer,
+            evaluator,
+            authorizer,
+            observer,
+            &authority_root,
+            policy,
+        )
     }
 
     pub fn bindings(&self) -> [&RoleBinding; 3] {
@@ -323,7 +410,12 @@ pub struct GateVerdict {
 
 impl GateVerdict {
     /// Checked constructor: no authority effect, a rejection names a reason, nothing else does.
-    pub fn new(code: VerdictCode, reasons: Vec<RefusalReason>, detail: &str, authority_effect: &'static str) -> Result<Self, &'static str> {
+    pub fn new(
+        code: VerdictCode,
+        reasons: Vec<RefusalReason>,
+        detail: &str,
+        authority_effect: &'static str,
+    ) -> Result<Self, &'static str> {
         if authority_effect != AUTHORITY_EFFECT {
             return Err("a gate verdict carries no authority effect");
         }
@@ -333,11 +425,21 @@ impl GateVerdict {
         if code != VerdictCode::Rejected && !reasons.is_empty() {
             return Err("an admitted or self-attested verdict names no refusal");
         }
-        Ok(GateVerdict { code, reasons, detail: detail.to_string(), authority_effect })
+        Ok(GateVerdict {
+            code,
+            reasons,
+            detail: detail.to_string(),
+            authority_effect,
+        })
     }
 
     fn made(code: VerdictCode, reasons: Vec<RefusalReason>, detail: &str) -> Self {
-        GateVerdict { code, reasons, detail: detail.to_string(), authority_effect: AUTHORITY_EFFECT }
+        GateVerdict {
+            code,
+            reasons,
+            detail: detail.to_string(),
+            authority_effect: AUTHORITY_EFFECT,
+        }
     }
 
     pub fn admitted(&self) -> bool {
@@ -363,7 +465,10 @@ impl ThreeRoleGate {
         if admitted_roots.iter().any(|r| blank(r)) {
             return Err("every admitted root is a nonempty string");
         }
-        Ok(ThreeRoleGate { scope: scope.to_string(), admitted_roots: admitted_roots.iter().map(|r| r.to_string()).collect() })
+        Ok(ThreeRoleGate {
+            scope: scope.to_string(),
+            admitted_roots: admitted_roots.iter().map(|r| r.to_string()).collect(),
+        })
     }
 
     pub fn scope(&self) -> &str {
@@ -389,7 +494,10 @@ impl ThreeRoleGate {
         }
         let b = packet.bindings();
         let pairs = [(b[0], b[1]), (b[0], b[2]), (b[1], b[2])];
-        if pairs.iter().any(|(x, y)| x.identifier != y.identifier && x.principal == y.principal) {
+        if pairs
+            .iter()
+            .any(|(x, y)| x.identifier != y.identifier && x.principal == y.principal)
+        {
             failures.push(RefusalReason::SharedPrincipal);
         }
         failures
@@ -418,7 +526,11 @@ impl ThreeRoleGate {
             );
             return GateVerdict::made(VerdictCode::SelfAttested, Vec::new(), &detail);
         }
-        GateVerdict::made(VerdictCode::AdmittedForAuthorization, Vec::new(), &packet.claim_id)
+        GateVerdict::made(
+            VerdictCode::AdmittedForAuthorization,
+            Vec::new(),
+            &packet.claim_id,
+        )
     }
 
     /// Read and evaluate; a packet that cannot be read is a rejection.
