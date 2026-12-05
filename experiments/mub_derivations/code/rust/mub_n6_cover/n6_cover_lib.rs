@@ -6,9 +6,13 @@
 #![forbid(unsafe_code)]
 #![deny(clippy::float_arithmetic)]
 
+#[path = "n6_cover_tree.rs"]
 pub mod cover_tree;
+#[path = "n6_dita_torus_global.rs"]
 pub mod dita_torus_global;
+#[path = "n6_hadamard.rs"]
 pub mod hadamard;
+#[path = "n6_interval.rs"]
 pub mod interval;
 
 /// Locate the checked-in Dita certificates from either published package layout.
@@ -30,7 +34,12 @@ mod source_audit_tests {
 
     #[test]
     fn zero_float_and_zero_unix_tokens_in_crate_sources() {
-        let src_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("src");
+        let manifest = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+        let src_dir = if manifest.join("n6_cover_lib.rs").is_file() {
+            manifest
+        } else {
+            manifest.join("..")
+        };
         let tok_a = concat!("f", "32");
         let tok_b = concat!("f", "64");
         let tok_c = concat!("as f", "32");
@@ -38,32 +47,26 @@ mod source_audit_tests {
         let tok_e = concat!("std::os::", "unix");
         let forbidden = [tok_a, tok_b, tok_c, tok_d, tok_e];
         let mut scanned = 0usize;
-        let mut directories = vec![src_dir];
-        while let Some(dir) = directories.pop() {
-            for entry in std::fs::read_dir(dir).expect("read source directory") {
-                let path = entry.expect("dir entry").path();
-                if path.is_dir() {
-                    directories.push(path);
-                    continue;
-                }
-                if path.extension().and_then(|s| s.to_str()) != Some("rs") {
-                    continue;
-                }
-                scanned += 1;
-                let raw = std::fs::read_to_string(&path).expect("read rs file");
-                for (line_no, line) in raw.lines().enumerate() {
-                    for tok in &forbidden {
-                        assert!(
-                            !line.contains(tok),
-                            "forbidden token {tok:?} found at {}:{}: {}",
-                            path.display(),
-                            line_no + 1,
-                            line
-                        );
-                    }
+        for entry in std::fs::read_dir(src_dir).expect("read cover source directory") {
+            let path = entry.expect("dir entry").path();
+            let name = path.file_name().unwrap().to_string_lossy();
+            if !name.starts_with("n6_") || !name.ends_with(".rs") {
+                continue;
+            }
+            scanned += 1;
+            let raw = std::fs::read_to_string(&path).expect("read rs file");
+            for (line_no, line) in raw.lines().enumerate() {
+                for tok in &forbidden {
+                    assert!(
+                        !line.contains(tok),
+                        "forbidden token {tok:?} found at {}:{}: {}",
+                        path.display(),
+                        line_no + 1,
+                        line
+                    );
                 }
             }
         }
-        assert!(scanned >= 6, "expected the library modules and CLI in src/");
+        assert!(scanned >= 6, "expected the library modules and CLI in the n6_ source set");
     }
 }

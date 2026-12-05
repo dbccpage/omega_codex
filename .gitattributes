@@ -2239,6 +2239,7 @@ dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md -te
 
 # LGGR import: keep source bytes (mixed line endings) and hashed evidence exact.
 lean4/LGGR/** -text
+fm/lean/LGGR/** -text
 dag/derivations/lggr/** -text
 
 # Preserve imported TFQM Pregenesis and Genesis evidence as Git bytes.

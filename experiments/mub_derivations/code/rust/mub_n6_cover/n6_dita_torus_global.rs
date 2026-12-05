@@ -2306,7 +2306,7 @@ mod tests {
         // The earlier 68-label Fourier fixture was deposited at the wider collar.
         let eps = wide_eps_cert();
         let cert =
-            ExactCoverTreeV1::from_json(include_str!("../tests/fixtures/dita_fourier_tile.json"))
+            ExactCoverTreeV1::from_json(include_str!("dita_fourier_tile.json"))
                 .unwrap();
         assert_eq!(
             verify_dita_torus_global_cover(&cert, &eps),
@@ -2503,7 +2503,7 @@ mod tests {
         let too_large = ExactRat::from_i64(i64::MAX, 1).unwrap();
         assert!(generate_dita_torus_global_cover(&too_large).is_err());
         let cert =
-            ExactCoverTreeV1::from_json(include_str!("../tests/fixtures/dita_fourier_tile.json"))
+            ExactCoverTreeV1::from_json(include_str!("dita_fourier_tile.json"))
                 .unwrap();
         assert!(verify_dita_torus_tile_slice(&cert, &too_large).is_err());
         assert!(active_collar_interval(&ExactRat::from_i64(2, 1).unwrap()).is_ok());

@@ -133,7 +133,7 @@ The raw 662-record table is preserved in [the claim ledger](atlas_claim_ledger.m
 | [`atlas/archive/040_lggr/`](archive/040_lggr/README.md) | The 19 published paper packages directly at root level (961 files, byte-locked) |
 | [`atlas/archive/040_lggr/_support/`](archive/040_lggr/_support/) | Preserved differing monograph editions and comparison notes |
 | [`dag/derivations/lggr/`](../dag/derivations/lggr/README.md) | LGGR integration note, custody manifests (`MANIFEST.sha256`, `provenance.json`), and receipts |
-| [`lean4/LGGR/`](../lean4/LGGR/README.md) | Standalone Lake package: 235 theorems under Lean core |
+| [`fm/lean/LGGR/`](../fm/lean/LGGR/README.md) | Standalone Lake package: 235 theorems under Lean core |
 | [`code/rust/src/lggr/`](../code/rust/src/lggr/README.md) | Workspace member `lggr_derivations`: 94 exact tests including path mapping and archive byte preservation |
 | [`atlas/archive/120_lggr_retired_code/`](archive/120_lggr_retired_code/README.md) | Retired code archive |
 

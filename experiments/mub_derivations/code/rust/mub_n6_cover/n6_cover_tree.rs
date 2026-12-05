@@ -1426,7 +1426,7 @@ mod tests {
 
     #[test]
     fn documented_partition_roundtrips_through_the_verifier() {
-        let (_, example) = include_str!("../DESIGN.md").split_once("```json\n").unwrap();
+        let (_, example) = include_str!("DESIGN.md").split_once("```json\n").unwrap();
         let (json, _) = example.split_once("\n```").unwrap();
         let cert = ExactCoverTreeV1::from_json(json).unwrap();
         assert_eq!(verify_cover_tree(&cert).unwrap().leaf_count, 1);
