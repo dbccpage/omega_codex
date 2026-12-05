@@ -87,3 +87,5 @@ Across [`dag/derivation_dag.json`](../../../dag/derivation_dag.json), the reposi
 - **Narrowest defensible claim:** Band `007` houses `000_from_u0_to_computation` intact and maps the eight-stage `U0` -> Beyond-ASI research spine to exact existing `dag/derivations/*` homes, `Terms` dependencies, and open gaps.
 - **Next test needed:** Run the `000_from_u0_to_computation` manuscript/register/support/custody checks, canonical DAG v1/v2 validators, and taxonomy crosswalk checks whenever package paths or `doc_refs` change.
 
+
+The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) is the reading home for the PFP deposit; the computation records named above stay here.
