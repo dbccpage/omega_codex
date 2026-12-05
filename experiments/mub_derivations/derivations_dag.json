@@ -25,24 +25,28 @@
     {
       "id": "GOAL-GLOBAL-GAP",
       "kind": "research_goal",
-      "status": "OPEN",
+      "status": "PROVED_WITH_IMPORTED_RESULTS",
       "title": "A quantitative witness for any four orthonormal bases in complex dimension six",
       "holds_on": [
         "Certify one explicit rational δ > 0, uniform over every ordered quadruple of complex 6 × 6 unitary basis matrices.",
         "For each input return $r<s$ and original column indices $i,j$ with $\\bigl|\\,|\\langle b_{r,i},b_{s,j}\\rangle|^2-1/6\\,\\bigr|>\\delta$."
       ],
       "depends_on": [
+        "Q6-WITNESS",
         "ROUTE-QUANTITATIVE-LANDING",
         "ROUTE-POLYNOMIAL-GAP"
       ],
       "dependency_mode": "any",
-      "boundary": "1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair.",
-      "remaining": "The largest discrepancy among the 216 entries is continuous on compact U(6)⁴. Qualitative quartet exclusion gives a positive minimum. Certify a rational strictly below it. Refining rigorous enclosures of the original entries then identifies a witness.",
+      "boundary": "1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair. The rotated-triple counterexample excludes a uniform collision-floor argument at 1/40. The four-basis gap at that tolerance remains open.",
+      "remaining": "For a proof independent of the imported symmetry coverage, certify a rational δ strictly below the minimum of the largest of 216 discrepancies over U(6)⁴. Equivalently, for every triple whose 108 internal entries are in the closed δ-band, prove that the unit vectors with all 18 readings in that band contain no orthonormal basis. Refining enclosures of the original entries until one clears δ returns the indices.",
       "evidence_paths": [
         "experiments/mub_derivations/docs/what_remains.md",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness.md",
-        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness-replay.md"
-      ]
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness-replay.md",
+        "experiments/mub_derivations/docs/approximate_triple_floor_counterexample.md",
+        "experiments/mub_derivations/quantitative-gap/proof.md"
+      ],
+      "verification": "Q6-WITNESS supplies δ = 10^(-6400·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms."
     },
     {
       "id": "ROUTE-QUANTITATIVE-LANDING",
@@ -149,6 +153,37 @@
           ],
           "role": "Lean proves the conditional rational margin inequalities."
         }
+      ],
+      "boundary": "A 1/40 internal band alone cannot supply a collision floor above 409/2400. See [the rotated triple](#counter-approx-triple-floor)."
+    },
+    {
+      "id": "COUNTER-APPROX-TRIPLE-FLOOR",
+      "kind": "counterexample",
+      "status": "VERIFIED",
+      "claim_ids": [
+        "MUB-04"
+      ],
+      "title": "A rotated orthonormal triple refutes the proposed uniform 1/40 collision floor",
+      "holds_on": [
+        "Three orthonormal bases of ℂ⁶ with all 108 internal cross probabilities within 1/40 of 1/6.",
+        "The cost is the mean collision probability of one unit pure state across those three bases. Its minimum over such states is m(T) for the fixed triple."
+      ],
+      "depends_on": [],
+      "verification": "The exact maximum internal discrepancy is 14/591. One unit state gives m(T) ≤ C_T(v) = 37454688212/220178010375, below 409/2400 by 2154060461/7045696332000.",
+      "boundary": "This refutes every uniform floor L > 409/2400 on that class. The state itself has discrepancy 31/1230 at column 1 of R. Excluding an entire orthonormal fourth basis at 1/40 remains open.",
+      "source_interfaces": [
+        {
+          "path": "experiments/mub_derivations/code/src/approximate_triple_floor.rs",
+          "names": [
+            "verify_approximate_triple_floor"
+          ],
+          "role": "Rust checks the Gram matrices, cross probabilities, state normalization and all three collision sums."
+        }
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/docs/approximate_triple_floor_counterexample.md",
+        "experiments/mub_derivations/code/src/approximate_triple_floor.rs",
+        "experiments/mub_derivations/docs/what_remains.md"
       ]
     },
     {
@@ -1264,6 +1299,125 @@
           "role": "The logical assembly uses a certified landing and the local exclusion on its terms."
         }
       ]
+    },
+    {
+      "id": "Q6-REDUCE",
+      "kind": "theorem",
+      "status": "PROVED",
+      "claim_ids": [],
+      "title": "Reduce four ordered bases to a triple plus one ray and a bounded integer polynomial",
+      "holds_on": [
+        "Common left unitary preserves labelled squared overlaps.",
+        "Keep all 108 triple overlaps and 18 overlaps with column zero of basis 3.",
+        "156 real coordinates on [-1,1], degree at most 8 and coefficient sum below 10^9."
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/quantitative-gap/proof.md",
+        "experiments/mub_derivations/quantitative-gap/README.md"
+      ],
+      "depends_on": [],
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/01_reduction.md"
+    },
+    {
+      "id": "Q6-TRIPLES",
+      "kind": "imported_result",
+      "status": "IMPORTED",
+      "claim_ids": [],
+      "title": "Order-three symmetry of exact triples and the obstruction to one additional unit ray",
+      "holds_on": [
+        "Cárdenes Wuttig–Tindall §III.1, symmetry coverage for exact triples.",
+        "A three-point Fourier inversion gives the original K_xi columns. Sun Theorem 8.2 applies to the original rays of the third basis.",
+        "Use the exact-input symmetry only at a zero of the residual."
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/quantitative-gap/proof.md",
+        "experiments/mub_derivations/quantitative-gap/README.md"
+      ],
+      "depends_on": [],
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/02_triple_agreement.md",
+      "source_urls": [
+        "https://arxiv.org/html/2611.06917v1",
+        "https://arxiv.org/html/2610.12180v1#S8.SS2"
+      ],
+      "review_prompt_paths": [
+        "experiments/mub_derivations/quantitative-gap/prompts/07_clock_bridge_review.md"
+      ]
+    },
+    {
+      "id": "Q6-HEIGHT",
+      "kind": "theorem",
+      "status": "PROVED",
+      "claim_ids": [],
+      "title": "Give a rational floor for a positive degree-eight integer polynomial on the cube",
+      "holds_on": [
+        "Cube dimension 156 and coefficient sum at most 10^9.",
+        "Use minima of the degree-ten perturbation on a fixed relatively open face and bound an integer determinant.",
+        "No genericity, no isolation of critical points and no exact input-chart extension assumed."
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/quantitative-gap/proof.md",
+        "experiments/mub_derivations/quantitative-gap/README.md"
+      ],
+      "depends_on": [],
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/03_effective_cube.md"
+    },
+    {
+      "id": "Q6-SYMMETRY",
+      "kind": "milestone",
+      "status": "OPEN",
+      "claim_ids": [],
+      "title": "Seek a math-only proof of the order-three symmetry for every exact MUB triple",
+      "holds_on": [
+        "Common order-three unitary of eigenvalue multiplicities 2,2,2, fixes one basis raywise and cycles each other basis in two cycles of length three.",
+        "This would replace the imported coverage step. The Fourier bridge and Sun Theorem 8.2 then give positivity without a classification into strata.",
+        "Current certified ray regions are local and do not imply this symmetry."
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/quantitative-gap/proof.md",
+        "experiments/mub_derivations/quantitative-gap/README.md"
+      ],
+      "depends_on": [],
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/04_shorter_geometry.md"
+    },
+    {
+      "id": "Q6-BOUND",
+      "kind": "theorem",
+      "status": "PROVED_WITH_IMPORTED_RESULTS",
+      "claim_ids": [],
+      "title": "Prove a strict uniform rational deviation bound using exact triples and a positive-polynomial height estimate",
+      "holds_on": [
+        "Ordered orthonormal bases of complex dimension six only.",
+        "eta = 10^(-6400*9^156). One of 126 retained probabilities in fact has deviation >2 eta."
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/quantitative-gap/proof.md",
+        "experiments/mub_derivations/quantitative-gap/README.md"
+      ],
+      "depends_on": [
+        "Q6-REDUCE",
+        "Q6-TRIPLES",
+        "Q6-HEIGHT"
+      ],
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/06_synthesis.md"
+    },
+    {
+      "id": "Q6-WITNESS",
+      "kind": "theorem",
+      "status": "PROVED_WITH_IMPORTED_RESULTS",
+      "claim_ids": [],
+      "title": "Return a violating tuple in the original measurement ordering",
+      "holds_on": [
+        "Exact input or convergent certified rational enclosures of its entries.",
+        "Evaluate at most 126 probabilities and return an interval strictly outside the eta strip."
+      ],
+      "evidence_paths": [
+        "experiments/mub_derivations/quantitative-gap/proof.md",
+        "experiments/mub_derivations/quantitative-gap/README.md"
+      ],
+      "depends_on": [
+        "Q6-BOUND"
+      ],
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/05_witness_audit.md"
     }
   ],
   "supersedes": "experiments/mub_derivations/mub_derivations_dag.json",
@@ -1293,5 +1447,21 @@
     "FOURIER-INDEX-GAP",
     "GOAL-FOURIER-N6"
   ],
-  "reviewed_base_revision": "ae8943ca4f8e6353ee5e288a7ce89172ff002ebf"
+  "reviewed_base_revision": "ae8943ca4f8e6353ee5e288a7ce89172ff002ebf",
+  "quantitative_gap_route": {
+    "baseline_git_head": "f69dc2db5da356c757319a773618d48211a07051",
+    "omega_rule": "Identify the obstruction, remove it with the available structure, and enlarge the structure only when a witness shows why that is necessary.",
+    "target": "One explicit rational eta works for arbitrary ordered orthonormal bases of C^6. Only the violating tuple depends on the input.",
+    "proof_path": "experiments/mub_derivations/quantitative-gap/proof.md",
+    "proof_dependencies": [
+      "Q6-REDUCE",
+      "Q6-TRIPLES",
+      "Q6-HEIGHT",
+      "Q6-BOUND",
+      "Q6-WITNESS"
+    ],
+    "independent_classification_frontier": "Q6-SYMMETRY",
+    "scope": "Independent of the exact quartet conclusion. Imports order-three symmetry coverage for exact triples and Sun’s clock-invariant single-ray theorem. No new coverage claim for the forced-ray branch.",
+    "initial_prompt_revision": "ffd75f5f67c94caa2aaffddcb2aabd1ffeafaf27"
+  }
 }

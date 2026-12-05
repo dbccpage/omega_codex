@@ -1,0 +1,15 @@
+{
+  "prompt": "06_synthesis",
+  "provider": "https://api.groq.com/openai/v1",
+  "requested_model": "openai/gpt-oss-120b",
+  "reasoning_effort": "low",
+  "prompt_sha256": "65978c56300cb410eebffea550e945421572af4b435d78eafd04b5660a23e3e9",
+  "request_sha256": "bb0aa53cd4c7a41ac38e66ba056f3d217974ac0fbcb3efc5d17745108226f001",
+  "started_utc": "2026-12-05T02:37:13.394318+00:00",
+  "state": "completed",
+  "response_id": "chatcmpl-e1c8a79c-8ad7-4dba-b0d0-3803b717b6c1",
+  "returned_model": "openai/gpt-oss-120b",
+  "finish_reason": "stop",
+  "answer_sha256": "36ba6db4ca1dd714052c56e7ab2ddb799159cc6be0324b5b0e9d43eb1ee85104",
+  "finished_utc": "2026-12-05T02:37:24.973757+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "prompt": "05_witness_audit",
+  "provider": "https://openrouter.ai/api/v1",
+  "requested_model": "deepseek/deepseek-v4.1-flash-1017",
+  "reasoning_effort": null,
+  "prompt_sha256": "997bd86bafe96a8b691cbb1dda9a469441bf03f8d53cfcda992a87be85568ed1",
+  "request_sha256": "8051d0890f7959b96d8ca62dbb01d22c04ba927260e36911c54d67dd33bbc420",
+  "started_utc": "2026-12-05T02:34:43.727102+00:00",
+  "state": "http_error",
+  "http_status": 402,
+  "error_code": 402,
+  "retry_after": null,
+  "finished_utc": "2026-12-05T02:34:45.853897+00:00"
+}

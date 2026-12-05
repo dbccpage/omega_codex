@@ -1,0 +1,14 @@
+{
+  "prompt": "04_shorter_geometry",
+  "provider": "https://integrate.api.nvidia.com/v1",
+  "requested_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "reasoning_effort": null,
+  "prompt_sha256": "f53753b13f913cf300de871d91508de78dbd97e7c10d7be62e37ab5ab3b0c4b6",
+  "request_sha256": "b05a3e1dad5a460f2558736e95de4b23237e0c768f26dd628a74b5bfc5cb3e6f",
+  "started_utc": "2026-12-05T02:28:03.826425+00:00",
+  "state": "incomplete",
+  "response_id": "chatcmpl-271b5f86-9e7c-42a9-9641-7b3d6cb9c78f",
+  "returned_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "finish_reason": "length",
+  "finished_utc": "2026-12-05T02:30:05.612739+00:00"
+}

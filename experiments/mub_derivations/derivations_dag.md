@@ -1,6 +1,6 @@
 # Certify any positive global gap for any four bases in ℂ⁶
 
-The [global witness](#goal-global-gap) is the sole active target. Either proof route below would close it. [What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)
+The [global witness](#goal-global-gap) is the sole active target. [The indexed witness](#q6-witness) proves an explicit gap on imported symmetry and single-ray terms. The quantitative landing and direct polynomial routes remain open for an independent proof. [What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)
 
 Rebuild this edition with `python3 -B experiments/mub_derivations/inventory/render_derivations_dag.py`. Add `--check` to compare it to the JSON and check the linked source declarations.
 
@@ -8,17 +8,19 @@ Rebuild this edition with `python3 -B experiments/mub_derivations/inventory/rend
 
 A quantitative witness for any four orthonormal bases in complex dimension six
 
-**Status** `OPEN`.
+**Status** `PROVED_WITH_IMPORTED_RESULTS`.
 
 **Holds On (Terms)** Certify one explicit rational δ > 0, uniform over every ordered quadruple of complex 6 × 6 unitary basis matrices. · For each input return $r<s$ and original column indices $i,j$ with $\bigl|\,|\langle b_{r,i},b_{s,j}\rangle|^2-1/6\,\bigr|>\delta$.
 
-**Dependencies** Any one complete route. [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)
+**Dependencies** Any one complete route. [Q6-WITNESS](#q6-witness), [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)
 
-1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair.
+Q6-WITNESS supplies δ = 10^(-6400·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms.
 
-The largest discrepancy among the 216 entries is continuous on compact U(6)⁴. Qualitative quartet exclusion gives a positive minimum. Certify a rational strictly below it. Refining rigorous enclosures of the original entries then identifies a witness.
+1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair. The rotated-triple counterexample excludes a uniform collision-floor argument at 1/40. The four-basis gap at that tolerance remains open.
 
-**Evidence** [what_remains.md](docs/what_remains.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [fourier-witness-replay.md](manuscript/forced-rays/local-replacement/fourier-witness-replay.md)
+For a proof independent of the imported symmetry coverage, certify a rational δ strictly below the minimum of the largest of 216 discrepancies over U(6)⁴. Equivalently, for every triple whose 108 internal entries are in the closed δ-band, prove that the unit vectors with all 18 readings in that band contain no orthonormal basis. Refining enclosures of the original entries until one clears δ returns the indices.
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [fourier-witness-replay.md](manuscript/forced-rays/local-replacement/fourier-witness-replay.md) · [approximate_triple_floor_counterexample.md](docs/approximate_triple_floor_counterexample.md) · [proof.md](quantitative-gap/proof.md)
 
 ## ROUTE-QUANTITATIVE-LANDING
 
@@ -78,9 +80,29 @@ Agreement margin exclusion bridge (m(T) > 1/6 excludes a fourth unbiased basis)
 
 The finite Parseval expression is 1/6 at flat readings. A supplied pure-state floor greater than 1/6 excludes a fourth ray for that fixed triple.
 
+A 1/40 internal band alone cannot supply a collision floor above 409/2400. See [the rotated triple](#counter-approx-triple-floor).
+
 Lean proves the conditional rational margin inequalities. `excludes_flat_readings`, `weakest_floor_margin`. [AgreementMargin.lean](../../fm/lean/MUB/AgreementMargin.lean)
 
 **Evidence** [AgreementMargin.lean](../../fm/lean/MUB/AgreementMargin.lean) · [agreement.rs](../../code/rust/math/mub/agreement.rs) · [AgreementMargin.lean](lean4/MUB/AgreementMargin.lean)
+
+## COUNTER-APPROX-TRIPLE-FLOOR
+
+A rotated orthonormal triple refutes the proposed uniform 1/40 collision floor
+
+**Status** `VERIFIED`.
+
+**Holds On (Terms)** Three orthonormal bases of ℂ⁶ with all 108 internal cross probabilities within 1/40 of 1/6. · The cost is the mean collision probability of one unit pure state across those three bases. Its minimum over such states is m(T) for the fixed triple.
+
+**Paper claims** `MUB-04`.
+
+The exact maximum internal discrepancy is 14/591. One unit state gives m(T) ≤ C_T(v) = 37454688212/220178010375, below 409/2400 by 2154060461/7045696332000.
+
+This refutes every uniform floor L > 409/2400 on that class. The state itself has discrepancy 31/1230 at column 1 of R. Excluding an entire orthonormal fourth basis at 1/40 remains open.
+
+Rust checks the Gram matrices, cross probabilities, state normalization and all three collision sums. `verify_approximate_triple_floor`. [approximate_triple_floor.rs](code/src/approximate_triple_floor.rs)
+
+**Evidence** [approximate_triple_floor_counterexample.md](docs/approximate_triple_floor_counterexample.md) · [approximate_triple_floor.rs](code/src/approximate_triple_floor.rs) · [what_remains.md](docs/what_remains.md)
 
 ## DAG-03
 
@@ -681,6 +703,70 @@ N(6) = 3 on the imported Fourier-transition classification
 The logical assembly uses a certified landing and the local exclusion on its terms. `noFourOfTransitionLanding`. [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
 
 **Evidence** [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
+
+## Q6-REDUCE
+
+Reduce four ordered bases to a triple plus one ray and a bounded integer polynomial
+
+**Status** `PROVED`.
+
+**Holds On (Terms)** Common left unitary preserves labelled squared overlaps. · Keep all 108 triple overlaps and 18 overlaps with column zero of basis 3. · 156 real coordinates on [-1,1], degree at most 8 and coefficient sum below 10^9.
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
+
+## Q6-TRIPLES
+
+Order-three symmetry of exact triples and the obstruction to one additional unit ray
+
+**Status** `IMPORTED`.
+
+**Holds On (Terms)** Cárdenes Wuttig–Tindall §III.1, symmetry coverage for exact triples. · A three-point Fourier inversion gives the original K_xi columns. Sun Theorem 8.2 applies to the original rays of the third basis. · Use the exact-input symmetry only at a zero of the residual.
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
+
+## Q6-HEIGHT
+
+Give a rational floor for a positive degree-eight integer polynomial on the cube
+
+**Status** `PROVED`.
+
+**Holds On (Terms)** Cube dimension 156 and coefficient sum at most 10^9. · Use minima of the degree-ten perturbation on a fixed relatively open face and bound an integer determinant. · No genericity, no isolation of critical points and no exact input-chart extension assumed.
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
+
+## Q6-SYMMETRY
+
+Seek a math-only proof of the order-three symmetry for every exact MUB triple
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Common order-three unitary of eigenvalue multiplicities 2,2,2, fixes one basis raywise and cycles each other basis in two cycles of length three. · This would replace the imported coverage step. The Fourier bridge and Sun Theorem 8.2 then give positivity without a classification into strata. · Current certified ray regions are local and do not imply this symmetry.
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
+
+## Q6-BOUND
+
+Prove a strict uniform rational deviation bound using exact triples and a positive-polynomial height estimate
+
+**Status** `PROVED_WITH_IMPORTED_RESULTS`.
+
+**Holds On (Terms)** Ordered orthonormal bases of complex dimension six only. · eta = 10^(-6400*9^156). One of 126 retained probabilities in fact has deviation >2 eta.
+
+**Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce), [Q6-TRIPLES](#q6-triples), [Q6-HEIGHT](#q6-height)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
+
+## Q6-WITNESS
+
+Return a violating tuple in the original measurement ordering
+
+**Status** `PROVED_WITH_IMPORTED_RESULTS`.
+
+**Holds On (Terms)** Exact input or convergent certified rational enclosures of its entries. · Evaluate at most 126 probabilities and return an interval strictly outside the eta strip.
+
+**Dependencies** All listed terms. [Q6-BOUND](#q6-bound)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
 
 ## Supporting Fourier results
 
