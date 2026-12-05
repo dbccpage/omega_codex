@@ -12543,20 +12543,6 @@ code/rust/functional/transport_amplitude.rs	rust	snake-case	no-direct-reference
 code/rust/functional/weighted_l1_norm.rs	rust	snake-case	no-direct-reference		
 code/rust/functional/wire.rs	rust	snake-case	no-direct-reference		
 code/rust/functional/xi.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/Cargo.toml	rust		no-direct-reference		
-code/rust/fusion_categories/LICENSE	rust		no-direct-reference		
-code/rust/fusion_categories/braid_group.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/braided.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/catalog.rs	rust	snake-case	direct-reference	DER-16357	monoidal-categories,quantum-theory
-code/rust/fusion_categories/error.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/fusion_category.rs	rust	snake-case	direct-reference	DER-16357	monoidal-categories,quantum-theory
-code/rust/fusion_categories/fusion_ring.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/modular.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/scalar.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/su2_level.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/yang_baxter.rs	rust	snake-case	no-direct-reference		
-code/rust/fusion_categories/yang_baxter_equation.rs	rust	snake-case	no-direct-reference		
 code/rust/genesis_tm/Cargo.toml	rust		no-direct-reference		
 code/rust/genesis_tm/build.rs	rust	snake-case	no-direct-reference		
 code/rust/genesis_tm/genesis_tm.rs	rust	snake-case	no-direct-reference		
@@ -13003,6 +12989,20 @@ code/rust/math/finite_probability/structure_exact.rs	rust	snake-case	no-direct-r
 code/rust/math/finite_probability/test_support.rs	rust	snake-case	no-direct-reference		
 code/rust/math/finite_to_continuum/README.md	rust		no-direct-reference		
 code/rust/math/fqcd/README.md	rust		no-direct-reference		
+code/rust/math/fusion_categories/Cargo.toml	rust		no-direct-reference		
+code/rust/math/fusion_categories/LICENSE	rust		no-direct-reference		
+code/rust/math/fusion_categories/braid_group.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/braided.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/catalog.rs	rust	snake-case	direct-reference	DER-16357	monoidal-categories,quantum-theory
+code/rust/math/fusion_categories/error.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/fusion_category.rs	rust	snake-case	direct-reference	DER-16357	monoidal-categories,quantum-theory
+code/rust/math/fusion_categories/fusion_ring.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/modular.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/scalar.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/su2_level.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/yang_baxter.rs	rust	snake-case	no-direct-reference		
+code/rust/math/fusion_categories/yang_baxter_equation.rs	rust	snake-case	no-direct-reference		
 code/rust/math/game_theory/README.md	rust		no-direct-reference		
 code/rust/math/geometry/README.md	rust		no-direct-reference		
 code/rust/math/group_theory/README.md	rust		no-direct-reference		

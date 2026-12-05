@@ -8,6 +8,7 @@ The crates listed here are members of the [Rust workspace](../Cargo.toml). For e
 | [Category theory](category_theory/) | `engine_category_theory` |
 | [Combinatorics](combinatorics/) | `engine_combinatorics` |
 | [Finite probability](finite_probability/) | `engine_finite_probability` |
+| [Fusion categories](fusion_categories/) | `engine_fusion_categories` |
 | [Higher category theory](higher_category_theory/) | `engine_higher_category_theory` |
 | [Holonomy](holonomy/) | `engine_holonomy` |
 | [Homology](homology/) | `engine_homology` |
