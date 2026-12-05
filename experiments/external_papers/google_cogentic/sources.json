@@ -1,0 +1,127 @@
+{
+  "mirror": "C:\\Users\\a343o\\source\\repos\\math-google",
+  "upstream": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+  "note": "Local mirror is not a git checkout. Cohen-Lenstra PDFs are the December 2 additions absent from the computation-archive copy.",
+  "files": [
+    {
+      "path": "bimatrix_nash_equilibrium/paper.pdf",
+      "bytes": 736245,
+      "sha256": "32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337"
+    },
+    {
+      "path": "bimatrix_nash_equilibrium/README.md",
+      "bytes": 2579,
+      "sha256": "d9bea66d831838eb36088c81ed3cdae23856f7052d31872f4f2983bc2c3e66f6"
+    },
+    {
+      "path": "ce_convex_games/CE_in_Convex_Games.pdf",
+      "bytes": 480489,
+      "sha256": "9f937cc115aeddbabedc540ab0732f91318d0dbb0979cafef1d52918b37d1f5f"
+    },
+    {
+      "path": "ce_convex_games/README.md",
+      "bytes": 1391,
+      "sha256": "f96c1d09fa4f1bd599f91bef4206fe5dfa3fe71cd1cac8103719e601a27d4023"
+    },
+    {
+      "path": "cohen_lenstra/average_5_torsion.pdf",
+      "bytes": 1900324,
+      "sha256": "766b23298f7ff32fe18f603384f8cd30033207bc286e1d7cbdb53d11e0f312b3"
+    },
+    {
+      "path": "cohen_lenstra/README.md",
+      "bytes": 2862,
+      "sha256": "7bc6760498be74ef85bed6cb374ba4ea6c71e82083331b0760e0919b7c56b98c"
+    },
+    {
+      "path": "cohen_lenstra/second_moment_3_torsion.pdf",
+      "bytes": 973501,
+      "sha256": "00d9bf0014513479d8c938495f937d2e114adffd74a9cc6f0fc4cb847b8c642c"
+    },
+    {
+      "path": "deterministic_factoring_l34/paper.pdf",
+      "bytes": 1132128,
+      "sha256": "0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993"
+    },
+    {
+      "path": "deterministic_factoring_l34/README.md",
+      "bytes": 3289,
+      "sha256": "ca9dab30f609066d77fd2cd5a8fb158c04f6e6611cb491b0d8541d3c01f8f59d"
+    },
+    {
+      "path": "discrete_logarithm/paper.pdf",
+      "bytes": 892178,
+      "sha256": "fba12f4d5e98152d52226887c4af2606039725f898bffecbc8a4d91ccaf9d0d7"
+    },
+    {
+      "path": "discrete_logarithm/README.md",
+      "bytes": 2465,
+      "sha256": "c7e05a39198c0f1b9c9545c2437c052393854b0365c5aa569f6367f5b67979a4"
+    },
+    {
+      "path": "edge_reconstruction/paper.pdf",
+      "bytes": 789868,
+      "sha256": "170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196"
+    },
+    {
+      "path": "edge_reconstruction/README.md",
+      "bytes": 2479,
+      "sha256": "c90353c7b7031fa9e8a2c9bef72003c976ff1d1323664eee0a548b6cf4f8c023"
+    },
+    {
+      "path": "fictitious_play_convergence/Fictitious_Play_Convergence.pdf",
+      "bytes": 607380,
+      "sha256": "341d3948c3ff9048579f75e33dabb597d5923b2e73df42939cab449fade8049f"
+    },
+    {
+      "path": "fictitious_play_convergence/README.md",
+      "bytes": 3595,
+      "sha256": "d6cc62242b5d39bbefbad6ef3736a560cf0f7de17ac75a263cbc61689ee902c7"
+    },
+    {
+      "path": "integer_factorization/paper.pdf",
+      "bytes": 1072968,
+      "sha256": "9ac07593ca90c0f315af0b0214320823a43e7c905e6700948261ebb09a4d537d"
+    },
+    {
+      "path": "integer_factorization/README.md",
+      "bytes": 2381,
+      "sha256": "e2a8087f532b5cb2da218b2a5a316292f6283353d791dbc2d8ff5e9dbf113104"
+    },
+    {
+      "path": "logrank_conjecture/paper.pdf",
+      "bytes": 823350,
+      "sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9"
+    },
+    {
+      "path": "logrank_conjecture/README.md",
+      "bytes": 2514,
+      "sha256": "0125de488c93f40c6a03471cf12333a481bf3087ddc0ef594ccb98ddf97660cd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2738,
+      "sha256": "4c3d1f855fc20455b89277ccb535dff04e116b36d85100f3a505adef4640fa28"
+    },
+    {
+      "path": "subadditive_prophet_inequalities/README.md",
+      "bytes": 3020,
+      "sha256": "9d85c5ba6a6e173bc259691da2c69252a77e101ec4ed2cbadcdc4de8298484b8"
+    },
+    {
+      "path": "subadditive_prophet_inequalities/Subadditive_Prophet_Inequalities.pdf",
+      "bytes": 812579,
+      "sha256": "f49ea5630c1aaead322a0b7f87ac145181af4e86c574df5965cf9e30ba7b31aa"
+    },
+    {
+      "path": "vc_sample_compression/Near_Quadratic_Sample_Compression.pdf",
+      "bytes": 579302,
+      "sha256": "ed69fd1b1ff7fe6486dfa63447bf00fe3bbec5893e2adf94702b8268dc13da45"
+    },
+    {
+      "path": "vc_sample_compression/README.md",
+      "bytes": 1615,
+      "sha256": "b94054b5b936934a4a1988fa8da1eba885f5921fae341d708773d3f7367d2d02"
+    }
+  ]
+}
