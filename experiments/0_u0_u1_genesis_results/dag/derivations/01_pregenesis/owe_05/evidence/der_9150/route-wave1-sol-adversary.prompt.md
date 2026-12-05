@@ -1,0 +1,5 @@
+# Independent adversarial check for a scoped boundary cut
+
+Analyze this claim independently. An exact byte frame <> and matching supplied Nat scopes are required. A provided r:X → Bool has exactly one preimage per bit. A supplied section s is used to construct a partner s(!r(x)). Readout complement changes both labels and the section. A family of certified carriers is tagged by incidence, then equality links are quotiented. Existing lemma classifies link consistency by no collapse of a local pair.
+
+Look for invalid strengthening, missing premises, or a false uniqueness claim. In particular try alternate carriers with the same scopes, incomplete observations, fixed points, missing section data, and a relation closure that identifies the two ends through a path. Say exactly which countermodel invalidates which conclusion, and which would pass a finite untrusted-input checker. Do not assume a source of identity links or authority from raw byte receipt. Produce an adversarial report that can be checked using Lean core and small exact Rust fixtures.
