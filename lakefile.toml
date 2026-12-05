@@ -1686,4 +1686,4 @@ roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEnd
 
 [[lean_lib]]
 name = "OmittedEdgeTriangle"
-srcDir = "lean4"
+srcDir = "fm/lean"
