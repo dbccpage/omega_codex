@@ -1,33 +1,34 @@
-# What remains for complex dimension six
+# Certify any positive global gap for any four bases in $\mathbb C^6$
 
-The two open goals use the same local exclusion in different ways. The independent proof asks **where a hypothetical quartet must land**. The Lean witness asks **which entry of two completing bases violates unbiasedness once the Fourier reference pair is given**. [Program DAG](../derivations_dag.md)
+**Statement.** Give one explicit rational $\delta>0$ and a checkable way to return a witness for **every** ordered quadruple of orthonormal bases $B_0,B_1,B_2,B_3$ in $\mathbb C^6$. For each input, return $0\le r<s<4$ and original column indices $0\le i,j<6$ such that
 
-## Independent Omega proof of $N_{\mathbb C}(6)=3$
-
-**Statement.** Prove the open `landing` term of `noFourOfTransitionLanding`. Given four pairwise mutually unbiased bases $B_0,\ldots,B_3$, exhibit $r<s$ and a permitted change of coordinates carrying $(B_r,B_s)$ into a region with a proved quartet exclusion. Apply the same ambient transformation to all four bases. The other two then complete the selected pair. [Landing theorem](../manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean#L5-L19)
-
-**Holds on (terms).** The bases are complex and six-dimensional. The Fourier–Diţă cover supplies one eligible region. Every supplementary region used by the landing proof needs its own local exclusion.
-
-**Discharges / extends.** A local proof of landing supplies the input currently obtained from the Cárdenes Wuttig–Tindall triple classification. The existing composition lemma then rules out four bases. The tensor-product construction supplies three. [Local proof route](../derivations_dag.md#goal-local-fourier)
-
-**Counterexamples / excluded scope.** For unitary basis matrices, the six transitions $U_{rs}=B_r^*B_s$ obey $U_{rs}U_{st}=U_{rt}$. This identity also holds for arbitrary unitary bases. A proof using it must bring in mutual unbiasedness to force a transition into an excluded region. The seven-basis Route C result takes a separate landing term.
-
-**Lean / Rust / receipt pointers.** First seek a quartet-specific inequality or finite certificate that establishes landing while respecting the shared bases. The size of any supplementary atlas is open. A computation budget would require an estimate for that remaining cover. [Open landing obligation](../derivations_dag.md#next-ray-cover)
-
-## End-to-end Lean witness for the Fourier family
-
-**Statement.** For two ordered orthonormal bases $B,C$ individually unbiased to the standard basis and the same normalized Fourier-family basis, prove in Lean that some original column indices $i,j$ satisfy
-
-$$
-\left|\,|\langle b_i,c_j\rangle|^2-\tfrac16\,\right|>\tfrac1{40{,}000}.
+$
+\left|\,|\langle b_{r,i},b_{s,j}\rangle|^2-\tfrac16\,\right|>\delta.
 $$
 
-Start on the 51-label reflected tile $[-7/128,-5/96]\times[11/96,15/128]$ in turns. [Tile bounds](../../../fm/lean/MUB/ReflectedSlices.lean#L31-L34)
+**Holds on (terms).** The sole input condition is that each basis is orthonormal. The same $\delta$ works for all inputs. Common unitary changes of coordinates preserve every squared overlap. If a proof permutes the bases or their columns, its witness must map back to the input order. [Machine-readable target](../derivations_dag.json)
 
-**Holds on (terms).** Under its parameter and matrix-collar terms, `slice_collar_no_four_mub_of_ray_cover` takes `hroot` for the five root arcs, `hray : CertifiedRay sliceS sliceHconj labels rootArcs`, and `hclique` for the checked adjacency masks. Its conclusion is `¬ HasFourMUBExtension H`. Lean already excludes the physical corner $[0,1/64]^5$. [Corner exclusion](../../../fm/lean/MUB/ReflectedSlices.lean#L215-L229) · [Slice theorem](../../../fm/lean/MUB/ReflectedSlices.lean#L254-L271)
+**Discharges / extends.** For a quadruple $B$, let $D(B)$ be the largest of its $6\cdot36=216$ absolute discrepancies in the display. Set $\Delta_6=\min_{B\in U(6)^4}D(B)$. The minimum exists because $U(6)^4$ is compact and $D$ is continuous. A minimizer has value zero exactly when it is a MUB quartet. Thus qualitative nonexistence implies $\Delta_6>0$. To close this target, certify a particular rational $0<\delta<\Delta_6$ and recover a violating entry. Given rigorous approximations to the input, one can refine enclosures for all 216 entries until one lower bound exceeds $\delta$. The strict inequality guarantees termination.
 
-**Discharges / extends.** Cover the entire phase domain $[0,1]^5$ for the actual rays, verify the concrete clique masks, and prove the strict physical gap for each omitted cross edge, including shared labels. Use the ordered assignments in `crossGapOfCliques` to recover the witness in the original bases. Then extend across all 725 active tiles and transport the indices through the Fourier symmetries. [Indexed gap lemma](../manuscript/forced-rays/local-replacement/ForcedRay.lean#L68-L85)
+**Counterexamples / excluded scope.** **$1/40{,}000$ is a candidate to test globally.** The deposited bound applies when the references are the standard and Fourier-family bases and the other two bases are exactly unbiased to both. Five of the six pair discrepancies then vanish, so the witness must lie between the two completing bases. An exactly verified arbitrary quadruple with $D(B)\le 1/40{,}000$ would refute that candidate and leave smaller margins open. [Fourier theorem](../manuscript/forced-rays/local-replacement/fourier-witness.md) · [Rust replay](../manuscript/forced-rays/local-replacement/fourier-witness-replay.md)
 
-**Counterexamples / excluded scope.** Accept the authentic 51-label fixture. Recompute the digest of a false one-label cover whose graph passes the clique check, and require rejection at physical ray coverage. This tests the inference from a finite graph to actual completing rays. At $(1/2,0)$ an eligible ray misses both published label lists in their original coordinates, so the global proof must transport the bases before assigning labels. [Fixture](../code/tests/fixtures/local-witness/reflected.txt) · [Transport and counterexample](../manuscript/forced-rays/local-replacement/fourier-witness.md)
+**Lean / Rust / receipt pointers.** Both routes below are open. Either closes the same target when its certificate covers the full input class and yields the strict gap at original indices. [Dependency graph](../derivations_dag.md#goal-global-gap)
 
-**Lean / Rust / receipt pointers.** The Rust geometry and gap checks use the same deposited input. On the reflected tile, compare five-dimensional replay with the four-dimensional projection that checks both branches for the fifth phase. Record terminal cells and elapsed time separately. On both published examples the projected verifier visited fewer terminal cells and took longer. [Replay receipt](../manuscript/forced-rays/local-replacement/fourier-witness-replay.md) · [Projection comparison](../manuscript/forced-rays/local-replacement/paper.tex#L338-L356)
+## Route 1. Quantify landing among the six transitions
+
+An exact quartet has six transitions $U_{rs}=B_r^*B_s$. One pair in a region with a local quartet exclusion suffices for the qualitative contradiction. The existing Lean lemma takes this landing as a term. The identities $U_{rs}U_{st}=U_{rt}$ also hold for arbitrary unitaries, so forcing a landing requires further bounds from near-unbiasedness. [Landing theorem](../manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean#L5-L19)
+
+Choose a proposed rational $\delta>0$ and assume all 216 discrepancies are at most $\delta$. Prove that one of the six pairs lands in a certified region under a common transformation applied to all four bases. Track the errors in the other two bases' completion conditions. On every region the proof can reach, certify that the local exclusion tolerates those errors and forces a discrepancy strictly above $\delta$. These incompatible inequalities give the global margin. Exact quartet landing alone gives qualitative nonexistence and the compactness argument above. It leaves the numerical tolerance to establish.
+
+The 51-label reflected tile supplies a concrete local test. For the exact completion problem, supply the root arcs, full phase cover and clique masks, then interpret an omitted edge at the original column indices. Require the authentic fixture to pass and a correctly rehashed false one-label cover to fail at geometry. Any use for near-unbiased inputs needs a bound for their additional error. [Slice theorem](../../../fm/lean/MUB/ReflectedSlices.lean#L254-L271) · [Indexed gap lemma](../manuscript/forced-rays/local-replacement/ForcedRay.lean#L68-L85)
+
+## Route 2. Certify direct polynomial infeasibility
+
+Apply the common unitary $B_0^*$, so $U_0=I$ and $U_1,U_2,U_3$ are unitary. Write each unknown entry in real and imaginary parts. For a proposed rational $\delta>0$, impose $U_k^*U_k=I$ for $k=1,2,3$ and the closed inequalities
+
+$
+\tfrac16-\delta\ \le\ |(U_r^*U_s)_{ij}|^2\ \le\ \tfrac16+\delta
+\qquad(0\le r<s<4,\quad 0\le i,j<6).
+$
+
+These are polynomial constraints with rational coefficients. A checkable certificate that this system has no real solution establishes $D(B)>\delta$ everywhere, including the threshold boundary. Testing $1/40{,}000$ first gives a concrete question. A certified feasible tuple rules out that value and can guide the choice of a smaller rational. A numerical search that finds no tuple leaves feasibility open.

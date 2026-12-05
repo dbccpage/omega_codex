@@ -1,22 +1,52 @@
-# MUB derivations
+# Certify any positive global gap for any four bases in ℂ⁶
 
-This reading edition follows the [dependency record](derivations_dag.json). The statements inherit the terms and verification scope of the records below.
-
-## Quantitative Fourier witness
-
-[FOURIER-TRIPLE-CLASS](#fourier-triple-class) → [FOURIER-TRANSPORT](#fourier-transport) → [FOURIER-RAY-COVER](#fourier-ray-cover) → [FOURIER-INDEX-GAP](#fourier-index-gap) → [GOAL-FOURIER-N6](#goal-fourier-n6)
-
-The Rust replay checks the phase cover and the strict cross-overlap gap. The classification of Cárdenes Wuttig and Tindall supplies a Fourier-family transition, with the constructive lower bound giving $N(6)=3$ on those terms. The local classification and full kernel assembly remain open. [Theorem and proof](manuscript/forced-rays/local-replacement/fourier-witness.md)
-
-## Local proof route
-
-First establish that one of the six pairs of a hypothetical quartet reaches a region with a proved exclusion. The Fourier-family witness supplies one such exclusion. A local landing theorem would remove the imported triple classification. [What remains](docs/what_remains.md)
-
-Checked witness inputs are [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-RAY-COVER](#fourier-ray-cover), [FOURIER-INDEX-GAP](#fourier-index-gap). The open landing is [NEXT-RAY-COVER](#next-ray-cover). Together they supply the following route.
-
-[GOAL-LOCAL-FOURIER](#goal-local-fourier) → [GOAL-EXH](#goal-exh) → [GOAL-N6-EQ-3](#goal-n6-eq-3)
+The [global witness](#goal-global-gap) is the sole active target. Either proof route below would close it. [What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)
 
 Rebuild this edition with `python3 -B experiments/mub_derivations/inventory/render_derivations_dag.py`. Add `--check` to compare it to the JSON and check the linked source declarations.
+
+## GOAL-GLOBAL-GAP
+
+A quantitative witness for any four orthonormal bases in complex dimension six
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Certify one explicit rational δ > 0, uniform over every ordered quadruple of complex 6 × 6 unitary basis matrices. · For each input return $r<s$ and original column indices $i,j$ with $\bigl|\,|\langle b_{r,i},b_{s,j}\rangle|^2-1/6\,\bigr|>\delta$.
+
+**Dependencies** Any one complete route. [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)
+
+1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair.
+
+The largest discrepancy among the 216 entries is continuous on compact U(6)⁴. Qualitative quartet exclusion gives a positive minimum. Certify a rational strictly below it. Refining rigorous enclosures of the original entries then identifies a witness.
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [fourier-witness-replay.md](manuscript/forced-rays/local-replacement/fourier-witness-replay.md)
+
+## ROUTE-QUANTITATIVE-LANDING
+
+Quantitative landing among the six transitions
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Under the closed hypothesis that every discrepancy is at most a chosen δ, certify that one of the six pairs enters a region with an exclusion valid at that tolerance. · Apply each ambient transformation to all four bases and track the two remaining bases’ approximate completion conditions and original indices.
+
+The transition identities hold for arbitrary unitaries. The existing exact-quartet lemma assumes landing, and an exact-completion exclusion supplies no tolerance for near-unbiased inputs by itself.
+
+Bound the landing error and local exclusion margins over every region reached at the same rational δ. Use the reflected tile as a local test of ray coverage and index recovery.
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean)
+
+## ROUTE-POLYNOMIAL-GAP
+
+Direct polynomial infeasibility for a rational gap
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Fix $U_0=I$ by a common unitary. Parameterize the three remaining unitary matrices by real and imaginary parts and impose $U_k^*U_k=I$. · For all six pairs and all 36 entries per pair, impose $1/6-\delta\le |(U_r^*U_s)_{ij}|^2\le 1/6+\delta$.
+
+A certified feasible tuple refutes the tested margin. Smaller rational candidates remain open.
+
+Test δ = 1/40,000. Certify infeasibility of all the closed constraints for this or another positive rational δ. This yields a strict discrepancy in an original entry.
+
+**Evidence** [what_remains.md](docs/what_remains.md)
 
 ## DAG-01
 
@@ -342,7 +372,7 @@ An end-to-end exhaustive nonextension or direct quartet-exclusion route with loc
 
 **Paper claims** `MUB-03`.
 
-**Dependencies** Any one complete route. [GOAL-CT-CHAIN](#goal-ct-chain), [GOAL-J-CHAIN](#goal-j-chain), [GOAL-LOCAL-FOURIER](#goal-local-fourier)
+**Dependencies** Any one complete route. [GOAL-CT-CHAIN](#goal-ct-chain), [GOAL-J-CHAIN](#goal-j-chain), [GOAL-LOCAL-FOURIER](#goal-local-fourier), [GOAL-GLOBAL-GAP](#goal-global-gap)
 
 ## GOAL-N6-EQ-3
 
@@ -651,3 +681,11 @@ N(6) = 3 on the imported Fourier-transition classification
 The logical assembly uses a certified landing and the local exclusion on its terms. `noFourOfTransitionLanding`. [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
 
 **Evidence** [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
+
+## Supporting Fourier results
+
+[FOURIER-TRIPLE-CLASS](#fourier-triple-class) → [FOURIER-TRANSPORT](#fourier-transport) → [FOURIER-RAY-COVER](#fourier-ray-cover) → [FOURIER-INDEX-GAP](#fourier-index-gap) → [GOAL-FOURIER-N6](#goal-fourier-n6)
+
+Within the Fourier landing subproblem, one covered reference pair suffices for exact quartet exclusion. The global quantitative landing route also needs error bounds for near-unbiased inputs.
+
+Local inputs are [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-RAY-COVER](#fourier-ray-cover), [FOURIER-INDEX-GAP](#fourier-index-gap). The open exact landing is [NEXT-RAY-COVER](#next-ray-cover). The qualitative route is [GOAL-LOCAL-FOURIER](#goal-local-fourier) → [GOAL-EXH](#goal-exh) → [GOAL-N6-EQ-3](#goal-n6-eq-3). [Fourier theorem and proof](manuscript/forced-rays/local-replacement/fourier-witness.md)

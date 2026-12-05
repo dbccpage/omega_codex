@@ -1,7 +1,9 @@
 {
-  "schema_version": "1.2.0",
+  "schema_version": "1.3.0",
   "authority_effect": "None",
   "program": "experiments/mub_derivations",
+  "target_question": "Certify any positive global gap for any four bases in ℂ⁶",
+  "target_node": "GOAL-GLOBAL-GAP",
   "baseline_git_head": "375396f99ad9747978c1863a9ff5450151a46ef3",
   "merged_prs": [
     848,
@@ -19,8 +21,63 @@
     "experiments/mub_derivations/mub6/research/mub6_roadmap.md",
     "experiments/mub_derivations/inventory/dag_nodes.tsv"
   ],
-  "target_question": "Find a quantitative cross entry throughout the Fourier family, derive the complex dimension-six result on classification terms, and isolate an independent classification and full kernel replay.",
   "nodes": [
+    {
+      "id": "GOAL-GLOBAL-GAP",
+      "kind": "research_goal",
+      "status": "OPEN",
+      "title": "A quantitative witness for any four orthonormal bases in complex dimension six",
+      "holds_on": [
+        "Certify one explicit rational δ > 0, uniform over every ordered quadruple of complex 6 × 6 unitary basis matrices.",
+        "For each input return $r<s$ and original column indices $i,j$ with $\\bigl|\\,|\\langle b_{r,i},b_{s,j}\\rangle|^2-1/6\\,\\bigr|>\\delta$."
+      ],
+      "depends_on": [
+        "ROUTE-QUANTITATIVE-LANDING",
+        "ROUTE-POLYNOMIAL-GAP"
+      ],
+      "dependency_mode": "any",
+      "boundary": "1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair.",
+      "remaining": "The largest discrepancy among the 216 entries is continuous on compact U(6)⁴. Qualitative quartet exclusion gives a positive minimum. Certify a rational strictly below it. Refining rigorous enclosures of the original entries then identifies a witness.",
+      "evidence_paths": [
+        "experiments/mub_derivations/docs/what_remains.md",
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness.md",
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness-replay.md"
+      ]
+    },
+    {
+      "id": "ROUTE-QUANTITATIVE-LANDING",
+      "kind": "proof_route",
+      "status": "OPEN",
+      "title": "Quantitative landing among the six transitions",
+      "holds_on": [
+        "Under the closed hypothesis that every discrepancy is at most a chosen δ, certify that one of the six pairs enters a region with an exclusion valid at that tolerance.",
+        "Apply each ambient transformation to all four bases and track the two remaining bases’ approximate completion conditions and original indices."
+      ],
+      "depends_on": [],
+      "boundary": "The transition identities hold for arbitrary unitaries. The existing exact-quartet lemma assumes landing, and an exact-completion exclusion supplies no tolerance for near-unbiased inputs by itself.",
+      "next_check": "Bound the landing error and local exclusion margins over every region reached at the same rational δ. Use the reflected tile as a local test of ray coverage and index recovery.",
+      "evidence_paths": [
+        "experiments/mub_derivations/docs/what_remains.md",
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean",
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean"
+      ]
+    },
+    {
+      "id": "ROUTE-POLYNOMIAL-GAP",
+      "kind": "proof_route",
+      "status": "OPEN",
+      "title": "Direct polynomial infeasibility for a rational gap",
+      "holds_on": [
+        "Fix $U_0=I$ by a common unitary. Parameterize the three remaining unitary matrices by real and imaginary parts and impose $U_k^*U_k=I$.",
+        "For all six pairs and all 36 entries per pair, impose $1/6-\\delta\\le |(U_r^*U_s)_{ij}|^2\\le 1/6+\\delta$."
+      ],
+      "depends_on": [],
+      "boundary": "A certified feasible tuple refutes the tested margin. Smaller rational candidates remain open.",
+      "next_check": "Test δ = 1/40,000. Certify infeasibility of all the closed constraints for this or another positive rational δ. This yields a strict discrepancy in an original entry.",
+      "evidence_paths": [
+        "experiments/mub_derivations/docs/what_remains.md"
+      ]
+    },
     {
       "id": "DAG-01",
       "kind": "theorem",
@@ -662,7 +719,8 @@
       "depends_on": [
         "GOAL-CT-CHAIN",
         "GOAL-J-CHAIN",
-        "GOAL-LOCAL-FOURIER"
+        "GOAL-LOCAL-FOURIER",
+        "GOAL-GLOBAL-GAP"
       ],
       "dependency_mode": "any"
     },
@@ -1213,8 +1271,9 @@
     "all": "Every prerequisite must be discharged for the stated conclusion.",
     "any": "One complete incoming proof route suffices."
   },
-  "preferred_compression_reason": "First establish that one of the six pairs of a hypothetical quartet reaches a region with a proved exclusion. The Fourier-family witness supplies one such exclusion. A local landing theorem would remove the imported triple classification. [What remains](docs/what_remains.md)",
+  "preferred_compression_reason": "Within the Fourier landing subproblem, one covered reference pair suffices for exact quartet exclusion. The global quantitative landing route also needs error bounds for near-unbiased inputs.",
   "preferred_compression_route": {
+    "scope": "Qualitative Fourier landing subproblem",
     "local_inputs": [
       "FOURIER-TRANSPORT",
       "FOURIER-RAY-COVER",

@@ -50,6 +50,8 @@ def verify(dag, *, source_files, read):
                 if not re.search(pattern, text):
                     raise ValueError(f"missing declaration {identifier} in {path}")
     tuple(TopologicalSorter({name: node["depends_on"] for name, node in nodes.items()}).static_order())
+    if dag["target_node"] not in nodes:
+        raise ValueError("unknown global witness target")
     for name in dag["fourier_witness_route"]:
         if name not in nodes:
             raise ValueError(f"unknown Fourier route step {name}")
@@ -69,20 +71,10 @@ def render(dag):
     local_inputs = ", ".join(f"[{name}](#{name.lower()})" for name in route["local_inputs"])
     local_conclusion = " → ".join(f"[{name}](#{name.lower()})" for name in route["conclusion"])
     lines = [
-        "# MUB derivations", "",
-        "This reading edition follows the [dependency record](derivations_dag.json). "
-        "The statements inherit the terms and verification scope of the records below.", "",
-        "## Quantitative Fourier witness", "",
-        " → ".join(f"[{name}](#{name.lower()})" for name in dag["fourier_witness_route"]), "",
-        "The Rust replay checks the phase cover and the strict cross-overlap gap. The classification of "
-        "Cárdenes Wuttig and Tindall supplies a Fourier-family transition, with the constructive lower bound "
-        "giving $N(6)=3$ on those terms. The local classification and full kernel assembly remain open. "
-        "[Theorem and proof](manuscript/forced-rays/local-replacement/fourier-witness.md)", "",
-        "## Local proof route", "",
-        dag["preferred_compression_reason"], "",
-        f"Checked witness inputs are {local_inputs}. The open landing is [{landing}](#{landing.lower()}). "
-        "Together they supply the following route.", "",
-        local_conclusion, "",
+        f"# {dag['target_question']}", "",
+        f"The [global witness](#{dag['target_node'].lower()}) is the sole active target. "
+        "Either proof route below would close it. "
+        "[What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)", "",
         "Rebuild this edition with `python3 -B experiments/mub_derivations/inventory/render_derivations_dag.py`. "
         "Add `--check` to compare it to the JSON and check the linked source declarations.", "",
     ]
@@ -108,6 +100,14 @@ def render(dag):
         evidence.extend(f"[External receipt {i}]({url})" for i, url in enumerate(node.get("external_receipts", []), 1))
         if evidence:
             lines.extend(["**Evidence** " + " · ".join(evidence), ""])
+    lines.extend([
+        "## Supporting Fourier results", "",
+        " → ".join(f"[{name}](#{name.lower()})" for name in dag["fourier_witness_route"]), "",
+        dag["preferred_compression_reason"], "",
+        f"Local inputs are {local_inputs}. The open exact landing is [{landing}](#{landing.lower()}). "
+        f"The qualitative route is {local_conclusion}. "
+        "[Fourier theorem and proof](manuscript/forced-rays/local-replacement/fourier-witness.md)", "",
+    ])
     return "\n".join(lines).rstrip() + "\n"
 
 
