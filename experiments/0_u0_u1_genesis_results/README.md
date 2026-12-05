@@ -4,7 +4,7 @@
 
 ## Read from U0 toward the cosmos
 
-Start with the fold-and-swap exercise. Continue to the two filing sheets before trying to read the formal sources as a sequence. At each step, ask what you had to add to make the comparison and where the source checks it.
+Start with the fold-and-swap exercise. Continue to the two filing sheets before trying to read the formal sources as a sequence. At each step, ask what you had to add to make the comparison and where the source checks it. The first worked chapter is [One report, two futures](reading_path/01_one_report_two_futures.md). The next worked chapter is [Whose answer reached me?](reading_path/02_whose_answer_reached_me.md).
 
 One question runs through these examples. **What must the parties retain to tell the difference that matters on their terms?** Try it on the two halted runs, where one cell is blank and the other marked. The same report leads to different contract answers. [Authorization programme](authorization_incompleteness/README.md)
 

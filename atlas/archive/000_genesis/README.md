@@ -43,3 +43,5 @@ This folder was `atlas/archive/000_eschaton`. The monograph files now live in
 READMEs link to the historical editions and checksum instructions. The
 pre-move archive is
 [8fde2d2793a6e77f1d27480f93fa16d904efc966](https://github.com/dbccpage/omega_codex/tree/8fde2d2793a6e77f1d27480f93fa16d904efc966/atlas/archive).
+
+The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) indexes the PFP deposit without moving these Genesis sources.

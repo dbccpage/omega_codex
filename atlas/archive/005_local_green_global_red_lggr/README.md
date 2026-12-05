@@ -74,3 +74,5 @@ script's actual options and execution scope before a release replay; this guide
 does not instruct simultaneous or unbounded test sweeps. The series index and
 this guide sit outside the six individual deposit directories. Updating these
 navigation files does not regenerate or recertify their historical archives.
+
+The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) cites local-green checks from the PFP deposit and does not revise these volumes.

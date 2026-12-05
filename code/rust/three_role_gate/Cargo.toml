@@ -9,4 +9,8 @@ name = "tfqm_three_role_gate"
 path = "lib.rs"
 
 [dependencies]
+omega_epistemic_immune_system = { path = "../protocol/epistemic_immune_system" }
 serde_json = "1.0"
+
+[dev-dependencies]
+engine_kernel = { path = "../core/kernel" }

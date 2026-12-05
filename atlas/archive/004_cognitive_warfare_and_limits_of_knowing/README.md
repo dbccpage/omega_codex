@@ -130,3 +130,5 @@ The [November 12 presentation and evaluation review](180_research/2026_11_12_con
 - [What four paid examples teach after disconnection](institutional_knowledge_transfer/audit/adversary/paper.md)
 - [What the eight-volume source audit establishes](institutional_knowledge_transfer/audit/lggr/paper.md)
 - [Joint review of the Darkening and transfer claim families](institutional_program_review/REVIEW.md)
+
+The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) separates a manager's summary from each participant's account; it does not revise these manuscripts.
