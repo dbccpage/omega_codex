@@ -3432,6 +3432,8 @@ dependencies = [
 name = "tfqm_three_role_gate"
 version = "0.1.0"
 dependencies = [
+ "engine_kernel",
+ "omega_epistemic_immune_system",
  "serde_json",
 ]
 

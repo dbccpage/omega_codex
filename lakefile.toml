@@ -1683,3 +1683,7 @@ roots = ["EmbeddedLimits"]
 name = "U0Studies"
 srcDir = "fm/lean/U0"
 roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEndorsement", "DecisionMemory"]
+
+[[lean_lib]]
+name = "OmittedEdgeTriangle"
+srcDir = "lean4"
