@@ -262974,15 +262974,15 @@ fm/lean/ProofChecks/TaggedCarrier.lean	lean	pascal-case	direct-reference	DER-709
 fm/lean/TensorComposition.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/Tensor/TensorCompositionBoundary.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorCoordinates.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorCountermodelCones.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorCountermodelEmbeddings.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorCountermodelWitnesses.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorCountermodelCones.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorCountermodelEmbeddings.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorCountermodelWitnesses.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorEffectCone.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorEffectOrder.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorHiddenCoordinates.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorHiddenCoordinates.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorMeasurements.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorOperationalCone.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorPartialTranspose.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorPartialTranspose.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorReachability.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/.gitattributes	lean		no-direct-reference		
 fm/lean/Tfqm/AdditiveCharacter.lean	lean	pascal-case	no-direct-reference		
