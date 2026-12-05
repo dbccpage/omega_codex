@@ -142853,7 +142853,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs"
+          "code/rust/wdp/tests/derivation_controls/wdp_appw_all_m_inertia.rs"
         ]
       }
     },
@@ -143077,7 +143077,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/wdp_engine/po000_exact.rs"
+          "code/rust/wdp/po000_exact.rs"
         ]
       }
     },
@@ -163968,7 +163968,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
-          "code/rust/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs"
+          "code/rust/wdp/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs"
         ]
       }
     },
@@ -164153,7 +164153,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
-          "code/rust/wdp_engine/tests/derivation_controls/wdp_o12_real_time.rs"
+          "code/rust/wdp/tests/derivation_controls/wdp_o12_real_time.rs"
         ]
       }
     },
@@ -164183,7 +164183,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
-          "code/rust/wdp_engine/tests/derivation_controls/wdp_appw_gaussian_limits.rs"
+          "code/rust/wdp/tests/derivation_controls/wdp_appw_gaussian_limits.rs"
         ]
       }
     },
@@ -164213,7 +164213,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
-          "code/rust/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs"
+          "code/rust/wdp/tests/derivation_controls/wdp_appw_uniform_volume.rs"
         ]
       }
     },
@@ -164243,7 +164243,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_03_tfqm_wdp.md",
-          "code/rust/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs"
+          "code/rust/wdp/tests/derivation_controls/wdp_appw_uniform_volume.rs"
         ]
       }
     },
@@ -164273,7 +164273,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
-          "code/rust/wdp_engine/amplitude_bridge.rs"
+          "code/rust/wdp/amplitude_bridge.rs"
         ]
       }
     },
@@ -164842,7 +164842,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g4.md",
-          "code/rust/wdp_engine/stochastic_package.rs"
+          "code/rust/wdp/stochastic_package.rs"
         ]
       }
     },
@@ -164872,7 +164872,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
-          "code/rust/wdp_engine/tests/derivation_controls/wdp_ch17_semiring_classification.rs"
+          "code/rust/wdp/tests/derivation_controls/wdp_ch17_semiring_classification.rs"
         ]
       }
     },
@@ -165784,7 +165784,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade_two_agent_5/README.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
-          "code/rust/wdp_engine/solver_of_solvers.rs"
+          "code/rust/wdp/solver_of_solvers.rs"
         ]
       }
     },
@@ -171305,7 +171305,7 @@
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
           "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md",
-          "code/rust/wdp_engine/coda/q/finite_shadow_exact.rs"
+          "code/rust/wdp/coda/q/finite_shadow_exact.rs"
         ]
       }
     },
@@ -171336,7 +171336,7 @@
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
           "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
-          "code/rust/wdp_engine/observation_cost.rs"
+          "code/rust/wdp/observation_cost.rs"
         ]
       }
     },

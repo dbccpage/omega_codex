@@ -524,10 +524,10 @@ pub mod wdp;
 pub mod po;
 #[path = "sciences/physics/quantum_physics/foundations/gauge_selection/mod.rs"]
 pub mod gauge_selection;
-pub mod wdp_genesis_bridges;
+pub use wdp::genesis_bridges as wdp_genesis_bridges;
 #[path = "sciences/physics/quantum_physics/supplements/mod.rs"]
 pub mod wdp_quantum_supplements;
-pub mod wdp_standalone_calculi;
+pub use wdp::standalone_calculi as wdp_standalone_calculi;
 pub mod comparison_propagation;
 
 /// Finite information and succession kernels of the Codex spine.

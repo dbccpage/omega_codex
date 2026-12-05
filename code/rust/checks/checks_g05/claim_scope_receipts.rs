@@ -24,7 +24,7 @@
 //! - A claim label outside the evidence label set is CLAIM_SCOPE_EXCEEDS_EVIDENCE. A
 //!   scoped claim on a node with no receipt, or with a receipt not marked verified, is
 //!   refused (RECEIPT_MISSING, RECEIPT_UNVERIFIED): an absent gate is not evidence.
-//! - Auditor policy. The axiom auditor (`code/rust/src/wdp_standalone_calculi/
+//! - Auditor policy. The axiom auditor (`code/rust/wdp/standalone_calculi/
 //!   axiom_auditor.rs`, the port of the Python auditor) declares its own ALLOWED_AXIOMS,
 //!   read here from its source text, not linked. A Lean module is bound to that auditor
 //!   when some DAG node with that lean_module has a `rust_module` or an
@@ -59,7 +59,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::path::{Path, PathBuf};
 
 pub const DEFAULT_DAG: &str = "dag/derivation_dag.json";
-pub const AUDITOR: &str = "code/rust/wdp_standalone_calculi/axiom_auditor.rs";
+pub const AUDITOR: &str = "code/rust/wdp/standalone_calculi/axiom_auditor.rs";
 
 pub const REFUSAL_CODES: [&str; 9] = [
     "CLAIM_SCOPE_EXCEEDS_EVIDENCE",

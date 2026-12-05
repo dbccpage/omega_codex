@@ -106,6 +106,10 @@ impl std::error::Error for Refused {}
 /// Railway outcome: `Ok` is Python `Accepted`, `Err` is Python `Refused`.
 pub type Outcome<T> = Result<T, Refused>;
 
+pub(crate) fn refuse<T>(code: RefusalCode, message: impl Into<String>) -> Outcome<T> {
+    Err(Refused::new(code, message))
+}
+
 pub(crate) fn invalid(message: impl Into<String>) -> Refused {
     Refused::new(RefusalCode::InvalidInput, message)
 }

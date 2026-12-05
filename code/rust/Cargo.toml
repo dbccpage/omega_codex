@@ -55,7 +55,7 @@ members = [
     "core/contracts",
     "core/certifiers",
     "core/ooutwire_primitives",
-    "wdp_engine",
+    "wdp",
     "protocol/epistemic_immune_system",
     "protocol/intelligence",
     "protocol/obstruction_transfer",
@@ -145,7 +145,7 @@ engine_majorana = { path = "sciences/physics/quantum_physics/majorana" }
 omega_mub = { path = "sciences/physics/quantum_physics/mub" }
 engine_operad_theory = { path = "math/operad_theory" }
 engine_sheaf_theory = { path = "math/sheaf_theory" }
-engine_wdp = { path = "wdp_engine" }
+engine_wdp = { path = "wdp" }
 proptest = "1.5"
 sha2 = "0.10"
 governance = { path = "governance" }

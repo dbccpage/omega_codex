@@ -13,6 +13,8 @@
 //! `repr(payload)`; this module refuses it with `INVALID_INPUT`.
 //! AuthorityEffect: None.
 
+use std::fmt::Write as _;
+
 use super::core_types::{invalid, Outcome, Value};
 
 const K: [u32; 64] = [
@@ -88,7 +90,12 @@ pub fn sha256_hex(data: &[u8]) -> String {
     sha256(data).iter().map(|b| format!("{b:02x}")).collect()
 }
 
-fn push_string(out: &mut String, text: &str) {
+/// True when `s` is exactly 64 ASCII hex digits (either case).
+pub fn is_hex64(s: &str) -> bool {
+    s.len() == 64 && s.bytes().all(|b| b.is_ascii_hexdigit())
+}
+
+pub(crate) fn push_json_string(out: &mut String, text: &str) {
     out.push('"');
     for ch in text.chars() {
         match ch {
@@ -103,7 +110,7 @@ fn push_string(out: &mut String, text: &str) {
             _ => {
                 let mut units = [0u16; 2];
                 for unit in ch.encode_utf16(&mut units) {
-                    out.push_str(&format!("\\u{unit:04x}"));
+                    let _ = write!(out, "\\u{unit:04x}");
                 }
             }
         }
@@ -122,7 +129,7 @@ fn push_value(out: &mut String, value: &Value) -> Outcome<()> {
                 "Rational {r} has no canonical JSON form; payload refused"
             )))
         }
-        Value::Str(s) => push_string(out, s),
+        Value::Str(s) => push_json_string(out, s),
         Value::List(items) => {
             out.push('[');
             for (i, item) in items.iter().enumerate() {
@@ -141,7 +148,7 @@ fn push_value(out: &mut String, value: &Value) -> Outcome<()> {
                 if i > 0 {
                     out.push(',');
                 }
-                push_string(out, k);
+                push_json_string(out, k);
                 out.push(':');
                 push_value(out, v)?;
             }

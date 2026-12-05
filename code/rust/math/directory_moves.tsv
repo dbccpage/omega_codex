@@ -6,3 +6,6 @@ code/rust/higher_category_theory	code/rust/math/higher_category_theory
 code/rust/holonomy	code/rust/math/holonomy
 code/rust/number_theory	code/rust/math/number_theory
 code/rust/spine	code/rust/math/information_theory
+code/rust/wdp_engine	code/rust/wdp
+code/rust/wdp_genesis_bridges	code/rust/wdp/genesis_bridges
+code/rust/wdp_standalone_calculi	code/rust/wdp/standalone_calculi

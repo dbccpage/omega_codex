@@ -113,7 +113,16 @@ fn rs_files(dir: &Path, base: &Path, out: &mut Vec<String>) {
 
 /// The port test target (`code/rust/tests/port/<target>.rs`) of a kernel source path.
 fn package_target(rs_oracle: &str) -> &'static str {
-    let rest = rs_oracle.strip_prefix("code/rust").unwrap_or("");
+    let rest = rs_oracle
+        .strip_prefix("code/rust")
+        .unwrap_or("")
+        .trim_start_matches('/');
+    if rest.starts_with("wdp/genesis_bridges/") {
+        return "code/rust/tests/port/genesis_bridges.rs";
+    }
+    if rest.starts_with("wdp/standalone_calculi/") {
+        return "code/rust/tests/port/standalone_calculi.rs";
+    }
     match rest.split('/').next().unwrap_or("") {
         "wdp_genesis_bridges" => "code/rust/tests/port/genesis_bridges.rs",
         "wdp_quantum_supplements" => "code/rust/tests/port/quantum_supplements.rs",
