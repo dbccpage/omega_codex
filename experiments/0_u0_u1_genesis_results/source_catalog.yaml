@@ -331,6 +331,98 @@ reading_path:
       - experiments/riemann_hypo/docs/grh-projection/README.md
       - experiments/riemann_hypo/code/python/grh_projection/check_primitive.py
       - experiments/riemann_hypo/docs/mssn_tower_arithmetic_research/README.md
+  chapters:
+  - id: whose_answer_reached_me
+    title: Whose answer reached me?
+    path: experiments/0_u0_u1_genesis_results/reading_path/02_whose_answer_reached_me.md
+    carries: education/000_u0_eschaton/levels/06_whose_stroke_reached_me.md
+    handoffs:
+    - id: original_grip_collision
+      stages: [records, genesis]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: servo_same_grip
+      terms: The original grip pair at one receiver, shared by the live and servo trials.
+      preserved_question: Does that original grip warrant Answered?
+      counterexample: servo_no_answer, a separate lemma. The plain servo is not a LooksLive trial.
+      evidence: servo_same_grip states that the servo and live trials have the same original grip.
+    - id: quiet_bypass_terms
+      stages: [genesis]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: quiet_sound
+      terms: covered, bypassReported, named, current, and releasedByChoice.
+      preserved_question: Did the named peer contribute the requested correction on this trial?
+      counterexample: >
+        unaccounted_path drops covered. replay drops bypassReported. tapped drops named.
+        earlier_stroke drops current. cueStroke drops releasedByChoice.
+      evidence: >
+        quiet_sound states that Terms, a matched original, and a quiet flag imply Answered.
+        The one-field readings of the controls are comparisons with the definition of Terms.
+    - id: local_quiet_warrant
+      stages: [genesis]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: local_warrant
+      terms: A wired history, a matched original, and a quiet flag. The view keeps the original and the flag.
+      preserved_question: Answered at that wired history.
+      counterexample: flag_alone_fails, recorded in fm/lean/U1/bypass_contact_verification.json, drops the original from the view.
+      evidence: local_warrant states the sufficient warrant. It does not state that the quiet test is necessary for Answered.
+    - id: two_value_repair
+      stages: [genesis, symbols]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: minimum_at_live
+      terms: >
+        Task: warrant Answered at liveWired. Comparison class: supplementary maps on Wired.
+        Cost: distinct values on liveWired and servoWired.
+      preserved_question: Answered at liveWired.
+      counterexample: raised_is_ambiguous. A raised flag view fits an answer and a non-answer. That declaration is not minimum_at_live.
+      evidence: >
+        minimum_at_live states the separation, the flag warrant at liveWired, and that the flag is false on live and true on the servo.
+        It does not state a fresh-glyph minimum.
+    - id: raised_flag
+      stages: [genesis]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: raised_is_ambiguous
+      terms: Two wired histories and the flag view.
+      preserved_question: Answered, inside one shared flag view.
+      counterexample: The proof uses a live stroke with a motor on the bypass, and the servo alone.
+      evidence: The theorem states that some equal flag view is answered in one wired history and unanswered in another.
+    - id: looks_live_trials
+      stages: [genesis]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: replay_and_servo
+      terms: The flag view, with no Terms hypothesis. replay stores quiet over an earlier bypass stroke. tapped selects a motor. cueStroke releases on commonCue.
+      preserved_question: Answered, tested by LooksLive.
+      counterexample: Each of the three trials matches the live flag view and fails Answered. The plain servo is not one of them.
+      evidence: replay_and_servo states LooksLive for replay, tapped, and cueStroke only.
+    - id: earlier_same_tab
+      stages: [genesis]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: earlier_selection_same_tab
+      terms: The receiver is not the tester. The release is the baseline selection of tab q.cue on the unswitched target sample, not Occasion.earlier.
+      preserved_question: Answered at the switched sample.
+      counterexample: That altered stroke looks live. unchanged_choice_rival in the bypass receipt applies rival_defeats to one such history.
+      evidence: The theorem states that the choice equals the cue and that LooksLive holds of the live stroke whose release is .selection q.receiver ⟨.target, false⟩ q.cue. It does not state Occasion.earlier, and it does not state the case where the receiver is the tester.
+    - id: warrant_travels
+      stages: [genesis, transport]
+      source: fm/lean/U1/BypassContact.lean
+      declaration: reading_iff
+      terms: A retained view is the original grip plus one supplementary value. The family of histories is supplied with the test.
+      preserved_question: Answered at the history in hand.
+      counterexample: >
+        rival_defeats. tapped is a same-view false rival, and the term it drops is named.
+        rInfinity_iff_word_kernel is a different declaration.
+      evidence: >
+        reading_iff states that the view warrants Answered exactly when every history with the same original and the same extra answers.
+        It does not state a quotient.
+    open_bridge:
+      id: bind_named_partner_and_choice
+      stages: [u0, pre_genesis, genesis]
+      source: fm/lean/U1/bypass_contact_verification.json
+      declaration: open_terms
+      terms: A binding of the named person, the particular selection, the stroke, and a truthful bypass readout to the physical paths at that grip.
+      preserved_question: Are both grip records this choice by the named partner on one occasion?
+      counterexample: OWE-05 remains open. A local force warrant is not a licence from the inscription <> to an occurrence.
+      evidence: The receipt records the two open sentences. It does not prove the binding. shared_act_suffices states a sufficient condition and does not construct this binding.
+      not_proved_by: whose_answer_reached_me
 related_files:
 - file_name: README.md
   location: dag/derivations/owe_05_occurrence_license/README.md
