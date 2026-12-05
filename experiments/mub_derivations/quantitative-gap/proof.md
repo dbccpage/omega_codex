@@ -3,7 +3,7 @@
 Put $N=9^{156}$. One admissible rational is
 
 $$
-\eta=10^{-6400N}.
+\eta=10^{-6379N}.
 $$
 
 The proof starts with the first three bases and one column of the fourth. Its geometric inputs are the published order-three symmetry of exact **triples** and an analytic obstruction to a single extra ray in the clock-invariant setting. The quantitative argument below uses neither an exact quartet exclusion theorem nor its certificates. The imported coverage of exact triples uses certified interval arithmetic. The new bound uses an algebraic argument without running a search over bases or evaluating a large determinant.
@@ -83,11 +83,11 @@ For an input of ordered orthonormal bases, the first three terms of $F$ vanish. 
 $$
 10F=360\sum_{k=1}^{126}|p_k-1/6|^2
  \le 181440\,\eta^2
- <10^{-12756N},
+ <10^{-12756N}.
 $$
-where the strict inequality follows from $181440<10^6$ and $44N>6$. This contradicts the lower bound for $10\mu$. In particular some deviation exceeds $\eta$. An exact quartet is ruled out by the strict quantitative conclusion.
+Here $2\cdot6379=12756+2$ and $181440<10^6<10^{2N}$. Thus $181440\,\eta^2<10^{-12756N}$, contradicting the lower bound for $10\mu$. Some retained deviation therefore exceeds $2\eta$. GLM’s review of the height estimate supplied this sharpening of the original $10^{-6400N}$ bound. An exact quartet is ruled out by the strict quantitative conclusion.
 
-Enumerate the $108$ tuples with $0\le r<s\le2$ and $0\le i,j\le5$, then the $18$ tuples $(r,3,i,0)$ with $0\le r\le2$, $0\le i\le5$, in a fixed order. For each squared overlap in the **original** bases, take a certified real interval of width at most $\eta/2$. Return the first tuple whose interval is wholly above $1/6+\eta$ or wholly below $1/6-\eta$. Because one true deviation exceeds $2\eta$, the whole interval for that entry lies outside the permitted strip. Thus the procedure always returns a correct original tuple. Given convergent certified enclosures of the input entries, refining them and applying rational interval operations to the inner-product polynomial supplies the requested width. The procedure never has to decide equality at a threshold. The denominator of $\eta$ has $6400\cdot9^{156}+1$ decimal digits. This is a worst-case termination guarantee. Inputs with a visibly larger discrepancy can produce a witness at much coarser precision by testing whether an enclosure already clears the strip.
+Enumerate the $108$ tuples with $0\le r<s\le2$ and $0\le i,j\le5$, then the $18$ tuples $(r,3,i,0)$ with $0\le r\le2$, $0\le i\le5$, in a fixed order. For each squared overlap in the **original** bases, take a certified real interval of width at most $\eta/2$. Return the first tuple whose interval is wholly above $1/6+\eta$ or wholly below $1/6-\eta$. Because one true deviation exceeds $2\eta$, the whole interval for that entry lies outside the permitted strip. Thus the procedure always returns a correct original tuple. Given convergent certified enclosures of the input entries, refining them and applying rational interval operations to the inner-product polynomial supplies the requested width. The procedure never has to decide equality at a threshold. The denominator of $\eta$ has $6379\cdot9^{156}+1$ decimal digits. This is a worst-case termination guarantee. Inputs with a visibly larger discrepancy can produce a witness at much coarser precision by testing whether an enclosure already clears the strip.
 
 ## Scope of the remaining mathematical work
 

@@ -14,7 +14,7 @@ A quantitative witness for any four orthonormal bases in complex dimension six
 
 **Dependencies** Any one complete route. [Q6-WITNESS](#q6-witness), [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)
 
-Q6-WITNESS supplies δ = 10^(-6400·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms.
+Q6-WITNESS supplies δ = 10^(-6379·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms.
 
 1/40,000 is a candidate to test globally. The deposited Fourier witness certifies this bound for two exact completing bases of a Fourier reference pair. The rotated-triple counterexample excludes a uniform collision-floor argument at 1/40. The four-basis gap at that tolerance remains open. The direct-product benchmark (BENCH-DIRECT-PRODUCT) gives the unrestricted minimum an upper bound of 1/18.
 
@@ -78,7 +78,7 @@ Agreement margin exclusion bridge (m(T) > 1/6 excludes a fourth unbiased basis)
 
 **Paper claims** `MUB-04`.
 
-The finite Parseval expression is 1/6 at flat readings. A supplied pure-state floor greater than 1/6 excludes a fourth ray for that fixed triple.
+The finite Parseval expression is 1/6 at flat readings. A supplied pure-state floor greater than 1/6 excludes a fourth unbiased ray for that fixed triple. With m(T) ≥ 6671528671451/39062500000000, one of the 18 true probabilities differs from 1/6 by more than 13/500. A per-entry error of at most 1/1000 gives a reported discrepancy greater than 1/40.
 
 A 1/40 internal band alone cannot supply a collision floor above 409/2400. See [the rotated triple](#counter-approx-triple-floor).
 
@@ -766,7 +766,7 @@ Prove a strict uniform rational deviation bound using exact triples and a positi
 
 **Status** `PROVED_WITH_IMPORTED_RESULTS`.
 
-**Holds On (Terms)** Ordered orthonormal bases of complex dimension six only. · eta = 10^(-6400*9^156). One of 126 retained probabilities in fact has deviation >2 eta.
+**Holds On (Terms)** Ordered orthonormal bases of complex dimension six only. · eta = 10^(-6379*9^156). One of 126 retained probabilities in fact has deviation >2 eta.
 
 **Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce), [Q6-TRIPLES](#q6-triples), [Q6-HEIGHT](#q6-height)
 

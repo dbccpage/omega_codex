@@ -8,7 +8,7 @@ Read the [unified 7-part program monograph](paper.md), [program DAG and frontier
 
 ## A quantitative gap for four measurements
 
-The [proof](quantitative-gap/proof.md) gives the explicit rational $\eta=10^{-6400\cdot9^{156}}$ for arbitrary ordered orthonormal bases of $\mathbb C^6$. It uses the order-three symmetry of exact triples and a single-vector obstruction in that setting. An integer-polynomial bound then controls arbitrary, nearly unbiased inputs. It also gives a witness procedure for the original basis and column indices. [Swarm prompts, model receipts and proof dependencies](quantitative-gap/README.md)
+The [proof](quantitative-gap/proof.md) gives the explicit rational $\eta=10^{-6379\cdot9^{156}}$ for arbitrary ordered orthonormal bases of $\mathbb C^6$. It uses the order-three symmetry of exact triples and a single-vector obstruction in that setting. An integer-polynomial bound then controls arbitrary, nearly unbiased inputs. It also gives a witness procedure for the original basis and column indices. [Swarm prompts, model receipts and proof dependencies](quantitative-gap/README.md)
 
 ## Forced rays in dimension six
 

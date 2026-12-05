@@ -1,6 +1,6 @@
 # A uniform rational gap in dimension six
 
-The [mathematical proof](proof.md) gives $\eta=10^{-6400\cdot9^{156}}$ and a witness procedure with the original basis and column indices. The proof uses the first three bases and one column of the fourth. It uses the known order-three symmetry of exact triples and Sun’s single-ray obstruction for a clock-invariant triple. The quantitative step bounds the positive minimum of an integer residual by hand. It does not use a theorem excluding an exact quartet.
+The [mathematical proof](proof.md) gives $\eta=10^{-6379\cdot9^{156}}$ and a witness procedure with the original basis and column indices. The proof uses the first three bases and one column of the fourth. It uses the known order-three symmetry of exact triples and Sun’s single-ray obstruction for a clock-invariant triple. The quantitative step bounds the positive minimum of an integer residual by hand. It does not use a theorem excluding an exact quartet.
 
 **Omega rule.** Identify the obstruction, remove it with the available structure, and enlarge the structure only when a witness shows why that is necessary. Here one ray suffices to express the obstruction. Positivity alone gives no numerical bound without more information. For example, $x^2+(mx-1)^2$ is positive on $[-1,1]$, but its minimum there is $1/(1+m^2)$ for every positive integer $m$. The extra quantitative input in our construction is the explicit coefficient bound, which bounds the height of a polynomial with the minimum as a root.
 
