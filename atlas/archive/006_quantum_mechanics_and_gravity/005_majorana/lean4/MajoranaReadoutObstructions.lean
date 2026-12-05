@@ -607,12 +607,12 @@ def kitaevScaled3 (t2 d2 mu2 s : Int) (i j : Fin 6) : Int :=
   | 0, 1 => -mu2 | 1, 0 => mu2
   | 2, 3 => -mu2 | 3, 2 => mu2
   | 4, 5 => -mu2 | 5, 4 => mu2
-  | 0, 3 => t2 - d2 | 3, 0 => -(t2 - d2)
+  | 0, 3 => d2 - t2 | 3, 0 => -(d2 - t2)
   | 1, 2 => t2 + d2 | 2, 1 => -(t2 + d2)
-  | 2, 5 => t2 - d2 | 5, 2 => -(t2 - d2)
+  | 2, 5 => d2 - t2 | 5, 2 => -(d2 - t2)
   | 3, 4 => t2 + d2 | 4, 3 => -(t2 + d2)
   | 0, 5 => -s * (t2 + d2) | 5, 0 => s * (t2 + d2)
-  | 1, 4 => -s * (t2 - d2) | 4, 1 => s * (t2 - d2)
+  | 1, 4 => -s * (d2 - t2) | 4, 1 => s * (d2 - t2)
   | _, _ => 0
 
 /-- 3-site gap-closing negative control (2*t = 1, 2*Delta = 1, 2*mu = -2, s = +1) gives Pfaffian 0. -/
@@ -621,6 +621,11 @@ theorem kitaev_ring_3_gap_closing_pfaffian_zero :
     pfaffian 3 (kitaevScaled3 0 0 (-2) 1) * pfaffian 3 (kitaevScaled3 0 0 (-2) (-1)) = 64 ∧
     pfaffian 3 (kitaevScaled3 1 1 0 1) * pfaffian 3 (kitaevScaled3 1 1 0 (-1)) = -64 := by
   decide
+
+-- Unequal hopping and pairing detect the directed-bond sign, including the closing bond.
+example : pfaffian 3 (kitaevScaled3 1 0 (-2) 1) = 0 ∧
+    pfaffian 3 (kitaevScaled3 0 1 (-2) 1) = 14 ∧
+    kitaevScaled3 1 0 (-2) (-1) 4 1 = 1 := by decide
 
 -- ============================================================================
 -- 3. Google QSP theta = 0 Phase-Blindness Control

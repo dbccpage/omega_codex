@@ -341,13 +341,15 @@ theorem openai_279_exact_quarter_amplification (g b : Int) (hq : b = 3 * g) :
   unfold goodOut badOut
   exact ⟨by omega, by omega⟩
 
-/-- Negative control: any b != 3 * g leaves nonzero amplitude in the bad subspace. -/
+/-- Negative control: unequal scalar mass numerators b ≠ 3*g give a nonzero bad coefficient.
+    A nonzero bad component also requires a nonzero bad vector. -/
 theorem openai_279_non_quarter_residual (g b : Int) (hne : b ≠ 3 * g) :
     badOut g b ≠ 0 := by
   unfold badOut
   omega
 
-/-- OpenAI 279-01 Lemma 5.1 dyadic completion identity (cleared denominators). -/
+/-- OpenAI 279-01 Lemma 5.1 arithmetic sublemma: distribute a supplied decomposition.
+    The dyadic quotient and probability bounds are separate terms of the source lemma. -/
 theorem openai_279_lemma51_dyadic_completion (A C R delta powW z : Int)
     (hz : z = A * C + R) :
     (A * C) * delta * powW + delta * (R * powW) = z * delta * powW := by

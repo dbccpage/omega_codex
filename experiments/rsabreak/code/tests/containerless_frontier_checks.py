@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from fractions import Fraction
 import math
-from typing import Callable
+from itertools import product
 
 
 def neg_i_pow(exp_mod4: int) -> tuple[int, int]:
@@ -60,17 +60,34 @@ def verify_279_exact_factoring_kernels() -> None:
                 assert half == (-ramp[0], -ramp[1]), f"half-period fail Q={q_size}, D={d}"
 
     # 2. Lemma 5.1 dyadic completion: C = 2^{-E} floor(2^E z / A), R = z - C*A.
-    z = Fraction(3, 4)
-    for a_num, exp_e, w_exp in ((5, 4, 8), (11, 6, 10)):
-        a_val = Fraction(a_num, 16)
-        assert a_val <= z
-        c_scaled = (2**exp_e * z) // a_val
-        c_dyadic = Fraction(c_scaled, 2**exp_e)
-        r_val = z - c_dyadic * a_val
-        delta = Fraction(2**w_exp * r_val, 1)  # exact multiplier over 2^{-W}
-        reconstructed = a_val * c_dyadic + Fraction(delta, 2**w_exp)
-        assert r_val >= 0 and r_val < Fraction(a_val, 2**exp_e) + a_val
-        assert reconstructed == z
+    def retention(w: int, t: int, s: Fraction, z: Fraction) -> tuple[Fraction, Fraction]:
+        def dyadic(value: Fraction) -> bool:
+            return value.denominator.bit_count() == 1
+
+        if w < 0 or t < 1 or not (dyadic(s) and dyadic(z) and 0 < s <= 1):
+            raise ValueError("expected dyadic inputs, W >= 0, t >= 1 and 0 < s <= 1")
+        delta = Fraction(1, 2**t)
+        a = (1 - delta) * s
+        if not 0 < z <= a:
+            raise ValueError("target exceeds available mass or is nonpositive")
+        scale = 2 ** (w + t + 2)
+        ordinary = Fraction((scale * z) // a, scale)
+        residual = z - a * ordinary
+        guess = residual * 2**w / delta
+        assert 0 <= residual < a / scale
+        assert dyadic(ordinary) and 0 <= ordinary <= 1
+        assert dyadic(guess) and 0 <= guess <= Fraction(1, 4)
+        assert a * ordinary + delta * Fraction(1, 2**w) * guess == z
+        return ordinary, guess
+
+    assert retention(3, 2, Fraction(1), Fraction(1, 2)) == (Fraction(85, 128), Fraction(1, 16))
+    assert retention(0, 1, Fraction(1, 2), Fraction(1, 4)) == (1, 0)
+    for z in (Fraction(0), Fraction(3, 4)):
+        try:
+            retention(3, 1, Fraction(5, 8), z)
+        except ValueError:
+            continue
+        raise AssertionError(f"accepted target {z} outside (0, 5/16]")
 
     # 3. Lemma 5.3 Eq. (28): quarter-success reflection prepares exact 2*g_*.
     # Over an orthogonal split psi = g_* + b, <g_*, b> = 0, ||psi||^2 = 1:
@@ -86,6 +103,13 @@ def verify_279_exact_factoring_kernels() -> None:
     # Negative control: p = 1/3 does not extinguish non-target mass.
     b_prob_third, g_prob_third = reflected_probs(Fraction(1, 3))
     assert b_prob_third > 0 and g_prob_third == Fraction(25, 27) < 1
+
+    assert reflected_probs(Fraction(1)) == (0, 1)  # no bad vector to retain
+    # Apply 2|psi><psi| - I directly, independently of the mass formulas.
+    psi = (Fraction(1, 2),) * 4
+    marked = (-psi[0], *psi[1:])
+    overlap = sum(a * b for a, b in zip(psi, marked))
+    assert tuple(2 * overlap * a - b for a, b in zip(psi, marked)) == (1, 0, 0, 0)
 
     # 4. Exact small-N dyadic order checks for N = 15 (r=4, a=2) and N = 21 (r=6, a=2).
     for modulus, base, expected_order in ((15, 2, 4), (21, 2, 6)):
@@ -118,6 +142,9 @@ def verify_142_ring_lifting_and_orientation() -> None:
         g = math.gcd(r - 1, n_val)
         assert g == p and 1 < g < n_val
 
+    # The proper gcd can survive even when the root is -1 modulo pq.
+    assert 5 % 6 == (-1) % 6 and math.gcd(5 - 1, 6) == 2
+
     # Prime negative control: Z/pZ has no nontrivial square roots of 1.
     for p in (17, 19, 23):
         nontrivial = [r for r in range(2, p - 1) if (r * r) % p == 1]
@@ -146,13 +173,12 @@ def verify_378_beigel_tarui_and_linear_check() -> None:
     def p_eval(t_val: int, z0: Fraction, z1: Fraction, z2: Fraction) -> Fraction:
         return z0 - Fraction(t_val, 2) * z1 - Fraction(t_val, 1) * z2
 
-    for t_val in (0, 2, 4):
-        for z1 in (Fraction(-1, 2), Fraction(3, 1)):
-            for z2 in (Fraction(1, 3), Fraction(5, 2)):
-                z0 = Fraction(t_val, 2) * z1 + Fraction(t_val, 1) * z2
-                z12 = z1 + z2 - z0
-                assert c_form(z0, z1, z2, z12) == 0
-                assert p_eval(t_val, z0, z1, z2) == 0
+    for z0, z1, z2, z12 in product((Fraction(-1, 2), Fraction(0), Fraction(1)), repeat=4):
+        shared = c_form(z0, z1, z2, z12)
+        assert p_eval(0, z0, z1, z2) == z0
+        assert p_eval(1, z0, z1, z2) == shared + z1 / 2 - z12
+        assert p_eval(2, z0, z1, z2) == shared - z2 - z12
+    assert c_form(1, 1, 0, 0) == 0 and p_eval(1, 1, 1, 0) == Fraction(1, 2)
 
     # Lemma 5.1 & Lemma 5.2 (l = 2) mod 4 and negative control failing mod 8.
     for y1 in range(-6, 7):
@@ -210,7 +236,7 @@ def kitaev_scaled_ring(sites: int, t2: int, d2: int, mu2: int, twist: int) -> li
         na = 2 * nb
         nb_b = 2 * nb + 1
         sgn = twist if site == sites - 1 else 1
-        val1 = sgn * (t2 - d2)
+        val1 = sgn * (d2 - t2)
         val2 = sgn * (t2 + d2)
         mat[a][nb_b] += val1
         mat[nb_b][a] -= val1
@@ -230,6 +256,13 @@ def verify_majorana_and_fsp_witnesses() -> None:
         assert p_in_p * p_in_m == -(4**sites)
     assert pfaffian_exact(kitaev_scaled_ring(3, 1, 1, -2, 1)) == 0
 
+    for twist in (-1, 1):
+        ring = kitaev_scaled_ring(3, 1, 0, -2, twist)
+        assert (ring[0][3], ring[3][0]) == (-1, 1)
+        assert (ring[4][1], ring[1][4]) == (-twist, twist)
+    assert pfaffian_exact(kitaev_scaled_ring(3, 1, 0, -2, 1)) == 0
+    assert pfaffian_exact(kitaev_scaled_ring(3, 0, 1, -2, 1)) == 14
+
     # FSP / OpenAI 275-01 non-bipartite 9-cycle vs bipartite 8-cycle.
     n_9_valid = sum(
         1
@@ -243,7 +276,7 @@ def verify_majorana_and_fsp_witnesses() -> None:
     )
     assert n_9_valid == 0 and n_8_valid == 2
 
-    # Schur-complement lower-bound countermodel vs positive complement gap.
+    # Positive unshifted complementary energy alone cannot certify a spectral lower bound.
     # Projected energy on first coordinate is a = 1, but H = [[1,2],[2,1]] has neg energy.
     def rayleigh(a: int, beta: int, c: int, p: int, q: int) -> Fraction:
         num = a * p * p + 2 * beta * p * q + c * q * q
@@ -252,13 +285,14 @@ def verify_majorana_and_fsp_witnesses() -> None:
 
     assert rayleigh(1, 2, 1, 1, 0) == 1
     assert rayleigh(1, 2, 1, 1, -1) == -1
-    # Uniform complement gap c = 5 > 0 with beta = 2 gives min >= a - beta^2/c = 1 - 4/5 = 1/5.
-    lower_bound = Fraction(1, 1) - Fraction(2 * 2, 5)
-    assert lower_bound == Fraction(1, 5)
-    for p in range(-4, 5):
-        for q in range(-4, 5):
-            lhs = Fraction(1 * p * p + 4 * p * q + 5 * q * q, 1)
-            assert lhs >= lower_bound * (p * p)
+    # For H = [[1,2],[2,5]], completion bounds energy by p^2/5.
+    # Normalization changes the bound: the direction (5,-2) rules out 1/5.
+    assert rayleigh(1, 2, 5, 5, -2) == Fraction(5, 29) < Fraction(1, 5)
+    for p, q in product(range(-5, 6), repeat=2):
+        energy = p * p + 4 * p * q + 5 * q * q
+        assert 5 * energy == p * p + (2 * p + 5 * q) ** 2
+        norm_sq = p * p + q * q
+        assert 29 * (6 * energy - norm_sq) == p * p + (12 * p + 29 * q) ** 2
 
 
 def main() -> None:

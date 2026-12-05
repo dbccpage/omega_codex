@@ -90,7 +90,7 @@ theorem even_cycle_8_two_colorable :
 -- ============================================================================
 
 /-- Projected Rayleigh quotient on P (the first coordinate) is 1, yet full-space
-    H = [[1, 2], [2, 1]] has u^T H u = -2 < 2 = 1 * ||u||^2 at u = (1, -1). -/
+    H = [[1, 2], [2, 1]] has u^T H u = -2 < 2 = 1 * ||u||^2 at u = (1, -1). The complement equals 1, so its gap above level 1 is zero. -/
 theorem projected_lower_bound_fails_without_complement_gap :
     let h_proj := (1 : Int) * 1 * 1
     let u_energy := (1 : Int) * (1 * 1 + 2 * 1 * (-1) + 2 * (-1) * 1 + 1 * (-1) * (-1))
@@ -137,7 +137,7 @@ private theorem schur_square_identity (a c beta p q : Int) :
   omega
 
 /-- Algebraic core of OpenAI 275-01 Lemma 5.4 / 275-02 Prop 5 (square completion):
-    a uniform complement gap c > 0 turns mixed-block coupling beta into a quadratic loss -beta^2/c. -/
+    for c > 0 this bounds the energy by (a - beta^2/c)*p^2 on the first coordinate. -/
 theorem schur_square_completion_lower_bound (a c beta p q : Int) (_hc : 0 < c) :
     (c * a - beta * beta) * (p * p) ≤ c * (a * p * p + 2 * beta * p * q + c * q * q) := by
   rw [schur_square_identity]
