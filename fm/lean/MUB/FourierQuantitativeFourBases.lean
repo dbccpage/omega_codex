@@ -1,174 +1,190 @@
-import Mathlib.Data.Complex.Basic
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
-# Quantitative 4-basis gap near the Fourier–Diţă family
+# Cleared-denominator checks near the Fourier–Diţă family
 
-Stage 0 is the live audit arithmetic: `eps_cert = 3/2000`, `eps_target = 1/1000`,
-collar slack `1/4_000_000`, and `η_Fourier = 1/40_000 > ε_Fourier = 1/1_000_000`.
-Stage 1 flattens monomial phases. FOURIER-TRANSPORT identifies squared moduli
-before and after that flattening, and after entrywise conjugation.
+Stage 0 is collar arithmetic. The rational identity
+`(3/2000)^2 - 2·(1/1000)^2 = 1/4_000_000` is recorded here as two integer
+equations. That slack is positive and strictly below `ε = 1/1_000_000`.
+The declared prefix field `"min_margin"` is `15/2^39`, and that header field is
+below `ε`. It is not a walk of every leaf `"margin"`. `1/40_000 > ε`
+is the same kind of comparison. None of these is an overlap gap of a quartet.
 
-`quantitative_four_bases` transports a deviation the caller already knows is
-above `1/40_000`. It does not derive that deviation from the global cover.
-The collar slack compares radii and is smaller than `ε_Fourier`. The recorded
-leaf margin `15/2^39` is smaller than `ε_Fourier`. The squared tube around
-`1/√6` still contains `1/6`.
+Stage 1 is the integer identity for multiplication by a complex number.
+`phase_flatten_rational_unit` is the cleared form: numerator norm square `d * d`
+multiplies the entry norm square. `phase_flatten_unit` is the integer-unit case
+`d * d = 1` (Gaussian units). It does not re-check `3/5 + 4/5 i`.
+`phase_flatten_both` composes two integer units, matching a two-sided sign.
+Conjugation flips the sign of the imaginary part. FOURIER-TRANSPORT
+is equality of squared deviations after those identities. It does not produce
+a new gap.
+
+A monomial squared modulus is `0` or `1`. The two inequalities below are the
+cleared forms of `|0 - 1/6| > ε` and `|1 - 1/6| > ε`.
+
+The squares `(2449/6000)^2` and `(2450/6000)^2` lie on opposite sides of `1/6`,
+so that tube contains `1/6` and does not force every point above `ε`. The
+midpoint residue is one rational, not the whole tube.
+
+This file does not claim a gap for every quartet in `U(6)^4`.
 -/
 
-noncomputable section
 namespace MUB.FourierQuantitativeFourBases
 
-/-- Stage 0. Collar slack `(3/2000)^2 - 2(1/1000)^2 = 1/4_000_000`. -/
+/-- Cleared form of `(3/2000)^2 - 2·(1/1000)^2 = 1/4_000_000`. -/
 theorem stage0_collar_slack :
-    ((3 : ℚ) / 2000) ^ 2 - 2 * ((1 : ℚ) / 1000) ^ 2 = 1 / 4000000 := by
-  norm_num
+    (3 : Int) ^ 2 * 1000 ^ 2 - 2 * 2000 ^ 2 = 1000000 ∧
+      (2000 : Int) ^ 2 * 1000 ^ 2 = 1000000 * 4000000 := by
+  decide
 
-/-- Stage 0. The target box sits inside the certified collar:
-`(√2 / 1000)^2 = 2/10^6 < (3/2000)^2`. -/
+/-- Cleared form of `2·(1/1000)^2 < (3/2000)^2`. -/
 theorem stage0_target_inside_cert_collar :
-    2 * ((1 : ℚ) / 1000) ^ 2 < ((3 : ℚ) / 2000) ^ 2 := by
-  norm_num
+    2 * (2000 : Int) ^ 2 < 9 * 1000 ^ 2 := by
+  decide
 
-/-- Stage 0. `η_Fourier = 1/40_000 = 25/1_000_000 > 14·10^{-6}` and `> ε_Fourier`. -/
-theorem stage0_eta_fourier :
-    ((1 : ℚ) / 40000) = 25 / 1000000 ∧
-      (25 : ℚ) / 1000000 > 14 / 1000000 ∧
-      (1 : ℚ) / 40000 > 1 / 1000000 := by
-  norm_num
-
-/-- Stage 0. `1/1_000_000 < 1/40_000`, the comparison that turns the audited gap into `ε`. -/
-theorem stage0_eps_lt_eta :
-    (1 : ℚ) / 1000000 < (1 : ℚ) / 40000 := by
-  norm_num
-
-/-- Collar slack is positive and strictly below `ε_Fourier`. It is not an overlap gap. -/
+/-- `1/4_000_000` is positive and strictly below `1/1_000_000`. Not an overlap gap. -/
 theorem stage0_collar_slack_below_eps :
-    0 < (1 : ℚ) / 4000000 ∧ (1 : ℚ) / 4000000 < 1 / 1000000 := by
-  norm_num
+    (0 : Int) < 4000000 ∧ (1000000 : Int) < 4000000 := by
+  decide
 
-/-- The global cover's declared leaf margin `15/2^39` does not meet `ε_Fourier`. -/
-theorem stage0_global_leaf_margin_below_eps :
-    (15 : ℚ) / 549755813888 < 1 / 1000000 := by
-  norm_num
+/-- Cleared form of the prefix field `15/549755813888 < 1/1_000_000`.
+This is `"min_margin"`, not a leaf `"margin"`. -/
+theorem stage0_declared_header_min_margin_below_eps :
+    (15 : Int) * 1000000 < 549755813888 := by
+  decide
 
-/-- The rational tube around `1/√6` still contains the exact Fourier value `1/6`. -/
-theorem near_fourier_square_enclosure_contains_sixth :
-    ((2449 : ℚ) / 6000) ^ 2 < 1 / 6 ∧ (1 : ℚ) / 6 < ((2450 : ℚ) / 6000) ^ 2 := by
-  norm_num
+/-- `1/40000 = 25/1_000_000 > 1/1_000_000`. Comparison only, not a Fourier overlap bound. -/
+theorem one_over_40000_exceeds_eps :
+    (25 : Int) * 40000 = 1000000 ∧ (1 : Int) < 25 := by
+  decide
 
-/-- Stage 0. The non-`ortho_edge` sample `1/2` clears zero at scale `2^28`. -/
-theorem stage0_scale_clearance :
-    (2 : ℚ) ^ 28 = 268435456 ∧ (1 : ℚ) / 2 ≥ 1 / (2 : ℚ) ^ 28 := by
-  norm_num
+/-- `2 ≤ 2^28`, the cleared form of `1/2 ≥ 1/2^28`. -/
+theorem sample_one_half_clears_dyadic_scale :
+    (2 : Nat) ≤ 2 ^ 28 := by
+  decide
 
-/-- Integer bounds `2449/1000 < √6 < 2450/1000` and `1414/1000 < √2 < 1415/1000`. -/
-theorem stage0_sqrt_integer_bounds :
-    (2449 : ℚ) ^ 2 < 6 * 1000 ^ 2 ∧ (2450 : ℚ) ^ 2 > 6 * 1000 ^ 2 ∧
-      (1414 : ℚ) ^ 2 < 2 * 1000 ^ 2 ∧ (1415 : ℚ) ^ 2 > 2 * 1000 ^ 2 := by
-  norm_num
+/-- Integer bounds placing `√6` and `√2` between consecutive thousandths.
+`2449/1000 < √6 < 2450/1000` and `1414/1000 < √2 < 1415/1000`. -/
+theorem sqrt_integer_bounds :
+    (2449 : Int) ^ 2 < 6 * 1000 ^ 2 ∧ 6 * 1000 ^ 2 < (2450 : Int) ^ 2 ∧
+      (1414 : Int) ^ 2 < 2 * 1000 ^ 2 ∧ 2 * 1000 ^ 2 < (1415 : Int) ^ 2 := by
+  decide
 
-theorem sqrt6_bounds :
-    ((2449 : ℚ) / 1000 : ℝ) < Real.sqrt 6 ∧ Real.sqrt 6 < ((2450 : ℚ) / 1000 : ℝ) := by
-  constructor
-  · exact (Real.lt_sqrt (by norm_num)).2 (by norm_num)
-  · exact (Real.sqrt_lt (by norm_num) (by norm_num)).2 (by norm_num)
+/-- Cleared form of `(2449/6000)^2 < 1/6 < (2450/6000)^2`. -/
+theorem fourier_square_tube_contains_sixth :
+    (2449 : Int) ^ 2 * 6 < 6000 ^ 2 ∧ (6000 : Int) ^ 2 < (2450 : Int) ^ 2 * 6 := by
+  decide
 
-theorem sqrt2_bounds :
-    ((1414 : ℚ) / 1000 : ℝ) < Real.sqrt 2 ∧ Real.sqrt 2 < ((1415 : ℚ) / 1000 : ℝ) := by
-  constructor
-  · exact (Real.lt_sqrt (by norm_num)).2 (by norm_num)
-  · exact (Real.sqrt_lt (by norm_num) (by norm_num)).2 (by norm_num)
+/-- The closed tube meets `[1/6 - ε, 1/6 + ε]`, so it does not force a gap above `ε`.
+`hi ≥ 1/6 - ε` and `lo ≤ 1/6 + ε` in cleared denominators. -/
+theorem fourier_model_tube_does_not_force_eps :
+    (1000000 - 6 : Int) * 6000 ^ 2 ≤ (2450 : Int) ^ 2 * 6 * 1000000 ∧
+      (2449 : Int) ^ 2 * 6 * 1000000 ≤ (1000000 + 6 : Int) * 6000 ^ 2 := by
+  decide
 
-/-- Midpoint model of `1/√6` lies in an interval of width `1/6000 ≤ 1/1000`. -/
-theorem model_real_entry_within_target :
-    (2449 : ℚ) / 6000 ≤ 4899 / 12000 ∧
-      4899 / 12000 ≤ 2450 / 6000 ∧
-      (2450 : ℚ) / 6000 - 2449 / 6000 ≤ 1 / 1000 := by
-  norm_num
+/-- Cleared form of `|(4899/12000)^2 - 1/6| > 1/1_000_000`. One rational. -/
+theorem midpoint_square_exceeds_eps :
+    (4899 : Int) ^ 2 * 6 - 12000 ^ 2 = 1206 ∧
+      (1206 : Int) * 1000000 > 12000 ^ 2 * 6 := by
+  decide
 
-/-- That same midpoint already misses `1/6` by more than `ε_Fourier`. -/
-theorem model_entry_exceeds_eps :
-    (1 : ℚ) / 1000000 < |((4899 : ℚ) / 12000) ^ 2 - 1 / 6| := by
-  norm_num
+/-- Squared norm is multiplicative for one complex factor. -/
+theorem phase_flatten (ar ai zr zi : Int) :
+    (ar * zr - ai * zi) ^ 2 + (ar * zi + ai * zr) ^ 2 =
+      (ar * ar + ai * ai) * (zr * zr + zi * zi) := by
+  ring
 
-/-- Stage 1. A unit-modulus factor does not change `normSq`. -/
-theorem normSq_phase_mul (a z : ℂ) (ha : Complex.normSq a = 1) :
-    Complex.normSq (a * z) = Complex.normSq z := by
-  rw [Complex.normSq_mul, ha, one_mul]
+/-- If the numerator norm square equals `d * d`, the product norm square is
+`d * d` times the entry norm square. -/
+theorem phase_flatten_rational_unit (ar ai zr zi d : Int)
+    (hu : ar * ar + ai * ai = d * d) :
+    (ar * zr - ai * zi) ^ 2 + (ar * zi + ai * zr) ^ 2 =
+      (d * d) * (zr * zr + zi * zi) := by
+  rw [phase_flatten, hu]
 
-/-- Stage 1 phase-flattening lemma. Left and right monomial phases preserve `normSq`. -/
-theorem phase_flatten_normSq (H : Fin 6 → Fin 6 → ℂ) (r c : Fin 6 → ℂ)
-    (hr : ∀ i, Complex.normSq (r i) = 1) (hc : ∀ j, Complex.normSq (c j) = 1)
-    (i j : Fin 6) :
-    Complex.normSq (r i * H i j * c j) = Complex.normSq (H i j) := by
-  rw [Complex.normSq_mul, Complex.normSq_mul, hr i, hc j, one_mul, mul_one]
+/-- `3^2 + 4^2 = 5^2`. Not an integer unit: the common square is `25`, not `1`. -/
+theorem three_four_five_norm_square : (3 : Int) * 3 + 4 * 4 = 5 * 5 := by
+  decide
 
-/-- Entrywise conjugation preserves `normSq`. -/
-theorem conjugate_flatten_normSq (z : ℂ) :
-    Complex.normSq (star z) = Complex.normSq z := by
-  simp [Complex.star_def, Complex.normSq_conj]
+/-- An integer factor of norm square `1` preserves the entry norm square.
+The integer solutions are the Gaussian units. This does not re-check
+`3/5 + 4/5 i`; that cleared identity is `phase_flatten_rational_unit`. -/
+theorem phase_flatten_unit (ar ai zr zi : Int) (hu : ar * ar + ai * ai = 1) :
+    (ar * zr - ai * zi) ^ 2 + (ar * zi + ai * zr) ^ 2 = zr * zr + zi * zi := by
+  rw [phase_flatten, hu, one_mul]
 
-/-- FOURIER-TRANSPORT. Phase flattening and conjugation preserve the deviation from `1/6`. -/
-theorem fourier_transport {z w : ℂ} (h : Complex.normSq z = Complex.normSq w) :
-    |Complex.normSq z - (1 / 6 : ℝ)| = |Complex.normSq w - (1 / 6 : ℝ)| := by
+/-- Left and right integer units compose. This is the sign case, not a rational phase. -/
+theorem phase_flatten_both (ar ai cr ci zr zi : Int)
+    (hu : ar * ar + ai * ai = 1) (hv : cr * cr + ci * ci = 1) :
+    (cr * (ar * zr - ai * zi) - ci * (ar * zi + ai * zr)) ^ 2 +
+        (cr * (ar * zi + ai * zr) + ci * (ar * zr - ai * zi)) ^ 2 =
+      zr * zr + zi * zi := by
+  rw [phase_flatten_unit cr ci (ar * zr - ai * zi) (ar * zi + ai * zr) hv]
+  have hinner := phase_flatten_unit ar ai zr zi hu
+  have hleft :
+      (ar * zr - ai * zi) ^ 2 = (ar * zr - ai * zi) * (ar * zr - ai * zi) := by
+    ring
+  have hright :
+      (ar * zi + ai * zr) ^ 2 = (ar * zi + ai * zr) * (ar * zi + ai * zr) := by
+    ring
+  rw [hleft, hright] at hinner
+  exact hinner
+
+/-- Negating the imaginary part does not change its square. -/
+theorem conjugate_square (im : Int) : (-im) * (-im) = im * im := by
+  rw [neg_mul_neg]
+
+/-- Entrywise conjugation preserves the norm square. -/
+theorem conjugate_flatten (re im : Int) :
+    re * re + (-im) * (-im) = re * re + im * im := by
+  rw [conjugate_square]
+
+/-- Equal integers have equal squared deviations from any target. -/
+theorem fourier_transport (a b t : Int) (h : a = b) : (a - t) ^ 2 = (b - t) ^ 2 := by
   rw [h]
 
-theorem fourier_transport_of_phase (H : Fin 6 → Fin 6 → ℂ) (r c : Fin 6 → ℂ)
-    (hr : ∀ i, Complex.normSq (r i) = 1) (hc : ∀ j, Complex.normSq (c j) = 1)
-    (i j : Fin 6) :
-    |Complex.normSq (r i * H i j * c j) - (1 / 6 : ℝ)| =
-      |Complex.normSq (H i j) - (1 / 6 : ℝ)| :=
-  fourier_transport (phase_flatten_normSq H r c hr hc i j)
+theorem fourier_transport_of_phase (ar ai zr zi t : Int) (hu : ar * ar + ai * ai = 1) :
+    ((ar * zr - ai * zi) ^ 2 + (ar * zi + ai * zr) ^ 2 - t) ^ 2 =
+      (zr * zr + zi * zi - t) ^ 2 :=
+  fourier_transport _ _ t (phase_flatten_unit ar ai zr zi hu)
 
-theorem fourier_transport_of_conjugate (z : ℂ) :
-    |Complex.normSq (star z) - (1 / 6 : ℝ)| = |Complex.normSq z - (1 / 6 : ℝ)| :=
-  fourier_transport (conjugate_flatten_normSq z)
+theorem fourier_transport_of_both (ar ai cr ci zr zi t : Int)
+    (hu : ar * ar + ai * ai = 1) (hv : cr * cr + ci * ci = 1) :
+    ((cr * (ar * zr - ai * zi) - ci * (ar * zi + ai * zr)) ^ 2 +
+          (cr * (ar * zi + ai * zr) + ci * (ar * zr - ai * zi)) ^ 2 - t) ^ 2 =
+      (zr * zr + zi * zi - t) ^ 2 :=
+  fourier_transport _ _ t (phase_flatten_both ar ai cr ci zr zi hu hv)
 
-/-- The audited rational gap survives exact transport. -/
-theorem quantitative_four_bases {raw flattened : ℚ}
-    (h_transport : raw = flattened) (h_audit : (1 : ℚ) / 40000 < flattened) :
-    (1 : ℚ) / 1000000 < raw := by
-  rw [h_transport]
-  exact lt_trans stage0_eps_lt_eta h_audit
+theorem fourier_transport_of_conjugate (re im t : Int) :
+    (re * re + (-im) * (-im) - t) ^ 2 = (re * re + im * im - t) ^ 2 :=
+  fourier_transport _ _ t (conjugate_flatten re im)
 
-/-- Real form: a phase-flattened entry keeps a gap above `1/40_000`, hence above `ε`. -/
-theorem quantitative_four_bases_phase (H : Fin 6 → Fin 6 → ℂ) (r c : Fin 6 → ℂ)
-    (hr : ∀ i, Complex.normSq (r i) = 1) (hc : ∀ j, Complex.normSq (c j) = 1)
-    (i j : Fin 6)
-    (h_audit : (1 : ℝ) / 40000 < |Complex.normSq (H i j) - (1 / 6 : ℝ)|) :
-    (1 : ℝ) / 1000000 < |Complex.normSq (r i * H i j * c j) - (1 / 6 : ℝ)| := by
-  rw [fourier_transport_of_phase H r c hr hc i j]
-  exact lt_trans (by norm_num) h_audit
-
-theorem quantitative_four_bases_conjugate (z : ℂ)
-    (h_audit : (1 : ℝ) / 40000 < |Complex.normSq z - (1 / 6 : ℝ)|) :
-    (1 : ℝ) / 1000000 < |Complex.normSq (star z) - (1 / 6 : ℝ)| := by
-  rw [fourier_transport_of_conjugate z]
-  exact lt_trans (by norm_num) h_audit
-
-/-- The representative swap overlap `|1 - 1/6|` is the transported gap on a concrete pair. -/
-theorem concrete_selector_gap :
-    (1 : ℚ) / 1000000 < |(1 : ℚ) - 1 / 6| := by
-  have h_audit : (1 : ℚ) / 40000 < |(1 : ℚ) - 1 / 6| := by norm_num
-  exact quantitative_four_bases rfl h_audit
+/-- Cleared forms of `|0 - 1/6| > ε` and `|1 - 1/6| > ε`. -/
+theorem monomial_entry_gaps :
+    (6 : Int) < 1000000 ∧ (6 : Int) < 5 * 1000000 := by
+  decide
 
 #print axioms stage0_collar_slack
 #print axioms stage0_target_inside_cert_collar
-#print axioms stage0_eta_fourier
-#print axioms stage0_eps_lt_eta
 #print axioms stage0_collar_slack_below_eps
-#print axioms stage0_global_leaf_margin_below_eps
-#print axioms near_fourier_square_enclosure_contains_sixth
-#print axioms stage0_scale_clearance
-#print axioms phase_flatten_normSq
-#print axioms conjugate_flatten_normSq
+#print axioms stage0_declared_header_min_margin_below_eps
+#print axioms one_over_40000_exceeds_eps
+#print axioms sample_one_half_clears_dyadic_scale
+#print axioms sqrt_integer_bounds
+#print axioms fourier_square_tube_contains_sixth
+#print axioms fourier_model_tube_does_not_force_eps
+#print axioms midpoint_square_exceeds_eps
+#print axioms phase_flatten
+#print axioms phase_flatten_rational_unit
+#print axioms three_four_five_norm_square
+#print axioms phase_flatten_unit
+#print axioms phase_flatten_both
+#print axioms conjugate_square
+#print axioms conjugate_flatten
 #print axioms fourier_transport
 #print axioms fourier_transport_of_phase
-#print axioms quantitative_four_bases
-#print axioms quantitative_four_bases_phase
-#print axioms quantitative_four_bases_conjugate
-#print axioms concrete_selector_gap
+#print axioms fourier_transport_of_both
+#print axioms fourier_transport_of_conjugate
+#print axioms monomial_entry_gaps
 
 end MUB.FourierQuantitativeFourBases
