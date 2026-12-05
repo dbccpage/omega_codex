@@ -4,7 +4,23 @@
 
 ## Read from U0 toward the cosmos
 
-Start with the fold-and-swap exercise. Continue to the two filing sheets before trying to read the formal sources as a sequence. At each step, ask what you had to add to make the comparison and where the source checks it. The first worked chapter is [One report, two futures](reading_path/01_one_report_two_futures.md). The next worked chapter is [Whose answer reached me?](reading_path/02_whose_answer_reached_me.md).
+Start with the fold-and-swap exercise, then follow the worked chapters. Each starts with a prediction, gives the terms for checking it, and names what the result is enough to establish. The filing and grip chapters supply the examples that the later chapters build on.
+
+| Chapter | What to try |
+| --- | --- |
+| [00 · Who is in scope?](reading_path/00_who_is_in_scope.md) | Keep the readings and the index fixed. Change who is in scope. |
+| [01 · One report, two futures](reading_path/01_one_report_two_futures.md) | Make the same next move on two filing sheets. |
+| [02 · Whose answer reached me?](reading_path/02_whose_answer_reached_me.md) | Check which live-looking strokes warrant an answer at a grip. |
+| [03 · When two endings agree](reading_path/03_when_two_endings_agree.md) | Join four slips and try to assign each end one partner. |
+| [04 · One repair for every completion](reading_path/04_one_repair_for_every_completion.md) | Find an edit after three teams report the same minimum price. |
+| [05 · What survives a loop?](reading_path/05_what_survives_a_loop.md) | Turn a coin along a signed loop. Then price the edits. |
+| [06 · What the model supplies](reading_path/06_what_the_model_supplies.md) | Change a Hamiltonian at the same point, then change the number of sectors at a shared edge. |
+
+Run the new chapters' [finite controls](reading_path/check_slices.py) from the repository root:
+
+```sh
+python -B experiments/0_u0_u1_genesis_results/reading_path/check_slices.py
+```
 
 One question runs through these examples. **What must the parties retain to tell the difference that matters on their terms?** Try it on the two halted runs, where one cell is blank and the other marked. The same report leads to different contract answers. [Authorization programme](authorization_incompleteness/README.md)
 
