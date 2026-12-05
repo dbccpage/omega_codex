@@ -163,174 +163,54 @@ pub fn parse_balls_tsv(tsv: &str) -> Result<IndexLedger, String> {
     })
 }
 
-fn take_value(text: &str, start: usize) -> Result<&str, String> {
-    let bytes = text.as_bytes();
-    if start >= bytes.len() {
-        return Err("JSON value is missing".to_string());
-    }
-    match bytes[start] {
-        b'{' | b'[' => {
-            let end = matching_bracket(text, start)?;
-            Ok(&text[start..=end])
-        }
-        b'0'..=b'9' => {
-            let mut end = start + 1;
-            while end < bytes.len() && bytes[end].is_ascii_digit() {
-                end += 1;
-            }
-            if end < bytes.len() && matches!(bytes[end], b'.' | b'e' | b'E') {
-                return Err("numeric field is not an integer".to_string());
-            }
-            Ok(&text[start..end])
-        }
-        _ => Err("JSON value is not an object, array, or integer".to_string()),
-    }
+#[derive(serde::Deserialize)]
+struct BallCount {
+    balls: u32,
 }
 
-fn matching_bracket(text: &str, open_idx: usize) -> Result<usize, String> {
-    let bytes = text.as_bytes();
-    let mut depth = 0i32;
-    let mut in_string = false;
-    let mut index = open_idx;
-    while index < bytes.len() {
-        let byte = bytes[index];
-        if in_string {
-            if byte == b'\\' {
-                index += 2;
-                continue;
-            }
-            if byte == b'"' {
-                in_string = false;
-            }
-            index += 1;
-            continue;
-        }
-        match byte {
-            b'"' => in_string = true,
-            b'{' | b'[' => depth += 1,
-            b'}' | b']' => {
-                depth -= 1;
-                if depth == 0 {
-                    return Ok(index);
-                }
-            }
-            _ => {}
-        }
-        index += 1;
-    }
-    Err("unclosed JSON value".to_string())
+#[derive(serde::Deserialize)]
+struct TreeBytes {
+    total: u64,
 }
 
-fn value_at_depth<'a>(text: &'a str, key: &str) -> Result<&'a str, String> {
-    let bytes = text.as_bytes();
-    let needle = format!("\"{key}\"");
-    let needle_bytes = needle.as_bytes();
-    let mut index = 0usize;
-    let mut depth = 0i32;
-    let mut in_string = false;
-    while index < bytes.len() {
-        let byte = bytes[index];
-        if in_string {
-            if byte == b'\\' {
-                index += 2;
-                continue;
-            }
-            if byte == b'"' {
-                in_string = false;
-            }
-            index += 1;
-            continue;
-        }
-        if byte == b'"' {
-            if depth == 1 && bytes[index..].starts_with(needle_bytes) {
-                let mut cursor = index + needle_bytes.len();
-                while cursor < bytes.len() && bytes[cursor].is_ascii_whitespace() {
-                    cursor += 1;
-                }
-                if cursor < bytes.len() && bytes[cursor] == b':' {
-                    cursor += 1;
-                    while cursor < bytes.len() && bytes[cursor].is_ascii_whitespace() {
-                        cursor += 1;
-                    }
-                    return take_value(text, cursor);
-                }
-            }
-            in_string = true;
-            index += 1;
-            continue;
-        }
-        match byte {
-            b'{' | b'[' => depth += 1,
-            b'}' | b']' => depth -= 1,
-            _ => {}
-        }
-        index += 1;
-    }
-    Err(format!("missing JSON field {key}"))
+#[derive(serde::Deserialize)]
+struct TreeSummary {
+    balls: u32,
+    certificate_bytes: TreeBytes,
 }
 
-fn integer_field(object: &str, key: &str) -> Result<u64, String> {
-    let token = value_at_depth(object, key)?;
-    token
-        .parse::<u64>()
-        .map_err(|_| format!("field {key} is not an integer"))
+#[derive(serde::Deserialize)]
+struct TotalBytes {
+    certificate_bytes: u64,
 }
 
-fn integer_list(array_text: &str) -> Result<Vec<u64>, String> {
-    let mut values = Vec::new();
-    let bytes = array_text.as_bytes();
-    let mut index = 0usize;
-    while index < bytes.len() {
-        if bytes[index].is_ascii_digit() {
-            let start = index;
-            index += 1;
-            while index < bytes.len() && bytes[index].is_ascii_digit() {
-                index += 1;
-            }
-            if index < bytes.len() && matches!(bytes[index], b'.' | b'e' | b'E') {
-                return Err("array entry is not an integer".to_string());
-            }
-            let value = array_text[start..index]
-                .parse::<u64>()
-                .map_err(|_| "array integer overflow".to_string())?;
-            values.push(value);
-        } else {
-            index += 1;
-        }
-    }
-    Ok(values)
+#[derive(serde::Deserialize)]
+struct SeedSummary {
+    balls: u32,
+    closed: u32,
+    whole_ball_native: BallCount,
+    trees: TreeSummary,
+    minimum_transition: [u32; 4],
+    total: TotalBytes,
 }
 
-/// Compare the raw summary text's integer fields with the TSV ledger.
-///
-/// Hour keys are not read. A decimal or exponent token in a requested integer
-/// field is an error.
+/// Compare the typed integer fields. Unrelated timing fields are ignored.
 pub fn summary_integer_fields_match(summary_text: &str, ledger: &IndexLedger) -> Result<(), String> {
-    let balls = integer_field(summary_text, "balls")?;
-    let closed = integer_field(summary_text, "closed")?;
-    if balls != u64::from(ledger.row_count) || balls != u64::from(BALL_COUNT) || closed != balls {
-        return Err(format!("summary balls/closed {balls}/{closed} disagree with the ledger"));
+    let summary: SeedSummary = serde_json::from_str(summary_text).map_err(|err| err.to_string())?;
+    if summary.balls != ledger.row_count || summary.balls != BALL_COUNT || summary.closed != summary.balls {
+        return Err("summary balls/closed disagree with the ledger".to_string());
     }
-    let native = value_at_depth(summary_text, "whole_ball_native")?;
-    let native_balls = integer_field(native, "balls")?;
-    if native_balls != u64::from(ledger.zero_certificate_rows) {
-        return Err("whole_ball_native.balls disagrees with zero-byte rows".to_string());
+    if summary.whole_ball_native.balls != ledger.zero_certificate_rows
+        || summary.trees.balls != ledger.positive_certificate_rows
+    {
+        return Err("summary split disagrees with the ledger".to_string());
     }
-    let trees = value_at_depth(summary_text, "trees")?;
-    let tree_balls = integer_field(trees, "balls")?;
-    if tree_balls != u64::from(ledger.positive_certificate_rows) {
-        return Err("trees.balls disagrees with positive-byte rows".to_string());
+    if summary.minimum_transition != ledger.minimum_transition {
+        return Err("summary minimum-transition IDs disagree with the ledger".to_string());
     }
-    let transition = integer_list(value_at_depth(summary_text, "minimum_transition")?)?;
-    let expected: Vec<u64> = MINIMUM_TRANSITION.iter().map(|id| u64::from(*id)).collect();
-    if transition != expected {
-        return Err(format!("minimum_transition {transition:?} is not the audited four"));
-    }
-    let tree_bytes = value_at_depth(trees, "certificate_bytes")?;
-    let tree_total = integer_field(tree_bytes, "total")?;
-    let total = value_at_depth(summary_text, "total")?;
-    let total_bytes = integer_field(total, "certificate_bytes")?;
-    if tree_total != total_bytes || total_bytes != ledger.certificate_bytes_sum {
+    if summary.trees.certificate_bytes.total != ledger.certificate_bytes_sum
+        || summary.total.certificate_bytes != ledger.certificate_bytes_sum
+    {
         return Err("certificate_bytes totals disagree with the ledger".to_string());
     }
     Ok(())
@@ -342,7 +222,7 @@ pub fn summary_integer_fields_match(summary_text: &str, ledger: &IndexLedger) ->
 /// A nonempty ResidualBound summary is not a proof.
 ///
 /// ε* is undefined. The index has no centers. The partition, tube, and 6-edge
-/// claims are refuted. The union of the Fourier collar, the Tao ball, and this
+/// claims remain unverified. The union of the Fourier collar, the Tao ball, and this
 /// index does not close Q(ε*) = ∅ on U(6)^4.
 pub fn q_eps_star_empty_on_u6_quartets(_ledger: &IndexLedger) -> bool {
     false
@@ -409,6 +289,15 @@ mod tests {
         assert!(ledger.all_digests_lowercase_hex64);
         assert!(ledger.geometry_columns_absent);
         summary_integer_fields_match(&summary, &ledger).expect("summary integers");
+        let mut wrong: serde_json::Value = serde_json::from_str(&summary).unwrap();
+        for ids in [
+            serde_json::json!([-1035, 1217, 1622, 2705]),
+            serde_json::json!(["1035", "1217", "1622", "2705"]),
+        ] {
+            wrong["minimum_transition"] = ids;
+            assert!(summary_integer_fields_match(&wrong.to_string(), &ledger).is_err());
+        }
+        assert!(summary_integer_fields_match(&(summary.clone() + "]"), &ledger).is_err());
         assert!(!q_eps_star_empty_on_u6_quartets(&ledger));
         assert!(!partition_claim_holds(&ledger));
         assert!(!tube_240_eps_star_certified(&ledger));

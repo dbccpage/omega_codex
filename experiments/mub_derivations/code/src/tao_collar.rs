@@ -307,6 +307,12 @@ pub fn certify_krawczyk_ball(exponents: &[[u8; 6]; 6]) -> Result<TaoKrawczykBall
     if exponents[0] != [0, 0, 0, 0, 0, 0] || (0..6).any(|j| exponents[j][0] != 0) {
         return Err("Krawczyk collar expects a dephased exponent matrix".to_string());
     }
+    let center = EisensteinMatrix6 {
+        entries: exponents.map(|row| row.map(|k| Eisenstein::omega_pow(usize::from(k)))),
+    };
+    if !column_gram_is_six_i(&center) {
+        return Err("the proposed collar center does not have Gram matrix 6I".to_string());
+    }
     if (97i128).pow(2) != 3 * (56i128).pow(2) + 1 {
         return Err("sqrt(3) witness 97/56 failed".to_string());
     }
@@ -454,6 +460,9 @@ pub fn parse_strict_seed_index(tsv: &str) -> Result<[StrictSeedRow; 5], String> 
         ));
     }
     found.sort_by_key(|row| row.ball);
+    if !found.iter().map(|row| row.ball).eq(STRICT_SEEDS) {
+        return Err("strict seed IDs differ from the five audited rows".to_string());
+    }
     found
         .try_into()
         .map_err(|_| "strict-seed row count mismatch".to_string())
@@ -493,6 +502,9 @@ mod tests {
 
     #[test]
     fn tao_s6_krawczyk_ball_and_strict_seed_gate() {
+        let mut nonzero_center = TAO_EXPONENT;
+        nonzero_center[1][1] = (nonzero_center[1][1] + 1) % 3;
+        assert!(certify_krawczyk_ball(&nonzero_center).is_err());
         let canonical = certify_krawczyk_ball(&TAO_EXPONENT).expect("canonical collar");
         assert_eq!(canonical.radius, rat(1, 1000));
         assert_eq!(canonical.y_infinity_norm_hi, rat(683, 168));
@@ -533,6 +545,11 @@ mod tests {
         assert_eq!(fourier.value_243, 0);
 
         let rows = parse_strict_seed_index(&balls_tsv()).expect("strict-seed index");
+        let index = balls_tsv();
+        let duplicate = index.lines().map(|line| {
+            line.strip_prefix("1923\t").map_or_else(|| line.to_owned(), |tail| format!("1912\t{tail}"))
+        }).collect::<Vec<_>>().join("\n");
+        assert!(parse_strict_seed_index(&duplicate).is_err());
         let expected = [
             (1912u32, 1u64, 0u64, 0u64, "059b8cf5971fc368441783064949747b3546d0b843b660d9896fc7c1bbbefa5c"),
             (1923, 1, 0, 0, "1ef27e27fdefe7fd555c46a1c234821ed2f9c189c8d21261d62e903c3295c0b6"),
