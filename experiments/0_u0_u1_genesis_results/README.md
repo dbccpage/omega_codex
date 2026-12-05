@@ -6,11 +6,19 @@
 
 Start with the fold-and-swap exercise. Continue to the two filing sheets before trying to read the formal sources as a sequence. At each step, ask what you had to add to make the comparison and where the source checks it.
 
+One question runs through these examples. **What must the parties retain to tell the difference that matters on their terms?** Try it on the two halted runs, where one cell is blank and the other marked. The same report leads to different contract answers. [Authorization programme](authorization_incompleteness/README.md)
+
+Jeremy’s note on the direction of the work:
+
+> I think the universe is not a container or a mind but it is something like that when seen altogether from a human [perspective]. Once we let go of our human view, the entire thing, though scary, is simple and beautiful.
+
+This is a research perspective on the whole programme. The reading path asks at each step whose view supplies the comparison and what the parties can establish from within it.
+
 | Read in this order | Try this first |
 | --- | --- |
 | [U0 and the cut](../../education/000_u0_eschaton/levels/07_swap_the_names.md) | Exchange the names on the slip. Find what the exchange preserves. |
 | [Pre-Genesis](../../education/001_pregenesis/README.md) and [U1 Genesis](../../fm/lean/U1/README.md) | Which terms come with the mark? In U1’s two-entry run, keep the entries and remove the instance that tells their readings apart. |
-| [What a record keeps](../../education/000_u0_eschaton/levels/10_does_tom_still_stand.md) and [who may use it](../../dag/derivations/04_authorization/README.md) | Give Liv and Tom two sheets with the same joint verdict. Try Liv’s next filing on both. Then ask who may act on a checked receipt. |
+| [What a record keeps](../../education/000_u0_eschaton/levels/10_does_tom_still_stand.md) and [who may use it](authorization_incompleteness/README.md) | Give Liv and Tom two sheets with the same joint verdict. Try Liv’s next filing on both. Then ask who may act on a checked receipt. |
 | [MSS-N and S(n)](../../atlas/archive/000_genesis/docs/sn_mssn_witness_tower.md) | Parse `<>` under two grammars. Name the task and the cost before you claim that a new glyph is necessary. |
 | [Witnessed Difference](../../dag/derivations/06_wdp/der_158_wdp_kernel_join_common_invariant_alignment.md) | Let one reader merge A with B and another merge B with C. See what any report available to either reader must forget. |
 | [Weights](../../dag/derivations/07_l1_emergence/README.md), [motion](../hamilton_noether_sources/start_here.md), and [curvature](../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/REGGE_WALK.md) | Price a change on two differently weighted edges. Then follow the added terms in the free-particle and Regge models. |
@@ -21,7 +29,7 @@ The [catalog](source_catalog.yaml) gives each stage a stable ID in `reading_path
 
 The [Dirichlet GRH projection study](../riemann_hypo/docs/grh-projection/README.md) applies the same questions about preservation and cost to arithmetic. A reflected pair can preserve a zero set while remaining off the critical line. A character can also descend through a reduction precisely when the reduction forgets only distinctions invisible to that character. To connect these ideas to the proof’s bound, the open MSS-N bridge needs a quantitative comparison on the same arithmetic family. The study points to the imported proof, the finite controls, and the [shared covolume candidate](../riemann_hypo/docs/grh-projection/candidate-lemma.md).
 
-The catalog keeps its 11,561-file inventory at the original pinned revision. The `related_files` list adds reading sources from the revision named by `organization_revision`, including recent finite record controls and the GRH files. The case study records the separate verification of the compact GRH proof.
+The catalog keeps its 11,561-file inventory at the original pinned revision. The `related_files` list adds reading sources from the revision named by `organization_revision`, including recent finite record controls and the GRH files. It also lists the authorization manuscript at its new home and the evidence and implementations at their source paths. The case study records the separate verification of the compact GRH proof.
 
 This collection holds independent responses to the [eight Genesis integration prompts](../../atlas/archive/000_genesis/docs/corpus_integration_prompts.md). Open a prompt to see the exact input shared by all three agents, then open an answer and its provider receipt. The answers are research submissions for later comparison. Each author’s mathematical claims, proposed checks and project changes remain for separate review.
 
