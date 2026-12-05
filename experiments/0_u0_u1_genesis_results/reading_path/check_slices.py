@@ -55,24 +55,42 @@ class ReadingPathControls(unittest.TestCase):
         for tag, allowed in zip((0, 0, 1), rows, strict=True):
             self.assertIn(decoder[tag], allowed)
 
-    def test_sign_frame_changes_preserve_the_loop_and_prices_can_change_the_edit(self):
+    def test_sign_frame_changes_preserve_the_loop(self):
         edges = ((0, 1), (1, 2), (2, 0))
         for signs, frames in product(product((-1, 1), repeat=3), repeat=2):
-            changed = (frames[u] * s * frames[v] for (u, v), s in zip(edges, signs, strict=True))
-            self.assertEqual(prod(changed), prod(signs))
-            # Read from a fixed initial +1 after zero, one and two laps.
-            loop = prod(signs)
-            self.assertEqual(tuple(loop**laps for laps in range(3)), (1, loop, 1))
+            changed = tuple(
+                frames[u] * sign * frames[v]
+                for (u, v), sign in zip(edges, signs, strict=True)
+            )
+
+            # Start at +1 and walk the changed edges twice.
+            endpoint = 1
+            readings = [endpoint]
+            for _ in range(2):
+                for sign in changed:
+                    endpoint *= sign
+                readings.append(endpoint)
+            self.assertEqual(readings, [1, prod(signs), 1])
+
+    def test_priced_edits_repair_the_negative_triangle(self):
+        signs = (1, 1, -1)
+        outcomes = {}
+        for size in range(len(signs) + 1):
+            for edit in combinations(range(1, len(signs) + 1), size):
+                outcomes[edit] = prod(
+                    -sign if edge in edit else sign
+                    for edge, sign in enumerate(signs, start=1)
+                )
+
+        self.assertEqual(len(outcomes), 8)
+        successful = {edit for edit, sign in outcomes.items() if sign == 1}
+        self.assertEqual(successful, {(1,), (2,), (3,), (1, 2, 3)})
 
         for prices, expected_edit in (((1, 2, 3), (1,)), ((3, 2, 1), (3,))):
-            repairs = [
-                (sum(prices[i - 1] for i in edit), edit)
-                for size in range(1, 4, 2)
-                for edit in combinations(range(1, 4), size)
-            ]
-            best = min(cost for cost, _ in repairs)
+            costs = {edit: sum(prices[i - 1] for i in edit) for edit in successful}
+            best = min(costs.values())
             self.assertEqual(best, 1)
-            self.assertEqual([edit for cost, edit in repairs if cost == best], [expected_edit])
+            self.assertEqual({edit for edit, cost in costs.items() if cost == best}, {expected_edit})
 
     def test_the_shared_point_and_the_unit_hinge(self):
         # For these quadratic Hamiltonians the centered difference is the exact derivative.
