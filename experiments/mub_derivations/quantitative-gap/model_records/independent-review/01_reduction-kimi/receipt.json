@@ -1,0 +1,14 @@
+{
+  "prompt": "01_reduction",
+  "provider": "https://integrate.api.nvidia.com/v1",
+  "requested_model": "moonshotai/kimi-k3.1-pro",
+  "reasoning_effort": null,
+  "prompt_sha256": "4ad59e0befeed3351019cf590a4f47b4a0d3c3ede3ea1c95095d98e1095c73e3",
+  "request_sha256": "cee7127e9b31786a7ad9ecb65da39e0d6b162008ed2a353322f4a5c69469ce20",
+  "started_utc": "2026-12-05T02:31:01.825316+00:00",
+  "state": "incomplete",
+  "response_id": "chatcmpl-eb49401a-c16f-43d5-b78f-bb8273b3fec4",
+  "returned_model": "moonshotai/kimi-k3.1-pro",
+  "finish_reason": "length",
+  "finished_utc": "2026-12-05T02:45:28.844304+00:00"
+}

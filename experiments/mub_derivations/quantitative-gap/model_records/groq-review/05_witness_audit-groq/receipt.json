@@ -1,0 +1,15 @@
+{
+  "prompt": "05_witness_audit",
+  "provider": "https://api.groq.com/openai/v1",
+  "requested_model": "openai/gpt-oss-120b",
+  "reasoning_effort": "low",
+  "prompt_sha256": "997bd86bafe96a8b691cbb1dda9a469441bf03f8d53cfcda992a87be85568ed1",
+  "request_sha256": "54e1e6d9990ef65b60730c800d2d774165f1b55a5e9e6c50b53408c8630cc764",
+  "started_utc": "2026-12-05T02:37:13.374401+00:00",
+  "state": "completed",
+  "response_id": "chatcmpl-0ba6dfef-dad7-4485-b82d-efeb0cbc53d2",
+  "returned_model": "openai/gpt-oss-120b",
+  "finish_reason": "stop",
+  "answer_sha256": "0d6ff18a7bc234d6cbd8b0bc6ffa0902def553e5e07e52a92a3959e3b7fb3d04",
+  "finished_utc": "2026-12-05T02:37:25.713561+00:00"
+}

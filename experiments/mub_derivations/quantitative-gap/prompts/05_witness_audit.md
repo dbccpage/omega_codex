@@ -1,0 +1,7 @@
+You are working on Jeremy H. Carroll's Omega Codex proof programme. Give mathematical reasoning, with explicit hypotheses, inequalities, and exact constants. An unverified computation, numerical fit, claim about an exact quartet, or model confidence does not prove the requested bound.
+
+Target: exhibit one explicit rational eta > 0 for all four ordered orthonormal bases of C^6. Among their 216 squared inner products across bases, at least one must differ from 1/6 by strictly more than eta. Inputs are exactly unitary, but need not be flat or mutually unbiased. The proof may use separately proved lemmas if their roles and scope are identified. The assertion N(6)=3 or nonexistence of an exact quartet is unavailable as a premise.
+
+Respond with a proof or the exact remaining lemma. Prefer a short algebraic or geometric proof to sweeping computational search.
+
+Give a finite witness procedure in the original ordering from an asserted strict uniform rational eta. Use only interval evaluations of the 126 measurements involving bases 0,1,2 and column 0 of basis 3 if desired. Inputs can be arbitrary complex numbers specified by convergent certified rational intervals. Prove termination without deciding equality. Also audit the conversion from F>=gamma where F=36 sum of 126 probability deviations squared on the exact unitary input with no Gram errors. If gamma=1/(H+1) and H is a positive explicit integer, give a simple rational eta with strict slack and a fixed error precision sufficient for certificate selection.

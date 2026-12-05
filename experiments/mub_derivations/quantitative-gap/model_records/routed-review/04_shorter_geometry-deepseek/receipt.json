@@ -1,0 +1,14 @@
+{
+  "prompt": "04_shorter_geometry",
+  "provider": "https://openrouter.ai/api/v1",
+  "requested_model": "deepseek/deepseek-v4.1-flash-1017",
+  "reasoning_effort": null,
+  "prompt_sha256": "f53753b13f913cf300de871d91508de78dbd97e7c10d7be62e37ab5ab3b0c4b6",
+  "request_sha256": "54bc2549ef0839b0cd181828620434a099a9add7b0f5f7b1cfec4dee7b2683dd",
+  "started_utc": "2026-12-05T02:34:43.728120+00:00",
+  "state": "http_error",
+  "http_status": 402,
+  "error_code": 402,
+  "retry_after": null,
+  "finished_utc": "2026-12-05T02:34:45.855411+00:00"
+}

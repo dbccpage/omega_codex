@@ -1,0 +1,14 @@
+{
+  "prompt": "04_shorter_geometry",
+  "provider": "https://api.sakana.ai/v1",
+  "requested_model": "fugu-ultra-v2.0",
+  "reasoning_effort": "xhigh",
+  "prompt_sha256": "f53753b13f913cf300de871d91508de78dbd97e7c10d7be62e37ab5ab3b0c4b6",
+  "request_sha256": "83b7c44cb94ea997d24bf0c8adef606a60b0fa6d19959b967b5e558a3e731025",
+  "started_utc": "2026-12-05T02:27:33.533930+00:00",
+  "state": "limited",
+  "http_status": 429,
+  "error_code": null,
+  "retry_after": null,
+  "finished_utc": "2026-12-05T02:27:41.017640+00:00"
+}
