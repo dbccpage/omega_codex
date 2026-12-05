@@ -332,6 +332,67 @@ reading_path:
       - experiments/riemann_hypo/code/python/grh_projection/check_primitive.py
       - experiments/riemann_hypo/docs/mssn_tower_arithmetic_research/README.md
   chapters:
+  - id: one_report_two_futures
+    title: One report, two futures
+    path: experiments/0_u0_u1_genesis_results/reading_path/01_one_report_two_futures.md
+    carries: education/000_u0_eschaton/levels/10_does_tom_still_stand.md
+    handoffs:
+    - id: u0_pre_genesis_u1
+      stages: [u0, pre_genesis, genesis]
+      sources:
+      - dag/derivations/01_pregenesis/owe_05/first_things_scenario.md
+      - dag/derivations/owe_05_occurrence_license/README.md
+      - dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md
+      - fm/lean/U1/FourStartingPoints.lean
+      - fm/lean/PrimitiveDifference.lean
+      - fm/lean/U1/BypassContact.lean
+      declarations: [OWE-05, DER-9149, ne_of_local_refusal, local_pair_does_not_force_irrefl, minimum_at_live, replay_and_servo]
+    - id: report_adequacy
+      stages: [records]
+      sources:
+      - education/000_u0_eschaton/levels/10_does_tom_still_stand.md
+      - fm/lean/U0/KeepEndorsement.lean
+      - fm/lean/U0/DecisionMemory.lean
+      - dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md
+      declarations: [joint, other_entry_preserved, joint_loses_next_decision, DER-11]
+    - id: sn_mssn
+      stages: [symbols]
+      sources:
+      - atlas/archive/000_genesis/docs/sn_mssn_witness_tower.md
+      - education/003_mssn/grammar/mssn.ebnf
+      - education/002_sn/grammar/sn_conformance_cases.json
+      declarations: [word, SN_016]
+    - id: wdp_continuation
+      stages: [records, transport]
+      sources:
+      - fm/lean/U0/DecisionMemory.lean
+      - atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean
+      - fm/lean/Archive/Tfqm/Imported/WitnessedDifference/WitnessedDifference/FiniteDistinction.lean
+      - dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md
+      - education/000_u0_eschaton/levels/11_which_keep_is_zero.md
+      declarations:
+      - accepts_iff_allowed
+      - retain_advance
+      - equal_memory_preserves_future
+      - stance_bits_lose_citation
+      - FutureEq
+      - rInfinity_iff_word_kernel
+    - id: foc_authorization
+      stages: [records, authorization]
+      sources:
+      - atlas/archive/005_local_green_global_red_lggr/editable_chord_square.md
+      - atlas/archive/005_local_green_global_red_lggr/hidden_chord_square.md
+      - dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md
+      - experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md
+      - fm/lean/Authorization/AuthIncompleteness/Replay.lean
+      declarations: [DER-338, equal_finite_cost_iff, no_common_edit, observation_resolves_iff, terminal_policy_is_not_selected_by_verification]
+    open_bridge:
+      id: owe_05_occurrence_from_inscription
+      stages: [u0, pre_genesis]
+      source: dag/derivations/owe_05_occurrence_license/README.md
+      declaration: OWE-05
+      question: What warrants reading one unordered occurrence with two ends from the inscription <>?
+      not_proved_by: one_report_two_futures
   - id: whose_answer_reached_me
     title: Whose answer reached me?
     path: experiments/0_u0_u1_genesis_results/reading_path/02_whose_answer_reached_me.md
