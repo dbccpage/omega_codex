@@ -91,7 +91,7 @@ roots = [
 
 [[lean_lib]]
 name = "QuantumPhysics"
-srcDir = "sciences/physics/quantum"
+srcDir = "Sciences/Physics/Quantum"
 roots = ["GleasonRationalPlane"]
 
 [[lean_lib]]
@@ -101,7 +101,7 @@ roots = ["GleasonComplexSphere", "GleasonRealSphere"]
 
 [[lean_lib]]
 name = "GleasonContinuum"
-srcDir = "sciences/physics/quantum"
+srcDir = "Sciences/Physics/Quantum"
 roots = ["GleasonContinuumDevelopment", "GleasonContinuumShadow"]
 
 [[lean_lib]]

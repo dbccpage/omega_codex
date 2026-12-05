@@ -45,7 +45,7 @@ class CosmosAuditTests(unittest.TestCase):
     def test_quantum_library_preserves_the_public_gleason_module(self):
         module = "GleasonRationalPlane"
         former = module + ".lean"
-        relative = "sciences/physics/quantum/" + former
+        relative = "Sciences/Physics/Quantum/" + former
         location = PACKAGE / relative
         config = (PACKAGE / "lakefile.toml").read_bytes()
         libraries = tomllib.loads(config.decode())["lean_lib"]
@@ -85,8 +85,8 @@ class CosmosAuditTests(unittest.TestCase):
         homes = {
             "GleasonRealSphere": ("GleasonSpheres", "Math/QuantumInfo"),
             "GleasonComplexSphere": ("GleasonSpheres", "Math/QuantumInfo"),
-            "GleasonContinuumShadow": ("GleasonContinuum", "sciences/physics/quantum"),
-            "GleasonContinuumDevelopment": ("GleasonContinuum", "sciences/physics/quantum"),
+            "GleasonContinuumShadow": ("GleasonContinuum", "Sciences/Physics/Quantum"),
+            "GleasonContinuumDevelopment": ("GleasonContinuum", "Sciences/Physics/Quantum"),
         }
         for project in (PACKAGE, readout):
             config = tomllib.loads((project / "lakefile.toml").read_text())
@@ -133,7 +133,7 @@ class CosmosAuditTests(unittest.TestCase):
         config = tomllib.loads((project / "lakefile.toml").read_text())
         self.assertNotIn("GleasonContinuum", config["defaultTargets"])
         self.assertEqual(scoped_sources(PACKAGE, ["QuantumPhysics"]),
-                         {"fm/lean/sciences/physics/quantum/GleasonRationalPlane.lean"})
+                         {"fm/lean/Sciences/Physics/Quantum/GleasonRationalPlane.lean"})
         owners = lake_sources(project, config["lean_lib"])
         expected = scoped_sources(project, config["defaultTargets"])
         for module in ("GleasonContinuumShadow", "GleasonContinuumDevelopment"):
@@ -162,7 +162,7 @@ class CosmosAuditTests(unittest.TestCase):
             source.parent.mkdir(parents=True)
             source.write_text("theorem main : True := trivial\n")
             (package / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "QuantumPhysics"\nsrcDir = "sciences/physics/quantum"\n'
+                '[[lean_lib]]\nname = "QuantumPhysics"\nsrcDir = "Sciences/Physics/Quantum"\n'
                 'roots = ["GleasonRationalPlane"]\n'
             )
             recorded = {source.relative_to(package).as_posix(): former}

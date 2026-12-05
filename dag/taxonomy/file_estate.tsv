@@ -261531,6 +261531,15 @@ fm/lean/SPINE.md	lean		no-direct-reference
 fm/lean/ScalarQuotientDescent.lean	lean	pascal-case	no-direct-reference		
 fm/lean/ScalarWalkNoMixing.lean	lean	pascal-case	no-direct-reference		
 fm/lean/ScalarWalkStepCohomology.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Sciences/Biology/.gitkeep	lean		no-direct-reference		
+fm/lean/Sciences/Chemistry/.gitkeep	lean		no-direct-reference		
+fm/lean/Sciences/Economics/.gitkeep	lean		no-direct-reference		
+fm/lean/Sciences/MachineLearning/.gitkeep	lean		no-direct-reference		
+fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Sciences/Physics/Quantum/GleasonRationalPlane.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Sciences/Physics/Quantum/README.md	lean		no-direct-reference		
+fm/lean/Sciences/README.md	lean		no-direct-reference		
 fm/lean/SeparationCapacity.lean	lean	pascal-case	no-direct-reference		
 fm/lean/SheafGluing.lean	lean	pascal-case	no-direct-reference		
 fm/lean/SheafQuasiIso.lean	lean	pascal-case	no-direct-reference		
@@ -262006,15 +262015,6 @@ fm/lean/licenses/strong-pnt/README.md	lean		no-direct-reference
 fm/lean/licenses/upstream_notices.tsv	lean		no-direct-reference		
 fm/lean/licenses/zeta3-irrational/README.md	lean		no-direct-reference		
 fm/lean/math_duplicate_signoff.json	lean		no-direct-reference		
-fm/lean/sciences/README.md	lean		no-direct-reference		
-fm/lean/sciences/biology/.gitkeep	lean		no-direct-reference		
-fm/lean/sciences/chemistry/.gitkeep	lean		no-direct-reference		
-fm/lean/sciences/economics/.gitkeep	lean		no-direct-reference		
-fm/lean/sciences/machine_learning/.gitkeep	lean		no-direct-reference		
-fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/sciences/physics/quantum/GleasonRationalPlane.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/sciences/physics/quantum/README.md	lean		no-direct-reference		
 fm/lean/spine_declarations.json.gz	lean		no-direct-reference		
 fm/lean/verification/checkpoint_axioms.txt	lean		no-direct-reference		
 fm/lean/verification/source_walk_build.log.gz	lean		no-direct-reference		

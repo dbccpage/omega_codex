@@ -42,7 +42,7 @@ LEAN4_CHECKPOINT_REVERSE = {dest: source for source, dest in LEAN4_CHECKPOINT_HO
 def checkout_path(recorded: str) -> str:
     """Return the placed file for a receipt path that still names lean4/."""
     return LEAN4_CHECKPOINT_HOMES.get(recorded, recorded)
-QUANTUM_SOURCE_ROOT = "sciences/physics/quantum"
+QUANTUM_SOURCE_ROOT = "Sciences/Physics/Quantum"
 # Source root, former flat modules, and the dependency that keeps them in SpineReferences.
 CHECKPOINT_FLAT_LIBRARIES = {
     "QuantumPhysics": (QUANTUM_SOURCE_ROOT, ("GleasonRationalPlane",), "+GleasonRationalPlane"),

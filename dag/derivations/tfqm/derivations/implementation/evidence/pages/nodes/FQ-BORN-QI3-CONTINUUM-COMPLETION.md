@@ -34,7 +34,7 @@ The quantitative square-root continuity estimate (abs_quadRay_sub_le_sqrt) and e
 
 ## Source status
 
-Kernel-checked across fm/lean/GleasonBornCompletion.lean, fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean, fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean, and lean4/ContinuumDerivationSpine.lean. born_density_matrix_of_uniformlyRayContinuous packages the extension F f of a nonnegative uniformly ray-continuous frame function as Re \<v, rhoC v\>/\<v, v\> on C^3 \\ {0} for the unique positive semidefinite trace-one matrix rhoC = toMatrix (tomographyForm f) (eq_of_re_dotC_mulVec_self, F_eq_QcRay), and uniformlyRayContinuous_frameFunction_iff characterizes uniformly ray-continuous frame functions on Q(i)^3 as trace-one rational Hermitian Rayleigh quotients. GleasonContinuumShadow adds the quantitative bound abs_quadRay_sub_le_sqrt, sq_quadRay_sub_le, the explicit rational modulus rationalRayModulus (isUniformlyRayContinuous_quadRay_constructive), and 9-ray tomography stability (tomography_quadRay_error_le). GleasonContinuumDevelopment adds factorized Gaussian-rational density-matrix approximation on C^3 (toMatrix_factorizedState3_posSemidef_and_trace_one, factorizedState3_born_prob_error_le, complex_hermitian_unique_of_rayleigh_eq), d \>= 3 principal submatrix overlap compatibility and 3D subspace restriction (compat_submatrix3D_overlap, eq_of_complexQuadFormD_eq, isFrameFunctionC_restrict3D_of_basis, gleason_subspace3D_of_continuousD), and l^2(N) finite-rank tightness vs. rank-one basis escape (tail_weight_le_of_tight, basisEscapeState_escapes_to_zero_without_tightness). All 1078 named declarations across the nine Gleason modules carry #print axioms reports with only propext, Classical.choice and Quot.sound (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json; verified fail-closed on 2026-11-12 by the Python audit, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_12.json, and on 2026-11-17 by gleason-checks lean-audit in code/rust/src/gleason_checks, which replaces it, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json). The declared uniform continuity and completion premises are retained, so the node is CONDITIONAL.
+Kernel-checked across fm/lean/GleasonBornCompletion.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean, and lean4/ContinuumDerivationSpine.lean. born_density_matrix_of_uniformlyRayContinuous packages the extension F f of a nonnegative uniformly ray-continuous frame function as Re \<v, rhoC v\>/\<v, v\> on C^3 \\ {0} for the unique positive semidefinite trace-one matrix rhoC = toMatrix (tomographyForm f) (eq_of_re_dotC_mulVec_self, F_eq_QcRay), and uniformlyRayContinuous_frameFunction_iff characterizes uniformly ray-continuous frame functions on Q(i)^3 as trace-one rational Hermitian Rayleigh quotients. GleasonContinuumShadow adds the quantitative bound abs_quadRay_sub_le_sqrt, sq_quadRay_sub_le, the explicit rational modulus rationalRayModulus (isUniformlyRayContinuous_quadRay_constructive), and 9-ray tomography stability (tomography_quadRay_error_le). GleasonContinuumDevelopment adds factorized Gaussian-rational density-matrix approximation on C^3 (toMatrix_factorizedState3_posSemidef_and_trace_one, factorizedState3_born_prob_error_le, complex_hermitian_unique_of_rayleigh_eq), d \>= 3 principal submatrix overlap compatibility and 3D subspace restriction (compat_submatrix3D_overlap, eq_of_complexQuadFormD_eq, isFrameFunctionC_restrict3D_of_basis, gleason_subspace3D_of_continuousD), and l^2(N) finite-rank tightness vs. rank-one basis escape (tail_weight_le_of_tight, basisEscapeState_escapes_to_zero_without_tightness). All 1078 named declarations across the nine Gleason modules carry #print axioms reports with only propext, Classical.choice and Quot.sound (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json; verified fail-closed on 2026-11-12 by the Python audit, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_12.json, and on 2026-11-17 by gleason-checks lean-audit in code/rust/src/gleason_checks, which replaces it, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json). The declared uniform continuity and completion premises are retained, so the node is CONDITIONAL.
 
 ## Review
 
@@ -108,9 +108,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`
 
-- file: [fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
 - sha256 (`bytes`): `955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225`
 - cited in: node.lean, node.source, record TFQ-1060
 - replay: `none`
@@ -130,9 +130,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`
 
-- file: [fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean](../../../../../../lean4/GleasonContinuumShadow.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean](../../../../../../lean4/GleasonContinuumShadow.lean)
 - sha256 (`bytes`): `2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24`
 - cited in: node.lean, node.source, record TFQ-1060
 - replay: `none`

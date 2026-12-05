@@ -55,7 +55,7 @@ instance for every Hermitian `quadRay rho` is kernel-checked in `GleasonBornComp
 (`isUniformlyRayContinuous_quadRay`): after phase-aligning unit representatives, the Rayleigh
 quotient is uniformly continuous on the compact unit sphere of `C^3`, and the squared distance of
 the aligned representatives is at most `2 raySinSq(u,v)`. The modulus obtained in `GleasonBornCompletion` is
-existential; `fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean` subsequently formalizes the quantitative bound
+existential; `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean` subsequently formalizes the quantitative bound
 `|(quadRay ρ u : ℝ) - (quadRay ρ v : ℝ)| ≤ 2 * (ρ.coeffNorm : ℝ) * √(raySinSq u v)`
 (`abs_quadRay_sub_le_sqrt`, `sq_quadRay_sub_le`) and the explicit rational modulus
 `rationalRayModulus B ε := if B ≤ 0 then 1 else ε² / (8 * B²)`
@@ -330,14 +330,14 @@ Gleason model over $\mathbb{Q}(i)^3$:
 
 ## Phases 3–5 Continuum Shadow, Development, and 10-Stage Spine Synthesis
 
-Across `fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean` (79 declarations), `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean` (212 declarations), and `fm/lean/Studies/ContinuumDerivationSpine.lean` (50 declarations), the 9-module Gleason audit (`dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`, 1,078 declarations total) formalizes the continuum interface and its exact boundaries:
+Across `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean` (79 declarations), `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean` (212 declarations), and `fm/lean/Studies/ContinuumDerivationSpine.lean` (50 declarations), the 9-module Gleason audit (`dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`, 1,078 declarations total) formalizes the continuum interface and its exact boundaries:
 
-1. **Continuum-Shadow Tomography Stability and Constructive Rayleigh Modulus (`fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean`):**
+1. **Continuum-Shadow Tomography Stability and Constructive Rayleigh Modulus (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`):**
    - Exact fibre-constant descent (`fibreConstant_iff_factorsThroughOnRange`, `descendOnRange_spec`, `descendOnRange_unique`), $\varepsilon$-decoder collision bounds (`approxDecodes_collision_bound`), and 9-ray profile aliasing of `exoticQi3` with the maximally mixed state (`exoticQi3_aliases_maximallyMixed_on_witness_111`).
    - Quantitative 9-ray tomography stability: anchor perturbation $\le \varepsilon$ (`NineRayClose f g ε`) bounds the reconstructed Hermitian form coefficient difference by $27\varepsilon$ (`tomography_coeffNorm_sub_le`), trace difference by $3\varepsilon$ (`tomography_trace_error_le`), and uniform ray-probability difference by $27\varepsilon$ (`tomography_quadRay_error_le`).
    - Constructive Rayleigh-quotient continuity: `abs_quadRay_sub_le_sqrt`, `sq_quadRay_sub_le`, and the explicit rational modulus `rationalRayModulus B ε := if B ≤ 0 then 1 else ε² / (8 * B²)` (`isUniformlyRayContinuous_quadRay_constructive`).
 
-2. **Arbitrary Complex States, All Dimensions, Sphere Compactness, and Infinite-Dimensional Tightness (`fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`):**
+2. **Arbitrary Complex States, All Dimensions, Sphere Compactness, and Infinite-Dimensional Tightness (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`):**
    - **Part A (`d = 3` complex density-matrix approximation):** trace-normalized Gaussian-rational Gram states `factorizedState3 B` ($B B^* / \text{tr}(B B^*)$) are positive semidefinite of trace $1$ (`toMatrix_factorizedState3_posSemidef_and_trace_one`) and satisfy the uniform Born-probability approximation bound `|complexRayleigh (toMatrix (factorizedState3 B)) v - complexRayleigh ρC v| ≤ matEntryL1Norm (toMatrix (factorizedState3 B) - ρC)` on all nonzero $v \in \mathbb{C}^3$ (`factorizedState3_born_prob_error_le`, `complex_hermitian_unique_of_rayleigh_eq`).
    - **Part B (`d = 0, 1, 2` and `d >= 3` overlap compatibility):** vacuous/unit uniqueness for $d = 0, 1$ (`dim0_frameValuation_vacuously_unique`, `dim1_frameValuation_eq_one`), explicit $d = 2$ non-quadratic nonnegative frame counterexample `dim2AxisCounterexample` (`dim2AxisCounterexample_isNonnegFrameFunction2`, `dim2AxisCounterexample_not_quadratic`, `dim2_projection_measure_obstruction`), and $d \ge 3$ principal $3 \times 3$ submatrix overlap compatibility and polarization uniqueness (`compat_submatrix3D_overlap`, `eq_of_complexQuadFormD_eq`).
    - **Part C (`d = 3` continuum Piron subadditivity):** `nonneg_continuum_frameFunction_bounds`, `continuum_piron_subadditivity`, and `continuum_eq_zero_on_perp_of_pole_one`.

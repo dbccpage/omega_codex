@@ -4,7 +4,7 @@
 
 This note documents the Phase 5 formalization in `fm/lean/Studies/ContinuumDerivationSpine.lean` and its exact-arithmetic verification suite (`code/rust/src/gleason_checks/src/spine.rs`, its tests in `code/rust/src/gleason_checks/tests/`, `dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json`).
 
-Integrating the Phase 2 finite Gleason model (`fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`), the Phase 3 continuum shadow and bridge (`fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean`), and the Phase 4 continuum Gleason development (`fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`), Phase 5 formalizes the 8-stage mathematical derivation spine toward continuum quantum mechanics:
+Integrating the Phase 2 finite Gleason model (`fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`), the Phase 3 continuum shadow and bridge (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`), and the Phase 4 continuum Gleason development (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`), Phase 5 formalizes the 8-stage mathematical derivation spine toward continuum quantum mechanics:
 
 | Spine Stage | Lean 4 Section / Theorems | Mathematical Content & Explicit Hypotheses |
 | :--- | :--- | :--- |

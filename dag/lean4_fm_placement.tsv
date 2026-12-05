@@ -2039,8 +2039,8 @@ lean4/AuthIncompleteness/TapeControl.lean	fm/lean/Authorization/AuthIncompletene
 lean4/AuthIncompleteness/TapeTransition.lean	fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean		already_relocated_before_this_move
 lean4/AuthIncompleteness/Terminal.lean	fm/lean/Authorization/AuthIncompleteness/Terminal.lean		already_relocated_before_this_move
 lean4/AuthIncompleteness/TokenCode.lean	fm/lean/Authorization/AuthIncompleteness/TokenCode.lean		already_relocated_before_this_move
-lean4/GleasonContinuumDevelopment.lean	fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean		already_relocated_before_this_move
-lean4/GleasonContinuumShadow.lean	fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean		already_relocated_before_this_move
+lean4/GleasonContinuumDevelopment.lean	fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean		already_relocated_before_this_move
+lean4/GleasonContinuumShadow.lean	fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean		already_relocated_before_this_move
 lean4/TfqmAuth/Omega/lake-manifest.json	fm/lean/TfqmAuth/Omega/lake-manifest.json	cc301e538464ee8d04e5b69760b8aa9afdc111b6	companion_moved
 lean4/TfqmAuth/Omega/lakefile.toml	fm/lean/TfqmAuth/Omega/lakefile.toml	e033d3237c260343c92fabb062f7bdbc0caacc9c	companion_moved
 lean4/TfqmAuth/Omega/lean-toolchain	fm/lean/TfqmAuth/Omega/lean-toolchain	025e59548e48cf71f2744154e2890beefe30a258	companion_moved

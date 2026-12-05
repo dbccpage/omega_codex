@@ -34,7 +34,7 @@ GleasonContinuumDevelopment formalizes continuity-free sInf/sSup bounds (0 \<= s
 
 ## Source status
 
-gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d \>= 3 subspace-restriction theorems in fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean and Stage 10 of fm/lean/Studies/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
+gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d \>= 3 subspace-restriction theorems in fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean and Stage 10 of fm/lean/Studies/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
 
 ## Review
 
@@ -87,9 +87,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`
 
-- file: [fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
 - sha256 (`bytes`): `955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225`
 - cited in: node.lean, node.source, record TFQ-1059
 - replay: `none`

@@ -622,7 +622,7 @@ fn sphere_move_keeps_logical_keys_and_verifies_current_bytes_and_imports() {
 }
 
 fn move_continuum_sources(root: &Path) -> PathBuf {
-    let directory = "fm/lean/sciences/physics/quantum";
+    let directory = "fm/lean/Sciences/Physics/Quantum";
     let target = root.join(directory);
     std::fs::create_dir_all(&target).unwrap();
     let mut moves = serde_json::Map::new();
@@ -658,12 +658,12 @@ fn continuum_audit_and_operational_receipts_require_the_registered_sources() {
     assert!(shadow::verify_all(&root).unwrap_err().0.contains("conflicting continuum source bytes"));
     std::fs::write(root.join(shadow::LEAN_MODULE), original).unwrap();
     std::fs::remove_file(&file).unwrap();
-    assert!(shadow::verify_all(&root).unwrap_err().0.contains("missing fm/lean/sciences/physics/quantum"));
+    assert!(shadow::verify_all(&root).unwrap_err().0.contains("missing fm/lean/Sciences/Physics/Quantum"));
     let development_path = current.join("GleasonContinuumDevelopment.lean");
     std::fs::write(&development_path, [0xff]).unwrap();
     assert!(development::part_f(&root).unwrap_err().0.contains("utf-8"));
     std::fs::rename(development_path, root.join(development::LEAN_MODULE)).unwrap();
-    assert!(Receipt::Development.build(&root).unwrap_err().0.contains("missing fm/lean/sciences/physics/quantum"));
+    assert!(Receipt::Development.build(&root).unwrap_err().0.contains("missing fm/lean/Sciences/Physics/Quantum"));
 }
 
 #[test]

@@ -3,7 +3,7 @@
   "authority_effect": "None",
   "phase": "Phase 4 - Continuum Gleason Development",
   "lean_module": {
-    "path": "fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean",
+    "path": "fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean",
     "sha256": "955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225"
   },
   "parts": {

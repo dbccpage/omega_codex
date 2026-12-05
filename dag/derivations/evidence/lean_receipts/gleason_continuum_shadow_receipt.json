@@ -12,7 +12,7 @@
       "current_lean_modules": [
         "lean4/LggrFiniteResults.lean",
         "fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer1_foc.rs",
@@ -37,7 +37,7 @@
       "current_lean_modules": [
         "lean4/FiniteFunctionGtmur.lean",
         "lean4/FiniteFunctionGtmurReceipt.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer2_mur.rs",
@@ -61,7 +61,7 @@
       "component": "CS",
       "current_lean_modules": [
         "lean4/ScopeFirebreak.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer3_cs.rs",
@@ -88,7 +88,7 @@
       "component": "CS_Q",
       "current_lean_modules": [
         "lean4/AlgebraicGtmurLossLedgerContract.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer4_cs_q.rs",
@@ -114,7 +114,7 @@
       "component": "Q",
       "current_lean_modules": [
         "fm/lean/BornGaussianTomographyReduction.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer5_q.rs",
@@ -138,7 +138,7 @@
       "component": "A",
       "current_lean_modules": [
         "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer6_a.rs"
@@ -166,7 +166,7 @@
       "component": "OR",
       "current_lean_modules": [
         "fm/lean/GleasonBornCompletion.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer7_or.rs"
@@ -189,7 +189,7 @@
       "component": "FDA",
       "current_lean_modules": [
         "fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean",
-        "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"
+        "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean"
       ],
       "current_rust_modules": [
         "code/rust/src/engine/engine_wdp/src/coda/layer8_fda.rs",
@@ -211,7 +211,7 @@
     }
   ],
   "lean_module": {
-    "path": "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean",
+    "path": "fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean",
     "sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24"
   },
   "phase": "Phase 3 \u2014 Continuum Shadow and Explicit Bridge",
