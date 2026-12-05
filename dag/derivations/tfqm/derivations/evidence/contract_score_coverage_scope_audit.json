@@ -21178,7 +21178,7 @@
       "generated_governance_twin": false,
       "is_complete": true,
       "language": "Lean 4",
-      "path": "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "path": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
       "score_digest": "49e99e9a44ee1c4523966c05949cd0e10e08dee4439e0b041b64b13ff25cc3a4",
       "score_token": "L4D",
       "sha256": "e84bd0c2fd2818f04754aab74635fc38a7564dd50587858d58de2ff60865983c",

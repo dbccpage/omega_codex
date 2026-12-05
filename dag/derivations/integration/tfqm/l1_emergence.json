@@ -1396,9 +1396,9 @@
       "destination": "lean4/DerivationDagQMClosure.contract.score.yaml",
       "destination_blob": "24e116a3a74f04c05b4e3b3a49639ab94bb2fd0f"
     },
-    "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean": {
+    "fm/lean/WitnessedDifference/WdpBatch8Rat.lean": {
       "source_blob": "3fa0740aedd0e2e509e26e9366ed6e7ea1356181",
-      "destination": "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "destination": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
       "destination_blob": "3fa0740aedd0e2e509e26e9366ed6e7ea1356181"
     },
     "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.contract.score.yaml": {
@@ -1598,7 +1598,7 @@
       "fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
       "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
       "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
-      "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
       "fm/lean/Math/Analysis/L1ReplicaScale.lean",
       "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean"
     ],
@@ -1610,12 +1610,12 @@
       "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
       "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
       "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
-      "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
       "fm/lean/Math/Analysis/L1ReplicaScale.lean",
       "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean"
     ],
     "historical_path_bindings": {
-      "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean": "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
       "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean"
     },
     "retained_receipts": [
