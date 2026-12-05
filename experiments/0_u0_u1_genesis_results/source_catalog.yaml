@@ -1,5 +1,408 @@
 inventory_revision: cadeedd63d167bf7d9f89e155c1ad06a801261f9
 source_revision: ae8943ca4f8e6353ee5e288a7ce89172ff002ebf
+organization_revision: 5020cd545ebafc645e807b9fca7e8f4346f9e514
+reading_path:
+  start: u0
+  how_to_read: >
+    Follow the stages in order. The after field gives reading prerequisites. Each stage
+    names the new terms and the scope of the example. The path orders the reading and
+    leaves obligations open wherever the sources do.
+  how_to_extend: >
+    Pick one open question and name the report and the distinction the parties need, if those
+    have been supplied. Read the cited source and any counterexample before writing a result.
+    For a DAG claim, start with a local atlas packet and use its exact source revision and span.
+    Record the statement, terms, source revision, replay or proof, and the unresolved bridge.
+    For a minimum, name the task, allowed alternatives, and cost.
+  folder_lookup: >
+    Find the path in a stage or case study read list first. Otherwise use the longest
+    matching folder prefix. Match historical permalinks using the path after the commit SHA.
+    The Lean source register gives file-specific placement and evidence.
+  stages:
+  - id: u0
+    title: The cut and reciprocal witnessing
+    after: []
+    question: What must an account retain to describe the world as I experience it?
+    try: >
+      Read “what was this is now this and that” and “I witness you, and you witness me.”
+      Then try swapping the names in the paper exercise and say what you can still recognize.
+    terms: The paper exercise supplies a pair, labels, and an exchange.
+    result: The exchange preserves the two-ended cut in the supplied exercise.
+    open: >
+      What licenses an occurrence from the inscription alone, and what would establish
+      reciprocal witnessing on this occasion? OWE-05 keeps this open.
+    read:
+    - atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md
+    - education/000_u0_eschaton/levels/07_swap_the_names.md
+    - dag/derivations/owe_05_occurrence_license/README.md
+    folders:
+    - atlas/archive/000_genesis/000_u0_eschaton
+    - education/000_u0_eschaton
+    - fm/lean/U0
+    - dag/derivations/owe_05_occurrence_license
+  - id: pre_genesis
+    title: A mark, a relation, and a refusal
+    after: [u0]
+    question: What can a received mark or a supplied relation actually distinguish?
+    try: >
+      Draw a self-loop and a link between two different letters. Keep both.
+      What extra refusal would let you infer the ends of a supplied link differ?
+    terms: The formal exercise supplies a carrier, a relation, a related pair, and the relevant self-refusal.
+    result: >
+      A related pair and refusal at its first self-pair force unequal ends in the model.
+      A self-loop can still exist elsewhere. The S(n) wire grammar reads <> as one token.
+    open: The inscription still needs terms for a reader to report an occurrence.
+    read:
+    - education/001_pregenesis/README.md
+    - dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md
+    - fm/lean/PrimitiveDifference.lean
+    folders:
+    - atlas/archive/000_genesis/001_pregenesis_mssn
+    - dag/derivations/01_pregenesis
+    - education/001_pregenesis
+  - id: genesis
+    title: One finite Genesis run
+    after: [pre_genesis]
+    question: What changes when a supplied question is asked of two registered entries?
+    try: Keep the two entries and the form. Remove the one instance that told their readings apart.
+    terms: The program has a supplied finite roster, forms, instances, readings, and interpreter rules.
+    result: The answers can become identical while both entries remain registered.
+    open: What local evidence would establish that the named partner answered on this occasion?
+    read:
+    - fm/lean/U1/README.md
+    - fm/lean/U1/ContextProgram.lean
+    - fm/lean/U1/BypassContact.lean
+    - dag/derivations/02_genesis/README.md
+    folders:
+    - atlas/archive/000_genesis/003_u1_genesis
+    - atlas/archive/000_genesis/004_genesis_ongoing
+    - dag/derivations/02_genesis
+    - education/004_u1_genesis
+    - fm/lean/U1
+  - id: records
+    title: What a report forgets
+    after: [genesis]
+    question: Can two states give the same report and require different answers to the named question?
+    try: >
+      Withdraw Liv's keep on both filing sheets, and Tom's on one sheet. The joint answer
+      is “no” on both. Predict the joint answer on each sheet after Liv keeps again.
+    terms: A report, a protected question, and the allowed filings or updates are supplied.
+    result: >
+      One pair with equal reports and different answers defeats recovery. On the filing rules,
+      keeping the next ID and the live keep ID per question is sufficient for all modeled filings.
+      A new finite control also makes the required history width measurable.
+    open: An application has to establish which updates and observations its record represents.
+    read:
+    - education/000_u0_eschaton/levels/10_does_tom_still_stand.md
+    - fm/lean/U0/DecisionMemory.lean
+    - fm/lean/RetentionAndRefusal.lean
+    - experiments/0_u0_u1_genesis_results/finite_record_controls/README.md
+    - dag/derivations/03_finite_obstruction/README.md
+    folders:
+    - dag/derivations/03_finite_obstruction
+    - atlas/archive/002_finite_obstruction_calculus
+    - experiments/0_u0_u1_genesis_results/u0_decision_memory
+    - experiments/0_u0_u1_genesis_results/finite_record_controls
+  - id: authorization
+    title: From a checked result to a permitted action
+    after: [records]
+    question: Who may use the result, for what, and under whose terms?
+    try: Give the same verified receipt to two filing policies, one that permits action and one that leaves the decision open.
+    terms: The model supplies a binding to the submission, a checker, and a terminal policy.
+    result: The same verified submission can be authorized under one policy and open under the other.
+    open: For a live action the parties still have to supply the policy and the current bindings.
+    read:
+    - education/000_u0_eschaton/levels/12_may_i_write.md
+    - dag/derivations/04_authorization/README.md
+    - fm/lean/Authorization/AuthIncompleteness/Replay.lean
+    folders:
+    - dag/derivations/04_authorization
+    - fm/lean/Authorization
+  - id: symbols
+    title: MSS-N and the S(n) witness tower
+    after: [records]
+    question: When do the available glyphs and operations fail to express the distinction?
+    try: Parse <> as the S(n) ground token, then try the two named MSS starts. Count the units in each reading.
+    terms: State the inherited grammar, allowed constructions, protected question, and cost in fresh glyphs.
+    result: >
+      A collision can refute one presentation. A lower bound needs a witness that covers all allowed
+      alternatives at the claimed budget. Bytes, glyphs, and represented values have their own counts.
+    open: Which particular demand forces the next glyph on the stated terms?
+    read:
+    - atlas/archive/000_genesis/docs/sn_mssn_witness_tower.md
+    - education/002_sn/grammar/sn_guide.md
+    - education/003_mssn/grammar/README.md
+    - dag/derivations/05_mssn_sn/README.md
+    folders:
+    - atlas/archive/000_genesis/002_sn_mssn
+    - dag/derivations/05_mssn_sn
+    - education/002_sn
+    - education/003_mssn
+  - id: transport
+    title: Joining reports and following a witness
+    after: [records, symbols]
+    question: Which distinctions survive both presentations, and what can return changed after a loop?
+    try: >
+      On three cards A, B, and C, let one reader merge A with B and another merge B with C.
+      Predict whether a report computable by either reader can still distinguish A from C.
+    terms: The two readers share a carrier. Loop comparisons additionally supply transport along edges.
+    result: >
+      A common report is constant along chains generated by either reader's equalities.
+      In the three-card exercise it is constant everywhere. When transport is supplied,
+      a closed route can retain an accumulated change.
+    open: For a new gluing or transport result, check coverage and agreement on the same charts and witnesses.
+    read:
+    - atlas/archive/001_witnessed_difference_programme/CONTENTS.md
+    - dag/derivations/06_wdp/der_158_wdp_kernel_join_common_invariant_alignment.md
+    - dag/derivations/06_wdp/route/README.md
+    folders:
+    - atlas/archive/001_witnessed_difference_programme
+    - dag/derivations/06_wdp
+    - education/8_witnessed_difference_programme
+    - fm/lean/WitnessedDifference
+  - id: measurement
+    title: Weights, lengths, and amplitudes
+    after: [transport]
+    question: What has to be supplied before a comparison can be turned into a magnitude?
+    try: Put weights 1 and 3 on two edges. Changing each label by one now costs a different amount. Ask what would force the weights to agree.
+    terms: >
+      The weighted L1 route supplies H1–H5 on a finite edge model. The subsequent L2,
+      Hilbert, and continuum routes each supply the scalar and regularity or completion terms they use.
+    result: The L1 source records weighted additivity and orbit-constant weights on its observer terms.
+    open: The residual-to-weight bridge remains open in the supplied stage records.
+    read:
+    - dag/derivations/07_l1_emergence/README.md
+    - dag/derivations/08_l1_to_l2/README.md
+    - dag/derivations/09_finite_hilbert/README.md
+    - dag/derivations/08_finite_to_continuum/README.md
+    folders:
+    - dag/derivations/07_l1_emergence
+    - dag/derivations/08_l1_to_l2
+    - dag/derivations/08_finite_to_continuum
+    - dag/derivations/09_finite_hilbert
+    - atlas/archive/003_projection_obstruction
+    - fm/lean/Math/ProjectionObstruction
+  - id: dynamics
+    title: Motion, symmetry, and conserved quantities
+    after: [measurement]
+    question: What must be specified before we can say how a system moves or what it conserves?
+    try: >
+      In the free-particle picture, translate the starting position by a fixed amount
+      and predict what happens to the momentum throughout the run.
+    terms: The Hamilton–Noether example supplies phase space, a symplectic form, a Hamiltonian, and an action symmetry.
+    result: Translation preserves the free-particle action with translated endpoint data. Momentum is constant along stationary trajectories.
+    open: A link from finite records to this physical model needs its own bridge and evidence.
+    read:
+    - experiments/hamilton_noether_sources/start_here.md
+    - experiments/hamilton_noether_sources/math_sheet_v5.md
+    - experiments/hamilton_noether_sources/virtual_work_from_difference.md
+    - dag/derivations/11_finite_qm_dynamics/README.md
+    folders:
+    - experiments/hamilton_noether_sources
+    - dag/derivations/11_finite_qm_dynamics
+  - id: cosmos
+    title: From a loop to a curvature model
+    after: [transport, dynamics]
+    question: What extra terms connect a difference left over on a loop to a statement about spacetime?
+    try: Walk around a triangle. Then draw a cross-section through glued tetrahedra and ask what an angular gap measures.
+    terms: The Regge example adds lengths, simplex geometry, a prescribed gluing, and a hinge.
+    result: A specified finite gluing gives a deficit angle and its local Regge action contribution.
+    open: A spacetime limit, a cosmological model, and its connection to measurement each need additional terms and checks.
+    read:
+    - atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/REGGE_WALK.md
+    - atlas/archive/006_quantum_mechanics_and_gravity/README.md
+    folders:
+    - atlas/archive/006_quantum_mechanics_and_gravity
+  source_placement:
+    folders:
+    - atlas/archive/000_genesis
+    - education
+    - fm/lean
+    - lean4
+    read:
+    - fm/lean/SourceTaxonomy.md
+    - fm/lean/Math/Placement/README.md
+    note: >
+      These are fallback locations for unmatched file paths. Use the source register and actual
+      imports, claim IDs, and receipts before assigning any remaining source to a reading stage.
+      A folder match gives a place to start that review.
+  case_studies:
+  - id: dirichlet_grh
+    title: What survives in the Dirichlet GRH argument?
+    after: [records, symbols, transport]
+    folders:
+    - experiments/riemann_hypo/docs/grh-projection
+    - experiments/riemann_hypo/docs/mssn_tower_arithmetic_research
+    - experiments/riemann_hypo/code/python/grh_projection
+    - experiments/riemann_hypo/code/rust
+    - experiments/riemann_hypo/lean4/grh-compact
+    read:
+    - experiments/riemann_hypo/docs/grh-projection/README.md
+    - experiments/riemann_hypo/docs/grh-projection/candidate-lemma.md
+    provenance:
+      omega_review_revision: 62b0b4340ed53359ab23da3a500fa9478dd2b5c0
+      compact_proof_revision: 72fead102f663d5c7a407964a13dc0cf9d977207
+      verification: https://math.mit.edu/~drew/shortgrh/
+      analytic_reference: https://dlmf.nist.gov/25.15
+    ideas:
+    - id: mirror
+      question: Does preserving the zero set force each zero to stay fixed?
+      try: Reflect the zeros of (s - 1/4)(s - 3/4) across the line Re(s) = 1/2.
+      result: >
+        The two roots exchange places. For the actual primitive Dirichlet L-function,
+        the functional equation and conjugation give the reflection J(ρ) = 1 - conjugate(ρ).
+        The detector (Re(ρ) - 1/2)² is invariant and vanishes exactly at the fixed points.
+      open: To put every zero on the line, the arithmetic and analytic argument must exclude off-line zeros.
+      read:
+      - experiments/riemann_hypo/lean4/grh-compact/src/Lib/General/NumberTheory/ZeroSymmetry.lean
+    - id: arithmetic_descent
+      question: Can the character be read after reducing the modulus?
+      try: >
+        On residues 1, 5, 7, 11 modulo 12 compare the sign lists (+,−,+,−) and (+,+,−,−).
+        Test each on the fibers of the reductions modulo 3 and modulo 4.
+      result: >
+        A character factors through a surjective group map exactly when its kernel contains
+        the map's kernel. The examples have conductors 3 and 4. Multiplicativity makes
+        χ(5) = 1 enough to test the reduction modulo 4 in this example.
+      open: To obtain an S(n) lower bound, specify the grammar and permitted lifts and count fresh glyphs.
+      read:
+      - experiments/riemann_hypo/code/rust/src/dirichlet.rs
+    - id: euler_product
+      question: Which arithmetic terms turn one series into a product?
+      try: Expand a finite product of the geometric series for two distinct primes and recover the term for their product.
+      result: >
+        Multiplicativity and unique factorization account for the coefficients. With the
+        weights n^(−s) and absolute convergence for Re(s) > 1, the indexed series and Euler product agree.
+      open: Explain which of those arithmetic terms a proposed reconstruction supplies.
+      read:
+      - experiments/riemann_hypo/docs/grh-projection/README.md
+    - id: common_covolume
+      question: How can the same arithmetic family amplify the remainder without growing the budget by the same factor?
+      try: Compare the upper and lower covolume bounds for the same family. Change the number of independent directions and track the missing-rank term.
+      result: >
+        The imported proof's star_inequality gives mR ≤ ℓ²B. After its normalization,
+        the main error is at most φ(N)ℓ⁶/m, with m ≥ √x. An analytic window controls
+        the remaining terms. The candidate scalar lemma isolates the ordered-field rearrangement.
+      open: >
+        Establish the proposed shared determinant or denominator budget and quantitative
+        directional coverage for the actual family. Show the replacement reduces the reachable proof dependencies.
+      read:
+      - experiments/riemann_hypo/docs/grh-projection/candidate-lemma.md
+      - experiments/riemann_hypo/docs/grh-projection/quotient-height.md
+      - experiments/riemann_hypo/lean4/grh-compact/src/New/Main.lean
+    - id: aggregation
+      question: When does an aggregate preserve whether any member of the family has a zero?
+      try: In a signed sum cancel one positive contribution with a negative contribution. Then remove the negative terms and ask what a positive total certifies.
+      result: >
+        The compact proof uses a quadratic twist that is zero-free in the required region.
+        The remaining zero orders are nonnegative, so the sum detects whether any member
+        has a zero there. The one-sided criterion also needs the analytic prime-error estimate.
+      open: A replacement argument must establish the twist and the analytic criterion on its stated family and region.
+      read:
+      - experiments/riemann_hypo/docs/grh-projection/auxiliary-primes.md
+      - experiments/riemann_hypo/lean4/grh-compact/src/New/Endgame/PrimeError.lean
+      - experiments/riemann_hypo/lean4/grh-compact/src/New/Endgame/OneSidedCriterion.lean
+    - id: recovery_counterexamples
+      question: Does exact recovery control the size or critical-line behavior of a lift?
+      try: Project (x,mx) to x as m grows. Separately evaluate the primitive-cycle ratio at 1/4 and 3/4.
+      result: >
+        Exact recovery leaves size unbounded in the first example. In the second, the ratio
+        (1 - 8·16^(−s))/(1 - 16·16^(−s)) is zero at 3/4 and equals 3/7 at 1/4,
+        despite primitive decomposition, recovery, and reversal in that abstract model.
+      open: >
+        The proposed MSS-N arithmetic bridge needs additional quantitative terms.
+        Conductor, multiplicity m, and the S(n) index measure different things.
+      read:
+      - experiments/riemann_hypo/docs/grh-projection/README.md
+      - experiments/riemann_hypo/code/python/grh_projection/check_primitive.py
+      - experiments/riemann_hypo/docs/mssn_tower_arithmetic_research/README.md
+related_files:
+- file_name: README.md
+  location: dag/derivations/owe_05_occurrence_license/README.md
+  summary: Entry to the open occurrence question. Identifies the supplied terms, the current conditional results, and the work remaining to connect a received mark to an occurrence.
+- file_name: README.md
+  location: experiments/0_u0_u1_genesis_results/finite_record_controls/README.md
+  summary: Three finite record experiments measure history width, tensor cut ranks, and recorder resets. Each names its task, cost, evidence, and counterexample.
+- file_name: FiniteRecords.lean
+  location: experiments/0_u0_u1_genesis_results/finite_record_controls/FiniteRecords.lean
+  summary: Proves a next-reading decoder for two-bit linear systems and occupancy and reset bounds for finite legal runs. Lists the dependency axioms of the selected declarations.
+- file_name: history.csv
+  location: experiments/0_u0_u1_genesis_results/finite_record_controls/history.csv
+  summary: All 64 update-and-reader pairs over two bits. One-reading failures include two starting states, a common report, and the distinct next answers.
+- file_name: history.rs
+  location: experiments/0_u0_u1_genesis_results/finite_record_controls/history.rs
+  summary: Checks the history census by constructing the report classes and looking for pairs that give different next readings.
+- file_name: tensor.rs
+  location: experiments/0_u0_u1_genesis_results/finite_record_controls/tensor.rs
+  summary: Finite tensor-cut tests compare ranks across different partitions of the same tensor and exhibit dependence on the chosen cut.
+- file_name: recorder.rs
+  location: experiments/0_u0_u1_genesis_results/finite_record_controls/recorder.rs
+  summary: Enumerates bounded legal writes and resets and tests occupancy, forced reset counts, and the role of retained copies in distinguishing records.
+- file_name: README.md
+  location: dag/derivations/08_l1_to_l2/README.md
+  summary: Index of quadratic, Parseval, and polarization routes after weighted L1. Follow its entries for the distinct scalar, pairing, and chart terms.
+- file_name: README.md
+  location: dag/derivations/08_finite_to_continuum/README.md
+  summary: Entry to the dyadic and cyclotomic towers. Points to the choices of subgroup and topology, completion, and regularity bounds used in the continuum work.
+- file_name: README.md
+  location: dag/derivations/09_finite_hilbert/README.md
+  summary: Entry to the finite Hilbert and cyclotomic amplitude records, with links to the relevant terms, proofs, and evidence.
+- file_name: README.md
+  location: dag/derivations/11_finite_qm_dynamics/README.md
+  summary: Index of finite quantum evolution and Trotter results with their scoped obligations and evidence.
+- file_name: REGGE_WALK.md
+  location: atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/REGGE_WALK.md
+  summary: A worked path from a pair with an exchange to edge differences, triangle return, and a finite Regge hinge. Names the added orientation, units, gluing and geometry and gives a replay.
+- file_name: README.md
+  location: atlas/archive/006_quantum_mechanics_and_gravity/README.md
+  summary: Entry to the archive of separate gravity, quantum mechanics, and sign-problem studies and their evidence.
+- file_name: SourceTaxonomy.md
+  location: fm/lean/SourceTaxonomy.md
+  summary: Explains the Lean source ownership register and how to read its present and proposed homes, declaration evidence, and receipt bindings.
+- file_name: README.md
+  location: fm/lean/Math/Placement/README.md
+  summary: Gives the evidence used to assign an imported Lean implementation or comparator challenge to a maintained home.
+- file_name: README.md
+  location: experiments/riemann_hypo/docs/grh-projection/README.md
+  summary: Connects S(n) and MSS-N to the compact GRH argument. Tracks the shared covolume and the factor 1/m, and gives primitive-cycle and directional-coverage counterexamples to weaker proposed terms.
+- file_name: candidate-lemma.md
+  location: experiments/riemann_hypo/docs/grh-projection/candidate-lemma.md
+  summary: Compares two estimates for one witness using rank and index allowances. Gives the ordered-field step in the source normalization and identifies the arithmetic estimates a replacement needs to prove.
+- file_name: quotient-height.md
+  location: experiments/riemann_hypo/docs/grh-projection/quotient-height.md
+  summary: An integral shear preserves exact recovery and determinant one while the visible quotient requires growing denominator cost. Gives a candidate bound for the omitted directions.
+- file_name: auxiliary-primes.md
+  location: experiments/riemann_hypo/docs/grh-projection/auxiliary-primes.md
+  summary: Studies the choice of auxiliary primes and the cancellation preserved by a finite character average.
+- file_name: sources.json
+  location: experiments/riemann_hypo/docs/grh-projection/sources.json
+  summary: Records the upstream revisions and file hashes for the principal sources used in the comparison.
+- file_name: README.md
+  location: experiments/riemann_hypo/docs/mssn_tower_arithmetic_research/README.md
+  summary: Research register for the conditional MSS-N arithmetic and zeta routes, including the open bridges.
+- file_name: dirichlet.rs
+  location: experiments/riemann_hypo/code/rust/src/dirichlet.rs
+  summary: Implements finite character reduction by checking values on fibers for divisors of the modulus. The least successful reduction gives the primitive inducing character.
+- file_name: ZeroSymmetry.lean
+  location: experiments/riemann_hypo/lean4/grh-compact/src/Lib/General/NumberTheory/ZeroSymmetry.lean
+  summary: Imported analytic reflection machinery used to relate the two sides of the critical strip.
+- file_name: Main.lean
+  location: experiments/riemann_hypo/lean4/grh-compact/src/New/Main.lean
+  summary: Contains star_inequality. The two bounds on a common covolume yield the multiplicity-weighted remainder estimate.
+- file_name: PrimeError.lean
+  location: experiments/riemann_hypo/lean4/grh-compact/src/New/Endgame/PrimeError.lean
+  summary: Defines the weighted prime error and relates its polar data to the difference of original and twisted zero orders.
+- file_name: OneSidedCriterion.lean
+  location: experiments/riemann_hypo/lean4/grh-compact/src/New/Endgame/OneSidedCriterion.lean
+  summary: The analytic endgame connects the one-sided prime-error estimate and twisted residue information to zero exclusion.
+- file_name: check_primitive.py
+  location: experiments/riemann_hypo/code/python/grh_projection/check_primitive.py
+  summary: Exact finite checks of the primitive-cycle counterexample and candidate scalar comparison.
+- file_name: check_quotient.py
+  location: experiments/riemann_hypo/code/python/grh_projection/check_quotient.py
+  summary: Exact checks of the quotient shear and the cost of omitted directions.
+- file_name: check_average.py
+  location: experiments/riemann_hypo/code/python/grh_projection/check_average.py
+  summary: Compares a small finite character average with the expected residue-class selector coefficient by coefficient.
 files:
 - file_name: .gitkeep
   location: atlas/archive/000_genesis/.gitkeep
