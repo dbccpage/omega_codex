@@ -11,7 +11,7 @@ members = [
     "math/mub",
     "math/mub/n6_cover",
     "math/homotopy_type_theory",
-    "fusion_categories",
+    "math/fusion_categories",
     "functional",
     "math/lie_theory",
     "math/higher_category_theory",
@@ -137,7 +137,7 @@ engine_types = { path = "core/types" }
 engine_category_theory = { path = "math/category_theory" }
 engine_finite_probability = { path = "math/finite_probability" }
 tfqm_fsp = { path = "sciences/physics/quantum_physics/fermion_sign_problem" }
-engine_fusion_categories = { path = "fusion_categories" }
+engine_fusion_categories = { path = "math/fusion_categories" }
 engine_higher_category_theory = { path = "math/higher_category_theory" }
 engine_homotopy_type_theory = { path = "math/homotopy_type_theory" }
 lggr_evaluation = { path = "lggr/evaluation" }

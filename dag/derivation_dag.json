@@ -143270,8 +143270,8 @@
         ],
         "rust_modules": [
           "code/rust/sciences/physics/relativity/general_relativity/spin_foam.rs",
-          "code/rust/fusion_categories/catalog.rs",
-          "code/rust/fusion_categories/fusion_category.rs"
+          "code/rust/math/fusion_categories/catalog.rs",
+          "code/rust/math/fusion_categories/fusion_category.rs"
         ]
       }
     },

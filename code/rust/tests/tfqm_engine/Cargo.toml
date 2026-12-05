@@ -11,7 +11,7 @@ autotests = false
 [dev-dependencies]
 engine_contracts = { path = "../../core/contracts" }
 engine_functional = { path = "../../functional" }
-engine_fusion_categories = { path = "../../fusion_categories" }
+engine_fusion_categories = { path = "../../math/fusion_categories" }
 engine_homology = { path = "../../math/homology" }
 engine_kernel = { path = "../../core/kernel" }
 engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }

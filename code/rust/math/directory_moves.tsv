@@ -2,6 +2,7 @@ previous_directory	current_directory
 code/rust/algebraic_fields	code/rust/math/algebraic_fields
 code/rust/category_theory	code/rust/math/category_theory
 code/rust/combinatorics	code/rust/math/combinatorics
+code/rust/fusion_categories	code/rust/math/fusion_categories
 code/rust/higher_category_theory	code/rust/math/higher_category_theory
 code/rust/holonomy	code/rust/math/holonomy
 code/rust/number_theory	code/rust/math/number_theory

@@ -868,8 +868,6 @@ code/rust/core/measurement/affine_calibration.rs	rust_source	tracked	code/rust/c
 code/rust/core/measurement/finite_chain_clock.rs	rust_source	tracked	code/rust/core/measurement/finite_chain_clock.rs	1	DER-16813
 code/rust/functional/aggregation.rs	document_reference	tracked	code/rust/functional/aggregation.rs	1	DER-17100
 code/rust/functional/loss_curvature.rs	document_reference	tracked	code/rust/functional/loss_curvature.rs	1	DER-17112
-code/rust/fusion_categories/catalog.rs	rust_source	tracked	code/rust/fusion_categories/catalog.rs	1	DER-16357
-code/rust/fusion_categories/fusion_category.rs	rust_source	tracked	code/rust/fusion_categories/fusion_category.rs	1	DER-16357
 code/rust/lggr/evaluation/matrix_path_kernel.rs	document_reference	tracked	code/rust/lggr/evaluation/matrix_path_kernel.rs	1	DER-17102
 code/rust/math/algebraic_fields/commutant.rs	document_reference	tracked	code/rust/math/algebraic_fields/commutant.rs	2	DER-24746,DER-24756
 code/rust/math/algebraic_fields/second_jet.rs	document_reference	tracked	code/rust/math/algebraic_fields/second_jet.rs	1	DER-24838
@@ -888,6 +886,8 @@ code/rust/math/finite_probability/pfp_old_image_injective.rs	document_reference	
 code/rust/math/finite_probability/pfp_realification_j.rs	rust_source	tracked	code/rust/math/finite_probability/pfp_realification_j.rs	1	DER-16373
 code/rust/math/finite_probability/pfp_refine_separates.rs	document_reference	tracked	code/rust/math/finite_probability/pfp_refine_separates.rs	1	DER-24848
 code/rust/math/finite_probability/signed_representation.rs	rust_source	tracked	code/rust/math/finite_probability/signed_representation.rs	1	DER-16374
+code/rust/math/fusion_categories/catalog.rs	rust_source	tracked	code/rust/math/fusion_categories/catalog.rs	1	DER-16357
+code/rust/math/fusion_categories/fusion_category.rs	rust_source	tracked	code/rust/math/fusion_categories/fusion_category.rs	1	DER-16357
 code/rust/math/homology/integral_chain_equivalence.rs	document_reference	tracked	code/rust/math/homology/integral_chain_equivalence.rs	1	DER-24739
 code/rust/math/homology/maurer_cartan.rs	document_reference	tracked	code/rust/math/homology/maurer_cartan.rs	1	DER-24742
 code/rust/math/homology/tfqm/l5a_challenges.rs	document_reference	tracked	code/rust/math/homology/tfqm/l5a_challenges.rs	2	DER-24836,DER-24837

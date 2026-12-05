@@ -23,7 +23,7 @@ engine_functional = { path = "../../../functional" }
 engine_solvers = { path = "../../../solvers" }
 engine_number_theory = { path = "../../../math/number_theory" }
 engine_finite_probability = { path = "../../../math/finite_probability" }
-engine_fusion_categories = { path = "../../../fusion_categories" }
+engine_fusion_categories = { path = "../../../math/fusion_categories" }
 engine_kernel = { path = "../../../core/kernel" }
 engine_combinatorics = { path = "../../../math/combinatorics" }
 engine_category_theory = { path = "../../../math/category_theory" }
