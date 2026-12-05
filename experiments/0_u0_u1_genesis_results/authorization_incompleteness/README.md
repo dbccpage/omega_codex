@@ -23,6 +23,8 @@ Two runs both report “halted.” One leaves a blank tape cell. The other leave
 
 **Proof and receipts.** The finite Lean core gives the split-fiber obstruction and its positive control. The existing Rust replay distinguishes the marked and blank traces and checks the recorded packet. The concrete pair is `haltedBlank` and `haltedMarked`, both with the control report `stay`. On the supplied policy the packet verifies and the terminal remains `open`. The axiom receipt records the scope of the earlier Lean builds. [Lean core](../../../fm/lean/Authorization/AuthIncompleteness/Core.lean) · [Logical externality](../../../fm/lean/Authorization/AuthIncompleteness/Externality.lean) · [Rust replay](../../../code/rust/auth_incompleteness) · [Recorded recomputation](../../authorization_incompleteness/evidence/replay_results/recompute_report.json) · [Lean verification receipt](../../../dag/derivations/integration/tfqm/authorization_formal_verification.json)
 
+For the controlled-machine route, read the [input-request check](../../../fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean), [carrier selection control](../../../fm/lean/Studies/CarrierAdmissionGate.lean), and [finite behavior table](../../../fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean) alongside the manuscript.
+
 ## Replay and extend
 
 From the repository root, run the maintained Rust entry point against the recovered packet:
