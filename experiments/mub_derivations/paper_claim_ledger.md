@@ -1,7 +1,7 @@
 # MUB paper claim ledger
 
 **AuthorityEffect:** None.  
-**Edition:** 4 December 2026 (29 claims, `MUB-01`–`MUB-29`)
+**Edition:** 5 December 2026 (30 claims, `MUB-01`–`MUB-30`)
 
 The claim identifiers below track every principal theorem, exact replay, countermodel, and open obligation in the [unified 7-part monograph](paper.md). **Replayed** names a performed deterministic computation. **Kernel-checked** names a Lean `v4.33.0` declaration audited via `#print axioms` / `Lean.collectAxioms`. **Supplied** identifies an input from an external proof on its stated `Terms`. **Open** identifies work remaining for this program. Scope framing across the 20 active core-only `MUB.*` Lean roots (`538` public / `625` declared / `1,950` kernel `thmInfo`) and the zero-float Rust certifiers (`omega_mub_math`): this estate provides **exact Rust verification of the matrices and bounds, together with Lean proofs of the stated algebraic and scalar implications**. Authorship and verbatim licensing are detailed in [`attribution_and_licenses.md`](attribution_and_licenses.md); version history lives in [`paper_change_log.md`](paper_change_log.md).
 
@@ -35,6 +35,7 @@ The claim identifiers below track every principal theorem, exact replay, counter
 | MUB-27 | Carroll's Fourier hitting set and parity obstruction, using Björck rays and Grassl's classification. | Exact overlaps, an eight-ray minimum and qualitative transport to nearby reference bases. |
 | MUB-28 | Supplied two-product note for two Fourier–Diţă tiles and its pinned label fixtures. | Ray covers, rational product gaps and a two-product minimum with free shared-label rejection. |
 | MUB-29 | Deposited 809-leaf Fourier–Diţă certificate and the independent witness review. | Full Fourier-family gap and indexed selector, with a classification-based complex upper bound. |
+| MUB-30 | GLM‑5.3 Flash suggested the attaining product construction. | Sharp direct-product bound and exact replay of its 216 entries. |
 
 This register attributes individual results and replays. Authorship of any future external publication requires explicit consent from the named contributors.
 
@@ -465,3 +466,15 @@ The projected solver has $D=4|A_cb_c|^2>8$ at every feasible ray on both origina
 **Counterexamples / Excluded Scope** The boundary ray of `MUB-28` obstructs reuse of its two fixed label lists on the whole torus. Full kernel replay of the geometric witnesses and the classification are separate obligations.
 
 **Lean / Rust / Receipt Pointers** [Indexed witness theorem, symmetry proof and receipts](manuscript/forced-rays/local-replacement/fourier-witness.md)
+
+## MUB-30 · Sharp discrepancy for four direct product bases
+
+**Statement** The minimum of the maximum absolute cross-probability discrepancy from $1/6$ is $1/18$ over ordered quadruples of direct qubit–qutrit product bases.
+
+**Holds On (Terms)** Fix a common factorization of $\mathbb C^6$. Each basis contains every product of the two columns of its qubit basis with the three columns of its qutrit basis. The maximum uses all 216 entries between distinct bases.
+
+**Discharges / Extends** The Gram matrix of the four qubit axes forces one squared product overlap of at least $2/9$. Tetrahedral axes paired with four mutually unbiased qutrit bases attain the minimum.
+
+**Counterexamples / Excluded Scope** The attaining example rules out a strict universal gap of $1/18$. The lower-bound argument uses the Cartesian choice of columns within each basis. The unrestricted gap at $1/40$ remains open.
+
+**Lean / Rust / Receipt Pointers** [Analytic proof](docs/what_remains.md#a-sharp-benchmark-for-four-direct-tensor-product-bases) · [Rust replay of the attaining configuration](quantitative-gap/direct-product-replay.md)
