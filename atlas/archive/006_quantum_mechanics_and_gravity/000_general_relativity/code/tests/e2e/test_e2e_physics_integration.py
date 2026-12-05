@@ -39,21 +39,17 @@ from gr_l1.infrastructure.rust_bridge.regge_4d_receipt import (
 
 _LAKE_BUILD_CACHE: dict[Path, tuple[Path, str, str]] = {}
 
-_MAIN_INVENTORY_REL = (
-    Path("code") / "rust" / "physics_inventory" / "gr_source_inventory_2026-11-28.md"
-)
-
 _EXPECTED_11_SOURCE_PATHS: tuple[str, ...] = (
     "atlas/archive/quantum_like_files/code",
     "dag/derivations/24_dressing_field",
     "dag/derivations/12_black_holes",
-    "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
-    "fm/lean/Math/LinearAlgebra/RaveraDfmTree.lean",
-    "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean",
-    "fm/lean/Studies/ReggeWdwCore.lean",
-    "fm/lean/Math/MathematicalPhysics/WittenPairing.lean",
-    "fm/lean/Studies/WorldLGGRWitness.lean",
-    "fm/lean/Studies/WorldObserverDirectedColimitNoGo.lean",
+    "lean4/RaveraDfmFiniteToContinuum.lean",
+    "lean4/RaveraDfmTree.lean",
+    "lean4/ReggeFiniteAction.lean",
+    "lean4/ReggeWdwCore.lean",
+    "lean4/WittenPairing.lean",
+    "lean4/WorldLGGRWitness.lean",
+    "lean4/WorldObserverDirectedColimitNoGo.lean",
     "code/rust/sciences/physics",
 )
 
@@ -96,32 +92,12 @@ _NON_GR_OUT_OF_SCOPE_MODULES: tuple[str, ...] = (
 )
 
 
-def _resolve_main_checkout(repo_root: Path) -> Path:
-    """Resolve main checkout path from worktree ``.git`` pointer or return ``repo_root``."""
-    git_marker = repo_root / ".git"
-    if git_marker.is_file():
-        raw = git_marker.read_text(encoding="utf-8", errors="ignore").strip()
-        if raw.lower().startswith("gitdir:"):
-            gitdir = Path(raw.split(":", 1)[1].strip())
-            if not gitdir.is_absolute():
-                gitdir = (repo_root / gitdir).resolve()
-            commondir = gitdir / "commondir"
-            if commondir.is_file():
-                rel_common = commondir.read_text(encoding="utf-8").strip()
-                common_git = (gitdir / rel_common).resolve()
-                if common_git.name == ".git" and common_git.parent.is_dir():
-                    return common_git.parent
-            if gitdir.parent.name == "worktrees" and gitdir.parents[1].name == ".git":
-                return gitdir.parents[2]
-    return repo_root
-
-
 @pytest.fixture(scope="session")
 def source_inventory(
     e2e: Any, repo_root: Path, exp_root: Path, tmp_path_factory: pytest.TempPathFactory
 ) -> Path:
     """Use the temporary inventory or regenerate it from the pinned Git objects."""
-    existing = _resolve_main_checkout(repo_root) / _MAIN_INVENTORY_REL
+    existing = exp_root / "gr_source_inventory_2026-11-28.md"
     if existing.is_file():
         return existing
     generated = tmp_path_factory.mktemp("gr_source_inventory") / existing.name
@@ -355,7 +331,7 @@ def _call_presheaf_coupler(
 @pytest.mark.tier1
 @pytest.mark.f1
 def test_p_f1_t1_01_temp_inventory_exists_and_summarizes_11_paths(
-    source_inventory: Path, repo_root: Path
+    source_inventory: Path, repo_root: Path, exp_root: Path
 ) -> None:
     """The pinned inventory totals 733 files and tracked inventory evidence is present."""
     text = _read_text(source_inventory)
@@ -363,12 +339,11 @@ def test_p_f1_t1_01_temp_inventory_exists_and_summarizes_11_paths(
     for src_path in _EXPECTED_11_SOURCE_PATHS:
         assert src_path in text, f"Inventory missing requested path {src_path!r}"
     assert "733" in text and "10,195,691" in text
-    tracked = subprocess.check_output(
-        ["git", "ls-files", "-z", "--", _MAIN_INVENTORY_REL.parent.as_posix()], cwd=repo_root
-    )
-    assert tracked, "Expected tracked physics inventory evidence"
-    for path in tracked.decode().split("\0")[:-1]:
-        assert (repo_root / path).is_file(), f"Missing tracked inventory evidence: {path}"
+    for name in ("SOURCE_TRIAGE_2026-11-28.md", "scripts/generate_gr_source_inventory.py"):
+        source = exp_root.relative_to(repo_root) / name
+        subprocess.run(["git", "ls-files", "--error-unmatch", "--", source.as_posix()],
+                       cwd=repo_root, check=True, stdout=subprocess.DEVNULL)
+        assert (repo_root / source).is_file()
 
 
 @pytest.mark.tier1

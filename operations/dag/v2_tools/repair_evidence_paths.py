@@ -252,14 +252,6 @@ def _apply_prepared_plan(root: Path, staging: Path, journal: dict) -> dict:
 
 def relocation_paths(root: Path) -> dict[str, str]:
     moves = {}
-    for filename, before, after in (
-        ("relocation_map.jsonl", "from", "to"),
-        ("flattening_map.jsonl", "source", "target"),
-    ):
-        for line in (root / "code/rust/physics_inventory" / filename).read_text(encoding="utf-8").splitlines():
-            row = json.loads(line)
-            if row[before] != row[after]:
-                moves[row[before]] = row[after]
     directory_map = root / "code/rust/math/directory_moves.tsv"
     if directory_map.is_file():
         for line in directory_map.read_text(encoding="utf-8").splitlines()[1:]:
@@ -359,8 +351,8 @@ def _compute_plan(root: Path) -> tuple[dict, list[tuple[bytes | None, bytes]]]:
         evidence[relative] = value
         return value
 
-    for name in ("relocation_map.jsonl", "flattening_map.jsonl"):
-        original(f"code/rust/physics_inventory/{name}")
+    if (root / "code/rust/math/directory_moves.tsv").is_file():
+        original("code/rust/math/directory_moves.tsv")
     moves = relocation_paths(root)
     graph = parsed("dag/derivation_dag.json")
     for node in graph["nodes"]:

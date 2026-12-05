@@ -44,10 +44,6 @@ LEAN_CUSTODY = "fm/lean/SourceTaxonomy.tsv"
 LEAN_RECEIPTS = "dag/derivations/lean_receipt_relocations.json"
 MUB_SOURCES = "fm/lean/MUB/source_map.tsv"
 RUST_DIRECTORIES = "code/rust/math/directory_moves.tsv"
-RUST_LEDGER_FIELDS = {
-    "code/rust/physics_inventory/relocation_map.jsonl": ("from", "to"),
-    "code/rust/physics_inventory/flattening_map.jsonl": ("source", "target"),
-}
 
 
 def _tsv(raw):
@@ -97,13 +93,6 @@ class ContractBindings:
 
     def _read_relocations(self):
         exists = self.tree.paths.__contains__
-        for ledger, (before, after) in RUST_LEDGER_FIELDS.items():
-            if exists(ledger):
-                for line in self.tree.read(ledger).splitlines():
-                    row = load_strict_json_object_bytes(line, source_name=ledger)
-                    self._move(row[before], row[after], row["before_sha256"])
-                    if row[before] != row[after]:
-                        self.target_editions[(row[before], row[after])].add((None, row["after_sha256"]))
         if exists(RUST_DIRECTORIES):
             for row in _tsv(self.tree.read(RUST_DIRECTORIES)):
                 old, new = row["previous_directory"], row["current_directory"]

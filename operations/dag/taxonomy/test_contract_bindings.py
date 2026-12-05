@@ -87,9 +87,9 @@ def rust_files():
     return {
         NEW: SOURCE,
         RUST_RECORD: encoded(envelope(OLD)),
-        FLATTEN: encoded({"source": OLD, "target": MIDDLE, "before_sha256": digest(SOURCE),
-                         "after_sha256": digest(SOURCE)}) + b"\n",
-        RUST_DIRECTORIES: b"previous_directory\tcurrent_directory\ncode/rust/spine\tcode/rust/math/information_theory\n",
+        RUST_DIRECTORIES: (b"previous_directory\tcurrent_directory\n"
+                           b"code/rust/src/spine\tcode/rust/spine\n"
+                           b"code/rust/spine\tcode/rust/math/information_theory\n"),
     }
 
 
@@ -120,7 +120,7 @@ class BindingTests(unittest.TestCase):
             "status": "ambiguous", "records": sorted([sibling, LEAN_RECORD]), "bound_path": None,
         })
 
-    def test_der52_file_move_and_directory_move(self):
+    def test_chained_rust_directory_moves(self):
         other = "code/rust/wdp_genesis_bridges/local_observation.rs"
         unrelated = "governance/rust/records/wdp_genesis_bridges/local_observation.rs/record.contract.score.yaml"
         tree = Tree({**rust_files(), other: SOURCE, unrelated: b"invalid unrelated document"})
@@ -179,13 +179,14 @@ class BindingTests(unittest.TestCase):
         self.assertEqual(bindings.current_path(doc), target)
         self.assertEqual(bindings.lookup(LEAN_NEW)["status"], "relocated")
 
-    def test_edit_at_intermediate_hop_is_stale_even_if_the_endpoint_matches_the_contract(self):
-        files = rust_files()
-        row = json.loads(files[FLATTEN])
-        row["after_sha256"] = digest(b"changed intermediate")
-        bindings = ContractBindings(Tree({**files, FLATTEN: encoded(row)}))
-        self.assertEqual(bindings.current_path(OLD), NEW)
-        self.assertEqual(bindings.lookup(NEW)["status"], "stale")
+    def test_retired_flattening_ledger_does_not_bind_a_rust_contract(self):
+        tree = Tree({NEW: SOURCE, RUST_RECORD: encoded(envelope(OLD)),
+                     FLATTEN: encoded({"source": OLD, "target": NEW, "before_sha256": digest(SOURCE),
+                                      "after_sha256": digest(SOURCE)})})
+        bindings = ContractBindings(tree)
+        self.assertEqual(bindings.current_path(OLD), OLD)
+        self.assertEqual(bindings.lookup(NEW)["status"], "missing")
+        self.assertNotIn(FLATTEN, tree.reads)
 
     def test_one_lean_envelope_cannot_count_as_both_rust_and_lean_through_a_move(self):
         direct = "fm/lean/Math/Probe.contract.score.yaml"
@@ -239,7 +240,7 @@ class BindingTests(unittest.TestCase):
 
     def test_ever_growing_directory_cycle_cannot_supply_an_alternative_destination(self):
         files = rust_files()
-        files[LEAN_RECEIPTS] = encoded({OLD: "code/rust/a/source.rs"})
+        files[RUST_DIRECTORIES] += b"code/rust/src/spine\tcode/rust/a\n"
         files[RUST_DIRECTORIES] += b"code/rust/a\tcode/rust/b/right\ncode/rust/b\tcode/rust/a/left\n"
         bindings = ContractBindings(Tree(files))
         self.assertEqual(bindings.current_path(OLD), OLD)

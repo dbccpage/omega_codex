@@ -45,11 +45,11 @@ The two observation windows stay in force. Capable and erased M agree before the
 
 On 27 single-turn fixtures the checklist, the source-checking competitor, and the warrant-audited evaluator made 21, 3, and 0 wrong decisions. On eight synthetic three-turn trajectories the counts were 5, 2, and 0. Comparison class: those named fixtures, scorers, and per-case budgets. The counts are scheduled results on that class. [Single-turn record](receipts/promotion/single_turn.json). [Three-turn record](receipts/promotion/multi_turn.json).
 
-Changed-target and self-score examples remain the finite witnesses `rsi_unanchored_self_score_improves_while_adequacy_degrades` and `rsi_self_trace_indistinguishable_from_adequate_update` in [ObserverCompletionModel.lean](lean4/ObserverCompletionModel.lean). [Scoring notes](../prescribed_self_scores_and_external_recovery/cand-05_scoring_examples.md).
+Changed-target and self-score examples remain the finite witnesses `rsi_unanchored_self_score_improves_while_adequacy_degrades` and `rsi_self_trace_indistinguishable_from_adequate_update` in [ObserverCompletionModel.lean](lean4/ObserverCompletionModel.lean). [Scoring notes](../244_prescribed_self_scores_and_external_recovery/cand-05_scoring_examples.md).
 
 ## 5. Empirical protocol
 
-M6 is the zero-data AST-07 preregistration. The checked configuration sets a cohort cap of 100 and a minimum of two annotators. No articles were collected. No annotations were produced. A collection edition is a separate publication, and collection was not authorized for this report. [Protocol](../a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md). [Configuration record](receipts/promotion/ast07.json).
+M6 is the zero-data AST-07 preregistration. The checked configuration sets a cohort cap of 100 and a minimum of two annotators. No articles were collected. No annotations were produced. A collection edition is a separate publication, and collection was not authorized for this report. [Protocol](../246_a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md). [Configuration record](receipts/promotion/ast07.json).
 
 The historical claim that record volume causes institutional decline remains not established (`IDA-H01`). Finite coexistence of rising record count, intact archival data, and lost effective correction is the witnessed statement (`IDA-O08`).
 

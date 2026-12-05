@@ -39,7 +39,7 @@
     "lean/verified-relocation": 79,
     "normal-forms/no-direct-reference": 396,
     "rust/direct-reference": 1158,
-    "rust/no-direct-reference": 4775
+    "rust/no-direct-reference": 4773
   },
   "embedded_source_stage_context": {
     "tfqm": 609
