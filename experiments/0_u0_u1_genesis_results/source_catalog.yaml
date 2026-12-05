@@ -331,7 +331,19 @@ reading_path:
       - experiments/riemann_hypo/docs/grh-projection/README.md
       - experiments/riemann_hypo/code/python/grh_projection/check_primitive.py
       - experiments/riemann_hypo/docs/mssn_tower_arithmetic_research/README.md
+  additional_chapters_source_revision: 2fa408868c1340f10499857e8c5c02980af4cfec
   chapters:
+  - id: who_is_in_scope
+    title: Who is in scope?
+    path: experiments/0_u0_u1_genesis_results/reading_path/00_who_is_in_scope.md
+    after: []
+    stages: [u0, pre_genesis, genesis]
+    result: "A bound receipt licenses the supplied carrier exactly when the index covers it."
+    witness: "Two carriers share every index reading and equality. Only one has a unique occupant per bit."
+    open_question: "What supplies scope, the index interpretation, and coverage for OWE-05?"
+    sources:
+    - dag/derivations/owe_05_occurrence_license/chart_gluing.md#from-the-mark-to-the-carrier
+    - fm/lean/WitnessedDifference/OccurrenceChartGluing.lean#L36
   - id: one_report_two_futures
     title: One report, two futures
     path: experiments/0_u0_u1_genesis_results/reading_path/01_one_report_two_futures.md
@@ -484,6 +496,51 @@ reading_path:
       counterexample: OWE-05 remains open. A local force warrant is not a licence from the inscription <> to an occurrence.
       evidence: The receipt records the two open sentences. It does not prove the binding. shared_act_suffices states a sufficient condition and does not construct this binding.
       not_proved_by: whose_answer_reached_me
+  - id: when_two_endings_agree
+    title: When two endings agree
+    path: experiments/0_u0_u1_genesis_results/reading_path/03_when_two_endings_agree.md
+    after: [whose_answer_reached_me]
+    stages: [genesis, transport]
+    result: "Distinct filling, common bit, and common partner have separate gluing criteria."
+    witness: "A square allows a filling and a bit but gives vertex 0 two different partners."
+    open_question: "Which actual grips, if any, supply the declared links between charts?"
+    sources:
+    - dag/derivations/owe_05_occurrence_license/chart_gluing.md#gluing-two-ended-charts
+    - fm/lean/IncidenceIdentity.lean#L190
+    - fm/lean/WitnessedDifference/OccurrenceChartGluing.lean#L109
+  - id: one_repair_for_every_completion
+    title: One repair for every completion
+    path: experiments/0_u0_u1_genesis_results/reading_path/04_one_repair_for_every_completion.md
+    after: [one_report_two_futures, when_two_endings_agree]
+    stages: [records, authorization]
+    result: "Each attained report needs one edit in the intersection of all its optimal edit sets."
+    witness: "Three optimal edit sets can intersect pairwise with an empty triple intersection."
+    open_question: "Which report refinements are available under the terms of a new repair problem?"
+    sources:
+    - dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md
+    - experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md
+  - id: what_survives_a_loop
+    title: What survives a loop?
+    path: experiments/0_u0_u1_genesis_results/reading_path/05_what_survives_a_loop.md
+    after: [one_repair_for_every_completion]
+    stages: [transport, measurement]
+    result: "The negative sign loop needs two states for exact sign readout. A priced choice may need price information."
+    witness: "The same signed triangle and minimum price admit different unique edits under two price lists."
+    open_question: "What terms would supply weights from a residual?"
+    sources:
+    - atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/REGGE_WALK.md
+    - dag/derivations/07_l1_emergence/tfq_0355_stop_at_the_open_residual_to_weight_gap_and_do_not_import_a_hilbert.md
+  - id: what_the_model_supplies
+    title: What the model supplies
+    path: experiments/0_u0_u1_genesis_results/reading_path/06_what_the_model_supplies.md
+    after: [what_survives_a_loop]
+    stages: [dynamics, cosmos]
+    result: "Different Hamiltonians give different velocities. Different edge neighborhoods give different deficits."
+    witness: "The free and spring laws disagree at one shared point. Four and five regular sectors differ by one angle."
+    open_question: "For a specified refinement and area calibration, can the normalized deficit be shown to approach an independent curvature reading?"
+    sources:
+    - experiments/hamilton_noether_sources/math_sheet_v5.md
+    - atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/REGGE_WALK.md
 related_files:
 - file_name: README.md
   location: dag/derivations/owe_05_occurrence_license/README.md
