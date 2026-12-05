@@ -175,142 +175,65 @@ pub fn parse_balls_tsv(tsv: &str) -> Result<IndexLedger, String> {
     })
 }
 
-fn take_value(text: &str, start: usize) -> Result<&str, String> {
-    let bytes = text.as_bytes();
-    if start >= bytes.len() {
-        return Err("JSON value is missing".to_string());
-    }
-    match bytes[start] {
-        b'{' | b'[' => {
-            let end = matching_bracket(text, start)?;
-            Ok(&text[start..=end])
+fn deserialize_summary_object<'de, D, T>(deserializer: D) -> Result<T, D::Error>
+where
+    D: serde::Deserializer<'de>,
+    T: serde::Deserialize<'de>,
+{
+    struct ObjectVisitor<T>(std::marker::PhantomData<T>);
+
+    impl<'de, T: serde::Deserialize<'de>> serde::de::Visitor<'de> for ObjectVisitor<T> {
+        type Value = T;
+
+        fn expecting(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+            formatter.write_str("a JSON object")
         }
-        b'0'..=b'9' => {
-            let mut end = start + 1;
-            while end < bytes.len() && bytes[end].is_ascii_digit() {
-                end += 1;
-            }
-            if end < bytes.len() && matches!(bytes[end], b'.' | b'e' | b'E') {
-                return Err("numeric field is not an integer".to_string());
-            }
-            Ok(&text[start..end])
+
+        fn visit_map<A: serde::de::MapAccess<'de>>(self, map: A) -> Result<T, A::Error> {
+            T::deserialize(serde::de::value::MapAccessDeserializer::new(map))
         }
-        _ => Err("JSON value is not an object, array, or integer".to_string()),
     }
+
+    deserializer.deserialize_map(ObjectVisitor(std::marker::PhantomData))
 }
 
-fn matching_bracket(text: &str, open_idx: usize) -> Result<usize, String> {
-    let bytes = text.as_bytes();
-    let mut depth = 0i32;
-    let mut in_string = false;
-    let mut index = open_idx;
-    while index < bytes.len() {
-        let byte = bytes[index];
-        if in_string {
-            if byte == b'\\' {
-                index += 2;
-                continue;
-            }
-            if byte == b'"' {
-                in_string = false;
-            }
-            index += 1;
-            continue;
-        }
-        match byte {
-            b'"' => in_string = true,
-            b'{' | b'[' => depth += 1,
-            b'}' | b']' => {
-                depth -= 1;
-                if depth == 0 {
-                    return Ok(index);
-                }
-            }
-            _ => {}
-        }
-        index += 1;
-    }
-    Err("unclosed JSON value".to_string())
+#[derive(serde::Deserialize)]
+#[serde(transparent)]
+struct SummaryDocument(#[serde(deserialize_with = "deserialize_summary_object")] SeedSummary);
+
+#[derive(serde::Deserialize)]
+struct SeedSummary {
+    balls: u64,
+    closed: u64,
+    minimum_transition: Vec<u64>,
+    #[serde(deserialize_with = "deserialize_summary_object")]
+    whole_ball_native: NativeSummary,
+    #[serde(deserialize_with = "deserialize_summary_object")]
+    trees: TreeSummary,
+    #[serde(deserialize_with = "deserialize_summary_object")]
+    total: TotalSummary,
 }
 
-fn value_at_depth<'a>(text: &'a str, key: &str) -> Result<&'a str, String> {
-    let bytes = text.as_bytes();
-    let needle = format!("\"{key}\"");
-    let needle_bytes = needle.as_bytes();
-    let mut index = 0usize;
-    let mut depth = 0i32;
-    let mut in_string = false;
-    while index < bytes.len() {
-        let byte = bytes[index];
-        if in_string {
-            if byte == b'\\' {
-                index += 2;
-                continue;
-            }
-            if byte == b'"' {
-                in_string = false;
-            }
-            index += 1;
-            continue;
-        }
-        if byte == b'"' {
-            if depth == 1 && bytes[index..].starts_with(needle_bytes) {
-                let mut cursor = index + needle_bytes.len();
-                while cursor < bytes.len() && bytes[cursor].is_ascii_whitespace() {
-                    cursor += 1;
-                }
-                if cursor < bytes.len() && bytes[cursor] == b':' {
-                    cursor += 1;
-                    while cursor < bytes.len() && bytes[cursor].is_ascii_whitespace() {
-                        cursor += 1;
-                    }
-                    return take_value(text, cursor);
-                }
-            }
-            in_string = true;
-            index += 1;
-            continue;
-        }
-        match byte {
-            b'{' | b'[' => depth += 1,
-            b'}' | b']' => depth -= 1,
-            _ => {}
-        }
-        index += 1;
-    }
-    Err(format!("missing JSON field {key}"))
+#[derive(serde::Deserialize)]
+struct NativeSummary {
+    balls: u64,
 }
 
-fn integer_field(object: &str, key: &str) -> Result<u64, String> {
-    let token = value_at_depth(object, key)?;
-    token
-        .parse::<u64>()
-        .map_err(|_| format!("field {key} is not an integer"))
+#[derive(serde::Deserialize)]
+struct TreeSummary {
+    balls: u64,
+    #[serde(deserialize_with = "deserialize_summary_object")]
+    certificate_bytes: CertificateBytes,
 }
 
-fn integer_list(array_text: &str) -> Result<Vec<u64>, String> {
-    let mut values = Vec::new();
-    let bytes = array_text.as_bytes();
-    let mut index = 0usize;
-    while index < bytes.len() {
-        if bytes[index].is_ascii_digit() {
-            let start = index;
-            index += 1;
-            while index < bytes.len() && bytes[index].is_ascii_digit() {
-                index += 1;
-            }
-            if index < bytes.len() && matches!(bytes[index], b'.' | b'e' | b'E') {
-                return Err("array entry is not an integer".to_string());
-            }
-            let value = array_text[start..index]
-                .parse::<u64>()
-                .map_err(|_| "array integer overflow".to_string())?;
-            values.push(value);
-        } else {
-            index += 1;
-        }
-    }
-    Ok(values)
+#[derive(serde::Deserialize)]
+struct CertificateBytes {
+    total: u64,
+}
+
+#[derive(serde::Deserialize)]
+struct TotalSummary {
+    certificate_bytes: u64,
 }
 
 /// Compare the raw summary text's integer fields with the TSV ledger.
@@ -321,34 +244,32 @@ pub fn summary_integer_fields_match(
     summary_text: &str,
     ledger: &IndexLedger,
 ) -> Result<(), String> {
-    let balls = integer_field(summary_text, "balls")?;
-    let closed = integer_field(summary_text, "closed")?;
+    let SummaryDocument(summary) = serde_json::from_str(summary_text)
+        .map_err(|err| format!("invalid seed summary: {err}"))?;
+    let balls = summary.balls;
+    let closed = summary.closed;
     if balls != u64::from(ledger.row_count) || balls != u64::from(BALL_COUNT) || closed != balls {
         return Err(format!(
             "summary balls/closed {balls}/{closed} disagree with the ledger"
         ));
     }
-    let native = value_at_depth(summary_text, "whole_ball_native")?;
-    let native_balls = integer_field(native, "balls")?;
+    let native_balls = summary.whole_ball_native.balls;
     if native_balls != u64::from(ledger.zero_certificate_rows) {
         return Err("whole_ball_native.balls disagrees with zero-byte rows".to_string());
     }
-    let trees = value_at_depth(summary_text, "trees")?;
-    let tree_balls = integer_field(trees, "balls")?;
+    let tree_balls = summary.trees.balls;
     if tree_balls != u64::from(ledger.positive_certificate_rows) {
         return Err("trees.balls disagrees with positive-byte rows".to_string());
     }
-    let transition = integer_list(value_at_depth(summary_text, "minimum_transition")?)?;
+    let transition = summary.minimum_transition;
     let expected: Vec<u64> = MINIMUM_TRANSITION.iter().map(|id| u64::from(*id)).collect();
     if transition != expected {
         return Err(format!(
             "minimum_transition {transition:?} is not the audited four"
         ));
     }
-    let tree_bytes = value_at_depth(trees, "certificate_bytes")?;
-    let tree_total = integer_field(tree_bytes, "total")?;
-    let total = value_at_depth(summary_text, "total")?;
-    let total_bytes = integer_field(total, "certificate_bytes")?;
+    let tree_total = summary.trees.certificate_bytes.total;
+    let total_bytes = summary.total.certificate_bytes;
     if tree_total != total_bytes || total_bytes != ledger.certificate_bytes_sum {
         return Err("certificate_bytes totals disagree with the ledger".to_string());
     }
@@ -486,7 +407,17 @@ mod tests {
         let bad_summary = r#"{"balls": 1.5}"#;
         let integer_err =
             summary_integer_fields_match(bad_summary, &ledger).expect_err("decimal balls");
-        assert!(integer_err.contains("not an integer"), "{integer_err}");
+        assert!(integer_err.contains("expected u64"), "{integer_err}");
+        for malformed in [
+            summary.replacen("1035,", "-1035,", 1),
+            summary.replacen("1035,", r#""1035","#, 1),
+            summary.replacen("1035,", "[1035],", 1),
+            summary.replacen(r#""closed": 2775,"#, r#""closed": 2775, "closed": 1,"#, 1),
+            format!("{summary} trailing"),
+        ] {
+            assert_ne!(malformed, summary);
+            assert!(summary_integer_fields_match(&malformed, &ledger).is_err());
+        }
         let geometry_err = parse_balls_tsv("ball\tcenter\n").expect_err("geometry header");
         assert!(geometry_err.contains("geometry"), "{geometry_err}");
         let status = quartet_index_status(&ledger);

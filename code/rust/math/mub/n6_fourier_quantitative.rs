@@ -120,6 +120,9 @@ pub fn min_margin_in_cover_prefix(prefix: &str) -> Option<BigRational> {
     }
     let den_rest = &after[den_key.len()..];
     let den_end = den_rest.find('"')?;
+    if !den_rest[den_end..].starts_with("\"}") {
+        return None;
+    }
     let den = den_rest[..den_end].parse::<BigInt>().ok()?;
     if den <= BigInt::from(0) {
         return None;
@@ -498,6 +501,7 @@ mod tests {
         assert!(parsed.is_positive());
         assert!(parsed < eps_fourier());
         assert!(min_margin_in_cover_prefix("no key").is_none());
+        assert!(min_margin_in_cover_prefix(r#""min_margin":{"num":"15","den":"2""#).is_none());
         assert!(min_margin_in_cover_prefix(r#""min_margin":{"num":"15","den":"0"}"#).is_none());
         assert!(min_margin_in_cover_prefix(r#""min_margin":{"num":"15","den":"-2"}"#).is_none());
     }
