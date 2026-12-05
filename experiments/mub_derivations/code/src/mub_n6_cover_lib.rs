@@ -11,6 +11,9 @@ pub mod dita_torus_global;
 pub mod dita_witness;
 pub mod hadamard;
 pub mod interval;
+pub mod fourier_quantitative;
+pub mod tao_collar;
+pub mod quartet_cover;
 
 /// Locate the checked-in Dita certificates from either published package layout.
 pub fn artifact_directory(start: &std::path::Path) -> std::path::PathBuf {
@@ -40,7 +43,8 @@ mod source_audit_tests {
         let forbidden = [tok_a, tok_b, tok_c, tok_d, tok_e];
         for name in [
             "mub_n6_cover_lib.rs", "mub_n6_cover.rs", "cover_tree.rs", "dita_torus_global.rs",
-            "dita_witness.rs", "hadamard.rs", "interval.rs",
+            "dita_witness.rs", "fourier_quantitative.rs", "hadamard.rs", "interval.rs",
+            "quartet_cover.rs", "tao_collar.rs",
         ] {
             let path = src_dir.join(name);
             let source = std::fs::read_to_string(&path).expect("cover source is readable");

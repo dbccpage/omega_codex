@@ -53,3 +53,15 @@ roots = [
   "MUB.CoverTreeSoundness",
   "MUB.ReflectedSlices",
 ]
+
+[[lean_lib]]
+name = "MUBFourierQuant"
+roots = ["MUB.FourierQuantitativeFourBases"]
+
+[[lean_lib]]
+name = "MUBTaoCollar"
+roots = ["MUB.TaoS6Collar"]
+
+[[lean_lib]]
+name = "MUBQuartetCover"
+roots = ["MUB.QuartetCover"]

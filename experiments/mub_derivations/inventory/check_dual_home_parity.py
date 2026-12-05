@@ -109,7 +109,8 @@ def standalone_cover_source(source, relative):
     start = data.index('        let mut scanned = 0usize;')
     audit = '''        for name in [
             "mub_n6_cover_lib.rs", "mub_n6_cover.rs", "cover_tree.rs", "dita_torus_global.rs",
-            "dita_witness.rs", "hadamard.rs", "interval.rs",
+            "dita_witness.rs", "fourier_quantitative.rs", "hadamard.rs", "interval.rs",
+            "quartet_cover.rs", "tao_collar.rs",
         ] {
             let path = src_dir.join(name);
             let source = std::fs::read_to_string(&path).expect("cover source is readable");
