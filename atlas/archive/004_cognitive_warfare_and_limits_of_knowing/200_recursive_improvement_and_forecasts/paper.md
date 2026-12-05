@@ -4,7 +4,7 @@ A sequence of improvements can have shrinking durations. A forecast also needs a
 
 The change-of-coordinates illustrations use symbolic functions. To regenerate them, run `python3 sources/urban_audit/illustrate.py` from a disposable copy of this folder with NumPy, SymPy and Matplotlib installed. The script writes its figures and JSON next to itself. [Ledger entries P-03 and P-50](../220_circulation_and_shared_warrant/paper_claim_ledger.md)
 
-[Edition and section map](../190_benchmarks_and_claims_about_intelligence/edition.md) · [Prescribed self-scores against external recovery](../prescribed_self_scores_and_external_recovery/README.md) · [Historical essay audit](sources/htc_singularity_collector.md) · [Graph and survey audit](sources/htc_urban_collector.md)
+[Edition and section map](../190_benchmarks_and_claims_about_intelligence/edition.md) · [Prescribed self-scores against external recovery](../244_prescribed_self_scores_and_external_recovery/prescribed_self_scores_and_external_recovery.md) · [Historical essay audit](sources/htc_singularity_collector.md) · [Graph and survey audit](sources/htc_urban_collector.md)
 
 ## 4. The machine that improves itself
 

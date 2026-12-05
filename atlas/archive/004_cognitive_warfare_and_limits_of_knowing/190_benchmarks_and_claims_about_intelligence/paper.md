@@ -4,7 +4,7 @@ On the published 96-cell code-golf table, the model entry is shorter in 53 cells
 
 The score and Life counterexample can be replayed from this folder with `python3 -B sources/codegolf_audit/reproduce.py --verify-upstream`. This checks the published bytes and a Python 3 model of the Life entry. The original Python 2 contest run remains outside the replay. [Ledger entries P-10–P-18](../220_circulation_and_shared_warrant/paper_claim_ledger.md)
 
-[Edition and section map](edition.md) · [When benchmark warrant transfers to an external target](../when_benchmark_warrant_transfers/README.md) · [Code-golf audit](sources/htc_codegolf_collector.md) · [Assignment and forecast receipts](sources/htc_scope_and_receipts.md)
+[Edition and section map](edition.md) · [When benchmark warrant transfers to an external target](../242_when_benchmark_warrant_transfers/when_benchmark_warrant_transfers.md) · [Code-golf audit](sources/htc_codegolf_collector.md) · [Assignment and forecast receipts](sources/htc_scope_and_receipts.md)
 
 ## 1. The text, and the company it keeps
 
