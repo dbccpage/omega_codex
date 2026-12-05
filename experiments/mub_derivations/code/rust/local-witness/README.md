@@ -23,4 +23,4 @@ possible-unbiased edge list. The reflected tile uses the left leaf of the reflec
 fixture. The near-Fourier tile uses the only leaf of the Fourier fixture. The
 fixture SHA-256 values are `83f64f57ee0efd4088e00d29e1b5637630997937516da3c102cfbeb1459edccf`
 and `4c8d47b37b6ad0d7d7008753889aa461268e52bc783cc721d275f0d9288d8074`, respectively.
-[Reflected fixture](../../../lean4/MUB/dita_torus_lean_slice.json) · [Fourier fixture](../mub_n6_cover/tests/fixtures/dita_fourier_tile.json) · [Regions](../../../manuscript/forced-rays/local-replacement/region-pairs/regions.json)
+[Reflected fixture](../../../lean4/MUB/dita_torus_lean_slice.json) · [Fourier fixture](../mub_n6_cover/dita_fourier_tile.json) · [Regions](../../../manuscript/forced-rays/local-replacement/region-pairs/regions.json)

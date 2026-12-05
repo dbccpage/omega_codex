@@ -240,7 +240,7 @@
       "evidence_paths": [
         "experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json",
         "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md",
-        "code/rust/math/mub/bin/ct_seed_geometry.rs",
+        "code/rust/math/mub/ct_seed_geometry.rs",
         "experiments/mub_derivations/code/python/ct_seed_geometry.py",
         "experiments/mub_derivations/kits/seed-2312-fixed-cap/side-bridge.json"
       ],
@@ -346,7 +346,7 @@
         "Exact rational interval arithmetic over [0,1]^12 and explicit tile-vs-full-domain separation"
       ],
       "evidence_paths": [
-        "code/rust/math/mub_n6_cover/src/lib.rs",
+        "code/rust/math/mub/n6_cover_lib.rs",
         "fm/lean/MUB/MUBN6Full.lean"
       ],
       "depends_on": [
@@ -533,7 +533,7 @@
         "384 certified isolated rays and equal-sign v = iu circle pair on S^1"
       ],
       "evidence_paths": [
-        "code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs",
+        "code/rust/math/mub/quaternionic_circles_compact_cover.rs",
         "fm/lean/MUB/QuaternionicObstructions.lean",
         "fm/lean/MUB/MubBridge.lean"
       ],

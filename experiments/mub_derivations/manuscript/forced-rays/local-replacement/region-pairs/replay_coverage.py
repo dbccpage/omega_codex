@@ -16,7 +16,7 @@ PIN = "68bf90c0f9fe2a04ff6f778a1254cb29b6b5d90f"
 SOURCES = {
     "fm/lean/MUB/ReflectedSlices.lean": "e68407230b1514e2751aa7d92bcd7fc9d1ef5b72dca48abeee365e0469d32e76",
     "fm/lean/MUB/dita_torus_lean_slice.json": "83f64f57ee0efd4088e00d29e1b5637630997937516da3c102cfbeb1459edccf",
-    "code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json": "4c8d47b37b6ad0d7d7008753889aa461268e52bc783cc721d275f0d9288d8074",
+    "code/rust/math/mub/dita_fourier_tile.json": "4c8d47b37b6ad0d7d7008753889aa461268e52bc783cc721d275f0d9288d8074",
 }
 H = 1 << 20
 EPS = F(3, 2000)
@@ -28,14 +28,21 @@ TILES = {
 }
 
 
+def repo_file(repo, relative):
+    path = repo / relative
+    if path.name == "dita_fourier_tile.json" and not path.exists():
+        return repo / "code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json"
+    return path
+
+
 def inputs(folder, repo):
     if not folder and not repo:
-        repo = next((p for p in HERE.parents if all((p/q).is_file() for q in SOURCES)), None)
+        repo = next((p for p in HERE.parents if all(repo_file(p, q).is_file() for q in SOURCES)), None)
         if repo is None:
             raise ValueError("use --inputs DIR or --repo ROOT to locate the three public files")
     result = {}
     for q, digest in SOURCES.items():
-        file = folder/Path(q).name if folder is not None else repo/q
+        file = folder/Path(q).name if folder is not None else repo_file(repo, q)
         raw = file.read_bytes()
         if hashlib.sha256(raw).hexdigest() != digest:
             raise ValueError("wrong pinned input " + str(file))

@@ -13548,63 +13548,63 @@ code/rust/math/linear_algebra/vector/view_mut.rs	rust	snake-case	no-direct-refer
 code/rust/math/mathematical_physics/README.md	rust		no-direct-reference		
 code/rust/math/measure_theory/README.md	rust		no-direct-reference		
 code/rust/math/model_theory/README.md	rust		no-direct-reference		
+code/rust/math/mub/.gitignore	rust		no-direct-reference		
 code/rust/math/mub/Cargo.toml	rust		no-direct-reference		
+code/rust/math/mub/DESIGN.md	rust		no-direct-reference		
 code/rust/math/mub/README.md	rust		no-direct-reference		
 code/rust/math/mub/agreement.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/archive_io.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/balanced_words.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/bin/ct_seed_geometry.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/center_locus.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/center_witness.txt	rust		no-direct-reference		
 code/rust/math/mub/check_center_witness.py	rust		no-direct-reference		
 code/rust/math/mub/classification_records.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cli.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/ct_center_sides.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/ct_seed_geometry.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/ct_side_continuation.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cube_fibers.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/cube_fibers_lean.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/cube_fibers_lean.tsv	rust		no-direct-reference		
+code/rust/math/mub/dita_fourier_tile.json	rust		no-direct-reference		
 code/rust/math/mub/exceptional_corners.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/family_bounds.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/family_bounds/boundary.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/family_bounds/chart.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/family_bounds/fixed_int.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/family_bounds/gram.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/family_bounds/maximum.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/family_bounds/minimum.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/family_bounds/sample.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds_boundary.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds_chart.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds_fixed_int.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds_gram.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds_maximum.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds_minimum.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds_sample.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/frame_potential.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/interval_lean.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/isolated_locus.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/isolated_wall.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/jaswal_appendix_a2.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/n6_cover/Cargo.lock	rust		no-direct-reference		
+code/rust/math/mub/n6_cover/Cargo.toml	rust		no-direct-reference		
+code/rust/math/mub/n6_cover_cli.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/n6_cover_lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/n6_cover_tree.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/n6_dita_torus_global.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/n6_hadamard.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/n6_interval.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/openai_bridge.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/product_ceilings.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/published_deposit.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/published_ratios.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/quadrant.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/quaternionic_obstructions/circles.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/quaternionic_obstructions/fixed_pair.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/quaternionic_obstructions/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/quaternionic_obstructions/pairs.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/quaternionic_obstructions/pluecker_kernel.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/quaternionic_obstructions/regular.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/quaternionic_circles.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/quaternionic_circles_compact_cover.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/quaternionic_fixed_pair.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/quaternionic_obstructions.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/quaternionic_pairs.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/quaternionic_pluecker_kernel.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/quaternionic_quartet.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/quaternionic_regular.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/t1_center_gram.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/tests/cube_fibers_lean.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/tests/cube_fibers_lean.tsv	rust		no-direct-reference		
-code/rust/math/mub/tests/interval_lean.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub/tests/published_deposit.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/two_circulant.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub_n6_cover/.gitignore	rust		no-direct-reference		
-code/rust/math/mub_n6_cover/Cargo.lock	rust		no-direct-reference		
-code/rust/math/mub_n6_cover/Cargo.toml	rust		no-direct-reference		
-code/rust/math/mub_n6_cover/DESIGN.md	rust		no-direct-reference		
-code/rust/math/mub_n6_cover/src/bin/mub_n6_cover.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub_n6_cover/src/cover_tree.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub_n6_cover/src/dita_torus_global.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub_n6_cover/src/hadamard.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub_n6_cover/src/interval.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub_n6_cover/src/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json	rust		no-direct-reference		
 code/rust/math/number_theory/Cargo.toml	rust		no-direct-reference		
 code/rust/math/number_theory/LICENSE	rust		no-direct-reference		
 code/rust/math/number_theory/algebraic_real.rs	rust	snake-case	no-direct-reference		
@@ -30905,55 +30905,55 @@ experiments/mub_derivations/code/rust/mub_math/agreement.rs	experiments		no-dire
 experiments/mub_derivations/code/rust/mub_math/archive_io.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/arithmetic.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/balanced_words.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/bin/ct_seed_geometry.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/center_locus.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/center_witness.txt	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/classification_records.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/cli.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/ct_center_sides.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/ct_seed_geometry.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/ct_side_continuation.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/cube_fibers.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/cube_fibers_lean.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/cube_fibers_lean.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/exceptional_corners.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/family_bounds.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/family_bounds/boundary.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/family_bounds/chart.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/family_bounds/fixed_int.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/family_bounds/gram.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/family_bounds/maximum.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/family_bounds/minimum.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/family_bounds/sample.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds_boundary.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds_chart.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds_fixed_int.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds_gram.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds_maximum.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds_minimum.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds_sample.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/frame_potential.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/interval_lean.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/isolated_locus.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/isolated_wall.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/jaswal_appendix_a2.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/lib.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/openai_bridge.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/product_ceilings.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/published_deposit.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/published_ratios.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/quadrant.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions/circles.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions/circles_compact_cover.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions/fixed_pair.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions/mod.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions/pairs.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions/pluecker_kernel.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions/regular.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/quaternionic_circles.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/quaternionic_circles_compact_cover.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/quaternionic_fixed_pair.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/quaternionic_obstructions.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/quaternionic_pairs.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/quaternionic_pluecker_kernel.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/quaternionic_quartet.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/quaternionic_regular.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/t1_center_gram.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/tests/cube_fibers_lean.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/tests/cube_fibers_lean.tsv	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/tests/interval_lean.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_math/tests/published_deposit.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/two_circulant.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_n6_cover/Cargo.toml	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_n6_cover/DESIGN.md	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_n6_cover/src/bin/mub_n6_cover.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_n6_cover/src/cover_tree.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_n6_cover/src/dita_torus_global.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_n6_cover/src/hadamard.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_n6_cover/src/interval.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_n6_cover/src/lib.rs	experiments		no-direct-reference		
-experiments/mub_derivations/code/rust/mub_n6_cover/tests/fixtures/dita_fourier_tile.json	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/dita_fourier_tile.json	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/n6_cover_cli.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/n6_cover_lib.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/n6_cover_tree.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/n6_dita_torus_global.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/n6_hadamard.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_n6_cover/n6_interval.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/omega-comparison/.gitignore	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/omega-comparison/Cargo.toml	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/omega-comparison/PROVENANCE.md	experiments		no-direct-reference		

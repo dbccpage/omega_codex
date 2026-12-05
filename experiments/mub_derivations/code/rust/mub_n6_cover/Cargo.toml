@@ -5,6 +5,13 @@ edition = "2021"
 license = "Apache-2.0"
 description = "Zero-float 256-bit outward-rounded interval and exact cover-tree engine for complex MUB(6)"
 
+[lib]
+path = "n6_cover_lib.rs"
+
+[[bin]]
+name = "mub_n6_cover"
+path = "n6_cover_cli.rs"
+
 [dependencies]
 num-bigint = { version = "0.4.8", features = ["serde"] }
 num-integer = "0.1.47"

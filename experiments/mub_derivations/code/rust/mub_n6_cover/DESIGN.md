@@ -1,7 +1,7 @@
 # Design Specification: Zero-Float Certified Cover for Complex MUB(6) (`mub_n6_cover` + `MUBN6Full`)
 
 **Branch:** `codex/mub-wave-b-zero-float-n6-cover` (base `origin/codex/mub-derivations-monograph` @ `3e315d2c061d42d55333759564ad58db2520adf6`)  
-**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub_n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 smoke test (`fm/lean/MUB/`).
+**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub/n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 smoke test (`fm/lean/MUB/`).
 
 ---
 
@@ -34,7 +34,7 @@ A single-run attempt to re-verify 3.29 GB of external 4D seed-tree tarballs or 8
 
 ### Standalone Rust Architecture & Windows Decoupling
 
-At the design revision `3e315d2c061d42d55333759564ad58db2520adf6`, the sibling MUB crate used Unix-specific archive I/O. To isolate the cover arithmetic from that dependency, `code/rust/math/mub_n6_cover/` is structured as an independent Cargo package outside the workspace, vendoring the pure-integer `U256`, `I256`, `I384`, `ScaleR` ($S = 10^{55}$), `ScaleZ`, Knuth Algorithm D `div_rem_limbs`, `isqrt_u512`, `BigR`/`BigZ`, and Machin $\pi$ + alternating Taylor `trigbox` primitives directly from `family_bounds/{fixed_int.rs, gram.rs, minimum.rs}`. Zero `f32`/`f64` tokens and zero `std::os::unix` imports are permitted anywhere in `mub_n6_cover`.
+At the design revision `3e315d2c061d42d55333759564ad58db2520adf6`, the sibling MUB crate used Unix-specific archive I/O. To isolate the cover arithmetic from that dependency, `code/rust/math/mub/n6_cover/` is an independent Cargo package in the Rust workspace, vendoring the pure-integer `U256`, `I256`, `I384`, `ScaleR` ($S = 10^{55}$), `ScaleZ`, Knuth Algorithm D `div_rem_limbs`, `isqrt_u512`, `BigR`/`BigZ`, and Machin $\pi$ + alternating Taylor `trigbox` primitives directly from `family_bounds/{fixed_int.rs, gram.rs, minimum.rs}`. Zero `f32`/`f64` tokens and zero `std::os::unix` imports are permitted anywhere in `mub_n6_cover`.
 
 ---
 
@@ -52,7 +52,7 @@ A strict separation between pairs, triples, and quartets is essential so Slice 1
 3. **Why Slice 1 uses Direct Quartet Exclusion (+ optional `family_bounds` linkage):**
    - For a pair $\{I_6, H/\sqrt{6}\}$ with $H \in \mathcal{H}(B, \varepsilon)$, a 4-MUB quartet $\{I_6, H/\sqrt{6}, B_3/\sqrt{6}, B_4/\sqrt{6}\}$ requires two complete orthonormal bases $B_3, B_4$ of standard-flat vectors ($v_j = e^{2\pi i \phi_j}/\sqrt{6}$, $\phi_1 = 0$) that are all unbiased to $H/\sqrt{6}$ and mutually unbiased between $B_3$ and $B_4$.
    - Partitioning all surviving 5D phase boxes $(\phi_2, \dots, \phi_6) \in [0, 1]^5$ into labels $L_1, \dots, L_m$ small enough that no single label can contain two orthogonal ($|\langle u, w\rangle|^2 = 0$) or two unbiased ($|\langle u, w\rangle|^2 = 1/6$) vectors reduces 4-MUB extendibility to finding two 6-cliques $(C_1, C_2)$ in the orthogonality graph ($0 \in |\langle L_p, L_q\rangle|^2$) such that all 36 cross-edges $(p, q) \in C_1 \times C_2$ lie in the unbiasedness graph ($1/6 \in |\langle L_p, L_q\rangle|^2$). Certifying **zero such 12-label bipartite 6-cliques** excludes all 4-MUB extensions directly for every $H \in \mathcal{H}(B, \varepsilon)$, without requiring 3rd-basis classification.
-   - Separately, triple-level strong unextendibility links to `code/rust/math/mub/family_bounds` ($E_- > 0.17079113398914560 > 1/6$ for the continuous 2-parameter family) and `isolated_wall` ($C_* = (24 - \sqrt{6})/120 > 1/6$ for the isolated Fourier triple).
+   - Separately, triple-level strong unextendibility links to `code/rust/math/mub/family_bounds.rs` ($E_- > 0.17079113398914560 > 1/6$ for the continuous 2-parameter family) and `isolated_wall` ($C_* = (24 - \sqrt{6})/120 > 1/6$ for the isolated Fourier triple).
 
 ---
 

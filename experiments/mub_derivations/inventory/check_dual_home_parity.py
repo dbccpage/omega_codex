@@ -11,7 +11,7 @@ import tomllib
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[1]
 LEAN = ROOT / "fm/lean"
-COVER = ROOT / "code/rust/math/mub_n6_cover"
+MATH = ROOT / "code/rust/math/mub"
 QUARTET_SHA = "7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c"
 
 
@@ -50,12 +50,12 @@ def lean_modules(roots):
 def standalone_math_source(source, relative):
     """Keep verifier arithmetic and assertions identical across their dependency namespaces."""
     data = source.read_text(encoding="utf-8")
-    namespace = "omega_mub_math::arithmetic::" if relative.parts[0] == "tests" else "crate::arithmetic::"
+    namespace = "omega_mub_math::arithmetic::" if relative.stem in {"cube_fibers_lean", "interval_lean", "published_deposit"} else "crate::arithmetic::"
     for origin in ("engine_number_theory::", "engine_combinatorics::"):
         data = data.replace(origin, namespace)
     if relative.as_posix() == "lib.rs":
         data = data.replace("pub(crate) mod archive_io;", "pub mod arithmetic;\npub(crate) mod archive_io;")
-    if relative.as_posix() == "tests/interval_lean.rs":
+    if relative.as_posix() == "interval_lean.rs":
         data = data.replace('.nth(4)\n        .unwrap();', '.nth(3)\n        .unwrap().join("lean4");')
     else:
         data = re.sub(r'(env!\("CARGO_MANIFEST_DIR"\)\)\s*\.ancestors\(\)\s*\.nth\()4(\))', r'\g<1>3\2', data)
@@ -63,7 +63,7 @@ def standalone_math_source(source, relative):
     data = data.replace("../../../../experiments/mub_derivations/", "../../../")
     data = re.sub(r'(\.join\(\s*")experiments/mub_derivations/', r'\1', data)
     data = data.replace("../../../../fm/lean/MUB/", "../../../lean4/MUB/")
-    data = data.replace("../../../../../lean-toolchain", "../../../../lean4/lean-toolchain")
+    data = data.replace("../../../../lean-toolchain", "../../../lean4/lean-toolchain")
     return data.encode("utf-8")
 
 
@@ -94,12 +94,10 @@ def expected_files():
     if hashlib.sha256((bridge / "QuaternionicMUB6.lean").read_bytes()).hexdigest() != QUARTET_SHA:
         raise ValueError("the deposited QuaternionicMUB6 source digest differs")
     cover_home = HERE / "code/rust/mub_n6_cover"
-    for filename in ("Cargo.toml", "DESIGN.md"):
-        files[cover_home / filename] = COVER / filename
-    for dirname in ("src", "tests"):
-        for source in (COVER / dirname).rglob("*"):
-            if source.is_file():
-                files[cover_home / source.relative_to(COVER)] = source
+    manifest = (MATH / "n6_cover/Cargo.toml").read_text(encoding="utf-8")
+    files[cover_home / "Cargo.toml"] = manifest.replace('path = "../n6_', 'path = "n6_').encode()
+    for source in [MATH / "DESIGN.md", MATH / "dita_fourier_tile.json", *MATH.glob("n6_*.rs")]:
+        files[cover_home / source.name] = source
     for name in ("LICENSE", "seed-chart.json", "parent-phases.json", "tree.json", "leaves.tar"):
         files[HERE / "evidence/ct/b2312" / name] = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/b2312" / name
     records = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence"
@@ -116,10 +114,11 @@ def expected_files():
         relative = source.relative_to(bridge)
         if standalone / "MUB" / relative not in files:
             files[standalone / "reference/MUB" / relative] = source
-    math = ROOT / "code/rust/math/mub"
-    for source in math.rglob("*"):
+    for source in MATH.iterdir():
+        if source.name.startswith("n6_"):
+            continue
         if source.is_file() and source.suffix in (".rs", ".txt", ".tsv"):
-            relative = source.relative_to(math)
+            relative = source.relative_to(MATH)
             target = HERE / "code/rust/mub_math" / relative
             files[target] = standalone_math_source(source, relative) if source.suffix == ".rs" else source
     return files
@@ -142,10 +141,11 @@ def check(write=False):
         if ".lake" not in actual.parts and actual not in files:
             errors.append(f"unregistered standalone module: {actual.relative_to(HERE)}")
     cover_home = HERE / "code/rust/mub_n6_cover"
-    for dirname in ("src", "tests"):
-        for actual in (cover_home / dirname).rglob("*"):
-            if actual.is_file() and actual not in files:
-                errors.append(f"extra standalone cover file: {actual.relative_to(HERE)}")
+    for actual in cover_home.rglob("*"):
+        if "target" in actual.relative_to(cover_home).parts:
+            continue
+        if actual.is_file() and actual.suffix in (".rs", ".json") and actual not in files:
+            errors.append(f"extra standalone cover file: {actual.relative_to(HERE)}")
     math_home = HERE / "code/rust/mub_math"
     for actual in math_home.rglob("*.rs"):
         if actual not in files and actual != math_home / "arithmetic.rs":
