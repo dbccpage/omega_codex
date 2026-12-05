@@ -73,3 +73,6 @@ Reuse each `prompt.md` verbatim for a comparable run. Add a distinct agent or ru
 ## Follow-up experiments
 
 [What can a party recover from a finite record?](finite_record_controls/README.md) gives executable tests for predicting a next reading, distinguishing two tensors, and counting resets. It compares the prediction test with Liv and Tom’s two filing sheets.
+
+- [Findings, next development steps, and research questions](FINDINGS_AND_ROADMAP.md) synthesizes the `D : X × X → R`, `Z : R → P`, `Z(D)` kernel, `S(n)` / `MSS-N`, the Codex progression, Finite Obstruction Calculus (including Regge and Dirichlet/Riemann zeta boundaries), and agentic AI findings.
+- [Proposed canonical symbol and naming convention](NAMING_CONVENTION.md) resolves current symbol collisions (`S(n)`, `U0`/`U1`, `Genesis`, `D`, `Z`, `R`, `Q`) across new prose and future rename slices.
