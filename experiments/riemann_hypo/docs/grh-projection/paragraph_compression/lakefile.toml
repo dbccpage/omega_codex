@@ -1,0 +1,15 @@
+name = "GRHParagraphCompression"
+version = "0.1.0"
+defaultTargets = ["DualAccountAmplification", "SeesawEndgameCompression", "CongruenceProgressionCompression", "ParagraphCompressionAll"]
+
+[[lean_lib]]
+name = "DualAccountAmplification"
+
+[[lean_lib]]
+name = "SeesawEndgameCompression"
+
+[[lean_lib]]
+name = "CongruenceProgressionCompression"
+
+[[lean_lib]]
+name = "ParagraphCompressionAll"
