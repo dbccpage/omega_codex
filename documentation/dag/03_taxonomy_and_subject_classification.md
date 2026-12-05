@@ -104,7 +104,7 @@ At `e1cb1b12`, all 1,078 records have an integrated document. In the original le
 
 For the 128 integrated links to the pinned Omega revision `52412a99`, `cited_edition_status` compares the cited Git blob with the current document. At `e1cb1b12`, 27 documents retained the cited bytes and 101 had changed. All 128 current paths were present.
 
-For imported TFQM records, `source_homes` lists the Lean sources whose ownership rows explicitly name the record or one of its linked TFQM node IDs. Each row checks the registered current path, Git blob and source digest and reports its governance binding. For `TFQ-1014`, this finds the rational-plane proof at `fm/lean/sciences/physics/quantum/GleasonRationalPlane.lean` and identifies the two TFQM contract files and separate mathematics module by their recorded roles. The upstream source spellings remain visible in `source_locators`. [Lean source register](../../fm/lean/SourceTaxonomy.tsv)
+For imported TFQM records, `source_homes` lists the Lean sources whose ownership rows explicitly name the record or one of its linked TFQM node IDs. Each row checks the registered current path, Git blob and source digest and reports its governance binding. For `TFQ-1014`, this finds the rational-plane proof at `fm/lean/Sciences/Physics/Quantum/GleasonRationalPlane.lean` and identifies the two TFQM contract files and separate mathematics module by their recorded roles. The upstream source spellings remain visible in `source_locators`. [Lean source register](../../fm/lean/SourceTaxonomy.tsv)
 
 | Question | Evidence to inspect |
 | --- | --- |

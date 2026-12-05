@@ -2472,8 +2472,8 @@ atlas/archive/004_cognitive_warfare_and_limits_of_knowing/a_checked_media_protoc
 
 # Gleason replay sources and recorded build inputs.
 /code/rust/src/gleason_checks/** -text
-/fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean -text
-/fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean -text
+/fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean -text
+/fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean -text
 /fm/lean/Studies/ContinuumDerivationSpine.lean -text
 /dag/derivations/integration/tfqm/gleason_build_inputs/lean-toolchain -text
 /dag/derivations/integration/tfqm/gleason_build_inputs/lake-manifest.json -text

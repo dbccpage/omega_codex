@@ -2,9 +2,9 @@
 
 ## 1. Scope and Architecture
 
-This note records the Phase 4 mathematical formalization in `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean` and its exact-arithmetic verification suite (`code/rust/src/gleason_checks/src/development.rs`, its tests in `code/rust/src/gleason_checks/tests/`, `dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json`).
+This note records the Phase 4 mathematical formalization in `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean` and its exact-arithmetic verification suite (`code/rust/src/gleason_checks/src/development.rs`, its tests in `code/rust/src/gleason_checks/tests/`, `dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json`).
 
-Building directly on the Phase 2 finite and exact-arithmetic Gleason model (`fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`) and the Phase 3 continuum shadow and bridge (`fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean`), Phase 4 organizes the continuum Gleason development across four parts:
+Building directly on the Phase 2 finite and exact-arithmetic Gleason model (`fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`) and the Phase 3 continuum shadow and bridge (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`), Phase 4 organizes the continuum Gleason development across four parts:
 
 1. **Part A ($d = 3$ Complex States, Gram-Factorized Density Operators, and Rayleigh Stability)**:
    - Formalizes $3 \times 3$ Gaussian-rational matrices `GaussMatrix3`, the Gram Hermitian form `gramHermForm3 B` representing $B B^*$, the squared Frobenius norm `frobNormSq B` representing $\operatorname{tr}(B B^*)$, and the normalized factorized state `factorizedState3 B` representing $\rho(B) = B B^* / \operatorname{tr}(B B^*)$.
@@ -44,6 +44,6 @@ Building directly on the Phase 2 finite and exact-arithmetic Gleason model (`fm/
    - Does not claim that finitely additive frame functions on an infinite-dimensional Hilbert space are represented by trace-class density operators without $\sigma$-additivity or uniform tightness (`basisEscapeState_escapes_to_zero_without_tightness` exhibits the moving-bump obstruction).
    - Does not claim that 2D projection-valued frame functions must be quadratic (`dim2_projection_measure_obstruction` refutes this in $d = 2$ without effect-level additivity).
 3. **The narrowest defensible claim**:
-   - Every theorem in `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean` is kernel-checked with standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and all finite-arithmetic witnesses in `dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json` are independently verified by `code/rust/src/gleason_checks/src/development.rs` (`gleason-checks development --check`).
+   - Every theorem in `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean` is kernel-checked with standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and all finite-arithmetic witnesses in `dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json` are independently verified by `code/rust/src/gleason_checks/src/development.rs` (`gleason-checks development --check`).
 4. **The next test needed**:
    - Proceed to Phase 5 to connect the finite/shadow/continuum Gleason chain to the 8-stage inherited continuum derivation spine across scalar fields, inner products, state/effect cones, tensor products, Wigner/Stone dynamics, CPTP/Stinespring measurement updates, directed continuum limits, and field-theoretic/geometric endpoints.

@@ -521,9 +521,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build FiniteQM`
 - counts toward the grade: no
 
-### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`
 
-- file: [fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean](../../../../../../lean4/GleasonContinuumDevelopment.lean)
 - sha256 (`bytes`): `955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225`
 - cited in: node.lean, node.source
 - replay: `none`
@@ -541,9 +541,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`
 
-- file: [fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean](../../../../../../lean4/GleasonContinuumShadow.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean](../../../../../../lean4/GleasonContinuumShadow.lean)
 - sha256 (`bytes`): `2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24`
 - cited in: node.lean, node.source
 - replay: `none`

@@ -1,5 +1,5 @@
 //! Reading Lean source text: line splitting, comment stripping, and the declaration and
-//! hygiene checks the development receipt runs on `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`.
+//! hygiene checks the development receipt runs on `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`.
 //!
 //! AuthorityEffect: None. These are text checks on a source file; they do not run Lean and do
 //! not stand in for a kernel replay.
@@ -60,7 +60,7 @@ pub(crate) fn regular_bytes(root: &Path, relative: &str) -> Check<Option<Vec<u8>
 pub(crate) fn input_bytes(root: &Path, key: &str) -> Check<Vec<u8>> {
     let (group, directory) = match key {
         "lean4/GleasonRealSphere.lean" | "lean4/GleasonComplexSphere.lean" => ("sphere", "fm/lean/Math/QuantumInfo"),
-        crate::shadow::LEAN_MODULE | crate::development::LEAN_MODULE => ("continuum", "fm/lean/sciences/physics/quantum"),
+        crate::shadow::LEAN_MODULE | crate::development::LEAN_MODULE => ("continuum", "fm/lean/Sciences/Physics/Quantum"),
         _ => return std::fs::read(root.join(key)).map_err(|e| CheckError(format!("cannot read {key}: {e}"))),
     };
     let name = key.trim_start_matches("lean4/");

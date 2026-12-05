@@ -11,7 +11,7 @@ from operations.dag.taxonomy.tfqm_source_homes import registered_homes
 RECORD = "TFQ-1014"
 NODE = "FQ-GLEASON-D2-RATIONAL-PLANE-OBSTRUCTION"
 OLD = "lean4/Tfqm/Gleason.lean"
-HOME = "fm/lean/sciences/physics/quantum/Gleason.lean"
+HOME = "fm/lean/Sciences/Physics/Quantum/Gleason.lean"
 BODY = b"theorem finite_control : True := trivial\n"
 
 
