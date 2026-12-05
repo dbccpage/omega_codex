@@ -1,0 +1,194 @@
+{
+  "checks": {
+    "pinned_grh_compact_tree_intact": {
+      "local_modules": 794,
+      "reachable_modules": 793,
+      "score": 49372,
+      "source_tree": "6d1a5e54c90781060c3af73ccf28e1ff3e733569",
+      "statements_sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf",
+      "status": "PASS"
+    },
+    "target1_dircost_nonneg": {
+      "empty_thick_witness": {
+        "dircost": "35840",
+        "label": "four_place_empty_thick_zero_m_boundary",
+        "main_height": "0",
+        "max_thick_prime_sum": "0",
+        "max_thin_prime_sum": "0",
+        "min_excess_above_19_y_logB": "1664",
+        "n_places": 4,
+        "thick_places_count": 0
+      },
+      "instances_verified": 3,
+      "lean_witness": {
+        "dircost": "78828750000000774394/75075",
+        "label": "lean_example_admissible_endgame_data",
+        "main_height": "1261260000000012390304/1155",
+        "max_thick_prime_sum": "2979356/75075",
+        "max_thin_prime_sum": "0",
+        "min_excess_above_19_y_logB": "3039800000000169/13",
+        "n_places": 2,
+        "thick_places_count": 1
+      },
+      "six_place_witness": {
+        "dircost": "20405266435933/2387",
+        "label": "six_place_prime_power_mixed_thick",
+        "main_height": "47503460262852024/2387",
+        "max_thick_prime_sum": "4045124/7161",
+        "max_thin_prime_sum": "0",
+        "min_excess_above_19_y_logB": "3604500434/31",
+        "n_places": 6,
+        "thick_places_count": 3
+      },
+      "status": "PASS"
+    },
+    "target1_grh_compact_patch_score_audit": {
+      "abs_mainHeight_removed": true,
+      "baseline_score": 49372,
+      "ci_text_checks_flags": 0,
+      "ci_text_checks_refusals": 0,
+      "patched_score": 49367,
+      "score_delta": -5,
+      "scratch_cleaned_up": true,
+      "status": "PASS"
+    },
+    "target1_harmonic_dyadic": {
+      "harmonic_at_4": "25/12",
+      "harmonic_at_8": "761/280",
+      "max_n_checked": 2048,
+      "omitted_1_over_nu_exceeds_20_logB": true,
+      "retained_dyadic_coeff_at_logX1_100": 29200,
+      "status": "PASS",
+      "sub_threshold_three_halves_lhs_vs_rhs": [
+        "12",
+        "729/64"
+      ]
+    },
+    "target1_isspread_hyperplane_countermodel": {
+      "index_blowup_cases_verified": 2,
+      "quotient_shear_steps_verified": 8,
+      "span_ranks_verified": {
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "8": 7
+      },
+      "status": "PASS",
+      "sub_threshold_failure_verified": true,
+      "subspaces_checked_by_dim": {
+        "2": 6,
+        "3": 11,
+        "4": 19,
+        "8": 259
+      }
+    },
+    "target1_star_inequality_elimination": {
+      "negative_control_H_neg_mR_vs_bound": [
+        "9000",
+        "4096"
+      ],
+      "negative_control_b2_six_mR_vs_2E": [
+        "25",
+        "20"
+      ],
+      "negative_control_neg_log1p_checked": true,
+      "status": "PASS",
+      "valid_configurations_verified": 1240
+    },
+    "target2_ispolar_simple_pole_bridge": {
+      "multiplicities_tested": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "offline_growth_ratio_at_2_pow_32": "4/3",
+      "offline_residue_lower_mod24_at_3_4": "1/12",
+      "s_eq_1_pole_cancelled": true,
+      "simple_pole_identities_checked": 15,
+      "status": "PASS"
+    },
+    "target2_mean_producer_obstructions": {
+      "admissible_primes_gt_64_at_loglogx_1e15": 0,
+      "finite_twist_negative_pole_cases_verified": 43,
+      "odd_scale_sign_reversals_verified": 51,
+      "shortfall_pigeonhole_samples_verified": 34,
+      "status": "PASS"
+    },
+    "target2_mellin_kernel_support": {
+      "certified_kernel_enclosures": {
+        "2/3": [
+          "9/10",
+          "1"
+        ],
+        "3/4": [
+          "2/3",
+          "8/9"
+        ],
+        "5/6": [
+          "18/25",
+          "4/5"
+        ]
+      },
+      "invalid_n1_w2": "1/2",
+      "prime_power_integers_checked": 199,
+      "sharp_w3_at_n2": "1/6",
+      "status": "PASS"
+    },
+    "target2_odd_power_orthogonality": {
+      "cyclotomic_mod5_qi_verified": true,
+      "moduli_verified": [
+        1,
+        3,
+        4,
+        8,
+        12,
+        24
+      ],
+      "phi_by_modulus": {
+        "1": 1,
+        "12": 4,
+        "24": 8,
+        "3": 2,
+        "4": 2,
+        "8": 4
+      },
+      "prime_exponent_pairs_verified": 1200,
+      "status": "PASS"
+    },
+    "target2_shimura_taniyama_slope_barrier": {
+      "even_j2_contrast_p23_mod24": 2,
+      "fixed_d0_obstructions_checked": 999,
+      "inert_cm_supersingular_slope": "1/2",
+      "odd_progression_localask_zero_hits": 207,
+      "split_slope_configs_checked": 2506,
+      "status": "PASS"
+    }
+  },
+  "grh_compact_patch_audit": {
+    "abs_mainHeight_removed": true,
+    "baseline_score": 49372,
+    "ci_text_checks_flags": 0,
+    "ci_text_checks_refusals": 0,
+    "modified_modules": [
+      "New.Endgame.ShortAndEnough",
+      "New.Main"
+    ],
+    "new_main_score_before_after": [
+      52,
+      38
+    ],
+    "patched_score": 49367,
+    "pinned_tree_sha1": "6d1a5e54c90781060c3af73ccf28e1ff3e733569",
+    "reachable_modules": 793,
+    "score_delta": -5,
+    "short_and_enough_score_before_after": [
+      70,
+      79
+    ],
+    "total_local_modules": 794
+  },
+  "schema_version": "1.0",
+  "status": "PASS"
+}
