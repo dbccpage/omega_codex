@@ -95,7 +95,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 ## MUB-04 · A tolerance for a prospective fourth ray
 
-**Statement** If $C_T(v) \ge L$, $|q_{Bj} - p_{Bj}| \le e$ for all 18 entries, and $L > 1/6 + 6(r + e)^2$, then at least one reported entry satisfies $|q_{Bj} - 1/6| > r$. With $L = 6671528671451/39062500000000$ (lower endpoint of $E_-$), $r = 1/40$, and $e = 1/1000$, the ceiling is $64021/375000$ and the exact strict gap is $8023514353/117187500000000 > 0$.
+**Statement** If $C_T(v) \ge L$, $|q_{Bj} - p_{Bj}| \le e$ for all 18 entries, and $L > 1/6 + 6(r + e)^2$, then at least one reported entry satisfies $|q_{Bj} - 1/6| > r$. With $L = 6671528671451/39062500000000$ (lower endpoint of $E_-$), $r = 1/40$, and $e = 1/1000$, the ceiling is $64021/375000$ and the exact strict gap is $8023514353/117187500000000 > 0$. With exact readings, take $e=0$ and $r=13/500=1/40+1/1000$. The same strict gap forces one of the 18 true probabilities to differ from $1/6$ by more than $13/500$.
 
 **Holds On (Terms)** The 18 ideal probabilities $p_{Bj}$ form three normalized rows for the same pure state; the additive per-entry calibration error satisfies $|q_{Bj} - p_{Bj}| \le e$ deterministically; the continuous-family certificate supplies the displayed $L$ on that family. The isolated triple has its own larger exact floor. Universal application of this numerical $L$ to all complex MUB triples also requires exhaustiveness of those strata up to equivalence (C7.2), or another independently verified uniform floor. The conditional implication holds for any individual triple supplied with its own floor.
 

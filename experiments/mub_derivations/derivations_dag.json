@@ -46,7 +46,7 @@
         "experiments/mub_derivations/docs/approximate_triple_floor_counterexample.md",
         "experiments/mub_derivations/quantitative-gap/proof.md"
       ],
-      "verification": "Q6-WITNESS supplies δ = 10^(-6400·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms."
+      "verification": "Q6-WITNESS supplies δ = 10^(-6379·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms."
     },
     {
       "id": "ROUTE-QUANTITATIVE-LANDING",
@@ -143,7 +143,7 @@
         "experiments/mub_derivations/lean4/MUB/AgreementMargin.lean"
       ],
       "depends_on": [],
-      "verification": "The finite Parseval expression is 1/6 at flat readings. A supplied pure-state floor greater than 1/6 excludes a fourth ray for that fixed triple.",
+      "verification": "The finite Parseval expression is 1/6 at flat readings. A supplied pure-state floor greater than 1/6 excludes a fourth unbiased ray for that fixed triple. With m(T) ≥ 6671528671451/39062500000000, one of the 18 true probabilities differs from 1/6 by more than 13/500. A per-entry error of at most 1/1000 gives a reported discrepancy greater than 1/40.",
       "source_interfaces": [
         {
           "path": "fm/lean/MUB/AgreementMargin.lean",
@@ -1408,7 +1408,7 @@
       "title": "Prove a strict uniform rational deviation bound using exact triples and a positive-polynomial height estimate",
       "holds_on": [
         "Ordered orthonormal bases of complex dimension six only.",
-        "eta = 10^(-6400*9^156). One of 126 retained probabilities in fact has deviation >2 eta."
+        "eta = 10^(-6379*9^156). One of 126 retained probabilities in fact has deviation >2 eta."
       ],
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",

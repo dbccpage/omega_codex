@@ -73,6 +73,8 @@ $$
 \frac{8023514353}{117187500000000} > 0.
 $$
 
+For the true probabilities ($e=0$), the same arithmetic gives a witness at the larger radius $13/500$. Indeed, $1/40+1/1000=13/500$, so the ceiling and strict gap above apply without change. With the stated floor, every unit ray has at least one of its 18 true probabilities farther than $13/500$ from $1/6$.
+
 **Terms for applying the numerical floor.** For a member of Erlwein’s continuous family, the family lower bound supplies $m(T)\ge L$. For the isolated triple, the independently certified floor $(24-\sqrt6)/120$ is larger than $L$. To quantify this particular $L$ over every complex MUB triple, Corollary C7.2 additionally uses the exhaustiveness of the two strata up to equivalence, or one may supply a separate uniform lower bound over all triples. The calibrated implication for an individual $T$ only needs its own floor. [Floor spectrum and family certificates](#numbered-results-of-the-december-manuscript)
 
 At equality ($L = 1/6 + 6(r+e)^2$) the test returns `inconclusive`. Exact rational arithmetic is verified in [`agreement.rs`](../../code/rust/math/mub/agreement.rs) and [`MUB.AgreementMargin`](../../fm/lean/MUB/AgreementMargin.lean) (3 public theorems: `squareSum_le`, `excludes_flat_readings`, `weakest_floor_margin`).
