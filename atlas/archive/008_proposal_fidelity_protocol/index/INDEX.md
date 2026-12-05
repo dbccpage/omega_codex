@@ -5,10 +5,10 @@ AuthorityEffect: None.
 Generated from the checkout's `experiments/pfp` ledger. PFP match verdicts are correspondence inside that deposit. They are not Omega DAG statuses.
 
 - Proposal pin: `f457e3accaafc44495c1251b64d11ae4df61f668`
-- Measured commit: `cf1bc8a514b19d8990b9778859948a4ba736cb50`
+- Measured commit: `e60855246b4394572e5036c9ca601c46cb28acbe`
 - Checkout byte-identical to the pin: false
-- Pin is an ancestor of HEAD: false
-- `experiments/pfp` diff against the pin: 165 files changed, 1864 insertions(+), 1864 deletions(-)
+- Pin is an ancestor of HEAD: true
+- `experiments/pfp` diff against the pin: 3 files changed, 94 deletions(-)
 - Pinned ledger files compared with the pin: IMPORT.md=match, atlas_claim_ledger.json=match, atlas_claim_matches.json=match, atlas_manuscript_claims.json=match, README.md=match
 
 ## Counts

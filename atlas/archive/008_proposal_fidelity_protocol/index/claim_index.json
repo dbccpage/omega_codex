@@ -2,9 +2,9 @@
   "schema": "atlas008.pfp-claim-index.v1",
   "AuthorityEffect": "None",
   "proposal_pin": "f457e3accaafc44495c1251b64d11ae4df61f668",
-  "measured_commit": "cf1bc8a514b19d8990b9778859948a4ba736cb50",
+  "measured_commit": "e60855246b4394572e5036c9ca601c46cb28acbe",
   "proposal_pin_object": "commit",
-  "proposal_pin_is_ancestor_of_head": false,
+  "proposal_pin_is_ancestor_of_head": true,
   "checkout_byte_identical_to_pin": false,
   "pinned_source_files": [
     {
@@ -28,7 +28,7 @@
       "matches_pin": true
     }
   ],
-  "experiments_pfp_diff_shortstat": "165 files changed, 1864 insertions(+), 1864 deletions(-)",
+  "experiments_pfp_diff_shortstat": "3 files changed, 94 deletions(-)",
   "maintenance_note": "workflows/README.md calls WF50 a maintenance workflow",
   "measured": {
     "manuscripts_in_ledger": 38,

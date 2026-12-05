@@ -499,9 +499,9 @@ impl Session {
             return Err(ActionRefusal::EnvelopeRefused);
         }
         let Some(candidate) = &self.candidate else {
-            return Ok(());
+            return Err(ActionRefusal::AlteredCandidate);
         };
-        let expected = candidate_digest(&candidate.bytes);
+        let expected = candidate_digest(&candidate.bytes)?;
         let subject_matches =
             verified.receipt.statement.subjects().iter().any(|subject| {
                 subject.digest.get(CANDIDATE_DIGEST_NAME) == Some(expected.as_str())
@@ -534,9 +534,10 @@ impl Session {
 
 /// SHA-256 hex of the candidate bytes. `subject_digest` is that hash with a
 /// `sha256:` prefix, which is the hex `DigestSet::of` stores under the canonical name.
-fn candidate_digest(bytes: &str) -> String {
-    subject_digest(bytes)
-        .strip_prefix("sha256:")
-        .unwrap_or("")
-        .to_string()
+/// A missing or empty prefix is a refusal. An empty string must not match a subject.
+fn candidate_digest(bytes: &str) -> Result<String, ActionRefusal> {
+    match subject_digest(bytes).strip_prefix("sha256:") {
+        Some(hex) if !hex.is_empty() => Ok(hex.to_string()),
+        _ => Err(ActionRefusal::EnvelopeRefused),
+    }
 }
