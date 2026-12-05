@@ -31,7 +31,7 @@ $$
 v=\frac1{\sqrt{205}}(-1+6i,-5+2i,5+4i,-2-4i,5+4i,1-6i)^{\mathsf T}.
 $$
 
-The verifier checks the Gram matrices and exact unbiasedness of $(I,H,K)$. Every column of $H$ or $K$ has entries $z,w$ of modulus $1/\sqrt6$ in positions 2 and 3. The rotation changes either corresponding probability by at most $28|\operatorname{Re}(\bar z w)|/197\le 14/591$. The replay checks all 108 entries and verifies attainment of that maximum.
+The verifier checks the Gram matrices and exact unbiasedness of $(I,H,K)$. Every column of $H$ or $K$ has entries $z,w$ of modulus $1/\sqrt6$ in positions 2 and 3. The rotation changes either corresponding probability by at most $28|\operatorname{Re}(\bar z w)|/197\le 14/591$. The replay checks all 108 entries and verifies attainment of that maximum. More generally, replace $(14,1)$ by real $(c,s)\ne(0,0)$ in the same rotation, normalizing by $\sqrt{c^2+s^2}$. The probability shift for entries $z,w$ in rows 2 and 3 is $\pm2cs\,\operatorname{Re}(\bar z w)/(c^2+s^2)$ because $|z|=|w|=1/\sqrt6$. Column zero of $H$ has $z=w=1/\sqrt6$. Hence the maximum internal discrepancy is exactly $|cs|/[3(c^2+s^2)]$. The collision sums below use the particular rotation $(14,1)$.
 
 | Basis | Exact collision sum $\sum_j p_{rj}(v)^2$ |
 | --- | --- |
