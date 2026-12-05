@@ -148,7 +148,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `obstructs:` Treating discrete phase checks as a continuum exclusion or asserting global nonexistence of a fifth $\mathbb H^6$ basis while unclassified unbiased rays and other circle-pair loci remain open.
 - *Explicit PR #848 conditional boundary:* [`QuaternionicObstructions.lean`](../../fm/lean/MUB/QuaternionicObstructions.lean) (47 public thms) proves rational closed-interval inequalities and conditional trace contradictions where `hBraToCert`, normalization, and trace/cubic inequalities are explicit inputs over rational scalar quantities checked in Rust.
 
-**Lean / Rust / Receipt Pointers** [`quaternionic_quartet.rs`](../../code/rust/math/mub/quaternionic_quartet.rs) · [`quaternionic_obstructions/mod.rs`](../../code/rust/math/mub/quaternionic_obstructions/mod.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs) · [`MUB.QuaternionicMUB6`](../../fm/lean/MUB/QuaternionicMUB6.lean) (`7c1206f1...`) · [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) · [Quartet `#print axioms` report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [`MubBridge.lean`](../../fm/lean/MUB/MubBridge.lean)
+**Lean / Rust / Receipt Pointers** [`quaternionic_quartet.rs`](../../code/rust/math/mub/quaternionic_quartet.rs) · [`quaternionic_obstructions/mod.rs`](../../code/rust/math/mub/quaternionic_obstructions.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_circles_compact_cover.rs) · [`MUB.QuaternionicMUB6`](../../fm/lean/MUB/QuaternionicMUB6.lean) (`7c1206f1...`) · [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) · [Quartet `#print axioms` report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [`MubBridge.lean`](../../fm/lean/MUB/MubBridge.lean)
 
 ## MUB-08 · Omega controls, 177-box $T_0$ cover & dimension-ten stabilizer
 
@@ -294,7 +294,7 @@ The active Rust scalar replay checks all eight closed chart partitions and the c
 
 On the same four components, 56 checked joins and 22 checked splits give 40,888 leaves and a largest upper of 0.12489999170553. The original record and its exact scalar replay remain available for comparison. [Eight-chart replay and seam tests](kits/extremum-audit/README.md)
 
-**Lean / Rust / Receipt Pointers** [`circles.rs`](../../code/rust/math/mub/quaternionic_obstructions/circles.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs) · [`v_eq_iu_compact_cover.json`](../../fm/lean/MUB/v_eq_iu_compact_cover.json) · [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) · [`MubBridge.lean`](../../fm/lean/MUB/MubBridge.lean)
+**Lean / Rust / Receipt Pointers** [`circles.rs`](../../code/rust/math/mub/quaternionic_circles.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_circles_compact_cover.rs) · [`v_eq_iu_compact_cover.json`](../../fm/lean/MUB/v_eq_iu_compact_cover.json) · [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) · [`MubBridge.lean`](../../fm/lean/MUB/MubBridge.lean)
 
 ## MUB-18 · Independent exact check of Jaswal Appendix A.2 Exception #3 (F13)
 
@@ -406,7 +406,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` (a) Hostile exact-closure fixtures with missing cover or `floating_diagnostic` are refused / routed `OPEN` with `AuthorityEffect::None` in `runtime_adapter.rs`; (b) a single checked active tile (`dita_fourier_tile.json`) is strictly separated from a whole-domain cover by `verify-dita`.
 - `obstructs:` Promoting an unbacked runtime flag, floating diagnostic, or single checked tile replay into a global complex $N(6) = 3$ certificate.
 
-**Lean / Rust / Receipt Pointers** [`representations/mub.rs`](../../code/rust/sciences/physics/quantum_physics/representations/mub.rs) · [`invariant_systems_replay.rs`](../../code/rust/sciences/physics/quantum_physics/mub/tests/invariant_systems_replay.rs) · [`runtime_adapter.rs`](../../code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs) · [`mub_domain_ownership.rs`](../../code/rust/core/contracts/mub_domain_ownership.rs) · [`dita_torus_global.rs`](../../code/rust/math/mub_n6_cover/src/dita_torus_global.rs) · [`dita_fourier_tile.json`](../../code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json) · [`fm/lean/MUB/lakefile.toml`](../../fm/lean/MUB/lakefile.toml)
+**Lean / Rust / Receipt Pointers** [`representations/mub.rs`](../../code/rust/sciences/physics/quantum_physics/representations/mub.rs) · [`invariant_systems_replay.rs`](../../code/rust/sciences/physics/quantum_physics/mub/tests/invariant_systems_replay.rs) · [`runtime_adapter.rs`](../../code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs) · [`mub_domain_ownership.rs`](../../code/rust/core/contracts/mub_domain_ownership.rs) · [`dita_torus_global.rs`](../../code/rust/math/mub/n6_dita_torus_global.rs) · [`dita_fourier_tile.json`](../../code/rust/math/mub/dita_fourier_tile.json) · [`fm/lean/MUB/lakefile.toml`](../../fm/lean/MUB/lakefile.toml)
 
 ## MUB-26 · One forced ray region on five CWT seeds
 

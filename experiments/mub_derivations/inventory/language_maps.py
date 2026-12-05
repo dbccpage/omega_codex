@@ -30,7 +30,7 @@ def table(relative):
 def rust_copies(groups):
     for group, prefix, adapt in (
         ("Repository MUB mathematics and certificate tests", "code/rust/math/mub", standalone_math_path),
-        ("Dimension-six cover verifier", "code/rust/math/mub_n6_cover", standalone_cover_path),
+        ("Dimension-six cover verifier", "code/rust/math/mub", standalone_cover_path),
     ):
         for source in sorted(groups.get(group, [])):
             destination = adapt(Path(source).relative_to(prefix))
@@ -54,12 +54,14 @@ def inventories():
             collection = path[len(EXPERIMENT) + 1:].split("/")[0]
             role = {"code": "Program interface and parity checks", "inventory": "Program inventories",
                     "archive": "Archived source"}.get(collection, collection)
+        elif path.startswith("code/rust/math/mub/n6_"):
+            role = "Dimension-six cover verifier"
         elif path.startswith("code/rust/math/mub/"):
             role = "Repository MUB mathematics and certificate tests"
         elif path.startswith("code/rust/sciences/physics/quantum_physics/mub/"):
             role = "Repository physics, native controls and command line"
-        elif path.startswith("code/rust/math/mub_n6_cover/"):
-            role = "Dimension-six cover verifier"
+        elif path == "code/rust/wdp/ddc/mub_cochain.rs":
+            role = "WDP cochain obstruction search and proof obligations (engine_wdp)"
         elif path in lean:
             role = lean[path]
         elif path in rust:

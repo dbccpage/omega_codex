@@ -11,7 +11,7 @@ import tomllib
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[1]
 LEAN = ROOT / "fm/lean"
-COVER = ROOT / "code/rust/math/mub_n6_cover"
+COVER = ROOT / "code/rust/math/mub"
 CODE = HERE / "code"
 QUARTET_SHA = "7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c"
 
@@ -49,36 +49,33 @@ def lean_modules(roots):
 
 
 def standalone_math_path(relative):
-    directory = relative.parts[0]
+    name = relative.name
     if relative.suffix != ".rs":
-        return Path("tests/fixtures") / relative.name
-    if relative == Path("lib.rs"):
-        return Path("src/mub_math.rs")
-    if directory in ("family_bounds", "tests"):
-        prefix = "family_bounds" if directory == "family_bounds" else "test"
-        return Path("src") / f"{prefix}_{relative.name}"
-    if relative == Path("quaternionic_obstructions/mod.rs"):
-        return Path("src/quaternionic_obstructions.rs")
-    return Path("src") / relative.name
+        return Path("tests/fixtures") / name
+    if name == "lib.rs":
+        name = "mub_math.rs"
+    elif name in ("cube_fibers_lean.rs", "interval_lean.rs", "published_deposit.rs"):
+        name = "test_" + name
+    elif name.startswith("quaternionic_") and name not in ("quaternionic_obstructions.rs", "quaternionic_quartet.rs"):
+        name = name.removeprefix("quaternionic_")
+    return Path("src") / name
 
 
 def standalone_cover_path(relative):
-    if relative == Path("src/lib.rs"):
-        return Path("src/mub_n6_cover_lib.rs")
-    if relative.parts[:2] == ("src", "bin"):
-        return Path("src") / relative.name
-    return relative
+    name = relative.name.removeprefix("n6_")
+    name = {"cover_lib.rs": "mub_n6_cover_lib.rs", "cover_cli.rs": "mub_n6_cover.rs"}.get(name, name)
+    return Path("src") / name
 
 
 def standalone_math_source(source, relative):
     """Keep verifier arithmetic and assertions identical across their dependency namespaces."""
     data = source.read_text(encoding="utf-8")
-    namespace = "omega_mub_math::arithmetic::" if relative.parts[0] == "tests" else "crate::arithmetic::"
+    namespace = "omega_mub_math::arithmetic::" if standalone_math_path(relative).name.startswith("test_") else "crate::arithmetic::"
     for origin in ("engine_number_theory::", "engine_combinatorics::"):
         data = data.replace(origin, namespace)
     if relative.as_posix() == "lib.rs":
         data = data.replace("pub(crate) mod archive_io;", "pub mod arithmetic;\npub(crate) mod archive_io;")
-    if relative.as_posix() == "tests/interval_lean.rs":
+    if relative.as_posix() == "interval_lean.rs":
         data = data.replace('.nth(4)\n        .unwrap();', '.nth(3)\n        .unwrap().join("lean4");')
     else:
         data = re.sub(r'(env!\("CARGO_MANIFEST_DIR"\)\)\s*\.ancestors\(\)\s*\.nth\()4(\))', r'\g<1>3\2', data)
@@ -87,24 +84,26 @@ def standalone_math_source(source, relative):
     data = re.sub(r'(\.join\(\s*")experiments/mub_derivations/', r'\1', data)
     data = data.replace("../../../../fm/lean/MUB/", "../../../lean4/MUB/")
     data = data.replace("../../../../../lean-toolchain", "../../../../lean4/lean-toolchain")
-    if relative == Path("family_bounds.rs"):
-        data = re.sub(r"^((?:pub )?mod (\w+);)$", r'#[path = "family_bounds_\2.rs"]\n\1', data, flags=re.MULTILINE)
-    if relative == Path("quaternionic_obstructions/mod.rs"):
-        data = re.sub(r"^((?:pub(?:\(crate\))? )?mod (\w+);)$", r'#[path = "\2.rs"]\n\1', data, flags=re.MULTILINE)
-    if relative == Path("bin/ct_seed_geometry.rs"):
-        data = re.sub(r'^#\[path = "\.\./.*\.rs"\]\n', "", data, flags=re.MULTILINE)
+    if relative == Path("quaternionic_obstructions.rs"):
+        data = data.replace('#[path = "quaternionic_', '#[path = "')
+    if relative == Path("ct_seed_geometry.rs"):
+        data = re.sub(r'^#\[path = ".*?\.rs"\]\n', "", data, flags=re.MULTILINE)
     data = data.replace('include_str!("center_witness.txt")', 'include_str!("../tests/fixtures/center_witness.txt")')
-    if relative == Path("tests/cube_fibers_lean.rs"):
+    if relative == Path("cube_fibers_lean.rs"):
         data = data.replace('"cube_fibers_lean.tsv"', '"../tests/fixtures/cube_fibers_lean.tsv"')
-        data = data.replace('"../../../../lean4/', '"../../lean4/')
+        data = data.replace('"../../../lean4/', '"../../lean4/')
+        data = data.replace('"../../../../lean-toolchain"', '"../../lean4/lean-toolchain"')
     return data.encode("utf-8")
 
 
 def standalone_cover_source(source, relative):
-    if relative != Path("src/lib.rs"):
-        return source.read_bytes()
     data = source.read_text(encoding="utf-8")
-    start = data.index('        let src_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"))')
+    data = data.replace('include_str!("dita_fourier_tile.json")', 'include_str!("../tests/fixtures/dita_fourier_tile.json")')
+    data = data.replace('include_str!("DESIGN.md")', 'include_str!("../DESIGN.md")')
+    if relative.name != "n6_cover_lib.rs":
+        return data.encode("utf-8")
+    data = re.sub(r'^#\[path = "n6_.*?\.rs"\]\n', "", data, flags=re.MULTILINE)
+    start = data.index('        let manifest = PathBuf::from(env!("CARGO_MANIFEST_DIR"))')
     end = data.index('        let tok_a', start)
     data = data[:start] + '        let src_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../src");\n' + data[end:]
     start = data.index('        let mut scanned = 0usize;')
@@ -151,11 +150,7 @@ def expected_files():
     if hashlib.sha256((bridge / "QuaternionicMUB6.lean").read_bytes()).hexdigest() != QUARTET_SHA:
         raise ValueError("the deposited QuaternionicMUB6 source digest differs")
     files[CODE / "DESIGN.md"] = COVER / "DESIGN.md"
-    for dirname in ("src", "tests"):
-        for source in (COVER / dirname).rglob("*"):
-            if source.is_file():
-                relative = source.relative_to(COVER)
-                files[CODE / standalone_cover_path(relative)] = standalone_cover_source(source, relative)
+    files[CODE / "tests/fixtures/dita_fourier_tile.json"] = COVER / "dita_fourier_tile.json"
     for name in ("LICENSE", "seed-chart.json", "parent-phases.json", "tree.json", "leaves.tar"):
         files[HERE / "evidence/ct/b2312" / name] = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/b2312" / name
     records = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence"
@@ -183,6 +178,9 @@ def expected_files():
         if not source.is_file():
             raise ValueError(f"missing canonical MUB source: {name}")
         relative = source.relative_to(math)
+        if source.name.startswith("n6_") and source.suffix == ".rs":
+            files[CODE / standalone_cover_path(relative)] = standalone_cover_source(source, relative)
+            continue
         target = CODE / standalone_math_path(relative)
         files[target] = standalone_math_source(source, relative) if source.suffix == ".rs" else source
     return files

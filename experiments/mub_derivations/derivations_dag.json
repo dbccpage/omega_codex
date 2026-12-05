@@ -425,7 +425,7 @@
       "evidence_paths": [
         "experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json",
         "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md",
-        "code/rust/math/mub/bin/ct_seed_geometry.rs",
+        "code/rust/math/mub/ct_seed_geometry.rs",
         "experiments/mub_derivations/code/python/ct_seed_geometry.py",
         "experiments/mub_derivations/kits/seed-2312-fixed-cap/side-bridge.json"
       ],
@@ -531,7 +531,7 @@
         "The DitaTorus six-seed replay is a separate fixed-triple perturbation theorem."
       ],
       "evidence_paths": [
-        "code/rust/math/mub_n6_cover/src/lib.rs",
+        "code/rust/math/mub/n6_cover_lib.rs",
         "fm/lean/MUB/MUBN6Full.lean",
         "fm/lean/MUB/ReflectedSlices.lean",
         "experiments/mub_derivations/lean4/MUB/ReflectedSlices.lean"
@@ -778,7 +778,7 @@
         "384 certified isolated rays and equal-sign v = iu circle pair on S^1"
       ],
       "evidence_paths": [
-        "code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs",
+        "code/rust/math/mub/quaternionic_circles_compact_cover.rs",
         "fm/lean/MUB/QuaternionicObstructions.lean",
         "fm/lean/MUB/MubBridge.lean",
         "fm/lean/MUB/CompactCoverData.lean",
@@ -1167,7 +1167,7 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean",
-        "code/rust/math/mub_n6_cover/src/dita_witness.rs",
+        "code/rust/math/mub/n6_dita_witness.rs",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness-replay.md",
         "experiments/mub_derivations/code/src/dita_witness.rs"
       ],

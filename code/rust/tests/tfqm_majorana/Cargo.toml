@@ -14,7 +14,7 @@ path = "majorana_parity_algebra.rs"
 
 [dev-dependencies]
 engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }
-engine_fusion_categories = { path = "../../fusion_categories" }
+engine_fusion_categories = { path = "../../math/fusion_categories" }
 engine_homology = { path = "../../math/homology" }
 engine_lie_theory = { path = "../../math/lie_theory" }
 engine_number_theory = { path = "../../math/number_theory" }

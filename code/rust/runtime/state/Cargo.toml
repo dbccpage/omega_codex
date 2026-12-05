@@ -19,7 +19,7 @@ linear_algebra = { path = "../../math/linear_algebra" }
 engine_homology = { path = "../../math/homology" }
 engine_types = { path = "../../core/types" }
 engine_contracts = { path = "../../core/contracts" }
-engine_wdp = { path = "../../wdp_engine" }
+engine_wdp = { path = "../../wdp" }
 engine_lifts = { path = "../lifts" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"

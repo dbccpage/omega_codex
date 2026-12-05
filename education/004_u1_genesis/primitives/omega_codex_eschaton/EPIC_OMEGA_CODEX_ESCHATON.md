@@ -3,7 +3,7 @@
 **AuthorityEffect:** None.  
 **Status:** Active Planning & Coordination Charter (Edition 1.0 — November 27, 2026)  
 **Pinned Genesis Source:** [`dbccpage/19L57G1`](https://github.com/dbccpage/19L57G1) @ `f7bc4af97ed616c9f03c791dc038ae65146bd9ff` (read-only)  
-**Maintained Formal Destination:** [`lean4/OmegaCodexEschaton/`](../../../../lean4/OmegaCodexEschaton/README.md) (`leanprover/lean4:v4.33.0`, core Lean only, zero Mathlib, zero `sorry`)  
+**Maintained Formal Destination:** [`fm/lean/OmegaCodexEschaton/`](../../../../fm/lean/OmegaCodexEschaton/README.md) (`leanprover/lean4:v4.33.0`, core Lean only, zero Mathlib, zero `sorry`)  
 **Maintained Educational Destination:** [`education/004_u1_genesis/primitives/omega_codex_eschaton/`](README.md)  
 **Canonical DAG & Derivation Owners:** `dag/` and `apps/codex_search/atlas/`  
 **Planning Horizon:** 14-day target (~250 small, reviewable PR slices; measured by reviewed source dispositions, proved correspondences, paired lessons, and explicit open/discharged obligations—never artificial PR padding).

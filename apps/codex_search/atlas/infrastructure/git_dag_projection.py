@@ -54,19 +54,9 @@ def sha256(raw: bytes) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
-def locator_moves(entries: Collection[str], read: Callable[[str], bytes]) -> dict[str, str]:
+def locator_moves(read: Callable[[str], bytes]) -> dict[str, str]:
     """Resolve the explicit file moves used to publish native DAG locators."""
     moves = json.loads(read("dag/derivations/lean_receipt_relocations.json"))
-    for path, old, new in [
-        ("code/rust/physics_inventory/relocation_map.jsonl", "from", "to"),
-        ("code/rust/physics_inventory/flattening_map.jsonl", "source", "target"),
-    ]:
-        if path in entries:
-            for line in read(path).splitlines():
-                if line:
-                    row = json.loads(line)
-                    if row[old] != row[new]:
-                        moves[row[old]] = row[new]
     for path in list(moves):
         target, seen = path, set()
         while target in moves and moves[target] != target:
@@ -182,7 +172,7 @@ class GitDagProjection:
                     raise ValueError(f"Term links differ between v1/v2: {identifier}")
             if sha256(node["statement"].encode()) != node["statement_sha256"]:
                 raise ValueError(f"Stale statement hash: {identifier}")
-        self.moves = locator_moves(entries, self.read)
+        self.moves = locator_moves(self.read)
         self.taxonomy = parse_subject_taxonomy(
             self.read("dag/taxonomy/dag_subjects.tsv").decode(),
             self.json("dag/taxonomy/vocabulary.json"),

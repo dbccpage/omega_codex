@@ -80,7 +80,7 @@ python -B "$study/python/validate.py" --record
 
 The experiment uses local-order finite fixtures. None of the receipts is a human-subject outcome, a general intelligence score or a formal derivation of experience. All investigation files are local to this folder.
 
-The [handoff studies](../README.md) extend the named encounter model. [Teaching after loss](../teaching_after_record_loss.md) prices missing worked examples. [Establishing referents](../how_many_referents_must_be_shared.md) prices aligned meanings. [Coding for a writer](../coding_for_a_writer.md) changes the receiver’s target to an authorized disposition.
+The [handoff studies](../README.md) extend the named encounter model. [Teaching after loss](../228_teaching_after_record_loss/teaching_after_record_loss.md) prices missing worked examples. [Establishing referents](../225_how_many_referents_must_be_shared/how_many_referents_must_be_shared.md) prices aligned meanings. [Coding for a writer](../227_coding_for_a_writer/coding_for_a_writer.md) changes the receiver’s target to an authorized disposition.
 
 ## Papers by question
 

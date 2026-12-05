@@ -58,7 +58,7 @@ Exact arithmetic: `607 - 168 - 10 = 429` (`pinned_manifest_rows` in the [disposi
 | --- | --- | --- |
 | [Canonical `omega_mub_math`](../../code/rust/math/mub/Cargo.toml) | Apache-2.0 | Direct dependencies `engine_combinatorics` and `engine_number_theory` declare PolyForm-Noncommercial-1.0.0, as do the transitive `linear_algebra` and `engine_kernel`. |
 | [Canonical `omega_mub`](../../code/rust/sciences/physics/quantum_physics/mub/Cargo.toml) | Apache-2.0 | Direct dependencies include `engine_policy`, `engine_kernel` and `linear_algebra`, each declaring PolyForm-Noncommercial-1.0.0. The full dependency and feature selection determines the additional terms for a particular build. |
-| [Canonical `mub_n6_cover`](../../code/rust/math/mub_n6_cover/Cargo.toml) | Apache-2.0 | All direct dependencies are registry packages. The manifest has no repository path dependencies. |
+| [Canonical `mub_n6_cover`](../../code/rust/math/mub/n6_cover/Cargo.toml) | Apache-2.0 | All direct dependencies are registry packages. The manifest has no repository path dependencies. |
 | [Standalone `omega_mub_math`, `mub_n6_cover` and comparison crate](code/Cargo.toml) | Apache-2.0 | All external packages in the standalone lockfile come from the crates.io registry. The local arithmetic module takes the place of the canonical math engine dependencies. The port notices remain with the flat sources. |
 
 A package’s Apache-2.0 declaration describes that package. Dependency licenses are recorded separately in the resolved package manifests. The [standalone source inventory](code/src/sources.yaml) maps the flat copies to the canonical repository paths.

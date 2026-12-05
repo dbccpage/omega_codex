@@ -70,9 +70,9 @@ fn map_repo_test(root: &Path, name: &str) -> Result<Option<String>, String> {
 /// The kernel package of a `code/python/src/` path and the rest of the path.
 pub fn kernel_package(rest: &str) -> (&'static str, &str) {
     for (py, rs) in [
-        ("wdp/genesis_bridges/", "wdp_genesis_bridges"),
+        ("wdp/genesis_bridges/", "wdp/genesis_bridges"),
         ("wdp/quantum_supplements/", "sciences/physics/quantum_physics/supplements"),
-        ("wdp/standalone_calculi/", "wdp_standalone_calculi"),
+        ("wdp/standalone_calculi/", "wdp/standalone_calculi"),
         ("wdp", "wdp"),
         ("po", "po"),
         ("sciences/physics/quantum_physics/foundations/gauge_selection", "sciences/physics/quantum_physics/foundations/gauge_selection"),
@@ -93,12 +93,12 @@ pub fn map_kernel_source(root: &Path, py: &str) -> Option<String> {
     }
     let tail = if tail == "core" { "core_types" } else { tail };
     let module = tail.rsplit('/').next().unwrap_or(tail);
-    if (pkg == "wdp_standalone_calculi" && UNPORTED_PYTHON.contains(&module)) || (pkg == "wdp_genesis_bridges" && module == "history_coherence") {
+    if (pkg == "wdp/standalone_calculi" && UNPORTED_PYTHON.contains(&module)) || (pkg == "wdp/genesis_bridges" && module == "history_coherence") {
         return None;
     }
-    if pkg == "wdp_standalone_calculi" && module == "future_compression" {
+    if pkg == "wdp/standalone_calculi" && module == "future_compression" {
         // an alias of two functions of the genesis_bridges port
-        return Some("code/rust/wdp_genesis_bridges/observer_future_compression.rs".into());
+        return Some("code/rust/wdp/genesis_bridges/observer_future_compression.rs".into());
     }
     let direct = format!("code/rust/src/{pkg}{tail}.rs");
     if root.join(&direct).is_file() {
@@ -128,12 +128,12 @@ pub fn map_kernel_test(py: &str) -> Result<Option<String>, String> {
     let rest = py.strip_prefix("code/python/src/").and_then(|r| r.strip_suffix(".py")).ok_or("not a code/python module")?;
     let (pkg, tail) = kernel_package(rest);
     let target = match pkg {
-        "wdp_genesis_bridges" => "genesis_bridges",
+        "wdp/genesis_bridges" => "genesis_bridges",
         "sciences/physics/quantum_physics/supplements" => "quantum_supplements",
-        "wdp_standalone_calculi" if UNPORTED_PYTHON.contains(&tail) => return Ok(None),
+        "wdp/standalone_calculi" if UNPORTED_PYTHON.contains(&tail) => return Ok(None),
         // an alias of two genesis_bridges functions, tested with that port
-        "wdp_standalone_calculi" if tail == "future_compression" => "genesis_bridges",
-        "wdp_standalone_calculi" => "standalone_calculi",
+        "wdp/standalone_calculi" if tail == "future_compression" => "genesis_bridges",
+        "wdp/standalone_calculi" => "standalone_calculi",
         "wdp" => "wdp",
         "po" | "sciences/physics/quantum_physics/foundations/gauge_selection" => "po",
         _ => return Err("no kernel package for it".into()),

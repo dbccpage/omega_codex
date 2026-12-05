@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-Canonical educational packet and campaign coordination home paired with [`../../../../lean4/OmegaCodexEschaton/`](../../../../lean4/OmegaCodexEschaton/README.md) and the pinned `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) source review ([`../cosmology/source-review.md`](../cosmology/source-review.md)). The `_ow/oc_eschaton/` seed archive is no longer in the tree.
+Canonical educational packet and campaign coordination home paired with [`../../../../fm/lean/OmegaCodexEschaton/`](../../../../fm/lean/OmegaCodexEschaton/README.md) and the pinned `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) source review ([`../cosmology/source-review.md`](../cosmology/source-review.md)). The `_ow/oc_eschaton/` seed archive is no longer in the tree.
 
 ## 1. Campaign Charter, Team Roles & Saga/Story Roadmap
 

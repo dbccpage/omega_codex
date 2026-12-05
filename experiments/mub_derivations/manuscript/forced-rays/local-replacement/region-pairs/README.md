@@ -72,4 +72,4 @@ python -B check_lean.py --lean /path/to/lean
 
 The standalone Rust checker reconstructs the refined masks and checks the stronger minimum and selector with a single command. [Rust instructions](../../../../code/docs/local-witness.md)
 
-The raw label sources are `fm/lean/MUB/dita_torus_lean_slice.json` and `code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json`. The reflected collar comes from `fm/lean/MUB/ReflectedSlices.lean`. All three blob hashes at the research checkout agree with the supplied revision. The edge and cover drivers authenticate the file bytes before use. [Pinned repository](https://github.com/dbccpage/omega_codex/tree/68bf90c0f9fe2a04ff6f778a1254cb29b6b5d90f)
+The raw label sources are `fm/lean/MUB/dita_torus_lean_slice.json` and `code/rust/math/mub/dita_fourier_tile.json`. The reflected collar comes from `fm/lean/MUB/ReflectedSlices.lean`. All three blob hashes at the research checkout agree with the supplied revision. The edge and cover drivers authenticate the file bytes before use. [Pinned repository](https://github.com/dbccpage/omega_codex/tree/68bf90c0f9fe2a04ff6f778a1254cb29b6b5d90f)

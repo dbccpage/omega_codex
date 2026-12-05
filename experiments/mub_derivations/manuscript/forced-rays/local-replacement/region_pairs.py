@@ -20,7 +20,7 @@ UNIT = 1 << 52
 FILES = {
     "reflected": ("fm/lean/MUB/dita_torus_lean_slice.json",
                   "83f64f57ee0efd4088e00d29e1b5637630997937516da3c102cfbeb1459edccf"),
-    "near_fourier": ("code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json",
+    "near_fourier": ("code/rust/math/mub/dita_fourier_tile.json",
                      "4c8d47b37b6ad0d7d7008753889aa461268e52bc783cc721d275f0d9288d8074"),
 }
 
@@ -85,6 +85,9 @@ def exact_interval(data):
 def read_tile(name, spec, repo, inputs):
     rel, expected = FILES[name]
     path = inputs / Path(rel).name if inputs is not None else repo / rel
+    if inputs is None and not path.exists() and name == "near_fourier":
+        # The pinned source revision predates the flat MUB layout.
+        path = repo / "code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json"
     raw = path.read_bytes()
     require(sha256(raw).hexdigest() == expected, f"incorrect fixture bytes for {name}")
     tree = json.loads(raw)["tree"]

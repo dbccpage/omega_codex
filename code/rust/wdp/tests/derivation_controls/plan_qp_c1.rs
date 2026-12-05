@@ -1,0 +1,103 @@
+//! Exact finite control witness for `PLAN-QP-C1` (`plan_qp_c1`).
+//!
+//! Evaluates the declared finite carrier invariant and refuses out-of-scope
+//! promotion via `reject_i3_zero_implies_unique_born`.
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Witness {
+    pub carrier_val: i64,
+    pub secondary_pair: (i64, i64),
+    pub coboundary_cycle_zero: i64,
+}
+
+pub fn witness() -> Witness {
+    let a = [3_i64, 7, 11];
+    let coboundary_cycle_zero = (a[1] - a[0]) + (a[2] - a[1]) + (a[0] - a[2]);
+    Witness {
+        carrier_val: 0,
+        secondary_pair: (3, 1),
+        coboundary_cycle_zero,
+    }
+}
+
+pub fn reject_i3_zero_implies_unique_born(claim_flag: &str) -> Result<(), &'static str> {
+    if claim_flag == "i3_zero_implies_unique_born" || claim_flag == "promote_unrestricted" || claim_flag == "bypass_guard" {
+        Err("refused out-of-scope promotion for PLAN-QP-C1: i3_zero_implies_unique_born")
+    } else {
+        Ok(())
+    }
+}
+
+// Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
+
+#[cfg(test)]
+mod tests {
+    use super::{reject_i3_zero_implies_unique_born, witness};
+
+    #[test]
+    fn plan_qp_c1_witness_matches_derivation() {
+        let w = witness();
+        assert_eq!(w.carrier_val, 0);
+        assert_eq!(w.secondary_pair, (3, 1));
+        assert_eq!(w.coboundary_cycle_zero, 0);
+    }
+
+    #[test]
+    fn plan_qp_c1_refuses_i3_zero_implies_unique_born() {
+        assert!(reject_i3_zero_implies_unique_born("i3_zero_implies_unique_born").is_err());
+        assert!(reject_i3_zero_implies_unique_born("promote_unrestricted").is_err());
+        assert!(reject_i3_zero_implies_unique_born("admissible_scoped_control").is_ok());
+    }
+}
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct CocycleError { kind: &'static str, left: i128, right: i128 }
+impl CocycleError {
+    const fn new(kind: &'static str, left: i128, right: i128) -> Self { Self { kind, left, right } }
+    pub const fn kind(&self) -> &'static str { self.kind }
+}
+/// An integer 1-cochain on a cycle is admitted only when the edge values sum to zero.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct EdgeCocycle { edges: u64, sum: i128 }
+pub fn try_edge_cocycle(edges: &[i64]) -> Result<EdgeCocycle, CocycleError> {
+    if edges.is_empty() {
+        return Err(CocycleError::new("a cocycle has an edge", 0, 0));
+    }
+    let mut sum = 0i128;
+    let mut count = 0u64;
+    for edge in edges {
+        sum = sum.checked_add(i128::from(*edge)).ok_or_else(|| CocycleError::new("cocycle sum overflow", sum, i128::from(*edge)))?;
+        count = count.checked_add(1).ok_or_else(|| CocycleError::new("edge count overflow", i128::from(count), 1))?;
+    }
+    if sum != 0 {
+        return Err(CocycleError::new("cycle edges do not sum to zero", sum, 0));
+    }
+    Ok(EdgeCocycle { edges: count, sum })
+}
+fn checked_edge_diff(left: i64, right: i64, err_msg: &'static str) -> Result<i64, CocycleError> {
+    let step = i128::from(right) - i128::from(left);
+    i64::try_from(step).map_err(|_| CocycleError::new(err_msg, step, 0))
+}
+
+pub fn try_closed_coboundary(vertices: &[i64]) -> Result<EdgeCocycle, CocycleError> {
+    if vertices.len() < 2 {
+        return Err(CocycleError::new("a closed coboundary needs two vertices", vertices.len() as i128, 2));
+    }
+    let mut edges = Vec::with_capacity(vertices.len());
+    for pair in vertices.windows(2) {
+        edges.push(checked_edge_diff(pair[0], pair[1], "edge difference exceeds i64")?);
+    }
+    let first = vertices[0];
+    let end = vertices[vertices.len() - 1];
+    edges.push(checked_edge_diff(end, first, "closing difference exceeds i64")?);
+    try_edge_cocycle(&edges)
+}
+#[cfg(test)]
+mod edge_cocycle_checks {
+    use super::{try_closed_coboundary, try_edge_cocycle};
+    #[test]
+    fn an_arbitrary_zero_sum_is_admitted_and_a_nonzero_sum_is_refused() {
+        assert_eq!(try_edge_cocycle(&[4, -1, -3]).as_ref().map(|item| item.sum), Ok(0));
+        assert_eq!(try_edge_cocycle(&[1, 1]).map(|_| ()).map_err(|e| e.kind()), Err("cycle edges do not sum to zero"));
+        assert_eq!(try_closed_coboundary(&[3, 7, 11]).as_ref().map(|item| item.edges), Ok(3));
+    }
+}

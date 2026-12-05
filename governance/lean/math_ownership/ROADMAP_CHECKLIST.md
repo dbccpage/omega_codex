@@ -17,7 +17,7 @@ Reviewed `main` at `04fe9b49989234943217f66f6bce4161f8a283e0` on December 3, 202
 ## Slice 1 · Keep the foundation reproducible
 
 - [x] The five libraries moved 102 sources plus the Diţă entry point. The placement review recorded scoped builds and the axiom dependencies of 195 public checkpoint theorems. The public homes are `fm/lean/Math` for mathematical sources, `fm/lean/MUB` for the MUB program and `code/rust/math` for Rust providers. [Placement checks](https://github.com/dbccpage/omega_codex/pull/808) · [Work orders](PARALLEL_SLICES.md)
-- [x] At the reviewed revision an independent integer calculation matched all 24 Fermat fixture values. The Lean source, generated Rust and fixture digests also matched their receipt. An independent enumeration matched both exact MUB moments for each of the 462 histograms, found three joint zeros, and reproduced the control `(3,0,0,3,0,0)` with moments `(0,0)` and `(6,0)`. The Lean module and oracle digests matched the Rust test. These are fixture checks. The compiler and native replay commands are below. [Fermat receipt](../../../code/rust/math/number_theory/fermat_translation_v2.json) · [MUB conformance test](../../../code/rust/math/mub/tests/cube_fibers_lean.rs)
+- [x] At the reviewed revision an independent integer calculation matched all 24 Fermat fixture values. The Lean source, generated Rust and fixture digests also matched their receipt. An independent enumeration matched both exact MUB moments for each of the 462 histograms, found three joint zeros, and reproduced the control `(3,0,0,3,0,0)` with moments `(0,0)` and `(6,0)`. The Lean module and oracle digests matched the Rust test. These are fixture checks. The compiler and native replay commands are below. [Fermat receipt](../../../code/rust/math/number_theory/fermat_translation_v2.json) · [MUB conformance test](../../../code/rust/math/mub/cube_fibers_lean.rs)
 
 ## Slice 2 · Reconcile the ownership decisions
 
@@ -102,7 +102,7 @@ lake build ProjectionObstruction
 python3 -B governance/lean/math_ownership/caqd/replay.py --lean "$LEAN_433" --lean "$LEAN_436" > "$work/caqd.json"
 cmp "$work/caqd.json" governance/lean/math_ownership/caqd/verification.json
 lake env lean --run fm/lean/MUB/Tests/CubeFibersOracle.lean > "$work/cube.tsv"
-cmp "$work/cube.tsv" code/rust/math/mub/tests/cube_fibers_lean.tsv
+cmp "$work/cube.tsv" code/rust/math/mub/cube_fibers_lean.tsv
 OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_po
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts
 python3 -B -m operations.dag.v2_tools.rebuild_f2_replay_sources --check

@@ -296,6 +296,6 @@ Then Phase 2 can address the remaining naming, folder and infrastructure issues.
 
 [old-inventory]: ../../../code/rust/inventory.jsonl
 [old-generator]: ../../../code/rust/tools/source_inventory.rs
-[relocation]: ../../../code/rust/physics_inventory/REORGANIZATION.md
+[relocation]: https://github.com/dbccpage/omega_codex/blob/f93c3b893ced4b0ba0b20ea955aa6211a51a95dd/code/rust/physics_inventory/REORGANIZATION.md
 [schema]: file_record.schema.json
 [example]: file_record.example.jsonl

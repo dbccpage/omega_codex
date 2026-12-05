@@ -10,7 +10,19 @@ path = "lib.rs"
 
 [[bin]]
 name = "ct_seed_geometry"
-path = "bin/ct_seed_geometry.rs"
+path = "ct_seed_geometry.rs"
+
+[[test]]
+name = "cube_fibers_lean"
+path = "cube_fibers_lean.rs"
+
+[[test]]
+name = "interval_lean"
+path = "interval_lean.rs"
+
+[[test]]
+name = "published_deposit"
+path = "published_deposit.rs"
 
 [dependencies]
 engine_combinatorics = { path = "../combinatorics" }

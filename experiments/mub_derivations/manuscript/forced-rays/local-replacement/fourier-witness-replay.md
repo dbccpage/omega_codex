@@ -28,7 +28,7 @@ Use the edition that contains `verify-dita-witness`. This check recomputes the p
 
 ```sh
 RAYON_NUM_THREADS=4 cargo run --release --locked --offline \
-  --manifest-path code/rust/math/mub_n6_cover/Cargo.toml -- verify-dita-witness "$input"
+  --manifest-path code/rust/math/mub/n6_cover/Cargo.toml -- verify-dita-witness "$input"
 ```
 
 ```text

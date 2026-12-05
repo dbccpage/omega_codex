@@ -4,7 +4,7 @@ The car example in *Industrial Society and Its Future* asks how widespread adopt
 
 The PDF fixes the edition and paragraph numbering used in the close reading. The ledger distinguishes the text checks from the interpretation of the technological-choice argument. [Ledger entries P-30, P-31 and P-41](../220_circulation_and_shared_warrant/paper_claim_ledger.md)
 
-[Edition and section map](../190_benchmarks_and_claims_about_intelligence/edition.md) · [Matching warrant to mandate in an institutional audit](../matching_warrant_to_mandate.md) · [Cited primary text](sources/Industrial%20Society%20and%20Its%20Future-Ted%20K.pdf) · [Literary draft](sources/first_draft.md)
+[Edition and section map](../190_benchmarks_and_claims_about_intelligence/edition.md) · [Matching warrant to mandate in an institutional audit](../230_matching_warrant_to_mandate/matching_warrant_to_mandate.md) · [Cited primary text](sources/Industrial%20Society%20and%20Its%20Future-Ted%20K.pdf) · [Literary draft](sources/first_draft.md)
 
 ## 5. Kaczynski’s fork, and Hotz’s fork
 

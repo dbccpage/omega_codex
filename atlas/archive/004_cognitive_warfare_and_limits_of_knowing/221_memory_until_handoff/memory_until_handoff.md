@@ -1,0 +1,19 @@
+# How much memory must survive until handoff?
+
+A rotating duty desk holds a circular register of n binary rulings. On handoff the successor sees only a summary, knows the index convention and must answer whichever rulings become visible before the next review. The archive can be compressed to one bit if the only question concerns the present desk. A deadline and a single missing shift change that answer in different ways. The distinction is relevant whenever a proposed summary is justified by testing it only on today's docket.
+
+## An exact memory price
+
+The n-bit register can take every value. The desk starts at position 0. The reader must report the bit after any permitted sequence of at most h updates, including the empty sequence. An update from a public set of shifts D adds its offset modulo n. The summary is written once before the future updates are selected. The reader receives the update sequence for free, and the register contents never change. Cost is the width of a single deterministic, reusable summary, required to give the right answer on every register and allowed sequence.
+
+Let R be the set of positions reachable by such sequences. The exact price is |R| bits. Recording the bits at the reached positions in agreed order is sufficient. Conversely, fix every other position at zero and vary the bits on R freely. Any two of those registers differ at a reached position. Feeding the decoder a sequence that ends there forces different answers from their summaries. At least two to the power |R| distinct summaries are necessary. The result prices stored distinctions. A system that also forgets the position or the sequence faces a different task.
+
+## An observable price for a missing shift
+
+For six desks and updates of +2 only, the reachable positions by deadlines h = 0, 1, 2, 3 are respectively {0}, {0,2}, {0,2,4}, {0,2,4}. The prices are 1, 2, 3 and 3 bits. Add an authorized +3 shift and the same deadlines cost 1, 3, 5 and 6 bits. At deadline two only position 1 is missing. At deadline three the sequence 2,2,3 reaches it. Thus two summaries can pass every two-update audit and disagree on a legal three-update handoff. The all-zero register and the register with only bit 1 set give a concrete pair.
+
+If each successor is licensed to use only one of the two shifts throughout a handoff, a common two-update summary costs four bits, for positions 0, 2, 3 and 4. This remains true when the successor knows its own license. If it may switch shifts mid-handoff, position 5 becomes an obligation and the price rises to five. Testing each desk separately can therefore miss an extra bit needed only by a mixed route.
+
+A different successor who receives the future docket *before* encoding can always be sent the selected bit. That price assumes the old desk is still available when the request arrives. The memory price above applies when it has already disconnected. In particular the theorem about exact reusable memory does not justify charging six bits for each individual reply.
+
+The earlier embedded-knowledge monograph studies records stable under every finite action sequence. This companion gives a deadline-dependent memory curve and exhibits the first missed handoff. Distinguishability by subsequent inputs is classical in sequential-machine theory. The finite check enumerates all 64 registers and compares their entire answer profiles for the reachable sequences under both shift schedules. Open questions include the price with a non-public duty roster and the cost of certifying the roster itself. [Embedded-knowledge monograph](../010_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.md) · [Moore on sequential machines](https://www.cs.cmu.edu/~cdm/resources/Moore1956-gedanken-experiments.pdf) · [Finite checks](../../../../code/rust/cognitive_warfare/tests/actor_records.rs)

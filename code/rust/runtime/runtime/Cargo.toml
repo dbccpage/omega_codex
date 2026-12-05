@@ -29,7 +29,7 @@ constants = { path = "../../core/constants" }
 linear_algebra = { path = "../../math/linear_algebra" }
 engine_types = { path = "../../core/types", features = ["linalg"] }
 engine_homology = { path = "../../math/homology" }
-engine_wdp = { path = "../../wdp_engine" }
+engine_wdp = { path = "../../wdp" }
 engine_policy = { path = "../../core/policy" }
 engine_quantum_physics = { path = "../../sciences/physics/quantum_physics" }
 engine_number_theory = { path = "../../math/number_theory" }

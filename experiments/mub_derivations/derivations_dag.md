@@ -210,7 +210,7 @@ Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and
 
 **Dependencies** All listed terms. [CT-01](#ct-01)
 
-**Evidence** [b2312-replay.json](../product_paper_ripper/mub6_classification/evidence/b2312-replay.json) · [geometry.md](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) · [ct_seed_geometry.rs](../../code/rust/math/mub/bin/ct_seed_geometry.rs) · [ct_seed_geometry.py](code/python/ct_seed_geometry.py) · [side-bridge.json](kits/seed-2312-fixed-cap/side-bridge.json)
+**Evidence** [b2312-replay.json](../product_paper_ripper/mub6_classification/evidence/b2312-replay.json) · [geometry.md](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) · [ct_seed_geometry.rs](../../code/rust/math/mub/ct_seed_geometry.rs) · [ct_seed_geometry.py](code/python/ct_seed_geometry.py) · [side-bridge.json](kits/seed-2312-fixed-cap/side-bridge.json)
 
 ## NEXT-CT-2
 
@@ -274,7 +274,7 @@ Zero-float cover engine, Lean MUBN6Full soundness bridge and separate six-seed D
 
 Lean reflects the displayed slice and assembles the theorem on supplied ray and graph terms. `slice_collar_no_four_mub_of_ray_cover`. [ReflectedSlices.lean](../../fm/lean/MUB/ReflectedSlices.lean)
 
-**Evidence** [lib.rs](../../code/rust/math/mub_n6_cover/src/lib.rs) · [MUBN6Full.lean](../../fm/lean/MUB/MUBN6Full.lean) · [ReflectedSlices.lean](../../fm/lean/MUB/ReflectedSlices.lean) · [ReflectedSlices.lean](lean4/MUB/ReflectedSlices.lean)
+**Evidence** [n6_cover_lib.rs](../../code/rust/math/mub/n6_cover_lib.rs) · [MUBN6Full.lean](../../fm/lean/MUB/MUBN6Full.lean) · [ReflectedSlices.lean](../../fm/lean/MUB/ReflectedSlices.lean) · [ReflectedSlices.lean](lean4/MUB/ReflectedSlices.lean)
 
 ## NEXT-W-1
 
@@ -418,7 +418,7 @@ Lean checks the reflected row total and scalar maximum. `deposited_totals`. [Com
 
 Lean covers every unit phase and derives physical exclusion from the explicit row estimates. `unit_phase_has_checked_row`, `Row.exclude_normalized_ray`. [CompactCover.lean](../../fm/lean/MUB/CompactCover.lean)
 
-**Evidence** [circles_compact_cover.rs](../../code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs) · [QuaternionicObstructions.lean](../../fm/lean/MUB/QuaternionicObstructions.lean) · [MubBridge.lean](../../fm/lean/MUB/MubBridge.lean) · [CompactCoverData.lean](../../fm/lean/MUB/CompactCoverData.lean) · [CompactCover.lean](../../fm/lean/MUB/CompactCover.lean) · [CompactCoverData.lean](lean4/MUB/CompactCoverData.lean) · [CompactCover.lean](lean4/MUB/CompactCover.lean)
+**Evidence** [quaternionic_circles_compact_cover.rs](../../code/rust/math/mub/quaternionic_circles_compact_cover.rs) · [QuaternionicObstructions.lean](../../fm/lean/MUB/QuaternionicObstructions.lean) · [MubBridge.lean](../../fm/lean/MUB/MubBridge.lean) · [CompactCoverData.lean](../../fm/lean/MUB/CompactCoverData.lean) · [CompactCover.lean](../../fm/lean/MUB/CompactCover.lean) · [CompactCoverData.lean](lean4/MUB/CompactCoverData.lean) · [CompactCover.lean](lean4/MUB/CompactCover.lean)
 
 ## H6-03
 
@@ -640,7 +640,7 @@ Rust checks every omitted edge and selects indices from ordered label assignment
 
 Lean proves the indexed statement for any candidate clique size. `crossGapOfCliques`. [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean)
 
-**Evidence** [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [dita_witness.rs](../../code/rust/math/mub_n6_cover/src/dita_witness.rs) · [fourier-witness-replay.md](manuscript/forced-rays/local-replacement/fourier-witness-replay.md) · [dita_witness.rs](code/src/dita_witness.rs)
+**Evidence** [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [n6_dita_witness.rs](../../code/rust/math/mub/n6_dita_witness.rs) · [fourier-witness-replay.md](manuscript/forced-rays/local-replacement/fourier-witness-replay.md) · [dita_witness.rs](code/src/dita_witness.rs)
 
 ## FOURIER-TRANSPORT
 

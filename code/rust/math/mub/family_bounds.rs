@@ -22,12 +22,19 @@
 //!
 //! AuthorityEffect: None.
 
+#[path = "family_bounds_boundary.rs"]
 mod boundary;
+#[path = "family_bounds_chart.rs"]
 mod chart;
+#[path = "family_bounds_fixed_int.rs"]
 mod fixed_int;
+#[path = "family_bounds_sample.rs"]
 pub mod sample;
+#[path = "family_bounds_gram.rs"]
 mod gram;
+#[path = "family_bounds_maximum.rs"]
 mod maximum;
+#[path = "family_bounds_minimum.rs"]
 mod minimum;
 
 use std::fmt;

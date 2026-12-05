@@ -68,7 +68,7 @@ structures, optimization/projection solvers.
 Folder / scope: `*` (Physics & WDP)
 
 Canonical crates: `engine_quantum_physics`, `omega_qed`,
-`omega_general_relativity`, `omega_mub`, `engine_majorana`, `engine_wdp`,
+`omega_general_relativity`, `omega_mub`, `engine_majorana`, `engine_wdp` (at `wdp/`),
 `lggr_derivations`, `lggr_evaluation` (unified with `epk`)
 
 Responsibility: Finite QM, MUB6 covers, QED, discrete GR, Majorana, WDP/LGGR/EPK
@@ -199,10 +199,9 @@ committed cryptographic receipts:
 
 The user-authorized physics reorganization and source-folder removal changed
 these filesystem locations. Historical receipts and manifests retain their
-original paths and hashes. The two relocation ledgers in
-code/rust/physics_inventory map those recorded identities to current files;
-they do not constitute fresh receipt replay. Affected receipt and governance
-binding updates remain follow-up work.
+original paths and hashes. Rust receipts that relied on the retired physics
+ledgers need a current path and a matching digest for verification.
+Affected receipt and governance binding updates remain follow-up work.
 
 ---
 

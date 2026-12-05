@@ -9,9 +9,9 @@ members = [
     "math/linear_algebra",
     "math/number_theory",
     "math/mub",
-    "math/mub_n6_cover",
+    "math/mub/n6_cover",
     "math/homotopy_type_theory",
-    "fusion_categories",
+    "math/fusion_categories",
     "functional",
     "math/lie_theory",
     "math/higher_category_theory",
@@ -55,7 +55,7 @@ members = [
     "core/contracts",
     "core/certifiers",
     "core/ooutwire_primitives",
-    "wdp_engine",
+    "wdp",
     "protocol/epistemic_immune_system",
     "protocol/intelligence",
     "protocol/obstruction_transfer",
@@ -137,7 +137,7 @@ engine_types = { path = "core/types" }
 engine_category_theory = { path = "math/category_theory" }
 engine_finite_probability = { path = "math/finite_probability" }
 tfqm_fsp = { path = "sciences/physics/quantum_physics/fermion_sign_problem" }
-engine_fusion_categories = { path = "fusion_categories" }
+engine_fusion_categories = { path = "math/fusion_categories" }
 engine_higher_category_theory = { path = "math/higher_category_theory" }
 engine_homotopy_type_theory = { path = "math/homotopy_type_theory" }
 lggr_evaluation = { path = "lggr/evaluation" }
@@ -145,7 +145,7 @@ engine_majorana = { path = "sciences/physics/quantum_physics/majorana" }
 omega_mub = { path = "sciences/physics/quantum_physics/mub" }
 engine_operad_theory = { path = "math/operad_theory" }
 engine_sheaf_theory = { path = "math/sheaf_theory" }
-engine_wdp = { path = "wdp_engine" }
+engine_wdp = { path = "wdp" }
 proptest = "1.5"
 sha2 = "0.10"
 governance = { path = "governance" }

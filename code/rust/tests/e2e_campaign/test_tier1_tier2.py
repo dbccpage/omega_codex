@@ -90,7 +90,7 @@ M1_M4_DEFERRED_TFQM_ENGINE_ENTRIES = frozenset({
 })
 M1_M4_DEFERRED_OWNER_PREFIXES = (
     "sciences/physics/quantum_physics/electrodynamics",
-    "wdp_engine",
+    "wdp",
     "runtime/lifts",
     "runtime/pipelines",
     "runtime/runtime",
@@ -1570,7 +1570,7 @@ class Tier1Tests(unittest.TestCase):
             self.assertEqual(missing, [], f"Missing completed fixtures or deferred engine/tests subtrees: {missing}")
             return
         expected_dirs = [
-            self.rust_root / "." / "wdp_engine" / "tests",
+            self.rust_root / "." / "wdp" / "tests",
             self.rust_root / "." / "runtime" / "state" / "tests",
             self.rust_root / "." / "quantum_physics" / "fixtures" / "pfp_workpads",
             self.rust_root / "." / "core" / "certifiers" / "tests",
@@ -1905,10 +1905,10 @@ class Tier1Tests(unittest.TestCase):
             self.assertTrue(target.is_file(), f"Deferred {target} missing")
             self.assertEqual(scan_broken_path_attributes([wdp_lib], self.rust_root), [])
             return
-        wdp_lib = self.rust_root / "." / "wdp_engine" / "." / "lib.rs"
+        wdp_lib = self.rust_root / "." / "wdp" / "." / "lib.rs"
         self.assertTrue(wdp_lib.is_file(), "src/wdp_engine/src/lib.rs missing")
         self.assertEqual(scan_broken_path_attributes([wdp_lib], self.rust_root), [])
-        target = self.rust_root / "." / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
+        target = self.rust_root / "." / "wdp" / "tests" / "derivation_controls" / "mod.rs"
         self.assertTrue(target.is_file(), "STUB-03 target derivation_controls/mod.rs missing")
 
     def test_f4_04_stub04_wdp_prod_kernel_routing_path(self) -> None:
@@ -1919,10 +1919,10 @@ class Tier1Tests(unittest.TestCase):
             self.assertTrue(target.is_file(), f"Deferred {target} missing")
             self.assertEqual(scan_broken_path_attributes([dc_mod], self.rust_root), [])
             return
-        dc_mod = self.rust_root / "." / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
+        dc_mod = self.rust_root / "." / "wdp" / "tests" / "derivation_controls" / "mod.rs"
         self.assertTrue(dc_mod.is_file(), "STUB-04 derivation_controls/mod.rs missing")
         self.assertEqual(scan_broken_path_attributes([dc_mod], self.rust_root), [])
-        target = self.rust_root / "." / "wdp_engine" / "tests" / "test_finite_routing.rs"
+        target = self.rust_root / "." / "wdp" / "tests" / "test_finite_routing.rs"
         self.assertTrue(target.is_file(), "STUB-04 target test_finite_routing.rs missing")
 
     def test_f4_05_stub05_state_historical_custody_and_repo_root(self) -> None:
@@ -2333,7 +2333,7 @@ class Tier2Tests(unittest.TestCase):
             )
         else:
             dirs = (
-                self.rust_root / "." / "wdp_engine" / "tests",
+                self.rust_root / "." / "wdp" / "tests",
                 self.rust_root / "." / "runtime" / "state" / "tests",
                 self.rust_root / "." / "quantum_physics" / "fixtures" / "pfp_workpads",
             )
@@ -2519,7 +2519,7 @@ class Tier2Tests(unittest.TestCase):
         if get_profile() == "m1_m4":
             dc = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "derivation_controls" / "mod.rs"
         else:
-            dc = self.rust_root / "." / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
+            dc = self.rust_root / "." / "wdp" / "tests" / "derivation_controls" / "mod.rs"
         self.assertTrue(dc.is_file(), f"Missing {dc}")
         self.assertEqual(scan_trivial_noop_verifiers([dc], self.rust_root), [])
 
@@ -2527,7 +2527,7 @@ class Tier2Tests(unittest.TestCase):
         if get_profile() == "m1_m4":
             tfr = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "test_finite_routing.rs"
         else:
-            tfr = self.rust_root / "." / "wdp_engine" / "tests" / "test_finite_routing.rs"
+            tfr = self.rust_root / "." / "wdp" / "tests" / "test_finite_routing.rs"
         self.assertTrue(tfr.is_file(), f"Missing {tfr}")
         self.assertEqual(scan_ignores([tfr], self.rust_root), [])
 

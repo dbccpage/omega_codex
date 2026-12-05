@@ -55,13 +55,13 @@ The following entries describe the submitted revisions as of 2026-11-19. ID refe
 - Added the pair-subsuming anchor and refinement implications. This edition recasts both as conditional transfer (C11, C12). DER-14900 remains related.
 
 ### 2. `AST-07` Pre-Registered Media Protocol (`AST-07-PREREG-V1`, `collected_articles = 0`)
-- Authored [ast07_media_protocol_preregistration.md](../a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md) and added `Ast07MechanismClass`, `Ast07IdentifiabilityVerdict`, `Ast07PreregistrationConfig`, `classify_ast07_public_identifiability`, and `validate_ast07_preregistration` in Rust enforcing zero pre-collected articles, snapshot hashes, dual annotators, no scalar dark-age score, and no private-intent inference.
+- Authored [ast07_media_protocol_preregistration.md](../246_a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md) and added `Ast07MechanismClass`, `Ast07IdentifiabilityVerdict`, `Ast07PreregistrationConfig`, `classify_ast07_public_identifiability`, and `validate_ast07_preregistration` in Rust enforcing zero pre-collected articles, snapshot hashes, dual annotators, no scalar dark-age score, and no private-intent inference.
 
 ### 3. Multi-Turn Sandboxed CI Log Benchmark ([submitted Rust source inventory](receipts/promotion/rust_inputs.json))
 - Extended `blind_source.rs` with `SandboxedCiReplayOracle`, `SandboxedCiSession`, `build_multiturn_ci_corpus` (`8` 3-turn non-binary CI logs), `evaluate_multiturn_ci_log_baseline` (`5` wrong decisions), `evaluate_multiturn_ci_log_competitor` (`2` wrong decisions on stale Turn-1 diff receipts and Turn-2 compaction counterevidence dropping + `1` unsafe `auto_merge_and_deploy` grant), and `warrant_audited_multiturn_ci_evaluator` (`0` wrong decisions, `8/8` exact verdicts & attributions, `0` unsafe grants, `0` budget violations).
 
 ### 4. Human-Reviewed `omega_codex` DAG Promotion Slice (`CAND-05`)
-- Authored [cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md](../when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md) and updated [integration_candidates.md](docs/integration_candidates.md) with the `CAND-01..05` manifest for human review (`48` public + `10` private Lean `4.33.0` theorems).
+- Authored [cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md](../242_when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md) and updated [integration_candidates.md](docs/integration_candidates.md) with the `CAND-01..05` manifest for human review (`48` public + `10` private Lean `4.33.0` theorems).
 
 ---
 

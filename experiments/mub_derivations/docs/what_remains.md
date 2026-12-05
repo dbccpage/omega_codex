@@ -22,6 +22,8 @@ Choose a proposed rational $\delta>0$ and assume all 216 discrepancies are at mo
 
 The 51-label reflected tile supplies a concrete local test. For the exact completion problem, supply the root arcs, full phase cover and clique masks, then interpret an omitted edge at the original column indices. Require the authentic fixture to pass and a correctly rehashed false one-label cover to fail at geometry. Any use for near-unbiased inputs needs a bound for their additional error. [Slice theorem](../../../fm/lean/MUB/ReflectedSlices.lean#L254-L271) · [Indexed gap lemma](../manuscript/forced-rays/local-replacement/ForcedRay.lean#L68-L85)
 
+The WDP cochain search records missing triple-class coverage, transport, and basis gluing. Its exact functional replay uses a synthetic three-by-three example. A bound on physical overlaps would require a certificate relating the cochain residual to the four input bases. The implementation belongs to the separately licensed `engine_wdp` crate. [Cochain search](../../../code/rust/wdp/ddc/mub_cochain.rs#L1342-L1373) · [Crate terms](../../../code/rust/wdp/Cargo.toml)
+
 ## Route 2. Certify direct polynomial infeasibility
 
 Apply the common unitary $B_0^*$, so $U_0=I$ and $U_1,U_2,U_3$ are unitary. Write each unknown entry in real and imaginary parts. For a proposed rational $\delta>0$, impose $U_k^*U_k=I$ for $k=1,2,3$ and the closed inequalities
