@@ -28,7 +28,7 @@ For equality choose the four axes $(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)$ divide
 
 **Counterexamples / excluded scope.** This quadruple rules out a universal *strict* discrepancy bound of $1/18$. The matching lower bound uses the independent choice of the two factor columns. For unrestricted bases this example gives the upper bound above. Feasibility at $1/40$ is the separate question below.
 
-**Lean / Rust / receipt pointers.** GLM‑5.3 Flash suggested the product construction in its 5 December 2026 review. Each of the six basis pairs has two qubit outcomes of each overlap value across the four column pairs, repeated for all nine qutrit column pairs. Exact enumeration gives 108 probabilities of $1/9$ and 108 of $2/9$. The rank argument above supplies the minimum over the stated class. [Unrestricted target and witness](../quantitative-gap/proof.md)
+**Lean / Rust / receipt pointers.** GLM‑5.3 Flash suggested the product construction in its 5 December 2026 review. Each of the six basis pairs has two qubit outcomes of each overlap value across the four column pairs, repeated for all nine qutrit column pairs. Exact enumeration gives 108 probabilities of $1/9$ and 108 of $2/9$. The rank argument above supplies the minimum over the stated class. [Executable Rust replay](../quantitative-gap/direct-product-replay.md) · [Unrestricted target and witness](../quantitative-gap/proof.md)
 
 ## The fourth-basis obligation
 
