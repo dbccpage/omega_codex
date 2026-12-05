@@ -212,3 +212,5 @@ groups:
     - "experiments/mub_derivations/mub6/tests/test_remediation_m1_m4.py"
     - "experiments/mub_derivations/mub6/tests/test_route_c_fourier_landing.py"
     - "experiments/mub_derivations/mub6/tests/test_zenodo_release_archive.py"
+  "quantitative-gap":
+    - "experiments/mub_derivations/quantitative-gap/run_swarm.py"

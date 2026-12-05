@@ -15,6 +15,10 @@ path = "../../src/mub_invariant_systems.rs"
 name = "ct_seed_geometry"
 path = "../../src/ct_seed_geometry.rs"
 
+[[bin]]
+name = "verify_approximate_triple_floor"
+path = "../../src/approximate_triple_floor.rs"
+
 [dependencies]
 flate2 = "1"
 num-bigint = "0.4"
