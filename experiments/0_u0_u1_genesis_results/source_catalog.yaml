@@ -124,14 +124,14 @@ reading_path:
     - education/000_u0_eschaton/levels/12_may_i_write.md
     - dag/derivations/04_authorization/README.md
     - fm/lean/Authorization/AuthIncompleteness/Core.lean
-    - fm/lean/Authorization/AuthIncompleteness/Replay.lean
+    - fm/lean/U1/19L57G1/Replay.lean
     - atlas/archive/002_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md
     folders:
     - experiments/0_u0_u1_genesis_results/authorization_incompleteness
-    - experiments/authorization_incompleteness
     - code/rust/auth_incompleteness
     - dag/derivations/04_authorization
     - fm/lean/Authorization
+    - fm/lean/U1/19L57G1
     - atlas/archive/002_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems
   - id: symbols
     title: MSS-N and the S(n) witness tower
@@ -396,7 +396,7 @@ reading_path:
       - atlas/archive/005_local_green_global_red_lggr/hidden_chord_square.md
       - dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md
       - experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md
-      - fm/lean/Authorization/AuthIncompleteness/Replay.lean
+      - fm/lean/U1/19L57G1/Replay.lean
       declarations: [DER-338, equal_finite_cost_iff, no_common_edit, observation_resolves_iff, terminal_policy_is_not_selected_by_verification]
     open_bridge:
       id: owe_05_occurrence_from_inscription
@@ -674,173 +674,170 @@ related_files:
   location: code/rust/auth_incompleteness/tests/replay_packet.rs
   summary: Exercises the retained packet, substitutions, replay decisions, and the same-control countertrace.
 - file_name: README.md
-  location: experiments/authorization_incompleteness/README.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/README.md
   summary: Recovered authorization prospectus and source inventory. Distinguishes the finite report obstruction
     from the proposed semantic computability lift.
 - file_name: RECOVERY_NOTES.md
-  location: experiments/authorization_incompleteness/RECOVERY_NOTES.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/RECOVERY_NOTES.md
   summary: Traces the August prospectus, the later Anomalon book and the local recovery. Explains source versions
     and the two AIT numbering schemes.
 - file_name: authorization_incompleteness_dtm1_token_code_update_packet.md
-  location: experiments/authorization_incompleteness/authorization_incompleteness_dtm1_token_code_update_packet.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/authorization_incompleteness_dtm1_token_code_update_packet.md
   summary: Recovered source record for dtm1 token code update packet. See the recovery audit for its role and edition.
 - file_name: authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md
-  location: experiments/authorization_incompleteness/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md
   summary: Recovered source record for dtm2 input execution red team dialogue raw. See the recovery audit for its
     role and edition.
 - file_name: authorization_incompleteness_dtm2_input_execution_update_packet.md
-  location: experiments/authorization_incompleteness/authorization_incompleteness_dtm2_input_execution_update_packet.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md
   summary: Recovered source record for dtm2 input execution update packet. See the recovery audit for its role and
     edition.
 - file_name: authorization_incompleteness_g5c_terminalization_update_packet.md
-  location: experiments/authorization_incompleteness/authorization_incompleteness_g5c_terminalization_update_packet.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/authorization_incompleteness_g5c_terminalization_update_packet.md
   summary: Recovered source record for g5c terminalization update packet. See the recovery audit for its role and
     edition.
 - file_name: authorization_incompleteness_theory.md
-  location: experiments/authorization_incompleteness/authorization_incompleteness_theory.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/authorization_incompleteness_theory.md
   summary: Recovered prospectus for the report-only authorization obstruction, bounded checking, and the proposed
     semantic undecidability lift.
 - file_name: authorization_incompleteness_theory_claim_ledger.md
-  location: experiments/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md
   summary: Recovered claim register for the finite and computability routes. Records the source editions and scope
     of the original results.
 - file_name: authorization_incompleteness_theory_red_team_dialogue_raw.md
-  location: experiments/authorization_incompleteness/authorization_incompleteness_theory_red_team_dialogue_raw.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/authorization_incompleteness_theory_red_team_dialogue_raw.md
   summary: Recovered source record for theory red team dialogue raw. See the recovery audit for its role and edition.
 - file_name: computability_lift_admission.md
-  location: experiments/authorization_incompleteness/computability_lift_admission.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/computability_lift_admission.md
   summary: Lists the encoding and decision-class obligations required for the proposed Rice-style argument.
 - file_name: controlled_turing_derivation_series.md
-  location: experiments/authorization_incompleteness/controlled_turing_derivation_series.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/controlled_turing_derivation_series.md
   summary: Traces the finite rule-list, tape, token, read and halt controls and their proof limits.
 - file_name: mathlib_bridge_axioms.txt
-  location: experiments/authorization_incompleteness/evidence/axiom_reports/mathlib_bridge_axioms.txt
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/axiom_reports/mathlib_bridge_axioms.txt
   summary: Recorded Lean axiom report for mathlib bridge axioms. Read it with the proof receipt for its declaration
     and toolchain scope.
 - file_name: originals_axioms_v4.35.0.txt
-  location: experiments/authorization_incompleteness/evidence/axiom_reports/originals_axioms_v4.35.0.txt
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/axiom_reports/originals_axioms_v4.35.0.txt
   summary: Recorded Lean axiom report for originals axioms v4.35.0. Read it with the proof receipt for its declaration
     and toolchain scope.
 - file_name: ported_axioms.json
-  location: experiments/authorization_incompleteness/evidence/axiom_reports/ported_axioms.json
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/axiom_reports/ported_axioms.json
   summary: Recorded Lean axiom report for ported axioms. Read it with the proof receipt for its declaration and
     toolchain scope.
 - file_name: ported_axioms.txt
-  location: experiments/authorization_incompleteness/evidence/axiom_reports/ported_axioms.txt
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/axiom_reports/ported_axioms.txt
   summary: Recorded Lean axiom report for ported axioms. Read it with the proof receipt for its declaration and
     toolchain scope.
 - file_name: test_transition_packet_integration.ps1
-  location: experiments/authorization_incompleteness/evidence/original/code/integration_tests/test_transition_packet_integration.ps1
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/integration_tests/test_transition_packet_integration.ps1
   summary: Recovered PowerShell source for test transition packet integration. The maintained Rust crate supplies
     the current replay.
 - file_name: README.md
-  location: experiments/authorization_incompleteness/evidence/original/code/replay_packet/README.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/replay_packet/README.md
   summary: Recovered source record for README. See the recovery audit for its role and edition.
 - file_name: packet_manifest.json
-  location: experiments/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json
   summary: Binds the proposal, policy, evaluator, contract, Lean sources and toolchain used by the recovered packet.
 - file_name: replay_packet.psm1
-  location: experiments/authorization_incompleteness/evidence/original/code/replay_packet/replay_packet.psm1
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/replay_packet/replay_packet.psm1
   summary: Recovered PowerShell source for replay packet. The maintained Rust crate supplies the current replay.
 - file_name: terminal_policy.json
-  location: experiments/authorization_incompleteness/evidence/original/code/replay_packet/terminal_policy.json
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/replay_packet/terminal_policy.json
   summary: Supplies the policy under which the verified bounded packet stays open.
 - file_name: transition_contract.json
-  location: experiments/authorization_incompleteness/evidence/original/code/replay_packet/transition_contract.json
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/replay_packet/transition_contract.json
   summary: Supplies the transition and cell-content requirements used to judge the bounded proposal.
 - file_name: transition_proposal.json
-  location: experiments/authorization_incompleteness/evidence/original/code/replay_packet/transition_proposal.json
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/replay_packet/transition_proposal.json
   summary: The proposed finite tape run checked by the recovered bounded packet.
 - file_name: verify_transition_packet.ps1
-  location: experiments/authorization_incompleteness/evidence/original/code/replay_packet/verify_transition_packet.ps1
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/replay_packet/verify_transition_packet.ps1
   summary: Recovered PowerShell source for verify transition packet. The maintained Rust crate supplies the current
     replay.
 - file_name: test_computability_carrier_candidates.ps1
-  location: experiments/authorization_incompleteness/evidence/original/code/tests/test_computability_carrier_candidates.ps1
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/tests/test_computability_carrier_candidates.ps1
   summary: Recovered PowerShell source for test computability carrier candidates. The maintained Rust crate supplies
     the current replay.
 - file_name: test_replay_packet.ps1
-  location: experiments/authorization_incompleteness/evidence/original/code/tests/test_replay_packet.ps1
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/tests/test_replay_packet.ps1
   summary: Recovered PowerShell source for test replay packet. The maintained Rust crate supplies the current replay.
 - file_name: computability_carrier_candidates.json
-  location: experiments/authorization_incompleteness/evidence/original/computability_carrier_candidates.json
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/computability_carrier_candidates.json
   summary: Lists candidate carriers for a computability reduction and the evidence each candidate requires.
 - file_name: source_map.md
-  location: experiments/authorization_incompleteness/evidence/original/evidence/source_map.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/evidence/source_map.md
   summary: Maps the source claims across the original CODA material and sealed derivation records.
 - file_name: README.md
-  location: experiments/authorization_incompleteness/evidence/original/formal/README.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/README.md
   summary: Recovered formal source for README. The maintained module and its declaration checks are referenced in
     the recovery notes.
 - file_name: authorization_incompleteness_core.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/authorization_incompleteness_core.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/authorization_incompleteness_core.lean
   summary: Recovered formal source for authorization incompleteness core. The maintained module and its declaration
     checks are referenced in the recovery notes.
 - file_name: direct_turing_machine_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean
   summary: Recovered formal source for direct turing machine models. The maintained module and its declaration checks
     are referenced in the recovery notes.
 - file_name: direct_turing_machine_token_code_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean
   summary: Recovered formal source for direct turing machine token code models. The maintained module and its declaration
     checks are referenced in the recovery notes.
 - file_name: global_computability_lift_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean
   summary: Recovered formal source for global computability lift models. The maintained module and its declaration
     checks are referenced in the recovery notes.
 - file_name: logical_externality_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/logical_externality_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/logical_externality_models.lean
   summary: Recovered formal source for logical externality models. The maintained module and its declaration checks
     are referenced in the recovery notes.
 - file_name: primitive_difference_authorization_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/primitive_difference_authorization_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/primitive_difference_authorization_models.lean
   summary: Recovered formal source for primitive difference authorization models. The maintained module and its
     declaration checks are referenced in the recovery notes.
 - file_name: primitive_difference_p0_bridge.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/primitive_difference_p0_bridge.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/primitive_difference_p0_bridge.lean
   summary: Recovered formal source for primitive difference p0 bridge. The maintained module and its declaration
     checks are referenced in the recovery notes.
 - file_name: replay_packet_binding_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/replay_packet_binding_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/replay_packet_binding_models.lean
   summary: Recovered formal source for replay packet binding models. The maintained module and its declaration checks
     are referenced in the recovery notes.
 - file_name: tape_control_authorization_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean
   summary: Recovered formal source for tape control authorization models. The maintained module and its declaration
     checks are referenced in the recovery notes.
 - file_name: tape_transition_invariant_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean
   summary: Recovered formal source for tape transition invariant models. The maintained module and its declaration
     checks are referenced in the recovery notes.
 - file_name: terminal_authorization_boundary_models.lean
-  location: experiments/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean
   summary: Recovered formal source for terminal authorization boundary models. The maintained module and its declaration
     checks are referenced in the recovery notes.
 - file_name: formal_binding_manifest.md
-  location: experiments/authorization_incompleteness/evidence/original/formal_binding_manifest.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/formal_binding_manifest.md
   summary: Records recovered formal claim, declaration, source hash and toolchain bindings from the original programme.
 - file_name: lean-toolchain
-  location: experiments/authorization_incompleteness/evidence/reconstructed/lean-toolchain
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/reconstructed/lean-toolchain
   summary: Exact toolchain-selector bytes used by the reconstructed authorization evidence.
 - file_name: recompute_report.json
-  location: experiments/authorization_incompleteness/evidence/replay_results/recompute_report.json
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/replay_results/recompute_report.json
   summary: Recorded recomputation of source hashes, bounded packet status and terminal, carrier candidates, and
     earlier Lean axiom ceilings.
 - file_name: recompute.py
-  location: experiments/authorization_incompleteness/evidence/tools/recompute.py
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/tools/recompute.py
   summary: Replays the recovered check suite with the Rust verifier and compares source hashes and recorded axiom
     ceilings. Writes the recomputation report.
 - file_name: goals.yaml
-  location: experiments/authorization_incompleteness/goals.yaml
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/goals.yaml
   summary: Machine-readable dependency graph of the recovered proof programme.
-- file_name: paper.md
-  location: experiments/authorization_incompleteness/paper.md
-  summary: Points to the maintained manuscript in the Genesis results collection.
 - file_name: proof_program.md
-  location: experiments/authorization_incompleteness/proof_program.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/proof_program.md
   summary: Recovered ordered proof programme with closure criteria for AIT-G0 through AIT-G8.
 - file_name: seal_derivation_series.md
-  location: experiments/authorization_incompleteness/seal_derivation_series.md
+  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/sources/seal_derivation_series.md
   summary: Plans a sequence of scoped derivation packets from Primitive Difference into authorization.
 files:
 - file_name: .gitkeep

@@ -2,7 +2,7 @@
 
 <!-- markdownlint-configure-file { "MD013": false } -->
 
-The [current manuscript](../0_u0_u1_genesis_results/authorization_incompleteness/paper.md) integrates this recovered prospectus with Anomalon book EA:000.001.001, the Stage 04 and Stage 29 records, and the maintained Lean proofs. The notes below record the original recovery audit.
+The [current manuscript](paper.md) integrates this recovered prospectus with Anomalon book EA:000.001.001, the Stage 04 and Stage 29 records, and the maintained Lean proofs. The notes below record the original recovery audit.
 
 **Recovery date:** 2026-10-21. **Branch:** `auth-prose`. **Scope:** the prose half of the package.
 

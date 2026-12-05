@@ -4,7 +4,7 @@
 //!
 //! Origin: the PowerShell module replay_packet.psm1, verify_transition_packet.ps1 and the test
 //! function Test-CarrierRecord, kept byte for byte under
-//! experiments/authorization_incompleteness/evidence/original/code/ and read, never run.
+//! experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/code/ and read, never run.
 //! This crate replaces the Python ports `replay_packet.py` and `carrier_candidates.py` (removed);
 //! `tests/replay_packet.rs` and `tests/carrier_candidates.rs` port their test corpora.
 //!

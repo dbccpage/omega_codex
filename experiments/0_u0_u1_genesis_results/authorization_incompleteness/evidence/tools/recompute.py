@@ -1,6 +1,6 @@
 """Recompute every recoverable claim of the recovered Authorization-Incompleteness corpus.
 
-Run from the repository root:  python -I -X utf8 experiments/authorization_incompleteness/evidence/tools/recompute.py
+Run from the repository root:  python -I -X utf8 experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/tools/recompute.py
 It writes evidence/replay_results/recompute_report.json and prints a one-line verdict per check.
 
 Nothing here executes the recovered PowerShell. The checks are:
@@ -23,7 +23,7 @@ import subprocess
 from pathlib import Path
 
 EVIDENCE = Path(__file__).resolve().parents[1]
-REPO = EVIDENCE.parents[2]
+REPO = EVIDENCE.parents[3]
 
 
 def sha(path: Path) -> str:

@@ -1,3 +1,5 @@
 # Preserve the exact prompt, provider answer and receipt bytes.
 **/*.md -text -whitespace
 **/receipts/*.json -text
+authorization_incompleteness/evidence/** -text -whitespace
+authorization_incompleteness/sources/** -text -whitespace
