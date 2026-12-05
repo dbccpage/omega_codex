@@ -16,6 +16,12 @@ pub mod dita_witness;
 pub mod hadamard;
 #[path = "n6_interval.rs"]
 pub mod interval;
+#[path = "n6_fourier_quantitative.rs"]
+pub mod fourier_quantitative;
+#[path = "n6_tao_collar.rs"]
+pub mod tao_collar;
+#[path = "n6_quartet_cover.rs"]
+pub mod quartet_cover;
 
 /// Locate the checked-in Dita certificates from either published package layout.
 pub fn artifact_directory(start: &std::path::Path) -> std::path::PathBuf {
