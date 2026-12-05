@@ -1,5 +1,6 @@
 """Controls for the read-only native DAG projection comparison."""
 import hashlib
+import json
 import subprocess
 import unittest
 from pathlib import Path
@@ -190,11 +191,12 @@ class SourceDatabaseTests(unittest.TestCase):
         self.assertEqual(self.compare()["status"], "matched")
         self.locators[0] = (*self.locators[0][:-1], "PRESENT")
         self.assertEqual(self.compare()["differences"][0]["different_fields"], ["health_status"])
-        # The publisher resolves chains across the named ledgers before checking
+        # The publisher resolves chains in the Lean receipt map before checking
         # whether the final path is present, even if the original path still exists.
         self.files.update({
-            "dag/derivations/lean_receipt_relocations.json": b'{"fm/lean/Math/Finite.lean": "middle/Finite.lean"}',
-            "code/rust/physics_inventory/flattening_map.jsonl": b'{"source":"middle/Finite.lean","target":"live/Finite.lean"}',
+            "dag/derivations/lean_receipt_relocations.json": json.dumps({
+                old: "middle/Finite.lean", "middle/Finite.lean": "live/Finite.lean",
+            }).encode(),
             "live/Finite.lean": data,
             old: b"superseded bytes",
         })

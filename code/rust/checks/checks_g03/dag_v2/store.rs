@@ -491,36 +491,11 @@ pub fn load_store(reader: &dyn StoreReader, opts: &VerifyOptions) -> Result<Load
 
 fn load_receipt_relocations(reader: &dyn StoreReader) -> Result<BTreeMap<String, String>, GateError> {
     let legacy = "dag/derivations/lean_receipt_relocations.json";
-    let mut moves: BTreeMap<String, String> = if reader.repo_file_exists(legacy) {
+    let moves: BTreeMap<String, String> = if reader.repo_file_exists(legacy) {
         parse_json_bytes(&reader.read_repo_bytes(legacy)?, legacy)?
     } else {
         BTreeMap::new()
     };
-    for (path, source_key, target_key) in [
-        ("code/rust/physics_inventory/relocation_map.jsonl", "from", "to"),
-        ("code/rust/physics_inventory/flattening_map.jsonl", "source", "target"),
-    ] {
-        if !reader.repo_file_exists(path) {
-            continue;
-        }
-        let bytes = reader.read_repo_bytes(path)?;
-        for line in bytes.split(|byte| *byte == b'\n').filter(|line| !line.is_empty()) {
-            let row: serde_json::Value = parse_json_bytes(line, path)?;
-            let source = row.get(source_key).and_then(serde_json::Value::as_str);
-            let target = row.get(target_key).and_then(serde_json::Value::as_str);
-            let (Some(source), Some(target)) = (source, target) else {
-                return Err(GateError::JsonParse {
-                    origin: path.to_string(),
-                    detail: "Relocation row needs source and target paths".to_string(),
-                });
-            };
-            validate_safe_rel_path(source)?;
-            validate_safe_rel_path(target)?;
-            if source != target {
-                moves.insert(source.to_string(), target.to_string());
-            }
-        }
-    }
     let mut resolved = BTreeMap::new();
     for source in moves.keys() {
         let mut current = source.as_str();

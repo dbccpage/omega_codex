@@ -26,8 +26,8 @@
       "fm/lean/MUB/source_map.tsv",
       "fm/lean/MUB/Tests/CubeFibersOracle.lean",
       "code/rust/math/mub/Cargo.toml",
-      "code/rust/math/mub/tests/cube_fibers_lean.rs",
-      "code/rust/math/mub/tests/cube_fibers_lean.tsv"
+      "code/rust/math/mub/cube_fibers_lean.rs",
+      "code/rust/math/mub/cube_fibers_lean.tsv"
     ]
   },
   {

@@ -1,5 +1,5 @@
 {
-  "dag_sha256_lf": "dc9c99f2f740b176b5fbf3fb3dc6ac2baf73faa709a328e21a1cce56d4979391",
+  "dag_sha256_lf": "593cf60cb3ac74f1540d079141c46ba413a090c81a7e3f509a135c378271db8c",
   "canonical_nodes": 4802,
   "canonical_edges": 11231,
   "topic_review": {
@@ -39,7 +39,7 @@
     "lean/verified-relocation": 79,
     "normal-forms/no-direct-reference": 396,
     "rust/direct-reference": 1158,
-    "rust/no-direct-reference": 4775
+    "rust/no-direct-reference": 4773
   },
   "embedded_source_stage_context": {
     "tfqm": 609

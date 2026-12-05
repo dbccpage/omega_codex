@@ -137,7 +137,7 @@ If the anchor covers the external pairs and every report in a supplied list warr
 
 ### 7.3 Finite scoring examples
 
-On three specified reports the assigned scores are 1,2,3 and the assigned conflicts 1,0,0. The two external targets have recovery counts 2,1,0. A faithful report/grader pair and a constant pair can also emit the same three passes while their external warrant differs. The finite examples specify their stages directly. [Finite counterexamples](../prescribed_self_scores_and_external_recovery/cand-05_scoring_examples.md)
+On three specified reports the assigned scores are 1,2,3 and the assigned conflicts 1,0,0. The two external targets have recovery counts 2,1,0. A faithful report/grader pair and a constant pair can also emit the same three passes while their external warrant differs. The finite examples specify their stages directly. [Finite counterexamples](../244_prescribed_self_scores_and_external_recovery/cand-05_scoring_examples.md)
 
 ## 8. Capability Diagnosis Limits and Split-Fiber Counterexamples
 
@@ -160,7 +160,7 @@ The three-cut fixture holds the questions and carrier fixed. Published batch cou
 
 On 27 single-turn fixtures, the checklist, source-checking competitor and warrant-audited evaluator made 21, 3 and 0 wrong decisions. On eight synthetic three-turn CI trajectories the counts were 5, 2 and 0. Comparison class: those named fixtures, scorers, and per-case budgets. The counts are scheduled results on that class. They are not an attained optimum and not a bound on other evaluators. [Single-turn record](receipts/promotion/single_turn.json) · [Three-turn record](receipts/promotion/multi_turn.json)
 
-The prepared AST-07 public-media protocol has a checked configuration and zero collected articles. Its proposed cohort cap is 100 and its minimum number of annotators is two. The historical causal thesis remains not established. [AST-07 protocol](../a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md) · [Protocol validation](receipts/promotion/ast07.json)
+The prepared AST-07 public-media protocol has a checked configuration and zero collected articles. Its proposed cohort cap is 100 and its minimum number of annotators is two. The historical causal thesis remains not established. [AST-07 protocol](../246_a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md) · [Protocol validation](receipts/promotion/ast07.json)
 
 ## 11. Program standing on this tree
 
@@ -172,6 +172,6 @@ M2. The accessible arguments in the executed fixtures are the archive row, the r
 
 M3. No warrant-preserving updater was constructed. The existing synthetic scores stay on [single_turn.json](receipts/promotion/single_turn.json) and [multi_turn.json](receipts/promotion/multi_turn.json). Changed-target and self-score examples remain the finite witnesses `rsi_unanchored_self_score_improves_while_adequacy_degrades` and `rsi_self_trace_indistinguishable_from_adequate_update` in the checked-in fixture module. An independent comparator for provenance-disjoint held-out cases was not frozen.
 
-M6 stays the zero-data preregistration. No articles were collected and no annotations were produced. A collection edition is out of scope. [AST-07 protocol](../a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md)
+M6 stays the zero-data preregistration. No articles were collected and no annotations were produced. A collection edition is out of scope. [AST-07 protocol](../246_a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md)
 
 M7 is unimplemented. Accepted token fields agree with the pinned row. No authentication protocol was selected.

@@ -39,6 +39,8 @@ The recovered Anomalon registry identifies the authorization book as `EA:000.001
 
 The computational link has two parts. A report-based decision can classify both cases only when cases with the same report agree on the answer. The stronger normal-form reachability result needs an effective encoding and the stated reduction from halting. The native core isolates the terms for that transport, while the retained Mathlib branch specializes it to a fixed machine and encoded input. These contracts and their input domains travel with the indexed text. [Computation proof crosswalk](../../../../dag/derivations/integration/tfqm/computation.md) · [Computation paper](../../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_first_mark_to_quantum_computing.md)
 
+The Genesis results collection now carries the maintained authorization manuscript and its [worked reading and replay guide](../../../../experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md). The guide connects the same-report obstruction to Genesis decision memory, the WDP finite behavioral quotient, and the Finite Obstruction Calculus authority firewall. Each of those examples supplies its own report, question, and rules for use.
+
 ## Terms for search import
 
 - Use the committed DAG as the source of the registered ID, statement, terms, edges and evidence status. Retain the registered statement’s source span, linked receipt and the actual source digest. A historical record carrying the same printed ID can be cited at its revision with its own status.

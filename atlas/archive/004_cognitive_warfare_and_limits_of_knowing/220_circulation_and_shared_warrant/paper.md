@@ -4,7 +4,7 @@ Two publications can carry the same observation. In the selected circulation cha
 
 The source dependency map counts publications and primary-document ancestors. Its replication field remains open. The twelve evidentiary requirements in section 8 are the author’s proposed reading standard. [Ledger entries P-40–P-42, P-50–P-53 and P-60–P-65](paper_claim_ledger.md)
 
-[Edition and section map](../190_benchmarks_and_claims_about_intelligence/edition.md) · [Locating an inconsistent assertion in a chain of translations](../checking_a_chain_of_assertions.md) · [Circulation audit](sources/htc_circulation_and_purpose.md) · [Source dependency map](sources/circulation_audit/support_map.json)
+[Edition and section map](../190_benchmarks_and_claims_about_intelligence/edition.md) · [Locating an inconsistent assertion in a chain of translations](../222_checking_a_chain_of_assertions/checking_a_chain_of_assertions.md) · [Circulation audit](sources/htc_circulation_and_purpose.md) · [Source dependency map](sources/circulation_audit/support_map.json)
 
 ## 7. What the archive forces on these permissions
 

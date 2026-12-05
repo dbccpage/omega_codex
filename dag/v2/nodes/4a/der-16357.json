@@ -17,13 +17,13 @@
     {
       "content_sha256": "8864a3d92e7e5516d580df82a4057218a13130e4c1991111f1b4ce79016771dc",
       "kind": "local_disk",
-      "path": "code/rust/fusion_categories/catalog.rs",
+      "path": "code/rust/math/fusion_categories/catalog.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "542fd6ec49bf8acf833172697a696b3a38e5e2b8b91c8457d0e12ad54c3ebe71",
       "kind": "local_disk",
-      "path": "code/rust/fusion_categories/fusion_category.rs",
+      "path": "code/rust/math/fusion_categories/fusion_category.rs",
       "role": "rust_implementation"
     },
     {
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "Compare the catalog Ising associator and the level-two q-Racah associator over the same exact cyclotomic field and fusion rules. Both pass every pentagon. Six entries differ, and √2 times the vacuum-to-vacuum entry of F^{σσσ}_σ is +1 in the catalog and −1 for q-Racah. In the gauge transformation the σσ→1 factors cancel and the unit-channel factors equal one in a unit-fixing gauge. The two signs preclude such a gauge equivalence.",
   "statement_sha256": "26cfc69b3dc8b1e967370dd9690a13ecfa4f1927df905103353e06ca3c22126a",

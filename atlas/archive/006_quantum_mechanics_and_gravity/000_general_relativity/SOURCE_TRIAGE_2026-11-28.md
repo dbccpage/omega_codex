@@ -10,7 +10,7 @@
 
 If the temporary inventory is unavailable, reconstruct it from the pinned Git
 revision with `python atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/scripts/generate_gr_source_inventory.py`
-at the repository root. The generator checks the per-path counts and sizes
+at the repository root. The generator writes a new copy beside this register. It checks the per-path counts and sizes
 below and writes the file hashes without overwriting an existing inventory.
 A shallow checkout needs the integration base commit recorded below.
 
@@ -35,18 +35,18 @@ Every source file across all 11 requested paths was verified byte-identical (`gi
 
 ## 1. Overview Across All 11 Requested Source Paths
 
-| # | Source Path | Files | Bytes | Triage Disposition | Target Integration Slice |
+| # | Source path at the integration base | Files | Bytes | Triage Disposition | Target Integration Slice |
 |---:|---|---:|---:|---|---|
 | 1 | `atlas/archive/quantum_like_files/code` | 21 | 491,933 | **Mixed:** 3 Direct, 5 Indirect/Comparison, 13 Out-of-Scope | M4 (`nonabelian_dfm`, `holonomy_bridge` ledger, Class III(b) boost Gram) |
 | 2 | `dag/derivations/24_dressing_field` | 2 | 65,200 | **Direct (§3.9, §3.2) + Indirect (§3.5, §3.8)** with **2026-10-21 errata** & open `TFQ-1137` | M2, M3, M4 (Cartan-Regge & Borel DFM under scoped terms) |
 | 3 | `dag/derivations/12_black_holes` | 7 | 54,744 | **Direct (`DER-12800`/`12802`) + Indirect (`DER-12801`)** | M2 (`HorizonReportFibre.lean`), M4 (report-fibre Python + HaPPY control doc) |
-| 4 | `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean` | 1 | 16,436 | **Mixed:** Direct (3 boost-plane Cartan-Regge + `Mat2Rat` triangle) / Out-of-Scope (EW, CKM, anomalies) | M2 (`RaveraDfmCartanRegge.lean`, respecting 2026-10-21 errata) |
-| 5 | `fm/lean/Math/LinearAlgebra/RaveraDfmTree.lean` | 1 | 3,897 | **Direct** (constructive-`Q` `Mat2Rat` triangle tree-chord factorization) | M2 (`RaveraDfmCartanRegge.lean`) |
-| 6 | `fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean` | 1 | 2,235 | **Direct** (finite Regge sum + `zero_action_does_not_imply_flat`; uses Mathlib, needs `GR002.ExactRat` port) | M2 (`GR002/ReggeFiniteAction.lean`) |
-| 7 | `fm/lean/Studies/ReggeWdwCore.lean` | 1 | 19,071 | **Out-of-Scope / Quarantined** (false/vacuous `Prop` definitions and tautologies) | Quarantined (do not import) |
-| 8 | `fm/lean/Math/MathematicalPhysics/WittenPairing.lean` | 1 | 1,927 | **Indirect / Comparison-Map** (formal weighted spectral pairing; zero index != empty ground sector) | M2 (`GR002/WittenSpectralPairing.lean`) |
-| 9 | `fm/lean/Studies/WorldLGGRWitness.lean` | 1 | 9,386 | **Direct** (Local-Green / Global-Red non-factorization dichotomy) | M2 (`ObserverRefinementAndLGGR.lean`), M4 |
-| 10 | `fm/lean/Studies/WorldObserverDirectedColimitNoGo.lean` | 1 | 21,722 | **Direct** (observer refinement variance, reverse quotient factor, `n^2` budget, `ghost_unrealized`, `ScopeFence`) | M2 (`ObserverRefinementAndLGGR.lean`), M4 |
+| 4 | `lean4/RaveraDfmFiniteToContinuum.lean` | 1 | 16,436 | **Mixed:** Direct (3 boost-plane Cartan-Regge + `Mat2Rat` triangle) / Out-of-Scope (EW, CKM, anomalies) | M2 (`RaveraDfmCartanRegge.lean`, respecting 2026-10-21 errata) |
+| 5 | `lean4/RaveraDfmTree.lean` | 1 | 3,897 | **Direct** (constructive-`Q` `Mat2Rat` triangle tree-chord factorization) | M2 (`RaveraDfmCartanRegge.lean`) |
+| 6 | `lean4/ReggeFiniteAction.lean` | 1 | 2,235 | **Direct** (finite Regge sum + `zero_action_does_not_imply_flat`; uses Mathlib, needs `GR002.ExactRat` port) | M2 (`GR002/ReggeFiniteAction.lean`) |
+| 7 | `lean4/ReggeWdwCore.lean` | 1 | 19,071 | **Out-of-Scope / Quarantined** (false/vacuous `Prop` definitions and tautologies) | Quarantined (do not import) |
+| 8 | `lean4/WittenPairing.lean` | 1 | 1,927 | **Indirect / Comparison-Map** (formal weighted spectral pairing; zero index != empty ground sector) | M2 (`GR002/WittenSpectralPairing.lean`) |
+| 9 | `lean4/WorldLGGRWitness.lean` | 1 | 9,386 | **Direct** (Local-Green / Global-Red non-factorization dichotomy) | M2 (`ObserverRefinementAndLGGR.lean`), M4 |
+| 10 | `lean4/WorldObserverDirectedColimitNoGo.lean` | 1 | 21,722 | **Direct** (observer refinement variance, reverse quotient factor, `n^2` budget, `ghost_unrealized`, `ScopeFence`) | M2 (`ObserverRefinementAndLGGR.lean`), M4 |
 | 11 | `code/rust/sciences/physics` | 696 | 9,509,140 | **Mixed:** Tier A/B Direct (`omega_general_relativity`, `tfqm_ravera_dfm`, `spin_structure_obstruction`, `lorentz_boost`), Tier C Indirect, Tier D & non-GR crates Out-of-Scope/Quarantined | M3 (live Rust bridges & parity checks) |
 
 ---

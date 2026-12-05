@@ -87,3 +87,17 @@ Moved the remaining five Markdown files out of `atlas/archive/quantum_like_files
 - [`docs/finite_quantum_mechanics.md`](docs/finite_quantum_mechanics.md) (relative link on line 557 updated for the new depth)
 - [`docs/finite_quantum_mechanics_claim_ledger.md`](docs/finite_quantum_mechanics_claim_ledger.md) (byte-identical)
 - [`docs/references.md`](docs/references.md) (relative links to `fermion_sign_on_finite_graphs.md`, `FermionSignOrbits.lean`, and `code/rust/sign_controls.rs` updated)
+
+---
+
+## Version 1.0.1-draft — 2026-12-04
+
+Added the containerless-frontier extension connecting finite quantum mechanics (`TFQM`) with exact finite-gate factoring ([`experiments/rsabreak/paper.md`](../../../../experiments/rsabreak/paper.md)), Majorana readout obstructions ([`005_majorana/README.md`](../005_majorana/README.md)), and fermion-sign / continuum Coulomb hardness ([`004_sign_problem_fermions/README.md`](../004_sign_problem_fermions/README.md)):
+
+- Updated [`paper.md`](paper.md): bumped metadata to `1.0.1-draft` (`2026-12-04`), expanded inline range to `[TFQM-01]`–`[TFQM-51]`, added live Lean 4.33.0 / Python / scoped Rust verification details in §8.2, added §9.4 (`TFQM-49`, `TFQM-50`, `TFQM-51`), and added References `29`–`34`.
+- Updated [`paper_claim_ledger.md`](paper_claim_ledger.md): bumped version to `1.0.1-draft` (`2026-12-04`), updated the `Derived [Lean 4]` status note to cover the three live-verified 2026-12-04 modules alongside archived `lean4/` corpus receipts, extended Part 1 through `TFQM-51`, and added ledger rows `TFQM-49`, `TFQM-50`, and `TFQM-51`.
+- Verified live with Lean 4.33.0 (`lean` exit code `0`, zero warnings) and `#print axioms` audit across all `51` public theorems (`26` in [`ContainerlessFactoringKernel.lean`](../../../../experiments/rsabreak/lean4/ContainerlessFactoringKernel.lean), `19` in [`MajoranaReadoutObstructions.lean`](../005_majorana/lean4/MajoranaReadoutObstructions.lean), `6` in [`ContainerlessSignPushforward.lean`](../004_sign_problem_fermions/lean4/ContainerlessSignPushforward.lean)): zero `sorryAx`, zero `Classical.choice`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`, all axioms strictly within `{propext, Quot.sound}`.
+- Verified live exact integer/rational Python suites [`torus_readout.py`](../../../../experiments/rsabreak/code/tests/torus_readout.py) and [`containerless_frontier_checks.py`](../../../../experiments/rsabreak/code/tests/containerless_frontier_checks.py) (exit `0`) plus scoped Rust replays (`-p engine_majorana --lib kitaev_ring`, `3 passed`; `-p tfqm_fsp --test jordan_wigner_hop_sign`, `1 passed`).
+- Preserved pinned historical verification receipts and Part 2 TFQM DAG counts (`1,026` nodes, `1,034` routes, `1,078` records) unchanged.
+
+Review of this version corrected the directed Majorana bond away from equal hopping and pairing. The exact three-site Pfaffians distinguish hopping alone (0) from pairing alone (14) at the recorded parameters. The revised probability checks validate both retention branches. The factoring and fermion-sign papers now distinguish reflection coefficients from vectors, coordinate bounds from spectral bounds, and the finite identities from open factoring complexity questions.
