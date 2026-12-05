@@ -1,0 +1,92 @@
+=== HANDOFF_PACKET ===
+NODE_ID: N1
+SUPPLIED_TERMS
+• `Data.mainHeight`, `Data.dirCost`, `Data.primeSum`, `Data.jetSize`, `Data.nominalWeight`, `Data.w`: defined in `New/Data/AdmissibleData.lean` and `New/Endgame/ShortAndEnough.lean`.
+• `Data.nominalWeight_mem_Icc`, `Data.nominalWeight_nonneg`, `Data.nominalWeight_le_w_sub`: in `New/Data/Weights.lean`.
+• `lambdaClass_nonneg_and_abs_le`: in `New/Endgame/PrimeError.lean`.
+• `HasLogBound`, `HasLogBound.pos`, `Data.le_of_hasLogBound`, `hasLogUpper_of_le_of_nonneg`: in `New/Data/Magnitudes.lean`.
+• `covolumeSq`, `Data.integral_forms_long`, `Data.exists_family_covolumeSq_le`: in `New/Endgame/LongForms.lean`.
+• Mathlib imports in scope: `Real.log`, `Nat.factorial`, `Finset.sum`, `Finset.Icc`, arithmetic functions, `posPart`.
+• Uncertainty flags: `ArithmeticFunction.vonMangoldt_le_log` is scoped in `ArithmeticFunction`; within `New.Endgame.PrimeError`, `vonMangoldt_le_log` was directly open. We retain explicit access or scoped `grind` rules.
+
+READABLE_LEAN
+```lean
+-- Replacement for ShortAndEnough.lean, line 14: Data.mainHeight_nonneg
+lemma Data.mainHeight_nonneg : 0 ≤ D.mainHeight := by
+  refine mul_nonneg (by positivity) (sum_nonneg fun σ _ => sub_nonneg.2 ?_)
+  set y := D.nominalWeight σ
+  have hp : D.primeSum y σ ≤ y * D.logB := by
+    refine (sum_le_sum fun ν hν => show _ ≤ ite (ν ≤ ⌊D.x₁⌋₊) (2 * D.logX₁ * (y / ν)) 0 by
+      split_ifs with h
+      · exact mul_le_mul
+          (by simp [lambdaClass, chiK, Set.indicator, quadraticCharFun, sub_ite];
+              grind [ArithmeticFunction.vonMangoldt_nonneg, ArithmeticFunction.vonMangoldt_le_log,
+                     (log_le_log (by grind [mem_Icc]) ((Nat.le_floor_iff (exp_pos _).le).1 h)).trans_eq (log_exp _)])
+          (by grw [← nominalWeight_nonneg]; simp [posPart, div_nonneg])
+          (posPart_nonneg _) (by positivity)
+      · grw [div_le_div₀ (Nat.cast_nonneg _) D.le_of_hasLogBound (exp_pos _) (Nat.lt_of_floor_lt (lt_of_not_ge h)).le,
+             (nominalWeight_mem_Icc ..).1]
+        simp).trans ?_
+    refine (sum_ite_le_sum_prefix _).trans ?_
+    simp only [div_eq_mul_inv, ← mul_sum, mul_left_comm y]
+    exact mul_le_mul_of_nonneg_left D.le_of_hasLogBound (D.nominalWeight_nonneg σ)
+  have ho : D.logB ≤ -(P.bigOmega D.s / D.gProd).log := by
+    rw [← log_inv, inv_div, ← log_exp D.logB]
+    exact log_le_log (exp_pos _) D.le_of_hasLogBound
+  exact hp.trans ((mul_le_mul (by linarith [D.nominalWeight_le_w_sub 0 σ]) ho
+    (HasLogBound.pos D).le (Nat.cast_nonneg _)).trans
+    (by simp [jetSize]; linarith [log_natCast_nonneg (D.w 0 σ).factorial]))
+
+-- Replacement for Main.lean, lines 3–24: star_inequality
+lemma star_inequality {P} {D : Data P} : D.m * D.remainder ≤ D.logB^2 * D.budget :=
+  D.exists_family_covolumeSq_le.elim fun n ⟨y, i, big, ⟨δ, index, I⟩, short⟩ => by
+    have d0 : (0 : ℝ) < D.rowDim := mod_cast D.finrank_rows_ne_zero.pos
+    set d := (D.rowDim : ℝ)
+    set L := D.logB * D.budget
+    set E := 4 * L + 10 * log (1 + D.b^2) * D.budget
+    have hn : (n : ℝ) ≤ d := mod_cast Fintype.card_fin n ▸ i.fintype_card_le_finrank
+    have hd : d ≤ 2 * n := by
+      have : 4 / D.b^2 ≤ (2⁻¹ : ℝ) := D.le_of_hasLogBound
+      nlinarith
+    have hE : 0 ≤ E := by
+      have : 0 < D.budget := HasLogBound.pos D
+      have : 0 < L := HasLogBound.pos D
+      have := log_nonneg (by positivity : 1 ≤ 1 + D.b^2)
+      positivity
+    have hLong := integral_forms_long i big I short
+    have h_ineq : n * (D.m * D.remainder) ≤ 2 * (d * E) := by
+      have hH := D.mainHeight_nonneg
+      nlinarith
+    exact (le_of_mul_le_mul_left (b := 2 * E) (by nlinarith) (by linarith)).trans D.le_of_hasLogBound
+```
+
+PACKED_SHORT_AND_ENOUGH_SNIPPET
+```lean
+lemma Data.mainHeight_nonneg:0≤D.mainHeight:=mul_nonneg (by positivity) (sum_nonneg λσ _↦sub_nonneg.2 (by set y:=D.nominalWeight σ;have hp:D.primeSum y σ≤y*D.logB:=(sum_le_sum λν _↦show _≤ite (ν≤⌊D.x₁⌋₊) (2*D.logX₁*(y/ν)) 0 by split_ifs with h;{exact mul_le_mul (by simp[lambdaClass,chiK,Set.indicator,quadraticCharFun,sub_ite];grind[ArithmeticFunction.vonMangoldt_nonneg,ArithmeticFunction.vonMangoldt_le_log,(log_le_log (by grind[mem_Icc]) ((Nat.le_floor_iff (exp_pos _).le).1 h)).trans_eq (log_exp _)]) (by grw[←nominalWeight_nonneg];simp[posPart,div_nonneg]) (posPart_nonneg _) (by positivity)};grw[div_le_div₀ (Nat.cast_nonneg _) D.le_of_hasLogBound (exp_pos _) (Nat.lt_of_floor_lt (lt_of_not_ge h)).le,(nominalWeight_mem_Icc ..).1];simp).trans ((sum_ite_le_sum_prefix _).trans (by simp[div_eq_mul_inv,←mul_sum,mul_left_comm y];exact mul_le_mul_of_nonneg_left D.le_of_hasLogBound (D.nominalWeight_nonneg σ)));have ho:D.logB≤-(P.bigOmega D.s/D.gProd).log:=by rw[←log_inv,inv_div,←log_exp D.logB];exact log_le_log (exp_pos _) D.le_of_hasLogBound;exact hp.trans ((mul_le_mul (by linarith[D.nominalWeight_le_w_sub 0 σ]) ho (HasLogBound.pos D).le (Nat.cast_nonneg _)).trans (by simp[jetSize];linarith[log_natCast_nonneg (D.w 0 σ).factorial]))))
+```
+Length S = 1272.
+Line contribution: (4319 + 1272 + 99) // 100 = 5690 // 100 = 56.
+
+PACKED_NEW_MAIN_SNIPPET
+```lean
+lemma star_inequality{P}{D:Data P}:D.m*D.remainder≤D.logB^2*D.budget:=D.exists_family_covolumeSq_le.elim λn⟨y,i,big,⟨δ,index,I⟩,short⟩↦by have d0:(0:ℝ)<D.rowDim:=mod_cast D.finrank_rows_ne_zero.pos;set d:=(D.rowDim:ℝ);set L:=D.logB*D.budget;set E:=4*L+10*log (1+D.b^2)*D.budget;have hn:(n:ℝ)≤d:=mod_cast Fintype.card_fin n▸i.fintype_card_le_finrank;have hd:d≤2*n:=(by have:4/D.b^2≤(2⁻¹:ℝ):=D.le_of_hasLogBound;nlinarith);have hE:0≤E:=(by have:0<D.budget:=HasLogBound.pos D;have:0<L:=HasLogBound.pos D;have:=log_nonneg (by positivity:1≤1+D.b^2);positivity);have hLong:=integral_forms_long i big I short;have hH:=D.mainHeight_nonneg;exact(le_of_mul_le_mul_left (b:=2*E) (by nlinarith) (by linarith)).trans D.le_of_hasLogBound
+```
+Length M = 716.
+Line contribution: (716 + 99) // 100 = 815 // 100 = 8.
+Projected total = 49301 + 56 + 8 = 49365.
+Delta from frozen total 49372: -7 contest points (target was saving at least 6 points).
+
+FALSIFIER_CHECKS
+1. Floor boundary and tail:
+   • For ν > ⌊D.x₁⌋₊, ν ≥ D.x₁, so y/ν ≤ D.a/D.x₁ ≤ D.nominalWeight (D.placeOfInt (-ν) * σ) by `(nominalWeight_mem_Icc ..).1`. The difference is ≤ 0, hence `(y/ν - nominalWeight)⁺ = 0`.
+   • At ν ≤ ⌊D.x₁⌋₊, `posPart` is bounded by `y/ν`, and `lambdaClass` is bounded by `2 * log ν ≤ 2 * D.logX₁`.
+2. Factor and nonnegativity:
+   • Log-harmonic sum bounded by `D.logB` via `D.le_of_hasLogBound`.
+   • Nonnegativity of `D.mainHeight = D.m * D.k * D.dirCost`: `0 ≤ D.m` and `0 ≤ D.k` are positive, and each term in `dirCost` is `jetSize (w 0 σ) - primeSum (nominalWeight σ) σ ≥ y * logB - y * logB = 0`.
+3. Sign of (n - d) * H and positivity before cancellation:
+   • `n ≤ d` gives `n - d ≤ 0`, so `(n - d) * H ≤ 0` since `H ≥ 0`.
+   • `d * (H - 3L) ≤ n * (H - R + L) + 2δ` implies `n * R ≤ (n - d) * H + (n + 3d) * L + 2δ ≤ 0 + (n + 3d) * L + 2δ ≤ d * E ≤ 2 * n * E`.
+   • Since `n > 0` (from `(1 - 4/b^2) * d ≤ n` and `d > 0`), we cancel `n` directly via `le_of_mul_le_mul_left`, obtaining `R ≤ 2 * E ≤ D.logB^2 * D.budget`.
+   • Tested with `n < d`: if `n = 0.99 * d`, `(n - d) * H ≤ 0` holds strictly whenever `H > 0`, retaining the upper bound on `n * R`.
+4. Verification status: LEAN_4_35_UNRUN. All steps rely on exact pinned hypotheses and Mathlib 4.35 rules.
+=== END_HANDOFF_PACKET ===

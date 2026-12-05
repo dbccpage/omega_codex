@@ -113,3 +113,5 @@ python3 -B experiments/riemann_hypo/code/python/measure_grh_source.py
 ```
 
 For continuing the remaining open engineering and analytic research steps across free web-chat frontier models at zero API cost, follow [`FREE_MODEL_PROMPT_DAG.md`](FREE_MODEL_PROMPT_DAG.md).
+
+[Node 1 prompt packets and free API trial](node_1/README.md)
