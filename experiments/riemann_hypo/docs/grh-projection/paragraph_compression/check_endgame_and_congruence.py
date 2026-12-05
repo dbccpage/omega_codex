@@ -10,7 +10,7 @@ Implements Milestone M3 (F09 / IC-4):
   and zero binary `/` integer divisions).
 - Verifies all 11 required IC-4 check IDs covering Target 1 (`SeesawEndgameCompression.lean`),
   Target 2 (`CongruenceProgressionCompression.lean`), non-mutating `grh-compact` Route 1A patch
-  and 100-column leaderboard score audit in a dedicated non-`/tmp` `0o700` scratch directory,
+  and 100-column leaderboard score audit in a private temporary directory,
   and frozen `lean4/grh-compact/src` Git tree custody (`6d1a5e54c90781060c3af73ccf28e1ff3e733569`).
 """
 
@@ -34,7 +34,7 @@ import shutil
 import subprocess
 import sys
 from typing import Callable, Iterator
-import uuid
+import tempfile
 
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
@@ -100,24 +100,9 @@ def compute_git_source_tree(directory: Path) -> bytes:
 
 @contextmanager
 def isolated_scratch_dir(prefix: str) -> Iterator[Path]:
-    """Allocate a 0o700 scratch directory strictly under ~/.gemini/jetski/scratch/teamwork_tmp."""
-    jetski_root = Path.home().joinpath(".gemini", "jetski")
-    if jetski_root.is_dir():
-        base_dir = jetski_root.joinpath("scratch", "teamwork_tmp")
-    else:
-        base_dir = Path.home().joinpath(".cache", "omega_codex_grh_scratch")
-    base_dir.mkdir(parents=True, exist_ok=True, mode=0o700)
-    scratch = base_dir.joinpath(f"{prefix}_{os.getpid()}_{uuid.uuid4().hex[:10]}")
-    scratch.mkdir(parents=False, exist_ok=False, mode=0o700)
-    os.chmod(scratch, 0o700)
-    resolved = scratch.resolve()
-    if str(resolved).startswith("/tmp") or resolved.is_relative_to(REPO_ROOT):
-        shutil.rmtree(scratch, ignore_errors=True)
-        raise RuntimeError(f"Disallowed scratch path location: {resolved}")
-    try:
-        yield scratch
-    finally:
-        shutil.rmtree(scratch, ignore_errors=True)
+    """Keep the staged patch outside the source tree and clean up on every exit."""
+    with tempfile.TemporaryDirectory(prefix=f"{prefix}_") as directory:
+        yield Path(directory)
 
 
 def primes_up_to(limit: int) -> list[int]:
