@@ -1522,7 +1522,7 @@
     },
     {
       "projection": "code/rust/src/engine/engine_contracts/corpus/contract_canonical_definitions/os/primitive_difference.yaml",
-      "sha256": "4e9f68ba7fe80e76bdf4891be3e6875cb9de3df7e1549730df3ef56b2f97a4fa",
+      "sha256": "9eea87455d1cea2d6b32fe8c3fe4b859f097e526789a21515e56dd906553c30b",
       "disposition": "RECONCILIATION_REQUIRED"
     },
     {
@@ -2252,7 +2252,7 @@
     },
     {
       "projection": "code/rust/src/engine/engine_contracts/corpus/contract_canonical_definitions/rust/primitive_difference.yaml",
-      "sha256": "4e9f68ba7fe80e76bdf4891be3e6875cb9de3df7e1549730df3ef56b2f97a4fa",
+      "sha256": "9eea87455d1cea2d6b32fe8c3fe4b859f097e526789a21515e56dd906553c30b",
       "disposition": "RECONCILIATION_REQUIRED"
     },
     {

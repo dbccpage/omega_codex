@@ -1,8 +1,8 @@
 //! Witnessed Difference Programme (WDP): exact rational and integer finite checks.
 //!
-//! Port of `code/python/src/wdp/` (core modules and `chapters/`), made on 2026-11-12.
-//! The Python packages `wdp.genesis_bridges`, `wdp.quantum_supplements`, and
-//! `wdp.standalone_calculi` are ported separately and are not part of this module.
+//! Port of `code/python/src/wdp/` (core modules and `chapters/`), made on 2026-11-12,
+//! consolidated together with `genesis_bridges` and `standalone_calculi` directly under
+//! `code/rust/wdp/`. `wdp.quantum_supplements` lives under physics and is re-exported on the root crate.
 //!
 //! Arithmetic is exact: `num_rational::BigRational` for Python `Fraction`, and integer
 //! types elsewhere. No API takes or returns a float. Python's `Accepted`/`Refused` is
@@ -19,12 +19,14 @@ pub mod core_types;
 pub mod digest;
 pub mod discrete_gauge_and_topology;
 pub mod genesis_and_sn;
+pub mod genesis_bridges;
 pub mod linalg;
 pub mod observer_completion;
 pub mod obstruction;
 pub mod quantum_foundations;
 pub mod rejection_and_compression;
 pub mod sameness_and_refinement;
+pub mod standalone_calculi;
 pub mod swap_coherence;
 pub mod witness;
 

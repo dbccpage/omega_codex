@@ -68,7 +68,7 @@ structures, optimization/projection solvers.
 Folder / scope: `*` (Physics & WDP)
 
 Canonical crates: `engine_quantum_physics`, `omega_qed`,
-`omega_general_relativity`, `omega_mub`, `engine_majorana`, `engine_wdp`,
+`omega_general_relativity`, `omega_mub`, `engine_majorana`, `engine_wdp` (at `wdp/`),
 `lggr_derivations`, `lggr_evaluation` (unified with `epk`)
 
 Responsibility: Finite QM, MUB6 covers, QED, discrete GR, Majorana, WDP/LGGR/EPK
