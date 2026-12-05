@@ -263548,9 +263548,9 @@ lean4/TfqmAuth/lean-toolchain	lean		no-direct-reference
 lean4/TfqmBornReadout/lake-manifest.json	lean		no-direct-reference		
 lean4/TfqmBornReadout/lakefile.toml	lean		no-direct-reference		
 lean4/TfqmBornReadout/lean-toolchain	lean		no-direct-reference		
-lean4/TfqmChshNorm/lake-manifest.json	lean		no-direct-reference		
-lean4/TfqmChshNorm/lakefile.toml	lean		no-direct-reference		
-lean4/TfqmChshNorm/lean-toolchain	lean		no-direct-reference		
+fm/lean/TfqmChshNorm/lake-manifest.json	lean		no-direct-reference		
+fm/lean/TfqmChshNorm/lakefile.toml	lean		no-direct-reference		
+fm/lean/TfqmChshNorm/lean-toolchain	lean		no-direct-reference		
 lean4/TfqmEverettSources/lake-manifest.json	lean		no-direct-reference		
 lean4/TfqmEverettSources/lakefile.toml	lean		no-direct-reference		
 lean4/TfqmEverettSources/lean-toolchain	lean		no-direct-reference		

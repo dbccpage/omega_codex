@@ -2053,3 +2053,6 @@ lean4/LGGR/lake-manifest.json	fm/lean/LGGR/lake-manifest.json	5d1810c0cc597b21df
 lean4/LGGR/lean-toolchain	fm/lean/LGGR/lean-toolchain	025e59548e48cf71f2744154e2890beefe30a258	companion_moved
 lean4/LGGR/README.md	fm/lean/LGGR/README.md	60ac5744a05b3dbfbca7c876048a67a1e50460cf	companion_moved
 lean4/OmegaCodexEschaton/README.md	fm/lean/OmegaCodexEschaton/README.md	cdc3f71935d8e5e085080ccb95cc75b1c465a441	companion_moved
+lean4/TfqmChshNorm/lake-manifest.json	fm/lean/TfqmChshNorm/lake-manifest.json	755ceb518a90492b9c0a5cab01695e52fdec6806	companion_moved
+lean4/TfqmChshNorm/lakefile.toml	fm/lean/TfqmChshNorm/lakefile.toml	b2ae38ac9d0851f0e117e34c18598d7138adf94d	companion_moved
+lean4/TfqmChshNorm/lean-toolchain	fm/lean/TfqmChshNorm/lean-toolchain	a6aff065db2882c535684f8c5bcd4f16e9a23915	companion_moved
