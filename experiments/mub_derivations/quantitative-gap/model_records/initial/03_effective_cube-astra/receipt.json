@@ -1,0 +1,30 @@
+{
+  "prompt": "03_effective_cube",
+  "provider": "https://api.openai.com/v1",
+  "requested_model": "gpt-6.2-astra",
+  "reasoning_effort": "max",
+  "prompt_sha256": "15233aed8bfa93e939850669e1279208429aebdd9a4276bb6ca7a4c19f161611",
+  "request_sha256": "e5d246ed75fab15d5e3114fe10ee7f41e64dc18782f4d00998d2ee5e7a99d494",
+  "started_utc": "2026-12-05T02:27:33.533930+00:00",
+  "state": "incomplete",
+  "response_id": "resp_01ceb353449e9256006b13769cd72887d2b7cfa42684c0e0a1",
+  "returned_model": "gpt-6.2-astra",
+  "usage": {
+    "input_tokens": 395,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 24576,
+    "output_tokens_details": {
+      "reasoning_tokens": 22192
+    },
+    "total_tokens": 24971
+  },
+  "answer_sha256": "888113a9b7d0e911c2670e4f9362931e66d50541b10b678757aaaf0222072199",
+  "finished_utc": "2026-12-05T02:35:17.844718+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "prompt": "02_triple_agreement",
+  "provider": "https://api.openai.com/v1",
+  "requested_model": "gpt-6.2-astra",
+  "reasoning_effort": "max",
+  "prompt_sha256": "6c0bebbcebbebd64e41cbfc7e923151de6294c46b469d42fe20d9788c3ec08f1",
+  "request_sha256": "0b54655bf2f4b473657389f6a062c1eaf55be1caa910f9469b5edce9478e25fb",
+  "started_utc": "2026-12-05T02:28:03.841600+00:00",
+  "state": "incomplete",
+  "response_id": "resp_02077406be551904006b1376b4d3e887d2ab96deaa1b8cdcb7",
+  "returned_model": "gpt-6.2-astra",
+  "usage": {
+    "input_tokens": 418,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 24576,
+    "output_tokens_details": {
+      "reasoning_tokens": 24576
+    },
+    "total_tokens": 24994
+  },
+  "finished_utc": "2026-12-05T02:35:50.185166+00:00"
+}

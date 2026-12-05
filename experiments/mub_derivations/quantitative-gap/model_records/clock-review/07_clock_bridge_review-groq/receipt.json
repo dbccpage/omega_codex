@@ -1,0 +1,15 @@
+{
+  "prompt": "07_clock_bridge_review",
+  "provider": "https://api.groq.com/openai/v1",
+  "requested_model": "openai/gpt-oss-120b",
+  "reasoning_effort": "low",
+  "prompt_sha256": "92512e58fb25d6b091acb854ac889fb6672605bc30c9699c277825ffa64a3c07",
+  "request_sha256": "795dbea2a2ad8dbd756e14b0852ccd703aff57dd04cc6db0668ebe1e5da2935c",
+  "started_utc": "2026-12-05T02:40:08.018330+00:00",
+  "state": "completed",
+  "response_id": "chatcmpl-b1e350bd-79a7-42f9-bcca-0da1adade3ef",
+  "returned_model": "openai/gpt-oss-120b",
+  "finish_reason": "stop",
+  "answer_sha256": "bd5915e19b91db7210a37e345b565e3ac406e412155d7c44e23d50ff268eeba3",
+  "finished_utc": "2026-12-05T02:40:16.721115+00:00"
+}
