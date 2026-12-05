@@ -262429,14 +262429,10 @@ fm/lean/Math/Analysis/L1ReplicaScale.lean	lean	pascal-case	no-direct-reference
 fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/Analysis/L1SignedPermutationGauge.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean	lean	pascal-case	no-direct-reference		
-fm/lean/LGGR/.gitignore	lean		no-direct-reference		
 fm/lean/ProofChecks/LGGR/CheckAxioms.lean	lean	pascal-case	no-direct-reference		
 fm/lean/LGGRPrimitiveDifference.lean	lean	pascal-case	direct-reference	DER-24288,DER-24289,DER-24290,DER-24291,DER-24677,DER-24679	category-theory,chain-complexes,elementary-number-theory,formal-verification,order-theory,relational-structures,sets-and-relations
-fm/lean/LGGR/README.md	lean		no-direct-reference		
 fm/lean/LGGR/WorldLGGRWitness.lean	lean	pascal-case	no-direct-reference		
-fm/lean/LGGR/lake-manifest.json	lean		no-direct-reference		
 fm/lean/LGGR/lakefile.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/LGGR/lean-toolchain	lean		no-direct-reference		
 fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/Combinatorics/LinkCensus.lean	lean	pascal-case	direct-reference	DER-708	enumeration,graph-theory,relational-structures
 fm/lean/Math/Algebra/LocalGlobalObstruction.lean	lean	pascal-case	direct-reference	DER-13,DER-14,DER-15,DER-27,DER-30,OWE-09	algebraic-topology,category-theory,chain-complexes,functional-analysis,graph-theory,group-theory,linear-algebra,optimization,relational-structures
@@ -262487,7 +262483,6 @@ fm/lean/OmegaCodexEschaton/PointedOccurrence.lean	lean	pascal-case	direct-refere
 fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean	lean	pascal-case	direct-reference	DER-102	category-theory,relational-structures
 fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean	lean	pascal-case	direct-reference	DER-01	group-theory,relational-structures
 fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean	lean	pascal-case	direct-reference	DER-01	group-theory,relational-structures
-fm/lean/OmegaCodexEschaton/README.md	lean		no-direct-reference		
 fm/lean/OmegaCodexEschaton/ReadingFClasses.lean	lean	pascal-case	direct-reference	DER-16534,OWE-6191	discrete-optimization,formal-verification,relational-structures
 fm/lean/Math/InformationTheory/RelativeCompression.lean	lean	pascal-case	direct-reference	OWE-3568	information-theory,sets-and-relations
 fm/lean/OmegaCodexEschaton/RelativeCompressionCompat.lean	lean	pascal-case	direct-reference	OWE-3568	information-theory,sets-and-relations
@@ -262974,17 +262969,16 @@ fm/lean/ProofChecks/TaggedCarrier.lean	lean	pascal-case	direct-reference	DER-709
 fm/lean/TensorComposition.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/Tensor/TensorCompositionBoundary.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorCoordinates.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorCountermodelCones.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorCountermodelEmbeddings.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorCountermodelWitnesses.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorCountermodelCones.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorCountermodelEmbeddings.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorCountermodelWitnesses.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorEffectCone.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorEffectOrder.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorHiddenCoordinates.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorHiddenCoordinates.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorMeasurements.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorOperationalCone.lean	lean	pascal-case	no-direct-reference		
-lean4/TensorPartialTranspose.lean	lean	pascal-case	no-direct-reference		
+fm/lean/TensorPartialTranspose.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TensorReachability.lean	lean	pascal-case	no-direct-reference		
-fm/lean/ProofChecks/Tfqm/.gitattributes	lean		no-direct-reference		
 fm/lean/Tfqm/AdditiveCharacter.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/Tfqm/AdmissionFloor.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Tfqm/AdmitCore.lean	lean	pascal-case	no-direct-reference		
@@ -263517,8 +263511,6 @@ fm/lean/Math/Tfqm/WorldResidualGrowth.lean	lean	pascal-case	no-direct-reference
 fm/lean/Tfqm/WorldWGOCSealedRefusal.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/MUB/Tfqm/ZeroRelVariety.lean	lean	pascal-case	no-direct-reference		
-fm/lean/Studies/majorana_claim_oracle.py	lean		no-direct-reference		
-fm/lean/Studies/provenance.md	lean		no-direct-reference		
 lean4/Tfqm/qm_compose_monoidal_structure.md	lean		no-direct-reference		
 lean4/Tfqm/qm_continuum_non_promotion.md	lean		no-direct-reference		
 lean4/Tfqm/qm_gellmann_decoherence_matrix.md	lean		no-direct-reference		
@@ -263535,7 +263527,6 @@ lean4/Tfqm/qm_u1_torsion_exclusion.md	lean		no-direct-reference
 lean4/Tfqm/qm_wave6_completion_axiom_audit.md	lean		no-direct-reference		
 lean4/Tfqm/qm_wave7_completion.md	lean		no-direct-reference		
 lean4/Tfqm/qm_wave7_completion_axiom_audit.md	lean		no-direct-reference		
-fm/lean/Studies/test_majorana_boundary.py	lean		no-direct-reference		
 fm/lean/TfqmAuth/Omega/AuthorizationComparison.lean	lean	pascal-case	no-direct-reference		
 fm/lean/TfqmAuth/Omega/lake-manifest.json	lean		no-direct-reference		
 fm/lean/TfqmAuth/Omega/lakefile.toml	lean		no-direct-reference		
@@ -263546,9 +263537,6 @@ lean4/TfqmAuth/lean-toolchain	lean		no-direct-reference
 lean4/TfqmBornReadout/lake-manifest.json	lean		no-direct-reference		
 lean4/TfqmBornReadout/lakefile.toml	lean		no-direct-reference		
 lean4/TfqmBornReadout/lean-toolchain	lean		no-direct-reference		
-fm/lean/TfqmChshNorm/lake-manifest.json	lean		no-direct-reference		
-fm/lean/TfqmChshNorm/lakefile.toml	lean		no-direct-reference		
-fm/lean/TfqmChshNorm/lean-toolchain	lean		no-direct-reference		
 lean4/TfqmEverettSources/lake-manifest.json	lean		no-direct-reference		
 lean4/TfqmEverettSources/lakefile.toml	lean		no-direct-reference		
 lean4/TfqmEverettSources/lean-toolchain	lean		no-direct-reference		
