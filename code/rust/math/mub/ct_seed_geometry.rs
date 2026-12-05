@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 //! Replay the 16 chart-containment inequalities of CWT seed 2312 on exact rationals.
-#[path = "../ct_center_sides.rs"]
+#[path = "ct_center_sides.rs"]
 mod ct_center_sides;
-#[path = "../ct_side_continuation.rs"]
+#[path = "ct_side_continuation.rs"]
 mod ct_side_continuation;
 
 use num_bigint::BigInt;

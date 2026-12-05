@@ -7,11 +7,17 @@
 //!
 //! AuthorityEffect: None.
 
+#[path = "quaternionic_circles.rs"]
 pub mod circles;
+#[path = "quaternionic_circles_compact_cover.rs"]
 pub mod circles_compact_cover;
+#[path = "quaternionic_fixed_pair.rs"]
 pub mod fixed_pair;
+#[path = "quaternionic_pairs.rs"]
 pub mod pairs;
+#[path = "quaternionic_pluecker_kernel.rs"]
 pub(crate) mod pluecker_kernel;
+#[path = "quaternionic_regular.rs"]
 pub mod regular;
 
 #[cfg(test)]
@@ -1026,7 +1032,7 @@ pub(crate) fn axrows_box24(x: &[[Box24; 4]; 6]) -> Vec<Vec<Box24>> {
 #[cfg(test)]
 pub(crate) fn verification_package_root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../kits/one-equator-three-axes")
+        .join("../../../../experiments/mub_derivations/kits/one-equator-three-axes")
 }
 
 #[cfg(test)]

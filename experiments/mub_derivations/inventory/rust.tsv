@@ -51,44 +51,52 @@ code/rust/math/lie_theory/tests/twisted_abelian_algebra.rs	source text	2	MUB	c57
 code/rust/math/linear_algebra/exact_field/involution.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	c4ab12b36d4b24a33c9d121ec078a223c4b417827ff22919049cc6ca9e964dba	-	-
 code/rust/math/linear_algebra/exact_ldlt.rs	source text	8	mub	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	2a926f6e59b74e34dc681b6c64ec590566ecf90abededcdbfc73b90da512bb66	-	-
 code/rust/math/mub/agreement.rs	dedicated code or tests	-	-	working tree	eb748729a01245e5650efaf37f7c7b6efdfaf750ca510c44e99239108f552e76	-	-
-code/rust/math/mub/archive_io.rs	dedicated code or tests	3	mub	working tree	5e475b4b4ba0ab8680f68c55494cf2b50c93e9b21de5a7c3a786fe309eb06aa6	-	-
+code/rust/math/mub/archive_io.rs	dedicated code or tests	3	mub	working tree	e351204dc23ce4c9f0d698a36d2535d2445ee7e98348604499ea91c6421e822b	-	-
 code/rust/math/mub/balanced_words.rs	dedicated code or tests	1	two-circulant	working tree	9c5d2092349431f0728461687d7b00df71deb501570ac7a9fbe532c898ba0212	-	-
-code/rust/math/mub/center_locus.rs	dedicated code or tests	4	mub	working tree	e2270d0caba9bf7bd39428daeb1e52b53209a5212dced10bb87b24bf450fd402	-	-
+code/rust/math/mub/center_locus.rs	dedicated code or tests	4	mub	working tree	cdd65950ce60a713297d34dcfd7691f5603dec94e04a9f86408d698dcc40853a	-	-
+code/rust/math/mub/classification_records.rs	dedicated code or tests	35	two-circulant	working tree	cd74d8184379149e19a47702519b6ae3200901e0d728d5a61134e21fcff36029	-	-
+code/rust/math/mub/cli.rs	dedicated code or tests	17	mub	working tree	e5ccd5f69bc2032f07ff9c326a51cc387abdded5290e1171ca89a9cb18f543bf	-	-
+code/rust/math/mub/ct_center_sides.rs	dedicated code or tests	-	-	working tree	f1113977d183aae3d6114f69d7a3ec196e028b5583392666d30344b6d716d1c4	-	-
+code/rust/math/mub/ct_seed_geometry.rs	dedicated code or tests	-	-	working tree	8cc095b8f495396a8c3a39556564a1af59a73bec3350c600b19757d406121cad	-	-
+code/rust/math/mub/ct_side_continuation.rs	dedicated code or tests	-	-	working tree	aa4ee193aade75237cff96fe3d83c61a1f9ee01d065ce2ce89c3da702c5daef6	-	-
 code/rust/math/mub/cube_fibers.rs	dedicated code or tests	-	-	working tree	42ff80021f1a6d7a25bd613c4dbfa4ee28b9e4baea9843c05282918e3a8278f8	-	-
-code/rust/math/mub/exceptional_corners.rs	dedicated code or tests	-	-	working tree	c56c5494f15dbeba0fefbfed834811917311b71fe06b1e7fcc73c8d4ed7faae5	-	-
-code/rust/math/mub/family_bounds.rs	dedicated code or tests	108	mub	working tree	6819468df7ed6d6d7eff3f5a798c830e170c3e1a9bab3f5deb8706c0bc6a6e0c	-	-
-code/rust/math/mub/family_bounds/boundary.rs	dedicated code or tests	14	MUB	working tree	c1b2ddbaacc07cb9f766c1360181b322a1b27fb834a61110d4bb292bb0e97982	-	-
-code/rust/math/mub/family_bounds/chart.rs	dedicated code or tests	194	MUB	working tree	738a63ffb6006565095ecacf5c82f7ccef854f4506827d645684855278aad791	-	-
-code/rust/math/mub/family_bounds/fixed_int.rs	dedicated code or tests	-	-	working tree	3cefb048e206b622c39d0576ef040d5dd167d28ec427040e40886ec37ca02efc	-	-
-code/rust/math/mub/family_bounds/gram.rs	dedicated code or tests	-	-	working tree	2dfe107516af548ba8b3aec536183cfe53deabe2eb373e2d2deecc7b55eb9d5c	-	-
-code/rust/math/mub/family_bounds/maximum.rs	dedicated code or tests	2059	MUB	working tree	c4bed9b4f1db955aca4bfb79a7ac1fa5f69f9083fd8039ecdef033ace5dba103	-	-
-code/rust/math/mub/family_bounds/minimum.rs	dedicated code or tests	797	MUB	working tree	cf2657217610b8ae15fd8e668741bd8d6628a2ea8e9d645bc086c60d01d695f5	-	-
-code/rust/math/mub/frame_potential.rs	dedicated code or tests	1	frame potential	working tree	3e0dc5e8cb2136926d0e8be5a2342546a5ed3b4884b5fa3d2067bd72c4ec7fbb	-	-
-code/rust/math/mub/isolated_locus.rs	dedicated code or tests	1085	mub	working tree	f7528570f8b8222e8f2929ad2ffe7e4d01efb1798e2036a2f185c368f5aff058	-	-
-code/rust/math/mub/isolated_wall.rs	dedicated code or tests	1	MUB	working tree	0d76e8c74dc2af9e98d27936c258dd4fa62b61a727ca077ff9f79a879e609f60	-	-
+code/rust/math/mub/cube_fibers_lean.rs	dedicated code or tests	2	MUB	working tree	2ac0117ee2673a6e01775ac7350037bf65d0d6d37dcfdec8a8b7fbe5b8cc625f	-	-
+code/rust/math/mub/exceptional_corners.rs	dedicated code or tests	438	frame_potential	working tree	d6cb0c3bbcd7419dd34624db097e9067f7071de750e7e4cffd12d53f85e9de1f	-	-
+code/rust/math/mub/family_bounds.rs	dedicated code or tests	116	mub	working tree	074c49da16ec8f4ba2a99577842c9fa2a61077fd5125cf63f8e1a3476ca5071b	-	-
+code/rust/math/mub/family_bounds_boundary.rs	dedicated code or tests	14	MUB	working tree	c1b2ddbaacc07cb9f766c1360181b322a1b27fb834a61110d4bb292bb0e97982	-	-
+code/rust/math/mub/family_bounds_chart.rs	dedicated code or tests	194	MUB	working tree	738a63ffb6006565095ecacf5c82f7ccef854f4506827d645684855278aad791	-	-
+code/rust/math/mub/family_bounds_fixed_int.rs	dedicated code or tests	-	-	working tree	3cefb048e206b622c39d0576ef040d5dd167d28ec427040e40886ec37ca02efc	-	-
+code/rust/math/mub/family_bounds_gram.rs	dedicated code or tests	-	-	working tree	2dfe107516af548ba8b3aec536183cfe53deabe2eb373e2d2deecc7b55eb9d5c	-	-
+code/rust/math/mub/family_bounds_maximum.rs	dedicated code or tests	2059	MUB	working tree	9dc1cbc644927a995839cba78a5cc5b368d20ddd5d4d8d533ed01eb0c9be564a	-	-
+code/rust/math/mub/family_bounds_minimum.rs	dedicated code or tests	797	MUB	working tree	6b6811b9c27f0a888d2aa3c79ad6be4ca85c48277e42f51c863301bd28439a07	-	-
+code/rust/math/mub/family_bounds_sample.rs	dedicated code or tests	9	MUB	working tree	e954cb0bd413661dbae3909bd5e0a96960d8200a20f59b35e4464d804ea2b034	-	-
+code/rust/math/mub/frame_potential.rs	dedicated code or tests	1	frame potential	working tree	33f304a42b871cafccc0e84bbd16f607d374b1efeaa131ce3dc0436adf237d87	-	-
+code/rust/math/mub/interval_lean.rs	dedicated code or tests	6	mub	working tree	b9346a9f6d7cd174accdee6869ed49174578d28662a53b02c5572a493af5db9c	-	-
+code/rust/math/mub/isolated_locus.rs	dedicated code or tests	1085	mub	working tree	35676d4259256300358736522711508b4d8661dae444d7b75ef5f92ec65a96a9	-	-
+code/rust/math/mub/isolated_wall.rs	dedicated code or tests	1	MUB	working tree	552780fdfc59d6c87286e67f692bccc4abf106ae688199d95db0d996a92b0a83	-	-
 code/rust/math/mub/jaswal_appendix_a2.rs	dedicated code or tests	4	Szöllősi	working tree	8b98d803a67f9c0bf601063e6ec5c5d01e5e0a14d49153677a3766dd0141f2bd	-	-
-code/rust/math/mub/lib.rs	dedicated code or tests	1	mutually unbiased	working tree	6034aaee7dd7c593cce0491677132e625052b63d9d5bc445e2f6067078c23fad	-	-
+code/rust/math/mub/lib.rs	dedicated code or tests	1	mutually unbiased	working tree	4155473646ce34b2c63c8f515cc68f2b74a4f41f79d8e6cfd81c721a4fd1b1d2	-	-
+code/rust/math/mub/n6_cover_cli.rs	dedicated code or tests	15	mub	working tree	0a8c0d4de590efe19c639bc4244c45e551b1fb516bfcb5a531d4b2438628064b	-	-
+code/rust/math/mub/n6_cover_lib.rs	dedicated code or tests	2	MUB	working tree	6172e384d22c021dbad438570b4a0a6f2afb9c5c5bb79de9cee48d181ee57939	-	-
+code/rust/math/mub/n6_cover_tree.rs	dedicated code or tests	939	MUB	working tree	7919dac9efcd43c406c509afd5389d6460001ed47a481052c898ecbef0dade3d	-	-
+code/rust/math/mub/n6_dita_torus_global.rs	dedicated code or tests	3	MUB	working tree	4550073e4a1760fdae8f010dd9bf8e399155d70907b03607dfcc2cd92ada7cb2	-	-
+code/rust/math/mub/n6_hadamard.rs	dedicated code or tests	2	MUB	working tree	43f387cee727a52f17e79d71443ea868b3d42a685ac9de317b49ce0f41de8a03	-	-
+code/rust/math/mub/n6_interval.rs	dedicated code or tests	-	-	working tree	122d6f19b08f6f09673ebd054dea741f86916f491adf60099f732ec0380cf0fd	-	-
 code/rust/math/mub/openai_bridge.rs	dedicated code or tests	1	MUB	working tree	d3385ff4d4eecd4121035410a6dd51c8bcac7e553dbe002e31929501b6e16a52	-	-
+code/rust/math/mub/product_ceilings.rs	dedicated code or tests	-	-	working tree	71f249dcbb57bc0773a8e0308339a2fe6f68cbf64089cda9a2a3cfbe26cd273d	-	-
+code/rust/math/mub/published_deposit.rs	dedicated code or tests	4	mub	working tree	3a848a9d0bf3bfe42d83d48f1713509aef608b1444ad034c89f6db307f9707d1	-	-
 code/rust/math/mub/published_ratios.rs	dedicated code or tests	353	mub	working tree	08901153b7ddeccc1e14e116c46eedf212c952992d44c6b896f09d38e5357e8e	-	-
-code/rust/math/mub/quaternionic_obstructions/circles.rs	dedicated code or tests	-	-	working tree	6f40e84e25f7e213233eb442c6a002db6c5b6956fbed20ad088f9c6b089590e6	-	-
-code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs	dedicated code or tests	2234	MUB	working tree	670de232915e1f7d799151ccb40e8260636589a6b7c51d42b919cb25b202e707	-	-
-code/rust/math/mub/quaternionic_obstructions/fixed_pair.rs	dedicated code or tests	6	mub	working tree	153f26a0280b1a92d3157f8f164277def678adb2f295b692ed2002372c6f7ea4	-	-
-code/rust/math/mub/quaternionic_obstructions/mod.rs	dedicated code or tests	1	MUB	working tree	fbf3b8f6e6e011555937f3ab3231c7590c1786b450b7416da71f552a187956c5	-	-
-code/rust/math/mub/quaternionic_obstructions/pairs.rs	dedicated code or tests	-	-	working tree	bd8b357baf06370ac308faf8d66d2b684377bf50493b8e32944b5f99fe749b2b	-	-
-code/rust/math/mub/quaternionic_obstructions/pluecker_kernel.rs	dedicated code or tests	-	-	working tree	4f41ae2f7098800e9b7f54e6d24013cc56988e4a3ec8135e094d6a9930964c3a	-	-
-code/rust/math/mub/quaternionic_obstructions/regular.rs	dedicated code or tests	51	MUB	working tree	4753498fefa7afa470bbbff81ed35066ea833999445f8914addba26b942bfce8	-	-
+code/rust/math/mub/quadrant.rs	dedicated code or tests	-	-	working tree	02a8f7a9786242e96a4b297a9d7332d9262ee8a36bfc2dac5888b44fd057dfac	-	-
+code/rust/math/mub/quaternionic_circles.rs	dedicated code or tests	-	-	working tree	6f40e84e25f7e213233eb442c6a002db6c5b6956fbed20ad088f9c6b089590e6	-	-
+code/rust/math/mub/quaternionic_circles_compact_cover.rs	dedicated code or tests	2389	MUB	working tree	5a9d28b52fc089864bf2abe081fe1d810aea432dbb2aec998ed85778cdb037d6	-	-
+code/rust/math/mub/quaternionic_fixed_pair.rs	dedicated code or tests	6	mub	working tree	153f26a0280b1a92d3157f8f164277def678adb2f295b692ed2002372c6f7ea4	-	-
+code/rust/math/mub/quaternionic_obstructions.rs	dedicated code or tests	1	MUB	working tree	2c6cdbfdb20e65f5eb7274d3cc7aa87f48c9889707e3b8b7c326e14e458ca60f	-	-
+code/rust/math/mub/quaternionic_pairs.rs	dedicated code or tests	-	-	working tree	bd8b357baf06370ac308faf8d66d2b684377bf50493b8e32944b5f99fe749b2b	-	-
+code/rust/math/mub/quaternionic_pluecker_kernel.rs	dedicated code or tests	-	-	working tree	4f41ae2f7098800e9b7f54e6d24013cc56988e4a3ec8135e094d6a9930964c3a	-	-
 code/rust/math/mub/quaternionic_quartet.rs	dedicated code or tests	-	-	working tree	1a7d1f6f1488dd0b78eb9d9138031119b2386b899b1a95c0bc583918181f5eff	-	-
-code/rust/math/mub/t1_center_gram.rs	dedicated code or tests	263	mub	working tree	2fb8f5d90c546d023f88e9ead75342e29b526e6916dfa0136818806c4cb87f95	-	-
-code/rust/math/mub/tests/cube_fibers_lean.rs	dedicated code or tests	2	MUB	working tree	d2582c096e0e513404979156da46676f7ac8710b8c3601144d96ae3ab8f0e771	-	-
-code/rust/math/mub/tests/interval_lean.rs	dedicated code or tests	6	mub	working tree	b9346a9f6d7cd174accdee6869ed49174578d28662a53b02c5572a493af5db9c	-	-
-code/rust/math/mub/tests/published_deposit.rs	dedicated code or tests	4	mub	working tree	3a848a9d0bf3bfe42d83d48f1713509aef608b1444ad034c89f6db307f9707d1	-	-
+code/rust/math/mub/quaternionic_regular.rs	dedicated code or tests	51	MUB	working tree	4753498fefa7afa470bbbff81ed35066ea833999445f8914addba26b942bfce8	-	-
+code/rust/math/mub/t1_center_gram.rs	dedicated code or tests	263	mub	working tree	b5b972e895436b36d32135a3676efb62a62509f57bc9dd745ee607c632389379	-	-
 code/rust/math/mub/two_circulant.rs	dedicated code or tests	49	two_circulant	working tree	ae8f26586ade11675a64cad6d7bec738515403684132662fa672c197ee19ccd6	-	-
-code/rust/math/mub_n6_cover/src/bin/mub_n6_cover.rs	named module	15	mub	working tree	39764908faee66ab6f982de5afb7a2ce723ebae6ce8613099369f60ab6de0413	-	-
-code/rust/math/mub_n6_cover/src/cover_tree.rs	named module	939	MUB	working tree	4ba4e4c3ee380d8513c08de8a41285c29c78bb32913ec77cedfc12aacd88fd67	-	-
-code/rust/math/mub_n6_cover/src/dita_torus_global.rs	named module	3	MUB	working tree	9cdc86751c09fad8cf398d9641a3cce53ccfc45966d95aab9cdc25f6399cd215	-	-
-code/rust/math/mub_n6_cover/src/hadamard.rs	named module	2	MUB	working tree	43f387cee727a52f17e79d71443ea868b3d42a685ac9de317b49ce0f41de8a03	-	-
-code/rust/math/mub_n6_cover/src/interval.rs	named module	-	-	working tree	122d6f19b08f6f09673ebd054dea741f86916f491adf60099f732ec0380cf0fd	-	-
-code/rust/math/mub_n6_cover/src/lib.rs	named module	2	MUB	working tree	e32c854399c4f063bc12a852315d747cd455ec6d350e13b68025f5f2009ea33c	-	-
 code/rust/math/number_theory/character_sums.rs	source text	11	MUB	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48	DER-11517.rust_modules	dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-0.map.json#L22|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-0.map.json#L23|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-0.map.json#L24|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-0.map.json#L324|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-0.map.json#L367|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-1.map.json#L21|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-1.map.json#L22|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-1.map.json#L23|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-1.map.json#L24|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-1.map.json#L281|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-2.map.json#L26|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-2.map.json#L30|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-2.map.json#L512|dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-2.map.json#L557
 code/rust/math/number_theory/cyclotomic.rs	shared arithmetic dependency	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	2ea11a78b4b813b58ba968e046fc5cf51ba2176eaeba7177fab19e2036f5aebf	-	dag/derivations/integration/dita_torus_replay/current_sources.json#L52|dag/derivations/integration/dita_torus_replay/current_sources.json#L53|dag/derivations/integration/dita_torus_replay/replay.omega-mub.json#L44|dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json#L33
 code/rust/math/number_theory/cyclotomic120.rs	source text	3	MUB	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c	-	-

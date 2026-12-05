@@ -47,3 +47,9 @@ cargo test --release --locked --offline --manifest-path code/rust/Cargo.toml -p 
 lake build MUB
 cargo test --release --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub_math --test interval_lean -- --ignored
 ```
+
+The directory also contains the independent exact cover verifier. Its library and
+CLI use the `n6_*.rs` files and the manifest in [n6_cover](n6_cover/Cargo.toml).
+Run its tests with `cargo test --locked --manifest-path code/rust/Cargo.toml -p mub_n6_cover`.
+For a self-contained Cargo distribution of the cover verifier, use the
+[standalone package](../../../../experiments/mub_derivations/code/rust/mub_n6_cover).

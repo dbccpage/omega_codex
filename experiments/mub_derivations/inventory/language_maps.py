@@ -39,12 +39,12 @@ def inventories():
             collection = path[len(EXPERIMENT) + 1:].split("/")[0]
             role = {"code": "Program interface and parity checks", "inventory": "Program inventories",
                     "archive": "Archived source"}.get(collection, collection)
+        elif path.startswith("code/rust/math/mub/n6_"):
+            role = "Dimension-six cover verifier"
         elif path.startswith("code/rust/math/mub/"):
             role = "Repository MUB mathematics and certificate tests"
         elif path.startswith("code/rust/sciences/physics/quantum_physics/mub/"):
             role = "Repository physics, native controls and command line"
-        elif path.startswith("code/rust/math/mub_n6_cover/"):
-            role = "Dimension-six cover verifier"
         elif path in lean:
             role = lean[path]
         elif path in rust:
