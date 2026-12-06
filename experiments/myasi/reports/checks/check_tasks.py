@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import itertools
 from collections import defaultdict
-from pathlib import Path
 
 
 def conflict_edges(tasks):
@@ -339,19 +338,15 @@ def main():
     lines.append("tag_fail %d" % tag_fail)
     # equality_systems counts oriented + triple + partial + 5 c5 edges + c5 family + swapped
     # graphs_n4_chi is a separate family (undirected graphs n<=4), not added into oriented.
-    lines.append(
-        "all_assertions_passed %s"
-        % (len(mismatches) == 0 and inh_fail == 0 and tag_fail == 0)
-    )
+    passed = not (mismatches or inh_fail or tag_fail)
+    lines.append("all_assertions_passed %s" % passed)
     if mismatches:
         lines.append("MISMATCHES:")
         for item in mismatches:
             lines.append(repr(item))
-    text = "\n".join(lines) + "\n"
-    out_path = str(Path(__file__).resolve().with_name("check_tasks_results.txt"))
-    with open(out_path, "w", encoding="utf-8") as fh:
-        fh.write(text)
-    print(text)
+    print("\n".join(lines))
+    if not passed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

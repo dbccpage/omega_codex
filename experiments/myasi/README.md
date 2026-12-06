@@ -2,7 +2,7 @@
 
 MYASI is a proposal for a staged witness machine. MSS-N is the whole Minimal Symbol System. S(0), S(1), … is its witness tower. At each stage the machine either removes a witnessed obstruction or records a witnessed structure. A repair the current glyphs can already express stays at that stage. Only a forced enlargement advances the stage.
 
-The archive read for this folder does not contain a universe-maximum. The design target is the strongest machine those recorded obstructions still permit. `AuthorityEffect: None`. Nothing in this folder has landed in `dag/`, root `lean4/`, or `code/rust/`. A finding counts only after that landing, with a receipt. See `experiments/README.md`.
+The archive read for this folder does not contain a universe-maximum. The design tests one machine against those recorded obstructions. `AuthorityEffect: None`. Nothing in this folder has landed in `dag/`, root `lean4/`, or `code/rust/`. A finding counts only after that landing, with a receipt. See `experiments/README.md`.
 
 This folder is a probe. `myasi.py` is a one-step machine. It recomputes finite checks. It does not update its own evaluator and it does not authorize the next demand.
 
@@ -38,8 +38,8 @@ On 2026-12-06 the Python script printed `myasi checks passed`. `lean` 4.33.0, co
 | `myasi.py` | Exact finite checks and one step |
 | `test_myasi.py` | Falsifiers for those checks |
 | `Myasi.lean` | Init-only statements for the same finite facts |
-| [`reports/README.md`](reports/README.md) | Faithful-report theorem, finite checks, and Lean status. Not a DAG landing. |
+| [`reports/README.md`](reports/README.md) | Faithful-report theorem, finite checks, and Lean status. |
 
 ## Authority
 
-`authority_effect` on every receipt is the string `None`. `authorized` stays false. `proposal_is_execution` stays false. A local pass, a joint witness, a supplied judge flag, and an executed check are four separate fields.
+`authority_effect` on every receipt is the string `None`. `authorized` stays false. `proposal_is_execution` stays false. The receipt records a local pass, a joint witness, and whether the caller requested execution of the accepted finite replay. The judge flag is supplied with the request.

@@ -17,7 +17,7 @@ Structure assumed until a counterexample removes it:
 
 **Lemma (pairwise edges are the whole obstruction).** Fix ρ: C → R. There exists a decoder δ(task, value) → answer such that δ(t, ρ(c)) = n_t(c) for every task t and every c in dom(t) if and only if ρ is a proper colouring of G.
 
-Proof. If a--b is an edge and ρ(a) = ρ(b), some t puts both in its domain with n_t(a) ≠ n_t(b), so no function δ(t, ·) can return both answers. Conversely, if ρ is proper and c, c' lie in dom(t) with ρ(c) = ρ(c'), then c and c' are not adjacent, so n_t(c) = n_t(c'). Equality is transitive, so every candidate in dom(t) with report value v has one common answer. Set δ(t, v) to that answer (default if none). A third candidate cannot break this: any failure is already a disagreeing pair on one task, i.e. an edge. There is no non-pairwise obstruction.
+Proof. If a--b is an edge and ρ(a) = ρ(b), some t puts both in its domain with n_t(a) ≠ n_t(b), so no function δ(t, ·) can return both answers. Conversely, if ρ is proper and c, c' lie in dom(t) with ρ(c) = ρ(c'), then c and c' are not adjacent, so n_t(c) = n_t(c'). Equality is transitive, so every candidate in dom(t) with report value v has one common answer. Set δ(t, v) to that answer on realized pairs. A third candidate cannot break this: any failure is already a disagreeing pair on one task, i.e. an edge. There is no non-pairwise obstruction.
 
 **Lemma (fibres).** Let r: C → R₀, with fibres the nonempty preimages F_v = r⁻¹(v). Let ρ: C → R be a proper colouring. Then r = f ∘ ρ for some f if and only if the sets ρ(F_v) are pairwise disjoint. Cross-edges between fibres need no extra colours: disjoint palettes already give them distinct ρ values. Edges inside a fibre are exactly the edges of the induced subgraph G[F_v].
 

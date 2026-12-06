@@ -9,7 +9,7 @@ has landed in `dag/`, root `lean4/`, or `code/rust/`.
 Candidates are finite. A task has a domain and one required answer on that
 domain. The report depends only on the candidate. The decoder is told the task,
 the report value, and the coding scheme. It is not told which candidate
-occurred. Two candidates are adjacent when one shared task demands unequal
+occurred. A decoder is required only on realized task/report pairs. Two candidates are adjacent when one shared task demands unequal
 answers.
 
 A decoder exists exactly when the report is a proper colouring of that conflict
@@ -33,13 +33,20 @@ capacity 1.
 These runs are finite. They are not a proof for every larger graph.
 
 - `checks/orchestrator_check.py` compared two chromatic-number methods on all
-  33868 labelled graphs with at most 6 vertices, on all 2131019 induced
-  subgraphs, and on all 6706158 fibre partitions. Mismatches: 0. Runtime:
-  146.637 seconds. Result file: `checks/orchestrator_results.txt`.
+  33,868 labelled graphs with at most six vertices and on 2,131,019
+  graph/subset pairs. It checked the fused and tag constructions on 6,706,158
+  graph/partition pairs. The independent brute-force refinement search covers
+  at most four vertices. The saved log reports zero mismatches. Its
+  `subset_backtrack_checks_n_le_4` label and scope line understate the subset
+  coverage, which runs through six vertices. See `checks/orchestrator_results.txt`.
 - `checks/check_tasks.py` compared task decoders with a separate colouring
   search. Mismatches: 0, including the five-cycle (0 proper 2-colourings out of
   32) and 1098 inherited-report pairs on graphs with at most 4 vertices.
   Result file: `checks/check_tasks_results.txt`.
+
+From this directory, run `python checks/orchestrator_check.py` and
+`python checks/check_tasks.py`. Both print their findings and return a failure
+status if they find a mismatch.
 
 ## Lean
 
@@ -52,7 +59,8 @@ files with exit code 0. Neither file imports Mathlib. Neither file contains
   corollaries depend only on `propext`. Log: `lean/lean_compile.txt`.
 - `lean/ReportObstruction.lean`: `family_decoder_necessary` depends on no
   axioms. `family_decoder_sufficient` depends on `propext`, `Classical.choice`,
-  and `Quot.sound`. The cycle facts and the four-vertex fibre split depend only
+  and `Quot.sound`. This Lean statement builds a total decoder for a shared
+  answer type with a supplied default. The cycle facts and the four-vertex fibre split depend only
   on `propext`.
 
 The general identity "least report width equals chromatic number" and the

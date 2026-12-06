@@ -24,7 +24,7 @@ The conflict graph is the undirected simple graph G with vertex set C and an edg
 
 Retaining an existing total report r: C → R means that ρ(x) = ρ(y) implies r(x) = r(y). Equivalently, there is a function g such that r = g ∘ ρ: the value r(c) is recoverable from ρ(c) alone, with no further look at c. Equivalently, the fibres of r are assigned pairwise disjoint palettes of report values. In the tag scheme, r is not recovered from the tag: the decoder is given the pair (r(c), τ(c)) together with t, and the quantity minimised is |τ(C)|.
 
-These restrictions are necessary for the equalities. If the report were allowed to depend on the task, each task could be served by its own separation and the cost would not be χ(G). If the decoder were told c itself, a constant report would do. If retention only meant that r was stored beside ρ, the cost would be the maximum in (3), not the sum in (2). If one counted unused declared symbols, the minimum would not be well-defined.
+These restrictions are necessary for the equalities. If the report were allowed to depend on the task, each task could be served by its own separation and the cost would not be χ(G). If the decoder were told c itself, a constant report would do. If retention only meant that r was stored beside ρ, the cost would be the maximum in (3), not the sum in (2). A fixed declared codomain can include unused symbols, so its size need not equal the minimum realized width.
 
 Empty candidate set: if C = ∅, the empty function has empty image, there are no tasks with a nonempty domain to satisfy, and all three minima below are 0. The rest of the note treats the formulae in that case as the empty sum and the maximum of the empty family of positive integers, both read as 0. For nonempty C every nonempty edgeless induced subgraph has chromatic number 1, not 0.
 
@@ -50,7 +50,7 @@ Proof. (i) ⇒ (ii). Suppose n_t(a) ≠ n_t(b) but ρ(a) = ρ(b) = s. Then d(t, 
 
 (ii) ⇒ (iii). If {a,b} is an edge of G, the definition of G supplies a task t with a, b ∈ C_t and n_t(a) ≠ n_t(b). Clause (ii) forces ρ(a) ≠ ρ(b).
 
-(iii) ⇒ (i). Define d(t, s) as follows. If some candidate of C_t receives the value s under ρ, choose one such candidate c_0 and set d(t, s) = n_t(c_0). This does not depend on the choice: if c_1 ∈ C_t also has ρ(c_1) = s and if n_t(c_1) ≠ n_t(c_0), then {c_0, c_1} would be an edge of G with both ends the same colour, contradicting (iii). If no candidate of C_t receives s, set d(t, s) to an arbitrary symbol; that input never occurs for task t. For every c ∈ C_t one then has d(t, ρ(c)) = n_t(c), because c itself is an admissible choice of c_0.
+(iii) ⇒ (i). Define d(t, s) as follows. If some candidate of C_t receives the value s under ρ, choose one such candidate c_0 and set d(t, s) = n_t(c_0). This does not depend on the choice: if c_1 ∈ C_t also has ρ(c_1) = s and if n_t(c_1) ≠ n_t(c_0), then {c_0, c_1} would be an edge of G with both ends the same colour, contradicting (iii). If no candidate of C_t receives s, leave d(t, s) undefined. That input never occurs for task t. For every c ∈ C_t one then has d(t, ρ(c)) = n_t(c), because c itself is an admissible choice of c_0.
 
 Thus a task-independent report works if and only if it is a proper colouring of the conflict graph, and the decoder reads the unique answer that the task assigns to the colour class inside C_t. Partial domains are already accounted for: only pairs inside a common C_t can form an edge, and the decoder is obliged only on C_t.
 
@@ -94,7 +94,7 @@ Auxiliary criterion. Such a d exists if and only if, for every fibre F, the rest
 
 Proof of the criterion. Suppose d exists, F is a fibre, and {a,b} is an edge of G[F]. Then r(a) = r(b) = y, say, and some task t has a, b ∈ C_t with n_t(a) ≠ n_t(b). If τ(a) = τ(b) = s, then d(t, y, s) would have to equal both answers. So τ(a) ≠ τ(b). Thus τ|F is a proper colouring of G[F].
 
-Conversely, suppose each restriction τ|F is a proper colouring of G[F]. Define d(t, y, s) as follows. If y is not in r(C), or if no candidate c ∈ C_t has r(c) = y and τ(c) = s, assign an arbitrary symbol. Otherwise choose one such c_0 and set d(t, y, s) = n_t(c_0). The choice does not matter: any other c_1 ∈ C_t with the same r-value and the same tag lies in the same fibre F = F_y, and if n_t(c_1) ≠ n_t(c_0) then {c_0, c_1} would be an edge of G[F] with equal τ-colours. For an arbitrary c ∈ C_t, the triple (t, r(c), τ(c)) selects a class inside which n_t is constant and contains c, so d returns n_t(c).
+Conversely, suppose each restriction τ|F is a proper colouring of G[F]. Define d(t, y, s) as follows. For each realized triple, choose a candidate c_0 ∈ C_t with r(c_0) = y and τ(c_0) = s, and set d(t, y, s) = n_t(c_0). Leave unrealized triples undefined. The choice does not matter: any other c_1 ∈ C_t with the same r-value and the same tag lies in the same fibre F = F_y, and if n_t(c_1) ≠ n_t(c_0) then {c_0, c_1} would be an edge of G[F] with equal τ-colours. For an arbitrary c ∈ C_t, the triple (t, r(c), τ(c)) selects a class inside which n_t is constant and contains c, so d returns n_t(c).
 
 Edges that run between different fibres never constrain τ. Their endpoints already have different r-values, so the decoder sees different triples even when the tags coincide.
 

@@ -8,9 +8,6 @@ from __future__ import annotations
 
 import json
 import time
-from pathlib import Path
-
-OUT = str(Path(__file__).resolve().with_name("orchestrator_results.txt"))
 
 
 def chi_dp_choice(n: int, adj: list[int]) -> tuple[list[int], list[int]]:
@@ -289,7 +286,6 @@ def main() -> None:
 
     for n in range(0, 7):
         parts = partitions(n)
-        subset_limit = True
         for bits, adj in graphs(n):
             graphs_checked += 1
             dp, choice = chi_dp_choice(n, adj)
@@ -305,13 +301,12 @@ def main() -> None:
                 if br != dp[full]:
                     brute_mismatches += 1
                     samples.append(f"brute n={n} bits={bits} br={br} dp={dp[full]}")
-            if subset_limit:
-                for mask in range(1 << n):
-                    subset_checks += 1
-                    if chi_backtrack(n, adj, mask) != dp[mask]:
-                        subset_mismatches += 1
-                        if len(samples) < 10:
-                            samples.append(f"sub n={n} bits={bits} mask={mask}")
+            for mask in range(1 << n):
+                subset_checks += 1
+                if chi_backtrack(n, adj, mask) != dp[mask]:
+                    subset_mismatches += 1
+                    if len(samples) < 10:
+                        samples.append(f"sub n={n} bits={bits} mask={mask}")
             # cache one exact coloring per nonempty mask from the DP witness
             cached: dict[int, list[tuple[int, int]]] = {}
             for part in parts:
@@ -345,10 +340,7 @@ def main() -> None:
                         nb ^= lb
                         if u > v and (bindex[u], tag[u]) == (bindex[v], tag[v]):
                             separated_tag = False
-                tag_used = 0
-                for b in part:
-                    if dp[b] > tag_used:
-                        tag_used = dp[b]
+                tag_used = len(set(tag))
                 if (not images_ok) or (not separated_fused) or offset != expect:
                     fibre_mismatches += 1
                     if len(samples) < 10:
@@ -373,7 +365,7 @@ def main() -> None:
         "graphs_checked": graphs_checked,
         "expected_graphs": 33868,
         "full_mismatches_dp_vs_backtrack": mismatches,
-        "subset_backtrack_checks_n_le_4": subset_checks,
+        "subset_backtrack_checks_n_le_6": subset_checks,
         "subset_mismatches": subset_mismatches,
         "brute_colorings_n_le_4": brute_checks,
         "brute_mismatches": brute_mismatches,
@@ -388,15 +380,21 @@ def main() -> None:
         "chi_of_two_edges": 2,
         "runtime_seconds": elapsed,
         "samples": samples,
-        "scope": "All labelled simple graphs on n<=6. Subset backtrack and refining brute force on n<=4. Not a universal proof.",
+        "scope": "All labelled simple graphs and induced subsets on n<=6. Refining brute force on n<=4.",
     }
     # bell numbers check
     summary["partitions_n"] = {str(n): len(partitions(n)) for n in range(0, 7)}
     lines.append(json.dumps(summary, indent=2))
-    text = "\n".join(lines) + "\n"
-    with open(OUT, "w", encoding="utf-8") as fh:
-        fh.write(text)
-    print(text)
+    print("\n".join(lines))
+    if (
+        graphs_checked != summary["expected_graphs"]
+        or mismatches
+        or subset_mismatches
+        or brute_mismatches
+        or fibre_mismatches
+        or tag_mismatches
+    ):
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

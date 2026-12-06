@@ -505,7 +505,7 @@ theorem single_edge_two (u v : Nat) (huv : u ≠ v) :
     ∃ c : Fin 5 → Fin 2, Proper (OneEdge u v) c :=
   ⟨colorOne u, colorOne_proper u v huv⟩
 
-theorem single_edge_not_one (u v : Nat) (hu : u < 5) (hv : v < 5) (huv : u ≠ v) :
+theorem single_edge_not_one (u v : Nat) (hu : u < 5) (hv : v < 5) (_huv : u ≠ v) :
     ¬ ∃ c : Fin 5 → Fin 1, Proper (OneEdge u v) c := by
   intro hex
   cases hex with

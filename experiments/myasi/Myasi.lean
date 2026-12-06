@@ -90,8 +90,14 @@ structure Receipt where
   before : Bool
   after : Bool
   judgeSameReport : Bool
+  splitFiber : Bool
 
 def dischargeAccepted (r : Receipt) : Bool :=
-  decide (r.move = Move.discharge) && r.before && !r.after && !r.judgeSameReport
+  decide (r.move = Move.discharge) && r.before && !r.after &&
+    !(r.judgeSameReport && r.splitFiber)
+
+example : dischargeAccepted ⟨.discharge, true, false, true, false⟩ = true := by decide
+
+example : dischargeAccepted ⟨.discharge, true, false, true, true⟩ = false := by decide
 
 end Myasi
