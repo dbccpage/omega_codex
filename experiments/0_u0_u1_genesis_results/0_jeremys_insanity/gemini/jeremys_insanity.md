@@ -1,7 +1,7 @@
 # Jeremy's Insanity: Designing a Containerless Universe From Scratch
 
-> **Version:** `v0.6` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
-> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3`, Prompts 2–10 across `DeepSeek`, `Batch 2`, and `Batch 3`, and Self-Prompts 1–4 audited against `DeepSeek` and `Nemotron`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
+> **Version:** `v0.7` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
+> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3`, Prompts 2–10 across `DeepSeek`, `Batch 2`, and `Batch 3`, and Self-Prompts 1–4 audited against `DeepSeek`, `Nemotron`, and `FUGU`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
 
 ---
 
@@ -173,19 +173,19 @@ For an unstructured finite map $q : X \to P$ and target $f : X \to Y$, $K = \max
    - Discrete Complementarity (`compSys`, `no_adaptive_strategy_recovers_both_complementary_bits`, `compSys_resolves_single_bit_at_horizon_one`): every action measuring one bit erases the complementary bit, ruling out any depth-`t` adaptive strategy recovering both `(z, x)` from a single prepared state `(z, x, none)` while resolving one bit cleanly at horizon `1`.
 3. **Global No-Go Beyond Local Fibers — Integer CHSH & `H¹(C₃)` vs. `H¹(path) = 0` (`§8`):**
    - Exact integer CHSH (`finite_chsh_bound`, `sumWeighted_chshTerm_decomp`, `pr_box_no_global_distribution`, `pr_box_locally_consistent`): every nonnegative integer distribution over `Bool⁴` stays inside `[-2·W, +2·W]`, barring the locally consistent `(1, 1, 1, -1)` PR-box table (`4·M ≤ 2·M`) without rational/floating assumptions.
-   - 3-Cycle Cohomology vs. Path Integration (`cycle3Delta`, `cycle3_coboundary_even`, `cycle3_all_true_not_coboundary`, contrasted with `path_every_1cochain_is_coboundary` and `path_cochain_determined_by_diff_and_offset`): every 1-cochain on the 3-path integrates constructively (`H¹(path) = 0`), whereas on the 3-cycle `(true, true, true)` is an even-parity obstruction (`H¹(C₃) ≠ 0`).
+   - Complete 3-Cycle Cohomology vs. Path Integration (`cycle3Delta`, `cycle3_coboundary_iff_even`, `cycle3_all_true_not_coboundary`, `cycle3_single_defect_not_coboundary`, contrasted with `path_every_1cochain_is_coboundary` and `path_cochain_determined_by_diff_and_offset`): every 1-cochain on the 3-path integrates constructively (`H¹(path) = 0`), while `d` lies in `im(cycle3Delta)` iff its XOR sum around `C₃` vanishes (covering both `(true, true, true)` and single-edge defect `(true, false, false)`).
 4. **Unified Receipt, Coalition Horizons & Concrete Toys (`§9`):**
-   - `EpistemicOutcome` with checked mutual exclusivity (`epistemic_obstructed_rules_out_resolved`), unified multi-observer horizon bridge (`coalitionSys`, `coalition_sameReportTree_of_each_observer`, `coalition_obstructed_if_each_observer_blind`), instantiated on a **physics complementarity toy** (`physicsOneCopyObstructed`, `physicsSingleObservableResolved`) and **agentic AI memory/horizon toys** (`agenticSmallMemObstructed`, `agenticAdequateMemResolved`, `agenticHorizonObstructed`, `agenticHorizonResolvedOnStart`).
+   - `EpistemicOutcome` with checked mutual exclusivity (`epistemic_obstructed_rules_out_resolved`), unified multi-observer horizon bridge (`coalitionSys`, `coalition_sameReportTree_of_each_observer`, `coalition_obstructed_if_each_observer_blind`), explicit witness showing single-observer `Obstruction` across every `i` does NOT obstruct coalition resolution (`single_observer_obstructed_does_not_block_coalition_resolved`), instantiated on a **physics complementarity toy** (`physicsOneCopyObstructed`, `physicsSingleObservableResolved`) and **agentic AI memory/horizon/file-world toys** (`agenticSmallMemObstructed`, `agenticAdequateMemResolved`, `agenticHorizonObstructed`, `agenticHorizonResolvedOnStart`, plus `agentWorldSys`: `agentFilenameSelfCheckable`, `agentContentNeedsExternalLift`, `agentContentResolvedAfterExternalLift`).
 
 ---
 
-## 5. Kernel-Verified Core Lean 4 Implementation (`v0.6`)
+## 5. Kernel-Verified Core Lean 4 Implementation (`v0.7`)
 
-The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** with zero warnings and only core Lean (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice` across all `56` public theorems: `26` depend on no axioms, `13` depend on `[propext]`, `1` depends on `[Quot.sound]`, and `16` depend on `[propext, Quot.sound]`):
+The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** with zero warnings and only core Lean (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice` across all `59` public theorems: `26` depend on no axioms, `15` depend on `[propext]`, `1` depends on `[Quot.sound]`, and `17` depend on `[propext, Quot.sound]`):
 
 ```lean
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.6)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.7)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -1289,6 +1289,29 @@ theorem path_every_1cochain_is_coboundary (d : Bool × Bool) :
   refine ⟨fun i => match i.val with | 0 => false | 1 => d1 | _ => Bool.xor d1 d2, ?_⟩
   cases d1 <;> cases d2 <;> rfl
 
+/-- Complete `H¹(C₃; ℤ/2)` characterization: a 1-cochain `d : Bool × Bool × Bool`
+    lies in the image of `cycle3Delta` iff its XOR sum around the 3-cycle vanishes. -/
+theorem cycle3_coboundary_iff_even (d : Bool × Bool × Bool) :
+    (∃ f : Fin 3 → Bool, cycle3Delta f = d) ↔
+      Bool.xor (Bool.xor d.1 d.2.1) d.2.2 = false := by
+  constructor
+  · rintro ⟨f, rfl⟩
+    exact cycle3_coboundary_even f
+  · rcases d with ⟨d0, d1, d2⟩
+    intro hEven
+    refine ⟨fun i => match i.val with | 0 => false | 1 => d0 | _ => Bool.xor d0 d1, ?_⟩
+    cases d0 <;> cases d1 <;> cases d2 <;>
+    first
+    | rfl
+    | (exfalso; exact Bool.noConfusion hEven)
+
+/-- Corollary (FUGU Prompt 3 single-edge defect): `(true, false, false)` is not a coboundary on `C₃`. -/
+theorem cycle3_single_defect_not_coboundary :
+    ¬ ∃ f : Fin 3 → Bool, cycle3Delta f = (true, false, false) := by
+  intro hEx
+  have hFalse := (cycle3_coboundary_iff_even (true, false, false)).mp hEx
+  exact Bool.noConfusion hFalse
+
 /-! ## 9. Unified Epistemic Outcome and Physics / Agentic AI Toy Instances (Self-Prompt 4) -/
 
 /-- Either a constructive depth-`horizon` adaptive strategy resolving `need` on all states `X`,
@@ -1411,6 +1434,46 @@ theorem coalition_obstructed_if_each_observer_blind {X : Type u} {A : Type v} {n
   epistemic_obstructed_rules_out_resolved x y
     (coalition_sameReportTree_of_each_observer step F (horizon + 1) hBlind) hNeed
 
+/-- Direct refutation of FUGU Prompt 4's single-observer `obstructed` branch:
+    every observer `i` in `jointFam` sees an individual `Obstruction`, yet the
+    horizon-0 coalition strategy resolves `obsNeed` cleanly. -/
+theorem single_observer_obstructed_does_not_block_coalition_resolved :
+    (∀ i : Fin 2, ∃ _ : Obstruction (ReportTask.mk (jointFam.rep i) obsNeed), True) ∧
+    ∃ strat : AdaptiveStrategy Unit ((i : Fin 2) → Bool) Bool 0,
+      ∀ x : Fin 3, evalStrategy (coalitionSys (fun s _ => s) jointFam) strat x = obsNeed x := by
+  refine ⟨joint_adequate_while_each_observer_obstructed.1, ?_⟩
+  refine ⟨.decide (fun r => Bool.and (Bool.not (r 0)) (r 1)), ?_⟩
+  intro x
+  rcases x with ⟨k, hk⟩
+  match k with
+  | 0 | 1 | 2 => rfl
+  | _ + 3 => omega
+
+/-- Agentic AI Toy (FUGU Model 2, wired into `EpistemicOutcome`): state `(fnameOk, contentOk)`
+    where observing the first bit makes filename claims self-checkable (`resolved`),
+    hidden content requires an external witness lift (`obstructed`), and adjoining the
+    second observer channel resolves content at horizon `0`. -/
+def agentWorldSys : DynamicSystem (Bool × Bool) Unit Bool where
+  rep := Prod.fst
+  step := fun s _ => s
+
+def agentFilenameSelfCheckable :
+    EpistemicOutcome agentWorldSys 0 Prod.fst :=
+  EpistemicOutcome.resolved (.decide id) (fun _ => rfl)
+
+def agentContentNeedsExternalLift :
+    EpistemicOutcome agentWorldSys 0 Prod.snd :=
+  EpistemicOutcome.obstructed (false, false) (false, true)
+    ⟨rfl, fun _ => trivial⟩
+    (by decide)
+
+def agentWithExternalWitness : ObserverFamily (Bool × Bool) 2 (fun _ => Bool) where
+  rep := fun i s => match i.val with | 0 => s.1 | _ => s.2
+
+def agentContentResolvedAfterExternalLift :
+    EpistemicOutcome (coalitionSys (fun s (_ : Unit) => s) agentWithExternalWitness) 0 Prod.snd :=
+  EpistemicOutcome.resolved (.decide (fun r => r 1)) (fun _ => rfl)
+
 end JeremysInsanity
 ```
 
@@ -1437,7 +1500,7 @@ Before opening the existing Lean modules to compare what already lives in `omega
 
 ## 7. Claim Hygiene Summary
 
-1. **What `v0.6` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and `56` public theorems (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice`) covering containerless `(X, D, Z)` countermodels, static/dynamic/gluing obstructions, `LawfulLift` anti-cheat (`retract_iff`, `zeroCost_surj`, `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `forget_rep`), `HasCapacity` + constructive `fin_pigeonhole` + `cantor_no_surjection`, multi-observer `SharedCore` / `JointAdequate` / 3-patch cyclic monodromy (`pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_no_inhabited_carrier`), `SameReportTree` ↔ `obsTrajectory` equivalence, `AdaptiveStrategy` horizon separation and `compSys` irreversible complementarity, exact integer CHSH (`finite_chsh_bound`, `pr_box_no_global_distribution`), `H¹(C₃)` vs. `H¹(path) = 0` (`path_every_1cochain_is_coboundary`), and `EpistemicOutcome` + `coalition_obstructed_if_each_observer_blind` on finite physics and agentic AI toy models.
+1. **What `v0.7` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and `59` public theorems (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice`) covering containerless `(X, D, Z)` countermodels, static/dynamic/gluing obstructions, `LawfulLift` anti-cheat (`retract_iff`, `zeroCost_surj`, `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `forget_rep`), `HasCapacity` + constructive `fin_pigeonhole` + `cantor_no_surjection`, multi-observer `SharedCore` / `JointAdequate` / 3-patch cyclic monodromy (`pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_no_inhabited_carrier`), `SameReportTree` ↔ `obsTrajectory` equivalence, `AdaptiveStrategy` horizon separation and `compSys` irreversible complementarity, exact integer CHSH (`finite_chsh_bound`, `pr_box_no_global_distribution`), complete `cycle3_coboundary_iff_even` vs. `H¹(path) = 0`, and `EpistemicOutcome` + `single_observer_obstructed_does_not_block_coalition_resolved` + `agentWorldSys` lift triad on finite physics and agentic AI toy models.
 2. **What it does not support:** Empirical claims about real frontier LLMs or physical quantum hardware beyond the declared finite toy models, comparison against existing repository Lean modules (still deferred until Section 6 design choices settle), or domain theorems in `experiments/riemann_hypo`.
-3. **Narrowest defensible claim:** Auditing both `DeepSeek` and `Nemotron` responses against core Lean 4 mechanizes `(What: Cap/Stage, When: AdaptiveStrategy/obsTrajectory, By Whom: ObserverFamily/SharedCore/Terms)` with checked mutual exclusivity, inhabited-carrier guards, and `0` `Classical.choice` without an external viewer.
-4. **Next test needed:** Review `v0.6` alongside GLM `v2` (and any GLM Revision 3 reply), settle Section 6 / `D1–D16`, rebuild `.tex`/`.pdf`, and execute the Peek-Day bridge comparison against `fm/lean/`, `atlas/archive/000_genesis/`, `experiments/riemann_hypo`, and `experiments/projection_obstruction/projection_obstruction_primitive_difference_walk`.
+3. **Narrowest defensible claim:** Auditing `DeepSeek`, `Nemotron`, and `FUGU` responses against core Lean 4 mechanizes `(What: Cap/Stage, When: AdaptiveStrategy/obsTrajectory, By Whom: ObserverFamily/SharedCore/Terms)` with checked coalition exclusivity, complete `H¹(C₃)` even-parity characterization, external-witness-lift separation, and `0` `Classical.choice` without an external viewer.
+4. **Next test needed:** Review `v0.7` alongside GLM `v2` (and any GLM Revision 3 reply), settle Section 6 / `D1–D16`, rebuild `.tex`/`.pdf`, and execute the Peek-Day bridge comparison against `fm/lean/`, `atlas/archive/000_genesis/`, `experiments/riemann_hypo`, and `experiments/projection_obstruction/projection_obstruction_primitive_difference_walk`.

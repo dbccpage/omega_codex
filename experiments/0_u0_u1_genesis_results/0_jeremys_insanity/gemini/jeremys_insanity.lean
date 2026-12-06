@@ -1,5 +1,5 @@
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.6)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.7)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -1103,6 +1103,29 @@ theorem path_every_1cochain_is_coboundary (d : Bool × Bool) :
   refine ⟨fun i => match i.val with | 0 => false | 1 => d1 | _ => Bool.xor d1 d2, ?_⟩
   cases d1 <;> cases d2 <;> rfl
 
+/-- Complete `H¹(C₃; ℤ/2)` characterization: a 1-cochain `d : Bool × Bool × Bool`
+    lies in the image of `cycle3Delta` iff its XOR sum around the 3-cycle vanishes. -/
+theorem cycle3_coboundary_iff_even (d : Bool × Bool × Bool) :
+    (∃ f : Fin 3 → Bool, cycle3Delta f = d) ↔
+      Bool.xor (Bool.xor d.1 d.2.1) d.2.2 = false := by
+  constructor
+  · rintro ⟨f, rfl⟩
+    exact cycle3_coboundary_even f
+  · rcases d with ⟨d0, d1, d2⟩
+    intro hEven
+    refine ⟨fun i => match i.val with | 0 => false | 1 => d0 | _ => Bool.xor d0 d1, ?_⟩
+    cases d0 <;> cases d1 <;> cases d2 <;>
+    first
+    | rfl
+    | (exfalso; exact Bool.noConfusion hEven)
+
+/-- Corollary (FUGU Prompt 3 single-edge defect): `(true, false, false)` is not a coboundary on `C₃`. -/
+theorem cycle3_single_defect_not_coboundary :
+    ¬ ∃ f : Fin 3 → Bool, cycle3Delta f = (true, false, false) := by
+  intro hEx
+  have hFalse := (cycle3_coboundary_iff_even (true, false, false)).mp hEx
+  exact Bool.noConfusion hFalse
+
 /-! ## 9. Unified Epistemic Outcome and Physics / Agentic AI Toy Instances (Self-Prompt 4) -/
 
 /-- Either a constructive depth-`horizon` adaptive strategy resolving `need` on all states `X`,
@@ -1224,6 +1247,46 @@ theorem coalition_obstructed_if_each_observer_blind {X : Type u} {A : Type v} {n
         ∀ s : X, evalStrategy (coalitionSys step F) strat s = need s :=
   epistemic_obstructed_rules_out_resolved x y
     (coalition_sameReportTree_of_each_observer step F (horizon + 1) hBlind) hNeed
+
+/-- Direct refutation of FUGU Prompt 4's single-observer `obstructed` branch:
+    every observer `i` in `jointFam` sees an individual `Obstruction`, yet the
+    horizon-0 coalition strategy resolves `obsNeed` cleanly. -/
+theorem single_observer_obstructed_does_not_block_coalition_resolved :
+    (∀ i : Fin 2, ∃ _ : Obstruction (ReportTask.mk (jointFam.rep i) obsNeed), True) ∧
+    ∃ strat : AdaptiveStrategy Unit ((i : Fin 2) → Bool) Bool 0,
+      ∀ x : Fin 3, evalStrategy (coalitionSys (fun s _ => s) jointFam) strat x = obsNeed x := by
+  refine ⟨joint_adequate_while_each_observer_obstructed.1, ?_⟩
+  refine ⟨.decide (fun r => Bool.and (Bool.not (r 0)) (r 1)), ?_⟩
+  intro x
+  rcases x with ⟨k, hk⟩
+  match k with
+  | 0 | 1 | 2 => rfl
+  | _ + 3 => omega
+
+/-- Agentic AI Toy (FUGU Model 2, wired into `EpistemicOutcome`): state `(fnameOk, contentOk)`
+    where observing the first bit makes filename claims self-checkable (`resolved`),
+    hidden content requires an external witness lift (`obstructed`), and adjoining the
+    second observer channel resolves content at horizon `0`. -/
+def agentWorldSys : DynamicSystem (Bool × Bool) Unit Bool where
+  rep := Prod.fst
+  step := fun s _ => s
+
+def agentFilenameSelfCheckable :
+    EpistemicOutcome agentWorldSys 0 Prod.fst :=
+  EpistemicOutcome.resolved (.decide id) (fun _ => rfl)
+
+def agentContentNeedsExternalLift :
+    EpistemicOutcome agentWorldSys 0 Prod.snd :=
+  EpistemicOutcome.obstructed (false, false) (false, true)
+    ⟨rfl, fun _ => trivial⟩
+    (by decide)
+
+def agentWithExternalWitness : ObserverFamily (Bool × Bool) 2 (fun _ => Bool) where
+  rep := fun i s => match i.val with | 0 => s.1 | _ => s.2
+
+def agentContentResolvedAfterExternalLift :
+    EpistemicOutcome (coalitionSys (fun s (_ : Unit) => s) agentWithExternalWitness) 0 Prod.snd :=
+  EpistemicOutcome.resolved (.decide (fun r => r 1)) (fun _ => rfl)
 
 end JeremysInsanity
 

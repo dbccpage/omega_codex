@@ -4,6 +4,27 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 
 ---
 
+## `v0.7` — 2026-12-05 (FUGU Prompts 1–4 Audit: Full H¹(C₃) Classification, Coalition Exclusivity Witness, AgentWorld Lift)
+
+### Triggers
+- External `FUGU` summary of Prompts 1–4 Lean files reviewed against `v0.6`, distilling its complete `H¹(C₃)` characterization and `AgentWorld` self-checkable vs. external-witness-lift example while catching dead/open `sorry` placeholders, Mathlib tactic drift (`linarith`), and single-observer receipt overlap.
+
+### Accepted & Mechanized Changes
+1. **Complete `H¹(C₃)` even-parity classification (`§8`, FUGU Prompt 3):** Added `cycle3_coboundary_iff_even` (`∃ f, cycle3Delta f = d ↔ XOR d = false`) plus corollary `cycle3_single_defect_not_coboundary` covering FUGU's single-edge cocycle `(true, false, false)`.
+2. **Single-observer vs. coalition exclusivity witness (`§9`, FUGU Prompt 4):** Added `single_observer_obstructed_does_not_block_coalition_resolved` showing every `i` in `jointFam` sees a single-observer `Obstruction` while the horizon-0 coalition strategy resolves `obsNeed`.
+3. **Agentic file-world external-lift triad (`§9`, FUGU Prompt 4 Model 2):** Wired `agentWorldSys` (`agentFilenameSelfCheckable`, `agentContentNeedsExternalLift`, and `agentWithExternalWitness` / `agentContentResolvedAfterExternalLift`) directly into `EpistemicOutcome` + `ObserverFamily`.
+4. **Constructive Purity Verified:** All `59` public theorems pass Lean `4.33.0` and `4.35.0` with `0` warnings, `0 sorry`, `0` custom axioms, and `0` `Classical.choice` (`26` none, `15` `[propext]`, `1` `[Quot.sound]`, `17` `[propext, Quot.sound]`). `.tex`/`.pdf` stay at `v0.1`.
+
+### Explicitly Rejected / Corrected Suggestions (FUGU Prompts 1–4)
+| Source | Suggested Construction | Reason Rejected / Corrected |
+| --- | --- | --- |
+| **FUGU (Prompt 1)** | Keep dead `sorry` lemma alongside `PairwiseCoherent3`, using one-way `r i j p = some q → r j i q = some p`. | **Dead `sorry` + one-way coherence:** Already eliminated in `gemini/` via zero-`sorry` bidirectional `Coherent`. |
+| **FUGU (Prompt 2)** | Leave horizon indistinguishability unstated and unproved (with `runStrategy` inside `where`). | **Incomplete horizon proof:** Already resolved in `v0.5`/`v0.6` (`sameReportTree_blinds_strategy`, `sameReportTree_iff_obsTrajectory`, and general-`T` `strict_horizon_separation`). |
+| **FUGU (Prompt 3)** | Admit `CHSH_inequality` (`sorry`) and suggest closing it with `linarith` while claiming zero Mathlib. | **`linarith` requires Mathlib + open `sorry`:** Our `v0.5` already established `finite_chsh_bound` and `pr_box_no_global_distribution` constructively in core Lean 4 via `Int.add_le_add` (`0` `Classical.choice`). |
+| **FUGU (Prompt 4)** | Define `EpistemicLimitReceipt.obstructed` from *one* observer `i` (`rep i x = rep i y ∧ need x ≠ need y`), and leave file-world toy unconnected to `EpistemicLimitReceipt`. | **Violates mutual exclusivity with coalition resolution:** Single-observer collision does not obstruct the coalition (`single_observer_obstructed_does_not_block_coalition_resolved`); connected file-world toy to `EpistemicOutcome` (`agentWorldSys`). |
+
+---
+
 ## `v0.6` — 2026-12-05 (Nemotron Prompts 1–4 Audit: Carrier Duals, Trajectory Equivalence, H¹(path)=0, Coalition Horizons)
 
 ### Triggers
