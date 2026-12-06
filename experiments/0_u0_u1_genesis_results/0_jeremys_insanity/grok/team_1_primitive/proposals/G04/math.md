@@ -1,0 +1,7 @@
+Statement. Let the carrier be `Bool`. Let `D(x, y) = (x, y)` and let `Z(a, b)` hold exactly when `a = b`. Let the offer hold of `y` exactly when `y = false`. Then sameness is symmetric and transitive, `false` is a nothingness witness against that offer, and `false` is not a somethingness witness against that same offer.
+
+Hypotheses. The carrier, `D`, `Z`, the point, and the offer, as just stated. The exclusion uses only the two witness definitions: nothingness says every offered comparison from the point is zero, and somethingness says some offered comparison is not. Symmetry and transitivity are true of this relation because sameness is `Bool` equality. They are not hypotheses of the exclusion step.
+
+Countermodel to the stronger reading that symmetry, transitivity, and a nothingness witness force the raw results to agree and force the two `Bool` points to be equal. Keep the carrier `Bool`. Let `D'(x, y) = x` and let `Z'` hold of every result. Sameness holds for every ordered pair, so it is symmetric and transitive. Nothingness holds at `false` against the offer of both points. Still `D'(false, true) = false`, `D'(true, false) = true`, those results differ, and `false ≠ true`.
+
+Nothing in that sheet is a target color or a presentation of configurations to a black report (`documentation/grok_passes/grok_passes_0-4_results.md` lines 11–19). The pairwise glue that does use symmetry and transitivity is a different statement, and it fails when transitivity is dropped (`fm/lean/PrimitiveVocabulary.lean` lines 41–54).

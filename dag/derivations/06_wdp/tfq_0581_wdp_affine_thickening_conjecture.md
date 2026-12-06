@@ -42,7 +42,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 Physical observers with bounded measurement precision operate via thickened affine intervals that abstain near decision boundaries.
 
 ### 1.2 Formal Mathematical Statement
-Let $c_0 < c_1$ be rational threshold centers and $\varepsilon \ge 0$ an error tolerance with $c_0 + \varepsilon < c_1 - \varepsilon$. The thickened affine classifier maps measurement $y$ to $\mathrm{DECIDE\_0}$ if $y \le c_0 + \varepsilon$, to $\mathrm{DECIDE\_1}$ if $y \ge c_1 - \varepsilon$, and to $\mathrm{ABSTAIN\_NO\_RULE}$ within the ambiguity gap $(c_0 + \varepsilon, c_1 - \varepsilon)$. The number of dyadic intervals required to cover the support is bounded by $2 + \lceil (c_1 - c_0)/\varepsilon \rceil$.
+Let $c_0 < c_1$ be rational threshold centers and $\varepsilon \ge 0$ an error tolerance with $c_0 + \varepsilon < c_1 - \varepsilon$. The thickened affine classifier maps measurement $y$ to $\mathrm{DECIDE\_0}$ if $y \le c_0 + \varepsilon$, to $\mathrm{DECIDE\_1}$ if $y \ge c_1 - \varepsilon$, and to $\mathrm{ABSTAIN\_NO\_RULE}$ within the ambiguity gap $(c_0 + \varepsilon, c_1 - \varepsilon)$. If a segment of length $L$ is covered by $N$ cells of width $\mathrm{cellWidth}$, with $N \ge 0$, $\mathrm{cellWidth} \le 2\varepsilon$, and $L \le N \cdot \mathrm{cellWidth}$, then $L \le N \cdot (2\varepsilon)$.
 
 ### 1.3 Admitted Structural Imports
 - **Admitted**: Rational 1D intervals and dyadic subdivision bounds.

@@ -1,0 +1,5 @@
+Sameness of two inputs, for a supplied difference `D` and a supplied zero-relation `Z`, is the single judgment that `Z` holds of `D` on that ordered pair. No-sameness is the negation of that judgment. The parties can check it only after both `D` and `Z` are on the sheet (`fm/lean/DifferenceVocabulary.lean` lines 22–26).
+
+What the check supports. An ordered verdict. `D(x, y)` and `D(y, x)` are two applications. A zero verdict on one of them is not a verdict on the other, and it is not equality of the inputs.
+
+What the check does not support. Symmetry, transitivity, a diagonal row, an offer, a decoder, or a target. A shared zero verdict is not a warrant that two parties are present. The constant affirmative transcript that fails to warrant both parties is a different declaration (`fm/lean/PrimitiveVocabulary.lean` lines 86–90) and is not this definition. Equal zero-verdicts are not equal raw results: the constantly true predicate can count both orders as sameness while `D(false, true)` and `D(true, false)` differ (`fm/lean/PrimitiveVocabulary.lean` lines 56–61).

@@ -1,0 +1,3 @@
+KEEP_AS_KILL
+
+Prose, math, opposition, `Witness.lean`, and `example.py` are present. There is no `Reply`. `g37_records_not_equal` states that the tags `owe4264` and `noTotalDecider` are not equal. `example.py` stores those two records under different strings and asserts that `NoTotalDecider` is not `hash replay`. That is the brief's kill of the merge. It does not discharge OWE-4264. Opposition says the tag inequality is not AIT-G5c and not a terminalization theorem. The prose numerals 23 and 21 are not in the Lean file. The packet does not grant institutional standing, execute CODA or Prime or DDC, merge the five counters, or use `sorry` or `Classical.choice`. No lake run and no cargo run were used.
