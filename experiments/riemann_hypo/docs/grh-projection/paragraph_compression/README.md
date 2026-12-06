@@ -73,7 +73,7 @@ AuthorityEffect: None.
 
 ## 4. Kernel `#print axioms` Census (`GRHParagraphCompression`, Lean `v4.33.0`)
 
-The first four rows are the default [Lake targets](lakefile.toml). The last four are standalone Lean 4.33.0 modules.
+The first four rows are the default [Lake targets](lakefile.toml). The remaining five are standalone Lean 4.33.0 modules.
 
 | Module | Namespace | Exported Highlights | `#print axioms` Foundational Set |
 |---|---|---|---|
@@ -85,11 +85,12 @@ The first four rows are the default [Lake targets](lakefile.toml). The last four
 | [`ProjectionObstructionLink.lean`](ProjectionObstructionLink.lean) | `GRH.ProjectionObstructionLink` | Standalone `import Init` file, not a `lakefile.toml` target (`isPrimitive_iff_no_induction`, `chi4_nonprincipal_primitive`, `chi4_principal_imprimitive`, `chi3_nonprincipal_primitive`, `J_fixed_iff`, `oddMoment_of_invariant`, `quadMoment_eq_zero_iff`, `offline_pair_counterexample`; `criticalLineMoment` is a hypothesis) | `isPrimitive_iff_no_induction`: `[propext, Quot.sound]`. `quadMoment_eq_zero_iff`, `offline_pair_counterexample`: `[propext, Classical.choice, Quot.sound]` |
 | [`UnequalLiftProduct.lean`](UnequalLiftProduct.lean) | `GRH.UnequalLiftProduct` | Standalone `import Init` file, not a `lakefile.toml` target (`charge_total`, `aggregate_lift_budget`, `boundary_sum_eq_fourth`, `unequal_shares_pay_once`, `excess_split_fails`, `scalar_added_at_boundary`). Not a `HeightLe` transport of `heightLe_chainDeterminant_one_div`. | `boundary_sum_eq_fourth`, `unequal_shares_pay_once`, `excess_split_fails`: `[propext, Classical.choice, Quot.sound]` |
 | [`PrimeMomentDisplacement.lean`](PrimeMomentDisplacement.lean) | `GRH.PrimeMomentDisplacement` | Standalone `import Init` file, not a `lakefile.toml` target (`c_scaled`, `c_two_sided`, `reflection_does_not_force_Z`, `real_disk_iff`, `fiveFourths_outside_unit`, `unit_circle_edge`; the magnitude estimate `coefficientRootLeTwoThirds` on an arithmetic coefficient sequence remains open) | `c_two_sided`, `reflection_does_not_force_Z`, `control_not_two_thirds`, `real_disk_iff`: `[propext, Classical.choice, Quot.sound]` |
+| [DirichletC0.lean](DirichletC0.lean) | `GRH.DirichletC0` | A finite rational list has zero total squared displacement exactly when all entries equal `1/2`. The two cycle flags cannot decode both readouts. The residue functions modulo four have period sums `0` and `2`. [Statements and replay](DIRICHLET_C0.md) | `total_zero_iff_all_on_line` uses `propext`, `Classical.choice`, and `Quot.sound`. `same_modulus_residue_control` uses no axioms. |
 
-Run the four standalone modules from this directory with the pinned toolchain.
+Run the five standalone modules from this directory with the pinned toolchain.
 
 ```sh
-for module in ForcedPrimeGenerator ProjectionObstructionLink UnequalLiftProduct PrimeMomentDisplacement; do
+for module in ForcedPrimeGenerator ProjectionObstructionLink UnequalLiftProduct PrimeMomentDisplacement DirichletC0; do
   lean -DwarningAsError=true "$module.lean" || exit 1
 done
 ```
