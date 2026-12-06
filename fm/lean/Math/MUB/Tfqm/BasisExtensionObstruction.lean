@@ -19,7 +19,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FinCases
-import ExtensionCurvatureObstruction
+import MUB.Tfqm.ExtensionCurvatureObstruction
 /-!
 # Basis-level MUB extension obstruction `Ψ_basis`
 
@@ -89,7 +89,7 @@ theorem continuous_basisDeviation {N d : ℕ} (e : Fin N → (Fin d → ℂ)) :
     Continuous (basisDeviation e) := by
   refine continuous_finsetSum _ (fun j _ => continuous_finsetSum _ (fun i _ => ?_))
   refine (Continuous.sub ?_ continuous_const).abs
-  refine (Continuous.norm ?_).pow 2
+  refine (Continuous.norm (E := ℂ) ?_).pow 2
   refine continuous_finsetSum _ (fun k _ => ?_)
   exact continuous_const.mul (continuous_subtype_val.matrix_elem k j)
 

@@ -5,7 +5,7 @@
     "claim_id": "MUB-11",
     "dag_ids": [],
     "lean": {
-      "path": "fm/lean/MUB/CubeFibers.lean",
+      "path": "fm/lean/Math/MUB/CubeFibers.lean",
       "symbols": [
         {"name": "MUB.CubeFibers.cube_fibers_cancel", "line": 39},
         {"name": "MUB.CubeFibers.six_entry_histograms", "line": 44},
@@ -23,8 +23,8 @@
     "terms": "Count the powers of a primitive sixth root in exponent order. When the six nonnegative counts sum to six, Rust checks all 462 histograms against the Lean moments. Exactly three have both power sums zero, and each parity class then sums to zero. Lean also proves the cancellation for arbitrary counts.",
     "control": "Counts (3,0,0,3,0,0) have first moment zero, second moment six and even-fiber sum three. Dropping the second moment admits this counterexample.",
     "evidence": [
-      "fm/lean/MUB/source_map.tsv",
-      "fm/lean/MUB/Tests/CubeFibersOracle.lean",
+      "fm/lean/Math/MUB/source_map.tsv",
+      "fm/lean/Math/MUB/Tests/CubeFibersOracle.lean",
       "code/rust/math/mub/Cargo.toml",
       "code/rust/math/mub/cube_fibers_lean.rs",
       "code/rust/math/mub/cube_fibers_lean.tsv"

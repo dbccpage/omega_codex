@@ -1,6 +1,6 @@
 name = "MUBMathlib"
 srcDir = ".."
-defaultTargets = ["MUBCore", "MUBFullBridge", "MUBN6Full"]
+defaultTargets = ["MUBCore", "MUBFullBridge", "MUBN6Full", "MUBGeneralGap"]
 
 [leanOptions]
 autoImplicit = false
@@ -19,6 +19,8 @@ roots = [
   "MUB.QuaternionicObstructions",
   "MUB.CenterLocus",
   "MUB.QuaternionicMUB6",
+  "MUB.AgreementMargin",
+  "MUB.ApproxTripleFloor",
 ]
 
 [[input_file]]
@@ -65,3 +67,42 @@ roots = ["MUB.TaoS6Collar"]
 [[lean_lib]]
 name = "MUBQuartetCover"
 roots = ["MUB.QuartetCover"]
+
+[[lean_lib]]
+name = "MUBMathExtras"
+roots = [
+  "MUB.FiniteFieldFamily",
+  "MUB.Tfqm.ExtensionCurvatureObstruction",
+  "MUB.Tfqm.BasisExtensionObstruction",
+  "MUB.Tfqm.FiniteVectorCover",
+  "MUB.Tfqm.FiniteBasisCover",
+  "MUB.Tfqm.FixedTuplePsiCertificate",
+  "MUB.Tfqm.TripleExtensionAssembly",
+  "MUB.Tfqm.TripleGaugeReduction",
+  "MUB.Tfqm.TripleHadamardDephase",
+  "MUB.Tfqm.ConcreteSemantics",
+  "MUB.Tfqm.PolynomialEncoding",
+  "MUB.Tfqm.CommutativeFlatMoments",
+  "MUB.Tfqm.MomentPositivityObligation",
+  "MUB.Tfqm.CADBranch",
+  "MUB.Tfqm.GroebnerBranch",
+  "MUB.Tfqm.DeltoidCuspPhaseReduction",
+  "MUB.Tfqm.FiniteFieldCharacters",
+  "MUB.Tfqm.QuadraticGaussReduction",
+  "MUB.Tfqm.HilbertPhaseTransport",
+  "MUB.Tfqm.HilbertPhaseNormalization",
+  "MUB.Tfqm.ComplexCoefficientScalars",
+  "MUB.Tfqm.HilbertPhaseVectors",
+]
+
+[[lean_lib]]
+name = "MUBGeneralGap"
+roots = [
+  "MUB.GlobalGapWitness",
+  "MUB.QuantGapReduction",
+  "MUB.QuantGapTriples",
+  "MUB.QuantGapHeight",
+  "MUB.QuantGapWitness",
+  "MUB.DirectProductBenchmark",
+  "MUB.ApproxTripleFloorBridge",
+]

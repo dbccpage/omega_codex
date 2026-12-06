@@ -19,7 +19,7 @@ The claim identifiers below track every principal theorem, exact replay, counter
 | `MUB-11` | **OpenAI** supplies the general Hadamard two-cube-value theorem (`CubeFibers.lean`). | Omega supplies the sixth-root specialization and exact 462-histogram census in `cube_fibers.rs` and `MUB.CubeFibers` (4 public thms). |
 | `MUB-12` | **Jeremy H. Carroll** (Omega native campaign) supplies the fixed 4-basis candidate quartet (`I`, `F_6`, chirped `F_6`, Tao). | Exact cyclotomic potential `45` vs ideal `36` (defect `9`, above Welch `192/7`) in `frame_potential.rs` and `MUB.FramePotential` (3 public thms, `[]` `#print axioms`). |
 | `MUB-13` | **Noah Erlwein** (Invariant Systems Zenodo `20682233` & December Prop. 5.1) supplies the aligned/conditioned product ceilings and uniform-qutrit agreement `2/9`. | Omega replays product ceilings via `mub_invariant_systems product-ceilings` and preserves both ceiling proofs in `1_mub_omega_extension/public-export/docs/`. |
-| `MUB-14` | **Noah Erlwein** (Invariant Systems Zenodo `20682233`) supplied the $\mathbb Z_6^2$ Weyl board cap `= 3` and rook defect `≥ 11` (original Lean 4.20.0). | M4 delivers core-only Lean `v4.33.0` [`MUB.WeylHeisenbergD6`](../../fm/lean/MUB/WeylHeisenbergD6.lean) (30 public thms: §1 exact $d=6$ Weyl–Heisenberg over $\mathbb Z[\zeta_6]$ + §2 Apache-2.0 §4(b) derivative crediting Invariant Systems). |
+| `MUB-14` | **Noah Erlwein** (Invariant Systems Zenodo `20682233`) supplied the $\mathbb Z_6^2$ Weyl board cap `= 3` and rook defect `≥ 11` (original Lean 4.20.0). | M4 delivers core-only Lean `v4.33.0` [`MUB.WeylHeisenbergD6`](../../fm/lean/Math/MUB/WeylHeisenbergD6.lean) (30 public thms: §1 exact $d=6$ Weyl–Heisenberg over $\mathbb Z[\zeta_6]$ + §2 Apache-2.0 §4(b) derivative crediting Invariant Systems). |
 | `MUB-15` | **Noah Erlwein** (Invariant Systems Zenodo `20682233`) supplied the $d=12 \to 24$ Pauli code-sector lift $23(1-f_{24}) = 11(1-f_{12})$. | Preserved with exact evidence packet (`lift-law-lemma-2026-06-12.json`) and explicit out-of-sector open boundary. |
 | `MUB-16` | **Noah Erlwein** (`T1-center-proof.zip`, `family-minimum.zip`) + **Jeremy H. Carroll** (M2a Target B1 native zero-float recovery). | Zero-float Bareiss `[30,30,30,8,6,6]`, integer-only conditioning (`σ_916(A) > 1/32`, margin `> 61/64000`), hydrated 184.78 MB `family-minimum.zip` replay (`46.56s`), and conditional `MUB.CenterGramBridge` (20 public thms). |
 | `MUB-17` | **Jeremy H. Carroll** (M2b Target B2 & `origin/main` `9d68f8048f` extension of Erlwein’s `v = iu` discrete phase checks). | Certified closed Cayley intervals `[-1/10^6, 1/10^6]` (36/36 Rust↔Lean parity), 5-interval `[-1/200000, 1/200000]`, conservative `[-1/50000000, 1/50000000]`, and 40,922-interval full-circle `East`/`West` compact cover (`circles_compact_cover.rs`). |
@@ -54,9 +54,9 @@ The positive-complement replay accepts the v1.5 reader archive containing the sa
 **Counterexamples / Excluded Scope**
 - `countermodel:` The rank-two mixed state $\rho = (I_2/2) \otimes ee^*$ (with $e$ in the unused qutrit basis $Q_2$, $\operatorname{Tr}(\rho)=1$, $\operatorname{Tr}(\rho^2)=1/2$) gives probability exactly $1/6$ on all 18 $T_0$ outcomes and match rate $1/6 < (24-\sqrt6)/120$.
 - `obstructs:` Extending the pure-state agreement floor to arbitrary mixed states or linear convex relaxations.
-- *Explicit PR #848 conditional boundaries:* [`IsolatedWall.lean`](../../fm/lean/MUB/IsolatedWall.lean) (40 public thms) proves exact field and finite matrix identities plus the mixed-state $1/6$ countermodel while the global pure-state polynomial wall certificate is checked separately in Rust (`isolated_wall.rs` / `published_ratios.rs`). [`IsolatedLocus.lean`](../../fm/lean/MUB/IsolatedLocus.lean) (18 public thms) proves arithmetic and propagation yielding 72 rays taking degree vanishing, dimension recurrence, evaluation bound, and the 72-ray lower bound as explicit inputs. In [`isolated_locus.rs`](../../code/rust/math/mub/isolated_locus.rs), `verify_isolated_kit_archive` recomputes the 72-ray orbit and compares stored kit ranks (`recomputes_macaulay_ranks_from_q: false`), whereas `certify_q_macaulay_ranks_mod_p`, `verify_isolated_ranks_from_q_file`, and `verify_isolated_ranks_from_v13_zip` are separate independent Macaulay-rank calls (`1104/1176`, `734/735`, `1470/1470` at primes 241 and 1201).
+- *Explicit PR #848 conditional boundaries:* [`IsolatedWall.lean`](../../fm/lean/Math/MUB/IsolatedWall.lean) (40 public thms) proves exact field and finite matrix identities plus the mixed-state $1/6$ countermodel while the global pure-state polynomial wall certificate is checked separately in Rust (`isolated_wall.rs` / `published_ratios.rs`). [`IsolatedLocus.lean`](../../fm/lean/Math/MUB/IsolatedLocus.lean) (18 public thms) proves arithmetic and propagation yielding 72 rays taking degree vanishing, dimension recurrence, evaluation bound, and the 72-ray lower bound as explicit inputs. In [`isolated_locus.rs`](../../code/rust/math/mub/isolated_locus.rs), `verify_isolated_kit_archive` recomputes the 72-ray orbit and compares stored kit ranks (`recomputes_macaulay_ranks_from_q: false`), whereas `certify_q_macaulay_ranks_mod_p`, `verify_isolated_ranks_from_q_file`, and `verify_isolated_ranks_from_v13_zip` are separate independent Macaulay-rank calls (`1104/1176`, `734/735`, `1470/1470` at primes 241 and 1201).
 
-**Lean / Rust / Receipt Pointers** [`isolated_wall.rs`](../../code/rust/math/mub/isolated_wall.rs) · [`published_ratios.rs`](../../code/rust/math/mub/published_ratios.rs) · [`isolated_locus.rs`](../../code/rust/math/mub/isolated_locus.rs) · [`MUB.IsolatedWall`](../../fm/lean/MUB/IsolatedWall.lean) · [`MUB.IsolatedLocus`](../../fm/lean/MUB/IsolatedLocus.lean) · [Native June replay](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md) · [Identical-tree December full replay](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt)
+**Lean / Rust / Receipt Pointers** [`isolated_wall.rs`](../../code/rust/math/mub/isolated_wall.rs) · [`published_ratios.rs`](../../code/rust/math/mub/published_ratios.rs) · [`isolated_locus.rs`](../../code/rust/math/mub/isolated_locus.rs) · [`MUB.IsolatedWall`](../../fm/lean/Math/MUB/IsolatedWall.lean) · [`MUB.IsolatedLocus`](../../fm/lean/Math/MUB/IsolatedLocus.lean) · [Native June replay](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md) · [Identical-tree December full replay](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt)
 
 ## MUB-02 · Family extrema and the center
 
@@ -69,9 +69,9 @@ The positive-complement replay accepts the v1.5 reader archive containing the sa
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) An exact stationary value at one critical ray permits another pure state with a strictly lower score; (b) adding $1009 \times 1033$ to the first eigenbasis coordinate preserves both mod-1009 and mod-1033 rank reports while altering the true char-0 witness (rejected by `check_center_witness.py`); (c) a residual in a left-null direction outside the 916-dimensional jet-kernel image can have arbitrarily small norm yet have no Gram preimage.
 - `obstructs:` Promoting stationarity, modular rank checks alone, or small residual norm alone to an exact all-state lower bound without exact coefficient verification and image-conditioning certification.
-- *Explicit PR #848 conditional boundary:* [`CenterGramBridge.lean`](../../fm/lean/MUB/CenterGramBridge.lean) (20 public thms) proves scalar conditioning and perturbation propagation preserving margin $> 61/64000$, taking singular-value, inverse, Hermitianization, and eigenvalue-perturbation inequalities as explicit inputs verified in Rust (`t1_center_gram.rs`).
+- *Explicit PR #848 conditional boundary:* [`CenterGramBridge.lean`](../../fm/lean/Math/MUB/CenterGramBridge.lean) (20 public thms) proves scalar conditioning and perturbation propagation preserving margin $> 61/64000$, taking singular-value, inverse, Hermitianization, and eigenvalue-perturbation inequalities as explicit inputs verified in Rust (`t1_center_gram.rs`).
 
-**Lean / Rust / Receipt Pointers** [`t1_center_gram.rs`](../../code/rust/math/mub/t1_center_gram.rs) · [`center_locus.rs`](../../code/rust/math/mub/center_locus.rs) · [`check_center_witness.py`](../../code/rust/math/mub/check_center_witness.py) · [`family_bounds.rs`](../../code/rust/math/mub/family_bounds.rs) · [`MUB.CenterLocus`](../../fm/lean/MUB/CenterLocus.lean) · [`MUB.CenterGramBridge`](../../fm/lean/MUB/CenterGramBridge.lean) · [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [14-result review DAG](../product_paper_ripper/one_equator_three_axes/2_dag.json)
+**Lean / Rust / Receipt Pointers** [`t1_center_gram.rs`](../../code/rust/math/mub/t1_center_gram.rs) · [`center_locus.rs`](../../code/rust/math/mub/center_locus.rs) · [`check_center_witness.py`](../../code/rust/math/mub/check_center_witness.py) · [`family_bounds.rs`](../../code/rust/math/mub/family_bounds.rs) · [`MUB.CenterLocus`](../../fm/lean/Math/MUB/CenterLocus.lean) · [`MUB.CenterGramBridge`](../../fm/lean/Math/MUB/CenterGramBridge.lean) · [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [14-result review DAG](../product_paper_ripper/one_equator_three_axes/2_dag.json)
 
 ## MUB-03 · Exhaustiveness over all complex triples
 
@@ -107,7 +107,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` The rotated triple has all 108 internal discrepancies at most $14/591<1/40$, while one unit state has $C_T(v)=37454688212/220178010375<409/2400$.
 - `obstructs:` Inferring the required pure-state floor from approximate mutual unbiasedness of the triple. The fourth-basis exclusion at $1/40$ remains open. [Exact counterexample and replay](docs/approximate_triple_floor_counterexample.md)
 
-**Lean / Rust / Receipt Pointers** [`agreement.rs`](../../code/rust/math/mub/agreement.rs) · [`MUB.AgreementMargin`](../../fm/lean/MUB/AgreementMargin.lean) (3 public thms, `⊆ {propext, Classical.choice, Quot.sound}`) · [Change log commands](paper_change_log.md)
+**Lean / Rust / Receipt Pointers** [`agreement.rs`](../../code/rust/math/mub/agreement.rs) · [`MUB.AgreementMargin`](../../fm/lean/Math/MUB/AgreementMargin.lean) (3 public thms, `⊆ {propext, Classical.choice, Quot.sound}`) · [Change log commands](paper_change_log.md)
 
 ## MUB-05 · Two-circulant cancellation and odd charges
 
@@ -121,7 +121,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` (a) For any even $m$, setting all six phases to $1$ makes every term $+1$, giving unnormalized sum $6 \neq 0$; (b) on $F^T(x,y)$, Remark 9.13 masks `50` and `52` break cancellation whenever $3 \mid m$.
 - `obstructs:` Extending odd-dilation cancellation to even integers, dropping $3 \nmid m$ on $F^T(x,y)$, or applying block cancellation to complex Hadamards lacking the signed two-circulant structure.
 
-**Lean / Rust / Receipt Pointers** [Carroll’s preserved proof](https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/mub6/documentation/theorem_two_circulant_parity_pairing.md) · [`two_circulant.rs`](../../code/rust/math/mub/two_circulant.rs) · [`MUB.TwoCirculant`](../../fm/lean/MUB/TwoCirculant.lean) (20 public thms) · [`Tfqm.SzollosiLaurentPairing`](../../fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean) · [Jaswal review](../product_paper_ripper/mub6_classification/jaswal/5_dissection.md)
+**Lean / Rust / Receipt Pointers** [Carroll’s preserved proof](https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/mub6/documentation/theorem_two_circulant_parity_pairing.md) · [`two_circulant.rs`](../../code/rust/math/mub/two_circulant.rs) · [`MUB.TwoCirculant`](../../fm/lean/Math/MUB/TwoCirculant.lean) (20 public thms) · [`Tfqm.SzollosiLaurentPairing`](../../fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean) · [Jaswal review](../product_paper_ripper/mub6_classification/jaswal/5_dissection.md)
 
 ## MUB-06 · The two exceptional order-six matrices and 225 cross-ratio spectra
 
@@ -136,7 +136,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` The two-circulant block matrix with equal top blocks $A=\operatorname{circ}(1,1,\omega)$ and bottom blocks $A^*,-A^*$ has upper-left cross-ratio $\omega^2=\zeta_{24}^{16}$. The identity $1+\omega+\bar\omega=0$ gives $AA^*=3I$, hence the full Hadamard identity.
 - `obstructs:` Extending the fixed-witness support to the class. Other corner controls obstruct identifying $F_6$ from a single vanishing corner or ruling out $S_6$ from a single positive corner; global atlas connectedness remains externally supplied by CWT.
 
-**Lean / Rust / Receipt Pointers** [`exceptional_corners.rs`](../../code/rust/math/mub/exceptional_corners.rs) · [`MUB.ExceptionalCorners`](../../fm/lean/MUB/ExceptionalCorners.lean) (33 public thms) · [Independent Python check](../product_paper_ripper/mub6_classification/8_checks.py) · [Topology review](../product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/5_dissection.md)
+**Lean / Rust / Receipt Pointers** [`exceptional_corners.rs`](../../code/rust/math/mub/exceptional_corners.rs) · [`MUB.ExceptionalCorners`](../../fm/lean/Math/MUB/ExceptionalCorners.lean) (33 public thms) · [Independent Python check](../product_paper_ripper/mub6_classification/8_checks.py) · [Topology review](../product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/5_dissection.md)
 
 ## MUB-07 · The right-quaternionic quartet and catalog obstructions
 
@@ -149,9 +149,9 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Repeating one quaternionic axis changes a required unnormalized cross squared norm from `96` to `192` (`repeated_axis_control`); (b) testing 24 discrete phases on a circle cannot control intervening phases (e.g., $(1-\operatorname{Re}(u^{24}))/2$ vanishes at each sampled 24th root of unity and equals $1$ at each intervening midpoint).
 - `obstructs:` Treating discrete phase checks as a continuum exclusion or asserting global nonexistence of a fifth $\mathbb H^6$ basis while unclassified unbiased rays and other circle-pair loci remain open.
-- *Explicit PR #848 conditional boundary:* [`QuaternionicObstructions.lean`](../../fm/lean/MUB/QuaternionicObstructions.lean) (47 public thms) proves rational closed-interval inequalities and conditional trace contradictions where `hBraToCert`, normalization, and trace/cubic inequalities are explicit inputs over rational scalar quantities checked in Rust.
+- *Explicit PR #848 conditional boundary:* [`QuaternionicObstructions.lean`](../../fm/lean/Math/MUB/QuaternionicObstructions.lean) (47 public thms) proves rational closed-interval inequalities and conditional trace contradictions where `hBraToCert`, normalization, and trace/cubic inequalities are explicit inputs over rational scalar quantities checked in Rust.
 
-**Lean / Rust / Receipt Pointers** [`quaternionic_quartet.rs`](../../code/rust/math/mub/quaternionic_quartet.rs) · [`quaternionic_obstructions/mod.rs`](../../code/rust/math/mub/quaternionic_obstructions.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_circles_compact_cover.rs) · [`MUB.QuaternionicMUB6`](../../fm/lean/MUB/QuaternionicMUB6.lean) (`7c1206f1...`) · [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) · [Quartet `#print axioms` report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [`MubBridge.lean`](../../fm/lean/MUB/MubBridge.lean)
+**Lean / Rust / Receipt Pointers** [`quaternionic_quartet.rs`](../../code/rust/math/mub/quaternionic_quartet.rs) · [`quaternionic_obstructions/mod.rs`](../../code/rust/math/mub/quaternionic_obstructions.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_circles_compact_cover.rs) · [`MUB.QuaternionicMUB6`](../../fm/lean/Math/MUB/QuaternionicMUB6.lean) (`7c1206f1...`) · [`MUB.QuaternionicObstructions`](../../fm/lean/Math/MUB/QuaternionicObstructions.lean) · [Quartet `#print axioms` report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [`MubBridge.lean`](../../fm/lean/Math/MUB/MubBridge.lean)
 
 ## MUB-08 · Omega controls, 177-box $T_0$ cover & dimension-ten stabilizer
 
@@ -165,7 +165,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` At alignment tolerance $10^{-9}$ the numerical scan has one antiunitary match although the restricted unitary scan sees only the identity. A search terminated at an iteration or precision limit can miss an allowed algebraic relation.
 - `obstructs:` Inferring a complete stabilizer census from unitary-only search, exact stationarity from a small residual, or a rigorous algebraic exclusion from PSLQ termination. The all-state optimum remains `OPEN`.
 
-**Lean / Rust / Receipt Pointers** [`MUB.DimensionTenStabilizer`](../../fm/lean/MUB/DimensionTenStabilizer.lean) · [`d10_phase_a.rs`](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_phase_a.rs) · [`d10_wall_status.rs`](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_wall_status.rs) · [177-box exact cover](evidence/t0/mub6_quadrant_cell_vector_cover_20260728.json) · [Claim packet](kits/d10-upgrade/d10_extension/CLAIM_PACKET.md) · [Native guide](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md)
+**Lean / Rust / Receipt Pointers** [`MUB.DimensionTenStabilizer`](../../fm/lean/Math/MUB/DimensionTenStabilizer.lean) · [`d10_phase_a.rs`](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_phase_a.rs) · [`d10_wall_status.rs`](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_wall_status.rs) · [177-box exact cover](evidence/t0/mub6_quadrant_cell_vector_cover_20260728.json) · [Claim packet](kits/d10-upgrade/d10_extension/CLAIM_PACKET.md) · [Native guide](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md)
 
 ## MUB-09 · Archive obligations, `R6`/`R7` `NOT_A_CERTIFICATE` firewall & comparator scope
 
@@ -179,7 +179,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` **R6** (`mub_subgap_r6_closure_receipt.json`, SHA-256 `cf8442d8fe1397226d669fcea7bc038ef8d984a9bae741772b9d742fbe62eb59`, plus `mub_subgap_r6_general_mechanization_receipt.json`), **R7** (`mub_r7_genuine_positivstellensatz_receipt.json`), and six legacy receipts (`mub6_szollosi_t5_cover_receipt.json`, `mub_target_a10_global_cover_receipt.json`, `mub_target_a12_smale_sentry_receipt.json`, `mub_target_a2_deltoid_cusp_receipt.json`, `mub_target_a8_collar_boundary_receipt.json`, `mub_karlsson_volume_cover.json`) are all explicitly **`NOT_A_CERTIFICATE`**; separately, $\mathrm{Attainable}(n) \Rightarrow n \le 5$ permits $n = 4, 5$ (see `MUB-19`).
 - `obstructs:` Treating R6/R7, legacy cover receipts, or a Lean $n \le 5$ bound as a local unconditional proof of $N(6) = 3$.
 
-**Lean / Rust / Receipt Pointers** [Archive ledger](mub6/mub6_claim_ledger.md) · [`MubOpenAIBridge.lean`](../../fm/lean/MUB/MubOpenAIBridge.lean) · [`MUB.OpenAIFiniteBridge`](../../fm/lean/MUB/OpenAIFiniteBridge.lean) · [Upstream scope](https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/266.md) · [Lean inventory](../../lean4/MUB/inventory.tsv)
+**Lean / Rust / Receipt Pointers** [Archive ledger](mub6/mub6_claim_ledger.md) · [`MubOpenAIBridge.lean`](../../fm/lean/Math/MUB/reference/MUB/MubOpenAIBridge.lean) · [`MUB.OpenAIFiniteBridge`](../../fm/lean/Math/MUB/OpenAIFiniteBridge.lean) · [Upstream scope](https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/266.md) · [Lean inventory](../../lean4/MUB/inventory.tsv)
 
 ## MUB-10 · Six Diţă neighborhoods (`DER-16572` / `OWE-3528`)
 
@@ -207,7 +207,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` Three copies of $+1$ and three copies of $-1$ give zero first moment, second moment $6 \neq 0$, and positive cube-fiber sum $3 \neq 0$ (`first_moment_alone`).
 - `obstructs:` Inferring cubing-fiber cancellation from first-moment orthogonality alone.
 
-**Lean / Rust / Receipt Pointers** [`MUB.CubeFibers`](../../fm/lean/MUB/CubeFibers.lean) (`zero_moments_iff`, `cube_fibers_cancel`, `six_entry_histograms` use `⊆ {propext, Classical.choice, Quot.sound}`; `first_moment_alone` reports `[]`) · [`cube_fibers.rs`](../../code/rust/math/mub/cube_fibers.rs) · [Upstream proof](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/Hadamard/CubeFibers.lean#L172-L178)
+**Lean / Rust / Receipt Pointers** [`MUB.CubeFibers`](../../fm/lean/Math/MUB/CubeFibers.lean) (`zero_moments_iff`, `cube_fibers_cancel`, `six_entry_histograms` use `⊆ {propext, Classical.choice, Quot.sound}`; `first_moment_alone` reports `[]`) · [`cube_fibers.rs`](../../code/rust/math/mub/cube_fibers.rs) · [Upstream proof](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/Hadamard/CubeFibers.lean#L172-L178)
 
 ## MUB-12 · Frame potential of one candidate quartet
 
@@ -221,7 +221,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` Replacing Tao’s basis by a second Fourier copy yields potential `50`; adding `1` to the first identity entry yields `315` and breaks orthonormality; defect `9 > 0` on one quartet leaves other quartets unchecked.
 - `obstructs:` Treating a positive frame-potential defect on a single ensemble as a nonexistence proof for four MUBs.
 
-**Lean / Rust / Receipt Pointers** [`MUB.FramePotential`](../../fm/lean/MUB/FramePotential.lean) (`ideal_order_two_potential`, `ensemble_defect`, `candidate_exceeds_welch_bound` report empty Lean `#print axioms` dependencies `[]`) · [`frame_potential.rs`](../../code/rust/math/mub/frame_potential.rs) · [Native campaign](../../code/rust/sciences/physics/quantum_physics/mub/native/mub6_frame_potential.rs)
+**Lean / Rust / Receipt Pointers** [`MUB.FramePotential`](../../fm/lean/Math/MUB/FramePotential.lean) (`ideal_order_two_potential`, `ensemble_defect`, `candidate_exceeds_welch_bound` report empty Lean `#print axioms` dependencies `[]`) · [`frame_potential.rs`](../../code/rust/math/mub/frame_potential.rs) · [Native campaign](../../code/rust/sciences/physics/quantum_physics/mub/native/mub6_frame_potential.rs)
 
 ## MUB-13 · Product-state ceilings and conditioning
 
@@ -243,13 +243,13 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 **Holds On (Terms)** Commuting cyclic lines inside $\mathbb Z_6^2$ (intersecting only at identity) and Weyl–Heisenberg operators over $\mathbb Z[\zeta_6]$; fixed phase space and equivalence class.
 
-**Discharges / Extends** Ported into core-only Lean `v4.33.0` in Milestone M4 via [`MUB.WeylHeisenbergD6`](../../fm/lean/MUB/WeylHeisenbergD6.lean) (30 public thms: §1 exact algebra + §2 Apache-2.0 §4(b) derivative crediting Noah Erlwein / Invariant Systems Zenodo `20682233` `Mub6Lemmas/{RookBound,IChingBoardCap}.lean`).
+**Discharges / Extends** Ported into core-only Lean `v4.33.0` in Milestone M4 via [`MUB.WeylHeisenbergD6`](../../fm/lean/Math/MUB/WeylHeisenbergD6.lean) (30 public thms: §1 exact algebra + §2 Apache-2.0 §4(b) derivative crediting Noah Erlwein / Invariant Systems Zenodo `20682233` `Mub6Lemmas/{RookBound,IChingBoardCap}.lean`).
 
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Reversing operator order breaks $Z_6 X_6 = \zeta_6 X_6 Z_6$ (`xz_ne` negative control); (b) the 3-qubit Pauli board over $\mathbb F_2^6$ partitions 63 operators into 9 mutually unbiased classes rather than 3.
 - `obstructs:` Applying the Weyl board cap directly to arbitrary non-Weyl complex Hadamard bases without first placing them on $\mathbb Z_6^2$.
 
-**Lean / Rust / Receipt Pointers** [`MUB.WeylHeisenbergD6`](../../fm/lean/MUB/WeylHeisenbergD6.lean) · [Original Lean 4.20.0 dependency table](kits/isolated-wall/lean/README.md) · [Board construction](kits/isolated-wall/docs/ICHING_GO_BOARDS.md)
+**Lean / Rust / Receipt Pointers** [`MUB.WeylHeisenbergD6`](../../fm/lean/Math/MUB/WeylHeisenbergD6.lean) · [Original Lean 4.20.0 dependency table](kits/isolated-wall/lean/README.md) · [Board construction](kits/isolated-wall/docs/ICHING_GO_BOARDS.md)
 
 ## MUB-15 · The twelve-to-twenty-four dimensional Pauli-code lift
 
@@ -276,9 +276,9 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Tampering a block entry breaks Bareiss positivity; (b) a left-null residual outside the 916-dimensional jet-kernel image lacks a Gram preimage; (c) passing the 134-byte Git LFS pointer for `family-minimum.zip` triggers fail-closed `LfsPointerDetected`.
 - `obstructs:` Skipping Bareiss positivity, ignoring image-membership conditioning, or running against an unhydrated LFS pointer.
-- *Explicit PR #848 conditional boundary:* [`MUB.CenterGramBridge`](../../fm/lean/MUB/CenterGramBridge.lean) (20 public thms) proves scalar conditioning/perturbation propagation with singular-value, inverse, Hermitianization, and eigenvalue-perturbation bounds as explicit Rust-verified inputs.
+- *Explicit PR #848 conditional boundary:* [`MUB.CenterGramBridge`](../../fm/lean/Math/MUB/CenterGramBridge.lean) (20 public thms) proves scalar conditioning/perturbation propagation with singular-value, inverse, Hermitianization, and eigenvalue-perturbation bounds as explicit Rust-verified inputs.
 
-**Lean / Rust / Receipt Pointers** [`t1_center_gram.rs`](../../code/rust/math/mub/t1_center_gram.rs) · [`family_bounds.rs`](../../code/rust/math/mub/family_bounds.rs) · [`archive_io.rs`](../../code/rust/math/mub/archive_io.rs) · [`MUB.CenterGramBridge`](../../fm/lean/MUB/CenterGramBridge.lean)
+**Lean / Rust / Receipt Pointers** [`t1_center_gram.rs`](../../code/rust/math/mub/t1_center_gram.rs) · [`family_bounds.rs`](../../code/rust/math/mub/family_bounds.rs) · [`archive_io.rs`](../../code/rust/math/mub/archive_io.rs) · [`MUB.CenterGramBridge`](../../fm/lean/Math/MUB/CenterGramBridge.lean)
 
 ## MUB-17 · Certified closed Cayley intervals & 40,922-interval full-circle cover on $v = iu$ (Target B2)
 
@@ -293,11 +293,11 @@ The active Rust scalar replay checks all eight closed chart partitions and the c
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Forged certificates violating $2 d_T < 1/2$ or relaxing the $1/8$ physical-trace threshold allow strict `z < 2` models (`neg_control_relaxing_one_eighth_permits_strict_z_lt_2_model`, `neg_control_relaxing_two_dT_half_permits_strict_z_lt_2_model`); (b) zero-length intervals fail the positive-length predicate; (c) other circle-pair loci and unclassified quaternionic rays lie outside the four $v = iu$ components.
 - `obstructs:` Promoting the $v = iu$ cover to a global nonexistence proof for a fifth $\mathbb H^6$ basis. `CompactCoverData.deposited_totals` and `unit_phase_has_checked_row` establish scalar reflection and coverage. The physical application in `Row.exclude_normalized_ray` still takes `hz`, `hL`, `htrace`, `hquad` and `hresidual`.
-- *Explicit PR #848 conditional boundary:* [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) (47 public thms) takes `hBraToCert`, normalization, and trace/cubic inequalities as explicit rational scalar inputs checked in Rust.
+- *Explicit PR #848 conditional boundary:* [`MUB.QuaternionicObstructions`](../../fm/lean/Math/MUB/QuaternionicObstructions.lean) (47 public thms) takes `hBraToCert`, normalization, and trace/cubic inequalities as explicit rational scalar inputs checked in Rust.
 
 On the same four components, 56 checked joins and 22 checked splits give 40,888 leaves and a largest upper of 0.12489999170553. The original record and its exact scalar replay remain available for comparison. [Eight-chart replay and seam tests](kits/extremum-audit/README.md)
 
-**Lean / Rust / Receipt Pointers** [`circles.rs`](../../code/rust/math/mub/quaternionic_circles.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_circles_compact_cover.rs) · [`v_eq_iu_compact_cover.json`](../../fm/lean/MUB/v_eq_iu_compact_cover.json) · [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) · [`MubBridge.lean`](../../fm/lean/MUB/MubBridge.lean)
+**Lean / Rust / Receipt Pointers** [`circles.rs`](../../code/rust/math/mub/quaternionic_circles.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_circles_compact_cover.rs) · [`v_eq_iu_compact_cover.json`](../../fm/lean/Math/MUB/v_eq_iu_compact_cover.json) · [`MUB.QuaternionicObstructions`](../../fm/lean/Math/MUB/QuaternionicObstructions.lean) · [`MubBridge.lean`](../../fm/lean/Math/MUB/MubBridge.lean)
 
 ## MUB-18 · Independent exact check of Jaswal Appendix A.2 Exception #3 (F13)
 
@@ -325,7 +325,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` (a) Tao’s $|g_{\mathrm{raw}}|^2 = 9 \neq 0$ (`OWE-4727`) refutes universal Fourier vanishing across all order-6 Hadamards; (b) `OpenAILeanTerms` is explicitly inhabited at $n = 4$ and $n = 5$, proving `n ≤ 5` permits $n \in \{4, 5\}$.
 - `obstructs:` Promoting Fourier vanishing to Tao’s class or conflating OpenAI’s Lean `n ≤ 5` theorem with a formal Lean proof of $N(6) = 3$.
 
-**Lean / Rust / Receipt Pointers** [`openai_bridge.rs`](../../code/rust/math/mub/openai_bridge.rs) · [`MUB.OpenAIFiniteBridge`](../../fm/lean/MUB/OpenAIFiniteBridge.lean) (46 public thms) · [`MubOpenAIBridge.lean`](../../fm/lean/MUB/MubOpenAIBridge.lean)
+**Lean / Rust / Receipt Pointers** [`openai_bridge.rs`](../../code/rust/math/mub/openai_bridge.rs) · [`MUB.OpenAIFiniteBridge`](../../fm/lean/Math/MUB/OpenAIFiniteBridge.lean) (46 public thms) · [`MubOpenAIBridge.lean`](../../fm/lean/Math/MUB/reference/MUB/MubOpenAIBridge.lean)
 
 ## MUB-20 · Core-only odd prime-power complete $q + 1$ MUB Weil-sum construction (M4)
 
@@ -339,7 +339,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` Concrete `Fin 2` characteristic-2 controls (`char_two_fails_two_ne_zero`, `char2`, `weil_sum_fails_char_two` [$4 \neq 2$], `basis_unbiased_fails_char_two` [$8 \neq 4$]).
 - `obstructs:` Applying the quadratic-phase Weil-sum formula in characteristic 2 without switching to a symplectic/Galois-ring construction.
 
-**Lean / Rust / Receipt Pointers** [`MUB.PrimePowerOddChar`](../../fm/lean/MUB/PrimePowerOddChar.lean) (`1,031` L, 56 public / 65 declared / 246 kernel `thmInfo`) · [Historical Mathlib source](../../fm/lean/MUB/MubPrimePowerOddCharacteristic.lean)
+**Lean / Rust / Receipt Pointers** [`MUB.PrimePowerOddChar`](../../fm/lean/Math/MUB/PrimePowerOddChar.lean) (`1,031` L, 56 public / 65 declared / 246 kernel `thmInfo`) · [Historical Mathlib source](../../fm/lean/Math/MUB/reference/MUB/MubPrimePowerOddCharacteristic.lean)
 
 ## MUB-21 · Small-dimension complete MUBs ($d = 2, 3, 4$) & Clifton–Kent octahedral obstruction (M4)
 
@@ -353,7 +353,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` `repeated_z_basis_not_unbiased` fails unbiasedness. The valuation choosing $P_{X+}$, $P_{Y+}$ and $P_{Z+}$ satisfies the context sums. Its unique trace-one Hermitian reconstruction has determinant $-1/2$, as do the reconstructions for the other seven choices.
 - `obstructs:` Realizing the deterministic valuations by a single positive-semidefinite density matrix. The repeated-basis control obstructs counting a repeated basis as unbiased.
 
-**Lean / Rust / Receipt Pointers** [`MUB.SmallDimensionMUB`](../../fm/lean/MUB/SmallDimensionMUB.lean) (41 public thms, `⊆ {propext, Quot.sound}`)
+**Lean / Rust / Receipt Pointers** [`MUB.SmallDimensionMUB`](../../fm/lean/Math/MUB/SmallDimensionMUB.lean) (41 public thms, `⊆ {propext, Quot.sound}`)
 
 ## MUB-22 · Universal Eisenstein star-ring semantics for Tao’s Laurent norm (M4)
 
@@ -367,7 +367,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` Unbalanced `mask = 0` yields `36 ≠ 9` (`unbalanced_mask_zero_norm_ne_nine`, `tao_not_balanced`).
 - `obstructs:` Dropping the balanced $(3,3)$ charge hypothesis or overclaiming scalar integer parity identities as full matrix-level Fourier vanishing.
 
-**Lean / Rust / Receipt Pointers** [`MUB.TaoLaurentRing`](../../fm/lean/MUB/TaoLaurentRing.lean) (35 public thms, `⊆ {propext, Classical.choice, Quot.sound}`)
+**Lean / Rust / Receipt Pointers** [`MUB.TaoLaurentRing`](../../fm/lean/Math/MUB/TaoLaurentRing.lean) (35 public thms, `⊆ {propext, Classical.choice, Quot.sound}`)
 
 ## MUB-23 · Tensor composition factorization & generalized $3 \times 3$ forced-corner reduction (M4)
 
@@ -381,7 +381,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` (a) Bell state fails product factorization; `dumpRightComb` fails tagged combining separation and `projDump` fails local-unitary covariance under `pauliZ`; (b) `zero_cross_ne` breaks forced-corner cancellation when invertibility/orthogonality fails.
 - `obstructs:` Assuming arbitrary composite-dimension states factor across subsystems or forcing complementary matrix blocks without block invertibility.
 
-**Lean / Rust / Receipt Pointers** [`MUB.TensorComposition`](../../fm/lean/MUB/TensorComposition.lean) (22 public thms) · [`MUB.FiniteCornerReduction`](../../fm/lean/MUB/FiniteCornerReduction.lean) (11 public thms)
+**Lean / Rust / Receipt Pointers** [`MUB.TensorComposition`](../../fm/lean/Math/MUB/TensorComposition.lean) (22 public thms) · [`MUB.FiniteCornerReduction`](../../fm/lean/Math/MUB/FiniteCornerReduction.lean) (11 public thms)
 
 ## MUB-24 · Polymorphic finite-family combinatorial gluing & $S(n)$ carrier rigidity (M4)
 
@@ -395,7 +395,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` Concrete `Fin 7` independence models (`g1_alone_does_not_exclude_complete_mub6`, `g2_alone_does_not_exclude_complete_mub6`) exhibit 7-families whenever either `G1` or `G2` is dropped; unoriented symmetry blocks an equivariant classifier.
 - `obstructs:` Dropping either gluing premise (`G1` or `G2`) or treating abstract combinatorics as a standalone $U(6)$ proof of $N(6) = 3$.
 
-**Lean / Rust / Receipt Pointers** [`MUB.CombinatorialGluing`](../../fm/lean/MUB/CombinatorialGluing.lean) (18 public thms, zero `opaque`, `⊆ {propext, Quot.sound}`)
+**Lean / Rust / Receipt Pointers** [`MUB.CombinatorialGluing`](../../fm/lean/Math/MUB/CombinatorialGluing.lean) (18 public thms, zero `opaque`, `⊆ {propext, Quot.sound}`)
 
 ## MUB-25 · Cross-verified `representations/mub` engines, runtime honesty gate & Fourier–Diţă cover boundary (M3/M4/`origin/main`)
 
@@ -409,7 +409,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - `countermodel:` (a) Hostile exact-closure fixtures with missing cover or `floating_diagnostic` are refused / routed `OPEN` with `AuthorityEffect::None` in `runtime_adapter.rs`; (b) a single checked active tile (`dita_fourier_tile.json`) is strictly separated from a whole-domain cover by `verify-dita`.
 - `obstructs:` Promoting an unbacked runtime flag, floating diagnostic, or single checked tile replay into a global complex $N(6) = 3$ certificate.
 
-**Lean / Rust / Receipt Pointers** [`representations/mub.rs`](../../code/rust/sciences/physics/quantum_physics/representations/mub.rs) · [`invariant_systems_replay.rs`](../../code/rust/sciences/physics/quantum_physics/mub/tests/invariant_systems_replay.rs) · [`runtime_adapter.rs`](../../code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs) · [`mub_domain_ownership.rs`](../../code/rust/core/contracts/mub_domain_ownership.rs) · [`dita_torus_global.rs`](../../code/rust/math/mub/n6_dita_torus_global.rs) · [`dita_fourier_tile.json`](../../code/rust/math/mub/dita_fourier_tile.json) · [`fm/lean/MUB/lakefile.toml`](../../fm/lean/MUB/lakefile.toml)
+**Lean / Rust / Receipt Pointers** [`representations/mub.rs`](../../code/rust/sciences/physics/quantum_physics/representations/mub.rs) · [`invariant_systems_replay.rs`](../../code/rust/sciences/physics/quantum_physics/mub/tests/invariant_systems_replay.rs) · [`runtime_adapter.rs`](../../code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs) · [`mub_domain_ownership.rs`](../../code/rust/core/contracts/mub_domain_ownership.rs) · [`dita_torus_global.rs`](../../code/rust/math/mub/n6_dita_torus_global.rs) · [`dita_fourier_tile.json`](../../code/rust/math/mub/dita_fourier_tile.json) · [`fm/lean/Math/MUB/lakefile.toml`](../../fm/lean/Math/MUB/lakefile.toml)
 
 ## MUB-26 · One forced ray region on five CWT seeds
 

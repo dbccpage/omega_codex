@@ -19,9 +19,9 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FinCases
-import BasisExtensionObstruction
-import ExtensionCurvatureObstruction
-import TripleExtensionAssembly
+import MUB.Tfqm.BasisExtensionObstruction
+import MUB.Tfqm.ExtensionCurvatureObstruction
+import MUB.Tfqm.TripleExtensionAssembly
 /-!
 # D1': the symmetry-reduction principle and per-basis right-phase (dephasing) invariance
 

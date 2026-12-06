@@ -1,7 +1,4 @@
-/- These declarations are opaque and were not elaborated by Lake in this change. -/
-
-import Gluing
-import G1Orbits
+import Std
 
 /-!
 # Step 3B: Fourier-landing bypass formulation
@@ -19,13 +16,15 @@ with the Fourier orbit of `F_6`.
 
 set_option autoImplicit false
 
-namespace MUB6.Gluing
+namespace MUB.FourierLandingBypass
 
-open MUB6.Gluing.Orbits
+structure PhaseAngle where
+  val : Nat
+deriving Inhabited, DecidableEq, Repr
 
-/-- Unitarity of a syntactic 6×6 phase matrix.
-`UnitaryTransformation` acts on `Basis`; this predicate is the matrix condition. -/
-opaque IsUnitary6 : ComplexMatrix6 → Prop
+structure ComplexMatrix6 where
+  entry : Fin 6 → Fin 6 → PhaseAngle
+deriving Inhabited
 
 /-! ### 21 unordered edges -/
 
@@ -141,21 +140,24 @@ theorem strict_pairs_equiv_fin21 :
 
 /-- A 6×6 unitary transition from `source` to `target`.
 Entries are addressed by `Fin 6 × Fin 6` through `EdgeUnitaryTransition.entry`. -/
-structure EdgeUnitaryTransition (source target : Basis) where
+structure EdgeUnitaryTransition {Basis : Type} (IsUnitary6 : ComplexMatrix6 → Prop)
+    (source target : Basis) where
   matrix : ComplexMatrix6
   unitary : IsUnitary6 matrix
 
 def EdgeUnitaryTransition.entry
-    {source target : Basis} (T : EdgeUnitaryTransition source target)
+    {Basis : Type} {IsUnitary6 : ComplexMatrix6 → Prop}
+    {source target : Basis} (T : EdgeUnitaryTransition IsUnitary6 source target)
     (jk : Fin 6 × Fin 6) : PhaseAngle :=
   T.matrix.entry jk.1 jk.2
 
 /-- The 21 edge transitions of a configuration `B : Fin 7 → Basis`.
 `trans k` runs between the bases at the endpoints of `edgeAt k`. -/
-structure TransitionFamily (B : Fin 7 → Basis) where
+structure TransitionFamily {Basis : Type} (IsUnitary6 : ComplexMatrix6 → Prop)
+    (B : Fin 7 → Basis) where
   trans :
     (k : Fin 21) →
-      EdgeUnitaryTransition (B (edgeAt k).val.1) (B (edgeAt k).val.2)
+      EdgeUnitaryTransition IsUnitary6 (B (edgeAt k).val.1) (B (edgeAt k).val.2)
 
 /-! ### Cyclic invariance, separate from the Fourier orbit -/
 
@@ -194,19 +196,22 @@ theorem markerMatrix_not_nontrivial_cyclic :
 def markerLabeling (_k : Fin 21) : ComplexMatrix6 :=
   markerMatrix
 
-theorem markerLabeling_has_no_landing_edge :
+theorem markerLabeling_has_no_landing_edge
+    (FourierOrbit : ComplexMatrix6 → Prop) :
     ¬ ∃ k : Fin 21,
         NontrivialCyclicInvariance (markerLabeling k) ∧
-          MUB6.Gluing.Orbits.FourierOrbit (markerLabeling k) := by
+          FourierOrbit (markerLabeling k) := by
   intro ⟨k, hc, _⟩
   exact markerMatrix_not_nontrivial_cyclic (by simpa [markerLabeling] using hc)
 
 theorem marker_family_misses_conclusion
-    (B : Fin 7 → Basis) (F : TransitionFamily B)
+    {Basis : Type} {IsUnitary6 : ComplexMatrix6 → Prop}
+    (FourierOrbit : ComplexMatrix6 → Prop)
+    (B : Fin 7 → Basis) (F : TransitionFamily IsUnitary6 B)
     (hmat : ∀ k : Fin 21, (F.trans k).matrix = markerMatrix) :
     ¬ ∃ k : Fin 21,
         NontrivialCyclicInvariance (F.trans k).matrix ∧
-          MUB6.Gluing.Orbits.FourierOrbit (F.trans k).matrix := by
+          FourierOrbit (F.trans k).matrix := by
   intro ⟨k, hc, _⟩
   exact markerMatrix_not_nontrivial_cyclic (hmat k ▸ hc)
 
@@ -216,70 +221,80 @@ noncomputable section
 
 open Classical
 
-def landingBool (H : ComplexMatrix6) : Bool :=
-  decide (NontrivialCyclicInvariance H ∧ MUB6.Gluing.Orbits.FourierOrbit H)
+def landingBool (FourierOrbit : ComplexMatrix6 → Prop) (H : ComplexMatrix6) : Bool :=
+  decide (NontrivialCyclicInvariance H ∧ FourierOrbit H)
 
 /-- Number of the 21 edge-matrices that miss cyclic invariance or the `F_6` orbit. -/
-def nonLandingCount {B : Fin 7 → Basis} (F : TransitionFamily B) : Nat :=
-  (List.ofFn fun k : Fin 21 => (F.trans k).matrix).countP fun H => ¬ landingBool H
+def nonLandingCount {Basis : Type} {IsUnitary6 : ComplexMatrix6 → Prop}
+    (FourierOrbit : ComplexMatrix6 → Prop)
+    {B : Fin 7 → Basis} (F : TransitionFamily IsUnitary6 B) : Nat :=
+  (List.ofFn fun k : Fin 21 => (F.trans k).matrix).countP fun H => ¬ landingBool FourierOrbit H
 
 theorem fourier_landing_pigeonhole
-    (B : Fin 7 → Basis) (F : TransitionFamily B)
-    (hNonLanding : nonLandingCount F ≤ 20) :
+    {Basis : Type} {IsUnitary6 : ComplexMatrix6 → Prop}
+    (FourierOrbit : ComplexMatrix6 → Prop)
+    (B : Fin 7 → Basis) (F : TransitionFamily IsUnitary6 B)
+    (hNonLanding : nonLandingCount FourierOrbit F ≤ 20) :
     ∃ k : Fin 21,
       NontrivialCyclicInvariance (F.trans k).matrix ∧
-        MUB6.Gluing.Orbits.FourierOrbit (F.trans k).matrix := by
+        FourierOrbit (F.trans k).matrix := by
   let matrices := List.ofFn fun k : Fin 21 => (F.trans k).matrix
-  have hsplit := List.length_eq_countP_add_countP landingBool (l := matrices)
+  have hsplit := List.length_eq_countP_add_countP (landingBool FourierOrbit) (l := matrices)
   have hlen : matrices.length = 21 := List.length_ofFn
-  have hnon : matrices.countP (fun H => ¬ landingBool H) = nonLandingCount F := rfl
-  have hpos : 0 < matrices.countP landingBool := by
+  have hnon : matrices.countP (fun H => ¬ landingBool FourierOrbit H) = nonLandingCount FourierOrbit F := rfl
+  have hpos : 0 < matrices.countP (landingBool FourierOrbit) := by
     rw [hlen] at hsplit
     omega
   rcases List.countP_pos_iff.mp hpos with ⟨H, hmem, hp⟩
   rcases List.mem_ofFn.mp hmem with ⟨k, hk⟩
-  have hdecide : landingBool (F.trans k).matrix = true := by
+  have hdecide : landingBool FourierOrbit (F.trans k).matrix = true := by
     simpa [hk] using hp
   exact ⟨k, of_decide_eq_true (by simpa [landingBool] using hdecide)⟩
 
-theorem landingBool_marker : landingBool markerMatrix = false := by
+theorem landingBool_marker (FourierOrbit : ComplexMatrix6 → Prop) :
+    landingBool FourierOrbit markerMatrix = false := by
   have hnot : ¬ (NontrivialCyclicInvariance markerMatrix ∧
-      MUB6.Gluing.Orbits.FourierOrbit markerMatrix) := by
+      FourierOrbit markerMatrix) := by
     intro hc
     exact markerMatrix_not_nontrivial_cyclic hc.1
   simpa [landingBool] using decide_eq_false hnot
 
 theorem marker_family_nonLandingCount
-    (B : Fin 7 → Basis) (F : TransitionFamily B)
+    {Basis : Type} {IsUnitary6 : ComplexMatrix6 → Prop}
+    (FourierOrbit : ComplexMatrix6 → Prop)
+    (B : Fin 7 → Basis) (F : TransitionFamily IsUnitary6 B)
     (hmat : ∀ k : Fin 21, (F.trans k).matrix = markerMatrix) :
-    nonLandingCount F = 21 := by
+    nonLandingCount FourierOrbit F = 21 := by
   let matrices := List.ofFn fun k : Fin 21 => (F.trans k).matrix
-  have hfalse : ∀ H ∈ matrices, landingBool H = false := by
+  have hfalse : ∀ H ∈ matrices, landingBool FourierOrbit H = false := by
     intro H hH
     rcases List.mem_ofFn.mp hH with ⟨k, hk⟩
     rw [← hk, hmat k, landingBool_marker]
-  have hzero : matrices.countP landingBool = 0 := by
+  have hzero : matrices.countP (landingBool FourierOrbit) = 0 := by
     rw [List.countP_eq_zero]
     intro H hH
     rw [hfalse H hH]
     exact Bool.false_ne_true
-  have hsplit := List.length_eq_countP_add_countP landingBool (l := matrices)
+  have hsplit := List.length_eq_countP_add_countP (landingBool FourierOrbit) (l := matrices)
   have hlen : matrices.length = 21 := List.length_ofFn
-  have hnon : matrices.countP (fun H => ¬ landingBool H) = nonLandingCount F := rfl
+  have hnon : matrices.countP (fun H => ¬ landingBool FourierOrbit H) = nonLandingCount FourierOrbit F := rfl
   omega
 
 theorem marker_family_bound_fails
-    (B : Fin 7 → Basis) (F : TransitionFamily B)
+    {Basis : Type} {IsUnitary6 : ComplexMatrix6 → Prop}
+    (FourierOrbit : ComplexMatrix6 → Prop)
+    (B : Fin 7 → Basis) (F : TransitionFamily IsUnitary6 B)
     (hmat : ∀ k : Fin 21, (F.trans k).matrix = markerMatrix) :
-    ¬ nonLandingCount F ≤ 20 := by
-  rw [marker_family_nonLandingCount B F hmat]
+    ¬ nonLandingCount FourierOrbit F ≤ 20 := by
+  rw [marker_family_nonLandingCount FourierOrbit B F hmat]
   omega
 
 end
 
 #print axioms strict_pair_cardinality
+#print axioms strict_pairs_equiv_fin21
 #print axioms fourier_landing_pigeonhole
 #print axioms markerLabeling_has_no_landing_edge
 #print axioms marker_family_misses_conclusion
 
-end MUB6.Gluing
+end MUB.FourierLandingBypass

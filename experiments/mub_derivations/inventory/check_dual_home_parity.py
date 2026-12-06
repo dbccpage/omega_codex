@@ -1,8 +1,10 @@
 """Check the standalone packages against the registered canonical MUB sources."""
 import argparse
 from collections import deque
+import csv
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -13,7 +15,6 @@ ROOT = HERE.parents[1]
 LEAN = ROOT / "fm/lean"
 COVER = ROOT / "code/rust/math/mub"
 CODE = HERE / "code"
-STANDALONE_LEAN_ROOTS = ["MUB.ConditionalGap"]
 QUARTET_SHA = "7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c"
 
 
@@ -23,7 +24,7 @@ def config(path):
 
 def lean_file(module):
     name = Path(*module.split(".")).with_suffix(".lean")
-    for base in (LEAN, LEAN / "Compatibility"):
+    for base in (LEAN / "Math", LEAN / "Compatibility"):
         if (base / name).is_file():
             return base / name
     return None
@@ -84,7 +85,7 @@ def standalone_math_source(source, relative):
     # Package-relative paths are three levels below the detached collection.
     data = data.replace("../../../../experiments/mub_derivations/", "../../../")
     data = re.sub(r'(\.join\(\s*")experiments/mub_derivations/', r'\1', data)
-    data = data.replace("../../../../fm/lean/MUB/", "../../../lean4/MUB/")
+    data = data.replace("../../../../fm/lean/Math/MUB/", "../../../lean4/MUB/")
     data = data.replace("../../../../../lean-toolchain", "../../../../lean4/lean-toolchain")
     if relative == Path("quaternionic_obstructions.rs"):
         data = data.replace('#[path = "quaternionic_', '#[path = "')
@@ -102,6 +103,7 @@ def standalone_cover_source(source, relative):
     data = source.read_text(encoding="utf-8")
     data = data.replace('include_str!("dita_fourier_tile.json")', 'include_str!("../tests/fixtures/dita_fourier_tile.json")')
     data = data.replace('include_str!("DESIGN.md")', 'include_str!("../DESIGN.md")')
+    data = data.replace("../../../../../fm/lean/Math/MUB/", "../../../lean4/MUB/")
     if relative.name != "n6_cover_lib.rs":
         return data.encode("utf-8")
     data = re.sub(r'^#\[path = "n6_.*?\.rs"\]\n', "", data, flags=re.MULTILINE)
@@ -130,7 +132,7 @@ def expected_files():
     standalone = HERE / "lean4"
     core = next(lib for lib in config(ROOT / "lakefile.toml")["lean_lib"] if lib["name"] == "MUB")
     roots = core["roots"]
-    bridge = LEAN / "MUB"
+    bridge = LEAN / "Math/MUB"
     packages = config(bridge / "lakefile.toml")
     modules = lean_modules(roots + [m for lib in packages["lean_lib"] for m in lib["roots"]])
     files = {standalone / Path(*name.split(".")).with_suffix(".lean"): f for name, f in modules.items()}
@@ -146,7 +148,7 @@ def expected_files():
     files[standalone / "lean-toolchain"] = ROOT / "lean-toolchain"
     files[standalone / "lakefile.toml"] = (
         'name = "MUBStandalone"\ndefaultTargets = ["MUB"]\n\n[[lean_lib]]\nname = "MUB"\n'
-        + "roots = [\n" + "".join(f"  {json.dumps(m)},\n" for m in roots + STANDALONE_LEAN_ROOTS) + "]\n"
+        + "roots = [\n" + "".join(f"  {json.dumps(m)},\n" for m in roots) + "]\n"
         + "".join(f'\n[[lean_lib]]\nname = "{lib["name"]}"\nroots = {json.dumps(lib["roots"])}\n'
                   for lib in config(ROOT / "lakefile.toml")["lean_lib"]
                   if lib["name"] in ("MUBPairingSource", "MUBPairingImplementation"))).encode()
@@ -160,16 +162,32 @@ def expected_files():
     for name in ("balls.tsv", "fourier-shell.json", "seed-summary.json", "jaswal-assembly-lists.zip"):
         files[HERE / "evidence/classification" / name] = records / name
     oracle = Path("MUB/Tests/CubeFibersOracle.lean")
-    files[standalone / oracle] = LEAN / oracle
-    tracked = subprocess.check_output(
-        ["git", "ls-files", "-z", "--", "fm/lean/MUB"], cwd=ROOT).decode().split("\0")
-    for name in tracked:
-        if not name.endswith(".lean"):
-            continue
-        source = ROOT / name
-        relative = source.relative_to(bridge)
-        if standalone / "MUB" / relative not in files:
+    files[standalone / oracle] = LEAN / "Math" / oracle
+    ref_bridge = bridge / "reference/MUB"
+    ref_prefix = "fm/lean/Math/MUB/reference/MUB/"
+    with (bridge / "source_map.tsv").open(encoding="utf-8", newline="") as stream:
+        registered_refs = {
+            Path(row["current_path"].removeprefix(ref_prefix))
+            for row in csv.DictReader(stream, delimiter="\t")
+            if row["current_path"].startswith(ref_prefix)
+        }
+    seen_refs = set()
+    for dirpath, dirnames, filenames in os.walk(ref_bridge):
+        dirnames[:] = sorted(d for d in dirnames if d not in (".lake", "build"))
+        for filename in sorted(filenames):
+            if not filename.endswith(".lean"):
+                continue
+            source = Path(dirpath) / filename
+            relative = source.relative_to(ref_bridge)
+            if relative not in registered_refs:
+                raise ValueError(f"unregistered canonical reference module: {source.relative_to(ROOT).as_posix()}")
+            if standalone / "MUB" / relative in files:
+                raise ValueError(f"reference module collides with active MUB module: {relative.as_posix()}")
+            seen_refs.add(relative)
             files[standalone / "reference/MUB" / relative] = source
+    missing_refs = sorted(p.as_posix() for p in (registered_refs - seen_refs))
+    if missing_refs:
+        raise ValueError(f"missing registered canonical reference module(s): {', '.join(missing_refs)}")
     math = ROOT / "code/rust/math/mub"
     math_paths = subprocess.check_output(
         ["git", "ls-files", "-z", "--", str(math.relative_to(ROOT))], cwd=ROOT
@@ -202,16 +220,30 @@ def check(write=False):
                 dest.write_bytes(data)
             else:
                 errors.append(f"missing or different: {dest.relative_to(HERE)}")
-    local = {HERE / "lean4" / Path(*m.split(".")).with_suffix(".lean") for m in STANDALONE_LEAN_ROOTS}
-    for path in local:
-        if path.is_symlink() or not path.is_file():
-            errors.append(f"missing or non-regular standalone module: {path.relative_to(HERE)}")
-    for actual in (HERE / "lean4").rglob("*.lean"):
-        if ".lake" not in actual.parts and actual not in files and actual not in local:
-            errors.append(f"unregistered standalone module: {actual.relative_to(HERE)}")
+    for dirpath, dirnames, filenames in os.walk(HERE / "lean4"):
+        dirnames[:] = sorted(d for d in dirnames if d not in (".lake", "build"))
+        for filename in sorted(filenames):
+            if not filename.endswith(".lean"):
+                continue
+            actual = Path(dirpath) / filename
+            if actual not in files:
+                errors.append(f"unregistered standalone module: {actual.relative_to(HERE)}")
+    bridge = LEAN / "Math/MUB"
+    registered_canonical = {
+        src for src in files.values()
+        if isinstance(src, Path) and src.suffix == ".lean" and src.is_relative_to(bridge)
+    }
+    for dirpath, dirnames, filenames in os.walk(bridge):
+        dirnames[:] = sorted(d for d in dirnames if d not in (".lake", "build"))
+        for filename in sorted(filenames):
+            if not filename.endswith(".lean"):
+                continue
+            actual = Path(dirpath) / filename
+            if actual not in registered_canonical:
+                errors.append(f"unregistered canonical module: {actual.relative_to(ROOT).as_posix()}")
     if errors:
         raise ValueError("\n".join(errors))
-    return sum(p.suffix == ".lean" for p in files) + len(local)
+    return sum(p.suffix == ".lean" for p in files)
 
 
 def check_dependencies(metadata, workspace):

@@ -31,7 +31,7 @@ def main():
         work = Path(temp)
         (work/"MUB").mkdir()
         env = {**os.environ, "LEAN_PATH": str(work)}
-        for source, output in [(repo/"fm/lean/MUB/CombinatorialGluing.lean", work/"MUB/CombinatorialGluing.olean"),
+        for source, output in [(repo/"fm/lean/Math/MUB/CombinatorialGluing.lean", work/"MUB/CombinatorialGluing.olean"),
                                (HERE.parent/"ForcedRay.lean", work/"ForcedRay.olean")]:
             subprocess.run([lean, "-o", str(output), str(source)], check=True, cwd=repo, env=env)
         for source in ("QuartetLanding.lean", "TwoProducts.lean"):

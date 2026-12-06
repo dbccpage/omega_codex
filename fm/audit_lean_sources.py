@@ -1071,11 +1071,13 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
                     raise ValueError(f"Shared Dita source registration differs for {original}: {current}")
             elif shared:
                 raise ValueError(f"Unexpected shared Dita source registration: {original} -> {current}")
-            if current.casefold().startswith("fm/lean/mub/") and not current.startswith("fm/lean/MUB/"):
+            if current.casefold().startswith("fm/lean/mub/"):
+                raise ValueError(f"Retired MUB source path in source_map.tsv: {current}")
+            if current.casefold().startswith("fm/lean/math/mub/") and not current.startswith("fm/lean/Math/MUB/"):
                 raise ValueError(f"Unexpected case for current MUB source: {current}")
             if current.casefold().startswith("fm/lean/math/") and not current.startswith("fm/lean/Math/"):
                 raise ValueError(f"Unexpected case for current Math source: {current}")
-            if shared or path.is_relative_to("fm/lean/MUB"):
+            if shared or path.is_relative_to("fm/lean/Math/MUB"):
                 source = root / path
                 if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"MUB source missing or changed: {path}")
@@ -1172,14 +1174,14 @@ def check_nested_sources(package: Path) -> None:
     mub_sources = lake_sources(root_src_dir, mub_libs)
     public_owners.update(dict.fromkeys(mub_sources, "MUB"))
     for name, source in mub_sources.items():
-        if not source.is_relative_to(package / "MUB"):
+        if not source.is_relative_to(package / "Math/MUB"):
             raise ValueError(f"Lake MUB source outside its package: {source}")
-        relative = source.relative_to(package)
-        expected = module_name(relative.as_posix())
+        relative_to_math = source.relative_to(package / "Math")
+        expected = module_name(relative_to_math.as_posix())
         if name != expected:
-            raise ValueError(f"Expected public MUB import {expected} for {relative}, found {name}")
-        registered.add(relative)
-    flat = package / "MUB/SzollosiLaurentPairing.lean"
+            raise ValueError(f"Expected public MUB import {expected} for {relative_to_math}, found {name}")
+        registered.add(source.relative_to(package))
+    flat = package / "Math/MUB/SzollosiLaurentPairing.lean"
     if pairing_libs or flat.is_file():
         pairing = "Tfqm.SzollosiLaurentPairing"
         source = package / "Compatibility/Tfqm/SzollosiLaurentPairing.lean"
@@ -1212,7 +1214,7 @@ def check_nested_sources(package: Path) -> None:
                 if len(rel.parts) > 1 and rel.parts[0] != "Math":
                     registered.add(rel)
     registered.update(registered_study_sources(package))
-    mub = package / "MUB"
+    mub = package / "Math/MUB"
     manifest = mub / "lakefile.toml"
     if manifest.is_file():
         isolated_config = tomllib.loads(manifest.read_text(encoding="utf-8"))
@@ -1228,7 +1230,7 @@ def check_nested_sources(package: Path) -> None:
                 if source != mub_sources[module].resolve():
                     raise ValueError(f"MUB must reuse the registered source for {module}")
                 continue
-            if source.parent != mub.resolve() or not source.is_file():
+            if source.parent not in (mub.resolve(), (mub / "Tfqm").resolve()) or not source.is_file():
                 raise ValueError(f"Missing or misplaced Mathlib MUB source: {source}")
             registered.add(source.relative_to(package.resolve()))
             for directory, lib in core_libraries:
@@ -1236,7 +1238,7 @@ def check_nested_sources(package: Path) -> None:
                     alias = module_name(source.relative_to(directory).as_posix())
                     if lake_builds_module(lib, alias):
                         raise ValueError(f"Core library {lib['name']} claims isolated source {path} as {alias}")
-    mapping = package / "MUB" / "source_map.tsv"
+    mapping = mub / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)
         mub_roots = set(mub_sources.values())
@@ -1259,6 +1261,11 @@ def check_nested_sources(package: Path) -> None:
                 subdirs.remove("Math")
             continue
         nested.update((path / name).relative_to(package) for name in filenames if name.endswith(".lean"))
+    if separate_math and mub.is_dir():
+        for directory, subdirs, filenames in os.walk(mub, onerror=raise_walk_error):
+            path = Path(directory)
+            subdirs[:] = [name for name in subdirs if name != ".lake"]
+            nested.update((path / name).relative_to(package) for name in filenames if name.endswith(".lean"))
     placed = set()
     ledger = package.parents[1] / "dag" / "lean4_fm_placement.tsv"
     if ledger.is_file():

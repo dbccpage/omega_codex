@@ -56,3 +56,18 @@ class StandalonePackages(unittest.TestCase):
                        manifest_path=str(parity.ROOT / "code/rust/Cargo.toml"))
         with self.assertRaisesRegex(ValueError, "invalid local dependency"):
             parity.check_dependencies({"packages": [foreign]}, project)
+
+    def test_anti_stray_guard_rejects_unregistered_lean_files(self):
+        stray_paths = [
+            parity.LEAN / "Math/MUB/__tmp_stray_guard_test__.lean",
+            parity.LEAN / "Math/MUB/reference/MUB/__tmp_stray_guard_test__.lean",
+            parity.HERE / "lean4/MUB/__tmp_stray_guard_test__.lean",
+        ]
+        for stray in stray_paths:
+            with self.subTest(stray=stray.relative_to(parity.ROOT).as_posix()):
+                try:
+                    stray.write_text("-- temporary stray guard test\n", encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, "unregistered"):
+                        parity.check()
+                finally:
+                    stray.unlink(missing_ok=True)

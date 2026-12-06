@@ -275,10 +275,10 @@ class CosmosAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
             package = repo / "fm" / "lean"
-            source = package / "MUB" / "Example.lean"
+            source = package / "Math" / "MUB" / "Example.lean"
             source.parent.mkdir(parents=True)
             (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.Example"]\n'
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/Math"\nroots = ["MUB.Example"]\n'
             )
             with self.assertRaisesRegex(ValueError, "Example.lean"):
                 check_nested_sources(package)
@@ -296,13 +296,13 @@ class CosmosAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
             package = repo / "fm/lean"
-            shared = package / "MUB/Example.lean"
+            shared = package / "Math/MUB/Example.lean"
             shared.parent.mkdir(parents=True)
             shared.touch()
             (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.Example"]\n'
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/Math"\nroots = ["MUB.Example"]\n'
             )
-            bridge = package / "MUB"
+            bridge = package / "Math/MUB"
             local = bridge / "MubBridge.lean"
             local.parent.mkdir(parents=True, exist_ok=True)
             local.touch()
@@ -322,7 +322,7 @@ class CosmosAuditTests(unittest.TestCase):
     def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm/lean"
-            isolated = package / "MUB"
+            isolated = package / "Math/MUB"
             isolated.mkdir(parents=True)
             (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Example"\n')
             with self.assertRaisesRegex(ValueError, "Example.lean"):
@@ -343,7 +343,7 @@ class CosmosAuditTests(unittest.TestCase):
     def test_isolated_root_must_be_buildable_in_its_own_library(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm/lean"
-            isolated = package / "MUB"
+            isolated = package / "Math/MUB"
             isolated.mkdir(parents=True)
             (isolated / "Example.lean").touch()
             manifest = isolated / "lakefile.toml"
@@ -364,7 +364,7 @@ class CosmosAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             package = root / "fm/lean"
-            isolated = package / "MUB"
+            isolated = package / "Math/MUB"
             isolated.mkdir(parents=True)
             (isolated / "Smoke.lean").touch()
             (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Smoke"\n')
@@ -384,14 +384,14 @@ class CosmosAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
             package = repo / "fm/lean"
-            flat = package / "MUB/SzollosiLaurentPairing.lean"
+            flat = package / "Math/MUB/SzollosiLaurentPairing.lean"
             flat.parent.mkdir(parents=True)
             flat.write_text("def pairing := 1")
             published = package / "Compatibility/Tfqm/SzollosiLaurentPairing.lean"
             published.parent.mkdir(parents=True)
             published.write_text("def pairing := 2")
             (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "MUBPairingImplementation"\nsrcDir = "fm/lean"\nroots = ["MUB.SzollosiLaurentPairing"]\n\n[[lean_lib]]\nname = "MUBPairingSource"\nsrcDir = "fm/lean/Compatibility"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n'
+                '[[lean_lib]]\nname = "MUBPairingImplementation"\nsrcDir = "fm/lean/Math"\nroots = ["MUB.SzollosiLaurentPairing"]\n\n[[lean_lib]]\nname = "MUBPairingSource"\nsrcDir = "fm/lean/Compatibility"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n'
             )
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
                 check_nested_sources(package)
@@ -414,11 +414,11 @@ class CosmosAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
             package = repo / "fm/lean"
-            source = package / "MUB/CubeFibers.lean"
+            source = package / "Math/MUB/CubeFibers.lean"
             source.parent.mkdir(parents=True)
             source.touch()
             (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/MUB"\nroots = ["CubeFibers"]\n'
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/Math/MUB"\nroots = ["CubeFibers"]\n'
             )
             with self.assertRaisesRegex(ValueError, r"Expected public MUB import MUB\.CubeFibers"):
                 check_nested_sources(package)
@@ -427,11 +427,11 @@ class CosmosAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
             package = repo / "fm/lean"
-            source = package / "MUB/CubeFibers.lean"
+            source = package / "Math/MUB/CubeFibers.lean"
             source.parent.mkdir(parents=True)
             source.touch()
             manifest = repo / "lakefile.toml"
-            public = '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.CubeFibers"]\n'
+            public = '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/Math"\nroots = ["MUB.CubeFibers"]\n'
             unrelated = '[[lean_lib]]\nname = "A"\nroots = ["Other.Module"]\n[[lean_lib]]\nname = "Other.Module"\n'
             manifest.write_text(public + unrelated)
             check_nested_sources(package)
@@ -487,16 +487,16 @@ class CosmosAuditTests(unittest.TestCase):
                 check_nested_sources(PACKAGE)
 
     def test_mub_map_rejects_duplicate_paths_and_incomplete_dita_registrations(self):
-        with (PACKAGE / "MUB/source_map.tsv").open(encoding="utf-8", newline="") as stream:
+        with (PACKAGE / "Math/MUB/source_map.tsv").open(encoding="utf-8", newline="") as stream:
             rows = list(csv.DictReader(stream, delimiter="\t"))
-        core = next(row for row in rows if row["current_path"] == "fm/lean/MUB/CubeFibers.lean")
+        core = next(row for row in rows if row["current_path"] == "fm/lean/Math/MUB/CubeFibers.lean")
         historical = next(row for row in rows if row["current_path"].startswith("experiments/"))
         dita = next(row for row in rows if row["original_path"] == "lean4/DitaTorus/Algebra.lean")
         other = next(row for row in rows if row["original_path"] == "lean4/DitaTorus/Arithmetic.lean")
         switched = {dita["original_path"]: other["original_path"], other["original_path"]: dita["original_path"]}
         swapped = [dict(row, original_path=switched.get(row["original_path"], row["original_path"])) for row in rows]
         cases = [
-            ([dict(row, current_path="fm/lean/mub/CubeFibers.lean") if row is core else row for row in rows],
+            ([dict(row, current_path="fm/lean/Math/mub/CubeFibers.lean") if row is core else row for row in rows],
              "Unexpected case for current MUB source"),
             (rows + [dict(historical, original_path="other/Historical.lean", current_path="fm/lean/math/Example.lean")],
              "Unexpected case for current Math source"),

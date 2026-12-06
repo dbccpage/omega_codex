@@ -290,8 +290,20 @@ def lean_map(revision):
     # The input list names the approved intake. source_map.tsv is purely an output.
     intake_file = ROOT / PROJECT / "inventory" / "lean_intake.txt"
     intake = set(intake_file.read_text(encoding="utf-8").splitlines())
-    form = ROOT / "fm/lean/MUB"
+    form = ROOT / "fm/lean/Math/MUB"
     rows = []
+    libraries = tomllib.loads((ROOT / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
+    library, = (lib for lib in libraries if lib["name"] == "MUB")
+    active_mub_paths = {
+        (Path(library["srcDir"]) / Path(*module.split(".")).with_suffix(".lean")).as_posix()
+        for module in library["roots"]
+    }
+    mub_mathlib_libs = tomllib.loads((form / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
+    mub_extras_paths = {
+        (Path("fm/lean/Math") / Path(*module.split(".")).with_suffix(".lean")).as_posix()
+        for lib in mub_mathlib_libs if lib["name"] == "MUBMathExtras"
+        for module in lib.get("roots", [])
+    }
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
     signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
     moves = json.loads((ROOT / "dag/derivations/lean_receipt_relocations.json").read_bytes())
@@ -324,7 +336,12 @@ def lean_map(revision):
         original = ROOT / current
         if path in intake:
             intake.remove(path)
-            destination = ROOT / "fm/lean/Math" if path in signed else form
+            if path in signed:
+                destination = ROOT / "fm/lean/Math"
+            elif path == "lean4/Tfqm/SzollosiLaurentPairing.lean":
+                destination = form
+            else:
+                destination = form / "reference/MUB"
             relative = Path(original_row["source_path"]).relative_to("lean4")
             if relative.parts[0] == "Tfqm":
                 # Challenge and Solution use the same filenames in the historical package.
@@ -343,6 +360,26 @@ def lean_map(revision):
                 status = ("edition retained by source digest; " if path in moves else "historical package path retained; ") + status
         if path in moves and current != moves[path]:
             raise ValueError(f"MUB intake disagrees with the registered owner: {path}")
+        if path not in signed and not original.is_file() and Path(current).is_relative_to("fm/lean/Archive"):
+            flattened = ROOT / "fm/lean/Archive" / original.name
+            if flattened.is_file() and hashlib.sha256(flattened.read_bytes()).hexdigest() == digest:
+                original = flattened
+                current = flattened.relative_to(ROOT).as_posix()
+        if path not in signed and not original.is_file() and Path(current).is_relative_to("fm/lean/Math/MUB/Tfqm"):
+            archived_tfqm = form / "reference/MUB/Tfqm" / original.name
+            if archived_tfqm.is_file() and hashlib.sha256(archived_tfqm.read_bytes()).hexdigest() == digest:
+                original = archived_tfqm
+                current = archived_tfqm.relative_to(ROOT).as_posix()
+        if path not in signed and current in active_mub_paths:
+            continue
+        if path not in signed and current in mub_extras_paths and original.is_file():
+            actual_digest = hashlib.sha256(original.read_bytes()).hexdigest()
+            role = "active Mathlib MUB library"
+            if actual_digest != digest:
+                status = f"active Mathlib MUBMathExtras module; ported from legacy intake (survey sha256 {digest[:12]})"
+                digest = actual_digest
+            else:
+                status = "active Mathlib MUBMathExtras module; byte-identical to legacy intake"
         if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
             raise ValueError(f"MUB source missing or changed: {current}")
         rows.append((path, current, digest, role, status))
@@ -359,25 +396,33 @@ def lean_map(revision):
         "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
     }
     module_roles = {
+        "ApproxTripleFloor.lean": "exact rank-16 Z[i, omega, sqrt(2), sqrt(5)] verification of the 1/40 rotated-triple (R, H, K) counterexample and witness state v below 409/2400",
         "CenterGramBridge.lean": "center Gram margin from supplied conditioning and preimage bounds",
         "CombinatorialGluing.lean": "polymorphic finite-family gluing combinatorics, two-element rigidity and supplied label-partition bounds",
+        "ConditionalGap.lean": "core-only Lean 4.33.0 conditional gap witness (exists_dev_gt_two_eta, conditional_gap) for 126 rational readings with zero Gram defect and supplied ResidualLower (PR #1018, Q6-BOUND)",
         "DimensionTenStabilizer.lean": "dimension-10 antiunitary Clifford stabilizer identities over Z[i, omega_5] and rational fixed-locus half-dimension",
         "ExceptionalCorners.lean": "exceptional 800-corner R-invariant F6 vs Tao separation over Z[omega_6] and 225 oriented cross-ratios modulo 24 in the given order",
         "FiniteCornerReduction.lean": "generalized 3x3 invertible-block forced-corner reduction over Z with concrete witness and control",
+        "ForcedRay.lean": "forced-rays 6-into-5 coloring pigeonhole, region-pair exclusion and local cover replacement",
+        "FourierLandingBypass.lean": "parameterized 21-edge strict-pair enumeration, conditional Fourier-orbit pigeonhole and marker countermodels",
         "IsolatedLocus.lean": "equality count from supplied rank, evaluation and orbit bounds",
         "IsolatedWall.lean": "isolated wall, exact witness arithmetic and mixed-state control",
+        "L1CellBisectionBridge.lean": "exact rational L1 projection weak duality, dual circulation pruning and weighted NSP positivity",
         "OpenAIFiniteBridge.lean": "finite OpenAI Entry 266/179 bridges, constructive N(6)>=3 over Z[zeta_12] (F_2 tensor F_3 in Z[zeta_6]), Tao countermodel, and Terms wrappers",
         "PrimePowerOddChar.lean": "q+1 MUB Weil-sum construction for a supplied odd finite field, unitary nontrivial character and nonzero cardinality in the star domain, with d=3, d=5 witnesses and Fin 2 char-2 conclusion countermodels",
+        "QuartetLanding.lean": "quartet landing reduction of 4-MUB exclusion to one locally excluded edge per quartet",
         "QuaternionicObstructions.lean": "circle incidence, Cayley identities and rational physical-trace bounds",
         "SmallDimensionMUB.lean": "d=2 Z[i] 3-MUB, Clifton-Kent octahedral obstruction, d=3 inversion on the prescribed overlap table for normalized scaled integer rows and d=4 15-Pauli isotropic subspace partition",
+        "SparseLanding.lean": "sparse landing combinatorics over rational bounds",
+        "SparseLandingGeneral.lean": "generalized sparse NSP landing conditions",
         "TaoLaurentRing.lean": "universal EisensteinStarRing Tao balanced-mask Laurent norm, bit-mask-free row norm and scalar Int parity identities",
         "TensorComposition.lean": "bilinear Kronecker product uniqueness on Bool x Bool, tagged rival exclusion, local-unitary covariance failure and finite-dimensional Kronecker inner-product factorization",
+        "TotalUnimodularity.lean": "totally unimodular rational incidence preservation",
         "TwoCirculant.lean": "moved and extended with odd-dilation and Jaswal Appendix A.2 algebraic bridges",
+        "TwoProducts.lean": "unordered 2-product witness reduction and cross-edge exclusion",
         "WeylHeisenbergD6.lean": "d=6 Weyl-Heisenberg algebra over Z[zeta_6] and Z_6^2 CRT full-line cap=3 with z2z3 certification (Apache-2.0 derivative crediting Noah Erlwein / Invariant Systems)",
     }
     # Only the registered MUB library roots are active. Historical copies share the directory.
-    libraries = tomllib.loads((ROOT / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
-    library, = (lib for lib in libraries if lib["name"] == "MUB")
     for module in sorted(library["roots"]):
         file = ROOT / library["srcDir"] / Path(*module.split(".")).with_suffix(".lean")
         digest = hashlib.sha256(file.read_bytes()).hexdigest()
@@ -393,6 +438,22 @@ def lean_map(revision):
     current = oracle.relative_to(ROOT).as_posix()
     rows.append(("fm/lean/mub/tests/CubeFibersOracle.lean", current, hashlib.sha256(oracle.read_bytes()).hexdigest(),
                  "MUB conformance test", "standalone Lean replay of both moments over six-entry histograms"))
+    forced_rays_archived = [
+        (
+            "experiments/mub_derivations/manuscript/forced-rays/local-replacement/CheckColors.lean",
+            form / "reference/MUB/ForcedRays/CheckColors.lean",
+            "archived executable forced-rays numerical IO checker (color-class cosine check)",
+        ),
+        (
+            "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/CheckDirections.lean",
+            form / "reference/MUB/ForcedRays/CheckDirections.lean",
+            "archived executable forced-rays numerical IO checker (512-tick direction interval check)",
+        ),
+    ]
+    for orig_rel, dest_path, note in forced_rays_archived:
+        rows.append((orig_rel, dest_path.relative_to(ROOT).as_posix(),
+                     hashlib.sha256(dest_path.read_bytes()).hexdigest(),
+                     "historical or evidence", note))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 

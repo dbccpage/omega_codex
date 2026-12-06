@@ -1,4 +1,4 @@
-import HilbertPhaseNormalization
+import MUB.Tfqm.HilbertPhaseNormalization
 /-!
 Finite-function Hilbert transport for trace-character phase vectors.
 

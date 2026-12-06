@@ -18,7 +18,7 @@ ROOT = HERE.parents[4]
 TURN = 512
 UNIT = 1 << 52
 FILES = {
-    "reflected": ("fm/lean/MUB/dita_torus_lean_slice.json",
+    "reflected": ("fm/lean/Math/MUB/dita_torus_lean_slice.json",
                   "83f64f57ee0efd4088e00d29e1b5637630997937516da3c102cfbeb1459edccf"),
     "near_fourier": ("code/rust/math/mub/dita_fourier_tile.json",
                      "4c8d47b37b6ad0d7d7008753889aa461268e52bc783cc721d275f0d9288d8074"),

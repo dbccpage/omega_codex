@@ -25,6 +25,15 @@ roots = [
   "MUB.FiniteCornerReduction",
   "MUB.CombinatorialGluing",
   "MUB.ConditionalGap",
+  "MUB.FourierLandingBypass",
+  "MUB.Tfqm.TotalUnimodularity",
+  "MUB.Tfqm.SparseLanding",
+  "MUB.Tfqm.SparseLandingGeneral",
+  "MUB.Tfqm.L1CellBisectionBridge",
+  "MUB.ForcedRay",
+  "MUB.TwoProducts",
+  "MUB.QuartetLanding",
+  "MUB.ApproxTripleFloor",
 ]
 
 [[lean_lib]]

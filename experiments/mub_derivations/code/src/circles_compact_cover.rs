@@ -2390,7 +2390,7 @@ mod tests {
     }
 
     #[test]
-    #[ignore = "explicitly regenerates fm/lean/MUB/v_eq_iu_compact_cover.json"]
+    #[ignore = "explicitly regenerates fm/lean/Math/MUB/v_eq_iu_compact_cover.json"]
     fn generate_compact_cover_cert_file() {
         let opts = CompactCoverOptions::default();
         let path = repo_cert_path();

@@ -1,4 +1,4 @@
-import FiniteFieldCharacters
+import MUB.Tfqm.FiniteFieldCharacters
 import Mathlib.NumberTheory.LegendreSymbol.Complex
 
 /-!

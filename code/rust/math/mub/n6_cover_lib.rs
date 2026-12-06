@@ -26,14 +26,14 @@ pub mod quartet_cover;
 /// Locate the checked-in Dita certificates from either published package layout.
 pub fn artifact_directory(start: &std::path::Path) -> std::path::PathBuf {
     for ancestor in start.ancestors() {
-        for relative in ["fm/lean/MUB", "lean4/MUB"] {
+        for relative in ["fm/lean/Math/MUB", "lean4/MUB"] {
             let candidate = ancestor.join(relative);
             if candidate.join("dita_torus_lean_slice.json").is_file() {
                 return candidate;
             }
         }
     }
-    start.join("fm/lean/MUB")
+    start.join("fm/lean/Math/MUB")
 }
 
 #[cfg(test)]

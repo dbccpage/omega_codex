@@ -114,7 +114,7 @@ pub fn module_source_rel(module: &str) -> String {
     // The Tfqm pairing import keeps its receipt identity and resolves to the shared MUB body.
     if matches!(module, "MUB.AgreementMargin" | "MUB.CenterLocus" | "MUB.CubeFibers"
         | "MUB.SzollosiLaurentPairing" | "MUB.FramePotential" | "MUB.QuaternionicMUB6" | "MUB.TwoCirculant") {
-        return format!("fm/lean/{}.lean", module.replace('.', "/"));
+        return format!("fm/lean/Math/{}.lean", module.replace('.', "/"));
     }
     codex_check_common::lean_module_source(module)
 }

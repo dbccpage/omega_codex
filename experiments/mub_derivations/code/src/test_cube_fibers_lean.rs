@@ -1,6 +1,6 @@
 //! From the repository root, regenerate the fixture with:
 //! `lake build MUB.CubeFibers`, then
-//! `lake env lean --run fm/lean/MUB/Tests/CubeFibersOracle.lean > code/rust/math/mub/cube_fibers_lean.tsv`.
+//! `lake env lean --run fm/lean/Math/MUB/Tests/CubeFibersOracle.lean > code/rust/math/mub/cube_fibers_lean.tsv`.
 
 use omega_mub_math::arithmetic::enumeration::weak_compositions;
 use omega_mub_math::arithmetic::{cyclotomic::Cyc12, rational::ri};

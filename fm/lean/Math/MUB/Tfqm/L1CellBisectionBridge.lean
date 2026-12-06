@@ -1,7 +1,6 @@
-import TotalUnimodularity
-import SparseLanding
-import SparseLandingGeneral
-import Mub6L1SnTower
+import MUB.Tfqm.TotalUnimodularity
+import MUB.Tfqm.SparseLanding
+import MUB.Tfqm.SparseLandingGeneral
 
 /-!
 # Discrete L1 Projection Duality and Rational Box Cell Bisection Bridge

@@ -5,7 +5,7 @@ import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
-import ConcreteSemantics
+import MUB.Tfqm.ConcreteSemantics
 
 namespace MUB.PolynomialEncoding
 

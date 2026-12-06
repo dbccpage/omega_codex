@@ -486,7 +486,7 @@ mod tests {
     #[test]
     fn declared_header_min_margin_is_below_eps() {
         let path = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../../fm/lean/MUB/dita_torus_global_cover.json");
+            .join("../../../lean4/MUB/dita_torus_global_cover.json");
         let mut file = std::fs::File::open(&path)
             .unwrap_or_else(|err| panic!("open {}: {err}", path.display()));
         let file_len = file.metadata().expect("cover metadata").len();

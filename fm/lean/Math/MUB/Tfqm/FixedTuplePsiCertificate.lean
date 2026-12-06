@@ -19,9 +19,9 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FinCases
-import BasisExtensionObstruction
-import ExtensionCurvatureObstruction
-import FiniteBasisCover
+import MUB.Tfqm.BasisExtensionObstruction
+import MUB.Tfqm.ExtensionCurvatureObstruction
+import MUB.Tfqm.FiniteBasisCover
 /-!
 # MUB6 fixed-tuple `Ψ_basis` certificate adapter (packet section 11)
 
