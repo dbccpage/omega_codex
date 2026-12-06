@@ -1,5 +1,5 @@
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.2)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.3)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -142,6 +142,27 @@ theorem no_static_next_predictor {X : Type u} {A : Type v} {P : Type w}
   apply obs.diffNext
   rw [← hPred obs.x obs.act, ← hPred obs.y obs.act, obs.sameNow]
 
+/-- Dynamic need obstruction (Prompt 3.1): two states match on both current
+    reports and current needs yet require distinct target needs after action `act`. -/
+structure DynamicNeedObstruction {X : Type u} {A : Type v} {P : Type w} {Y : Type w}
+    (sys : DynamicSystem X A P) (need : X → Y) where
+  x : X
+  y : X
+  act : A
+  sameNow : sys.rep x = sys.rep y
+  sameNeedNow : need x = need y
+  diffNeedNext : need (sys.step x act) ≠ need (sys.step y act)
+
+/-- A dynamic need obstruction rules out any next-step decoder based solely on
+    the current report and action. -/
+theorem no_static_next_need_decoder {X : Type u} {A : Type v} {P : Type w} {Y : Type w}
+    {sys : DynamicSystem X A P} {need : X → Y}
+    (obs : DynamicNeedObstruction sys need) :
+    ¬ ∃ dec : P → A → Y, ∀ s a, dec (sys.rep s) a = need (sys.step s a) := by
+  rintro ⟨dec, hDec⟩
+  apply obs.diffNeedNext
+  rw [← hDec obs.x obs.act, ← hDec obs.y obs.act, obs.sameNow]
+
 /-- Prompt 3.2: Triangle 2-coloring shows every local edge has a valid assignment
     while no global 2-coloring exists. -/
 theorem triangle_local_edges_valid_but_no_global_2coloring :
@@ -169,6 +190,7 @@ structure Stage (X : Type u) : Type (max u (v + 1)) where
 /-- A hardened lift from stage `S` to `S'`:
     * tracks injective glyph lifting (`glyphEmbed`),
     * pins `retract` to exact off-image `none` via `retract_iff`,
+    * requires zero-cost steps (`addedGlyphs = 0`) to add no non-embedded expressions (`zeroCost_surj`),
     * projects refined reports back to `S` via `forget_rep` (deriving `preservesPrior`
       without blocking `S'.rep` from splitting collapsed `S`-fibers). -/
 structure LawfulLift {X : Type u} (S S' : Stage.{u, v} X) where
@@ -179,6 +201,7 @@ structure LawfulLift {X : Type u} (S S' : Stage.{u, v} X) where
   embed : S.Expr → S'.Expr
   retract : S'.Expr → Option S.Expr
   retract_iff : ∀ e' e, retract e' = some e ↔ embed e = e'
+  zeroCost_surj : addedGlyphs = 0 → Function.Surjective embed
   forget : S'.Expr → S.Expr
   forget_rep : ∀ x, forget (S'.rep x) = S.rep x
 
@@ -208,6 +231,71 @@ theorem LawfulLift.preservesPrior {X : Type u} {S S' : Stage.{u, v} X}
   intro hEq
   apply hSep
   rw [← l.forget_rep x, ← l.forget_rep y, hEq]
+
+private theorem subsingleton_of_eq_unit {U : Type} (hU : U = Unit) : ∀ a b : U, a = b := by
+  subst hU
+  intro a b
+  cases a; cases b; rfl
+
+private theorem cast_true_ne_false {B : Type} (hB : B = Bool) :
+    cast hB.symm true ≠ cast hB.symm false := by
+  subst hB
+  exact Bool.noConfusion
+
+/-- Prompt 5 (Batch 2 Instance 1): `zeroCost_surj` blocks smuggled `Unit → Bool`
+    capacity at zero added glyph cost. -/
+theorem no_zeroCost_lift_unit_to_bool {X : Type} (S S' : Stage.{0, 0} X)
+    (hS : S.Expr = Unit) (hS' : S'.Expr = Bool) :
+    ¬ ∃ l : LawfulLift S S', l.addedGlyphs = 0 := by
+  rintro ⟨l, hZero⟩
+  have hSurj := l.zeroCost_surj hZero
+  rcases hSurj (cast hS'.symm true) with ⟨e₁, he₁⟩
+  rcases hSurj (cast hS'.symm false) with ⟨e₂, he₂⟩
+  have hEqExpr : e₁ = e₂ := subsingleton_of_eq_unit hS e₁ e₂
+  rw [hEqExpr, he₂] at he₁
+  exact cast_true_ne_false hS' he₁.symm
+
+/-- Rule 1 (`addedGlyphs = 0`) remains genuinely inhabited under `zeroCost_surj`
+    and `forget_rep` when unused existing stage capacity is put to work. -/
+theorem rule1_elimination_nonvacuous :
+    let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+    let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+    ∃ l : LawfulLift S S', l.addedGlyphs = 0 ∧ (∀ x y : Bool, S'.rep x = S'.rep y → x = y) := by
+  let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+  let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+  refine ⟨{
+    addedGlyphs := 0
+    countLaw := rfl
+    glyphEmbed := id
+    glyphEmbed_inj := fun _ _ h => h
+    embed := id
+    retract := some
+    retract_iff := fun e' e => by
+      constructor
+      · intro h
+        injection h with hEq
+        exact hEq.symm
+      · intro h
+        subst h
+        rfl
+    zeroCost_surj := fun _ b => ⟨b, rfl⟩
+    forget := fun _ => false
+    forget_rep := fun _ => rfl
+  }, rfl, fun _ _ h => h⟩
+
+/-- Refutation of Prompt 5/9 `repCompat`: forcing `S'.rep x = l.embed (S.rep x)`
+    prevents any lift `l` from resolving an existing static obstruction on `S`. -/
+theorem repCompat_blocks_obstruction_resolution {X : Type u} {Y : Type w}
+    {S S' : Stage.{u, v} X} {need : X → Y}
+    (l : LawfulLift S S')
+    (hCompat : ∀ x, S'.rep x = l.embed (S.rep x))
+    (obs : Obstruction (ReportTask.mk S.rep need)) :
+    ¬ (∀ x y, S'.rep x = S'.rep y → need x = need y) := by
+  intro hRes
+  apply obs.diffNeed
+  apply hRes obs.x obs.y
+  rw [hCompat obs.x, hCompat obs.y]
+  exact congrArg l.embed obs.sameRep
 
 /-- Permitted extensions at a given stage for demand `need : X → Y`. -/
 structure ExtensionClass (X : Type u) (Y : Type w) (S : Stage.{u, v} X) (need : X → Y) where
@@ -258,6 +346,18 @@ theorem stuck_not_resolvable {X : Type u} {Y : Type w}
     (ha₁ : C.Admissible S₁ l₁) (hr₁ : C.resolves S₁) : False :=
   hStuck S₁ l₁ ha₁ hr₁
 
+/-- Any `minimalLift` witness rules out zero-cost admissible resolutions. -/
+theorem minimalLift_rules_out_zero_cost {X : Type u} {Y : Type w}
+    {S : Stage.{u, v} X} {need : X → Y} {C : ExtensionClass.{u, v, w} X Y S need}
+    {k : Nat} (hk : 0 < k)
+    (min : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
+      C.Admissible S₀ l₀ → C.resolves S₀ → k ≤ l₀.addedGlyphs) :
+    ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
+      C.Admissible S₀ l₀ → C.resolves S₀ → l₀.addedGlyphs ≠ 0 := by
+  intro S₀ l₀ ha hr hZero
+  have hkLe : k ≤ l₀.addedGlyphs := min S₀ l₀ ha hr
+  omega
+
 /-- Countable witness tower `S(0), S(1), ...` with cumulative glyph tally `g(N)`. -/
 structure WitnessTower (X : Type u) : Type (max u (v + 1)) where
   stage : Nat → Stage.{u, v} X
@@ -265,6 +365,109 @@ structure WitnessTower (X : Type u) : Type (max u (v + 1)) where
 
 def glyphTally {X : Type u} (T : WitnessTower.{u, v} X) (n : Nat) : Nat :=
   (T.stage n).glyphCount
+
+/-! ## 3b. Finite Capacity Pigeonhole and Internal Cantor Driver (Prompts 4 & 7) -/
+
+private def findHit {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
+    (k : Nat) → k ≤ n + 1 → Option (Fin (n + 1))
+  | 0, _ => none
+  | k + 1, hk =>
+    let i : Fin (n + 1) := ⟨k, hk⟩
+    if f i.castSucc = last then some i
+    else findHit f last k (Nat.le_of_lt hk)
+
+private theorem findHit_some {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
+    ∀ (k : Nat) (hk : k ≤ n + 1) (i : Fin (n + 1)),
+      findHit f last k hk = some i → f i.castSucc = last
+  | 0, _, _, h => by simp [findHit] at h
+  | k + 1, hk, i, h => by
+    simp only [findHit] at h
+    split at h
+    · injection h with hEq
+      subst hEq
+      assumption
+    · exact findHit_some f last k (Nat.le_of_lt hk) i h
+
+private theorem findHit_none {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
+    ∀ (k : Nat) (hk : k ≤ n + 1),
+      findHit f last k hk = none →
+      ∀ (i : Fin (n + 1)), i.val < k → f i.castSucc ≠ last
+  | 0, _, _, i, hi => by omega
+  | k + 1, hk, h, i, hi => by
+    simp only [findHit] at h
+    split at h
+    · contradiction
+    · next hNe =>
+      rcases Nat.lt_succ_iff_lt_or_eq.mp hi with hLt | hEq
+      · exact findHit_none f last k (Nat.le_of_lt hk) h i hLt
+      · have hIdx : i = ⟨k, hk⟩ := Fin.ext hEq
+        subst hIdx
+        exact hNe
+
+private def shrinkVal {n : Nat} (lastVal y : Fin (n + 1)) (hy : y ≠ lastVal) : Fin n :=
+  if hLt : y.val < lastVal.val then ⟨y.val, by omega⟩
+  else ⟨y.val - 1, by
+    have hyLt : y.val < n + 1 := y.isLt
+    have hNe : y.val ≠ lastVal.val := fun hv => hy (Fin.ext hv)
+    omega⟩
+
+private theorem shrinkVal_inj {n : Nat} {lastVal y₁ y₂ : Fin (n + 1)}
+    (hy₁ : y₁ ≠ lastVal) (hy₂ : y₂ ≠ lastVal)
+    (hEq : shrinkVal lastVal y₁ hy₁ = shrinkVal lastVal y₂ hy₂) : y₁ = y₂ := by
+  have hVal : (shrinkVal lastVal y₁ hy₁).val = (shrinkVal lastVal y₂ hy₂).val :=
+    congrArg Fin.val hEq
+  have hn1 : y₁.val ≠ lastVal.val := fun hv => hy₁ (Fin.ext hv)
+  have hn2 : y₂.val ≠ lastVal.val := fun hv => hy₂ (Fin.ext hv)
+  apply Fin.ext
+  unfold shrinkVal at hVal
+  split at hVal <;> split at hVal <;> simp at hVal <;> omega
+
+/-- Constructive finite pigeonhole principle on `Fin (n + 1) → Fin n`. -/
+theorem fin_pigeonhole :
+    ∀ {n : Nat} (f : Fin (n + 1) → Fin n), ∃ i j : Fin (n + 1), i ≠ j ∧ f i = f j
+  | 0, f => absurd (f ⟨0, by decide⟩).isLt (by omega)
+  | n + 1, f => by
+    let lastIdx : Fin (n + 2) := ⟨n + 1, Nat.lt_succ_self (n + 1)⟩
+    let lastVal : Fin (n + 1) := f lastIdx
+    cases hSearch : findHit f lastVal (n + 1) (Nat.le_refl (n + 1)) with
+    | some i =>
+      refine ⟨i.castSucc, lastIdx, ?_, findHit_some f lastVal (n + 1) (Nat.le_refl _) i hSearch⟩
+      intro hEq
+      have hVal := congrArg Fin.val hEq
+      have hiLt : i.val < n + 1 := i.isLt
+      simp [Fin.castSucc, lastIdx] at hVal
+      omega
+    | none =>
+      have hAvoid : ∀ i : Fin (n + 1), f i.castSucc ≠ lastVal := fun i =>
+        findHit_none f lastVal (n + 1) (Nat.le_refl _) hSearch i i.isLt
+      let shrink (i : Fin (n + 1)) : Fin n :=
+        shrinkVal lastVal (f i.castSucc) (hAvoid i)
+      rcases fin_pigeonhole shrink with ⟨i, j, hNe, hEqShrink⟩
+      refine ⟨i.castSucc, j.castSucc, ?_, ?_⟩
+      · intro hEq
+        exact hNe (Fin.ext (by
+          have hv := congrArg Fin.val hEq
+          simpa [Fin.castSucc] using hv))
+      · exact shrinkVal_inj (hAvoid i) (hAvoid j) hEqShrink
+
+/-- When demands outnumber bounded stage capacity (`n + 1 > n`), any report map
+    exhibits an explicit `Obstruction` and admits no report-only decoder. -/
+theorem bounded_capacity_forces_obstruction {n : Nat} (rep : Fin (n + 1) → Fin n) :
+    (∃ _ : Obstruction (ReportTask.mk rep id), True) ∧
+    ¬ Eliminable (ReportTask.mk rep id) := by
+  rcases fin_pigeonhole rep with ⟨i, j, hNe, hEq⟩
+  have obs : Obstruction (ReportTask.mk rep id) :=
+    { x := i, y := j, sameRep := hEq, diffNeed := hNe }
+  exact ⟨⟨obs, trivial⟩, not_eliminable_of_obstruction obs⟩
+
+/-- Internal Cantor diagonal step (Prompt 7): no stage expression space `P`
+    can classify all Boolean predicates `P → Bool` over itself. -/
+theorem cantor_no_surjection {P : Type u} (f : P → (P → Bool)) :
+    ∃ g : P → Bool, ∀ p : P, f p ≠ g := by
+  refine ⟨fun p => !(f p p), ?_⟩
+  intro p hEq
+  have hAt := congrFun hEq p
+  cases hp : f p p <;> simp [hp] at hAt
 
 /-! ## 4. Multi-Observer Partial-Bijection Coherence (Prompt 8) -/
 
@@ -303,6 +506,43 @@ theorem one_way_round_trip_not_coherent :
   have hFalse : (false : Bool) = true :=
     coherent_r12_inj hc rfl rfl
   exact Bool.noConfusion hFalse
+
+/-- Common observable core extracted from two mutually coherent observers
+    without an outside viewer. -/
+def SharedCore {P₁ : Type u} {P₂ : Type v} (t : PartialTranslation P₁ P₂) : Type (max u v) :=
+  { pq : P₁ × P₂ // t.r12 pq.1 = some pq.2 }
+
+theorem sharedCore_fst_inj {P₁ : Type u} {P₂ : Type v} (t : PartialTranslation P₁ P₂) :
+    Function.Injective (fun c : SharedCore t => c.val.1) := by
+  rintro ⟨⟨p₁, q₁⟩, h1⟩ ⟨⟨p₂, q₂⟩, h2⟩ hEq
+  dsimp at hEq
+  subst hEq
+  rw [h1] at h2
+  injection h2 with hq
+  subst hq
+  rfl
+
+theorem sharedCore_snd_inj {P₁ : Type u} {P₂ : Type v} {t : PartialTranslation P₁ P₂}
+    (hc : Coherent t) :
+    Function.Injective (fun c : SharedCore t => c.val.2) := by
+  rintro ⟨⟨p₁, q₁⟩, h1⟩ ⟨⟨p₂, q₂⟩, h2⟩ hEq
+  dsimp at hEq
+  subst hEq
+  have hp : p₁ = p₂ := coherent_r12_inj hc h1 h2
+  subst hp
+  rfl
+
+/-- Batch 2 Prompt 8 (`P₁ = Unit`, `P₂ = Bool`, `r12 () = some false`, `r21 true = none`):
+    satisfies partial-core coherence (`Coherent t`), failing only total alignment on `true`. -/
+theorem partial_coherent_non_total_example :
+    let t : PartialTranslation Unit Bool :=
+      { r12 := fun _ => some false
+        r21 := fun b => if b then none else some () }
+    Coherent t ∧ t.r21 true = none := by
+  refine ⟨?_, rfl⟩
+  intro p q
+  cases p
+  cases q <;> simp
 
 /-! ## 5. Linear-Code Fiber Shrinkage Witness (Prompt 10) -/
 

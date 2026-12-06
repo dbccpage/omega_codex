@@ -1,7 +1,7 @@
 # Jeremy's Insanity: Designing a Containerless Universe From Scratch
 
-> **Version:** `v0.2` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
-> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3` and Prompts 2–10 `DeepSeek`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
+> **Version:** `v0.3` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
+> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3`, Prompts 2–10 `DeepSeek`, and Prompts 2–10 `Batch 2`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
 
 ---
 
@@ -42,7 +42,7 @@ Notice what does **not** come for free (each confirmed by an explicit minimal co
 
 - **Non-identity needs local diagonal zero (`ne_of_noSameness_local`).** Deducing $x \neq y$ from $\neg Z(D(x,y))$ requires only **local** diagonal zero at that endpoint, $Z(D(x,x))$, without quantifying universally over all of $X$. Without diagonal zero, `Unit` with $Z(D((),())) = \bot$ exhibits $\neg Z(D((),()))$ alongside $() = ()$ (`diag_zero_failure_countermodel`).
 - **Quotient labels require equivalence terms (`non_transitive_blocks_quotient`).** Reflexivity and symmetry of $\mathrm{Sameness}_{D,Z}$ do not yield a single-label quotient map $q : X \to L$ with $q(x) = q(y) \iff \mathrm{Sameness}_{D,Z}(x,y)$ unless **transitivity** is supplied. On $\{0, 1, 2\}$ with $0 \sim 1$, $1 \sim 2$, and $\neg(0 \sim 2)$ (matching $|a-b| \le 1$ on $\{10, 11, 12\}$), any label map collapses $0$ and $2$.
-- **Observer agreement is not target satisfaction — Seven Failure Modes (Black-Wall Check):** Two pattern-makers can agree on $r_1 = r_2 = \mathrm{black}$ (so $Z(D(r_1, r_2))$ holds horizontally) while missing target goals $g_1 = \mathrm{blue}$ and $g_2 = \mathrm{red}$ across distinct mechanisms:
+- **Observer agreement is not target satisfaction — Nine Failure Modes (Black-Wall Check):** Two pattern-makers can agree on $r_1 = r_2 = \mathrm{black}$ (so $Z(D(r_1, r_2))$ holds horizontally) while missing target goals $g_1 = \mathrm{blue}$ and $g_2 = \mathrm{red}$ across nine distinct mechanisms:
 
 | # | Failure Mode | Minimal Witness | Why `Z(D(r_1, r_2))` Still Passes |
 | --- | --- | --- | --- |
@@ -51,8 +51,10 @@ Notice what does **not** come for free (each confirmed by an explicit minimal co
 | 3 | Static report-fiber collision | $\mathrm{Rep}(w_1) = \mathrm{Rep}(w_2) = \mathrm{black}$, $\mathrm{Need}(w_1) \neq \mathrm{Need}(w_2)$ | Underlying target predicate is erased by $\mathrm{Rep}$ |
 | 4 | Partial / missing reads | Wall `black`/`black`; blue target $(\mathrm{blue}, \bot)$; red $(\bot, \mathrm{red})$ | Equal reports on wall say nothing about uninspected targets |
 | 5 | Noisy tolerance | Tolerance $0.5$ merges `0.00` and `0.49` while targets sit at `0.00` and `1.00` | Interval tolerance breaks exact separation / transitivity |
-| 6 | Nondeterministic runs & context drift | Run 1 $(\mathrm{black}, \mathrm{black})$, Run 2 $(\mathrm{black}, \mathrm{gray})$; or target flips $t_0 \to t_1$ | One matching run fails to stabilize future/context behavior |
+| 6 | Nondeterministic runs | Run 1 $(\mathrm{black}, \mathrm{black})$, Run 2 $(\mathrm{black}, \mathrm{gray})$ | One accidental equal run fails to stabilize repeated reads |
 | 7 | Mismatched comparison rules | $D_1(0,1) = 0$ while $D_2(0,1) = 1$ | Two observers have no common `Sameness` without aligning $(D_i, Z_i)$ |
+| 8 | Report / target space mismatch | Reports live in $P$, targets live in $Y$, with no bridge $h : P \to Y$ | `black` in $P$ is incomparable with `blue`/`red` in $Y$ |
+| 9 | Stale / delayed report | Both report `black` now while targets reflect a prior diverged context ($t_0 \to t_1$) | Temporal decoupling separates current agreement from target state |
 
 ---
 
@@ -74,18 +76,16 @@ Prompt 3 demonstrated why a static report-fiber collision misses dynamic and loc
    \exists x, y \in X, \qquad \mathrm{Rep}_n(x) = \mathrm{Rep}_n(y) \;\wedge\; \mathrm{Need}(x) \neq \mathrm{Need}(y).
    $$
    No static decoder $d : P_n \to Y$ exists (`not_eliminable_of_obstruction`).
-2. **Dynamic obstruction (`DynamicObstruction`):** Two states satisfy $\mathrm{Rep}_n(x) = \mathrm{Rep}_n(y)$ and $\mathrm{Need}(x) = \mathrm{Need}(y)$ now, yet an allowed action $\alpha$ yields $\mathrm{Rep}_n(\mathrm{step}(x, \alpha)) \neq \mathrm{Rep}_n(\mathrm{step}(y, \alpha))$. No predictor depending solely on the current report predicts next reports (`no_static_next_predictor`). Encoding the full continuation tree $\mathrm{Need}^*(x)$ reduces dynamic divergence back to a static collision over trees.
+2. **Dynamic obstruction (`DynamicObstruction` and `DynamicNeedObstruction`):** Two states can match on both current reports $\mathrm{Rep}_n(x) = \mathrm{Rep}_n(y)$ and current needs $\mathrm{Need}(x) = \mathrm{Need}(y)$, yet diverge after an allowed action $\alpha$ either in future reports $\mathrm{Rep}_n(\mathrm{step}(x, \alpha)) \neq \mathrm{Rep}_n(\mathrm{step}(y, \alpha))$ (`no_static_next_predictor`) or in future needs $\mathrm{Need}(\mathrm{step}(x, \alpha)) \neq \mathrm{Need}(\mathrm{step}(y, \alpha))$ (`no_static_next_need_decoder`). Encoding the full continuation tree $\mathrm{Need}^*(x)$ reduces dynamic divergence back to a static collision over trees.
 3. **Local-to-global gluing obstruction (`triangle_local_edges_valid_but_no_global_2coloring`):** On a triangle $\{0, 1, 2\}$ with inequality constraints $c(0) \neq c(1)$, $c(1) \neq c(2)$, $c(2) \neq c(0)$ over `Bool`, every individual edge admits a valid 2-coloring while **no global assignment** exists.
 
 ### Generalized Obstruction Criterion
 
-All three unify in one structural definition: an **obstruction** at stage $n$ is the absence of a structure-preserving decoder
+All three unify in one structural definition: an **obstruction** at stage $n$ is the failure of $\mathrm{Need}$ (together with any declared transition or gluing compatibility conditions over context diagram $D$) to lie in the image of precomposition $(-) \circ \mathrm{Rep}_n$ on admissible decoders $d : P_n \to Y$ (rather than surjectivity of a forward map $\mathrm{Hom}(P_n, Y) \to \mathrm{Cone}(\mathrm{Need} \circ D)$):
 
 $$
-\mathrm{Obstruction}_n \;:=\; \neg\exists\, d : P_n \to Y \quad\text{with } d \circ \mathrm{Rep}_n = \mathrm{Need} \text{ on } X,
+\mathrm{Obstruction}_n \;:=\; \neg\exists\, d : P_n \to Y \quad\text{compatible with } D \text{ such that } d \circ \mathrm{Rep}_n = \mathrm{Need}.
 $$
-
-where $d$ must respect the declared transition actions and context-overlap gluing restrictions.
 
 ---
 
@@ -97,38 +97,41 @@ Once an obstruction is encountered at stage $n$, evolution under an `ExtensionCl
 
 Find a lawful redescription $\mathrm{Rep}'_n : X \to P'_n$ adding **zero** fresh glyphs (`addedGlyphs = 0`) that preserves every earlier separation and resolves $\mathrm{Need}$.
 
-**Capacity-Bound Fence (Prompt 4):** If Rule 1 were allowed to grow strings (`a`, `aa`, `aaa`, ...) or arbitrary tree depth over one glyph without cost, every finite demand could be absorbed at $k = 0$ by smuggling unbounded length, word delimiters, and reader-counter states into Rule 1. Therefore an honest `ExtensionClass` fixes a **finite stage-$n$ budget $E_n$** (capping expression length/depth, delimiters, and reader states). Step-0 eliminations stay inside $E_n$; anything expanding glyph count, grammar constructors, depth/length bounds, or reader states pays a positive lift cost.
+**Capacity-Bound Fence (Prompt 4):** If Rule 1 were allowed to grow strings (`a`, `aa`, `aaa`, ...) or arbitrary tree depth over one glyph without cost, every finite demand could be absorbed at $k = 0$ by smuggling unbounded length, word delimiters, and reader-counter states into Rule 1. Therefore an honest `ExtensionClass` fixes a **finite stage-$n$ capacity $\mathrm{Cap}(g(n), B)$** bounded by fixed constructor/depth/length limits $B$ independent of $n$ (and explicit reader states). (Note: the shorthand $|G_n|^B$ undercounts unary strings of length $\le B$, which already yield $B + 1 > 1^B$ expressions for $|G_n| = 1$, and bounded-depth trees with multiple binary/unary shapes.) Whenever demanded distinctions exceed $\mathrm{Cap}(g(n), B)$, constructive finite pigeonhole (`fin_pigeonhole`, `bounded_capacity_forces_obstruction`) forces an `Obstruction` inside stage $n$; anything expanding glyph count, depth/length bounds, or reader states pays a positive lift cost.
 
 ### Rule 2 — Minimal Forced Lift (`minimalLift`, $\Delta g = k_{n+1} \ge 1$)
 
-When every admissible cost-`0` construction over $E_n$ leaves the obstruction unresolved, adjoin the smallest $k_{n+1} \ge 1$ fresh glyphs (with injective glyph embedding `Fin (g(n)) ↪ Fin (g(n+1))`), resolve $\mathrm{Need}$, and preserve the old world through **two paired coherence laws**:
+When every admissible cost-`0` construction over $E_n$ leaves the obstruction unresolved, adjoin the smallest $k_{n+1} \ge 1$ fresh glyphs (with injective glyph embedding `Fin (g(n)) ↪ Fin (g(n+1))`), resolve $\mathrm{Need}$, and preserve the old world through **three paired coherence laws**:
 
 1. **Exact Partial Retraction (`retract_iff`):**
    $$
    \forall e' \in P_{n+1},\; e \in P_n, \qquad \widehat{r}_n(e') = \mathrm{inl}(e) \iff u_n(e) = e'.
    $$
    This single biconditional yields both the section equation $\widehat{r}_n(u_n(e)) = \mathrm{inl}(e)$, injectivity of $u_n$, and the anti-cheat law: genuinely new expressions outside $\mathrm{im}(u_n)$ return $\mathsf{NON\_DESCENT}$ (`none`), never fake old values (`LawfulLift.retract_off_image_none`).
-2. **Projection-Compatible Report Refinement (`forget_rep`, not `rep = embed ∘ rep`):**
+2. **Zero-Cost Surjectivity Guard (`zeroCost_surj`):**
+   `addedGlyphs = 0 → Function.Surjective embed`. A `0`-glyph step may re-index or use previously idle capacity inside $S.\mathrm{Expr}$ (`rule1_elimination_nonvacuous`), yet cannot smuggle brand-new expressions such as `Unit → Bool` at zero glyph cost (`no_zeroCost_lift_unit_to_bool`).
+3. **Projection-Compatible Report Refinement (`forget_rep`, not `rep = embed ∘ rep`):**
    Supply `forget : S'.Expr → S.Expr` satisfying:
    $$
    \forall x \in X, \qquad \mathrm{forget}(\mathrm{Rep}_{n+1}(x)) = \mathrm{Rep}_n(x).
    $$
-   From `forget_rep`, `LawfulLift.preservesPrior` follows (`Rep_n(x) ≠ Rep_n(y) → Rep_{n+1}(x) ≠ Rep_{n+1}(y)`), **while allowing `Rep_{n+1}` to split collapsed `Rep_n`-fibers** (by contrast, forcing $\mathrm{Rep}_{n+1}(x) = u_n(\mathrm{Rep}_n(x))$ would freeze every collision and block every lift!).
+   From `forget_rep`, `LawfulLift.preservesPrior` follows (`Rep_n(x) ≠ Rep_n(y) → Rep_{n+1}(x) ≠ Rep_{n+1}(y)`), **while allowing `Rep_{n+1}` to split collapsed `Rep_n`-fibers** (by contrast, forcing $\mathrm{Rep}_{n+1}(x) = u_n(\mathrm{Rep}_n(x))$ is refuted by `repCompat_blocks_obstruction_resolution`: it freezes every collision and blocks every lift from resolving an obstruction!).
 
 Cumulative glyph count along a tower is $g(N) = g(0) + \sum_{i=1}^N k_i$.
 
 ### Outcome 3 — `stuck`
 
-If no admissible extension inside `ExtensionClass` resolves the demand at any finite glyph cost (for instance, when the demand demands infinite separation or violates declared constraints), `EvolutionStep.stuck` records the impossibility of resolution inside `C`, cleanly disjoint from both `eliminate` and `minimalLift` (`stuck_not_resolvable`).
+If no admissible extension inside `ExtensionClass` resolves the demand at any finite glyph cost (for instance, when the demand requires infinite separation or violates declared constraints), `EvolutionStep.stuck` records the impossibility of resolution inside `C`, cleanly disjoint from both `eliminate` and `minimalLift` (`stuck_not_resolvable`, `minimalLift_rules_out_zero_cost`).
 
 ### Greedy Per-Stage Minimality Can Be Globally Suboptimal (Prompt 6)
 
-Suppose stage $n$ has $\{a, b, c\}$ with $\mathrm{Rep}_n(a) = \mathrm{Rep}_n(b) = O$, $\mathrm{Rep}_n(c) = C$, and $\mathrm{Need} = (0, 1, 2)$. Two distinct minimal lifts both resolve the collision at cost $k_n = 1$ using one fresh glyph $N$:
+Note two distinct regimes when analyzing stage-by-stage minimization:
 
-- Lift $A$: $a \mapsto N,\; b \mapsto O,\; c \mapsto C$.
-- Lift $B$: $a \mapsto O,\; b \mapsto N,\; c \mapsto C$.
-
-If a new item $d$ next arrives with $\mathrm{Rep}_{n+1}(d) = N$ and $\mathrm{Need}(d) = 0$: under $A$, $d$ agrees with $a$ ($\mathrm{Need}=0$, total extra cost $0$); under $B$, $d$ collides with $b$ ($\mathrm{Need}(b)=1 \neq 0$), forcing a second glyph. Thus $g_A(n+1) = g_n + 1 < g_B(n+1) = g_n + 2$. Locally minimal lifts that tie at stage $n$ can diverge later, so a complete tower must either branch over minimal ties or declare a lookahead / symmetry policy.
+- **Single total stage-0 function $\mathrm{Need}_0 : X \to Y$:** Under `preservesPrior`, there is a unique coarsest exact refinement $(\mathrm{Rep}_0, \mathrm{Need}_0)$ on $X$, so different stage-0 lifts cannot differ solely in how they partition $X$ unless extra degrees of freedom exist.
+- **Pairwise-separation demands or newly arriving items (fixed-4-point witness):** Let $X = \{a, b, c, d\}$ with a single collapsed constant report $\mathrm{Rep}_0 = \mathrm{const}\; r$ (alphabet $1$ glyph) and Stage-0 pairwise separation demands $a \neq b$ and $c \neq d$. Two non-isomorphic minimal lifts both resolve Stage 0 using $1$ new glyph ($2$ classes total):
+  - **Lift A:** $\{a, c\}$ vs. $\{b, d\}$ ($1$ new glyph, preserving $\mathrm{forget\_rep}$).
+  - **Lift B:** $\{a, d\}$ vs. $\{b, c\}$ ($1$ new glyph, preserving $\mathrm{forget\_rep}$).
+  If Stage 1 next demands $a \neq c$ (an external arrival/new constraint): under **Lift A**, $a$ and $c$ still collide, forcing a second lift (total $2$ added glyphs); under **Lift B**, $a$ and $c$ are already separated (total $1$ added glyph). (Note: Batch 2's 4-point example with initial two classes $r_1 = \{a,b\}$ and $r_2 = \{c,d\}$ accidentally merged $r_1$ and $r_2$ items onto one label $s$, violating `preservesPrior`.) Locally minimal lifts that tie at stage $n$ can diverge later, so a global-optimal tower either branches over minimal ties or declares a lookahead/symmetry policy.
 
 ---
 
@@ -141,31 +144,32 @@ If a new item $d$ next arrives with $\mathrm{Rep}_{n+1}(d) = N$ and $\mathrm{Nee
 
 ### Multi-Observer Coherence Without an Outside Viewer (Prompt 8)
 
-Two pattern-makers $O_1, O_2$ with expression spaces $P_1, P_2$ and partial translations $r_{12} : P_1 \to \mathrm{Option}\; P_2$, $r_{21} : P_2 \to \mathrm{Option}\; P_1$ can check alignment using **internal operations only** via the partial-bijection coherence law:
+Two pattern-makers $O_1, O_2$ with expression spaces $P_1, P_2$ and partial translations $r_{12} : P_1 \to \mathrm{Option}\; P_2$, $r_{21} : P_2 \to \mathrm{Option}\; P_1$ can test alignment using **internal operations only** — round-trip checks from $O_1$ and $O_2$ plus an explicit **distinction test** checking that $e_1 \neq e_1'$ do not both map to $\mathrm{some}(e_2)$ — captured jointly by the partial-bijection coherence law:
 
 $$
 \forall p \in P_1,\; q \in P_2, \qquad r_{12}(p) = \mathrm{some}(q) \iff r_{21}(q) = \mathrm{some}(p).
 $$
 
-This forces injectivity of both $r_{12}$ and $r_{21}$ on their defined domains (`coherent_r12_inj`, `coherent_r21_inj`) and separates genuine shared carriers from one-way round-trip illusions (on $P_1 = \mathrm{Bool}, P_2 = \mathrm{Unit}$ with $r_{12}(\_) = \mathrm{some}(())$ and $r_{21}(()) = \mathrm{some}(\mathrm{false})$, round-trip holds at $\mathrm{false}$ yet $\neg\mathrm{Coherent}$, collapsing $\mathrm{true}$ into $\mathrm{false}$: `one_way_round_trip_not_coherent`).
+This forces injectivity of both $r_{12}$ and $r_{21}$ on their defined domains (`coherent_r12_inj`, `coherent_r21_inj`) and induces a faithful common core `SharedCore t` whose two projections into $P_1$ and $P_2$ are both injective (`sharedCore_fst_inj`, `sharedCore_snd_inj`). Importantly, one must separate **partial-core coherence** (`Coherent t`, which holds on Batch 2's $P_1 = \{p\}, P_2 = \{q_1, q_2\}$ with $r_{12}(p) = \mathrm{some}(q_1), r_{21}(q_2) = \mathrm{none}$ as shown in `partial_coherent_non_total_example`) from **total observer-index elimination** (where every state in both $P_1$ and $P_2$ has a mutual match), as well as from one-way collapse (`one_way_round_trip_not_coherent`).
 
-### Cross-Domain Fiber Bounds & `experiments/riemann_hypo` (Prompt 10)
+### Cross-Domain Fiber Bounds & Ladder Drivers (`Prompt 7`, `Prompt 10`, `experiments/riemann_hypo`)
 
-For an unstructured finite map $q : X \to P$ and target $f : X \to Y$, $K = \max_{p \in q(X)} |f(q^{-1}(p))|$ lower-bounds the auxiliary tag alphabet. Across richer domains, naive fiber counting cuts both ways:
+For an unstructured finite map $q : X \to P$ and target $f : X \to Y$, $K = \max_{p \in q(X)} |f(q^{-1}(p))|$ lower-bounds the auxiliary tag alphabet. Across richer domains and internal growth mechanisms:
 
-- **Domain structure shrinks cost:** On the ambient cube $\{0, 1\}^3$, reading $(x_1, x_2)$ leaves $K = 2$. Restricting to the even-parity linear code $\{000, 011, 101, 110\}$ eliminates the hidden third bit, making $(x_1, x_2)$ injective ($K = 1$, zero extra tags: `even_parity_code_injective_on_first_two`). Similarly, multiplicativity shrinks Dirichlet character descent checks.
-- **Naive fiber counting misses global obstructions:** In a CHSH/PR-box table with pair correlators $(E_{00}, E_{01}, E_{10}, E_{11}) = (1, 1, 1, -1)$ and uniform local marginals, every single context table is consistent locally ($K=1$ per context), yet no nonnegative joint distribution over $(A_0, A_1, B_0, B_1) \in \{\pm 1\}^4$ exists.
+- **Internal Cantor ladder driver (`cantor_no_surjection`):** Requiring stage $n$ to classify Boolean predicates over its own expressions $P_n \to \mathrm{Bool}$ supplies an intrinsic, purely cardinality-based growth driver (`no P -> (P -> Bool)` surjection) without appealing to external arrivals or unformalized Gödel claims (stalling if restricted to a fixed finite predicate family).
+- **Domain structure shrinks cost:** On the ambient cube $\{0, 1\}^3$, reading $(x_1, x_2)$ leaves $K = 2$. Restricting to the even-parity linear code $\{000, 011, 101, 110\}$ makes $(x_1, x_2)$ injective ($K = 1$, zero extra tags: `even_parity_code_injective_on_first_two`). Likewise, for a Dirichlet character $\chi \bmod m$ whose conductor divides $d \mid m$, reduction modulo $d$ already captures $\chi$ ($K = 1$ vs. naive $|m/d|$ fiber bound).
+- **Naive fiber counting misses global obstructions:** In a CHSH/Bell correlation table $(E_{00}, E_{01}, E_{10}, E_{11}) = (1, 1, 1, -1)$ (violating the classical bound $2$ up to Tsirelson's $2\sqrt{2}$ or algebraic $4$), or an odd-cycle cochain with $H^1(C_3) \neq 0$, every local context is consistent ($K=1$ per context), yet no global nonnegative joint distribution or global cochain exists.
 - **`experiments/riemann_hypo` note:** The Rule 1 / Rule 2 question pattern travels cleanly as an organizational lens without deriving analytic theorems on its own; any literal connection to `riemann_hypo` remains deferred until source inspection.
 
 ---
 
-## 5. Kernel-Verified Core Lean 4 Implementation (`v0.2`)
+## 5. Kernel-Verified Core Lean 4 Implementation (`v0.3`)
 
-The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** using only core Lean (`zero sorry`, `zero` custom axioms; standard `[propext]` / `[propext, Quot.sound]` only on quotient/extensionality theorems):
+The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** using only core Lean (`zero sorry`, `zero` custom axioms across all 31 theorems: `20` depend on no axioms, `5` depend on `[propext]`, and `6` depend on `[propext, Quot.sound]`):
 
 ```lean
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.2)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.3)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -308,6 +312,27 @@ theorem no_static_next_predictor {X : Type u} {A : Type v} {P : Type w}
   apply obs.diffNext
   rw [← hPred obs.x obs.act, ← hPred obs.y obs.act, obs.sameNow]
 
+/-- Dynamic need obstruction (Prompt 3.1): two states match on both current
+    reports and current needs yet require distinct target needs after action `act`. -/
+structure DynamicNeedObstruction {X : Type u} {A : Type v} {P : Type w} {Y : Type w}
+    (sys : DynamicSystem X A P) (need : X → Y) where
+  x : X
+  y : X
+  act : A
+  sameNow : sys.rep x = sys.rep y
+  sameNeedNow : need x = need y
+  diffNeedNext : need (sys.step x act) ≠ need (sys.step y act)
+
+/-- A dynamic need obstruction rules out any next-step decoder based solely on
+    the current report and action. -/
+theorem no_static_next_need_decoder {X : Type u} {A : Type v} {P : Type w} {Y : Type w}
+    {sys : DynamicSystem X A P} {need : X → Y}
+    (obs : DynamicNeedObstruction sys need) :
+    ¬ ∃ dec : P → A → Y, ∀ s a, dec (sys.rep s) a = need (sys.step s a) := by
+  rintro ⟨dec, hDec⟩
+  apply obs.diffNeedNext
+  rw [← hDec obs.x obs.act, ← hDec obs.y obs.act, obs.sameNow]
+
 /-- Prompt 3.2: Triangle 2-coloring shows every local edge has a valid assignment
     while no global 2-coloring exists. -/
 theorem triangle_local_edges_valid_but_no_global_2coloring :
@@ -335,6 +360,7 @@ structure Stage (X : Type u) : Type (max u (v + 1)) where
 /-- A hardened lift from stage `S` to `S'`:
     * tracks injective glyph lifting (`glyphEmbed`),
     * pins `retract` to exact off-image `none` via `retract_iff`,
+    * requires zero-cost steps (`addedGlyphs = 0`) to add no non-embedded expressions (`zeroCost_surj`),
     * projects refined reports back to `S` via `forget_rep` (deriving `preservesPrior`
       without blocking `S'.rep` from splitting collapsed `S`-fibers). -/
 structure LawfulLift {X : Type u} (S S' : Stage.{u, v} X) where
@@ -345,6 +371,7 @@ structure LawfulLift {X : Type u} (S S' : Stage.{u, v} X) where
   embed : S.Expr → S'.Expr
   retract : S'.Expr → Option S.Expr
   retract_iff : ∀ e' e, retract e' = some e ↔ embed e = e'
+  zeroCost_surj : addedGlyphs = 0 → Function.Surjective embed
   forget : S'.Expr → S.Expr
   forget_rep : ∀ x, forget (S'.rep x) = S.rep x
 
@@ -374,6 +401,71 @@ theorem LawfulLift.preservesPrior {X : Type u} {S S' : Stage.{u, v} X}
   intro hEq
   apply hSep
   rw [← l.forget_rep x, ← l.forget_rep y, hEq]
+
+private theorem subsingleton_of_eq_unit {U : Type} (hU : U = Unit) : ∀ a b : U, a = b := by
+  subst hU
+  intro a b
+  cases a; cases b; rfl
+
+private theorem cast_true_ne_false {B : Type} (hB : B = Bool) :
+    cast hB.symm true ≠ cast hB.symm false := by
+  subst hB
+  exact Bool.noConfusion
+
+/-- Prompt 5 (Batch 2 Instance 1): `zeroCost_surj` blocks smuggled `Unit → Bool`
+    capacity at zero added glyph cost. -/
+theorem no_zeroCost_lift_unit_to_bool {X : Type} (S S' : Stage.{0, 0} X)
+    (hS : S.Expr = Unit) (hS' : S'.Expr = Bool) :
+    ¬ ∃ l : LawfulLift S S', l.addedGlyphs = 0 := by
+  rintro ⟨l, hZero⟩
+  have hSurj := l.zeroCost_surj hZero
+  rcases hSurj (cast hS'.symm true) with ⟨e₁, he₁⟩
+  rcases hSurj (cast hS'.symm false) with ⟨e₂, he₂⟩
+  have hEqExpr : e₁ = e₂ := subsingleton_of_eq_unit hS e₁ e₂
+  rw [hEqExpr, he₂] at he₁
+  exact cast_true_ne_false hS' he₁.symm
+
+/-- Rule 1 (`addedGlyphs = 0`) remains genuinely inhabited under `zeroCost_surj`
+    and `forget_rep` when unused existing stage capacity is put to work. -/
+theorem rule1_elimination_nonvacuous :
+    let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+    let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+    ∃ l : LawfulLift S S', l.addedGlyphs = 0 ∧ (∀ x y : Bool, S'.rep x = S'.rep y → x = y) := by
+  let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+  let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+  refine ⟨{
+    addedGlyphs := 0
+    countLaw := rfl
+    glyphEmbed := id
+    glyphEmbed_inj := fun _ _ h => h
+    embed := id
+    retract := some
+    retract_iff := fun e' e => by
+      constructor
+      · intro h
+        injection h with hEq
+        exact hEq.symm
+      · intro h
+        subst h
+        rfl
+    zeroCost_surj := fun _ b => ⟨b, rfl⟩
+    forget := fun _ => false
+    forget_rep := fun _ => rfl
+  }, rfl, fun _ _ h => h⟩
+
+/-- Refutation of Prompt 5/9 `repCompat`: forcing `S'.rep x = l.embed (S.rep x)`
+    prevents any lift `l` from resolving an existing static obstruction on `S`. -/
+theorem repCompat_blocks_obstruction_resolution {X : Type u} {Y : Type w}
+    {S S' : Stage.{u, v} X} {need : X → Y}
+    (l : LawfulLift S S')
+    (hCompat : ∀ x, S'.rep x = l.embed (S.rep x))
+    (obs : Obstruction (ReportTask.mk S.rep need)) :
+    ¬ (∀ x y, S'.rep x = S'.rep y → need x = need y) := by
+  intro hRes
+  apply obs.diffNeed
+  apply hRes obs.x obs.y
+  rw [hCompat obs.x, hCompat obs.y]
+  exact congrArg l.embed obs.sameRep
 
 /-- Permitted extensions at a given stage for demand `need : X → Y`. -/
 structure ExtensionClass (X : Type u) (Y : Type w) (S : Stage.{u, v} X) (need : X → Y) where
@@ -424,6 +516,18 @@ theorem stuck_not_resolvable {X : Type u} {Y : Type w}
     (ha₁ : C.Admissible S₁ l₁) (hr₁ : C.resolves S₁) : False :=
   hStuck S₁ l₁ ha₁ hr₁
 
+/-- Any `minimalLift` witness rules out zero-cost admissible resolutions. -/
+theorem minimalLift_rules_out_zero_cost {X : Type u} {Y : Type w}
+    {S : Stage.{u, v} X} {need : X → Y} {C : ExtensionClass.{u, v, w} X Y S need}
+    {k : Nat} (hk : 0 < k)
+    (min : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
+      C.Admissible S₀ l₀ → C.resolves S₀ → k ≤ l₀.addedGlyphs) :
+    ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
+      C.Admissible S₀ l₀ → C.resolves S₀ → l₀.addedGlyphs ≠ 0 := by
+  intro S₀ l₀ ha hr hZero
+  have hkLe : k ≤ l₀.addedGlyphs := min S₀ l₀ ha hr
+  omega
+
 /-- Countable witness tower `S(0), S(1), ...` with cumulative glyph tally `g(N)`. -/
 structure WitnessTower (X : Type u) : Type (max u (v + 1)) where
   stage : Nat → Stage.{u, v} X
@@ -431,6 +535,109 @@ structure WitnessTower (X : Type u) : Type (max u (v + 1)) where
 
 def glyphTally {X : Type u} (T : WitnessTower.{u, v} X) (n : Nat) : Nat :=
   (T.stage n).glyphCount
+
+/-! ## 3b. Finite Capacity Pigeonhole and Internal Cantor Driver (Prompts 4 & 7) -/
+
+private def findHit {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
+    (k : Nat) → k ≤ n + 1 → Option (Fin (n + 1))
+  | 0, _ => none
+  | k + 1, hk =>
+    let i : Fin (n + 1) := ⟨k, hk⟩
+    if f i.castSucc = last then some i
+    else findHit f last k (Nat.le_of_lt hk)
+
+private theorem findHit_some {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
+    ∀ (k : Nat) (hk : k ≤ n + 1) (i : Fin (n + 1)),
+      findHit f last k hk = some i → f i.castSucc = last
+  | 0, _, _, h => by simp [findHit] at h
+  | k + 1, hk, i, h => by
+    simp only [findHit] at h
+    split at h
+    · injection h with hEq
+      subst hEq
+      assumption
+    · exact findHit_some f last k (Nat.le_of_lt hk) i h
+
+private theorem findHit_none {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
+    ∀ (k : Nat) (hk : k ≤ n + 1),
+      findHit f last k hk = none →
+      ∀ (i : Fin (n + 1)), i.val < k → f i.castSucc ≠ last
+  | 0, _, _, i, hi => by omega
+  | k + 1, hk, h, i, hi => by
+    simp only [findHit] at h
+    split at h
+    · contradiction
+    · next hNe =>
+      rcases Nat.lt_succ_iff_lt_or_eq.mp hi with hLt | hEq
+      · exact findHit_none f last k (Nat.le_of_lt hk) h i hLt
+      · have hIdx : i = ⟨k, hk⟩ := Fin.ext hEq
+        subst hIdx
+        exact hNe
+
+private def shrinkVal {n : Nat} (lastVal y : Fin (n + 1)) (hy : y ≠ lastVal) : Fin n :=
+  if hLt : y.val < lastVal.val then ⟨y.val, by omega⟩
+  else ⟨y.val - 1, by
+    have hyLt : y.val < n + 1 := y.isLt
+    have hNe : y.val ≠ lastVal.val := fun hv => hy (Fin.ext hv)
+    omega⟩
+
+private theorem shrinkVal_inj {n : Nat} {lastVal y₁ y₂ : Fin (n + 1)}
+    (hy₁ : y₁ ≠ lastVal) (hy₂ : y₂ ≠ lastVal)
+    (hEq : shrinkVal lastVal y₁ hy₁ = shrinkVal lastVal y₂ hy₂) : y₁ = y₂ := by
+  have hVal : (shrinkVal lastVal y₁ hy₁).val = (shrinkVal lastVal y₂ hy₂).val :=
+    congrArg Fin.val hEq
+  have hn1 : y₁.val ≠ lastVal.val := fun hv => hy₁ (Fin.ext hv)
+  have hn2 : y₂.val ≠ lastVal.val := fun hv => hy₂ (Fin.ext hv)
+  apply Fin.ext
+  unfold shrinkVal at hVal
+  split at hVal <;> split at hVal <;> simp at hVal <;> omega
+
+/-- Constructive finite pigeonhole principle on `Fin (n + 1) → Fin n`. -/
+theorem fin_pigeonhole :
+    ∀ {n : Nat} (f : Fin (n + 1) → Fin n), ∃ i j : Fin (n + 1), i ≠ j ∧ f i = f j
+  | 0, f => absurd (f ⟨0, by decide⟩).isLt (by omega)
+  | n + 1, f => by
+    let lastIdx : Fin (n + 2) := ⟨n + 1, Nat.lt_succ_self (n + 1)⟩
+    let lastVal : Fin (n + 1) := f lastIdx
+    cases hSearch : findHit f lastVal (n + 1) (Nat.le_refl (n + 1)) with
+    | some i =>
+      refine ⟨i.castSucc, lastIdx, ?_, findHit_some f lastVal (n + 1) (Nat.le_refl _) i hSearch⟩
+      intro hEq
+      have hVal := congrArg Fin.val hEq
+      have hiLt : i.val < n + 1 := i.isLt
+      simp [Fin.castSucc, lastIdx] at hVal
+      omega
+    | none =>
+      have hAvoid : ∀ i : Fin (n + 1), f i.castSucc ≠ lastVal := fun i =>
+        findHit_none f lastVal (n + 1) (Nat.le_refl _) hSearch i i.isLt
+      let shrink (i : Fin (n + 1)) : Fin n :=
+        shrinkVal lastVal (f i.castSucc) (hAvoid i)
+      rcases fin_pigeonhole shrink with ⟨i, j, hNe, hEqShrink⟩
+      refine ⟨i.castSucc, j.castSucc, ?_, ?_⟩
+      · intro hEq
+        exact hNe (Fin.ext (by
+          have hv := congrArg Fin.val hEq
+          simpa [Fin.castSucc] using hv))
+      · exact shrinkVal_inj (hAvoid i) (hAvoid j) hEqShrink
+
+/-- When demands outnumber bounded stage capacity (`n + 1 > n`), any report map
+    exhibits an explicit `Obstruction` and admits no report-only decoder. -/
+theorem bounded_capacity_forces_obstruction {n : Nat} (rep : Fin (n + 1) → Fin n) :
+    (∃ _ : Obstruction (ReportTask.mk rep id), True) ∧
+    ¬ Eliminable (ReportTask.mk rep id) := by
+  rcases fin_pigeonhole rep with ⟨i, j, hNe, hEq⟩
+  have obs : Obstruction (ReportTask.mk rep id) :=
+    { x := i, y := j, sameRep := hEq, diffNeed := hNe }
+  exact ⟨⟨obs, trivial⟩, not_eliminable_of_obstruction obs⟩
+
+/-- Internal Cantor diagonal step (Prompt 7): no stage expression space `P`
+    can classify all Boolean predicates `P → Bool` over itself. -/
+theorem cantor_no_surjection {P : Type u} (f : P → (P → Bool)) :
+    ∃ g : P → Bool, ∀ p : P, f p ≠ g := by
+  refine ⟨fun p => !(f p p), ?_⟩
+  intro p hEq
+  have hAt := congrFun hEq p
+  cases hp : f p p <;> simp [hp] at hAt
 
 /-! ## 4. Multi-Observer Partial-Bijection Coherence (Prompt 8) -/
 
@@ -469,6 +676,43 @@ theorem one_way_round_trip_not_coherent :
   have hFalse : (false : Bool) = true :=
     coherent_r12_inj hc rfl rfl
   exact Bool.noConfusion hFalse
+
+/-- Common observable core extracted from two mutually coherent observers
+    without an outside viewer. -/
+def SharedCore {P₁ : Type u} {P₂ : Type v} (t : PartialTranslation P₁ P₂) : Type (max u v) :=
+  { pq : P₁ × P₂ // t.r12 pq.1 = some pq.2 }
+
+theorem sharedCore_fst_inj {P₁ : Type u} {P₂ : Type v} (t : PartialTranslation P₁ P₂) :
+    Function.Injective (fun c : SharedCore t => c.val.1) := by
+  rintro ⟨⟨p₁, q₁⟩, h1⟩ ⟨⟨p₂, q₂⟩, h2⟩ hEq
+  dsimp at hEq
+  subst hEq
+  rw [h1] at h2
+  injection h2 with hq
+  subst hq
+  rfl
+
+theorem sharedCore_snd_inj {P₁ : Type u} {P₂ : Type v} {t : PartialTranslation P₁ P₂}
+    (hc : Coherent t) :
+    Function.Injective (fun c : SharedCore t => c.val.2) := by
+  rintro ⟨⟨p₁, q₁⟩, h1⟩ ⟨⟨p₂, q₂⟩, h2⟩ hEq
+  dsimp at hEq
+  subst hEq
+  have hp : p₁ = p₂ := coherent_r12_inj hc h1 h2
+  subst hp
+  rfl
+
+/-- Batch 2 Prompt 8 (`P₁ = Unit`, `P₂ = Bool`, `r12 () = some false`, `r21 true = none`):
+    satisfies partial-core coherence (`Coherent t`), failing only total alignment on `true`. -/
+theorem partial_coherent_non_total_example :
+    let t : PartialTranslation Unit Bool :=
+      { r12 := fun _ => some false
+        r21 := fun b => if b then none else some () }
+    Coherent t ∧ t.r21 true = none := by
+  refine ⟨?_, rfl⟩
+  intro p q
+  cases p
+  cases q <;> simp
 
 /-! ## 5. Linear-Code Fiber Shrinkage Witness (Prompt 10) -/
 
@@ -513,7 +757,7 @@ Before opening the existing Lean modules to compare what already lives in `omega
 
 ## 7. Claim Hygiene Summary
 
-1. **What `v0.2` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and theorems (`zero sorry`, `zero` custom axioms) covering local diagonal zero, 1-point diagonal-zero failure, 3-point non-transitivity quotient obstruction, Black-Wall dual-target incompatibility, static/dynamic/gluing obstructions, anti-cheat `LawfulLift` (`retract_iff` + `forget_rep`), 3-way mutual-exclusivity on `EvolutionStep`, multi-observer `Coherent` partial bijections, and the `{0,1}^3` even-parity linear code reduction.
-2. **What it does not support:** Comparison against existing repository Lean modules (still deferred until Section 6 design choices settle), domain theorems in `experiments/riemann_hypo`, or an unconditional proof that every finite universe must grow forever without a declared ladder driver.
-3. **Narrowest defensible claim:** Explicitly separating host-language bookkeeping from object-level containers, constraining Rule 1 with a stage budget $E_n$, and enforcing `retract_iff` + `forget_rep` + `stuck` closes the adversarial loopholes surfaced by Prompts 1–10 while remaining faithful to $(X, D, Z)$, `S(n)`, and `MSS-N`.
-4. **Next test needed:** Review `v0.2` alongside GLM's revised draft when returned, settle the six choices in Section 6, and run a direct comparison against the existing Lean spine (`fm/lean/`, `atlas/archive/000_genesis/`, and `experiments/riemann_hypo`).
+1. **What `v0.3` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and 31 theorems (`zero sorry`, `zero` custom axioms, zero `Classical.choice`) covering local diagonal zero, 1-point diagonal-zero failure, 3-point non-transitivity quotient obstruction, Black-Wall dual-target incompatibility, static/dynamic (`DynamicNeedObstruction`)/gluing obstructions, hardened `LawfulLift` (`retract_iff`, `zeroCost_surj`, `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `forget_rep`), 3-way mutual-exclusivity on `EvolutionStep`, constructive `fin_pigeonhole` + `cantor_no_surjection`, multi-observer `Coherent` + `SharedCore` projections + `partial_coherent_non_total_example`, and the `{0,1}^3` even-parity linear code reduction.
+2. **What it does not support:** Comparison against existing repository Lean modules (still deferred until Section 6 design choices settle), domain theorems in `experiments/riemann_hypo`, or an unconditional necessity that every finite universe must grow forever without a declared ladder driver.
+3. **Narrowest defensible claim:** Separating host-language bookkeeping from object-level containers, bounding Rule 1 by fixed stage capacity, and enforcing `retract_iff` + `zeroCost_surj` + `forget_rep` + `stuck` closes the adversarial loopholes surfaced across Prompt 1 (`ANS 1–3`) and Prompts 2–10 (`DeepSeek` + `Batch 2`) while preserving non-vacuous Rule-1 elimination and faithful `(X, D, Z)` / `S(n)` / `MSS-N` semantics.
+4. **Next test needed:** Incorporate any remaining external LLM replies and GLM's revised draft when returned, settle the six Section 6 choices, rebuild `.tex`/`.pdf`, and inspect the repository's existing Lean spine (`fm/lean/`, `atlas/archive/000_genesis/`, and `experiments/riemann_hypo`).
