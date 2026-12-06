@@ -109,6 +109,28 @@ def test_split_fiber_and_self_judge() -> None:
     assert solo["authorized"] is False
 
 
+def test_invalid_requests_are_refused() -> None:
+    for expected, fields in (
+        ("report_answer_domain_mismatch", {"report": (("x", "r"),)}),
+        ("report_answer_domain_mismatch", {"answer": (("x", "0"),)}),
+        (
+            "duplicate_candidate",
+            {"report": (("x", "r"), ("x", "s")), "answer": (("x", "0"),)},
+        ),
+        ("unknown_change", {"change": "unlisted"}),
+    ):
+        receipt = myasi.one_step(
+            myasi.StepRequest(move="discharge", external_judge=True, execute=True, **fields)
+        )
+        assert receipt["move"] == "refuse"
+        assert receipt["reason"] == expected
+        assert receipt["accepted"] is False
+        assert receipt["actually_ran"] is False
+    receipt = myasi.one_step(myasi.StepRequest(move="refuse", execute=True))
+    assert receipt["accepted"] is False
+    assert receipt["actually_ran"] is False
+
+
 def test_local_clear_stays_unauthorized() -> None:
     receipt = myasi.one_step(
         myasi.StepRequest(
@@ -122,6 +144,7 @@ def test_local_clear_stays_unauthorized() -> None:
         )
     )
     assert receipt["reason"] == "admitted"
+    assert receipt["accepted"] is True
     assert receipt["move"] == "discharge"
     assert receipt["passed_locally"] is True
     assert receipt["holds_jointly"] is False
@@ -219,6 +242,7 @@ def main() -> None:
     test_loop_and_edge()
     test_fiber_descent()
     test_split_fiber_and_self_judge()
+    test_invalid_requests_are_refused()
     test_local_clear_stays_unauthorized()
     test_build_keeps_obstruction_and_stage()
     test_enlargement_rules()

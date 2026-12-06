@@ -1,6 +1,6 @@
 # Proposal: a staged witness machine
 
-The archive read for this proposal does not contain a maximum agent the universe can build. The strongest machine the recorded obstructions still permit is the one in this folder. It is a staged witness machine inside MSS-N. Its name here is MYASI. `AuthorityEffect: None`. The code is a one-step check, and this folder is not a DAG landing.
+The archive read for this proposal does not contain a maximum agent the universe can build. This folder proposes one machine subject to the recorded obstructions. It is a staged witness machine inside MSS-N. Its name here is MYASI. `AuthorityEffect: None`. The code is a one-step check, and this folder is not a DAG landing.
 
 MSS-N is the whole Minimal Symbol System. S(0), S(1), … is its tower of witnesses. The index n names a stage. It is not a symmetric group, and it is not the glyph total g(n). U1's `Perm n` is a different use of the same letters.
 
@@ -27,7 +27,7 @@ A historical ledger of carrier sizes 0, 1, 2, 2, 4, 5, 6 and demand counts 0, 1,
 
 ## What a discharge must show
 
-The report one party gives another is q. The answer the recipient needs is f. A reader of the report recovers f on every realized report exactly when q(x) = q(y) implies f(x) = f(y). The Python check assigns the common answer when the fibers are constant and returns no decoder when they are not. The Lean file proves the finite obstruction: equal reports and unequal answers leave no function of the report that reproduces the answers.
+The report one party gives another is q. The answer the recipient needs is f. A reader of the report recovers f on every realized report exactly when q(x) = q(y) implies f(x) = f(y). The Python check requires one report and one answer per candidate on the same domain. It assigns the common answer when the fibers are constant and returns no decoder when they are split. The Lean file proves the finite obstruction: equal reports and unequal answers leave no function of the report that reproduces the answers.
 
 K is the widest number of required answers inside one report. K = 1 adds no tag. A tag slot becomes a fresh glyph only after a spelling is fixed. This proposal records that cost as a tag count. It does not convert the count into glyphs.
 
@@ -58,7 +58,7 @@ Four records stay apart on every receipt:
 - authorized
 - actually ran
 
-A local pass can be true while the joint record is false. Local green does not fill in the joint record. `authorized` is false on every receipt this machine writes. `proposal_is_execution` is false. Setting the execute flag records that the check was asked to run. It does not turn the proposal into a license.
+A local pass can be true while the joint record is false. Local green does not fill in the joint record. `authorized` is false on every receipt this machine writes. `proposal_is_execution` is false. Setting the execute flag marks a locally accepted finite replay. A refusal carries `accepted = False` and `actually_ran = False`. It does not turn the proposal into a license.
 
 Receipts are recomputed from the checks. A stored digest that the caller wrote is not consulted. WDP's content receipt recomputes digests and refuses an authority effect other than none. This machine copies that split: the producer does not grade the receipt.
 
@@ -70,7 +70,7 @@ Glyph enlargement. The task is to express the named distinction or construction.
 
 Report-grounded improvement. The task is a strict improvement whose acceptance is a function of one fixed report. The comparison class is duplicate-free sequences of such steps on a carrier of N reports. The cost is the number of steps. There are at most N − 1 such steps. The bound is on that sequence. It is not a bound on jump size or elapsed time, and it is not a ban on a later improvement after a new observation refines the fiber. A new glyph, a new probe, or an externally supplied demand is a new term. The machine does not authorize that term by itself.
 
-Tag width. The task is to carry the required answer once the report is kept. The comparison class is tag assignments on a finite nonempty source. The cost is the number of tag values. That number is at least K, the widest fiber of required answers. K = 1 has cost zero tags.
+Tag width. The task is to carry the required answer once the report is kept. The comparison class is tag assignments on a finite nonempty source. The cost is the number of tag values. That number is at least K, the widest fiber of required answers. K = 1 uses a single constant tag value, so the decoder needs no auxiliary tag channel.
 
 Shared budget. The task is to pay for a list of lifts. The comparison class is the ways of splitting one budget across those lifts. The cost is the sum of the lift costs against that single budget. A fresh full budget per lift is a different accounting. This is a cost discipline inside the machine. It is not a claim about the Riemann hypothesis or Dirichlet's theorem.
 
@@ -80,9 +80,9 @@ Component repair. The task is to lower the number of undirected components on a 
 
 - A discharge that leaves the obstruction in place, including the identity lift.
 - A discharge, build, or enlargement with no supplied outside judge.
-- A same-report judge on a split fiber.
+- A same-report judge on a split fiber, or report and answer rows that fail to define maps on the same candidate domain.
 - An enlargement with k below 1, a fresh glyph that is already in the inventory, a missing spelling, or a cheaper response that still works.
-- The change `xrx`.
+- The change `xrx` and unrecognized explicit change kinds.
 - A demand edit whose discharged set is not a subset, or whose births meet the survivors.
 - A further strict report-grounded step once N − 1 such steps have been recorded on a fixed carrier of N reports.
 - A second full budget for a lift that must share the first budget.
@@ -94,7 +94,7 @@ After those refusals the machine may refuse, record a request for a lift, or sto
 
 ## Learning, inside these terms
 
-The machine learns only by appending a receipt to the tower. A discharge shrinks the demand register. A build adds a term the parties can hand over. An enlargement adds glyphs and carries the old readings. A refusal is stored, so the same failed repair can be seen again.
+The machine learns only by appending a receipt to the tower. A discharge clears the recorded obstruction and recomputes the demand register, including any births. A build adds a term the parties can hand over. An enlargement adds glyphs and carries the old readings. A refusal is stored, so the same failed repair can be seen again.
 
 The machine does not learn by rewriting the seed list, by grading its own promotion, or by reading a self-score as recovery. A fixed finite report cannot split histories it already identifies. Accepting each step does not accept the composed endpoint. A completed witness at a later stage does not place that solution in the original carrier. Internal computation on a withheld suffix does not reveal the suffix. An actuator record is a further term, and it is not more thought.
 

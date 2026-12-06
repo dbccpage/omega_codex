@@ -145,6 +145,8 @@ def fiber_descent(
     report: dict[str, str], answer: dict[str, str]
 ) -> dict[str, object]:
     """Descent holds on the realized image exactly when fibers are constant."""
+    if report.keys() != answer.keys():
+        raise Refusal("report_answer_domain_mismatch")
     constant = all(
         answer[left] == answer[right]
         for left in report
@@ -230,7 +232,10 @@ class StepRequest:
 
 
 def _maps(req: StepRequest) -> tuple[dict[str, str], dict[str, str]]:
-    return dict(req.report), dict(req.answer)
+    report, answer = dict(req.report), dict(req.answer)
+    if len(report) != len(req.report) or len(answer) != len(req.answer):
+        raise Refusal("duplicate_candidate")
+    return report, answer
 
 
 def _base(req: StepRequest) -> dict[str, object]:
@@ -245,13 +250,15 @@ def _base(req: StepRequest) -> dict[str, object]:
         "glyphs": req.glyphs,
         "obstruction_before": req.obstruction_before,
         "obstruction_after": req.obstruction_before,
-        "accepted": True,
+        "accepted": False,
     }
 
 
 def _admit(req: StepRequest) -> dict[str, object]:
     if req.change in {"xrx", "add_xrx"}:
         raise Refusal("xrx")
+    if req.change and not legal_change(req.change):
+        raise Refusal("unknown_change")
     if req.move == "refuse":
         out = _base(req)
         out["move"] = "refuse"
@@ -269,6 +276,7 @@ def _admit(req: StepRequest) -> dict[str, object]:
     out = _base(req)
     out["move"] = req.move
     out["reason"] = "admitted"
+    out["accepted"] = True
     if req.move == "discharge":
         if not req.obstruction_before:
             raise Refusal("nothing_to_discharge")
