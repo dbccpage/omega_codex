@@ -67,9 +67,10 @@ theorem recovery_does_not_determine_vanishing :
 
 /-! ## The budget is paid once
 
-Each of the `m` lifts is charged `k * (logB * piece - direction)`, where
-`piece = errorUnit / (m * k)` is `denominatorBudget`. Adding the lifts returns
-one copy of `logB * errorUnit` and `m * k` copies of the direction. -/
+The record for this step keeps the total charge across the lifts. See
+`AggregateLiftBudget.aggregate_lift_budget`. Equal shares are one certificate
+of that total: every lift is charged `k * (logB * piece - direction)`, with
+`m * (k * piece) = errorUnit`. -/
 
 theorem error_paid_once (m k piece errorUnit logB direction : Int)
     (hPiece : m * (k * piece) = errorUnit) :
