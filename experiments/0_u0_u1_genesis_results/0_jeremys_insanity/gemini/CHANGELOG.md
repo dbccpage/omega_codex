@@ -4,12 +4,37 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 
 ---
 
+## `v0.4` — 2026-12-05 (External Batch 3 Prompts 3–10 Audit + Capacity/Cochain Mechanization)
+
+### Triggers
+- Third external LLM sweep (`Batch 3`, Prompts 3–10) covering injective-report gluing examples, syntactic length equality under Rule 1, capacity envelopes for `k ≥ 1` lifts, lookahead vs. bounded-frontier branching, Myhill–Nerode dynamic quotient stalls, injective-`r12` / collapsing-`r21` countermodels, `minimalLift` cost uniqueness, and path-graph 0-cochain offset witnesses.
+
+### Accepted & Hardened Changes
+1. **Unique minimal lift cost & alternative single-constructor note (`Prompt 9`):** Added `minimalLift_cost_unique` pinning a single unique minimal glyph cost `k₁ = k₂` across admissible resolving lifts, and noted Batch 3's equivalent `step (k ≥ 0)` single-constructor alternative.
+2. **Bounded stage capacity envelope for `k ≥ 1` (`Prompts 4 & 5`):** Added **syntactic equality on compound expressions** (word-length equality importing $\mathbb{N}$ comparison) to the Rule-1 hidden-cost list, and mechanized `HasCapacity` plus `capacity_lower_bound_of_resolves` ($m \le \mathrm{cap}(S'.\mathrm{glyphCount})$ for any resolving lift on `Fin m`, constructive with `0` `Classical.choice`).
+3. **Injective `r12` + collapsing `r21` countermodel & pushout framing (`Prompt 8`):** Added `r12_inj_with_r21_collapse_not_coherent` showing that total injective `r12` plus a working round trip still fails `Coherent` when `r21` collapses distinct states onto `false`, paired with the `SharedCore` / faithful-pushout duality.
+4. **3-path $\mathbb{Z}/2\mathbb{Z}$ 0-cochain offset witness & dynamic stall notes (`Prompts 7 & 10`):** Mechanized `pathDiff` and `path_cochain_determined_by_diff_and_offset` showing boundary differences + a 1-bit offset pin all three vertices on `Fin 3`, and noted definable-subset Cantor stalling and Myhill–Nerode finite-state quotient collapse.
+5. **Bounded-frontier branching / lookahead policy & deferred `.tex`/`.pdf` hold (`Prompts 3, 6`):** Refined Section 6 item 3 to compare bounded-frontier branching vs. lookahead tie-breaking, documented edge-indexed injective gluing in Section 2, and kept `.tex`/`.pdf` at `v0.1`.
+
+### Explicitly Rejected / Corrected Suggestions (And Why)
+| Source | Suggested Change | Reason Rejected / Corrected |
+| --- | --- | --- |
+| **Batch 3 (Prompt 3)** | Define general obstruction as pairs `(x, y)` with `Rep_n(x) = Rep_n(y)` and a future modality `◇` separating `Need(◇x)` from `Need(◇y)`. | **Contradicts injective-report gluing:** In Batch 3's own edge-indexed triangle example (`q(e_ij) = {v_i, v_j}`), `Rep_n` is injective (no colliding pair `(x, y)` exists), yet no global 2-coloring section exists; kept the global compatible-decoder criterion `d ∘ Rep_n = Need`. |
+| **Batch 3 (Prompt 4)** | Restrict Rule 1 to "permutations or renamings of already-distinguished expressions." | **Makes Rule 1 vacuous:** Permuting existing fibers preserves every static collision; Rule 1 resolves obstructions at cost `0` by reallocating unused expressions inside finite $E_n$ (`rule1_elimination_nonvacuous`), not permutations of `S.rep`. |
+| **Batch 3 (Prompt 5)** | Add `embed ∘ S.rep = S'.rep` (`preservesCollapses`) to `LawfulLift`. | **Third independent recurrence of Cheat 3:** Formally refuted in Lean (`repCompat_blocks_obstruction_resolution`); keeps `forget_rep` instead. |
+| **Batch 3 (Prompt 6)** | Resolve `{a, b}`, `{c, d}` using `k = 2` tags `x, y` to pairs `(p,x), (p,y), (q,x), (q,y)` (`A`) vs `(p,x), (p,y), (q,y), (q,x)` (`B`) for `{a,c} \| {b,d}`. | **Unrestricted decoders pay `0` under both + conclusion inverted:** Both Lift A and Lift B yield 4 injective pairs in `Expr`, so any full decoder separates `{a,c}` vs. `{b,d}` at cost `0` (extra cost occurs only under a 1-coordinate tag restriction), and Batch 3's text computed `A = g(n)+2, B = g(n)+3` yet concluded *"A forces strictly larger than B"*. |
+| **Batch 3 (Prompt 9)** | Claim `eliminate` and `minimalLift` can both be inhabited when `eliminate` is not `C.Admissible`. | **Misreads the `eliminate` constructor:** `EvolutionStep.eliminate` in `jeremys_insanity.lean` explicitly requires `(admitted : C.Admissible S' lift)`, making `eliminate` and `minimalLift` mutually exclusive (`eliminate_not_minimalLift`). |
+
+---
+
 ## `v0.3` — 2026-12-05 (External Batch 2 Prompts 2–10 Audit + Capacity/Core Mechanization)
 
 ### Triggers
+
 - Second external LLM sweep (`Batch 2`, Prompts 2–10) reviewing Black-Wall failure modes, dynamic/cone obstructions, Rule-1 capacity bounds, `LawfulLift` `Unit → Bool` zero-cost smuggling, 4-point greedy-tie suboptimality, Cantor internal ladder drivers, multi-observer `SharedCore`, `EvolutionStep`, and cross-domain fiber limits.
 
 ### Accepted & Hardened Changes
+
 1. **Expanded Black-Wall taxonomy to 9 failure modes (`Prompt 2 Batch 2`):** Separated Mode 8 (**Report / target space mismatch**, $P$ vs. $Y$ without $h : P \to Y$) and Mode 9 (**Stale / delayed report**, temporal decoupling).
 2. **Added `DynamicNeedObstruction` (`Prompt 3 Batch 2`):** Mechanized `no_static_next_need_decoder` alongside `no_static_next_predictor` when current reports and needs agree while post-action needs split.
 3. **Closed `Unit → Bool` zero-cost smuggling in `LawfulLift` (`Prompt 5 Batch 2`):** Added `zeroCost_surj : addedGlyphs = 0 → Function.Surjective embed`, plus Lean theorems `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous` (showing Rule-1 cost-`0` elimination stays inhabited via unused `Bool` capacity), `repCompat_blocks_obstruction_resolution`, and `minimalLift_rules_out_zero_cost`.
@@ -19,6 +44,7 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 7. **Maintained deferred `.tex`/`.pdf` hold:** Per user instruction, `jeremys_insanity.tex` and `jeremys_insanity.pdf` remain held at `v0.1` until all external LLM responses are incorporated.
 
 ### Explicitly Rejected / Corrected Suggestions (And Why)
+
 | Source | Suggested Change | Reason Rejected / Corrected |
 | --- | --- | --- |
 | **Batch 2 (Prompt 3)** | Define obstruction as non-surjectivity of $\mathrm{Hom}(P_n, Y) \to \mathrm{Cone}(\mathrm{Need} \circ D)$. | **Wrong variance/direction:** Precomposition with $\mathrm{Rep}_n$ maps decoders $d : P_n \to Y$ forward to compatible assignments over $X$, whereas `Cone(Need ∘ D)` maps *out* of $D$ without placing `Need` inside the image of $(-) \circ \mathrm{Rep}_n$; kept the pullback/factorization formulation `d ∘ Rep_n = Need`. |
@@ -33,10 +59,12 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 ## `v0.2` — 2026-12-05 (Adversarial Prompt 1–10 Hardening + Kernel-Checked Lean 4)
 
 ### Triggers
+
 - Prompt 1 (`ANS 1–3`) answers targeting hidden containers and `(X, D, Z)` boundary failures.
 - Prompts 2–10 (`DeepSeek`) answers targeting Black-Wall extensions, dynamic/gluing obstructions, Rule 1 hidden costs, `LawfulLift` cheats, greedy-tie suboptimality, infinite-ladder drivers, multi-observer coherence, `EvolutionStep` edge cases, and cross-domain fiber limits.
 
 ### Accepted & Hardened Changes
+
 1. **Separated object-level container freedom from Lean host bookkeeping (`Prompt 1 ANS 1–3`):** Explicitly listed `Type u`, `X × X`, host `=`, substitution, `Prop`, and `Option R` / witness-carrying `R → Type w` as declared host terms in Section 1.
 2. **Weakened diagonal zero from global `∀ p` to local endpoint `Z(D(x, x))` (`Prompt 1 ANS 3`):** Added `ne_of_noSameness_local` so inferring `x ≠ y` does not quantify over a completed totality `X`; added explicit countermodels `diag_zero_failure_countermodel` and `non_transitive_blocks_quotient`.
 3. **Expanded Black-Wall check to a 7-mode taxonomy (`Prompt 2 DeepSeek`):** Documented partial/missing reads, noisy tolerance, nondeterministic runs, context drift, and mismatched observer rules `(D_1, D_2)`.
@@ -54,6 +82,7 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 12. **Deferred `.tex`/`.pdf` rebuild:** Per user instruction, `jeremys_insanity.tex` and `jeremys_insanity.pdf` remain at their `v0.1` snapshot until all external LLM responses are incorporated.
 
 ### Explicitly Rejected Suggestions (And Why)
+
 | Source | Suggested Change | Reason Rejected / Replacement |
 | --- | --- | --- |
 | **DeepSeek (Prompt 5 Cheat 3)** | Add `repCompat : S'.rep x = embed (S.rep x)` to `LawfulLift`. | **Breaks lifting:** if `S.rep x = S.rep y`, forcing `S'.rep x = embed (S.rep x) = embed (S.rep y) = S'.rep y` prevents `S'.rep` from **ever** splitting a collapsed fiber! **Replaced by** projection `forget : S'.Expr → S.Expr` + `forget_rep : ∀ x, forget (S'.rep x) = S.rep x`, which derives `preservesPrior` while letting `S'.rep` resolve collisions. |
@@ -62,4 +91,5 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 ---
 
 ## `v0.1` — 2026-12-05 (Initial Blind Draft)
+
 - Created initial containerless `(X, D, Z)` design, Black-Wall / Blue-Red check, report-fiber Obstruction definition, Rule 1 (`eliminate`) vs. Rule 2 (`minimalLift`), uncompiled Lean 4 blueprint, and Section 6 Agreement Checklist in `.md`, `.tex`, and rendered `7`-page `.pdf`.

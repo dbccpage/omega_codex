@@ -1,5 +1,5 @@
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.3)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.4)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -358,6 +358,22 @@ theorem minimalLift_rules_out_zero_cost {X : Type u} {Y : Type w}
   have hkLe : k ≤ l₀.addedGlyphs := min S₀ l₀ ha hr
   omega
 
+/-- Any two minimal admissible resolving lifts share the same unique minimal cost. -/
+theorem minimalLift_cost_unique {X : Type u} {Y : Type w}
+    {S : Stage.{u, v} X} {need : X → Y} {C : ExtensionClass.{u, v, w} X Y S need}
+    {k₁ k₂ : Nat}
+    {S₁ S₂ : Stage.{u, v} X} {l₁ : LawfulLift S S₁} {l₂ : LawfulLift S S₂}
+    (hc₁ : l₁.addedGlyphs = k₁) (ha₁ : C.Admissible S₁ l₁) (hr₁ : C.resolves S₁)
+    (min₁ : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
+      C.Admissible S₀ l₀ → C.resolves S₀ → k₁ ≤ l₀.addedGlyphs)
+    (hc₂ : l₂.addedGlyphs = k₂) (ha₂ : C.Admissible S₂ l₂) (hr₂ : C.resolves S₂)
+    (min₂ : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
+      C.Admissible S₀ l₀ → C.resolves S₀ → k₂ ≤ l₀.addedGlyphs) :
+    k₁ = k₂ := by
+  have h12 : k₁ ≤ l₂.addedGlyphs := min₁ S₂ l₂ ha₂ hr₂
+  have h21 : k₂ ≤ l₁.addedGlyphs := min₂ S₁ l₁ ha₁ hr₁
+  omega
+
 /-- Countable witness tower `S(0), S(1), ...` with cumulative glyph tally `g(N)`. -/
 structure WitnessTower (X : Type u) : Type (max u (v + 1)) where
   stage : Nat → Stage.{u, v} X
@@ -460,6 +476,29 @@ theorem bounded_capacity_forces_obstruction {n : Nat} (rep : Fin (n + 1) → Fin
     { x := i, y := j, sameRep := hEq, diffNeed := hNe }
   exact ⟨⟨obs, trivial⟩, not_eliminable_of_obstruction obs⟩
 
+/-- Expressive capacity envelope: `S.Expr` injects into `Fin (cap S.glyphCount)`
+    so `k ≥ 1` steps cannot smuggle infinite uncounted expressions. -/
+def HasCapacity {X : Type u} (cap : Nat → Nat) (S : Stage.{u, v} X) : Prop :=
+  ∃ code : S.Expr → Fin (cap S.glyphCount), Function.Injective code
+
+/-- Separating `m` demands requires stage capacity `cap S'.glyphCount ≥ m`. -/
+theorem capacity_lower_bound_of_resolves {m : Nat} {cap : Nat → Nat}
+    {S' : Stage.{0, v} (Fin m)} (hCap : HasCapacity cap S')
+    (hRes : ∀ x y : Fin m, S'.rep x = S'.rep y → x = y) :
+    m ≤ cap S'.glyphCount := by
+  if hLe : m ≤ cap S'.glyphCount then
+    exact hLe
+  else
+    rcases hCap with ⟨code, hInj⟩
+    let c := cap S'.glyphCount
+    let f : Fin (c + 1) → Fin c := fun i => code (S'.rep ⟨i.val, by omega⟩)
+    rcases fin_pigeonhole f with ⟨i, j, hNe, hEq⟩
+    have hRep : S'.rep ⟨i.val, by omega⟩ = S'.rep ⟨j.val, by omega⟩ := hInj hEq
+    have hFin : (⟨i.val, by omega⟩ : Fin m) = ⟨j.val, by omega⟩ := hRes _ _ hRep
+    have hVal : (⟨i.val, by omega⟩ : Fin m).val = (⟨j.val, by omega⟩ : Fin m).val :=
+      congrArg Fin.val hFin
+    exact absurd (Fin.ext hVal : i = j) hNe
+
 /-- Internal Cantor diagonal step (Prompt 7): no stage expression space `P`
     can classify all Boolean predicates `P → Bool` over itself. -/
 theorem cantor_no_surjection {P : Type u} (f : P → (P → Bool)) :
@@ -544,6 +583,22 @@ theorem partial_coherent_non_total_example :
   cases p
   cases q <;> simp
 
+/-- Batch 3 Prompt 8: even when `r12` is total and injective and a round trip
+    passes at `false`, collapsing `r21` onto `false` breaks full `Coherent`. -/
+theorem r12_inj_with_r21_collapse_not_coherent :
+    let t : PartialTranslation Bool Bool :=
+      { r12 := some, r21 := fun _ => some false }
+    Function.Injective t.r12 ∧
+    (t.r12 false = some false ∧ t.r21 false = some false) ∧
+    ¬ Coherent t := by
+  refine ⟨?_, ⟨rfl, rfl⟩, ?_⟩
+  · intro a b hEq
+    injection hEq
+  · intro hc
+    have hEq : (false : Bool) = true :=
+      coherent_r21_inj (q₁ := false) (q₂ := true) (p := false) hc rfl rfl
+    exact Bool.noConfusion hEq
+
 /-! ## 5. Linear-Code Fiber Shrinkage Witness (Prompt 10) -/
 
 def evenParity (x : Bool × Bool × Bool) : Bool :=
@@ -560,6 +615,36 @@ theorem even_parity_code_injective_on_first_two
   cases a₁ <;> cases b₁ <;> cases c₁ <;>
   cases a₂ <;> cases b₂ <;> cases c₂ <;>
   simp [evenParity] at hx hy h12 ⊢
+
+/-- Adjacent boundary differences along a 3-vertex path `v₀ — v₁ — v₂` over `Bool` (`ℤ/2ℤ`). -/
+def pathDiff (f : Fin 3 → Bool) : Bool × Bool :=
+  (Bool.xor (f 0) (f 1), Bool.xor (f 1) (f 2))
+
+/-- Batch 3 Prompt 10: boundary differences determine a 0-cochain on the 3-path
+    uniquely once one global 1-bit offset (`f 0`) is fixed. -/
+theorem path_cochain_determined_by_diff_and_offset {f g : Fin 3 → Bool}
+    (hDiff : pathDiff f = pathDiff g)
+    (hOff : f 0 = g 0) :
+    ∀ i : Fin 3, f i = g i := by
+  have h1 : f 1 = g 1 := by
+    have hf01 : Bool.xor (f 0) (f 1) = Bool.xor (g 0) (g 1) :=
+      congrArg Prod.fst hDiff
+    cases hf0 : f 0 <;> cases hg0 : g 0 <;>
+    cases hf1 : f 1 <;> cases hg1 : g 1 <;>
+    simp_all
+  have h2 : f 2 = g 2 := by
+    have hf12 : Bool.xor (f 1) (f 2) = Bool.xor (g 1) (g 2) :=
+      congrArg Prod.snd hDiff
+    cases hf1 : f 1 <;> cases hg1 : g 1 <;>
+    cases hf2 : f 2 <;> cases hg2 : g 2 <;>
+    simp_all
+  intro i
+  rcases i with ⟨k, hk⟩
+  match k with
+  | 0 => exact hOff
+  | 1 => exact h1
+  | 2 => exact h2
+  | k + 3 => omega
 
 end JeremysInsanity
 
