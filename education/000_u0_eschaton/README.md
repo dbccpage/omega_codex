@@ -21,14 +21,14 @@ Use the first six lessons to compare what two people experienced. For the cut it
 | [11. Which keep is entry zero?](levels/11_which_keep_is_zero.md) | Run a cited withdrawal and keep enough information for every later filing. |
 | [12. May I write the record?](levels/12_may_i_write.md) | Trace a verified finding through permission, a shared allowance and a missing acknowledgment. |
 
-The [Rounds 66–75 review](../../atlas/archive/000_genesis/000_u0_eschaton/U0_REVIEW_66_75.md) connects the classroom examples to the model answers, the checks and the receipts still owed.
+The [Rounds 66–75 review](../../atlas/papers/000_genesis/paper.md) connects the classroom examples to the model answers, the checks and the receipts still owed.
 
-Then try the [twins’ rehearsal and printable score sheets](../../atlas/archive/000_genesis/000_u0_eschaton/U0_TWIN_COMIC_TIMING.md). The filmed timing, each twin’s own description and the decision to keep a take answer different questions.
+Then try the [twins’ rehearsal and printable score sheets](../../atlas/papers/000_genesis/paper.md). The filmed timing, each twin’s own description and the decision to keep a take answer different questions.
 
 ## Where the lessons come from
 
-The [running explanation](../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md#what-the-archive-establishes-about-first-person-experience) relates the exercises to U0’s question about what has to hold for anything to occur. The [research archive](../../atlas/archive/000_genesis/000_u0_eschaton/README.md) keeps the original prompts, reviews and receipts. The [U0 Lean studies](../../fm/lean/U0/README.md) contain the maintained proofs.
+The [running explanation](../../atlas/papers/000_genesis/paper.md) relates the exercises to U0’s question about what has to hold for anything to occur. The [research archive](../../atlas/papers/000_genesis/paper.md) keeps the original prompts, reviews and receipts. The [U0 Lean studies](../../fm/lean/U0/README.md) contain the maintained proofs.
 
-The [MSSN reading guide](../003_mssn/reading_guide.md) teaches the same habit of asking what evidence would let a particular check settle the next claim. For the Genesis sequence, begin [before the first mark](../../atlas/archive/000_genesis/paper/paper.md#mark-and-terms), then continue to [Pregenesis](../001_pregenesis/README.md), [S(n)](../002_sn/README.md) and [MSSN](../003_mssn/README.md).
+The [MSSN reading guide](../003_mssn/reading_guide.md) teaches the same habit of asking what evidence would let a particular check settle the next claim. For the Genesis sequence, begin [before the first mark](../../atlas/papers/000_genesis/paper.md), then continue to [Pregenesis](../001_pregenesis/README.md), [S(n)](../002_sn/README.md) and [MSSN](../003_mssn/README.md).
 
 AuthorityEffect: None.

@@ -25,7 +25,7 @@ All four survive. The Lean interpretations for A, B, C and D are respectively `I
 
 </details>
 
-The first carrot model gives Alice and Bob separate experience types. The second lets us ask equality questions by giving both speakers a common type for qualities and another for manners. A reader may explore what follows from that choice. To use a comparison between people, Alice and Bob would still need grounds for the proposed matching rule. Even two matchings that preserve the word *orange* can give opposite verdicts. [First model](../../../atlas/archive/000_genesis/000_u0_eschaton/carrot/01-scene/CarrotRoom.lean) · [Four interpretations and calibration test](../../../atlas/archive/000_genesis/000_u0_eschaton/carrot/02-two-readings/CarrotTwoReadings.lean) · [Archived theorem audit](../../../atlas/archive/000_genesis/000_u0_eschaton/carrot/02-two-readings/All-theorem-axioms.txt)
+The first carrot model gives Alice and Bob separate experience types. The second lets us ask equality questions by giving both speakers a common type for qualities and another for manners. A reader may explore what follows from that choice. To use a comparison between people, Alice and Bob would still need grounds for the proposed matching rule. Even two matchings that preserve the word *orange* can give opposite verdicts. [First model](../../../atlas/papers/000_genesis/paper.md) · [Four interpretations and calibration test](../../../atlas/papers/000_genesis/paper.md) · [Archived theorem audit](../../../atlas/papers/000_genesis/paper.md)
 
 **Check yourself.** Bob adds, “I’m certain it looks exactly the same.” What new entry can Alice make?
 

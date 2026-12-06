@@ -39,9 +39,9 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the exported trees; they are finite computations`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/role.rs::role`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/role.rs)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_f_mu2_is_1847_nodes_with_the_sealed_roles`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_l_mu2_is_963_nodes_and_merges_carry_witnesses`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/role.rs::role`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_f_mu2_is_1847_nodes_with_the_sealed_roles`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_l_mu2_is_963_nodes_and_merges_carry_witnesses`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

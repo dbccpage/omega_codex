@@ -31,7 +31,7 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`declaration obligation: erase_replay against ledger row WDP-P000-013, education filter file left unread`](../../code/lean4/)
-- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Erasure.lean`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Erasure.lean)
+- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Erasure.lean`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 - [`education/004_u1_genesis/primitives/primitives/lean4/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_filter_supply`](../../code/lean4/)
 - [`education/004_u1_genesis/primitives/primitives/lean4/SupplyErasure.lean::GenesisPrimitives.SupplyErasure.replayE_supply_only`](../../code/lean4/)
 
@@ -39,7 +39,7 @@ In accordance with strict constructive principles:
 - [`missing obligation: replay.rs must show supply-deletion leaves the core regime unchanged, file listed and not opened`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_genesis_supply_erasure_witness`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`](../../code/rust/src/)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/replay.rs`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/replay.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/replay.rs`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

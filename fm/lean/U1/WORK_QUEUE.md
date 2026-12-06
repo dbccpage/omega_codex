@@ -32,7 +32,7 @@ Start with the [joined Genesis program](#joined-genesis-program). The [fixed-cue
 
 ## Where the five Genesis sources live
 
-The originals are in `19L57G1/lean4/Derivation`. Omega Codex keeps all five under `atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation` with their original filenames. Each of the five Git blobs in that mirror matched its linked original. The maintained `PrimDiff`, `PrimitiveCore`, and `DerivationBasic` modules sit beside this queue, along with `DiffInterface`. The full `Apartness` and `ObsDescent` imports live in the parent `fm/lean` folder. The four declarations U1 uses from the latter live in [UnaryDescent](UnaryDescent.lean). [Original collection at f7bc4af9](https://github.com/dbccpage/19L57G1/tree/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation) · [Numbered Omega archive](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation)
+The originals are in `19L57G1/lean4/Derivation`. Omega Codex keeps all five under `atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation` with their original filenames. Each of the five Git blobs in that mirror matched its linked original. The maintained `PrimDiff`, `PrimitiveCore`, and `DerivationBasic` modules sit beside this queue, along with `DiffInterface`. The full `Apartness` and `ObsDescent` imports live in the parent `fm/lean` folder. The four declarations U1 uses from the latter live in [UnaryDescent](UnaryDescent.lean). [Original collection at f7bc4af9](https://github.com/dbccpage/19L57G1/tree/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation) · [Numbered Omega archive](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 
 | Historical file | Maintained module | Idea to look for |
 | --- | --- | --- |

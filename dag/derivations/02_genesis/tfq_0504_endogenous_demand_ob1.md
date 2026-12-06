@@ -46,7 +46,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean demand generator for the harness; Generator.generation_never_dries concerns the reflective composite (TFQ-0487)`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs::Outside`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs::Outside`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

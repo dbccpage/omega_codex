@@ -1,2 +1,0 @@
-'CarrotRoom.IntentionCheck.same_accurate_memory_different_adherence' does not depend on any axioms
-'CarrotRoom.IntentionCheck.kept_plan_predicts_reply' does not depend on any axioms

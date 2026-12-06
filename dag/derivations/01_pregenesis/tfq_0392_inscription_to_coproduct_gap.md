@@ -8,7 +8,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-01](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#e-01).
+[Eschaton claim E-01](../../../atlas/papers/000_genesis/claim_ledger.md).
 
 Route PG-R-GAP-DIAMOND-TO-ROOT in derivation_dag.json is marked GAP_NO_DERIVATION from PG-INERT-DIAMOND to PG-ROOT-DIFF-STRUCTURE. The opened reading note says no source derives the admitted root Difference joined with Structure from the inscription <>, and that the root is defined separately. Pre-Genesis paper.md section 1 states the opposite of that identification: the inscription stays inert. The finite statement still required is an explicit refusal, not a bridge term, between the host token for <> and any coproduct of two channels. This node does not supply that bridge.
 

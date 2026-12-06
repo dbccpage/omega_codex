@@ -44,7 +44,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisDriverBSeventhEvent.lean::six_labels_admitted`](../../../lean4/PregenesisDriverBSeventhEvent.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs::Event`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs::Event`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

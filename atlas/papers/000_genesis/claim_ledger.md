@@ -157,7 +157,7 @@ All Chapter 8 Lean claims reside in [lean4/GenesisAtlas/Ch08_WdpInterface.lean](
 
 ## 11. Baseline Registry (Preserved Unmodified)
 
-- **Legacy Claims Tracked Without Modification:** Existing [paper/paper_claim_ledger.md](paper/paper_claim_ledger.md) (`E-01..E-08`, `WDP-P000-*`, `WDP-P001-*`, `PGM-*`, `SN-*`), [dag/derivations/01_pregenesis/CLAIM_LEDGER.md](../../../dag/derivations/01_pregenesis/CLAIM_LEDGER.md) (`522` primary claims), [dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md](../../../dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md) (`91` primary claims), and [dag/derivations/06_wdp/README.md](../../../dag/derivations/06_wdp/README.md) (`151` primary claims) remain untouched in Chunk 4.
+- **Legacy Claims Tracked Without Modification:** Historical `paper/paper_claim_ledger.md` (`E-01..E-08`, `WDP-P000-*`, `WDP-P001-*`, `PGM-*`, `SN-*`, SHA-1 pinned at `10f3346a48` in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv)), [dag/derivations/01_pregenesis/CLAIM_LEDGER.md](../../../dag/derivations/01_pregenesis/CLAIM_LEDGER.md) (`522` primary claims), [dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md](../../../dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md) (`91` primary claims), and [dag/derivations/06_wdp/README.md](../../../dag/derivations/06_wdp/README.md) (`151` primary claims) remain anchored at their historical revisions.
 - **Open Obligations Pinned Before Recomposing:** All withdrawn/killed items, refutations, and `OPEN` obligations stay catalogued in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
 
 ---

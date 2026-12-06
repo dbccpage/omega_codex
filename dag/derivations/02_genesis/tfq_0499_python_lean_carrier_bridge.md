@@ -40,7 +40,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisPythonLeanCarrierBridge.lean::pgwReqs`](../../../lean4/PregenesisPythonLeanCarrierBridge.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/replay.rs::replay`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/replay.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/replay.rs::replay`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

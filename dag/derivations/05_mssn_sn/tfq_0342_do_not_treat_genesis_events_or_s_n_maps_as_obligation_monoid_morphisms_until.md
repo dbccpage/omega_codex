@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-06](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#e-06).
+[Eschaton claim E-06](../../../atlas/papers/000_genesis/claim_ledger.md).
 
 The pregenesis segment note in derivation_dag.json still says no source opened there derives Genesis events or S(n) maps as morphisms carrying generated and discharged obligation vectors in the free commutative monoid. The monoid is present as Rust in kernel/src/obligation.rs: Obligations is a BTreeMap of ObligationId to positive counts, with empty, single, of, and combine, and ObligationError for never-generated and over-discharge. Node PG-OBLIGATION-MONOID says Genesis morphisms are meant to carry those vectors. The later route label is not adopted; the join stays open.
 
@@ -49,7 +49,7 @@ In accordance with strict constructive principles:
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1111)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L39)
-- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean::supply_no_op`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
+- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean::supply_no_op`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 - [`education/002_sn/lean4/SnCarrier.lean::BasePresentation`](../../../education/002_sn/lean4/SnCarrier.lean)
 - [`education/002_sn/lean4/SnCarrier.lean::RetractOutcome`](../../../education/002_sn/lean4/SnCarrier.lean)
 - [`education/002_sn/lean4/SnCarrier.lean::retractionDownMap`](../../../education/002_sn/lean4/SnCarrier.lean)

@@ -46,7 +46,7 @@ admitted data. Supply and admission remain distinct operations.
 | [domains](domains/README.md) | Declared database, protocol and geometric applications |
 | [_images](_images) | Schematics retained with the corresponding lesson identifiers |
 
-The active combined paper is [Omega Codex Eschaton](../../atlas/archive/000_genesis/paper/paper.md).
+The active combined paper is [Omega Codex Eschaton](../../atlas/papers/000_genesis/paper.md).
 The PFP experiment includes a Rust reading of the primitives in [core_ooutwire_primitives](../../experiments/pfp/code/rust/core_ooutwire_primitives/src/lib.rs).
 The [WDP construction](/atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
 is the executable continuation from literal `<>` through recorded admissions

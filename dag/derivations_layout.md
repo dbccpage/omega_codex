@@ -39,4 +39,4 @@ The required local gate runs this check for changes to the derivation tree, regi
 
 Store repository, revision, relative path, Git blob, byte digest, source role, file type and line span with each searchable source. Link a canonical DAG ID when its record supplies the link. Inspectors can then distinguish a current claim from a teaching example, an imported source record or a run receipt even when they share a basename or printed ID.
 
-Keep a citation for each occurrence. Reuse an embedding for equal normalized text under the same model and settings. A move can change a citation without changing the text hash. Search rank does not change a source's evidence status. [Genesis intake example](../atlas/papers/000_genesis/docs/evidence_crosswalk.md)
+Keep a citation for each occurrence. Reuse an embedding for equal normalized text under the same model and settings. A move can change a citation without changing the text hash. Search rank does not change a source's evidence status. [Genesis intake example](../atlas/papers/000_genesis/docs/provenance_crosswalk.md)

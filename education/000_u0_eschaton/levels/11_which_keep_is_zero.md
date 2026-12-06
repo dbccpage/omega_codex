@@ -36,4 +36,4 @@ Her new keep gets 3, so the next number becomes 4. Citing 0 is stale. Leave ever
 
 A keep on a different take gets its own row and uses the same next-number box. The Lean proof checks that for one filing the card accepts exactly what the full sheet accepts and ends up with the same retained entries. Apply that step again for each filing. This is why equal cards agree on joint endorsement for any chosen take and use after **every finite list** of these moves. The card can grow as new questions arrive. Recovering an old date or someone’s original words would be a different task.
 
-[Proof and filing rules](../../../atlas/archive/000_genesis/000_u0_eschaton/decision_memory/README.md#u0-result) · [Lean definitions](../../../fm/lean/U0/DecisionMemory.lean) · [Next lesson · May I write the record?](12_may_i_write.md)
+[Proof and filing rules](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/README.md) · [Lean definitions](../../../fm/lean/U0/DecisionMemory.lean) · [Next lesson · May I write the record?](12_may_i_write.md)

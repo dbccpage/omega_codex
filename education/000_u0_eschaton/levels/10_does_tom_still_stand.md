@@ -31,4 +31,4 @@ Hand the two earlier “no” slips to another reader, followed by the one instr
 
 The two sheets give a witness you can hand to someone else. They agree on the short report, take the same next instruction, and require different answers. The example uses endorsements about a named use of one take. It says nothing about whether the performance felt the same to the two people.
 
-[The two filed histories in Lean](../../../fm/lean/U0/DecisionMemory.lean) · [Archived study](../../../atlas/archive/000_genesis/000_u0_eschaton/decision_memory/README.md#u0-result) · [Next lesson · Which keep is entry zero?](11_which_keep_is_zero.md)
+[The two filed histories in Lean](../../../fm/lean/U0/DecisionMemory.lean) · [Archived study](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/README.md) · [Next lesson · Which keep is entry zero?](11_which_keep_is_zero.md)

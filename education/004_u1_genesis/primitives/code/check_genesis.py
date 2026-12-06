@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[3]
 GENESIS_EBNF_PATH = HERE.parent / "grammar" / "genesis.ebnf"
 CASES_PATH = HERE.parent / "grammar" / "genesis_conformance_cases.json"
-GRAMMAR_DIR = REPO / "atlas/archive/000_genesis/001_pregenesis_mssn/code/grammar"
+GRAMMAR_DIR = REPO / "atlas/papers/000_genesis/code/grammar"
 sys.path.insert(0, str(GRAMMAR_DIR))
 from check_grammars import Grammar
 

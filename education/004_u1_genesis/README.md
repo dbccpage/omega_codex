@@ -24,4 +24,4 @@ I can say **“the return I felt changed.”** You can say **“the return I fel
 
 For the reconstruction, follow the [U1 Lean home](../../fm/lean/U1/README.md) and the [contact and fixed-cue proof queue](../../fm/lean/U1/WORK_QUEUE.md). The [Eschaton handout](primitives/omega_codex_eschaton/projection_quotient_descent.pdf) follows a related question on paper. Which readouts can you recover after two inputs receive the same report?
 
-The preceding courses are [Pre-Genesis](../001_pregenesis/README.md), [S(n)](../002_sn/README.md) and [MSS-N](../003_mssn/README.md). The [finite Genesis chapter](../../atlas/archive/000_genesis/paper/paper.md#finite-genesis) places these lessons in the monograph. For the provenance of the teaching files and historical replay commands, see the [education inventory](../README.md).
+The preceding courses are [Pre-Genesis](../001_pregenesis/README.md), [S(n)](../002_sn/README.md) and [MSS-N](../003_mssn/README.md). The [finite Genesis chapter](../../atlas/papers/000_genesis/paper.md) places these lessons in the monograph. For the provenance of the teaching files and historical replay commands, see the [education inventory](../README.md).

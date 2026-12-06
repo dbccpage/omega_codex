@@ -1,14 +1,14 @@
 # Omega Codex Cosmos Atlas — Post-Review Steady-State Cutover Runbook
 
 **AuthorityEffect:** None.
-**Status:** Chunk 6 Planning Runbook (baseline legacy tree remains 100% preserved until explicit human cutover approval).
+**Status:** Cutover PR Executed (`atlas/papers/000_genesis/` legacy subtrees retired with SHA-1 pins in `provenance_crosswalk.tsv` and active callers retargeted).
 **Baseline Revision:** `origin/main` at `10f3346a48` (`2,537` legacy files; `419` caller census rows).
 
 ---
 
 ## 1. Purpose & Safety Fence
 
-No legacy file under `atlas/papers/000_genesis/` and no external caller outside `atlas/papers/000_genesis/` is modified or deleted in Chunks 0–6. This runbook records the exact ordered checklist to execute **only after** human review and merge of stacked PRs for Chunks 2–6 and explicit authorization for legacy retirement.
+No legacy file under `atlas/papers/000_genesis/` was modified or deleted during Chunks 0–6. This runbook records the ordered sequence executed in the cutover PR after merge of Chunks 0–6 (`b607c0fa51`, PR `#1039`) and explicit human authorization.
 
 ---
 
@@ -47,7 +47,7 @@ During Chunk 5 test discovery over legacy `atlas/papers/000_genesis/code/tests/t
 ## 4. Claim Hygiene Summary
 
 1. **What it supports:** A reproducible, ordered cutover sequence anchored to [caller_impact_audit.tsv](caller_impact_audit.tsv) (`419` classified paths, `354` `editable_active`, `34` `frozen_or_hash_locked`) and [provenance_crosswalk.tsv](provenance_crosswalk.tsv) (`2,537` baseline files), plus documented disposition of legacy `test_witness_tower.py`.
-2. **What it does not support:** Executing caller edits, deleting baseline files, or mutating locked hashes without separate human approval.
-3. **Narrowest defensible claim:** Cutover remains deferred and zero baseline/external files are altered during Chunks 0–6 while this runbook records exact preconditions for post-PR retirement.
-4. **Next test needed:** Complete Chunk 6 verification (`verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, and `verify_chunk0_custody.py --check-callers`) before tagging stacked PRs for human review.
+2. **What it does not support:** Mutating any of the `34` `frozen_or_hash_locked` files, `education/9_*` paths, or discharging any of the `13` open obligations.
+3. **Narrowest defensible claim:** Cutover retires the legacy subtrees (`10f3346a48` SHA-1s preserved) and updates active external callers while leaving frozen manifests untouched.
+4. **Next test needed:** Run all post-cutover Python, Lean 4, Rust, and taxonomy gates on `genesis-cosmos-atlas-cutover` before PR review.
 

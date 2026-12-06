@@ -1,47 +1,45 @@
-# Omega Codex Genesis
+# Omega Codex Cosmos Atlas (`atlas/papers/000_genesis/`)
 
-The Genesis monograph is [paper/paper.md](paper/paper.md). It follows the early
-inscription trials through history and report fibers, finite Genesis, S(n)
-presentations, typed recovery, and the MSS-N grammar. The
-[claim ledger](paper/paper_claim_ledger.md) records the terms and scope of each
-result. The [change log](paper/paper_change_log.md) keeps the attributed edition
-history. The [section concordance](docs/sources.md) leads back to the earlier
-editions.
+**AuthorityEffect:** None.
+**Status:** Steady-State Unified Package (post-cutover recomposition of the Omega Codex Genesis arc through the `06_wdp` interface).
+**Pinned Lean Toolchain:** `leanprover/lean4:v4.33.0` (`Init`-only; checked identically under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
+**Legacy Baseline Reference:** `10f3346a48` (`2,537` retired legacy files catalogued by Git blob SHA-1 in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv)).
 
-Jeremy H. Carroll began S(n) and MSS-N by asking how many glyphs Genesis
-needs at each witnessed extension. Follow that question from one glyph on a
-page to the character test in Dirichlet GRH and the eight-ray witness in
-MUB(6). [S(n) and MSS-N · What forces a new glyph?](docs/sn_mssn_witness_tower.md)
+---
 
-| Supporting sources | Contents |
-| --- | --- |
-| [U0 Eschaton archive](000_u0_eschaton/README.md) | Original prompts and responses, rehearsal protocols, finite checks, and the carrot exchanges |
-| [001_pregenesis_mssn](001_pregenesis_mssn/README.md) | Report fibers, graph homology, language recovery, and finite readouts |
-| [002_sn_mssn](002_sn_mssn/README.md) | Stage presentations, demand accounting, typed recovery, and counterexamples |
-| [003_u1_genesis](003_u1_genesis/README.md) | Experiment records, finite regime models, and source custody |
-| [004_genesis_ongoing](004_genesis_ongoing/) | H3V7N5QF manuscripts, research notes, code, Lean sources, and the [pin inventory guide](004_genesis_ongoing/pins/e38945d/PIN_DELTA.md) |
+## Core Artifacts
 
-The [Genesis evidence crosswalk](docs/evidence_crosswalk.md) connects this
-archive to the numbered DAG stages and the teaching sequence. It also records
-which material is ready for search import and which claims still need evidence.
+- **Unified Manuscript:** [paper.md](paper.md) — Chapters 1–8 (`GCA-C1-01..06` through `GCA-C8-01..06`), five-field claim headers, explicit `Terms` / `(task, comparison class, cost measure)` triples, and typed handoff into `dag/derivations/06_wdp`.
+- **Canonical Claim Ledger:** [claim_ledger.md](claim_ledger.md) — all `48` canonical claims mapped 1-to-1 to compiled Lean 4 theorems and Python controls.
+- **Change Log:** [change_log.md](change_log.md) — Chunk 0 through cutover audit history.
 
-The [corpus integration prompts](docs/corpus_integration_prompts.md) connect
-these programs to Woland, shared-resource checks, WDP and MUB(6). Each of the
-eight prompts asks for a witness, a counterexample or an unresolved term.
+## Lean 4 Formalization (`lean4/GenesisAtlas/`)
 
-Use the [edition replay](docs/replay.md) for the finite examples and Lean
-comparisons. The [maintained Eschaton Lean modules](../../../lean4/OmegaCodexEschaton/README.md)
-have their own build targets and receipts. The teaching sequence begins with
-[U0 Eschaton](../../../education/000_u0_eschaton/README.md). It continues through
-[Pre-Genesis](../../../education/001_pregenesis/README.md),
-[S(n)](../../../education/002_sn/README.md),
-[MSS-N](../../../education/003_mssn/README.md), and
-[U1 Genesis](../../../education/004_u1_genesis/README.md).
+- **Chapters 1–8:** `Ch01_GroundAndDiff.lean` (`32` theorems), `Ch02_FibersAndU1.lean` (`34`), `Ch03_SnMssnCapacity.lean` (`49`), `Ch04_HorizonAndEndogenous.lean` (`17`), `Ch05_ObstructionAndGluing.lean` (`36`), `Ch06_SignedBell.lean` (`15`), `Ch07_AuthTriadOpenTerms.lean` (`46`), and `Ch08_WdpInterface.lean` (`22`).
+- **Complete Footprint Census:** [lean4/GenesisAtlas/Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) (`251` `#print axioms` directives; `0 Classical.choice`, `0 sorryAx`, and `0` custom `axiom` declarations under pinned `v4.33.0`).
 
-This folder was `atlas/archive/000_eschaton`. The monograph files now live in
-`paper/`. The original four source packages sit beside that folder. Their
-READMEs link to the historical editions and checksum instructions. The
-pre-move archive is
-[8fde2d2793a6e77f1d27480f93fa16d904efc966](https://github.com/dbccpage/omega_codex/tree/8fde2d2793a6e77f1d27480f93fa16d904efc966/atlas/archive).
+## Executable Controls, Grammar Helper & Verifiers (`code/`)
 
-The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) indexes the PFP deposit without moving these Genesis sources.
+- **Dual-Toolchain Lean Audit:** [code/verify_lean4_atlas.py](code/verify_lean4_atlas.py) (`--also-v435` supported, writes `.olean`s only to temporary directories).
+- **1-to-1 Cross-Binding Gate:** [code/verify_atlas_bindings.py](code/verify_atlas_bindings.py) & [code/tests/test_atlas_bindings.py](code/tests/test_atlas_bindings.py).
+- **Custody & Steady-State Gate:** [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py).
+- **Finite Controls & Tests (`16` tests):** `code/controls/` (`chunk1`–`chunk4`) & `code/tests/` (`test_chunk1`–`test_chunk4`).
+- **Shared EBNF Recognizer Helper:** [code/grammar/check_grammars.py](code/grammar/check_grammars.py) (used by the active `education/` grammar conformance checkers).
+
+## Documentation & Custody Registers (`docs/`)
+
+- [docs/architecture_blueprint.md](docs/architecture_blueprint.md) — authorized `10`-root corpus census and `8`-chapter target architecture.
+- [docs/provenance_crosswalk.md](docs/provenance_crosswalk.md) & [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv) — Git blob SHA-1 manifest for all `2,537` retired legacy files.
+- [docs/caller_impact_audit.md](docs/caller_impact_audit.md) & [docs/caller_impact_audit.tsv](docs/caller_impact_audit.tsv) — `419`-file caller census at `10f3346a48`.
+- [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) — anti-inflation firewall preserving all withdrawn claims, refutations, and `OPEN` obligations.
+- [docs/worked_examples_appendix.md](docs/worked_examples_appendix.md) — side-by-side summary table of worked finite witnesses and Lean theorems.
+- [docs/cutover_runbook.md](docs/cutover_runbook.md) — post-review cutover checklist executed in the cutover PR.
+
+---
+
+## Claim Hygiene Summary
+
+1. **What it supports:** Unified `34`-file steady-state layout under `atlas/papers/000_genesis/`, compiling `251` public Lean 4 theorems (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`), `48/48` claim bindings, `18/18` Atlas unit tests, and preserved EBNF helper [check_grammars.py](code/grammar/check_grammars.py).
+2. **What it does not support:** Discharging any of the `13` typed `.openObligation` frontier items, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, or `TFQ-0581` ceiling capacity.
+3. **Narrowest defensible claim:** On their stated `Terms`, this package indexes and verifies the recomposed `8`-chapter Genesis-to-WDP spine (`251` Lean theorems and `18` Python unit tests) while keeping every retired legacy file hash-pinned at `10f3346a48` in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv).
+4. **Next test needed:** Run `verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, and `verify_chunk0_custody.py --check-callers` whenever any file under `atlas/papers/000_genesis/` changes.

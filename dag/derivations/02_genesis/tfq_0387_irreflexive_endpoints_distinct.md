@@ -34,8 +34,8 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`declaration obligation: given_distinct and irreflexive_endpoints, with bra left undecided`](../../code/lean4/)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::irreflexive_endpoints`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::irreflexive_endpoints`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 - [`atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Basic.lean`](../../code/lean4/)
 - [`atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Basic.lean::bra_not_derived`](../../code/lean4/)
 - [`atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Basic.lean::given_distinct`](../../code/lean4/)

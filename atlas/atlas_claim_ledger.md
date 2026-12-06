@@ -60026,4 +60026,4 @@ Every claim, carrier contract field, gap, discharged gap, and review finding und
 
 ## Omega Codex Eschaton claims
 
-The [consolidated claim ledger](papers/000_genesis/paper/paper_claim_ledger.md) retains the historical identifiers, corrections and withdrawals. Compare the [first-separation costs](papers/000_genesis/paper/paper_claim_ledger.md#wdp-p000-007), [history criterion](papers/000_genesis/paper/paper_claim_ledger.md#wdp-p001-018) and [S(n) counterexample](papers/000_genesis/paper/paper_claim_ledger.md#wdp-p001-019).
+The [consolidated claim ledger](papers/000_genesis/claim_ledger.md) retains the historical identifiers, corrections and withdrawals. Compare the [first-separation costs](papers/000_genesis/claim_ledger.md), [history criterion](papers/000_genesis/claim_ledger.md) and [S(n) counterexample](papers/000_genesis/claim_ledger.md).

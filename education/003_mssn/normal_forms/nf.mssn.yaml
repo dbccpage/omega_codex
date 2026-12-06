@@ -38,7 +38,7 @@ purpose:
   - does not claim an infinite universe without explicit inductive constructor derivation
   - does not imply a single blanket monolithic parser or default union grammar over all starts
 definition:
-  source: atlas/archive/000_genesis/paper/paper.md
+  source: atlas/papers/000_genesis/paper.md
   formal_statement: >-
     This proposed contract requires a declared alphabet and public start, exact
     full-input recognition, and a separately declared interpretation. The fixed
@@ -151,7 +151,7 @@ failure_modes:
   diagnosis: syntactic firewall violation
   terminal: EscalateToSemanticEvaluator
 references:
-- atlas/archive/000_genesis/paper/paper.md
+- atlas/papers/000_genesis/paper.md
 - ../grammar/mssn.ebnf
 - ../../000_eschaton/030_the_symbol_game_proposal_fidelity_protocol_pfp/grammar/README.md
 - ../../000_eschaton/014_normal_forms/contracts_normal_forms/normal_form_contract_schema.yaml
