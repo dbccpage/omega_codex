@@ -21,6 +21,7 @@
 | **GLM 5.3 Flash (`v2`)** | [glm/jeremys_insanity.lean](glm/jeremys_insanity.lean) | Standalone `583`-line core Lean 4 formalization (`41` theorems + `3` `example` checks, `0 sorry`, `0` custom axioms, `0` `Classical.choice` under Lean `4.33.0` and `4.35.0`) | Verified (`v2`, preserved verbatim) |
 | **GLM 5.3 Flash (`v1`)** | [glm/jeremys_insanity_cot_incomplete.md](glm/jeremys_insanity_cot_incomplete.md) | Saved raw partial reasoning trace preceding GLM's `v1` files | Reference snapshot |
 | **Grok** | [grok/CHARTER.md](grok/CHARTER.md) | Third side draft. Forty finite packets under four teams. `AuthorityEffect: None`. Not a compiled cosmos yet. | In progress |
+| **Audio Transcripts** | [audio/README.md](audio/README.md) | Four verbatim transcripts (`01_*`–`04_*`, `739` turns, `14,505` spoken words) of external `.m4a` audio discussions (`AuthorityEffect: None`) | Reference archive |
 
 ---
 
