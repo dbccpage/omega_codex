@@ -1,5 +1,5 @@
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.5)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.6)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -747,6 +747,36 @@ theorem triple_monodromy_forces_collapse {C : Type u} (q : Fin 3 → C)
   have h12 : q 2 = q 1 := hStep 1
   exact ⟨h01.symm, h12.symm⟩
 
+/-- Nemotron Prompt 1b (dual carrier check, requiring inhabited witness `c : C`):
+    no inhabited carrier `C` admits strictly commuting embeddings `e₁, e₂, e₃`
+    into the cyclic +1 mod 3 monodromy. -/
+theorem triple_monodromy_no_inhabited_carrier {C : Type u} (c : C) (e₁ e₂ e₃ : C → Fin 3)
+    (h12 : ∀ x, (some (e₁ x) : Option (Fin 3)) = some (e₂ x))
+    (h23 : ∀ x, (some (e₂ x) : Option (Fin 3)) = some (e₃ x))
+    (h31 : ∀ x, (some ⟨((e₃ x).val + 1) % 3, Nat.mod_lt _ (by decide)⟩ : Option (Fin 3)) =
+      some (e₁ x)) : False := by
+  have he12 : e₁ c = e₂ c := by injection h12 c
+  have he23 : e₂ c = e₃ c := by injection h23 c
+  have he31 : (⟨((e₃ c).val + 1) % 3, Nat.mod_lt _ (by decide)⟩ : Fin 3) = e₁ c := by
+    injection h31 c
+  have hVal := congrArg Fin.val he31
+  rw [← he23, ← he12] at hVal
+  rcases hEc : e₁ c with ⟨k, hk⟩
+  rw [hEc] at hVal
+  match k with
+  | 0 | 1 | 2 => simp at hVal
+  | _ + 3 => omega
+
+/-- Without `c : C`, `C = Empty` vacuously satisfies every commuting equation. -/
+theorem empty_carrier_vacuously_commutes :
+    ∃ (e₁ e₂ e₃ : Empty → Fin 3),
+      (∀ x, (some (e₁ x) : Option (Fin 3)) = some (e₂ x)) ∧
+      (∀ x, (some (e₂ x) : Option (Fin 3)) = some (e₃ x)) ∧
+      (∀ x, (some ⟨((e₃ x).val + 1) % 3, Nat.mod_lt _ (by decide)⟩ : Option (Fin 3)) =
+        some (e₁ x)) :=
+  ⟨Empty.elim, Empty.elim, Empty.elim,
+   fun x => Empty.elim x, fun x => Empty.elim x, fun x => Empty.elim x⟩
+
 /-! ## 7. Adaptive Interaction Horizons and Irreversible Disturbance (Self-Prompt 2) -/
 
 /-- Recursive finite-depth report indistinguishability (`t = 0` is trivial;
@@ -781,6 +811,55 @@ theorem sameReportTree_blinds_strategy {X : Type u} {A : Type v} {P : Type w} {Y
     simp only [evalStrategy]
     rw [hRep]
     exact sameReportTree_blinds_strategy sys (next (sys.rep y)) (hNext a)
+
+/-- Open-loop report trajectory along an action list `actions : List A`. -/
+def obsTrajectory {X : Type u} {A : Type v} {P : Type w}
+    (sys : DynamicSystem X A P) (x : X) : List A → List P
+  | [] => [sys.rep x]
+  | a :: rest => sys.rep x :: obsTrajectory sys (sys.step x a) rest
+
+/-- Depth-`(t + 1)` report-tree equivalence coincides with matching open-loop
+    trajectories across all action sequences of length `≤ t`. -/
+theorem sameReportTree_iff_obsTrajectory {X : Type u} {A : Type v} {P : Type w}
+    (sys : DynamicSystem X A P) :
+    ∀ (t : Nat) (x y : X),
+      SameReportTree sys (t + 1) x y ↔
+        ∀ actions : List A, actions.length ≤ t →
+          obsTrajectory sys x actions = obsTrajectory sys y actions
+  | 0, x, y => by
+    constructor
+    · intro hTree actions hLen
+      cases actions with
+      | nil => simp [obsTrajectory, hTree.1]
+      | cons _ _ => simp at hLen
+    · intro hAll
+      refine ⟨?_, fun _ => trivial⟩
+      have hNil := hAll [] (Nat.zero_le 0)
+      simp only [obsTrajectory, List.cons.injEq] at hNil
+      exact hNil.1
+  | t + 1, x, y => by
+    constructor
+    · intro hTree actions hLen
+      cases actions with
+      | nil => simp [obsTrajectory, hTree.1]
+      | cons a rest =>
+        simp only [obsTrajectory, List.cons.injEq]
+        have hRest : SameReportTree sys (t + 1) (sys.step x a) (sys.step y a) := hTree.2 a
+        have hTail :=
+          (sameReportTree_iff_obsTrajectory sys t (sys.step x a) (sys.step y a)).mp
+            hRest rest (by simpa using hLen)
+        exact ⟨hTree.1, hTail⟩
+    · intro hAll
+      refine ⟨?_, ?_⟩
+      · have hNil := hAll [] (Nat.zero_le _)
+        simp only [obsTrajectory, List.cons.injEq] at hNil
+        exact hNil.1
+      · intro a
+        apply (sameReportTree_iff_obsTrajectory sys t (sys.step x a) (sys.step y a)).mpr
+        intro rest hLen
+        have hCons := hAll (a :: rest) (by simpa using Nat.succ_le_succ hLen)
+        simp only [obsTrajectory, List.cons.injEq] at hCons
+        exact hCons.2
 
 def horizonSys (T : Nat) : DynamicSystem (Bool × Nat) Unit Bool where
   rep  := fun s => if T + 1 ≤ s.2 then s.1 else false
@@ -1016,6 +1095,14 @@ theorem cycle3_all_true_not_coboundary :
   rw [hf] at hEven
   exact Bool.noConfusion hEven
 
+/-- `H¹(path) = 0`: every edge-difference pair `(d₁, d₂)` on the 3-vertex path
+    integrates constructively to a vertex 0-cochain `f : Fin 3 → Bool`. -/
+theorem path_every_1cochain_is_coboundary (d : Bool × Bool) :
+    ∃ f : Fin 3 → Bool, pathDiff f = d := by
+  rcases d with ⟨d1, d2⟩
+  refine ⟨fun i => match i.val with | 0 => false | 1 => d1 | _ => Bool.xor d1 d2, ?_⟩
+  cases d1 <;> cases d2 <;> rfl
+
 /-! ## 9. Unified Epistemic Outcome and Physics / Agentic AI Toy Instances (Self-Prompt 4) -/
 
 /-- Either a constructive depth-`horizon` adaptive strategy resolving `need` on all states `X`,
@@ -1105,6 +1192,38 @@ def agenticHorizonResolvedOnStart (T : Nat) :
     have hEval := runUnitsAndRead_eval T (T + 1) b k
     have hGe : T + 1 ≤ k + (T + 1) := by omega
     simpa [horizonSys, hGe] using hEval)
+
+/-- Dynamic coalition system exposing the joint product report tuple across all observers `i : Fin n`. -/
+def coalitionSys {X : Type u} {A : Type v} {n : Nat} {P : Fin n → Type w}
+    (step : X → A → X) (F : ObserverFamily X n P) :
+    DynamicSystem X A ((i : Fin n) → P i) where
+  rep := JointRep F
+  step := step
+
+theorem coalition_sameReportTree_of_each_observer {X : Type u} {A : Type v} {n : Nat}
+    {P : Fin n → Type w} (step : X → A → X) (F : ObserverFamily X n P) :
+    ∀ (t : Nat) {x y : X},
+      (∀ i : Fin n, SameReportTree (DynamicSystem.mk (F.rep i) step) t x y) →
+      SameReportTree (coalitionSys step F) t x y
+  | 0, _, _, _ => trivial
+  | t + 1, x, y, hEach => by
+    refine ⟨funext (fun i => (hEach i).1), ?_⟩
+    intro a
+    exact coalition_sameReportTree_of_each_observer step F t (fun i => (hEach i).2 a)
+
+/-- Unified multi-observer horizon no-go theorem: when every observer `i : Fin n`
+    sees identical depth-`(horizon + 1)` report trees at `x` and `y` with `need x ≠ need y`,
+    no depth-`horizon` adaptive coalition strategy resolves `need`. -/
+theorem coalition_obstructed_if_each_observer_blind {X : Type u} {A : Type v} {n : Nat}
+    {P : Fin n → Type w} {Y : Type r}
+    (step : X → A → X) (F : ObserverFamily X n P) (horizon : Nat) (need : X → Y)
+    {x y : X}
+    (hBlind : ∀ i : Fin n, SameReportTree (DynamicSystem.mk (F.rep i) step) (horizon + 1) x y)
+    (hNeed : need x ≠ need y) :
+    ¬ ∃ strat : AdaptiveStrategy A ((i : Fin n) → P i) Y horizon,
+        ∀ s : X, evalStrategy (coalitionSys step F) strat s = need s :=
+  epistemic_obstructed_rules_out_resolved x y
+    (coalition_sameReportTree_of_each_observer step F (horizon + 1) hBlind) hNeed
 
 end JeremysInsanity
 

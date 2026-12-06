@@ -1,7 +1,7 @@
 # Jeremy's Insanity: Designing a Containerless Universe From Scratch
 
-> **Version:** `v0.5` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
-> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3`, Prompts 2–10 across `DeepSeek`, `Batch 2`, and `Batch 3`, and Self-Prompts 1–4 audited against `DeepSeek`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
+> **Version:** `v0.6` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
+> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3`, Prompts 2–10 across `DeepSeek`, `Batch 2`, and `Batch 3`, and Self-Prompts 1–4 audited against `DeepSeek` and `Nemotron`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
 
 ---
 
@@ -163,29 +163,29 @@ For an unstructured finite map $q : X \to P$ and target $f : X \to Y$, $K = \max
 
 ### Section 4b — What Can Be Known, When, and By Whom (`§6–§9` Mechanized Pillars)
 
-`v0.5` turns the three-axis epistemic limit program into standalone kernel-checked core Lean 4 witnesses:
+`v0.6` consolidates the three-axis epistemic limit program plus the Nemotron audit fixes into standalone kernel-checked core Lean 4 witnesses:
 
-1. **By Whom — Multi-Observer Bundles & 3-Patch Cocycle Monodromy (`§6`):**
+1. **By Whom — Multi-Observer Bundles & Dual 3-Patch Cocycle Obstructions (`§6`):**
    - `ObserverFamily` / `JointAdequate` (`joint_adequate_while_each_observer_obstructed`): on `Fin 3`, two `Bool`-valued observers each suffer a static `Obstruction`, while their joint product `(rep 0, rep 1)` separates all demands.
-   - `TripleCoherent` via `Option.bind` (`pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_forces_collapse`): three pairwise `Coherent` partial translations over `Fin 3` with `+1 mod 3` cyclic shift fail 3-way round-trip coherence and collapse any naive quotient carrier onto a constant map.
-2. **When — Adaptive Interaction Horizons & Irreversible Disturbance (`§7`):**
-   - `SameReportTree` & `AdaptiveStrategy` (`sameReportTree_blinds_strategy`, `strict_horizon_separation`): for every `T : Nat`, `(false, 0)` and `(true, 0)` agree on `horizonSys T` across all depth-`≤ T` adaptive strategies, yet separate cleanly at horizon `T + 1`.
+   - `TripleCoherent` via `Option.bind` (`pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_forces_collapse`, plus dual cone/carrier theorems `triple_monodromy_no_inhabited_carrier` and `empty_carrier_vacuously_commutes`): three pairwise `Coherent` partial translations over `Fin 3` with `+1 mod 3` cyclic shift fail 3-way round-trip coherence, collapse any naive quotient carrier, and bar strictly commuting embeddings from any inhabited carrier `c : C` (explicitly isolating why non-emptiness is required).
+2. **When — Adaptive Interaction Horizons, Trajectory Equivalence & Irreversible Disturbance (`§7`):**
+   - `SameReportTree` & `AdaptiveStrategy` (`sameReportTree_blinds_strategy`, `strict_horizon_separation`): for every `T : Nat`, `(false, 0)` and `(true, 0)` agree on `horizonSys T` across all depth-`≤ T` adaptive strategies, yet separate cleanly at horizon `T + 1`. Furthermore, `sameReportTree_iff_obsTrajectory` establishes the constructive equivalence between depth-`(t + 1)` tree indistinguishability and matching open-loop trajectories `obsTrajectory` of action length `≤ t`.
    - Discrete Complementarity (`compSys`, `no_adaptive_strategy_recovers_both_complementary_bits`, `compSys_resolves_single_bit_at_horizon_one`): every action measuring one bit erases the complementary bit, ruling out any depth-`t` adaptive strategy recovering both `(z, x)` from a single prepared state `(z, x, none)` while resolving one bit cleanly at horizon `1`.
-3. **Global No-Go Beyond Local Fibers — Integer CHSH & `H¹(C₃)` (`§8`):**
+3. **Global No-Go Beyond Local Fibers — Integer CHSH & `H¹(C₃)` vs. `H¹(path) = 0` (`§8`):**
    - Exact integer CHSH (`finite_chsh_bound`, `sumWeighted_chshTerm_decomp`, `pr_box_no_global_distribution`, `pr_box_locally_consistent`): every nonnegative integer distribution over `Bool⁴` stays inside `[-2·W, +2·W]`, barring the locally consistent `(1, 1, 1, -1)` PR-box table (`4·M ≤ 2·M`) without rational/floating assumptions.
-   - 3-Cycle Cohomology (`cycle3Delta`, `cycle3_coboundary_even`, `cycle3_all_true_not_coboundary`): pairs `path_cochain_determined_by_diff_and_offset` (`H¹(path) = 0`) with an even-parity witness blocking `δ f = (true, true, true)`.
-4. **Unified Receipt & Concrete Toys (`§9`):**
-   - `EpistemicOutcome` with proved mutual exclusivity (`epistemic_obstructed_rules_out_resolved`), instantiated on a **physics complementarity toy** (`physicsOneCopyObstructed`, `physicsSingleObservableResolved`) and **agentic AI memory/horizon toys** (`agenticSmallMemObstructed`, `agenticAdequateMemResolved`, `agenticHorizonObstructed`, `agenticHorizonResolvedOnStart`).
+   - 3-Cycle Cohomology vs. Path Integration (`cycle3Delta`, `cycle3_coboundary_even`, `cycle3_all_true_not_coboundary`, contrasted with `path_every_1cochain_is_coboundary` and `path_cochain_determined_by_diff_and_offset`): every 1-cochain on the 3-path integrates constructively (`H¹(path) = 0`), whereas on the 3-cycle `(true, true, true)` is an even-parity obstruction (`H¹(C₃) ≠ 0`).
+4. **Unified Receipt, Coalition Horizons & Concrete Toys (`§9`):**
+   - `EpistemicOutcome` with checked mutual exclusivity (`epistemic_obstructed_rules_out_resolved`), unified multi-observer horizon bridge (`coalitionSys`, `coalition_sameReportTree_of_each_observer`, `coalition_obstructed_if_each_observer_blind`), instantiated on a **physics complementarity toy** (`physicsOneCopyObstructed`, `physicsSingleObservableResolved`) and **agentic AI memory/horizon toys** (`agenticSmallMemObstructed`, `agenticAdequateMemResolved`, `agenticHorizonObstructed`, `agenticHorizonResolvedOnStart`).
 
 ---
 
-## 5. Kernel-Verified Core Lean 4 Implementation (`v0.5`)
+## 5. Kernel-Verified Core Lean 4 Implementation (`v0.6`)
 
-The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** with zero warnings and only core Lean (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice` across all `50` public theorems: `25` depend on no axioms, `11` depend on `[propext]`, and `14` depend on `[propext, Quot.sound]`):
+The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** with zero warnings and only core Lean (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice` across all `56` public theorems: `26` depend on no axioms, `13` depend on `[propext]`, `1` depends on `[Quot.sound]`, and `16` depend on `[propext, Quot.sound]`):
 
 ```lean
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.5)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.6)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -933,6 +933,36 @@ theorem triple_monodromy_forces_collapse {C : Type u} (q : Fin 3 → C)
   have h12 : q 2 = q 1 := hStep 1
   exact ⟨h01.symm, h12.symm⟩
 
+/-- Nemotron Prompt 1b (dual carrier check, requiring inhabited witness `c : C`):
+    no inhabited carrier `C` admits strictly commuting embeddings `e₁, e₂, e₃`
+    into the cyclic +1 mod 3 monodromy. -/
+theorem triple_monodromy_no_inhabited_carrier {C : Type u} (c : C) (e₁ e₂ e₃ : C → Fin 3)
+    (h12 : ∀ x, (some (e₁ x) : Option (Fin 3)) = some (e₂ x))
+    (h23 : ∀ x, (some (e₂ x) : Option (Fin 3)) = some (e₃ x))
+    (h31 : ∀ x, (some ⟨((e₃ x).val + 1) % 3, Nat.mod_lt _ (by decide)⟩ : Option (Fin 3)) =
+      some (e₁ x)) : False := by
+  have he12 : e₁ c = e₂ c := by injection h12 c
+  have he23 : e₂ c = e₃ c := by injection h23 c
+  have he31 : (⟨((e₃ c).val + 1) % 3, Nat.mod_lt _ (by decide)⟩ : Fin 3) = e₁ c := by
+    injection h31 c
+  have hVal := congrArg Fin.val he31
+  rw [← he23, ← he12] at hVal
+  rcases hEc : e₁ c with ⟨k, hk⟩
+  rw [hEc] at hVal
+  match k with
+  | 0 | 1 | 2 => simp at hVal
+  | _ + 3 => omega
+
+/-- Without `c : C`, `C = Empty` vacuously satisfies every commuting equation. -/
+theorem empty_carrier_vacuously_commutes :
+    ∃ (e₁ e₂ e₃ : Empty → Fin 3),
+      (∀ x, (some (e₁ x) : Option (Fin 3)) = some (e₂ x)) ∧
+      (∀ x, (some (e₂ x) : Option (Fin 3)) = some (e₃ x)) ∧
+      (∀ x, (some ⟨((e₃ x).val + 1) % 3, Nat.mod_lt _ (by decide)⟩ : Option (Fin 3)) =
+        some (e₁ x)) :=
+  ⟨Empty.elim, Empty.elim, Empty.elim,
+   fun x => Empty.elim x, fun x => Empty.elim x, fun x => Empty.elim x⟩
+
 /-! ## 7. Adaptive Interaction Horizons and Irreversible Disturbance (Self-Prompt 2) -/
 
 /-- Recursive finite-depth report indistinguishability (`t = 0` is trivial;
@@ -967,6 +997,55 @@ theorem sameReportTree_blinds_strategy {X : Type u} {A : Type v} {P : Type w} {Y
     simp only [evalStrategy]
     rw [hRep]
     exact sameReportTree_blinds_strategy sys (next (sys.rep y)) (hNext a)
+
+/-- Open-loop report trajectory along an action list `actions : List A`. -/
+def obsTrajectory {X : Type u} {A : Type v} {P : Type w}
+    (sys : DynamicSystem X A P) (x : X) : List A → List P
+  | [] => [sys.rep x]
+  | a :: rest => sys.rep x :: obsTrajectory sys (sys.step x a) rest
+
+/-- Depth-`(t + 1)` report-tree equivalence coincides with matching open-loop
+    trajectories across all action sequences of length `≤ t`. -/
+theorem sameReportTree_iff_obsTrajectory {X : Type u} {A : Type v} {P : Type w}
+    (sys : DynamicSystem X A P) :
+    ∀ (t : Nat) (x y : X),
+      SameReportTree sys (t + 1) x y ↔
+        ∀ actions : List A, actions.length ≤ t →
+          obsTrajectory sys x actions = obsTrajectory sys y actions
+  | 0, x, y => by
+    constructor
+    · intro hTree actions hLen
+      cases actions with
+      | nil => simp [obsTrajectory, hTree.1]
+      | cons _ _ => simp at hLen
+    · intro hAll
+      refine ⟨?_, fun _ => trivial⟩
+      have hNil := hAll [] (Nat.zero_le 0)
+      simp only [obsTrajectory, List.cons.injEq] at hNil
+      exact hNil.1
+  | t + 1, x, y => by
+    constructor
+    · intro hTree actions hLen
+      cases actions with
+      | nil => simp [obsTrajectory, hTree.1]
+      | cons a rest =>
+        simp only [obsTrajectory, List.cons.injEq]
+        have hRest : SameReportTree sys (t + 1) (sys.step x a) (sys.step y a) := hTree.2 a
+        have hTail :=
+          (sameReportTree_iff_obsTrajectory sys t (sys.step x a) (sys.step y a)).mp
+            hRest rest (by simpa using hLen)
+        exact ⟨hTree.1, hTail⟩
+    · intro hAll
+      refine ⟨?_, ?_⟩
+      · have hNil := hAll [] (Nat.zero_le _)
+        simp only [obsTrajectory, List.cons.injEq] at hNil
+        exact hNil.1
+      · intro a
+        apply (sameReportTree_iff_obsTrajectory sys t (sys.step x a) (sys.step y a)).mpr
+        intro rest hLen
+        have hCons := hAll (a :: rest) (by simpa using Nat.succ_le_succ hLen)
+        simp only [obsTrajectory, List.cons.injEq] at hCons
+        exact hCons.2
 
 def horizonSys (T : Nat) : DynamicSystem (Bool × Nat) Unit Bool where
   rep  := fun s => if T + 1 ≤ s.2 then s.1 else false
@@ -1202,6 +1281,14 @@ theorem cycle3_all_true_not_coboundary :
   rw [hf] at hEven
   exact Bool.noConfusion hEven
 
+/-- `H¹(path) = 0`: every edge-difference pair `(d₁, d₂)` on the 3-vertex path
+    integrates constructively to a vertex 0-cochain `f : Fin 3 → Bool`. -/
+theorem path_every_1cochain_is_coboundary (d : Bool × Bool) :
+    ∃ f : Fin 3 → Bool, pathDiff f = d := by
+  rcases d with ⟨d1, d2⟩
+  refine ⟨fun i => match i.val with | 0 => false | 1 => d1 | _ => Bool.xor d1 d2, ?_⟩
+  cases d1 <;> cases d2 <;> rfl
+
 /-! ## 9. Unified Epistemic Outcome and Physics / Agentic AI Toy Instances (Self-Prompt 4) -/
 
 /-- Either a constructive depth-`horizon` adaptive strategy resolving `need` on all states `X`,
@@ -1292,6 +1379,38 @@ def agenticHorizonResolvedOnStart (T : Nat) :
     have hGe : T + 1 ≤ k + (T + 1) := by omega
     simpa [horizonSys, hGe] using hEval)
 
+/-- Dynamic coalition system exposing the joint product report tuple across all observers `i : Fin n`. -/
+def coalitionSys {X : Type u} {A : Type v} {n : Nat} {P : Fin n → Type w}
+    (step : X → A → X) (F : ObserverFamily X n P) :
+    DynamicSystem X A ((i : Fin n) → P i) where
+  rep := JointRep F
+  step := step
+
+theorem coalition_sameReportTree_of_each_observer {X : Type u} {A : Type v} {n : Nat}
+    {P : Fin n → Type w} (step : X → A → X) (F : ObserverFamily X n P) :
+    ∀ (t : Nat) {x y : X},
+      (∀ i : Fin n, SameReportTree (DynamicSystem.mk (F.rep i) step) t x y) →
+      SameReportTree (coalitionSys step F) t x y
+  | 0, _, _, _ => trivial
+  | t + 1, x, y, hEach => by
+    refine ⟨funext (fun i => (hEach i).1), ?_⟩
+    intro a
+    exact coalition_sameReportTree_of_each_observer step F t (fun i => (hEach i).2 a)
+
+/-- Unified multi-observer horizon no-go theorem: when every observer `i : Fin n`
+    sees identical depth-`(horizon + 1)` report trees at `x` and `y` with `need x ≠ need y`,
+    no depth-`horizon` adaptive coalition strategy resolves `need`. -/
+theorem coalition_obstructed_if_each_observer_blind {X : Type u} {A : Type v} {n : Nat}
+    {P : Fin n → Type w} {Y : Type r}
+    (step : X → A → X) (F : ObserverFamily X n P) (horizon : Nat) (need : X → Y)
+    {x y : X}
+    (hBlind : ∀ i : Fin n, SameReportTree (DynamicSystem.mk (F.rep i) step) (horizon + 1) x y)
+    (hNeed : need x ≠ need y) :
+    ¬ ∃ strat : AdaptiveStrategy A ((i : Fin n) → P i) Y horizon,
+        ∀ s : X, evalStrategy (coalitionSys step F) strat s = need s :=
+  epistemic_obstructed_rules_out_resolved x y
+    (coalition_sameReportTree_of_each_observer step F (horizon + 1) hBlind) hNeed
+
 end JeremysInsanity
 ```
 
@@ -1318,7 +1437,7 @@ Before opening the existing Lean modules to compare what already lives in `omega
 
 ## 7. Claim Hygiene Summary
 
-1. **What `v0.5` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and `50` public theorems (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice`) covering containerless `(X, D, Z)` countermodels, static/dynamic/gluing obstructions, `LawfulLift` anti-cheat (`retract_iff`, `zeroCost_surj`, `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `forget_rep`), `HasCapacity` + constructive `fin_pigeonhole` + `cantor_no_surjection`, multi-observer `SharedCore` / `JointAdequate` / 3-patch cyclic monodromy (`pairwise_coherent_triple_monodromy_fails`), `SameReportTree` / `AdaptiveStrategy` horizon separation and `compSys` irreversible complementarity (`no_adaptive_strategy_recovers_both_complementary_bits`), exact integer CHSH (`finite_chsh_bound`, `pr_box_no_global_distribution`), `H¹(C₃)` (`cycle3_all_true_not_coboundary`), and `EpistemicOutcome` with proved `epistemic_obstructed_rules_out_resolved` instantiated on finite physics and agentic AI toy models.
+1. **What `v0.6` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and `56` public theorems (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice`) covering containerless `(X, D, Z)` countermodels, static/dynamic/gluing obstructions, `LawfulLift` anti-cheat (`retract_iff`, `zeroCost_surj`, `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `forget_rep`), `HasCapacity` + constructive `fin_pigeonhole` + `cantor_no_surjection`, multi-observer `SharedCore` / `JointAdequate` / 3-patch cyclic monodromy (`pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_no_inhabited_carrier`), `SameReportTree` ↔ `obsTrajectory` equivalence, `AdaptiveStrategy` horizon separation and `compSys` irreversible complementarity, exact integer CHSH (`finite_chsh_bound`, `pr_box_no_global_distribution`), `H¹(C₃)` vs. `H¹(path) = 0` (`path_every_1cochain_is_coboundary`), and `EpistemicOutcome` + `coalition_obstructed_if_each_observer_blind` on finite physics and agentic AI toy models.
 2. **What it does not support:** Empirical claims about real frontier LLMs or physical quantum hardware beyond the declared finite toy models, comparison against existing repository Lean modules (still deferred until Section 6 design choices settle), or domain theorems in `experiments/riemann_hypo`.
-3. **Narrowest defensible claim:** Kernel-checking `(What: Cap/Stage, When: AdaptiveStrategy/horizon, By Whom: ObserverFamily/Terms)` inside one Mathlib-free Lean 4 spine separates locally decidable resolutions from constructive obstruction witnesses without `Classical.choice` or external viewer assumptions.
-4. **Next test needed:** Review `v0.5` alongside GLM `v2` (and any GLM Revision 3 reply), settle Section 6 / `D1–D16`, rebuild `.tex`/`.pdf`, and execute the Peek-Day bridge comparison against `fm/lean/`, `atlas/archive/000_genesis/`, `experiments/riemann_hypo`, and `experiments/projection_obstruction/projection_obstruction_primitive_difference_walk`.
+3. **Narrowest defensible claim:** Auditing both `DeepSeek` and `Nemotron` responses against core Lean 4 mechanizes `(What: Cap/Stage, When: AdaptiveStrategy/obsTrajectory, By Whom: ObserverFamily/SharedCore/Terms)` with checked mutual exclusivity, inhabited-carrier guards, and `0` `Classical.choice` without an external viewer.
+4. **Next test needed:** Review `v0.6` alongside GLM `v2` (and any GLM Revision 3 reply), settle Section 6 / `D1–D16`, rebuild `.tex`/`.pdf`, and execute the Peek-Day bridge comparison against `fm/lean/`, `atlas/archive/000_genesis/`, `experiments/riemann_hypo`, and `experiments/projection_obstruction/projection_obstruction_primitive_difference_walk`.

@@ -4,6 +4,29 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 
 ---
 
+## `v0.6` — 2026-12-05 (Nemotron Prompts 1–4 Audit: Carrier Duals, Trajectory Equivalence, H¹(path)=0, Coalition Horizons)
+
+### Triggers
+- External `Nemotron` responses to Self-Prompts 1–4 reviewed against `v0.5`, distilling missing dual theorems while catching Lean syntax, empty-carrier, tautology, and strategy-modeling defects.
+
+### Accepted & Mechanized Changes
+1. **Inhabited-carrier 3-patch monodromy obstruction (`§6`, Nemotron Prompt 1b):** Added `triple_monodromy_no_inhabited_carrier` (`c : C → False`) alongside `empty_carrier_vacuously_commutes`, establishing why an inhabited witness `c : C` is required before strictly commuting embeddings yield a contradiction.
+2. **Open-loop trajectory equivalence (`§7`, Nemotron Prompt 2a):** Added `obsTrajectory` and constructive `sameReportTree_iff_obsTrajectory` showing depth-`(t + 1)` branching report trees coincide with matching open-loop trajectories across all action lists of length `≤ t`.
+3. **Constructive `H¹(path) = 0` integration (`§8`, Nemotron Prompt 3b):** Added `path_every_1cochain_is_coboundary` pairing directly with `cycle3_all_true_not_coboundary` (`H¹(C₃) ≠ 0`).
+4. **Multi-observer coalition horizon no-go (`§9`, Nemotron Prompt 4):** Added `coalitionSys`, `coalition_sameReportTree_of_each_observer`, and `coalition_obstructed_if_each_observer_blind`, connecting `ObserverFamily` blindness to `EpistemicOutcome` exclusion at arbitrary horizon `horizon`.
+5. **Constructive Purity Verified:** All `56` public theorems pass Lean `4.33.0` and `4.35.0` with `0` warnings, `0 sorry`, `0` custom axioms, and `0` `Classical.choice` (`26` none, `13` `[propext]`, `1` `[Quot.sound]`, `16` `[propext, Quot.sound]`). `.tex`/`.pdf` stay at `v0.1`.
+
+### Explicitly Rejected / Corrected Suggestions (Nemotron Prompts 1–4)
+| Source | Suggested Construction | Reason Rejected / Corrected |
+| --- | --- | --- |
+| **Nemotron (Prompts 1–4 Lean code)** | `sorry`-filled theorems (`2b`, `3`, `4`), Lean 3 `constant` declarations, invalid `{measure₁, measure₂}` type syntax, `match ... end`, missing `obs i.rep` parentheses, and `(chshTerms α).1/.2/.3/.4` indexing on `(Int, ...)` tuple. | **Does not elaborate in Lean 4:** Replaced throughout with `sorry`-free, zero-warning core Lean 4 definitions and proofs. |
+| **Nemotron (Prompt 1b)** | State `h_no_carrier` without an inhabited `c : C` hypothesis (`∀ {C}, (∀ c, ...) → False`), and weaken `PairwiseCoherent` to one-way injectivity. | **Falsified by `C = Empty`:** When `C = Empty`, all `∀ c : Empty, ...` commuting conditions hold vacuously (`empty_carrier_vacuously_commutes`); added explicit `c : C` in `triple_monodromy_no_inhabited_carrier` and preserved bidirectional `Coherent`. |
+| **Nemotron (Prompt 2b)** | Formalize `h_no_sequential_schedule_recovers_both : ¬ ∃ (schedule : List A) (x : X), False`. | **Vacuous tautology:** `¬ ∃ _, False` is trivially inhabited without using `step`, `need₁`, or `need₂`; replaced by our all-horizon `no_adaptive_strategy_recovers_both_complementary_bits`. |
+| **Nemotron (Prompt 4)** | Model `BoundedStrategy` via `table : List (X × Y)` with `table.length ≤ cap`, placeholder `h_depth_bounded : True`, and claim the typechecker auto-returns `obstruction` on unresolvable tasks. | **Non-operational capacity/horizon + typechecker confusion:** A raw `X × Y` lookup table bypasses reports and adaptive horizons, `True` imposes no depth bound, and Lean's typechecker checks user-supplied terms rather than synthesizing `Sum` branches; kept `AdaptiveStrategy`, finite report `Fin` coding, and checked `epistemic_obstructed_rules_out_resolved`. |
+| **Nemotron (Prompt 3)** | Require `htot : Σ weights > 0` inside `chsh_probabilistic_bound`. | **Unnecessary precondition:** `│Σ w·S│ ≤ 2·Σ w` already holds at total weight `0` (`0 ≤ 0`); positive total weight `0 < M` is needed only for the PR-box contradiction (`pr_box_no_global_distribution`). |
+
+---
+
 ## `v0.5` — 2026-12-05 (Self-Prompts 1–4 Mechanization: Multi-Observer, Horizons, CHSH/C₃, Unified Receipt)
 
 ### Triggers
