@@ -113,12 +113,51 @@ def chi4PrimeSumTo : Nat → Int
   | 0 => 0
   | n + 1 => chi4PrimeSumTo n + signedPrime (n + 1)
 
+def smallestFactor (n d fuel : Nat) : Nat :=
+  match fuel with
+  | 0 => n
+  | fuel + 1 =>
+    if d * d > n then n
+    else if n % d = 0 then d
+    else smallestFactor n (d + 1) fuel
+
+def purePower (p n fuel : Nat) : Bool :=
+  match fuel with
+  | 0 => false
+  | fuel + 1 =>
+    if n = 1 then true
+    else if p ≤ 1 then false
+    else if n % p = 0 then purePower p (n / p) fuel
+    else false
+
+def isPrimePower (n : Nat) : Bool :=
+  if n ≤ 1 then false
+  else
+    let p := smallestFactor n 2 n
+    purePower p n n
+
+def chi4PrimePowerTerm (n : Nat) : Int :=
+  if isPrimePower n then chi4 n else 0
+
+def chi4OnPrimePowers : Nat → Int
+  | 0 => 0
+  | n + 1 => chi4OnPrimePowers n + chi4PrimePowerTerm (n + 1)
+
+def oddPrimePowerCount : Nat → Nat
+  | 0 => 0
+  | n + 1 =>
+    oddPrimePowerCount n +
+      if isPrimePower (n + 1) && (n + 1) % 2 = 1 then 1 else 0
+
 def controlReport : String :=
   s!"displacement {quantity (.displacement onLinePair)} {quantity (.displacement offLinePair)} " ++
     s!"readouts {quantity (.cycle true 8)} {quantity (.cycle false 8)}"
 
 def truncationReport : String :=
   s!"truncatedNat {(49 : Nat) - 56} detector {DNat 49 56}"
+
+def lambdaReport : String :=
+  s!"signed={chi4OnPrimePowers 30} count={oddPrimePowerCount 30} primeTo20={chi4PrimeSumTo 20} powerTo20={chi4OnPrimePowers 20}"
 
 def falseStripZero : Prop :=
   ∀ σ : Rat, (1 : Rat) / 2 < σ → σ < 1 → Z (D σ ((1 : Rat) / 2))
@@ -423,8 +462,46 @@ theorem conjugate_character_differs :
 theorem chi4_prime_sum_to_twenty : chi4PrimeSumTo 20 = -1 := by
   decide
 
+theorem chi4_even_zero (n : Nat) (h : n % 2 = 0) : chi4 n = 0 := by
+  unfold chi4
+  rw [if_pos h]
+
+theorem signed_within_majorant_at_thirty :
+    (chi4OnPrimePowers 30).natAbs ≤ oddPrimePowerCount 30 := by
+  decide
+
+theorem counting_majorant_exceeds_square_root :
+    oddPrimePowerCount 30 * oddPrimePowerCount 30 > 30 := by
+  decide
+
+theorem prime_sum_differs_from_prime_power_sum :
+    chi4PrimeSumTo 20 ≠ chi4OnPrimePowers 20 := by
+  decide
+
+/-- Public one-line identity for rational real parts. Not the Dirichlet strip. -/
+theorem shirt_identity (σ : Rat) :
+    Z (D σ ((1 : Rat) / 2)) ↔ σ = (1 : Rat) / 2 :=
+  displacement_zero_iff σ
+
+/-- A composite is the product of a prime obstruction with itself.
+Building that product does not move a real part onto 1/2. -/
+theorem composite_is_product_of_prime_obstruction :
+    isPrime 2 = true ∧ isPrime 4 = false ∧ 2 * 2 = 4 := by
+  decide
+
+/-- Five rational coordinates. Four sit on 1/2. One sits at 3/4.
+The total is the same off-line displacement 1/16. Length does not remove it. -/
+def fiveRealParts : List Rat :=
+  [(1 : Rat) / 2, (1 : Rat) / 2, (1 : Rat) / 2, (1 : Rat) / 2, (3 : Rat) / 4]
+
+theorem five_coordinates_repeat_the_obstruction :
+    totalSqDisp fiveRealParts = (1 : Rat) / 16 ∧ ¬ Z (totalSqDisp fiveRealParts) := by
+  unfold fiveRealParts totalSqDisp D Z
+  with_unfolding_all decide
+
 #eval controlReport
 #eval truncationReport
+#eval lambdaReport
 
 #print axioms truncated_sub_is_not_D
 #print axioms on_line_displacement_total
@@ -464,5 +541,12 @@ theorem chi4_prime_sum_to_twenty : chi4PrimeSumTo 20 = -1 := by
 #print axioms finite_euler_factor_nonzero
 #print axioms conjugate_character_differs
 #print axioms chi4_prime_sum_to_twenty
+#print axioms chi4_even_zero
+#print axioms signed_within_majorant_at_thirty
+#print axioms counting_majorant_exceeds_square_root
+#print axioms prime_sum_differs_from_prime_power_sum
+#print axioms shirt_identity
+#print axioms composite_is_product_of_prime_obstruction
+#print axioms five_coordinates_repeat_the_obstruction
 
 end GRH.DirichletC0
