@@ -31,12 +31,12 @@ def parse_angle_bracket_four_states(raw: str | None) -> tuple[str, tuple[int, ..
         return ("empty_word", ())
     if raw == "<>":
         return ("literal_mark", ())
-    # Explicitly annotated carrier occurrence format `<x,y,...>` with distinct tokens
+    # The annotations supply occurrence positions.
     if raw.startswith("<") and raw.endswith(">") and len(raw) > 2:
-        tokens = tuple(i for i, tok in enumerate(raw[1:-1].split(",")) if tok.strip())
-        if tokens:
-            return ("carrier_occurrence", tokens)
-    return ("empty_word", ())
+        tokens = raw[1:-1].split(",")
+        if all(tok.strip() and "<" not in tok and ">" not in tok for tok in tokens):
+            return ("carrier_occurrence", tuple(range(len(tokens))))
+    raise ValueError(f"Malformed carrier annotation: {raw!r}")
 
 
 # ---------------------------------------------------------------------------
@@ -197,7 +197,7 @@ class Regime:
     data: int
     forms: tuple[int, ...]
     insts: tuple[tuple[int, tuple[int, ...]], ...]
-    rules: tuple[tuple[int, int, int], ...]
+    rules: tuple[int, ...]
     reqs: tuple[tuple[int, int], ...]
 
 
@@ -207,7 +207,7 @@ Item = tuple[object, ...]
 DELTA_U0: tuple[Item, ...] = (("newForm", 1), ("newInst", 0, (0,)))
 DELTA_U1: tuple[Item, ...] = (("newForm", 1), ("newInst", 0, (1,)))
 DELTA_BL: tuple[Item, ...] = (("newForm", 2), ("newInst", 0, (0, 1)))
-DELTA_BD: tuple[Item, ...] = (("newForm", 2), ("newInst", 0, (1, 0)))
+DELTA_BD: tuple[Item, ...] = (("newForm", 2), ("newInst", 0, (0, 0)))
 DELTA_EXCHANGE: tuple[Item, ...] = (("newForm", 2), ("newInst", 0, (0, 1)), ("newInst", 0, (1, 0)))
 
 
@@ -227,15 +227,17 @@ def apply_item(r: Regime, it: Item) -> Regime | None:
     if kind == "newInst":
         f = int(it[1])
         args = tuple(int(x) for x in it[2])
-        if f < len(r.forms) and len(args) == r.forms[f] and all(x < r.data for x in args):
+        if 0 <= f < len(r.forms) and len(args) == r.forms[f] and all(0 <= x < r.data for x in args):
+            if (f, args) in r.insts:
+                return r
             return Regime(r.data, r.forms, r.insts + ((f, args),), r.rules, r.reqs)
         return None
     if kind == "newRuleAll":
         f = int(it[1])
-        if f < len(r.forms):
-            n = r.data
-            new_rules = tuple((f, c, d) for c in range(n) for d in range(n))
-            return Regime(r.data, r.forms, r.insts, r.rules + new_rules, r.reqs)
+        if 0 <= f < len(r.forms):
+            if f in r.rules:
+                return r
+            return Regime(r.data, r.forms, r.insts, r.rules + (f,), r.reqs)
         return None
     raise ValueError(f"Unknown item kind: {kind!r}")
 
@@ -250,46 +252,26 @@ def apply_delta(r: Regime, delta: Sequence[Item]) -> Regime | None:
 
 
 def separable(r: Regime, x: int, y: int) -> bool:
-    for f, args in r.insts:
-        arity = len(args)
-        slot_opts: list[int | None] = [None, *range(r.data)]
-        for p_idx in range(arity):
-            for vals in product(slot_opts, repeat=arity):
-                if vals[p_idx] is not None:
-                    continue
-                ex = eval_ctx_lean(r, f, args, p_idx, vals, x)
-                ey = eval_ctx_lean(r, f, args, p_idx, vals, y)
-                if ex != ey:
-                    return True
+    slot_options = (None, *range(r.data))
+    for form, arity in enumerate(r.forms):
+        # A uniform rule makes every instance of this form derivable.
+        if form in r.rules:
+            continue
+        for slots in product(slot_options, repeat=arity):
+            if None not in slots:
+                continue
+            left = tuple(x if slot is None else slot for slot in slots)
+            right = tuple(y if slot is None else slot for slot in slots)
+            if ((form, left) in r.insts) != ((form, right) in r.insts):
+                return True
     return False
-
-
-def eval_ctx_lean(
-    r: Regime, f: int, args: tuple[int, ...], p_idx: int, vals: tuple[int | None, ...], d: int
-) -> bool:
-    if any((f, i, j) in r.rules for i in range(len(args)) for j in range(len(args))):
-        return False
-    if p_idx >= len(args):
-        return False
-    for pos in range(len(args)):
-        val = vals[pos]
-        if val is None:
-            if pos == p_idx:
-                if args[pos] != d:
-                    return False
-            else:
-                return False
-        else:
-            if args[pos] != val:
-                return False
-    return True
 
 
 def valid_response(r: Regime, x: int, y: int, delta: Sequence[Item]) -> bool:
     s = apply_delta(r, delta)
     if s is None or not separable(s, x, y):
         return False
-    return all(separable(s, qx, qy) for qx, qy in s.reqs)
+    return all(separable(s, qx, qy) for qx, qy in r.reqs)
 
 
 def _candidate_items() -> list[Item]:
@@ -304,7 +286,7 @@ def _candidate_items() -> list[Item]:
 
 
 def check_u1_r2l_minimality() -> dict[str, object]:
-    """Exhaustively check R2L cost-1 impossibility, (2,1) unary uniqueness, erasure, & (3,2)."""
+    """Enumerate the bounded item menu and replay the named Lean witnesses."""
     cands = _candidate_items()
     cost0_valid = valid_response(R2L, 0, 1, ())
     cost1_valid = [[it] for it in cands if valid_response(R2L, 0, 1, [it])]
@@ -353,30 +335,31 @@ def check_u1_r2l_minimality() -> dict[str, object]:
 
 @dataclass(frozen=True)
 class BypassContact:
-    wire_intact: bool
-    live_phase: bool
-    bound_to_this_sample: bool
-    bound_to_this_choice: bool
-    orbit_covered: bool
+    covered: bool
+    bypass_loaded: bool
+    bypass_reported: bool
+    named_peer: bool
+    current_sample: bool
+    released_by_choice: bool
+    selected_present: bool
+
+    def bypass_terms(self) -> bool:
+        return self.covered and (not self.bypass_loaded or self.bypass_reported)
 
     def warrants_answered(self) -> bool:
-        return (
-            self.wire_intact
-            and self.live_phase
-            and self.bound_to_this_sample
-            and self.bound_to_this_choice
-        )
+        return (self.bypass_terms() and self.selected_present and self.named_peer
+                and self.current_sample and self.released_by_choice)
 
     def warrants_orbit(self) -> bool:
-        return self.orbit_covered
+        return self.covered
 
 
 BYPASS_MODELS: dict[str, BypassContact] = {
-    "live_wired": BypassContact(True, True, True, True, True),
-    "tapped": BypassContact(False, True, True, True, True),
-    "cue_stroke": BypassContact(True, False, True, True, True),
-    "replay": BypassContact(True, True, False, True, True),
-    "disjoint": BypassContact(True, True, True, False, True),
+    "live_wired": BypassContact(True, False, False, True, True, True, True),
+    "tapped": BypassContact(True, False, False, False, True, True, True),
+    "cue_stroke": BypassContact(True, False, False, True, True, False, True),
+    "replay": BypassContact(True, True, False, True, False, False, False),
+    "disjoint": BypassContact(True, False, False, False, False, False, False),
 }
 
 

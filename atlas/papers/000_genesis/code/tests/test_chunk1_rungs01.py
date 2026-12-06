@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from dataclasses import replace
 import importlib.util
 import json
 import pathlib
@@ -28,6 +29,10 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         self.assertEqual(len(states), 4)
         self.assertEqual(ctrl.parse_angle_bracket_four_states("<>"), ("literal_mark", ()))
         self.assertEqual(ctrl.parse_angle_bracket_four_states("<a,b>"), ("carrier_occurrence", (0, 1)))
+
+        for malformed in ("word", "<a,>", "<,>", "< >"):
+            with self.subTest(malformed=malformed), self.assertRaises(ValueError):
+                ctrl.parse_angle_bracket_four_states(malformed)
 
     def test_non_transitive_quotients_blocked_and_mutation_restores(self) -> None:
         res = ctrl.check_non_transitive_quotient_obstruction()
@@ -107,6 +112,23 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         self.assertEqual(res["exchange_cost"], (3, 2))
         self.assertEqual(len(res["u0_insts"]), 1)
 
+        unary = ctrl.apply_delta(ctrl.R2L, ctrl.DELTA_U0)
+        self.assertEqual(ctrl.apply_item(unary, ("newInst", 0, (0,))), unary)
+        both = ctrl.apply_item(unary, ("newInst", 0, (1,)))
+        self.assertFalse(ctrl.separable(both, 0, 1))
+        for invalid in (("newInst", -1, (0,)), ("newInst", 0, (-1,)), ("newRuleAll", -1)):
+            self.assertIsNone(ctrl.apply_item(unary, invalid))
+        ruled = ctrl.apply_item(unary, ("newRuleAll", 0))
+        self.assertEqual(ctrl.apply_item(ruled, ("newRuleAll", 0)), ruled)
+
+        # Check the exact diagonal fixture and a populated binary form.
+        diagonal = ctrl.apply_delta(ctrl.R2L, ctrl.DELTA_BD)
+        self.assertEqual(diagonal.insts, ((0, (0, 0)),))
+        self.assertTrue(ctrl.separable(diagonal, 0, 1))
+        full = ctrl.apply_delta(ctrl.R2L, ctrl.DELTA_BL +
+                                (("newInst", 0, (0, 0)), ("newInst", 0, (1, 0)), ("newInst", 0, (1, 1))))
+        self.assertFalse(ctrl.separable(full, 0, 1))
+
         # Negative mutation: invalid arity-0 form fails
         self.assertIsNone(ctrl.apply_delta(ctrl.R2L, (("newForm", 0), ("newInst", 0, ()))))
 
@@ -117,12 +139,15 @@ class Chunk1Rungs01Tests(unittest.TestCase):
             self.assertFalse(res[defeat]["warrants_answered"], msg=defeat)
             self.assertTrue(res[defeat]["warrants_orbit"], msg=defeat)
 
-        # Single-field mutation check across all 4 warrant bits
         live = ctrl.BYPASS_MODELS["live_wired"]
-        for field in ("wire_intact", "live_phase", "bound_to_this_sample", "bound_to_this_choice"):
-            mutated = ctrl.BypassContact(**{**live.__dict__, field: False})
+        for field in ("named_peer", "current_sample", "released_by_choice", "selected_present"):
+            mutated = replace(live, **{field: False})
             self.assertFalse(mutated.warrants_answered(), msg=field)
             self.assertTrue(mutated.warrants_orbit(), msg=field)
+        self.assertFalse(replace(live, covered=False).warrants_answered())
+        self.assertFalse(replace(live, bypass_loaded=True).warrants_answered())
+        self.assertTrue(replace(live, bypass_loaded=True, bypass_reported=True).warrants_answered())
+        self.assertEqual({k for k, h in ctrl.BYPASS_MODELS.items() if not h.bypass_terms()}, {"replay"})
 
 
 if __name__ == "__main__":

@@ -15,6 +15,8 @@
   3. [code/controls/chunk1_rungs01_controls.py](code/controls/chunk1_rungs01_controls.py) & [code/tests/test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`7` mutation-sensitive unit tests covering `<>` 4-state split, `G3`/`nearCm` `0/27` quotient block, Q12/L6 `6/27` bijective maps on `g=(0,2,1)`, real U0 decision-memory JSON census `16`/`13`/`4`/`36`, constructive `Fin n` factorization vs. `first_lost`, `R2L` cost-1 insufficiency & `(2,1)`/`(2,2)`/`(3,2)` & `newRuleAll 0` erasure, and `BypassContact` 4-defeat controls).
   4. [paper.md](paper.md) (Abstract, 8-chapter Executive Map with Chapters 3–8 `[PLANNED]`, Chapters 1–2 `GCA-C1-01..06` and `GCA-C2-01..06` with 5-field headers and explicit `(task, comparison class, cost measure)` triples), [claim_ledger.md](claim_ledger.md) (populated `GCA-C1..C2` rows), and [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) (`EXPECTED_ADDITIVE_FILES` updated to `14` Chunk 0–1 files).
 
+- **Review replay.** On Lean 4.33.0 both chapters compiled with warnings treated as errors. The dependency census covered all 66 public theorems. The Python controls now evaluate each plugged context against the full instance set, use the diagonal binary fixture, and implement the seven-field contact predicate. All seven tests passed. A separate comparison with Lean agreed on 384 contact-predicate results and 40 finite regimes.
+
 ## Chunk 0.1 — 2026-12-06 (Review Corrections, Per-File Caller TSV, Custody Verifier & Recoverable Rejection Records)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-0-corrections` off merged Chunk 0 `origin/main` (`786d6cfd1f`).
