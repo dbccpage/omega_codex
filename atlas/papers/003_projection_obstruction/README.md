@@ -12,7 +12,7 @@ Recorded against origin/main `4f9bbaa6fd4964331298f910837adefda7f7ed47`. The pac
 
 | Source | Where it now sits |
 | --- | --- |
-| Foundations paper | One paragraph or row in 010, 060, and 070. The closed-but-not-exact sentence and the continuum reading stay in the source. |
+| Foundations paper | Its controls are the source rows below. The closed-but-not-exact sentence and the continuum reading stay in the source. |
 | Physics paper | Remainder boundary and the triangle counterexample in 070. Matching gap in 080. Swap identity in 050. Plane split in 120. Network and channel claims stay in the source. |
 | Computation paper | Left in the source. Fiber constancy is already stated for other terms in `atlas/papers/007_computation_and_information`. The stop-bit pairs and the witness-construction cost stay open. |
 | Sources 002 and the probability receipt | The $(1,-1,-1,1)/8$ receipt and the three-bit support are boundaries in 010. The $\Omega(N)$ tally is not imported. |

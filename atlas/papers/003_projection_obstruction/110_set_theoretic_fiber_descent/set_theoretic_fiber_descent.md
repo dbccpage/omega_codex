@@ -8,7 +8,7 @@ This note records target statements from `experiments/projection_obstruction/pro
 
 ## Statement
 
-From a primitive difference, the class map \(q\) is the quotient map of the zero relation once that relation is an equivalence. A unique section is extra data. A supplied report \(p\) is not \(q\). For a supplied one-step map \(T\), the composite \(p\circ T\) factors uniquely through \(p\) exactly when \(p\circ T\) is constant on the fibers of \(p\). The selected map \(S=p\circ T\circ i\) can be written whenever a section \(i\) is supplied, including when that factorization fails.
+From a primitive difference, the class map \(q\) is the quotient map of the zero relation once that relation is an equivalence. A unique section is extra data. A supplied report \(p\) is not \(q\). For a supplied one-step map \(T\), the composite \(p\circ T\) factors through \(p\) exactly when \(p\circ T\) is constant on the fibers of \(p\). That factor is unique when \(p\) is surjective. The selected map \(S=p\circ T\circ i\) can be written whenever a section \(i\) is supplied, including when that factorization fails.
 
 ## Terms
 
