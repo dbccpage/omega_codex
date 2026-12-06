@@ -1,0 +1,18 @@
+# 2. Terms
+
+AuthorityEffect: None. This file is not `TOE.md`. Woland and Jesus have not sat. G06 is KILL and is not a source here (`grok/TOE_BRIEF.md`, lines 5 and 8).
+
+A result has force only on terms between the parties (`grok/CHARTER.md`, lines 30–34). Terms are the shared rows. There is no outside viewer, and the list of further terms may stay open (`grok/team_4_seam/proposals/G31/prose.md`, line 12; `grok/team_4_seam/proposals/G36/prose.md`, line 10). G36 states that the force of its refusal is only between parties who share its rows (`grok/team_4_seam/proposals/G36/math.md`, lines 31–39). G08 states that the block on the ignored coordinate holds only for the parties who ignore it; a party handed that coordinate is not on those terms (`grok/team_1_primitive/proposals/G08/prose.md`, lines 11 and 17). G31’s no-decoder sentence counts on the two shared rows and the shared decoder rule, and the countermodel is a different table (`grok/team_4_seam/proposals/G31/prose.md`, lines 3–12; `math.md`, lines 3–15).
+
+Kernel axioms are not Terms. A prose sentence does not supply `propext`, `Classical.choice`, or `Quot.sound` (`grok/CHARTER.md`, line 34). G31 states that no kernel axiom is a term and that those three are not supplied (`grok/team_4_seam/proposals/G31/math.md`, line 9). G32 states the same boundary on its two columns (`grok/team_4_seam/proposals/G32/math.md`, line 9). G36 states that its prose does not supply those three (`grok/team_4_seam/proposals/G36/prose.md`, line 10). G12 checks one soundness statement and does not print axioms (`grok/team_2_wdp/proposals/G12/prose.md`, line 16). G37, a `KEEP_AS_KILL`, states that a `propext` print is not a Term and is not the discharge gate (`grok/team_4_seam/proposals/G37/prose.md`, line 8; `math.md`, line 47). G40 states that kernel prints are not Terms (`grok/team_4_seam/proposals/G40/prose.md`, line 8).
+
+Formal distinction, structural obstruction, operational specification, and performed witnessing stay separate (`grok/CHARTER.md`, line 32). This section does not join them.
+
+- Formal distinction. G26, a KEEP (`grok/TOE_BRIEF.md`, line 10), keeps three tuples apart while they share one sum. The distinction is not the sum (`grok/team_3_bell/proposals/G26/prose.md`, lines 15–21).
+- Structural obstruction. A `KEEP_AS_KILL` sentence is an obstruction, not a positive theorem (`grok/TOE_BRIEF.md`, line 14). G36 obstructs the inference from a verified replay to discharge of `OWE-4264` (`grok/team_4_seam/proposals/G36/math.md`, lines 21–25 and 53–55). G37 says its kill is not a positive undecidability theorem (`grok/team_4_seam/proposals/G37/math.md`, line 3).
+- Operational specification. The sheet says what the parties can check. G12’s Terms are the two inequalities in its prose (`grok/team_2_wdp/proposals/G12/prose.md`, line 5). G31’s sheet is the two-row table (`grok/team_4_seam/proposals/G31/prose.md`, lines 3–12).
+- Performed witnessing. The filed Lean or Python is not that sheet, and a filed file is not a lake or cargo run. G31’s arbiter records the witness files and records that no lake run and no cargo run were used (`grok/team_4_seam/proposals/G31/arbiter.md`, line 3). G36’s math asks for a third string `pass` that the filed code does not store (`grok/team_4_seam/proposals/G36/arbiter.md`, line 3). G12’s arbiter reports that `example.py` printed `G12 ok`; that print is not a Term (`grok/team_2_wdp/proposals/G12/arbiter.md`, line 1; `prose.md`, line 16).
+
+Historical rows that still say "admission" are not renamed here (`grok/CHARTER.md`, line 32).
+
+No new theorem. This section does not discharge O01–O05, OWE-4264, DER-9304, Tsirelson attainment, Born uniqueness, institutional standing, or a cosmological handover (`grok/TOE_BRIEF.md`, line 14).

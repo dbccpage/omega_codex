@@ -1,0 +1,3 @@
+KEEP
+
+Prose, math, opposition, `Witness.lean`, and `example.py` are present. There is no `Reply`. `g31Table` has carriers `0` and `1`, report `true` on both rows, and decisions `true` then `false`. `g31_no_report_to_decision` states that no `Bool → Bool` matches both decisions, and `example.py` rejects that map on the same two rows. Math.md writes the decisions as `no` then `yes`; the code uses the opposite Bool order of the same split. Opposition does not break the two-row refusal, and it refuses a handover, a standing grant, and a homology upgrade. The packet does not discharge OWE-4264, execute CODA or Prime or DDC, merge the five counters, or use `sorry` or `Classical.choice`. No lake run and no cargo run were used, and `decide` was not executed.
