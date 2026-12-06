@@ -1,12 +1,14 @@
 # Degree-zero displacement for Dirichlet zeros
 
-**Statement.** For a rational coordinate $\sigma$, put $D(u,v)=(u-v)^2$ and let $Z(r)$ mean $r=0$. Then $Z(D(\sigma,1/2))$ holds exactly when $\sigma=1/2$. For a finite list of rationals, the sum of those squares vanishes exactly when every entry equals $1/2$. At the same modulus four, the nonprincipal and principal residue functions give different period sums, respectively $0$ and $2$.
+**Statement** For a rational coordinate $\sigma$, put $D(u,v)=(u-v)^2$ and let $Z(r)$ mean $r=0$. Then $Z(D(\sigma,1/2))$ holds exactly when $\sigma=1/2$. For a finite list of rationals, the sum of those squares vanishes exactly when every entry equals $1/2$. At the same modulus four, the nonprincipal and principal residue functions give different period sums, respectively $0$ and $2$.
 
-**Holds On (Terms).** The Lean module uses `Init`, rational coordinates, supplied finite lists, and explicit integer-valued residue functions. Its `Record` takes either a list of coordinates or a choice of cycle model and a scale. Its input contains no Dirichlet character or evidence that a coordinate is the real part of a zero. The separate `residueSum q χ` reads the supplied function at $1,\ldots,q$.
+**Holds On (Terms)** The Lean module uses `Init`, rational coordinates, supplied finite lists, and explicit integer-valued residue functions. Its `Record` takes either a list of coordinates or a choice of cycle model and a scale. Its input contains no Dirichlet character or evidence that a coordinate is the real part of a zero. The separate `residueSum q χ` reads the supplied function at $1,\ldots,q$.
 
-**Discharges / Extends.** `total_zero_iff_all_on_line` proves the list statement, `no_uniform_positive_gap` rules out a positive rational lower bound on the whole right half-line, and `same_flags_do_not_determine_readout` proves that a decoder from the two retained flags cannot recover both cycle values. The reflected pair and the cycle example already appear in the earlier sources. [Earlier reflection control](PrimeMomentDisplacement.lean) · [Earlier recovery collision](ErrorPaidOnce.lean)
+**Discharges / Extends** `total_zero_iff_all_on_line` proves the list statement, `no_uniform_positive_gap` rules out a positive rational lower bound on the whole right half-line, and `same_flags_do_not_determine_readout` proves that a decoder from the two retained flags cannot recover both cycle values. The reflected pair and the cycle example already appear in the earlier sources. [Earlier reflection control](PrimeMomentDisplacement.lean) · [Earlier recovery collision](ErrorPaidOnce.lean)
 
-**Counterexamples / Excluded Scope.** The detector is evaluated on supplied rationals. The missing result concerns zeros of actual complex Dirichlet $L$-functions at every height.
+**Counterexamples / Excluded Scope** The detector is evaluated on supplied rationals. The missing result concerns zeros of actual complex Dirichlet $L$-functions at every height.
+
+**Lean / Rust / Receipt Pointers** [Lean declarations](DirichletC0.lean) · [Historical nine-row DDC trace](dirichlet_c0_ddc_trace.jsonl) · [Finite work packet and three proposals](f2) · [Rust verifier](../../../../../code/rust/wdp/ddc/agent_contract.rs)
 
 countermodel: The multisets $\{1/2,1/2\}$ and $\{1/4,3/4\}$ are both reflection-invariant with mean $1/2$. Their squared-displacement totals are $0$ and $1/8$.
 
@@ -15,8 +17,6 @@ obstructs: Reflection and mean alone cannot force support on the line. The coord
 countermodel: The two cycle models retain the same recovery and reversal flags and give $0$ and $-1$ at the geometric scale $16^{3/4}=8$.
 
 obstructs: A function of those flags alone must return the same value on both inputs. The cycle readout uses the separately supplied choice of numerator.
-
-**Lean / Rust / Receipt Pointers.** [Lean declarations](DirichletC0.lean) · [Historical nine-row DDC trace](dirichlet_c0_ddc_trace.jsonl) · [Finite work packet and three proposals](f2) · [Rust verifier](../../../../../code/rust/wdp/ddc/agent_contract.rs)
 
 ## Rational detector
 
