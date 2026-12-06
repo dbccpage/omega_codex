@@ -2,7 +2,7 @@
 
 Attack on the still-open bound \(\bigl|\sum_{n\le x}\Lambda(n)\chi_4(n)\bigr|\le C_\varepsilon x^{1/2+\varepsilon}\). \(\Lambda(p^k)=\log p\), and \(\Lambda\) is \(0\) off prime powers. \(\chi_4\) is \(0\) on evens, \(+1\) on \(n\equiv 1\pmod 4\), and \(-1\) on \(n\equiv 3\pmod 4\).
 
-This round computes one new exact coefficient vector of \(S(x)=\sum_{n\le x}\chi_4(n)\Lambda(n)=\sum_p c_p\log p\) at height \(200\), past \(100\). A finite vector is not that bound.
+This round checks five exact coefficients of \(S(x)=\sum_{n\le x}\chi_4(n)\Lambda(n)=\sum_p c_p\log p\) at height \(200\), past \(100\). A finite vector is not that bound.
 
 ## Attackers
 
@@ -47,7 +47,7 @@ For every integer \(q\ge 1\), every character \(\chi\) modulo \(q\), and every r
 
 ## Countermodel
 
-The point \(\sigma=3/4\) still satisfies every proved identity, with \(D(3/4,1/2)=1/16\), so \(Z\) fails.
+In the rational displacement model, \(D(3/4,1/2)=1/16\), so \(Z(D(3/4,1/2))\) fails there. The model supplies no zero of a Dirichlet \(L\)-function.
 
 ## Authorizer
 
