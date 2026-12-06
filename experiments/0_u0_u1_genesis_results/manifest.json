@@ -1,0 +1,1542 @@
+[
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/carrot/01-scene/prompt.txt",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/carrot/01-scene/prompt.txt",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "dc69f511459d37711b86fba63977b946de2c3367f682586666890da03a79ec6b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/carrot/02-two-readings/Sent-prompt.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/carrot/02-two-readings/Sent-prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "9b7772d9b3a419b19784fb578db9273730cb04c4ff9a8c3b5f1c79692e248614"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/carrot/02-two-readings/prompt-comparison.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/carrot/02-two-readings/prompt-comparison.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f56b47a0a2ce1d6b2480c797d91e1b3185bc5ee73d8fa26d1941b1a4d80ec8d4"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/carrot/03-hearing/Sent-prompt-and-source.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/carrot/03-hearing/Sent-prompt-and-source.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8bb53c2254ab92b12c8150c1c162f128c684f5178b3bb7ff5e2095fec21b4668"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_1.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_1.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "e81dab5e296a602985e1fc4dd7ed2db9404e3e696f098edbf16db9cef55fe654"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_10.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_10.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "29c2cabcb660976d45686c439d4cf329060a7a6795a47625d46b9fba830bed49"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_11.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_11.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "cb7afb936cc6080342584bc947e79b53ca0d55a7a70272fc735b290203f4898e"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_12.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_12.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "88e867626eac88b14d4beda8939a5694edb3385174a1e05a6642ca169100de9b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_13.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_13.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "bac17ad8a983c111ce43766fa953646d7b8582e5f24adbeddb15f1fed7438c3f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_14.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_14.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "bf48e39f06d22a98fd1caa830ea8a605e30e6633ff3e3de954ed190447d2caa9"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_15.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_15.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "39192130f76e7a25ea55a4aafa43e8bc80272b07f0a4e1dc255fd1d0c62cb2e1"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_16.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_16.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "71c0dc2afa242ca73a74af810a4f63ff55292f1fe83750a50795cbc519682ec2"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_17.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_17.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6ed284587864d9f503b92cc4ff296593867cd7eb861bf21783543c6f60bd35d6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_18.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_18.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8015098bd20b2db26b7e23d1b93baad8fc9668904afb70e47b220903a5c8a6f3"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_19.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_19.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ff0067831b9cb4a020ac77a91b426dc3f7b80fe9301ffc4468f1c7ed2fb1e650"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_2.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_2.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "980509e3e17b4f08ae0fc43c6810197c235914d6a659329cf6585904d76e33c3"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_20.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_20.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ba976f2b048f3eb1d5f5d714d638f955a72dd5e10106485fd88c3977d3c1aa18"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_21.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_21.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "d198cbfb8e3ddef3d3eb7fa03659a9f4632b7410a18cdb44fccde5e04783dce3"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_22.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_22.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "1b25b0a4873fd02bbfbc5daba03282bb24e82809c2b123fc6802cbb865453d77"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_23.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_23.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "510bbcbf129339a2b15cc03a999a9dd420a6547d3bfd629e57414673f235ad3e"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_24.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_24.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "eac132387309d77e30c8cf2f99546f650e7b4864902e94b6c8fb9f122c505146"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_25.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_25.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "d16d27f78eb4b2541f1fca044e7f284c1fd2a521d18ea6eea43096e6c08349cf"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_26.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_26.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "02f74c646169a188a6a3860c8b99a3414694681554e257d3d436b66ce87f29fe"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_27.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_27.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "81abfa2a91278dbd676c35c7023df8102998c6f143457a8a60684cb51f5cd7d5"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_28.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_28.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "958a86585f3cf19ea3541eb2335f6516d53e60b06adb04f27bf17d590690a604"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_29.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_29.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ddc8a35ab616e128769b49cc9d20444e7e432bf831863df1bb675defad6103b6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_3.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_3.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "d80918d09610949d3462eb2abb262c8985f43fd627931ede3647dacc7298bdb1"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_30.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_30.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8eb51e3be1ea3ad3a5f37a9557b65701cb7ceae4d005122d796da2d4943a3de9"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_31.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_31.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "5531a51c594e5477e91df054d60bfccf45d8e3d7c0cbf680b9a2f810644bedbc"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_32.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_32.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "572d3179d4c929e0b0222cfe007c2619172378111b107c7c58ffd8c276a093ee"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_33.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_33.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ce9591097666ffe0f9b0adf7240d47db4d72a1503e654f27ec88f5ea9ba82329"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_34.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_34.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "a3a86b6a3470e7269d43e858bcb24b08eac60d701c5d5b8a5737504a2c91f435"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_35.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_35.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ce5368a7b3567fce479a4ef8ec95db9e53a45882d84e26e681c4bc8ec391e0f1"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_36.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_36.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6935153348f0eae336b63ce629a59641958356ae051ce54fb6ec48036e933347"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_37.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_37.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f0ba4ad22016cc14ec9fb98e01a9dfbb630834fb7ec8b633b391352ca19da455"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_38.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_38.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "d38c122d372ac15cafe0a3c9f7bc7cd67cf152b1dcad73bdc6e5a0210ca251e6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_39.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_39.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "12ebb1312d41d1f8f74e1e0bc4f610af3d0b25ea1215c9bcff9650d5fbef32c5"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_4.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_4.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "5d86b087feb4e26656cfe7fef42e65168f25eb0b39c50732f4a1c93454a71a01"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_40.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_40.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "82401cca9df0213f6a1e3bdcbbbb3654a6f2498f6d6c305c9c76f9ed5fe27f06"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_41.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_41.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "bf4f48337a4bafc514074976d39be30e2f7d043aad8b7407f729ea9cf27856f8"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_42.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_42.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "530c5cdd800efbefa94aa97c962d9d153de7db85315061a6aa4aec64ce34a7fd"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_43.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_43.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "5c178cdca18f750cdce7447376a9c356cac25a48aa96866536e059c16b70bc54"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_44.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_44.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "2f061908ebae7298e7db003908d13460866d94a68756fe383f36eb565ffa5300"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_45.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_45.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c64dc1b888e64a5e8284412e1e9aaa92ffc89e0f0789ed76b02c69c7a1261d82"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_46.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_46.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "3f2d6f7ba3155ad373f21cec416f250c26a7f8a2e1ae12a1f1b1cf2b885a817d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_47.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_47.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "60261e35784280adac5df91aecc694771daa70d5252d32f0e355194ace7f5037"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_48.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_48.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6ef61a3b9b38d8443f887f17206898281617f1dc1483a0f08cec459249a7d323"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_49.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_49.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "2e262062418cb7151dfe235a2f25a77b8ef6ea03c502378616c223f73843cdc2"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_5.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_5.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "852533d8828614d7112813a5e11d2c66f586a38cb2dc99d508fd00ea4c407a6e"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_50.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_50.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "53695dfdf972624af5a118e5ea5f52646cde6de907f94b24d471c70950a29576"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_51.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_51.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "a2ca9284b00cecd73b1b8e61d5f8a5fa518938da0a46176900902ae30dda9f8a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_52.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_52.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8cfa91105c88ee908f291cb25b2557ac40eead878e5e76cf768b2ee8142dc503"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_53.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_53.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "7d3ee8f6805aa3b336e81fbf10cfa9106e1b690734e5d720d0f44bb91750bec2"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_54.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_54.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0cf7d907c208237e9cd9d0ffc0c6a3327c8f02190a7304827b332622775db9c5"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_55.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_55.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "9bfa6a8ec066b627dd55cc73de510a51e5eba4c98526a9c71969d5d4677538f7"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_56.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_56.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "291cba303b1584dd2f759c21130ed5c4197b663ca2fd6d77ef5bb0ab1c1ef461"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_57.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_57.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0b7afd91cf3f66e092e393db3d2b94f57fa89ed713a2bae677a9e88e7f5cda1f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_58.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_58.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "1ee322d359c36796dbff98445129c1c09bf1588eb51e1431a7a82f2f6fd7b5f7"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_59.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_59.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b30027d091705bba3d7105c868978c6391ac053b9dcf95ee9728168c74bef4a9"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_6.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_6.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "7164a2a968792e7b763b1b95683240422891ece085c2bfbc559a3a1c69cda7b3"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_60.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_60.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "bbd41f24ccdcfbbb89187fdbb38e15f5716649b969046c0fb5e5d403e11e7a01"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_61.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_61.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "582be023f20698fd7704b060067955cd8a5ce317fedaf802ba86058abc3c579c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_62.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_62.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "9594ffa7dd719ed8667de0192dc09c88000c3f161537fb8875bdec4dec76760c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_63.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_63.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "48b778e3a8ff052054dd7a6733aad8b1df380238f35bcfb13b813f33e94891b8"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_64.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_64.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "03628e67126c57d2cd8757676c4feda781193e0244bffa6f2cc5074c85a01ff6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_65.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_65.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "14f471ddf085fba3c240256ece65214ebf2d8c7fbfb961de183a26bda34f56ac"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_66.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_66.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f3f3071cc74681584882ae6bef6586b9214cfd8492447e76cdb9e2239b25fc86"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_67.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_67.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "fea858c145d9e960ea236b46d8e444bb4bae64042a96c42c83006f5390ed166c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_68.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_68.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "09a6c783421e9865e450167d6f147a1608ac80655091cbd4f3b3357ac60374f1"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_69.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_69.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "53914ff4ea1445ebbfd781c893003d53ea8987063d12a4a71e372933b169701e"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_7.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_7.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0383fbdc485cb88ad98acd904f85942c8e510f17dd29ee31bbefe15fd3cbee13"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_70.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_70.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f393b634c145dbb3ba2667f096fe3d2f8c52a63e987b7f7385d3671b385532ee"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_71.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_71.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "99ac60fb20531317cfff816ee386ccc7af22c6af7a3c6a0ddfa282563cdbb07b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_72.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_72.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0abd5f645ffe7238765c6f23b76b422c0111fd6f7c897f4f33052cf12c4bc54d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_73.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_73.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c6b2ba365e3674230b26bb25fe914a538caaca6928c1ce04333b0525caf6145d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_74.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_74.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ec75c7eb9225a4a672b0875e1efa6c4db12d7181db3b134aff095528d2db7adb"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_75.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_75.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "80799a068c9ab118596e6e47418accec2de00d19bb5d62f0f886cb483f1f7623"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_8.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_8.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "10ddfca9f6d99bcc3a2a6bc2ffb6491eccec98261ee8952cfe0d5f100197cfe3"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_9.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_9.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "1968f74b7c05c43ae78b5c5336795fbf115562331d5c4f837bb3bb31ed75643c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/prompt_9a.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/prompt_9a.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "23e3eb46692608f64b333643088e4239b115cacab38186799323d0d93ea27f22"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/reviews/participant-concern-prompt.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/reviews/participant-concern-prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f2b6d36fff611fcd20060973b454ae10030d08e96b2af58015923fd28b670055"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/reviews/round-03-prompt-review.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/reviews/round-03-prompt-review.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "499bd86c0a1716a9014ef8d7fc980a981adb738abac4b5386ce5f9d106d095ca"
+  },
+  {
+    "file": "atlas/archive/000_genesis/000_u0_eschaton/reviews/round-06-review-and-next-prompt.md",
+    "repo_path": "atlas/archive/000_genesis/000_u0_eschaton/reviews/round-06-review-and-next-prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "66b788f999de7643fef21a3bf1588f94032c753280418afd3073fc74583db73b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/003_u1_genesis/docs/sources/pre_genesis/sources/full_replay_prompt_pack.txt",
+    "repo_path": "atlas/archive/000_genesis/003_u1_genesis/docs/sources/pre_genesis/sources/full_replay_prompt_pack.txt",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ae1380c49b654a65d680e15055b85f1ecb5f0098b8ed8b5a28909287217ad7e6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h1_cancellation/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h1_cancellation/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b81d851918638c1a34fc04c05c36598497da9a4bbe0623e6be41d484fb9252e8"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h1_cancellation/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h1_cancellation/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "dd6ea130764ddc6336ba4e21adcac1493cfca11312574dabf25c9859cddefd04"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h2_raising/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h2_raising/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0ed90dd512ee7714e5729990acf06faac175e0b8cd9db82bf5965dee46214857"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h2_raising/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h2_raising/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "84eda21987126db16a43261ccc98d6fef23449c9c580a1bb5cf275b4f378578f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3a_fill_one/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3a_fill_one/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "856c6585b4076015bc181dafa9e1a1bd8a030277029bc97c022a9ab5c75981cf"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3a_fill_one/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3a_fill_one/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ebbf2fb621125898aa28ef13f7c9a12f1ddac81f52b15d6ea4cf004e805cf89a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3b_fill_three/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3b_fill_three/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "4334b3cd1e718d7c2b71ba9ba3f98b3c369f118847d1db91679d468fb3c3d0e6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3b_fill_three/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/climbing/h3_twin_fills/3b_fill_three/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "79a757575547a15ab29fce9d83efa081d04c75f76034ca15a5533449b324507b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/01-remove-bare-term/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/01-remove-bare-term/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f2d4f45913a76e07bf549ed2170e7ccd28e9d8d2e7a0259f6b6eebee4f80e371"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/01-remove-bare-term/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/01-remove-bare-term/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "eb07aae048b5c7842a4aa0a5458c70827dc15009c67188fabe09af3fc73556db"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/02-relation-cross-guard/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/02-relation-cross-guard/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "9524afa7b9ee4204ddb80c177328b38c541927636676e200fdb9b1b4b463e961"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/02-relation-cross-guard/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/02-relation-cross-guard/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8c2ca69dfb690241830351addd789c80b18d5e1107b0b1249031febe585fe75f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/03-given-first-change/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/03-given-first-change/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6dcefb2ef5fc9a22c23576d40b7c14307f380b9a59af32064c5c5f43b272df46"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/03-given-first-change/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/03-given-first-change/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6996654b9c460746ccdaa4c1cf086c4a928558ab6be43664d0a09958d418935a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/04-written-refusal/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/04-written-refusal/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "681f57f2e7ec9bbbc2bdd3c4af965c62e495c5989e9276cb739851af291e4416"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/04-written-refusal/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/04-written-refusal/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "51f17641837bee740071f204fe8ff1f97117c468aa202b1e2498efb34e1a1488"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/05-refusal-memory/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/05-refusal-memory/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8841e0ea02edc60eb4769a3cd9292130be59301b28f38b356d6a7274d9b9cff6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/05-refusal-memory/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/05-refusal-memory/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "93893720d5afa557326dbdf7ea04fdc1477197d74cd4f4a3ef33a115ed2bccd1"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/06-written-budget/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/06-written-budget/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f8a63bb3ef3a72d143558d6097a73aa51345f7b252a5062a3c30c173f9b1547c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/06-written-budget/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/06-written-budget/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "d866322fbb74b008b422355bee0a4dd8909eb420c3fa651e7b11497abc3f6031"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/07-two-term-readings/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/07-two-term-readings/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "7e19e8f24eed48cda70f233bd6cd6326d26e2ce75f54d17044be6180126c5b0a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/07-two-term-readings/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/07-two-term-readings/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "543e44b3360b9b768ccd341f567b514ede036b4a7bf095bab67e44944e07cab7"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/08-record-order/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/08-record-order/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ab329fc998789733d08748bb8897b5dfdad883ca2cca8721ffa1d97a5d7620ff"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/08-record-order/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/08-record-order/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "a5f25c979863adf9d1005d001305a32f3a74e6a1b92d5ac307a9e504e5b4903d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/09-two-step-leftover/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/09-two-step-leftover/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8bc99cd8c4b87a9e193015aa2a7a52d58efb8d84a5943b4a3f244ee8c450adb0"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/09-two-step-leftover/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/09-two-step-leftover/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "bd392a390a00dba2ef85eac6248f712409e1df821cf93d4b27a70d3aa12c8e7e"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/10-swap-as-change/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/10-swap-as-change/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "78770f483c3413acd3f827bf95c40dc448d5f7beb8da61510de22e89c4828153"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/10-swap-as-change/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/meta/next_ten/10-swap-as-change/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "79a2a03d71e42c2190b71b98c72f9db29e496a801bc515b7f48bdc6d17bc4422"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h1_cancellation/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h1_cancellation/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "7fd64156e874d5998926b6b49bff388ec7a8f7b231255fb94624f81b63f232bc"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h2_raising/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h2_raising/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f7f263a6e5585304f1517ccc3209e32ff859ae8c9d4a3be37123148e3e905924"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h3_twin_fills/3a_fill_one/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h3_twin_fills/3a_fill_one/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "4efbf64c4af6ad80231d70219cb92ec93211c257ae6926cc308828dee70b6f99"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h3_twin_fills/3b_fill_three/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/climbing/h3_twin_fills/3b_fill_three/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "732c6fe36fbe8a9b887c49e6021a8802a5588d4340424efd189dc7e4a65d2b0b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/01-remove-bare-term/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/01-remove-bare-term/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c6a98ab95da002cb108d7efe94a46a4f888e34c3b9b4998c9c665eb9b5307d25"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/02-relation-cross-guard/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/02-relation-cross-guard/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "af56a4de06c36a8e0498dac99533324213d38d4aa22d667592a9bbadc1cf11a7"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/03-given-first-change/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/03-given-first-change/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f4dca529b429e339a2ffec7c2845571ee703046f1522fd02e42880d66ee26ae8"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/04-written-refusal/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/04-written-refusal/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b3bb399b83a081d1fef8ac34016e5c4ff4f0b6349b5bfcba6351159a9e161621"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/05-refusal-memory/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/05-refusal-memory/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "e6334d346c3ce9166e887c959ed94ee883e9922b520c90e2820673b3d4f542d3"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/06-written-budget/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/06-written-budget/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "41e7612acf388038b2d1968a31be4bc8979a21e6655c6c203be2c52d2538a69a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/07-two-term-readings/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/07-two-term-readings/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "35851892de10d8777e333d24b52db55312fd2fc9cd0820e8145f08b256659708"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/08-record-order/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/08-record-order/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "718542ccadac4fa7bb25d841bbd53b18008468dad892089f6dd42d86927b2671"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/09-two-step-leftover/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/09-two-step-leftover/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "11a8f10f0a2bca360504d72d836b2b405b4fc7ffc75cf5b72d6bd323e46742bd"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/10-swap-as-change/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/meta/next_ten/10-swap-as-change/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "345bd72fe8bcd90da767ba7832cfd976ac03662112aa66dfbaf40443f6901deb"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/eighteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/eighteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ae8341f522db4bed37123f3fa9329f8f8bfbbb6c46967b5889bcbcf0b8405f9f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/eighth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/eighth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "fffe65eb3f8f40020238670d2d0fab63b659baddce89adf039d1787693587d8c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/eleventh/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/eleventh/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "5158f2f3dcdb659331ac4adcde13fe37302b8272d26bc66bf816477b50f200ec"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fifteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fifteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "cd47d6919cab1fad9352dcbe8dce1f9b3a532ec0d9dde720d7443f7b76448adf"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fifth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fifth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "344b731e6472d0aff301c96cad6c78b2d0f50359385529b9685dc26cdcfecf95"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fourteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fourteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8f9a96f108e7774dd1dedf286d82567ddbbf9f084f6d6a05b95fcd7daa405686"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fourth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/fourth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "4836d75303bea9aeff5c22b7b3cf415f2c25fdd5658a5d6f3ee9f8b1908f839d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/nineteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/nineteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8c647617fb4f793168bb878ad743f76684bcc9dac0cc9db95ea294f4f1d0175c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/ninth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/ninth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "296a362d0188820956dc0b7ae81101bd483bb4b35e858a5c560d7899236222c9"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "99db15b90ee67039a47c82faf8f9b519de354881ff72574bb67817d9794f786d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/second/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/second/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "81fe9de3baa144e8fbaaddef7687f0816f52d829e1617cda4900036a23a1961c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/seventeenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/seventeenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "19fff4cd5917a68d4c18d97c1a8e648eb2a105580ed38046bb4bfd3577ac97ec"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/seventh/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/seventh/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ab848ea7ae751f1d972da93ec2a8c34bf33ca5c0f9634f3db716b2366ab3fbdf"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/sixteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/sixteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "5912a73fd87157c7b35ff65552bc5af837bd55f43e6575027f8eb05afa8d87ec"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/sixth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/sixth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c1eefbc92cab764dc3939cf7f371bf591d923e1fe55f43e89e4df0bbe57ce4a9"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/tenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/tenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "9570f5d4303b182c7ef9ef28b70bacd31ab8f40e7f349f853a64eaf197473315"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/third/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/third/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0323c45e261a20c13ad86fbe2f6f97d63b7177d5091c9bc04be094ffc3394684"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/thirteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/thirteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "25a36cc39f6c2526c5956a4d888596c8c22c391f8b28c4025ca13225e1440566"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twelfth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twelfth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f4dfa2932ffb7590b1967508f7a7be96a22f8c3769b670f159e41d13c0b450bb"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentieth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentieth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c0ba97adac80e6c40772b70147154db5ff13577d6f8fd4b3176bed10fed06a6d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentyfifth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentyfifth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "57dbecc1a88896072cfee9a2d98fb009cd3fe4fdfb0f31253cfd60579df7b3d5"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentyfirst/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentyfirst/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "cc20a2636fa30c876a6cdc1babb56d2685d8b84d80f3eabbc9b512559ae79613"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentyfourth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentyfourth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "835a1074af291750c63ea95e014bc0b368e1d67a196318c1a5dc4474890f7ee5"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentysecond/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentysecond/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "a09505016125a4d53a653ebbfb53aef34cff86b846756f34b08e80197409fc3d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentythird/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/prompt/twentythird/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b9d8c293dec647f6c03f7712e8253d0b8360379ff9585825bf00214f1388df8a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b11da4fd0e072f200210ffd6d752650af82dfa2f92bed77e6f462d5f9103e541"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighteenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighteenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ba6466da3256704e46173aadddfb5216aa27bb9990d9b766090a6f1be0cd14cd"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "142c40348ee43766a858d75734b64a5948de49f445bc630ce22bf5e11939601c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eighth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "5ab4d3fa626b19d83da5bd7d73e60f16cd702dfbb52ca8512ce6e8a9a775d4ac"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eleventh/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eleventh/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "476b4e3d4e81fc4c3892645ef47f059aae64f7ed4378d94e6ef4df4b5b9e91d6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eleventh/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/eleventh/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "7295a2470bd880735c1ea3078a61794b4894deb5c3b5383e40d2036935f35100"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c0a93d1f256cec677cb00ef7e1b1bafc1ca3660eaad12246460c5d767dc63594"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifteenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifteenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "344e065eb03f135878f68c3bdbd4a6766036b0f2d12c8cb2aa1aaa9d4a34f42f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "29c7d520247309ff76063d76e4f0be241e809ec0ba126a139ced7480fb39cec6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fifth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "4782d362ca29f6ab82b639ca0efe91c427ded13ba004eb4fc1e6a566c5c3f762"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c67de8a7a1838b8f06aae2be6561213bcc8c8327d738c5f8d17893ce8f7bb589"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourteenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourteenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "c41de1260ace9582cf124cd4b08baf5ca472d741463134bf6807b5dc48a91722"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "081fe3bbd395342c4b4ac08d51836ffc02d513866bb9385f59e91adfd1220a4c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/fourth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6309d46d27dc91725dcb28d695b7247042c61376f50bc7a631897813ce7fd1f8"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/nineteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/nineteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "9642eea3870936089ce117914f4949337c117dcba9cdb8348bd548917ec2a8fd"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/nineteenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/nineteenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "64a6ac1f9435910c44d88645cfb5e83c70cdfeaea5e31a8b62cb447f69c0fc59"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/ninth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/ninth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ffa00c99edbd9f9be739356f780132e9bd6bf6139ffd51ba4a94911cf37c3aa4"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/ninth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/ninth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "7231e4280445abcc74f5fc22e5c741178cae507854d93af49878404fc1a9d135"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "4e7372d28af4027fe12d3c4b4cc3b611b3f159066b2d60cd10e0663c4e9a0f63"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/second/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/second/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "382e6ac47bf65b632fd2df35d47fc8b61cc64c1320b66db0f48617bd13ac826d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/second/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/second/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "7a3678683344009ef9bcde939aaff2d6921e8cadf097dcbf4cac9db45a17a33d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "e617bc94dc836cbf1168165ea6510b8f18ccdc006d91197cb3f8761729e67f19"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventeenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventeenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0420995c7fb9e2c89fb263a2aa2a068c2443e91a45a1c1267812c311b3c5f047"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventeenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventeenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f900b30d309c3b0b22317606ddc088456fe6e0f049f95f038d47fca9ce9e413c"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventh/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventh/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "180ff35a1e1058a39a3fd5e52d2c6e52b05df0163bf8ee553f0437d8aef50f87"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventh/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/seventh/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "78e41308e205a7cd8203f0e1f31341cccae1854633efac0aa73221182d6272be"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "8e101c318bf1aa4c1f0a81decb0c437b43e5163fdc47505818fb790f97076a00"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixteenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixteenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "489747cbb97da20aaac9b829caab4e5fd732cc485063c10b6228ec8e3cd8c3b6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "acfc69eb806df09905eb81bd5dd186eb143bb59e54a3c710cfebf96f2935bf1d"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/sixth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "d1c318dbcace0967b599d9e287c178e5d05def059c325616f69d3234bd4123d3"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/tenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/tenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6262c2579e81710a63ed8bd8f328297cc6e804094000a52e1b92a3cdb7312fa6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/tenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/tenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "1f21820449b4e624f8c8b52190e5e9f2db341281c4c2390d411782f45194f04e"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/third/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/third/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "3df6ceaecd387fcf27ffb304c32ba52b5ce9b376e2d46acd65cf598484dd8557"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/third/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/third/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "369b304b59fdc89a8d1a0570babe70bf48dec7a342bf6b1b323e41da5729807f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/thirteenth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/thirteenth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "25a77d30be8f9afb1dcedf99c0ad30d69436c8d7f7fac0bcae6bfcb5bae50f19"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/thirteenth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/thirteenth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0ce292d7e1128205dfdad1662bb6541a813440e124f24c8084b9aa58b2dd298a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twelfth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twelfth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "262b75ec4b0da10cddcb66d331014c3a48d5b1dac9a010226ea6ce42ce4a12c1"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twelfth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twelfth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "104640ef9d1c52dccbaa2e6c17404b5f3f937d4a0c9c8954b8cfd20c606980c6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentieth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentieth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "9624acf21f03936def2624dc8f9109efce2a6c4386707cd152bafae074dc418b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentieth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentieth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "92d2b4f448dda9ae1cb13f732407fe8d67c55a51169249d5880f04c3e3619132"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfifth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfifth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "4334b3cd1e718d7c2b71ba9ba3f98b3c369f118847d1db91679d468fb3c3d0e6"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfifth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfifth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "79a757575547a15ab29fce9d83efa081d04c75f76034ca15a5533449b324507b"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfirst/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfirst/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "6c90b03cdcc7283d70aaa3dc9918bd8e688992aa07cf724b20aad8624f6b70ea"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfirst/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfirst/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "eb8ce4b4e4de8575170b42bfe3c0ce023c27143171f33b262b1ef7d7a04893ef"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfourth/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfourth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "856c6585b4076015bc181dafa9e1a1bd8a030277029bc97c022a9ab5c75981cf"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfourth/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentyfourth/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ebbf2fb621125898aa28ef13f7c9a12f1ddac81f52b15d6ea4cf004e805cf89a"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentysecond/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentysecond/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b81d851918638c1a34fc04c05c36598497da9a4bbe0623e6be41d484fb9252e8"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentysecond/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentysecond/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "dd6ea130764ddc6336ba4e21adcac1493cfca11312574dabf25c9859cddefd04"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentythird/prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentythird/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "0ed90dd512ee7714e5729990acf06faac175e0b8cd9db82bf5965dee46214857"
+  },
+  {
+    "file": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentythird/seed_prompt.md",
+    "repo_path": "atlas/archive/000_genesis/004_genesis_ongoing/prompt/twentythird/seed_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "84eda21987126db16a43261ccc98d6fef23449c9c580a1bb5cf275b4f378578f"
+  },
+  {
+    "file": "atlas/archive/000_genesis/docs/corpus_integration_prompts.md",
+    "repo_path": "atlas/archive/000_genesis/docs/corpus_integration_prompts.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "e6ae5a205717772aba76648e8221c2dbe329c12ea994818d4c43ac6fd71a8b9f"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.json",
+    "repo_path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.json",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "541a7243e2436a00210ffa7c0e5228c5adb91b8f72cc189d4c61d4f4b36dae16"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md",
+    "repo_path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "41448f9e54d748c1e127b4c343df612fb7fc28fb4bf309988c775b2791ff825a"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/involution_primitive/GEMINI_PROMPT_round3.md",
+    "repo_path": "dag/derivations/01_pregenesis/involution_primitive/GEMINI_PROMPT_round3.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "56d29bfb29695e1609a5b82f7068398665c3dc42556a438691d81b2b90212d32"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_PROMPT.md",
+    "repo_path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_PROMPT.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b087ca7b6d586bb0909ee6dcbf777a572714006a664b73c7c1841c19eab59463"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md",
+    "repo_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "bf649ff84e6bd9e3c4df7a443ce8817b862f8c793654557a3420b730232a85b9"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md",
+    "repo_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "1c74c9d7408956884df02818ee46da69913258d65291a7f126399918653ece37"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md",
+    "repo_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "2dcddf374a766e5a35cee95b49bcca3b06af54fc746e5bd6356b57fbdf59cf8c"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/owe_05/extension_review_prompt.md",
+    "repo_path": "dag/derivations/01_pregenesis/owe_05/extension_review_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "997dd98179b708fd5a3868a5094e819527b5ff622418955baeb2ac0eef2edb0c"
+  },
+  {
+    "file": "dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md",
+    "repo_path": "dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "1a73874fa069137bcaf8861888b169ab12a0ccb06dd340d727445c87a06d8528"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/01_mark-and-reader/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/01_mark-and-reader/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "ef28194e7059420d08fe74fcc7a707dddcb03b09aad78c9c3ffcc3e5a31b4b95"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/02_finite-completion/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/02_finite-completion/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "d67415031fc4398c5c88feab33e407ae16393531f86f1ddc990a6774db084640"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/03_glyph-growth/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/03_glyph-growth/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "b2d0a994fccb0e763a8684f2b688dd3cfba3e0462e0c41993cb595c6b81c8cc8"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/04_read-and-update/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/04_read-and-update/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "11bf4eb99155fb29f365241a829e70f25d14772a521e1e70449485ba5aa0c375"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/05_who-answered/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/05_who-answered/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f30e61b12e20e0d49fce11888d729f97366878b24c22a9171178462d4a5620f4"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/06_woland-receipt/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/06_woland-receipt/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "086374555dd0a848640e7196f0afa691fa403286504559153b45e5b160c5ee3d"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/07_mub-leaf/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/07_mub-leaf/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "e20bad7e43ccb7849a5a15568886689c066646665766f29257f2daaa04af9e23"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/08_frozen-genesis/prompt.md",
+    "repo_path": "experiments/0_u0_u1_genesis_results/08_frozen-genesis/prompt.md",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "345e1b0cc3bd4135b7e047eb5c03284942e82c06ce94c36c3e2512e90d33dd38"
+  },
+  {
+    "file": "experiments/0_u0_u1_genesis_results/batch.json",
+    "repo_path": "experiments/0_u0_u1_genesis_results/batch.json",
+    "revision": "5b8cfc1c7e4c5e83e67ce776ede8eba0450ebcd4",
+    "ref": "origin/main",
+    "sha256": "f7f3801ca47887f13390775ee03db309855169e3ccf4520f5624eecd93bdd3df"
+  }
+]
