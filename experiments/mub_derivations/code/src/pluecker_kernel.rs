@@ -178,7 +178,9 @@ pub(crate) fn mon3_list(k: usize) -> Vec<[usize; 3]> {
 /// Outward product `ceil(x * y / S)` for `x, y >= 0` (exact `BigInt` overflow-safe).
 pub(crate) fn up_s(x: i128, y: i128) -> Result<i128, String> {
     if x < 0 || y < 0 {
-        return Err(format!("up_s requires non-negative operands, got ({x}, {y})"));
+        return Err(format!(
+            "up_s requires non-negative operands, got ({x}, {y})"
+        ));
     }
     if let Some(prod) = x.checked_mul(y) {
         if let Some(num) = prod.checked_add(S_SCALE - 1) {
@@ -194,7 +196,9 @@ pub(crate) fn up_s(x: i128, y: i128) -> Result<i128, String> {
 /// Outward quotient `ceil(x * S / y)` for `x >= 0, y > 0` (exact `BigInt` overflow-safe).
 pub(crate) fn div_up_s(x: i128, y: i128) -> Result<i128, String> {
     if x < 0 || y <= 0 {
-        return Err(format!("div_up_s requires x >= 0 and y > 0, got ({x}, {y})"));
+        return Err(format!(
+            "div_up_s requires x >= 0 and y > 0, got ({x}, {y})"
+        ));
     }
     if let Some(prod) = x.checked_mul(S_SCALE) {
         if let Some(num) = prod.checked_add(y - 1) {
@@ -277,8 +281,7 @@ pub(crate) fn nf_s(x: &CMatrixS) -> Result<i128, String> {
         }
     }
     let root = match sum_u128 {
-        Some(s) => i128::try_from(isqrt_u128(s))
-            .map_err(|_| "Overflow: i128 overflow in nf_s")?,
+        Some(s) => i128::try_from(isqrt_u128(s)).map_err(|_| "Overflow: i128 overflow in nf_s")?,
         None => {
             let mut sum_bi = BigInt::zero();
             for idx in 0..x.re.len() {
@@ -356,9 +359,7 @@ pub(crate) fn certify_kernel_with_proposals_s(
     let pn = nf_s(p_mat)?;
     let gram = residual_s(&n_mat.adj()?, &n_mat, true)?;
     if gram >= S_SCALE / 100 {
-        return Err(format!(
-            "KernelGramDefectTooLarge: gram={gram} >= S/100"
-        ));
+        return Err(format!("KernelGramDefectTooLarge: gram={gram} >= S/100"));
     }
     let nn = S_SCALE
         .checked_add(gram)
@@ -384,9 +385,7 @@ pub(crate) fn certify_kernel_with_proposals_s(
         S_SCALE / 2
     };
     if e >= limit {
-        return Err(format!(
-            "KernelErrorTooLarge: e={e} >= limit={limit}"
-        ));
+        return Err(format!("KernelErrorTooLarge: e={e} >= limit={limit}"));
     }
     Ok(CertifiedKernelS {
         basis: n_mat,
@@ -453,30 +452,26 @@ pub(crate) fn form_unbiasedness_h_s(w: &CMatrixS, meas: &CMatrixS) -> Result<CMa
     let mut r_re = vec![[0i128; 28]; 24];
     let mut r_im = vec![[0i128; 28]; 24];
     let cmul_checked = |a: (i128, i128), b: (i128, i128)| -> Result<(i128, i128), String> {
-        let re = a
-            .0
-            .checked_mul(b.0)
-            .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
-            .ok_or("i128 overflow in form_unbiasedness_h_s re")?;
-        let im = a
-            .0
-            .checked_mul(b.1)
-            .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
-            .ok_or("i128 overflow in form_unbiasedness_h_s im")?;
+        let re =
+            a.0.checked_mul(b.0)
+                .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
+                .ok_or("i128 overflow in form_unbiasedness_h_s re")?;
+        let im =
+            a.0.checked_mul(b.1)
+                .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
+                .ok_or("i128 overflow in form_unbiasedness_h_s im")?;
         Ok((re, im))
     };
     for l in 0..24 {
         for (p_idx, &(i, j)) in p28.iter().enumerate() {
             let p1 = cmul_checked(c_mat.get(2 * l, i), c_mat.get(2 * l + 1, j))?;
             let p2 = cmul_checked(c_mat.get(2 * l, j), c_mat.get(2 * l + 1, i))?;
-            let dr = p1
-                .0
-                .checked_sub(p2.0)
-                .ok_or("i128 overflow in form_unbiasedness_h_s dr")?;
-            let di = p1
-                .1
-                .checked_sub(p2.1)
-                .ok_or("i128 overflow in form_unbiasedness_h_s di")?;
+            let dr =
+                p1.0.checked_sub(p2.0)
+                    .ok_or("i128 overflow in form_unbiasedness_h_s dr")?;
+            let di =
+                p1.1.checked_sub(p2.1)
+                    .ok_or("i128 overflow in form_unbiasedness_h_s di")?;
             r_re[l][p_idx] = dr.div_euclid(S_SCALE);
             r_im[l][p_idx] = di.div_euclid(S_SCALE);
         }
@@ -558,16 +553,14 @@ pub(crate) fn build_pluecker_q_raw_s(v: &CMatrixS) -> Result<CMatrixS, String> {
     let mut q = CMatrixS::zeros(70, m2.len());
 
     let cmul = |a: (i128, i128), b: (i128, i128)| -> Result<(i128, i128), String> {
-        let re = a
-            .0
-            .checked_mul(b.0)
-            .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
-            .ok_or("i128 overflow in Q cmul re")?;
-        let im = a
-            .0
-            .checked_mul(b.1)
-            .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
-            .ok_or("i128 overflow in Q cmul im")?;
+        let re =
+            a.0.checked_mul(b.0)
+                .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
+                .ok_or("i128 overflow in Q cmul re")?;
+        let im =
+            a.0.checked_mul(b.1)
+                .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
+                .ok_or("i128 overflow in Q cmul im")?;
         Ok((re, im))
     };
     for (r, &[p0, p1, p2, p3, p4, p5]) in q_idx.iter().enumerate() {
@@ -678,16 +671,14 @@ pub(crate) fn trace_covector_s(w: &CMatrixS, v: &CMatrixS) -> Result<CMatrixS, S
     let p28 = pairs28();
     let mut t28 = CMatrixS::zeros(1, 28);
     let cmul = |a: (i128, i128), b: (i128, i128)| -> Result<(i128, i128), String> {
-        let re = a
-            .0
-            .checked_mul(b.0)
-            .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
-            .ok_or("i128 overflow in trace_covector_s re")?;
-        let im = a
-            .0
-            .checked_mul(b.1)
-            .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
-            .ok_or("i128 overflow in trace_covector_s im")?;
+        let re =
+            a.0.checked_mul(b.0)
+                .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
+                .ok_or("i128 overflow in trace_covector_s re")?;
+        let im =
+            a.0.checked_mul(b.1)
+                .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
+                .ok_or("i128 overflow in trace_covector_s im")?;
         Ok((re, im))
     };
     for (p_idx, &(i, j)) in p28.iter().enumerate() {
@@ -1090,7 +1081,10 @@ pub(crate) fn form_h_single_round_s(w: &CMatrixS, meas: &CMatrixS) -> Result<CMa
             let dst_r = 5 * basis + col;
             for p in 0..28 {
                 let (num_r, num_i) = if basis == 0 {
-                    (&six * &r_re[src_l][p] - &tr_re[p], &six * &r_im[src_l][p] - &tr_im[p])
+                    (
+                        &six * &r_re[src_l][p] - &tr_re[p],
+                        &six * &r_im[src_l][p] - &tr_im[p],
+                    )
                 } else {
                     (&r_re[src_l][p] - &tr_re[p], &r_im[src_l][p] - &tr_im[p])
                 };
@@ -1109,7 +1103,10 @@ pub(crate) fn form_h_single_round_s(w: &CMatrixS, meas: &CMatrixS) -> Result<CMa
 
 /// Evaluate `tau(wedge^2 W) V` in exact `BigInt` at denominator `S^3`, rounding ONCE
 /// via `rounddiv_bigint` by `S^2` (error `<= sqrt(k/2)/S < 3/S` for `k = 12`).
-pub(crate) fn trace_covector_single_round_s(w: &CMatrixS, v: &CMatrixS) -> Result<CMatrixS, String> {
+pub(crate) fn trace_covector_single_round_s(
+    w: &CMatrixS,
+    v: &CMatrixS,
+) -> Result<CMatrixS, String> {
     if w.rows != 12 || w.cols != 8 || v.rows != 28 {
         return Err(format!(
             "trace_covector_single_round_s shape mismatch: w=({}x{}), v=({}x{})",
@@ -1130,8 +1127,7 @@ pub(crate) fn trace_covector_single_round_s(w: &CMatrixS, v: &CMatrixS) -> Resul
             sr += BigInt::from(a0) * BigInt::from(a1)
                 - BigInt::from(b0) * BigInt::from(b1)
                 - (BigInt::from(c0) * BigInt::from(c1) - BigInt::from(d0) * BigInt::from(d1));
-            si += BigInt::from(a0) * BigInt::from(b1)
-                + BigInt::from(b0) * BigInt::from(a1)
+            si += BigInt::from(a0) * BigInt::from(b1) + BigInt::from(b0) * BigInt::from(a1)
                 - (BigInt::from(c0) * BigInt::from(d1) + BigInt::from(d0) * BigInt::from(c1));
         }
         t28_re[p_idx] = sr;
@@ -1290,14 +1286,12 @@ fn rdiv_sym_bigint_to_i128(num: &BigInt, den: &BigInt) -> Result<i128, String> {
 
 #[inline]
 fn cmul_b(a: CFixedB, b: CFixedB) -> Result<CFixedB, String> {
-    let re_opt = a
-        .0
-        .checked_mul(b.0)
-        .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)));
-    let im_opt = a
-        .0
-        .checked_mul(b.1)
-        .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)));
+    let re_opt =
+        a.0.checked_mul(b.0)
+            .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)));
+    let im_opt =
+        a.0.checked_mul(b.1)
+            .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)));
     if let (Some(re), Some(im)) = (re_opt, im_opt) {
         return Ok(CFixedB(rshift_round_b(re), rshift_round_b(im)));
     }
@@ -1331,7 +1325,10 @@ fn scale_s_to_b(x: i128) -> Result<i128, String> {
     if let Some(num) = x.checked_mul(B_SCALE) {
         return Ok(rdiv_sym_i128(num, S_SCALE));
     }
-    rdiv_sym_bigint_to_i128(&(BigInt::from(x) * BigInt::from(B_SCALE)), &BigInt::from(S_SCALE))
+    rdiv_sym_bigint_to_i128(
+        &(BigInt::from(x) * BigInt::from(B_SCALE)),
+        &BigInt::from(S_SCALE),
+    )
 }
 
 #[inline]
@@ -1339,7 +1336,10 @@ fn scale_b_to_s(x: i128) -> Result<i128, String> {
     if let Some(num) = x.checked_mul(S_SCALE) {
         return Ok(rshift_round_b(num));
     }
-    rdiv_sym_bigint_to_i128(&(BigInt::from(x) * BigInt::from(S_SCALE)), &BigInt::from(B_SCALE))
+    rdiv_sym_bigint_to_i128(
+        &(BigInt::from(x) * BigInt::from(S_SCALE)),
+        &BigInt::from(B_SCALE),
+    )
 }
 
 fn cmat_s_to_b(a: &CMatrixS) -> Result<Vec<CFixedB>, String> {
@@ -1356,14 +1356,12 @@ fn dot_b(u: &[CFixedB], v: &[CFixedB]) -> Result<CFixedB, String> {
     let mut ai_opt: Option<i128> = Some(0);
     for (x, y) in u.iter().zip(v.iter()) {
         if let (Some(ar), Some(ai)) = (ar_opt, ai_opt) {
-            let dr = x
-                .0
-                .checked_mul(y.0)
-                .and_then(|p1| x.1.checked_mul(y.1).and_then(|p2| p1.checked_add(p2)));
-            let di = x
-                .0
-                .checked_mul(y.1)
-                .and_then(|p1| x.1.checked_mul(y.0).and_then(|p2| p1.checked_sub(p2)));
+            let dr =
+                x.0.checked_mul(y.0)
+                    .and_then(|p1| x.1.checked_mul(y.1).and_then(|p2| p1.checked_add(p2)));
+            let di =
+                x.0.checked_mul(y.1)
+                    .and_then(|p1| x.1.checked_mul(y.0).and_then(|p2| p1.checked_sub(p2)));
             ar_opt = dr.and_then(|d| ar.checked_add(d));
             ai_opt = di.and_then(|d| ai.checked_add(d));
         }
@@ -1434,9 +1432,7 @@ pub(crate) fn select_rows_zero_float(h: &CMatrixS) -> Result<Vec<usize>, String>
     let h_b = cmat_s_to_b(h)?;
     let m = h.rows;
     let n = h.cols;
-    let mut rem: Vec<Vec<CFixedB>> = (0..m)
-        .map(|r| h_b[r * n..(r + 1) * n].to_vec())
-        .collect();
+    let mut rem: Vec<Vec<CFixedB>> = (0..m).map(|r| h_b[r * n..(r + 1) * n].to_vec()).collect();
     let mut used = vec![false; m];
     let mut q_basis: Vec<Vec<CFixedB>> = Vec::with_capacity(m);
     let mut selected = Vec::with_capacity(m);
@@ -1529,7 +1525,9 @@ pub(crate) fn propose_kernel_and_pinv_s(a: &CMatrixS) -> Result<(CMatrixS, CMatr
     let m = a.rows;
     let n = a.cols;
     if m == 0 || m >= n {
-        return Err(format!("invalid dimensions ({m} x {n}) for kernel proposal"));
+        return Err(format!(
+            "invalid dimensions ({m} x {n}) for kernel proposal"
+        ));
     }
     let a_b = cmat_s_to_b(a)?;
     // Columns of A^* (length n, count m).
@@ -1708,16 +1706,14 @@ pub(crate) fn propose_cubic_l_s(
                 let x = q_b[r * m2 + p];
                 let y = q_b[r * m2 + q];
                 // x * conj(y) = (x0*y0 + x1*y1) + i*(x1*y0 - x0*y1)
-                let dr = x
-                    .0
-                    .checked_mul(y.0)
-                    .and_then(|p1| x.1.checked_mul(y.1).and_then(|p2| p1.checked_add(p2)))
-                    .ok_or("Overflow: i128 overflow in K-gram mul re")?;
-                let di = x
-                    .1
-                    .checked_mul(y.0)
-                    .and_then(|p1| x.0.checked_mul(y.1).and_then(|p2| p1.checked_sub(p2)))
-                    .ok_or("Overflow: i128 overflow in K-gram mul im")?;
+                let dr =
+                    x.0.checked_mul(y.0)
+                        .and_then(|p1| x.1.checked_mul(y.1).and_then(|p2| p1.checked_add(p2)))
+                        .ok_or("Overflow: i128 overflow in K-gram mul re")?;
+                let di =
+                    x.1.checked_mul(y.0)
+                        .and_then(|p1| x.0.checked_mul(y.1).and_then(|p2| p1.checked_sub(p2)))
+                        .ok_or("Overflow: i128 overflow in K-gram mul im")?;
                 ar = ar
                     .checked_add(dr)
                     .ok_or("Overflow: i128 overflow in K-gram re")?;
@@ -1798,34 +1794,39 @@ pub(crate) fn propose_cubic_l_s(
     }
 
     // 4. In-place Hermitian Cholesky factorization G_lambda = L_c L_c^* (scale B), checked i128.
-    let acc_mul_conj = |sr: &mut i128, si: &mut i128, a: CFixedB, b: CFixedB| -> Result<(), String> {
-        let dr = a
-            .0
-            .checked_mul(b.0)
-            .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_add(p2)))
-            .ok_or("i128 overflow in Cholesky mul_conj re")?;
-        let di = a
-            .1
-            .checked_mul(b.0)
-            .and_then(|p1| a.0.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
-            .ok_or("i128 overflow in Cholesky mul_conj im")?;
-        *sr = sr.checked_add(dr).ok_or("i128 overflow in Cholesky sum re")?;
-        *si = si.checked_add(di).ok_or("i128 overflow in Cholesky sum im")?;
-        Ok(())
-    };
+    let acc_mul_conj =
+        |sr: &mut i128, si: &mut i128, a: CFixedB, b: CFixedB| -> Result<(), String> {
+            let dr =
+                a.0.checked_mul(b.0)
+                    .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_add(p2)))
+                    .ok_or("i128 overflow in Cholesky mul_conj re")?;
+            let di =
+                a.1.checked_mul(b.0)
+                    .and_then(|p1| a.0.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
+                    .ok_or("i128 overflow in Cholesky mul_conj im")?;
+            *sr = sr
+                .checked_add(dr)
+                .ok_or("i128 overflow in Cholesky sum re")?;
+            *si = si
+                .checked_add(di)
+                .ok_or("i128 overflow in Cholesky sum im")?;
+            Ok(())
+        };
     let acc_mul = |sr: &mut i128, si: &mut i128, a: CFixedB, b: CFixedB| -> Result<(), String> {
-        let dr = a
-            .0
-            .checked_mul(b.0)
-            .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
-            .ok_or("i128 overflow in Cholesky mul re")?;
-        let di = a
-            .0
-            .checked_mul(b.1)
-            .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
-            .ok_or("i128 overflow in Cholesky mul im")?;
-        *sr = sr.checked_add(dr).ok_or("i128 overflow in Cholesky sum re")?;
-        *si = si.checked_add(di).ok_or("i128 overflow in Cholesky sum im")?;
+        let dr =
+            a.0.checked_mul(b.0)
+                .and_then(|p1| a.1.checked_mul(b.1).and_then(|p2| p1.checked_sub(p2)))
+                .ok_or("i128 overflow in Cholesky mul re")?;
+        let di =
+            a.0.checked_mul(b.1)
+                .and_then(|p1| a.1.checked_mul(b.0).and_then(|p2| p1.checked_add(p2)))
+                .ok_or("i128 overflow in Cholesky mul im")?;
+        *sr = sr
+            .checked_add(dr)
+            .ok_or("i128 overflow in Cholesky sum re")?;
+        *si = si
+            .checked_add(di)
+            .ok_or("i128 overflow in Cholesky sum im")?;
         Ok(())
     };
 
@@ -1912,12 +1913,7 @@ pub(crate) fn propose_cubic_l_s(
                 let mut sr: i128 = 0;
                 let mut si: i128 = 0;
                 for p in 0..m2 {
-                    acc_mul_conj(
-                        &mut sr,
-                        &mut si,
-                        y[hm2_to_d[h * m2 + p]],
-                        q_b[r * m2 + p],
-                    )?;
+                    acc_mul_conj(&mut sr, &mut si, y[hm2_to_d[h * m2 + p]], q_b[r * m2 + p])?;
                 }
                 l_b[h * q_rows + r] = CFixedB(rshift_round_b(sr), rshift_round_b(si));
             }
@@ -2041,7 +2037,11 @@ pub(crate) fn propose_cubic_l_s(
     }
     // Keep refined L iff it strictly improves the exact S^3 residual (guaranteed fail-safe).
     let n2_after = residual_cube_norm_sq_s3(t_cov, &l_s_refined, q_cub, k)?;
-    Ok(if n2_after < n2_before { l_s_refined } else { l_s })
+    Ok(if n2_after < n2_before {
+        l_s_refined
+    } else {
+        l_s
+    })
 }
 
 #[cfg(test)]
@@ -2170,8 +2170,8 @@ mod tests {
         );
 
         // Full certify_kernel_with_proposals_s rejects Witness A fail-closed with Overflow.
-        let cert_err = certify_kernel_with_proposals_s(&a, 1000, n_mat.clone(), &p_mat, true)
-            .unwrap_err();
+        let cert_err =
+            certify_kernel_with_proposals_s(&a, 1000, n_mat.clone(), &p_mat, true).unwrap_err();
         assert!(
             cert_err.contains("Overflow"),
             "expected Overflow on Witness A in certify_kernel_with_proposals_s, got: {cert_err}"

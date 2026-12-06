@@ -229,9 +229,8 @@ pub(crate) fn run_local_boundary<A: ArchiveSource>(
     archive: &A,
     exponent: u32,
 ) -> Result<LocalStationaryBox, String> {
-    let raw = archive.read_member(
-        "2026-11-29/MUB6-family-wall-pilot/whole-family/boundary-one-state.json",
-    )?;
+    let raw = archive
+        .read_member("2026-11-29/MUB6-family-wall-pilot/whole-family/boundary-one-state.json")?;
     let card = parse_json(&raw)?;
     let witness = card.get("witness_integer")?.as_array()?;
     if witness.len() != 6 {
@@ -325,7 +324,9 @@ pub(crate) fn run_local_boundary<A: ArchiveSource>(
     let lip_big = lipschitz.to_bigint();
     let maxstep_big = maxstep.to_bigint();
     if lip_big >= s_big {
-        return Err(format!("Krawczyk Lipschitz bound >= 1 at exponent {exponent}"));
+        return Err(format!(
+            "Krawczyk Lipschitz bound >= 1 at exponent {exponent}"
+        ));
     }
     if &maxstep_big * &s_big + &lip_big * &rad_big >= &s_big * &rad_big {
         return Err(format!(
@@ -440,8 +441,7 @@ fn verify_boundary_symmetry(
     if displacement >= wide.rad.mag {
         return Err("boundary_symmetry image displacement >= wide radius".to_string());
     }
-    let upper_cap =
-        parse_decimal_rational("0.170791133989145608528709712212984724478")?;
+    let upper_cap = parse_decimal_rational("0.170791133989145608528709712212984724478")?;
     if narrow.agreement.hi_rational() >= upper_cap {
         return Err("narrow agreement upper bound exceeds certified boundary cap".to_string());
     }
@@ -561,7 +561,9 @@ fn verify_inner(narrow: &LocalStationaryBox) -> Result<InnerLineResult, String> 
     for i in 0..2 {
         let tan = mat_m[i][2] + ell[i];
         if !tan.contains_zero() {
-            return Err(format!("verify_inner tangent stationarity failed at axis {i}"));
+            return Err(format!(
+                "verify_inner tangent stationarity failed at axis {i}"
+            ));
         }
     }
     let lam = mat_m[2][2] + ell[2];
@@ -789,10 +791,7 @@ fn verify_near(
     let loss = |q: &BigRational| -> BigRational {
         let t_over_q = &tm / q;
         BigRational::from_integer(BigInt::from(4)) * &tm * (&a_bound / q + &b_bound)
-            + &e_cap
-                * (BigRational::from_integer(BigInt::from(2)) + &tm2)
-                * &t_over_q
-                * &t_over_q
+            + &e_cap * (BigRational::from_integer(BigInt::from(2)) + &tm2) * &t_over_q * &t_over_q
     };
     let four_q = BigRational::from_integer(BigInt::from(4));
     let barrier1 = &four_q * (&minor_cap * (BigRational::one() - &q1 * &q1) - &cross * &q1);
@@ -900,7 +899,9 @@ pub(crate) fn verify_caps_confirm(
                 }
             }
             if match_count != 1 {
-                return Err(format!("verify_caps_confirm expected unique match, got {match_count}"));
+                return Err(format!(
+                    "verify_caps_confirm expected unique match, got {match_count}"
+                ));
             }
             seen[match_idx.unwrap()] = true;
         }
@@ -996,9 +997,8 @@ fn exterior_modifier(
             .collect();
 
         // Precompute (999*cn*(i==j) - 1000*Re(conj(C[i])*C[j]), -1000*Im(...))
-        let mut form: [[(BigInt, BigInt); 6]; 6] = std::array::from_fn(|_| {
-            std::array::from_fn(|_| (BigInt::zero(), BigInt::zero()))
-        });
+        let mut form: [[(BigInt, BigInt); 6]; 6] =
+            std::array::from_fn(|_| std::array::from_fn(|_| (BigInt::zero(), BigInt::zero())));
         let thousand = BigInt::from(1000u32);
         let n999 = BigInt::from(999u32);
         for i in 0..6 {
@@ -1149,7 +1149,10 @@ fn check_exterior_centers(
         orbit.pop();
     }
     if orbit.len() != 12 {
-        return Err(format!("expected 12 distinct orbit rays, got {}", orbit.len()));
+        return Err(format!(
+            "expected 12 distinct orbit rays, got {}",
+            orbit.len()
+        ));
     }
     let mut pair_count = 0usize;
     let mut max_overlap = I256::ZERO;
@@ -1189,14 +1192,7 @@ pub(crate) fn verify_fixed_alpha_core<A: ArchiveSource>(
     verify_caps_confirm(&[0, 2, 1, 5, 4, 3], &unit, false)?;
     verify_caps_confirm(&[1, 2, 0, 4, 5, 3], &unit, false)?;
     let jp = [4usize, 3, 5, 1, 0, 2];
-    let jd = [
-        (0, 0),
-        (0, 0),
-        (0, 0),
-        (12, 0),
-        (12, 0),
-        (12, 0),
-    ];
+    let jd = [(0, 0), (0, 0), (0, 0), (12, 0), (12, 0), (12, 0)];
     verify_caps_confirm(&jp, &jd, true)?;
 
     // Step B1
@@ -1212,8 +1208,12 @@ pub(crate) fn verify_fixed_alpha_core<A: ArchiveSource>(
     let shape_raw =
         archive.read_member("2026-11-30/MUB6-alpha1-global/gram/exterior-shape.json")?;
     let shape = parse_exterior_shape(&shape_raw)?;
-    let (equality_rays, pairwise_separations_checked, cap_tangent_upper, max_distinct_overlap_sq_upper) =
-        check_exterior_centers(&narrow, &shape, &cap_radius, mutations.drop_one_orbit_ray)?;
+    let (
+        equality_rays,
+        pairwise_separations_checked,
+        cap_tangent_upper,
+        max_distinct_overlap_sq_upper,
+    ) = check_exterior_centers(&narrow, &shape, &cap_radius, mutations.drop_one_orbit_ray)?;
 
     let basis = alpha1_basis()?;
     let clock_vec = clock_transform(&basis)?;
@@ -1390,7 +1390,9 @@ pub(crate) fn parse_and_check_localizer(raw: &[u8]) -> Result<LocalizerConfig, S
                 let lhs = ca[0].as_usize()?;
                 let rhs = ca[1].as_usize()?;
                 if lhs != ci || rhs >= 4 {
-                    return Err(format!("localizer comparison ({lhs}, {rhs}) invalid for cell {ci}"));
+                    return Err(format!(
+                        "localizer comparison ({lhs}, {rhs}) invalid for cell {ci}"
+                    ));
                 }
                 LocalizerTermKind::Comparison(lhs, rhs)
             } else {
@@ -1548,10 +1550,7 @@ pub(crate) fn add_localizer_exact(
     Ok(())
 }
 
-fn verify_caps_localizer(
-    narrow: &LocalStationaryBox,
-    cfg: &LocalizerConfig,
-) -> Result<(), String> {
+fn verify_caps_localizer(narrow: &LocalStationaryBox, cfg: &LocalizerConfig) -> Result<(), String> {
     let (num, den) = cfg.radius;
     if num <= 0 || den <= 0 || num * 600 * 10_000_000 + 600 * den >= 7 * den * 10_000_000 {
         return Err("verify_caps radius/7/600 inequality failed".to_string());
@@ -1589,7 +1588,8 @@ fn verify_caps_localizer(
         ScaleZ::from_int(0, -1),
     ];
     let (h_tab, _) = caps_phase_tables();
-    let fid_thresh = ScaleR::ONE - ScaleR::ONE.checked_div(ScaleR::from_int(100_000_000_000_000))?;
+    let fid_thresh =
+        ScaleR::ONE - ScaleR::ONE.checked_div(ScaleR::from_int(100_000_000_000_000))?;
     let q_r = ScaleR::from_int(cfg.q_scale);
 
     let mut images: Vec<[ScaleZ; 6]> = Vec::with_capacity(12);
@@ -1629,7 +1629,8 @@ fn verify_caps_localizer(
         }
         let mut g = [ScaleZ::ZERO; 6];
         for i in 0..6 {
-            g[i] = ScaleZ::from_int(row.clock_ray[i].0, row.clock_ray[i].1).checked_div_real(q_r)?;
+            g[i] =
+                ScaleZ::from_int(row.clock_ray[i].0, row.clock_ray[i].1).checked_div_real(q_r)?;
         }
         let fid = dot_z(&f, &g).abs2().checked_div(dot_z(&g, &g).r)?;
         if fid.lo <= fid_thresh.hi {
@@ -1642,18 +1643,25 @@ fn verify_caps_localizer(
     let shift = [1usize, 2, 0, 4, 5, 3];
     verify_caps_confirm(&shift, &[(0, 0); 6], false)?;
 
-    let proj_key = |p: [usize; 6], d: [(i32, i32); 6], anti: bool| -> ([usize; 6], [(i32, i32); 6], bool) {
-        let n0 = phase_neg(d[0]);
-        let mut dn = [(0i32, 0i32); 6];
-        for i in 0..6 {
-            dn[i] = phase_add(d[i], n0);
-        }
-        (p, dn, anti)
-    };
+    let proj_key =
+        |p: [usize; 6], d: [(i32, i32); 6], anti: bool| -> ([usize; 6], [(i32, i32); 6], bool) {
+            let n0 = phase_neg(d[0]);
+            let mut dn = [(0i32, 0i32); 6];
+            for i in 0..6 {
+                dn[i] = phase_add(d[i], n0);
+            }
+            (p, dn, anti)
+        };
 
-    let keys: BTreeSet<_> = monomials.iter().map(|&(p, d, a)| proj_key(p, d, a)).collect();
+    let keys: BTreeSet<_> = monomials
+        .iter()
+        .map(|&(p, d, a)| proj_key(p, d, a))
+        .collect();
     if keys.len() != 12 {
-        return Err(format!("verify_caps expected 12 projective keys, got {}", keys.len()));
+        return Err(format!(
+            "verify_caps expected 12 projective keys, got {}",
+            keys.len()
+        ));
     }
     for &(p, d, a) in &monomials {
         let mut sp = [0usize; 6];
@@ -1686,9 +1694,7 @@ fn verify_caps_localizer(
 // `full_exterior::positive_by_square`, `orbit`)
 // ---------------------------------------------------------------------------
 
-const FACTOR_16: [i64; 16] = [
-    1, 2, 3, 6, 5, 10, 15, 30, -1, -2, -3, -6, -5, -10, -15, -30,
-];
+const FACTOR_16: [i64; 16] = [1, 2, 3, 6, 5, 10, 15, 30, -1, -2, -3, -6, -5, -10, -15, -30];
 
 /// Exact element of the 16-dim number field `Q(sqrt(2), sqrt(3), sqrt(5), i)`.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -1904,7 +1910,12 @@ fn field16_bracket_real(z: &Field16, scale: &BigInt) -> Result<(BigRational, Big
     Ok((lo, hi))
 }
 
-fn field16_round_ray_part(z: &Field16, imag: bool, d_scale: &BigInt, root_scale: &BigInt) -> Result<BigInt, String> {
+fn field16_round_ray_part(
+    z: &Field16,
+    imag: bool,
+    d_scale: &BigInt,
+    root_scale: &BigInt,
+) -> Result<BigInt, String> {
     let mut lo = BigRational::zero();
     let mut hi = BigRational::zero();
     let rs2 = root_scale * root_scale;
@@ -2122,7 +2133,9 @@ fn positive_by_square(mat: &[Vec<(BigInt, BigInt)>], g_scale: &BigInt) -> Result
     }
     let min_margin = least.ok_or("positive_by_square empty matrix")?;
     if !min_margin.is_positive() {
-        return Err(format!("positive_by_square Gershgorin margin <= 0: {min_margin}"));
+        return Err(format!(
+            "positive_by_square Gershgorin margin <= 0: {min_margin}"
+        ));
     }
     Ok(min_margin)
 }
@@ -2221,8 +2234,14 @@ fn verify_independent_audit<A: ArchiveSource>(
     for (q_vec, raw_c) in seeds_f.iter().zip(shape.centers.iter()) {
         let mut c_f = std::array::from_fn(|_| Field16::zero());
         for i in 0..6 {
-            c_f[i] = Field16::singleton(0, BigRational::new(BigInt::from(raw_c[i].0), BigInt::from(shape.den)))
-                .add(&Field16::singleton(8, BigRational::new(BigInt::from(raw_c[i].1), BigInt::from(shape.den))));
+            c_f[i] = Field16::singleton(
+                0,
+                BigRational::new(BigInt::from(raw_c[i].0), BigInt::from(shape.den)),
+            )
+            .add(&Field16::singleton(
+                8,
+                BigRational::new(BigInt::from(raw_c[i].1), BigInt::from(shape.den)),
+            ));
         }
         let mut phys = std::array::from_fn(|_| Field16::zero());
         for h in 0..2 {
@@ -2281,7 +2300,9 @@ fn verify_independent_audit<A: ArchiveSource>(
                 }
             }
             if count != 1 {
-                return Err(format!("orbit action {action_id} ray {b} matched {count} rays"));
+                return Err(format!(
+                    "orbit action {action_id} ray {b} matched {count} rays"
+                ));
             }
             seen[found.unwrap()] = true;
             verified_images += 1;
@@ -2344,7 +2365,8 @@ fn verify_independent_audit<A: ArchiveSource>(
     let gmul_b = |a: (&BigInt, &BigInt), b: (&BigInt, &BigInt)| -> (BigInt, BigInt) {
         (a.0 * b.0 - a.1 * b.1, a.0 * b.1 + a.1 * b.0)
     };
-    let mut deg3_coeff: HashMap<(MonoKey, MonoKey), (BigInt, BigInt)> = HashMap::with_capacity(2048);
+    let mut deg3_coeff: HashMap<(MonoKey, MonoKey), (BigInt, BigInt)> =
+        HashMap::with_capacity(2048);
     for ray in &field_rays {
         let mut r_int = Vec::with_capacity(6);
         for z in ray {
@@ -2454,7 +2476,10 @@ fn verify_independent_audit<A: ArchiveSource>(
         }
         for (j, &(u, v)) in block.monomials.iter().enumerate() {
             for (k, &(w_m, x_m)) in block.monomials.iter().enumerate() {
-                groups.entry((v + w_m, u + x_m)).or_default().push((bi, j, k));
+                groups
+                    .entry((v + w_m, u + x_m))
+                    .or_default()
+                    .push((bi, j, k));
             }
         }
         blocks.push(mat);
@@ -2474,8 +2499,10 @@ fn verify_independent_audit<A: ArchiveSource>(
         }
         let cnt = BigInt::from(places.len() as u64);
         let cnt_r = BigRational::from_integer(cnt.clone());
-        let dx = round_half_to_even(&((&r * &g_rat - BigRational::from_integer(sr.clone())) / &cnt_r));
-        let dy = round_half_to_even(&((&i * &g_rat - BigRational::from_integer(si.clone())) / &cnt_r));
+        let dx =
+            round_half_to_even(&((&r * &g_rat - BigRational::from_integer(sr.clone())) / &cnt_r));
+        let dy =
+            round_half_to_even(&((&i * &g_rat - BigRational::from_integer(si.clone())) / &cnt_r));
         for &(b, j, k) in places {
             blocks[b][j][k].0 += &dx;
             blocks[b][j][k].1 += &dy;
@@ -2531,11 +2558,8 @@ fn verify_independent_audit<A: ArchiveSource>(
 
     let e_ray = BigRational::new(BigInt::from(5u32), d_scale);
     let one_p_e = BigRational::one() + &e_ray;
-    let basis_err = BigRational::from_integer(BigInt::from(24u32))
-        * &e_ray
-        * &one_p_e
-        * &one_p_e
-        * &one_p_e;
+    let basis_err =
+        BigRational::from_integer(BigInt::from(24u32)) * &e_ray * &one_p_e * &one_p_e * &one_p_e;
     let lower = target - total_err - basis_err;
     let scale22 = BigInt::from(10u32).pow(22);
     let floor22 = div_floor_bigint(&(lower.numer() * &scale22), lower.denom());
@@ -2559,7 +2583,9 @@ pub(crate) fn verify_boundary_from_source<A: ArchiveSource>(
     if check_manifest {
         let count = verify_internal_sha256_manifest(archive)?;
         if count != 37 {
-            return Err(format!("boundary.zip SHA256.json expected 37 entries, got {count}"));
+            return Err(format!(
+                "boundary.zip SHA256.json expected 37 entries, got {count}"
+            ));
         }
     }
 
@@ -2580,9 +2606,8 @@ pub(crate) fn verify_boundary_from_source<A: ArchiveSource>(
 
     let mut min_cell_lower: Option<BigRational> = None;
     for cell_idx in 0..4 {
-        let cell_path = format!(
-            "2026-11-30/MUB6-alpha1-global/search/exterior/cell-{cell_idx}.json.gz"
-        );
+        let cell_path =
+            format!("2026-11-30/MUB6-alpha1-global/search/exterior/cell-{cell_idx}.json.gz");
         let raw_cell = archive.read_member(&cell_path)?;
         let diag_sub = if cell_idx == 0 {
             mutations.cell0_diag_subtract

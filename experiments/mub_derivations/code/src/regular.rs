@@ -42,7 +42,8 @@ pub const REGULAR_ZIP_SHA256: &str =
 pub const REGULAR_SHA256_MANIFEST_SHA256: &str =
     "9690b216a7ebb08da04b51a9f0f7f503ffe43c0bd15d46b3d219c8ef21b7f13c";
 
-pub const CENTERS_MEMBER_PATH: &str = "2026-11-28/pap/work/general-triples-graph/expanded-centers.json";
+pub const CENTERS_MEMBER_PATH: &str =
+    "2026-11-28/pap/work/general-triples-graph/expanded-centers.json";
 const GRAPH_RECEIPT_PATH: &str =
     "2026-11-28/pap/work/general-triples-graph/expanded-graph-receipt.json";
 const MIXED_RECEIPT_PATH: &str =
@@ -441,7 +442,9 @@ fn circle_scaled_vector(
     let ii = powers[6];
     let root2 = powers[3].add(powers[21])?;
     let f = powers[(6 * m) % 24];
-    let mut w = f.mul(f)?.mul(if l % 2 == 0 { powers[16] } else { Z24Int::ONE })?;
+    let mut w = f
+        .mul(f)?
+        .mul(if l % 2 == 0 { powers[16] } else { Z24Int::ONE })?;
     if !corrupt_w_sign {
         w = w.neg()?;
     }
@@ -476,10 +479,7 @@ fn row_overlap_z24(
     t0.add(t1)
 }
 
-fn stage_r1_certify_circles(
-    tighten_to_9: bool,
-    corrupt_w_sign: bool,
-) -> Result<R1Out, String> {
+fn stage_r1_certify_circles(tighten_to_9: bool, corrupt_w_sign: bool) -> Result<R1Out, String> {
     let powers = Z24Int::powers()?;
     let ii = powers[6];
     let root2 = powers[3].add(powers[21])?;
@@ -563,10 +563,12 @@ fn stage_r1_certify_circles(
     for a in 0..32 {
         for b in 0..32 {
             let oa = row_overlap_z24(&vectors[a][0], &vectors[b][0], Z24Int::ONE, &powers)?;
-            let ob = row_overlap_z24(&vectors[a][1], &vectors[b][1], Z24Int::ONE, &powers)?
-                .add(row_overlap_z24(&vectors[a][2], &vectors[b][2], Z24Int::ONE, &powers)?)?;
-            let oc = row_overlap_z24(&vectors[a][1], &vectors[b][1], ii, &powers)?
-                .add(row_overlap_z24(&vectors[a][2], &vectors[b][2], ii.neg()?, &powers)?)?;
+            let ob = row_overlap_z24(&vectors[a][1], &vectors[b][1], Z24Int::ONE, &powers)?.add(
+                row_overlap_z24(&vectors[a][2], &vectors[b][2], Z24Int::ONE, &powers)?,
+            )?;
+            let oc = row_overlap_z24(&vectors[a][1], &vectors[b][1], ii, &powers)?.add(
+                row_overlap_z24(&vectors[a][2], &vectors[b][2], ii.neg()?, &powers)?,
+            )?;
             let bb = ob.dot(ob, &powers)?;
             let cc = oc.dot(oc, &powers)?;
             let bc = ob.dot(oc, &powers)?;
@@ -607,7 +609,8 @@ fn stage_r1_certify_circles(
     let mut triangles = 0usize;
     for a in 0..32 {
         for b in 0..32 {
-            let expected_edge = (keys[a].0 % 2 != keys[b].0 % 2) && (keys[a].1 % 2 == keys[b].1 % 2);
+            let expected_edge =
+                (keys[a].0 % 2 != keys[b].0 % 2) && (keys[a].1 % 2 == keys[b].1 % 2);
             if graph[a][b] != expected_edge {
                 return Err(format!("R1 bipartite incidence mismatch at ({a},{b})"));
             }
@@ -759,7 +762,10 @@ fn stage_r2_verify_reduction(
     let pr = a.mul(&cap_p)?.sub(&c.mul(&b)?.mul(&p)?)?;
     let pi = s.neg()?.mul(&b)?.mul(&p)?;
     let lhs = qi.mul(&pr)?.sub(&qr.mul(&pi)?)?;
-    let rhs = s.mul(&a)?.mul(&b)?.mul(&p.mul(&cap_q)?.sub(&q.mul(&cap_p)?)?)?;
+    let rhs = s
+        .mul(&a)?
+        .mul(&b)?
+        .mul(&p.mul(&cap_q)?.sub(&q.mul(&cap_p)?)?)?;
     if lhs != rhs {
         return Err("R2 area_check identity failed".to_string());
     }
@@ -829,11 +835,8 @@ fn stage_r2_verify_reduction(
                     for &tau in &[-1i64, 1i64] {
                         for &chi in &[-1i64, 1i64] {
                             for p_at_zero in [false, true] {
-                                let a_arr = [
-                                    Z24Int::ZERO,
-                                    ii.scale(chi * n1)?,
-                                    ii.scale(chi * n2)?,
-                                ];
+                                let a_arr =
+                                    [Z24Int::ZERO, ii.scale(chi * n1)?, ii.scale(chi * n2)?];
                                 let axis = [root2.scale(sig)?, Z24Int::ZERO, Z24Int::ZERO];
                                 let plane = [
                                     Z24Int::ZERO,
@@ -858,12 +861,13 @@ fn stage_r2_verify_reduction(
                                         let ga = g[r].mul(a_arr[r])?;
                                         let gb = g[r].mul(b_r)?;
                                         let gc = g[r].mul(c_r)?;
-                                        sample[ni][r] =
-                                            [QuatZ24(ga, gb), QuatZ24(gc, ga.neg()?)];
+                                        sample[ni][r] = [QuatZ24(ga, gb), QuatZ24(gc, ga.neg()?)];
                                     }
                                 }
                                 if !catalog.contains(&sample) {
-                                    return Err("R2 singular pattern not in 64-element catalog".to_string());
+                                    return Err(
+                                        "R2 singular pattern not in 64-element catalog".to_string()
+                                    );
                                 }
                                 count += 1;
                             }
@@ -910,14 +914,26 @@ fn stage_r2_verify_reduction(
         direct.push(acc);
     }
 
-    let c0 = one_p
-        .add(&d_var.mul(&n_vars[0].pow(2)?)?)?
-        .add(&two_p.mul(&d_var)?.mul(&w2_poly)?.mul(&u_var)?.mul(&n_vars[1])?.mul(&n_vars[2])?)?;
+    let c0 = one_p.add(&d_var.mul(&n_vars[0].pow(2)?)?)?.add(
+        &two_p
+            .mul(&d_var)?
+            .mul(&w2_poly)?
+            .mul(&u_var)?
+            .mul(&n_vars[1])?
+            .mul(&n_vars[2])?,
+    )?;
     let c1 = w2_poly
         .mul(&u_var)?
         .mul(&v_var)?
         .mul(&one_p.add(&d_var.mul(&n_vars[2].pow(2)?)?)?)?
-        .add(&two_p.mul(&d_var)?.mul(&w_poly)?.mul(&u_var)?.mul(&n_vars[0])?.mul(&n_vars[1])?)?;
+        .add(
+            &two_p
+                .mul(&d_var)?
+                .mul(&w_poly)?
+                .mul(&u_var)?
+                .mul(&n_vars[0])?
+                .mul(&n_vars[1])?,
+        )?;
     let c2 = w2_poly
         .mul(&u_var.pow(2)?)?
         .mul(&one_p.add(&d_var.mul(&n_vars[1].pow(2)?)?)?)?
@@ -1192,15 +1208,16 @@ fn stage_r3_verify_circle_isolation(
                     ders[1] = ders[0].clone();
                 }
 
-                let four = |row: &[UniLaurent; 3], t: usize, c: usize| -> Result<UniLaurent, String> {
-                    let mut acc = zero_l.clone();
-                    for r in 0..3 {
-                        let exp = (24 - (8 * (t * r * r + c * r)) % 24) % 24;
-                        let factor = UniLaurent::mono(powers[exp], 0);
-                        acc = acc.add(&row[r].mul(&factor)?)?;
-                    }
-                    Ok(acc)
-                };
+                let four =
+                    |row: &[UniLaurent; 3], t: usize, c: usize| -> Result<UniLaurent, String> {
+                        let mut acc = zero_l.clone();
+                        for r in 0..3 {
+                            let exp = (24 - (8 * (t * r * r + c * r)) % 24) % 24;
+                            let factor = UniLaurent::mono(powers[exp], 0);
+                            acc = acc.add(&row[r].mul(&factor)?)?;
+                        }
+                        Ok(acc)
+                    };
 
                 let eqs = [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (2, 1), (2, 2)];
                 let mut a_mat: Vec<Vec<UniLaurent>> = Vec::with_capacity(7);
@@ -1219,7 +1236,10 @@ fn stage_r3_verify_circle_isolation(
                         ];
                         let ent = if t < 2 {
                             let idx = if t == 0 { 2 } else { 1 };
-                            let a_term = y[0].bar(&powers)?.mul(&x[idx])?.add(&x[0].bar(&powers)?.mul(&y[idx])?)?;
+                            let a_term = y[0]
+                                .bar(&powers)?
+                                .mul(&x[idx])?
+                                .add(&x[0].bar(&powers)?.mul(&y[idx])?)?;
                             i_l.neg()?.mul(&a_term.sub(&a_term.bar(&powers)?)?)?
                         } else {
                             let a_term = x[0]
@@ -1334,7 +1354,11 @@ fn stage_r3_verify_circle_isolation(
                             .iter()
                             .map(|v| v.as_i64().map(|x| x as i32))
                             .collect::<Result<Vec<_>, _>>()?;
-                        if p != arch_p || root != arch_r || nz.len() != arch_nz || degrees != arch_degs {
+                        if p != arch_p
+                            || root != arch_r
+                            || nz.len() != arch_nz
+                            || degrees != arch_degs
+                        {
                             return Err(format!(
                                 "R3 isolation mismatch at case {case_idx}: got (p={p}, r={root}, deg={degrees:?})"
                             ));
@@ -1518,7 +1542,8 @@ fn stage_r5_certify_mixed(
                     }
                     for ys in circles_ref {
                         let a_vec = row_dot(&raw, ys, 0, unit_1);
-                        let c_vec = q128_add(row_dot(&raw, ys, 1, unit_1), row_dot(&raw, ys, 2, unit_1));
+                        let c_vec =
+                            q128_add(row_dot(&raw, ys, 1, unit_1), row_dot(&raw, ys, 2, unit_1));
                         let s_vec = q128_add(
                             row_dot(&raw, ys, 1, plane_i),
                             q128_neg(row_dot(&raw, ys, 2, plane_i)),
@@ -1609,7 +1634,9 @@ fn stage_r5_certify_mixed(
 
     // Match archived exact_min_sample_squared unreduced strings bit-for-bit on genuine run.
     if !coarsen_to_40 && !tighten_to_2_25 {
-        let arch_pair = archived_receipt.get("exact_min_sample_squared")?.as_array()?;
+        let arch_pair = archived_receipt
+            .get("exact_min_sample_squared")?
+            .as_array()?;
         let arch_num = arch_pair[0].as_str()?;
         let arch_den = arch_pair[1].as_str()?;
         if best_num.to_string() != arch_num || best_den.to_string() != arch_den {
@@ -1645,7 +1672,10 @@ impl R56 {
     }
     fn from_int(v: i64, s: &BigInt) -> Self {
         let x = BigInt::from(v) * s;
-        Self { lo: x.clone(), hi: x }
+        Self {
+            lo: x.clone(),
+            hi: x,
+        }
     }
     fn add(&self, o: &Self) -> Self {
         Self {
@@ -1706,7 +1736,10 @@ impl R56 {
     }
     fn midpoint(&self) -> Self {
         let c = div_floor_bigint(&(&self.lo + &self.hi), &BigInt::from(2));
-        Self { lo: c.clone(), hi: c }
+        Self {
+            lo: c.clone(),
+            hi: c,
+        }
     }
     fn pad(&self, d: &BigInt) -> Self {
         Self {
@@ -1956,13 +1989,13 @@ fn all_roots_zero_float(
 fn root_x_r56(z: usize, s: &BigInt, s2: &BigInt) -> Result<R56, String> {
     if z == 0 {
         let rt3 = R56::from_int(3, s).sqrt(s)?;
-        return Ok(R56::from_int(2, s).div(&rt3, s, s2)?.sub(&R56::from_int(1, s)));
+        return Ok(R56::from_int(2, s)
+            .div(&rt3, s, s2)?
+            .sub(&R56::from_int(1, s)));
     }
     let s3 = s2 * s;
     let cubic = |x: &BigInt| -> BigInt {
-        BigInt::from(9) * x * x * x
-            + BigInt::from(117) * x * x * s
-            + BigInt::from(11) * x * s2
+        BigInt::from(9) * x * x * x + BigInt::from(117) * x * x * s + BigInt::from(11) * x * s2
             - BigInt::from(9) * &s3
     };
     let mut lo = BigInt::zero();
@@ -2109,7 +2142,9 @@ fn stage_r6_verify_zero_coordinate(
                 .mul(&R56::from_int(s3_sg, &s), &s);
 
             let tg = if z == 0 {
-                two_r.mul(&d, &s).div(&rt3.mul(&one_r.add(&x), &s), &s, &s2)?
+                two_r
+                    .mul(&d, &s)
+                    .div(&rt3.mul(&one_r.add(&x), &s), &s, &s2)?
             } else {
                 eight_r
                     .mul(&d, &s)
@@ -2270,7 +2305,10 @@ mod tests {
         assert_eq!(report.authority_effect, "None");
         assert!(report.accepted);
         assert_eq!(report.archive_sha256, REGULAR_ZIP_SHA256);
-        assert_eq!(report.sha256_manifest_sha256, REGULAR_SHA256_MANIFEST_SHA256);
+        assert_eq!(
+            report.sha256_manifest_sha256,
+            REGULAR_SHA256_MANIFEST_SHA256
+        );
         assert_eq!(report.born_nodal_checks, 3_840);
         assert_eq!(report.circle_labels, 32);
         assert_eq!(report.distinct_ray_circles, 8);
@@ -2283,7 +2321,10 @@ mod tests {
         assert_eq!(report.isolation_primitive_root, 4);
         assert_eq!(report.isolated_boxes, 384);
         assert_eq!(report.maximum_contraction_upper, "679927/500000000");
-        assert_eq!(report.maximum_image_radius_upper, "625107/20000000000000000");
+        assert_eq!(
+            report.maximum_image_radius_upper,
+            "625107/20000000000000000"
+        );
         assert_eq!(report.unordered_pairs_tested, 73_536);
         assert_eq!(report.possible_edges, 816);
         assert_eq!(report.upper_graph_triangles, 0);

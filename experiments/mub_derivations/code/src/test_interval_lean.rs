@@ -34,7 +34,8 @@ fn all_canonical_interval_fields_agree_with_lean() {
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
         .nth(3)
-        .unwrap().join("lean4");
+        .unwrap()
+        .join("lean4");
     let mut lean = Command::new("lake")
         .args(["env", "lean", "--stdin"])
         .current_dir(root)

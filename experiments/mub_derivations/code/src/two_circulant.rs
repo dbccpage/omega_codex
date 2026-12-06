@@ -2,9 +2,9 @@
 //! A monomial is its six signed Laurent exponents in the independent
 //! phases of the first rows of A and B. No phase sampling is involved.
 
-use crate::balanced_words::gamma1_permutations;
 use crate::arithmetic::cyclotomic::Cyc12;
 use crate::arithmetic::rational::ri;
+use crate::balanced_words::gamma1_permutations;
 use serde::Serialize;
 use std::collections::BTreeMap;
 
@@ -179,9 +179,7 @@ pub fn eval_laurent_at_zeta12(poly: &LaurentZOmega, x_pow12: i32, y_pow12: i32) 
         let ex12 = ex.rem_euclid(12) as i32;
         let ey12 = ey.rem_euclid(12) as i32;
         let pow = (ex12 * xp + ey12 * yp).rem_euclid(12);
-        let coeff = one
-            .scale_rat(&ri(c0))
-            .add(&omega.scale_rat(&ri(c1)));
+        let coeff = one.scale_rat(&ri(c0)).add(&omega.scale_rat(&ri(c1)));
         let term = coeff.mul(&Cyc12::zeta12(pow));
         acc = acc.add(&term);
     }
@@ -430,8 +428,8 @@ mod tests {
         let err_even = verify_prop912_odd_dilation(&[1, 2, 3])
             .expect_err("even multiplier 2 must be rejected");
         assert!(err_even.contains("even multiplier 2"), "got: {err_even}");
-        let err_empty = verify_prop912_odd_dilation(&[])
-            .expect_err("empty multiplier list must be rejected");
+        let err_empty =
+            verify_prop912_odd_dilation(&[]).expect_err("empty multiplier list must be rejected");
         assert!(err_empty.contains("non-empty"), "got: {err_empty}");
 
         // NC-2: Even m = 2 and m = 4 two-circulant polynomials do NOT cancel (all-one sum = 6).
@@ -534,8 +532,8 @@ mod tests {
         );
 
         // verify_prop912_odd_dilation fails closed with explicit error messages on 0, i64::MIN, i64::MAX.
-        let err_zero = verify_prop912_odd_dilation(&[0])
-            .expect_err("multiplier 0 must be rejected as even");
+        let err_zero =
+            verify_prop912_odd_dilation(&[0]).expect_err("multiplier 0 must be rejected as even");
         assert_eq!(
             err_zero,
             "Prop. 9.12 odd-dilation verifier rejected even multiplier 0"

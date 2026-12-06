@@ -21,8 +21,8 @@
 //!
 //! AuthorityEffect: None.
 
-use crate::arithmetic::enumeration::next_permutation;
 use crate::arithmetic::cyclotomic::Cyc24;
+use crate::arithmetic::enumeration::next_permutation;
 use crate::arithmetic::rational::rq;
 use serde::Serialize;
 use std::collections::HashSet;
@@ -385,12 +385,7 @@ pub fn exhaustive_ft_matches(m: &Mat6) -> HashSet<(Cyc24, Cyc24)> {
             let m_r0_c0 = &m[r0][c0];
             let n: Mat6 = std::array::from_fn(|i| {
                 let conj_i_c0 = m[i][c0].conj();
-                std::array::from_fn(|j| {
-                    m[i][j]
-                        .mul(m_r0_c0)
-                        .mul(&conj_i_c0)
-                        .mul(&m[r0][j].conj())
-                })
+                std::array::from_fn(|j| m[i][j].mul(m_r0_c0).mul(&conj_i_c0).mul(&m[r0][j].conj()))
             });
 
             let mut rem_cols: [usize; 5] = {
@@ -614,7 +609,14 @@ pub fn is_monomially_equivalent_to_dephased_target(src: &Mat6, target: &Mat6) ->
             }
 
             loop {
-                let c_perm = [c0, rem_cols[0], rem_cols[1], rem_cols[2], rem_cols[3], rem_cols[4]];
+                let c_perm = [
+                    c0,
+                    rem_cols[0],
+                    rem_cols[1],
+                    rem_cols[2],
+                    rem_cols[3],
+                    rem_cols[4],
+                ];
                 let mut used = [false; 5];
                 let mut all_matched = true;
                 for tr in 1..6 {
@@ -753,9 +755,7 @@ pub fn verify_jaswal_appendix_a2_exception3() -> Result<JaswalAppendixA2Report, 
     for r in 0..6 {
         for c in 0..6 {
             if m12_2[r][c] != Cyc24::zeta24(expected_m12_exps[r][c]) {
-                return Err(format!(
-                    "M12 exact zeta_24 entry mismatch at ({r}, {c})"
-                ));
+                return Err(format!("M12 exact zeta_24 entry mismatch at ({r}, {c})"));
             }
         }
     }
@@ -842,8 +842,14 @@ pub fn verify_jaswal_appendix_a2_exception3() -> Result<JaswalAppendixA2Report, 
     let w = Cyc24::zeta3();
     let w2 = Cyc24::zeta3_pow(2);
 
-    let s13_m12 = signed_adjoint_two_circulant(&[one.clone(), w.clone(), one.clone()], &[one.clone(), w2.clone(), one.clone()]);
-    let s13_m20 = signed_adjoint_two_circulant(&[one.clone(), one.clone(), w.clone()], &[one.clone(), w2.clone(), w2.clone()]);
+    let s13_m12 = signed_adjoint_two_circulant(
+        &[one.clone(), w.clone(), one.clone()],
+        &[one.clone(), w2.clone(), one.clone()],
+    );
+    let s13_m20 = signed_adjoint_two_circulant(
+        &[one.clone(), one.clone(), w.clone()],
+        &[one.clone(), w2.clone(), w2.clone()],
+    );
     if !is_complex_hadamard_6(&s13_m12) || !is_complex_hadamard_6(&s13_m20) {
         return Err("Jaswal Eq. (1.3)/(1.4) target matrices failed Hadamard check".to_string());
     }
@@ -924,9 +930,7 @@ mod tests {
         let anchor = &m[0][0];
         std::array::from_fn(|i| {
             let conj_i_0 = m[i][0].conj();
-            std::array::from_fn(|j| {
-                m[i][j].mul(anchor).mul(&conj_i_0).mul(&m[0][j].conj())
-            })
+            std::array::from_fn(|j| m[i][j].mul(anchor).mul(&conj_i_0).mul(&m[0][j].conj()))
         })
     }
 
@@ -1008,12 +1012,16 @@ mod tests {
             &[one.clone(), w.clone(), one.clone()],
             &[one.clone(), w2.clone(), one.clone()],
         );
-        let s13_b = signed_adjoint_two_circulant(
-            &[one.clone(), one.clone(), w],
-            &[one, w2.clone(), w2],
-        );
-        assert!(!is_monomially_equivalent_to_dephased_target(&f6, &dephase_top_left(&s13_a)));
-        assert!(!is_monomially_equivalent_to_dephased_target(&f6, &dephase_top_left(&s13_b)));
+        let s13_b =
+            signed_adjoint_two_circulant(&[one.clone(), one.clone(), w], &[one, w2.clone(), w2]);
+        assert!(!is_monomially_equivalent_to_dephased_target(
+            &f6,
+            &dephase_top_left(&s13_a)
+        ));
+        assert!(!is_monomially_equivalent_to_dephased_target(
+            &f6,
+            &dephase_top_left(&s13_b)
+        ));
     }
 
     #[test]
@@ -1030,7 +1038,9 @@ mod tests {
         let all_zeros: Mat6 = std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
 
         // Non-bijection [0; 6] must never certify F_6 ~ all-ones.
-        assert!(!verify_dephased_permutation_witness(&f6, &all_ones, [0; 6], [0; 6]));
+        assert!(!verify_dephased_permutation_witness(
+            &f6, &all_ones, [0; 6], [0; 6]
+        ));
         // Out-of-bounds row/col permutation must return false without panicking.
         assert!(!verify_dephased_permutation_witness(
             &f6,
@@ -1062,7 +1072,8 @@ mod tests {
     }
 
     #[test]
-    fn negative_control_7_exhaustive_ft_and_dephased_target_reject_non_unimodular_and_non_dephased() {
+    fn negative_control_7_exhaustive_ft_and_dephased_target_reject_non_unimodular_and_non_dephased()
+    {
         let f6 = f6_matrix();
         // Exact Challenger counterexample: row 0 = 1s, col 0 (i > 0) = 2, interior = (1/2) * F_6.
         let half = rq(1, 2);
@@ -1078,16 +1089,25 @@ mod tests {
             })
         });
         assert!(exhaustive_ft_matches(&non_unimodular).is_empty());
-        assert!(!is_monomially_equivalent_to_dephased_target(&non_unimodular, &f6));
+        assert!(!is_monomially_equivalent_to_dephased_target(
+            &non_unimodular,
+            &f6
+        ));
 
         // Mutated target[0][0] = 999 (neither unimodular nor dephased) must return false.
         let mut mutated_999 = f6.clone();
         mutated_999[0][0] = Cyc24::from_int(999);
-        assert!(!is_monomially_equivalent_to_dephased_target(&f6, &mutated_999));
+        assert!(!is_monomially_equivalent_to_dephased_target(
+            &f6,
+            &mutated_999
+        ));
 
         // Unimodular but non-dephased target (target[1][0] = omega != 1) must return false.
         let mut non_dephased = f6.clone();
         non_dephased[1][0] = Cyc24::zeta3();
-        assert!(!is_monomially_equivalent_to_dephased_target(&f6, &non_dephased));
+        assert!(!is_monomially_equivalent_to_dephased_target(
+            &f6,
+            &non_dephased
+        ));
     }
 }

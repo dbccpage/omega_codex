@@ -58,9 +58,7 @@ pub struct FramePotentialReport {
     pub accepted: bool,
 }
 
-pub fn certify_frame_potential(
-    options: FrameCheckOptions,
-) -> Result<FramePotentialReport, String> {
+pub fn certify_frame_potential(options: FrameCheckOptions) -> Result<FramePotentialReport, String> {
     let mut bases = [
         identity_basis(),
         fourier_basis(0),
@@ -76,10 +74,7 @@ pub fn certify_frame_potential(
     let orthonormal = bases_are_orthonormal(&bases)?;
     let total = total_potential(&bases)?;
     let ideal = BigRational::from_integer((BASIS_COUNT * (DIMENSION + BASIS_COUNT - 1)).into());
-    let welch = BigRational::new(
-        (2 * 24 * 24).into(),
-        (DIMENSION * (DIMENSION + 1)).into(),
-    );
+    let welch = BigRational::new((2 * 24 * 24).into(), (DIMENSION * (DIMENSION + 1)).into());
     let defect = &total - &ideal;
     let welch_bound_satisfied = total >= welch;
     let nonexistence_established = false;

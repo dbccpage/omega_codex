@@ -68,8 +68,8 @@ pub(crate) fn detect_lfs_pointer_file(path: &Path) -> Result<Option<LfsPointer>,
     if meta.len() > 1024 {
         return Ok(None);
     }
-    let bytes = std::fs::read(path)
-        .map_err(|err| format!("failed to read {}: {err}", path.display()))?;
+    let bytes =
+        std::fs::read(path).map_err(|err| format!("failed to read {}: {err}", path.display()))?;
     Ok(parse_lfs_pointer(&bytes))
 }
 
@@ -153,7 +153,9 @@ fn validate_zip_member_name(name: &str) -> Result<(), String> {
         return Err(format!("ZIP member name contains NUL byte: {name:?}"));
     }
     if name.starts_with('/') || name.starts_with('\\') || name.contains('\\') {
-        return Err(format!("ZIP member path rejected (absolute or backslash): {name}"));
+        return Err(format!(
+            "ZIP member path rejected (absolute or backslash): {name}"
+        ));
     }
     for component in name.split('/') {
         if component == ".." {
@@ -258,9 +260,7 @@ fn parse_central_directory(
             .checked_add(30)
             .map_or(true, |end| end > total_len)
         {
-            return Err(format!(
-                "ZIP local header offset out of bounds for {name}"
-            ));
+            return Err(format!("ZIP local header offset out of bounds for {name}"));
         }
         if index.contains_key(&name) {
             return Err(format!("duplicate ZIP member name: {name}"));
@@ -289,10 +289,7 @@ fn parse_central_directory(
     Ok((entries, index))
 }
 
-fn decompress_entry_payload(
-    entry: &ZipEntry,
-    comp_data: &[u8],
-) -> Result<Vec<u8>, String> {
+fn decompress_entry_payload(entry: &ZipEntry, comp_data: &[u8]) -> Result<Vec<u8>, String> {
     if comp_data.len() as u64 != entry.comp_size {
         return Err(format!(
             "ZIP member {} compressed length mismatch: got {}, expected {}",
@@ -356,8 +353,7 @@ impl<'a> ZipBytesArchive<'a> {
         let cd_slice = bytes
             .get(cd_start..cd_end)
             .ok_or_else(|| "ZIP central directory out of bounds".to_string())?;
-        let (entries, index) =
-            parse_central_directory(cd_slice, eocd.total_entries, total_len)?;
+        let (entries, index) = parse_central_directory(cd_slice, eocd.total_entries, total_len)?;
         Ok(Self {
             bytes,
             entries,
@@ -528,7 +524,10 @@ impl ZipFileArchive {
             .map_err(|err| format!("failed to stat ZIP {}: {err}", path.display()))?
             .len();
         if file_len < 22 {
-            return Err(format!("ZIP {} too small ({file_len} bytes)", path.display()));
+            return Err(format!(
+                "ZIP {} too small ({file_len} bytes)",
+                path.display()
+            ));
         }
         let tail_len = file_len.min(65_557) as usize;
         let tail_off = file_len - tail_len as u64;
@@ -545,10 +544,12 @@ impl ZipFileArchive {
         #[cfg(not(any(unix, windows)))]
         let cd_res = read_file_exact_at(&file, &io_lock, &mut cd_bytes, eocd.cd_offset);
         cd_res.map_err(|err| {
-            format!("failed reading central directory of {}: {err}", path.display())
+            format!(
+                "failed reading central directory of {}: {err}",
+                path.display()
+            )
         })?;
-        let (entries, index) =
-            parse_central_directory(&cd_bytes, eocd.total_entries, file_len)?;
+        let (entries, index) = parse_central_directory(&cd_bytes, eocd.total_entries, file_len)?;
         Ok(Self {
             file,
             #[cfg(not(any(unix, windows)))]
@@ -589,7 +590,10 @@ impl ZipFileArchive {
             .checked_add(entry.comp_size)
             .ok_or_else(|| format!("ZIP payload overflow for {}", entry.name))?;
         if data_end > self.file_len {
-            return Err(format!("ZIP member {} payload extends past EOF", entry.name));
+            return Err(format!(
+                "ZIP member {} payload extends past EOF",
+                entry.name
+            ));
         }
         let mut comp = vec![0u8; entry.comp_size as usize];
         self.read_at_exact(&mut comp, data_start)
@@ -656,39 +660,62 @@ pub(crate) fn parse_npy_i64_2d(bytes: &[u8]) -> Result<(usize, usize, Vec<i64>),
 /// The v1.0 header is a Python dictionary literal. Consume each key and value once
 /// so a repeated dtype, storage order, or shape cannot override its checked value.
 fn parse_npy_header(header: &str) -> Result<(usize, usize), String> {
-    let mut fields = header.trim().strip_prefix('{').and_then(|s| s.strip_suffix('}'))
-        .ok_or("expected an NPY header dictionary")?.trim();
+    let mut fields = header
+        .trim()
+        .strip_prefix('{')
+        .and_then(|s| s.strip_suffix('}'))
+        .ok_or("expected an NPY header dictionary")?
+        .trim();
     let mut dtype_seen = false;
     let mut order_seen = false;
     let mut shape = None;
     while !fields.is_empty() {
-        let (key, value) = fields.split_once(':').ok_or("expected an NPY key and value")?;
+        let (key, value) = fields
+            .split_once(':')
+            .ok_or("expected an NPY key and value")?;
         let value = value.trim_start();
         let rest = match key.trim() {
             "'descr'" | "\"descr\"" if !dtype_seen => {
                 dtype_seen = true;
-                value.strip_prefix("'<i8'").or_else(|| value.strip_prefix("\"<i8\""))
+                value
+                    .strip_prefix("'<i8'")
+                    .or_else(|| value.strip_prefix("\"<i8\""))
                     .ok_or("expected NPY dtype <i8")?
             }
             "'fortran_order'" | "\"fortran_order\"" if !order_seen => {
                 order_seen = true;
-                value.strip_prefix("False").ok_or("expected row-major NPY array")?
+                value
+                    .strip_prefix("False")
+                    .ok_or("expected row-major NPY array")?
             }
             "'shape'" | "\"shape\"" if shape.is_none() => {
-                let (dims, rest) = value.strip_prefix('(').and_then(|s| s.split_once(')'))
+                let (dims, rest) = value
+                    .strip_prefix('(')
+                    .and_then(|s| s.split_once(')'))
                     .ok_or("expected a shape tuple")?;
                 let dims = dims.trim_end();
-                let (rows, cols) = dims.strip_suffix(',').unwrap_or(dims)
-                    .split_once(',').ok_or("expected a two-dimensional shape")?;
-                shape = Some((rows.trim().parse().map_err(|_| "invalid NPY row count")?,
-                              cols.trim().parse().map_err(|_| "invalid NPY column count")?));
+                let (rows, cols) = dims
+                    .strip_suffix(',')
+                    .unwrap_or(dims)
+                    .split_once(',')
+                    .ok_or("expected a two-dimensional shape")?;
+                shape = Some((
+                    rows.trim().parse().map_err(|_| "invalid NPY row count")?,
+                    cols.trim()
+                        .parse()
+                        .map_err(|_| "invalid NPY column count")?,
+                ));
                 rest
             }
             key => return Err(format!("unexpected or repeated NPY key {key}")),
         };
         let rest = rest.trim_start();
-        fields = if rest.is_empty() { rest } else {
-            rest.strip_prefix(',').ok_or("expected a comma after NPY value")?.trim_start()
+        fields = if rest.is_empty() {
+            rest
+        } else {
+            rest.strip_prefix(',')
+                .ok_or("expected a comma after NPY value")?
+                .trim_start()
         };
     }
     if !dtype_seen || !order_seen {
@@ -850,8 +877,8 @@ pub(crate) fn parse_decimal_rational(raw: &str) -> Result<BigRational, String> {
             "decimal exponent magnitude {abs_exp} exceeds maximum {MAX_DECIMAL_EXP} in {raw:?}"
         ));
     }
-    let exp_u32 = u32::try_from(abs_exp)
-        .map_err(|_| "decimal exponent out of u32 range".to_string())?;
+    let exp_u32 =
+        u32::try_from(abs_exp).map_err(|_| "decimal exponent out of u32 range".to_string())?;
     if total_exp >= 0 {
         let factor = BigInt::from(10u32).pow(exp_u32);
         Ok(BigRational::from_integer(num * factor))
@@ -1037,12 +1064,16 @@ impl<'a> JsonParser<'a> {
                             let code = self.parse_hex4()?;
                             if (0xD800..=0xDBFF).contains(&code) {
                                 if self.bytes.get(self.pos..self.pos + 2) != Some(b"\\u") {
-                                    return Err("unpaired UTF-16 high surrogate in JSON string".to_string());
+                                    return Err(
+                                        "unpaired UTF-16 high surrogate in JSON string".to_string()
+                                    );
                                 }
                                 self.pos += 2;
                                 let low = self.parse_hex4()?;
                                 if !(0xDC00..=0xDFFF).contains(&low) {
-                                    return Err("invalid UTF-16 low surrogate in JSON string".to_string());
+                                    return Err(
+                                        "invalid UTF-16 low surrogate in JSON string".to_string()
+                                    );
                                 }
                                 let scalar = 0x10000
                                     + (((code as u32 - 0xD800) << 10) | (low as u32 - 0xDC00));
@@ -1050,8 +1081,9 @@ impl<'a> JsonParser<'a> {
                                     .ok_or_else(|| "invalid Unicode scalar value".to_string())?;
                                 out.push(ch);
                             } else {
-                                let ch = char::from_u32(code as u32)
-                                    .ok_or_else(|| "invalid \\u escape in JSON string".to_string())?;
+                                let ch = char::from_u32(code as u32).ok_or_else(|| {
+                                    "invalid \\u escape in JSON string".to_string()
+                                })?;
                                 out.push(ch);
                             }
                         }
@@ -1083,8 +1115,8 @@ impl<'a> JsonParser<'a> {
             .bytes
             .get(self.pos..self.pos + 4)
             .ok_or_else(|| "truncated \\u escape in JSON string".to_string())?;
-        let text = std::str::from_utf8(slice)
-            .map_err(|_| "invalid bytes in \\u escape".to_string())?;
+        let text =
+            std::str::from_utf8(slice).map_err(|_| "invalid bytes in \\u escape".to_string())?;
         self.pos += 4;
         u16::from_str_radix(text, 16)
             .map_err(|err| format!("invalid hex digits in \\u{text}: {err}"))
@@ -1112,7 +1144,9 @@ impl<'a> JsonParser<'a> {
         if self.peek() == Some(b'.') {
             self.pos += 1;
             if !matches!(self.peek(), Some(b'0'..=b'9')) {
-                return Err(format!("missing fractional digits in JSON number at offset {start}"));
+                return Err(format!(
+                    "missing fractional digits in JSON number at offset {start}"
+                ));
             }
             while matches!(self.peek(), Some(b'0'..=b'9')) {
                 self.pos += 1;
@@ -1124,7 +1158,9 @@ impl<'a> JsonParser<'a> {
                 self.pos += 1;
             }
             if !matches!(self.peek(), Some(b'0'..=b'9')) {
-                return Err(format!("missing exponent digits in JSON number at offset {start}"));
+                return Err(format!(
+                    "missing exponent digits in JSON number at offset {start}"
+                ));
             }
             while matches!(self.peek(), Some(b'0'..=b'9')) {
                 self.pos += 1;
@@ -1251,10 +1287,20 @@ mod tests {
             out.extend_from_slice(&0u16.to_le_bytes());
             out.extend_from_slice(&(if use_data_desc { 0u32 } else { crc32 }).to_le_bytes());
             out.extend_from_slice(
-                &(if use_data_desc { 0u32 } else { comp.len() as u32 }).to_le_bytes(),
+                &(if use_data_desc {
+                    0u32
+                } else {
+                    comp.len() as u32
+                })
+                .to_le_bytes(),
             );
             out.extend_from_slice(
-                &(if use_data_desc { 0u32 } else { payload.len() as u32 }).to_le_bytes(),
+                &(if use_data_desc {
+                    0u32
+                } else {
+                    payload.len() as u32
+                })
+                .to_le_bytes(),
             );
             out.extend_from_slice(&(name_bytes.len() as u16).to_le_bytes());
             out.extend_from_slice(&0u16.to_le_bytes());
@@ -1342,7 +1388,10 @@ mod tests {
             r#"{{"huge": {huge}, "neg": -1180591620717411303424, "dec": 0.9999985, "s": "a\nb\u0041", "arr": [true, false, null]}}"#
         );
         let parsed = parse_json(doc.as_bytes()).expect("valid JSON");
-        assert_eq!(parsed.get("huge").unwrap().as_bigint().unwrap().to_string(), huge);
+        assert_eq!(
+            parsed.get("huge").unwrap().as_bigint().unwrap().to_string(),
+            huge
+        );
         assert_eq!(
             parsed.get("neg").unwrap().as_i128().unwrap(),
             -(1i128 << 70)
@@ -1357,12 +1406,30 @@ mod tests {
 
     #[test]
     fn signed_floor_ceil_and_sqrt_match_exact_math() {
-        assert_eq!(div_floor_bigint(&BigInt::from(-7), &BigInt::from(3)), BigInt::from(-3));
-        assert_eq!(div_ceil_bigint(&BigInt::from(-7), &BigInt::from(3)), BigInt::from(-2));
-        assert_eq!(div_floor_bigint(&BigInt::from(7), &BigInt::from(-3)), BigInt::from(-3));
-        assert_eq!(div_ceil_bigint(&BigInt::from(7), &BigInt::from(-3)), BigInt::from(-2));
-        assert_eq!(rounddiv_bigint(&BigInt::from(-3), &BigInt::from(2)), BigInt::from(-1));
-        assert_eq!(rounddiv_bigint(&BigInt::from(-5), &BigInt::from(2)), BigInt::from(-2));
+        assert_eq!(
+            div_floor_bigint(&BigInt::from(-7), &BigInt::from(3)),
+            BigInt::from(-3)
+        );
+        assert_eq!(
+            div_ceil_bigint(&BigInt::from(-7), &BigInt::from(3)),
+            BigInt::from(-2)
+        );
+        assert_eq!(
+            div_floor_bigint(&BigInt::from(7), &BigInt::from(-3)),
+            BigInt::from(-3)
+        );
+        assert_eq!(
+            div_ceil_bigint(&BigInt::from(7), &BigInt::from(-3)),
+            BigInt::from(-2)
+        );
+        assert_eq!(
+            rounddiv_bigint(&BigInt::from(-3), &BigInt::from(2)),
+            BigInt::from(-1)
+        );
+        assert_eq!(
+            rounddiv_bigint(&BigInt::from(-5), &BigInt::from(2)),
+            BigInt::from(-2)
+        );
         assert_eq!(ceil_sqrt_u128(7_390_742_780_757_377), 85_969_430);
         assert_eq!(ceil_sqrt_u128(11_706_681_243_552_381), 108_197_418);
         assert_eq!(isqrt_u128(u128::MAX), (1u128 << 64) - 1);

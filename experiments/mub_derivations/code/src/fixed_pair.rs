@@ -276,13 +276,13 @@ pub fn verify_fixed_pair_bytes(
     let arch_i_pos = extract_string_pair(archived_indep_ep, "positive_minor")?;
     let arch_i_neg = extract_string_pair(archived_indep_ep, "negative_minor")?;
 
-    let independent_audit_matches_archived =
-        format_ratio(&indep_nonext.cofactor_norm_sq.lo) == arch_i_norm2[0]
-            && format_ratio(&indep_nonext.cofactor_norm_sq.hi) == arch_i_norm2[1]
-            && format_ratio(&indep_nonext.positive_minor.lo) == arch_i_pos[0]
-            && format_ratio(&indep_nonext.positive_minor.hi) == arch_i_pos[1]
-            && format_ratio(&indep_nonext.negative_minor.lo) == arch_i_neg[0]
-            && format_ratio(&indep_nonext.negative_minor.hi) == arch_i_neg[1];
+    let independent_audit_matches_archived = format_ratio(&indep_nonext.cofactor_norm_sq.lo)
+        == arch_i_norm2[0]
+        && format_ratio(&indep_nonext.cofactor_norm_sq.hi) == arch_i_norm2[1]
+        && format_ratio(&indep_nonext.positive_minor.lo) == arch_i_pos[0]
+        && format_ratio(&indep_nonext.positive_minor.hi) == arch_i_pos[1]
+        && format_ratio(&indep_nonext.negative_minor.lo) == arch_i_neg[0]
+        && format_ratio(&indep_nonext.negative_minor.hi) == arch_i_neg[1];
     if !independent_audit_matches_archived {
         return Err(
             "independent C+Cj dyadic 2^100 endpoints differ from verification-rev1.json"
@@ -299,10 +299,7 @@ pub fn verify_fixed_pair_bytes(
         let s24 = Box24::scale();
         let p_lo = BigRational::new(p_box.lo.clone(), s24.clone());
         let p_hi = BigRational::new(p_box.hi.clone(), s24);
-        Ok(outer_lo < p_lo
-            && p_hi < outer_hi
-            && outer_lo < i_iv.lo
-            && i_iv.hi < outer_hi)
+        Ok(outer_lo < p_lo && p_hi < outer_hi && outer_lo < i_iv.lo && i_iv.hi < outer_hi)
     };
     let strict_paper_enclosures_hold = check_outer(
         "first_axis_cofactor_norm_squared",
@@ -393,7 +390,10 @@ fn parse_python_center_list(source: &str) -> Result<[i64; 20], String> {
         nums.push(v);
     }
     if nums.len() != 20 {
-        return Err(format!("parsed {} CENTER integers, expected 20", nums.len()));
+        return Err(format!(
+            "parsed {} CENTER integers, expected 20",
+            nums.len()
+        ));
     }
     let mut out = [0i64; 20];
     out.copy_from_slice(&nums);
@@ -415,7 +415,10 @@ impl QSqrt3 {
         Self(r, BigRational::zero())
     }
     fn from_int(v: i64) -> Self {
-        Self(BigRational::from_integer(BigInt::from(v)), BigRational::zero())
+        Self(
+            BigRational::from_integer(BigInt::from(v)),
+            BigRational::zero(),
+        )
     }
     fn add(&self, other: &Self) -> Self {
         Self(&self.0 + &other.0, &self.1 + &other.1)
@@ -443,12 +446,8 @@ impl QSqrt3 {
 
 type QuatQ3 = [QSqrt3; 4];
 
-const HAMILTON_SIGNS: [[i64; 4]; 4] = [
-    [1, 1, 1, 1],
-    [1, -1, 1, -1],
-    [1, -1, -1, 1],
-    [1, 1, -1, -1],
-];
+const HAMILTON_SIGNS: [[i64; 4]; 4] =
+    [[1, 1, 1, 1], [1, -1, 1, -1], [1, -1, -1, 1], [1, 1, -1, -1]];
 
 fn qq3_zero() -> QuatQ3 {
     [
@@ -540,7 +539,12 @@ fn run_independent_check_pair(
     bases.push(ident);
 
     let omega: [QuatQ3; 3] = [
-        [QSqrt3::from_int(2), QSqrt3::zero(), QSqrt3::zero(), QSqrt3::zero()],
+        [
+            QSqrt3::from_int(2),
+            QSqrt3::zero(),
+            QSqrt3::zero(),
+            QSqrt3::zero(),
+        ],
         [
             QSqrt3::from_int(-1),
             QSqrt3(BigRational::zero(), BigRational::one()),
@@ -685,7 +689,10 @@ fn run_independent_check_pair(
             }
         }
         vals.push(qq3_dot(&at_c, &at_c).add(&QSqrt3::from_int(-target)));
-        let row: Vec<QSqrt3> = dirs.iter().map(|d| qq3_dot(&at_c, d).scale_int(2)).collect();
+        let row: Vec<QSqrt3> = dirs
+            .iter()
+            .map(|d| qq3_dot(&at_c, d).scale_int(2))
+            .collect();
         jacobian.push(row);
         let mut h = BigRational::zero();
         for u in &dirs {
@@ -896,7 +903,12 @@ fn run_primary_nonextension(
         let powers: [[Box24; 4]; 3] = [
             e[0].clone(),
             [half.neg(), sn.neg(), Box24::from_int(0), Box24::from_int(0)],
-            [half.neg(), sn.clone(), Box24::from_int(0), Box24::from_int(0)],
+            [
+                half.neg(),
+                sn.clone(),
+                Box24::from_int(0),
+                Box24::from_int(0),
+            ],
         ];
         let mut z: Vec<[Box24; 4]> = Vec::with_capacity(6);
         for r in 0..3 {
@@ -986,7 +998,10 @@ struct RatInterval {
 
 impl RatInterval {
     fn fixed(q: BigRational) -> Self {
-        Self { lo: q.clone(), hi: q }
+        Self {
+            lo: q.clone(),
+            hi: q,
+        }
     }
     fn from_int(v: i64) -> Self {
         Self::fixed(BigRational::from_integer(BigInt::from(v)))
@@ -1018,9 +1033,7 @@ impl RatInterval {
         }
         let d = BigInt::one() << 100usize;
         let d2 = &d * &d;
-        let floor_sqrt = |x: &BigRational| -> BigInt {
-            ((x.numer() * &d2) / x.denom()).sqrt()
-        };
+        let floor_sqrt = |x: &BigRational| -> BigInt { ((x.numer() * &d2) / x.denom()).sqrt() };
         let lo = BigRational::new(floor_sqrt(&self.lo), d.clone());
         let hi = BigRational::new(floor_sqrt(&self.hi) + BigInt::one(), d);
         Ok(Self { lo, hi })
@@ -1210,11 +1223,7 @@ fn run_independent_ccj_audit(center: &[i64; 20]) -> Result<IndependentCcjOut, St
                 &conj_phase[(t + c) % 3],
                 &conj_phase[(4 * t + 2 * c) % 3],
             ];
-            let a = h_sum(&[
-                h_mul(p[0], &w[0]),
-                h_mul(p[1], &w[2]),
-                h_mul(p[2], &w[4]),
-            ]);
+            let a = h_sum(&[h_mul(p[0], &w[0]), h_mul(p[1], &w[2]), h_mul(p[2], &w[4])]);
             let ec = h_conj(&e[t]);
             let b = h_sum(&[
                 h_mul(&h_mul(&ec, p[0]), &w[1]),

@@ -56,9 +56,7 @@ use crate::family_bounds::chart::{
 use crate::family_bounds::fixed_int::{
     dot_z, norm2_z, omega_roots, pd_pivots, scale_bigint, Jet2, Jet3, ScaleR, ScaleZ, I256, U256,
 };
-use crate::family_bounds::gram::{
-    replay_factor_gz_bytes, verify_gram_gz_bytes, MonoKey,
-};
+use crate::family_bounds::gram::{replay_factor_gz_bytes, verify_gram_gz_bytes, MonoKey};
 use crate::family_bounds::maximum::centered_caps_frames;
 
 pub(crate) const FAMILY_MINIMUM_ZIP_SHA256: &str =
@@ -147,18 +145,21 @@ fn rat_pow(x: &BigRational, exp: usize) -> BigRational {
 fn atanbox(x: &BigRational, m: usize) -> (BigRational, BigRational) {
     let mut s = BigRational::zero();
     for k in 0..m {
-        let term = rat_pow(x, 2 * k + 1)
-            / BigRational::from_integer(BigInt::from((2 * k + 1) as u64));
+        let term =
+            rat_pow(x, 2 * k + 1) / BigRational::from_integer(BigInt::from((2 * k + 1) as u64));
         if k % 2 == 0 {
             s += term;
         } else {
             s -= term;
         }
     }
-    let last = rat_pow(x, 2 * m + 1)
-        / BigRational::from_integer(BigInt::from((2 * m + 1) as u64));
+    let last = rat_pow(x, 2 * m + 1) / BigRational::from_integer(BigInt::from((2 * m + 1) as u64));
     let nxt = if m % 2 == 0 { &s + &last } else { &s - &last };
-    if s <= nxt { (s, nxt) } else { (nxt, s) }
+    if s <= nxt {
+        (s, nxt)
+    } else {
+        (nxt, s)
+    }
 }
 
 fn trigbox(x: &BigRational, odd: bool) -> (BigRational, BigRational) {
@@ -205,7 +206,8 @@ pub(crate) fn verify_stage_f2_chart() -> Result<(), String> {
     let a_c = BigRational::new(BigInt::from(9), BigInt::from(8));
     let delta = &rmax - BigRational::one();
     let one_p_a = BigRational::one() + &a_c;
-    if &a_c * &a_c
+    if &a_c
+        * &a_c
         * (BigRational::from_integer(BigInt::from(4))
             - BigRational::from_integer(BigInt::from(2)) * &one_p_a * &delta)
         <= BigRational::from_integer(BigInt::from(4))
@@ -288,8 +290,7 @@ fn jet2_expi(e: Jet2) -> Result<Jet2, String> {
     );
     let mut f = e;
     f.c[0] = ScaleZ::ZERO;
-    let series = Jet2::term(ScaleZ::ONE, 0)
-        + f.scale(ScaleZ::IMAG)
+    let series = Jet2::term(ScaleZ::ONE, 0) + f.scale(ScaleZ::IMAG)
         - (f * f).div_real(ScaleR::from_int(2))?;
     Ok(series.scale(factor))
 }
@@ -378,7 +379,10 @@ fn verify_stage_f3_local_family(narrow: &LocalStationaryBox) -> Result<(), Strin
     let tol45 = I256::from_bigint(&(scale_bigint() / BigInt::from(10u32).pow(45)))?;
     for r in 0..18 {
         for c in 0..6 {
-            for cut in [rows[r][c].c[0].r - base[r][c].r, rows[r][c].c[0].i - base[r][c].i] {
+            for cut in [
+                rows[r][c].c[0].r - base[r][c].r,
+                rows[r][c].c[0].i - base[r][c].i,
+            ] {
                 if !cut.contains_zero() || cut.hi.sub_val(cut.lo) >= tol45 {
                     return Err("verify_local_family jet constant term mismatch".to_string());
                 }
@@ -417,14 +421,24 @@ fn verify_stage_f3_local_family(narrow: &LocalStationaryBox) -> Result<(), Strin
     let four = ScaleR::from_int(4);
     let lam = ScaleR::from_ratio_i128(1, 50)?;
     let axis_pairs: [(usize, ScaleZ); 10] = [
-        (0, ScaleZ::ONE), (0, ScaleZ::IMAG),
-        (1, ScaleZ::ONE), (1, ScaleZ::IMAG),
-        (3, ScaleZ::ONE), (3, ScaleZ::IMAG),
-        (4, ScaleZ::ONE), (4, ScaleZ::IMAG),
-        (5, ScaleZ::ONE), (5, ScaleZ::IMAG),
+        (0, ScaleZ::ONE),
+        (0, ScaleZ::IMAG),
+        (1, ScaleZ::ONE),
+        (1, ScaleZ::IMAG),
+        (3, ScaleZ::ONE),
+        (3, ScaleZ::IMAG),
+        (4, ScaleZ::ONE),
+        (4, ScaleZ::IMAG),
+        (5, ScaleZ::ONE),
+        (5, ScaleZ::IMAG),
     ];
 
-    for seed in [v_seed, partner(&v_seed), swap(&v_seed), partner(&swap(&v_seed))] {
+    for seed in [
+        v_seed,
+        partner(&v_seed),
+        swap(&v_seed),
+        partner(&swap(&v_seed)),
+    ] {
         let p = seed[2];
         let p_abs2 = p.abs2();
         let mut x = [ScaleZ::ZERO; 6];
@@ -537,7 +551,10 @@ fn refine_cubic_roots_35(
     let three_z = ScaleZ::from_int(3, 0);
     let two_z = ScaleZ::from_int(2, 0);
     for (idx, (seed, old)) in proposals.iter().zip(coarse.iter()).enumerate() {
-        let mut z = ScaleZ::new(ScaleR::from_rational(&seed.0)?, ScaleR::from_rational(&seed.1)?);
+        let mut z = ScaleZ::new(
+            ScaleR::from_rational(&seed.0)?,
+            ScaleR::from_rational(&seed.1)?,
+        );
         let poly = |t: ScaleZ| -> ScaleZ { ((t - a) * t + a.conj()) * t - ScaleZ::ONE };
         let deriv = |t: ScaleZ| -> ScaleZ { (three_z * t - two_z * a) * t + a.conj() };
         for _ in 0..4 {
@@ -616,7 +633,9 @@ fn verify_one_disk_node(
     let base = f2 * f2 + ScaleR::from_int(18) * f2 - ScaleR::from_int(27);
     let c_disc = ScaleR::from_int(8) * (a_z * a_z * a_z).r;
     if !(base + c_disc).hi.is_negative() || !(base - c_disc).hi.is_negative() {
-        return Err(format!("disk node {prefix} outside cubic discriminant domain"));
+        return Err(format!(
+            "disk node {prefix} outside cubic discriminant domain"
+        ));
     }
 
     let parse_triple = |key: &str| -> Result<[(BigRational, BigRational); 3], String> {
@@ -758,8 +777,16 @@ fn disk_capture(
         let mut m0 = 0i128;
         let mut m1 = 0i128;
         for (a, b) in [(0, 0), (1, 0), (0, 1), (1, 1)] {
-            let (c0, c1) =
-                pair_search(2 * ii + a, 2 * jj + b, sd * 2, depth + 1, limit, ax, ay, cache)?;
+            let (c0, c1) = pair_search(
+                2 * ii + a,
+                2 * jj + b,
+                sd * 2,
+                depth + 1,
+                limit,
+                ax,
+                ay,
+                cache,
+            )?;
             m0 = m0.max(c0);
             m1 = m1.max(c1);
         }
@@ -817,8 +844,9 @@ fn verify_stage_f4_disk(
 
     // Parallel replay of all 190 inner-disk Gram cards!
     let next_n = AtomicUsize::new(0);
-    let out_nodes: Vec<Mutex<Option<Result<((BigRational, BigRational), BigRational, String), String>>>> =
-        (0..node_folders.len()).map(|_| Mutex::new(None)).collect();
+    let out_nodes: Vec<
+        Mutex<Option<Result<((BigRational, BigRational), BigRational, String), String>>>,
+    > = (0..node_folders.len()).map(|_| Mutex::new(None)).collect();
     let workers = worker_count();
     std::thread::scope(|s| {
         for _ in 0..workers {
@@ -1103,8 +1131,7 @@ fn centered_caps_matrices(
         let d2 = p0[12][12].max_abs().to_bigint()
             + BigInt::from(2u32) * p0[13][12].max_abs().to_bigint()
             + p0[13][13].max_abs().to_bigint();
-        let bound = energy.hi_rational()
-            + width * width * BigRational::new(d2, scale_bigint());
+        let bound = energy.hi_rational() + width * width * BigRational::new(d2, scale_bigint());
         if bound >= lim_172 {
             return Err("centered_caps Ebox Taylor remainder >= 0.172".to_string());
         }
@@ -1298,7 +1325,8 @@ pub(crate) fn verify_stage_f6_and_f7(
         * &two_h
         * &two_h;
     let near_exterior_lower = min_card_lower.unwrap() - &interp_err;
-    if near_exterior_lower <= strict_target() || near_exterior_lower <= narrow.agreement.hi_rational()
+    if near_exterior_lower <= strict_target()
+        || near_exterior_lower <= narrow.agreement.hi_rational()
     {
         return Err(format!(
             "Stage F6 near_exterior_lower {near_exterior_lower} <= STRICT/stationary_hi"
@@ -1339,7 +1367,8 @@ pub(crate) fn verify_stage_f6_and_f7(
     for row in &cfg.rows {
         let mut c = [ScaleZ::ZERO; 6];
         for i in 0..6 {
-            c[i] = ScaleZ::from_int(row.clock_ray[i].0, row.clock_ray[i].1).checked_div_real(q_r)?;
+            c[i] =
+                ScaleZ::from_int(row.clock_ray[i].0, row.clock_ray[i].1).checked_div_real(q_r)?;
         }
         let cc = dot_z(&c, &c).r;
         let mut found = Vec::new();
@@ -1358,9 +1387,8 @@ pub(crate) fn verify_stage_f6_and_f7(
         matches.push(found[0]);
     }
     matches.sort_unstable();
-    let expected_matches: Vec<(usize, usize)> = (0..4)
-        .flat_map(|i| (0..3).map(move |k| (i, k)))
-        .collect();
+    let expected_matches: Vec<(usize, usize)> =
+        (0..4).flat_map(|i| (0..3).map(move |k| (i, k))).collect();
     if matches != expected_matches {
         return Err("Stage F7 join_caps 12-ray bijection mismatch".to_string());
     }
@@ -1402,7 +1430,9 @@ pub(crate) fn verify_stage_f6_and_f7(
         }
     }
     if controls != 90 {
-        return Err(format!("Stage F7 expected 90 basis controls, got {controls}"));
+        return Err(format!(
+            "Stage F7 expected 90 basis controls, got {controls}"
+        ));
     }
 
     // Also run replay_5000::join_caps 36 clock-translate verification!
@@ -1488,7 +1518,11 @@ fn verify_origin_gauge_transfer() -> Result<(), String> {
             for j in 0..6 {
                 m[i][j] = if i < 3 {
                     let idx = (j + 6 - i) % 3;
-                    if j < 3 { A[idx] } else { c[idx] }
+                    if j < 3 {
+                        A[idx]
+                    } else {
+                        c[idx]
+                    }
                 } else {
                     let idx = (i + 6 - j) % 3;
                     if j < 3 {
@@ -1576,12 +1610,11 @@ fn outer_remove_cached(c: Cell, cache: &mut HashMap<Cell, bool>) -> bool {
 
 fn cell_inside_near(c: Cell) -> bool {
     let near = near_halfwidth_rat();
-    let max_num = c
-        .0
-        .abs()
-        .max(c.1.abs())
-        .max((c.0 + 1).abs())
-        .max((c.1 + 1).abs());
+    let max_num =
+        c.0.abs()
+            .max(c.1.abs())
+            .max((c.0 + 1).abs())
+            .max((c.1 + 1).abs());
     BigRational::new(BigInt::from(max_num), BigInt::from(c.2)) <= near
 }
 
@@ -1715,8 +1748,9 @@ pub(crate) fn verify_chart_vertices_batch(
         return Ok(Vec::new());
     }
     let next_v = AtomicUsize::new(0);
-    let out_slots: Vec<Mutex<Option<Result<((BigRational, BigRational), BigRational, String), String>>>> =
-        (0..todo.len()).map(|_| Mutex::new(None)).collect();
+    let out_slots: Vec<
+        Mutex<Option<Result<((BigRational, BigRational), BigRational, String), String>>>,
+    > = (0..todo.len()).map(|_| Mutex::new(None)).collect();
     let workers = worker_count();
     let v_base = "2026-11-30/MUB6-family-floor/chart/vertices";
 
@@ -1728,32 +1762,33 @@ pub(crate) fn verify_chart_vertices_batch(
                     break;
                 }
                 let (ref u, ref v) = todo[idx];
-                let res = (|| -> Result<((BigRational, BigRational), BigRational, String), String> {
-                    let folder = format_vertex_folder(u, v);
-                    let fac_path = format!("{v_base}/{folder}/factor.json.gz");
-                    let rec_path = format!("{v_base}/{folder}/receipt.json");
-                    let fac_raw = archive.read_member(&fac_path)?;
-                    let rec_raw = archive.read_member(&rec_path)?;
-                    let saved = parse_json(&rec_raw)?;
-                    let saved_lower = saved.get("lower")?.as_exact_rational()?;
-                    let saved_card = saved.get("card")?.as_str()?;
+                let res =
+                    (|| -> Result<((BigRational, BigRational), BigRational, String), String> {
+                        let folder = format_vertex_folder(u, v);
+                        let fac_path = format!("{v_base}/{folder}/factor.json.gz");
+                        let rec_path = format!("{v_base}/{folder}/receipt.json");
+                        let fac_raw = archive.read_member(&fac_path)?;
+                        let rec_raw = archive.read_member(&rec_path)?;
+                        let saved = parse_json(&rec_raw)?;
+                        let saved_lower = saved.get("lower")?.as_exact_rational()?;
+                        let saved_card = saved.get("card")?.as_str()?;
 
-                    let perturb = if idx == 0 { perturb_first } else { None };
-                    let fresh = replay_factor_gz_bytes(&fac_raw, exact_clock, perturb)?;
-                    if fresh.uv[0] != *u || fresh.uv[1] != *v {
-                        return Err(format!("vertex {folder} uv mismatch"));
-                    }
-                    if fresh.card_sha256 != saved_card {
-                        return Err(format!("vertex {folder} factor.json.gz sha256 mismatch"));
-                    }
-                    if fresh.lower != saved_lower {
-                        return Err(format!(
-                            "vertex {folder} replayed lower {} != stored receipt {}",
-                            fresh.lower, saved_lower
-                        ));
-                    }
-                    Ok(((u.clone(), v.clone()), fresh.lower, fresh.card_sha256))
-                })();
+                        let perturb = if idx == 0 { perturb_first } else { None };
+                        let fresh = replay_factor_gz_bytes(&fac_raw, exact_clock, perturb)?;
+                        if fresh.uv[0] != *u || fresh.uv[1] != *v {
+                            return Err(format!("vertex {folder} uv mismatch"));
+                        }
+                        if fresh.card_sha256 != saved_card {
+                            return Err(format!("vertex {folder} factor.json.gz sha256 mismatch"));
+                        }
+                        if fresh.lower != saved_lower {
+                            return Err(format!(
+                                "vertex {folder} replayed lower {} != stored receipt {}",
+                                fresh.lower, saved_lower
+                            ));
+                        }
+                        Ok(((u.clone(), v.clone()), fresh.lower, fresh.card_sha256))
+                    })();
                 *out_slots[idx].lock().expect("lock") = Some(res);
             });
         }
@@ -1869,10 +1904,7 @@ fn verify_stage_f8_refinement_chain(
                     let c = row.cell;
                     let mut vmin: Option<&BigRational> = None;
                     for pt in cell_vertices(c) {
-                        let lo = &known
-                            .get(&pt)
-                            .ok_or("outer-128 missing vertex lower")?
-                            .0;
+                        let lo = &known.get(&pt).ok_or("outer-128 missing vertex lower")?.0;
                         vmin = Some(match vmin {
                             None => lo,
                             Some(p) => p.min(lo),
@@ -1882,7 +1914,9 @@ fn verify_stage_f8_refinement_chain(
                     if row.vertex_min.as_ref() != Some(vmin) {
                         return Err(format!("outer-128 vertex_min mismatch on {c:?}"));
                     }
-                    let depth = row.derivative_depth.ok_or("outer-128 missing derivative_depth")?;
+                    let depth = row
+                        .derivative_depth
+                        .ok_or("outer-128 missing derivative_depth")?;
                     let boxes: Vec<Cell> = match depth {
                         0 => vec![c],
                         1 => cell_kids(c).to_vec(),
@@ -1899,10 +1933,8 @@ fn verify_stage_f8_refinement_chain(
                         return Err(format!("outer-128 derivatives mismatch on {c:?}"));
                     }
                     let d_sq = BigInt::from(c.2) * BigInt::from(c.2);
-                    let interp = BigRational::new(
-                        BigInt::from(fresh_d[0] + fresh_d[1]),
-                        &eight_q * d_sq,
-                    );
+                    let interp =
+                        BigRational::new(BigInt::from(fresh_d[0] + fresh_d[1]), &eight_q * d_sq);
                     let lo = vmin - interp;
                     if lo != row.lower {
                         return Err(format!("outer-128 lower mismatch on {c:?}"));
@@ -1915,7 +1947,10 @@ fn verify_stage_f8_refinement_chain(
     });
     let mut base_min_lower: Option<BigRational> = None;
     for slot in base_lowers {
-        let lo = slot.into_inner().expect("unlock").ok_or("missing base leaf")??;
+        let lo = slot
+            .into_inner()
+            .expect("unlock")
+            .ok_or("missing base leaf")??;
         base_min_lower = Some(match base_min_lower {
             None => lo,
             Some(prev) => prev.min(lo),
@@ -2158,12 +2193,11 @@ pub(crate) fn verify_terminal_open_cells(terminal_cells: &[Cell]) -> Result<BigR
                 "Stage F8 terminal open cell {c:?} lies outside [-1/5000, +1/5000]^2"
             ));
         }
-        let max_num = c
-            .0
-            .abs()
-            .max(c.1.abs())
-            .max((c.0 + 1).abs())
-            .max((c.1 + 1).abs());
+        let max_num =
+            c.0.abs()
+                .max(c.1.abs())
+                .max((c.0 + 1).abs())
+                .max((c.1 + 1).abs());
         let coord = BigRational::new(BigInt::from(max_num), BigInt::from(c.2));
         if coord > largest_coord {
             largest_coord = coord;
@@ -2190,13 +2224,13 @@ pub(crate) fn verify_family_minimum_from_zip(
     let clk_rays: [[ScaleZ; 6]; 18] = clk_vec
         .try_into()
         .map_err(|_| "Stage F1 clock len mismatch".to_string())?;
-    let tight_raw =
-        archive.read_member("2026-11-30/MUB6-alpha1-global/gram/tight-gram.json.gz")?;
+    let tight_raw = archive.read_member("2026-11-30/MUB6-alpha1-global/gram/tight-gram.json.gz")?;
     let tight_res = verify_gram_gz_bytes::<
         fn(&mut HashMap<(MonoKey, MonoKey), ScaleZ>) -> Result<(), String>,
     >(&tight_raw, &clk_rays, None, 0)?;
     let tight_lower = parse_decimal_rational(&tight_res.pure_state_lower_decimal)?;
-    let cutoff = parse_decimal_rational("17.0791133989")? / BigRational::from_integer(BigInt::from(100));
+    let cutoff =
+        parse_decimal_rational("17.0791133989")? / BigRational::from_integer(BigInt::from(100));
     let nar_lo = core.narrow.agreement.lo_rational();
     let nar_hi = core.narrow.agreement.hi_rational();
     let bracket_tol = BigRational::new(BigInt::from(81), BigInt::from(10u64).pow(17));
@@ -2213,8 +2247,13 @@ pub(crate) fn verify_family_minimum_from_zip(
     verify_stage_f3_local_family(&core.narrow)?;
 
     // Stage F4: Inner closed disk |alpha|^2 <= 49/64 (190 vertex Gram cards + 117 proved disk cells)
-    let (disk_vertex_count, disk_proved_cells, disk_unresolved_cells, disk_radius_squared, disk_lower) =
-        verify_stage_f4_disk(archive, &nar_hi, mutations.tamper_disk_node_lower)?;
+    let (
+        disk_vertex_count,
+        disk_proved_cells,
+        disk_unresolved_cells,
+        disk_radius_squared,
+        disk_lower,
+    ) = verify_stage_f4_disk(archive, &nar_hi, mutations.tamper_disk_node_lower)?;
 
     // Stage F5: Centered local caps on [-1/5000, +1/5000]^2 (zero-float uniform integer weights)
     verify_stage_f5_centered_caps(&core.narrow)?;

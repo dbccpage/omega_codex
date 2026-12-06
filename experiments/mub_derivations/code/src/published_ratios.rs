@@ -20,8 +20,7 @@ use crate::isolated_wall::{
     Q_EXACT_GZ_SHA256, Q_EXACT_JSON_SHA256,
 };
 
-pub const V13_ZIP_SHA256: &str =
-    "57fe9a425ce49ac5519b7f460a0dbfd533e40d50541ec15561bfc3e38d177e63";
+pub const V13_ZIP_SHA256: &str = "57fe9a425ce49ac5519b7f460a0dbfd533e40d50541ec15561bfc3e38d177e63";
 pub const BASELINE_V1_ZIP_SHA256: &str =
     "e5f90a3af5b504e7bd13fb7588c038b5d8b78487f2ae07c6c83c9eddfd49f75f";
 pub const CHECK_MARGIN_EXACT_SHA256: &str =
@@ -196,12 +195,11 @@ pub fn verify_s_matrix_ratios(
         }
     }
 
-    let (worst_margin, worst_diag, worst_row) = worst.ok_or(
-        PublishedRatioError::NonSquareOrWrongShape {
+    let (worst_margin, worst_diag, worst_row) =
+        worst.ok_or(PublishedRatioError::NonSquareOrWrongShape {
             expected_rows: 1,
             actual_rows: 0,
-        },
-    )?;
+        })?;
 
     let (strictly_above_bracket_lo, strictly_below_bracket_hi) = ratio_in_open_bracket(
         &worst_margin,
@@ -328,8 +326,8 @@ pub fn verify_published_ratios_from_evidence_dir(
 
     let qa = parse_q_artifact_bytes(&q_json_bytes).map_err(map_wall_error)?;
     let pw = parse_psd_witness_bytes(&psd_bytes).map_err(map_wall_error)?;
-    let s_mat =
-        compute_packed_congruence_s(441, PUBLISHED_ROWS, &qa.tri, &pw.w_mat).map_err(map_wall_error)?;
+    let s_mat = compute_packed_congruence_s(441, PUBLISHED_ROWS, &qa.tri, &pw.w_mat)
+        .map_err(map_wall_error)?;
     verify_s_matrix_ratios(&s_mat, Some(PUBLISHED_WORST_ROW))
 }
 
@@ -423,8 +421,8 @@ pub(crate) fn verify_published_ratios_from_v13_bytes(
 
     let qa = parse_q_artifact_bytes(&q_json_bytes).map_err(map_wall_error)?;
     let pw = parse_psd_witness_bytes(&psd_bytes).map_err(map_wall_error)?;
-    let s_mat =
-        compute_packed_congruence_s(441, PUBLISHED_ROWS, &qa.tri, &pw.w_mat).map_err(map_wall_error)?;
+    let s_mat = compute_packed_congruence_s(441, PUBLISHED_ROWS, &qa.tri, &pw.w_mat)
+        .map_err(map_wall_error)?;
     verify_s_matrix_ratios(&s_mat, Some(PUBLISHED_WORST_ROW))
 }
 

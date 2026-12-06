@@ -231,8 +231,8 @@ pub fn verify_circle_pairs_custody(circle_pairs_dir: &Path) -> Result<usize, Str
     let mut verified = 0usize;
     for &(fname, expected) in &CIRCLE_PAIRS_EXPECTED_SHA256 {
         let p = circle_pairs_dir.join(fname);
-        let bytes = std::fs::read(&p)
-            .map_err(|err| format!("failed to read {}: {err}", p.display()))?;
+        let bytes =
+            std::fs::read(&p).map_err(|err| format!("failed to read {}: {err}", p.display()))?;
         let actual = sha256_hex(&bytes);
         if actual != expected {
             return Err(format!(
@@ -275,7 +275,11 @@ fn zz241(k: i64) -> u64 {
 }
 
 fn mod241_neg(x: u64) -> u64 {
-    if x == 0 { 0 } else { P241 - (x % P241) }
+    if x == 0 {
+        0
+    } else {
+        P241 - (x % P241)
+    }
 }
 
 fn mod241_circle(m: u8, l: u8, s: i8, phase: usize, sg: i64) -> ([u64; 6], [u64; 6]) {
@@ -609,7 +613,11 @@ pub fn verify_circles_mod241(
                         .iter()
                         .map(|&(i, j)| {
                             let prod = (tr[i] * tr[j]) % P241;
-                            if i == j { prod } else { (2 * prod) % P241 }
+                            if i == j {
+                                prod
+                            } else {
+                                (2 * prod) % P241
+                            }
                         })
                         .collect();
                     let trace2 = mod241_in_rowspace(&tr2, &rref2, &p2);
@@ -629,9 +637,8 @@ pub fn verify_circles_mod241(
                                     if val != 0 {
                                         let mut tri = [i, j, k];
                                         tri.sort_unstable();
-                                        let slot = lookup3[tri[0] * n_vars * n_vars
-                                            + tri[1] * n_vars
-                                            + tri[2]];
+                                        let slot = lookup3
+                                            [tri[0] * n_vars * n_vars + tri[1] * n_vars + tri[2]];
                                         mac[dst_r][slot] = val;
                                     }
                                 }
@@ -658,7 +665,8 @@ pub fn verify_circles_mod241(
                         (None, None, None)
                     };
 
-                    if p2.len() == mon2.len() || cubic_rank == cubic_needed && cubic_rank.is_some() {
+                    if p2.len() == mon2.len() || cubic_rank == cubic_needed && cubic_rank.is_some()
+                    {
                         certified_points += 1;
                     }
                     if u_exp == 0 && v_exp == 0 && p1.len() == 20 && p2.len() == 36 {
@@ -791,18 +799,19 @@ pub fn verify_exact_gram_identities() -> Result<GramIdentitiesReport, String> {
             // Row-phase factors for ray m (for m=1, u_1 = i*u and conj(u_1) = -i*conj(u)).
             let h0 = f;
             let h1_u = if m == 0 { Z24Int::ONE } else { ii }; // multiplies u
-            let h2_ubar = if m == 0 {
-                w
-            } else {
-                w.mul(ii.neg()?)?
-            }; // multiplies conj(u)
+            let h2_ubar = if m == 0 { w } else { w.mul(ii.neg()?)? }; // multiplies conj(u)
 
             // Scaled by sqrt(2):
             // r=0 (term 0): a0 = 0, b0 = sqrt(2)*p_minus*h0, c0 = sqrt(2)*p_plus*h0
             // r=1 (term 1): a1 = s*i*h1_u, b1 = i*p_minus*h1_u, c1 = -i*p_plus*h1_u
             // r=2 (term 2): a2 = s*i*h2_ubar, b2 = -i*p_minus*h2_ubar, c2 = i*p_plus*h2_ubar
             let row_specs: [(usize, Z24Int, Z24Int, Z24Int); 3] = [
-                (0, Z24Int::ZERO, root2.mul(p_minus)?.mul(h0)?, root2.mul(p_plus)?.mul(h0)?),
+                (
+                    0,
+                    Z24Int::ZERO,
+                    root2.mul(p_minus)?.mul(h0)?,
+                    root2.mul(p_plus)?.mul(h0)?,
+                ),
                 (
                     1,
                     ii.scale(s_i64)?.mul(h1_u)?,
@@ -874,7 +883,8 @@ pub fn verify_exact_gram_identities() -> Result<GramIdentitiesReport, String> {
                 for j in 0..4 {
                     let mut acc = Z24Int::ZERO;
                     for col in 0..12 {
-                        acc = acc.add(a_coeff[p][i][col].mul(a_coeff[q][j][col].conj(&powers)?)?)?;
+                        acc =
+                            acc.add(a_coeff[p][i][col].mul(a_coeff[q][j][col].conj(&powers)?)?)?;
                     }
                     out[i][j] = acc;
                 }
@@ -1137,7 +1147,12 @@ fn build_v_eq_iu_bra_box24(l: u8, sign: i8, u_box: &CBox24) -> Result<[[CBox24; 
     let v_box = cb_mul(&ii, u_box);
     let r01 = build_ray(0, u_box);
     let r23 = build_ray(1, &v_box);
-    Ok([r01[0].clone(), r01[1].clone(), r23[0].clone(), r23[1].clone()])
+    Ok([
+        r01[0].clone(),
+        r01[1].clone(),
+        r23[0].clone(),
+        r23[1].clone(),
+    ])
 }
 
 /// Round a `4x12` `Box24` bra enclosure to scale `S = 10^14` and return `(A_0, delta_round_frob)`
@@ -1161,9 +1176,7 @@ fn round_bra_box24_with_exact_err(
                 let e2 = (&b_bi * &d_bi - &iv.hi * &s_bi).abs();
                 let emax = e1.max(e2);
                 sum_sq_sd += &emax * &emax;
-                vals[comp] = b_bi
-                    .to_i128()
-                    .ok_or("i128 overflow in round_bra_box24")?;
+                vals[comp] = b_bi.to_i128().ok_or("i128 overflow in round_bra_box24")?;
             }
             mat.set(r, c, vals[0], vals[1]);
         }
@@ -1204,67 +1217,85 @@ pub fn verify_circles_trace_discrete(all_24: bool) -> Result<CirclesDiscreteTrac
             let meas_ref = &meas;
             let s_ref = &s_bi;
             let eighth_ref = &lower_eighth;
-            handles.push(scope.spawn(move || -> Result<Vec<DiscreteCirclePhaseCase>, String> {
-                let mut local = Vec::with_capacity(chunk.len());
-                for &(l, sign, h) in chunk {
-                    let bra_box = build_v_eq_iu_bra_box24(l, sign, &roots_ref[h])?;
-                    let (a_mat, round_err) = round_bra_box24_with_exact_err(&bra_box)?;
-                    // Verify round_err < 20/S (matching verify_circle_trace.py delta = 20).
-                    let delta_cap = BigRational::new(BigInt::from(20), s_ref.clone());
-                    if round_err >= delta_cap {
-                        return Err(format!(
-                            "discrete phase ({l},{sign},{h}) bra rounding error {} >= 20/S",
-                            format_ratio(&round_err)
-                        ));
+            handles.push(
+                scope.spawn(move || -> Result<Vec<DiscreteCirclePhaseCase>, String> {
+                    let mut local = Vec::with_capacity(chunk.len());
+                    for &(l, sign, h) in chunk {
+                        let bra_box = build_v_eq_iu_bra_box24(l, sign, &roots_ref[h])?;
+                        let (a_mat, round_err) = round_bra_box24_with_exact_err(&bra_box)?;
+                        // Verify round_err < 20/S (matching verify_circle_trace.py delta = 20).
+                        let delta_cap = BigRational::new(BigInt::from(20), s_ref.clone());
+                        if round_err >= delta_cap {
+                            return Err(format!(
+                                "discrete phase ({l},{sign},{h}) bra rounding error {} >= 20/S",
+                                format_ratio(&round_err)
+                            ));
+                        }
+                        let (w_prop, pa_prop) = propose_kernel_and_pinv_s(&a_mat)?;
+                        let w_cert =
+                            certify_kernel_with_proposals_s(&a_mat, 20, w_prop, &pa_prop, true)?;
+                        let h_mat = form_unbiasedness_h_s(&w_cert.basis, meas_ref)?;
+                        let dh = dh_bound_noah_s(w_cert.error, w_cert.norm_upper)?;
+                        let rows = select_rows_zero_float(&h_mat)?;
+                        if rows.len() != 16 {
+                            return Err(format!(
+                                "discrete phase ({l},{sign},{h}) expected rank 16, got {}",
+                                rows.len()
+                            ));
+                        }
+                        let h_sel = h_mat.select_rows(&rows)?;
+                        let (v_prop, ph_prop) = propose_kernel_and_pinv_s(&h_sel)?;
+                        let v_cert =
+                            certify_kernel_with_proposals_s(&h_sel, dh, v_prop, &ph_prop, true)?;
+                        let t_cov = trace_covector_s(&w_cert.basis, &v_cert.basis)?;
+                        let dt = dt_bound_noah_s(
+                            w_cert.error,
+                            w_cert.norm_upper,
+                            v_cert.error,
+                            v_cert.norm_upper,
+                        )?;
+                        let q_raw = build_pluecker_q_raw_s(&v_cert.basis)?;
+                        let q_cub = scale_q_raw_to_cubic_s(&q_raw, 12)?;
+                        let dq_cub = dq_cubic_bound_noah_s(v_cert.error, v_cert.norm_upper, 78)?;
+                        let l_prop = propose_cubic_l_s(&t_cov, &q_cub, 12)?;
+                        let cub =
+                            certify_cubic_with_l_s(&t_cov, &q_cub, &l_prop, 12, dt, dq_cub, 1, 8)?;
+                        let cube_rat =
+                            BigRational::new(BigInt::from(cub.cube_upper_scaled), s_ref.clone());
+                        let margin = eighth_ref - &cube_rat;
+                        local.push(DiscreteCirclePhaseCase {
+                            l,
+                            sign,
+                            phase: h,
+                            k_dim: 12,
+                            ew: format_ratio(&BigRational::new(
+                                BigInt::from(w_cert.error),
+                                s_ref.clone(),
+                            )),
+                            ev: format_ratio(&BigRational::new(
+                                BigInt::from(v_cert.error),
+                                s_ref.clone(),
+                            )),
+                            dt: format_ratio(&BigRational::new(BigInt::from(dt), s_ref.clone())),
+                            dq: format_ratio(&BigRational::new(
+                                BigInt::from(dq_cub),
+                                s_ref.clone(),
+                            )),
+                            multiplier_norm: format_ratio(&BigRational::new(
+                                BigInt::from(cub.multiplier_norm),
+                                s_ref.clone(),
+                            )),
+                            residual: format_ratio(&BigRational::new(
+                                BigInt::from(cub.residual),
+                                s_ref.clone(),
+                            )),
+                            cube_upper: format_ratio(&cube_rat),
+                            strict_margin: format_ratio(&margin),
+                        });
                     }
-                    let (w_prop, pa_prop) = propose_kernel_and_pinv_s(&a_mat)?;
-                    let w_cert = certify_kernel_with_proposals_s(&a_mat, 20, w_prop, &pa_prop, true)?;
-                    let h_mat = form_unbiasedness_h_s(&w_cert.basis, meas_ref)?;
-                    let dh = dh_bound_noah_s(w_cert.error, w_cert.norm_upper)?;
-                    let rows = select_rows_zero_float(&h_mat)?;
-                    if rows.len() != 16 {
-                        return Err(format!(
-                            "discrete phase ({l},{sign},{h}) expected rank 16, got {}",
-                            rows.len()
-                        ));
-                    }
-                    let h_sel = h_mat.select_rows(&rows)?;
-                    let (v_prop, ph_prop) = propose_kernel_and_pinv_s(&h_sel)?;
-                    let v_cert = certify_kernel_with_proposals_s(&h_sel, dh, v_prop, &ph_prop, true)?;
-                    let t_cov = trace_covector_s(&w_cert.basis, &v_cert.basis)?;
-                    let dt = dt_bound_noah_s(
-                        w_cert.error,
-                        w_cert.norm_upper,
-                        v_cert.error,
-                        v_cert.norm_upper,
-                    )?;
-                    let q_raw = build_pluecker_q_raw_s(&v_cert.basis)?;
-                    let q_cub = scale_q_raw_to_cubic_s(&q_raw, 12)?;
-                    let dq_cub = dq_cubic_bound_noah_s(v_cert.error, v_cert.norm_upper, 78)?;
-                    let l_prop = propose_cubic_l_s(&t_cov, &q_cub, 12)?;
-                    let cub = certify_cubic_with_l_s(&t_cov, &q_cub, &l_prop, 12, dt, dq_cub, 1, 8)?;
-                    let cube_rat = BigRational::new(BigInt::from(cub.cube_upper_scaled), s_ref.clone());
-                    let margin = eighth_ref - &cube_rat;
-                    local.push(DiscreteCirclePhaseCase {
-                        l,
-                        sign,
-                        phase: h,
-                        k_dim: 12,
-                        ew: format_ratio(&BigRational::new(BigInt::from(w_cert.error), s_ref.clone())),
-                        ev: format_ratio(&BigRational::new(BigInt::from(v_cert.error), s_ref.clone())),
-                        dt: format_ratio(&BigRational::new(BigInt::from(dt), s_ref.clone())),
-                        dq: format_ratio(&BigRational::new(BigInt::from(dq_cub), s_ref.clone())),
-                        multiplier_norm: format_ratio(&BigRational::new(
-                            BigInt::from(cub.multiplier_norm),
-                            s_ref.clone(),
-                        )),
-                        residual: format_ratio(&BigRational::new(BigInt::from(cub.residual), s_ref.clone())),
-                        cube_upper: format_ratio(&cube_rat),
-                        strict_margin: format_ratio(&margin),
-                    });
-                }
-                Ok(local)
-            }));
+                    Ok(local)
+                }),
+            );
         }
         let mut all = Vec::with_capacity(work.len());
         for h in handles {
@@ -1394,9 +1425,16 @@ pub fn certify_v_eq_iu_component(
         let (re, im) = w_mat.get(0, 0);
         w_mat.set(0, 0, re + S_SCALE / 10, im);
     }
-    let g_w = ceil_s(&exact_matmul_residual_upper_rat(&w_mat.adj()?, &w_mat, true)?);
+    let g_w = ceil_s(&exact_matmul_residual_upper_rat(
+        &w_mat.adj()?,
+        &w_mat,
+        true,
+    )?);
     if g_w >= one_hundredth {
-        return Err(format!("Stage 1 Gram defect g_W={} >= 1/100", format_ratio(&g_w)));
+        return Err(format!(
+            "Stage 1 Gram defect g_W={} >= 1/100",
+            format_ratio(&g_w)
+        ));
     }
     let w_norm = &one + &g_w;
     let p_a_bound = ceil_s(&if opts.use_conservative_constants {
@@ -1408,11 +1446,17 @@ pub fn certify_v_eq_iu_component(
     let rho_aw = ceil_s(&exact_matmul_residual_upper_rat(&a0_mat, &w_mat, false)?);
     let eta_a = ceil_s(&(&rho_ap + &delta_a_used * &p_a_bound));
     if eta_a >= one {
-        return Err(format!("Stage 1 invertibility eta_A={} >= 1", format_ratio(&eta_a)));
+        return Err(format!(
+            "Stage 1 invertibility eta_A={} >= 1",
+            format_ratio(&eta_a)
+        ));
     }
     let e_w = ceil_s(&((&p_a_bound * (&rho_aw + &delta_a_used * &w_norm)) / (&one - &eta_a)));
     if e_w >= one_tenth {
-        return Err(format!("Stage 1 kernel error e_W={} >= 1/10", format_ratio(&e_w)));
+        return Err(format!(
+            "Stage 1 kernel error e_W={} >= 1/10",
+            format_ratio(&e_w)
+        ));
     }
 
     // Stage 2: Exact unbiasedness operator H_20 (single nearest rounding!) & kernel V (28x12).
@@ -1443,9 +1487,16 @@ pub fn certify_v_eq_iu_component(
         let (re, im) = v_mat.get(0, 0);
         v_mat.set(0, 0, re + S_SCALE / 10, im);
     }
-    let g_v = ceil_s(&exact_matmul_residual_upper_rat(&v_mat.adj()?, &v_mat, true)?);
+    let g_v = ceil_s(&exact_matmul_residual_upper_rat(
+        &v_mat.adj()?,
+        &v_mat,
+        true,
+    )?);
     if g_v >= one_hundredth {
-        return Err(format!("Stage 2 Gram defect g_V={} >= 1/100", format_ratio(&g_v)));
+        return Err(format!(
+            "Stage 2 Gram defect g_V={} >= 1/100",
+            format_ratio(&g_v)
+        ));
     }
     let v_norm = &one + &g_v;
     let p_h_bound = ceil_s(&exact_frob_upper_rat(&ph_mat)?);
@@ -1453,11 +1504,17 @@ pub fn certify_v_eq_iu_component(
     let rho_hv = ceil_s(&exact_matmul_residual_upper_rat(&h_sel, &v_mat, false)?);
     let eta_h = ceil_s(&(&rho_hp + &d_h * &p_h_bound));
     if eta_h >= one {
-        return Err(format!("Stage 2 invertibility eta_H={} >= 1", format_ratio(&eta_h)));
+        return Err(format!(
+            "Stage 2 invertibility eta_H={} >= 1",
+            format_ratio(&eta_h)
+        ));
     }
     let e_v = ceil_s(&((&p_h_bound * (&rho_hv + &d_h * &v_norm)) / (&one - &eta_h)));
     if e_v >= one_tenth {
-        return Err(format!("Stage 2 kernel error e_V={} >= 1/10", format_ratio(&e_v)));
+        return Err(format!(
+            "Stage 2 kernel error e_V={} >= 1/10",
+            format_ratio(&e_v)
+        ));
     }
 
     // Stage 3: Exact trace covector T (1x12) & Plücker quadrics Q_cub (70x78) (single rounding!).
@@ -1468,8 +1525,7 @@ pub fn certify_v_eq_iu_component(
         BigRational::new(BigInt::from(3), BigInt::from(S_SCALE))
     };
     let d_t = ceil_s(
-        &(&three
-            * (&e_w * (&two * &w_norm + &e_w) * (&v_norm + &e_v) + &w_norm * &w_norm * &e_v)
+        &(&three * (&e_w * (&two * &w_norm + &e_w) * (&v_norm + &e_v) + &w_norm * &w_norm * &e_v)
             + d_t_round),
     );
     let two_d_t = &two * &d_t;

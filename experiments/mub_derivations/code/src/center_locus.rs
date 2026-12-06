@@ -137,20 +137,128 @@ pub(super) fn witness_delta() -> Cyc24 {
 
 pub(super) fn witness_state(first_offset: i64) -> [L1; 6] {
     let mut w0 = [
-        cyc8([(0, 1), (1, 3), (0, 1), (-2, 3), (1, 1), (-2, 3), (0, 1), (1, 3)]),
-        cyc8([(-1, 1), (1, 3), (0, 1), (1, 3), (0, 1), (1, 3), (0, 1), (-2, 3)]),
-        cyc8([(0, 1), (4, 3), (0, 1), (-2, 3), (0, 1), (-2, 3), (0, 1), (-2, 3)]),
-        cyc8([(0, 1), (0, 1), (0, 1), (0, 1), (-1, 1), (0, 1), (0, 1), (0, 1)]),
-        cyc8([(1, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]),
-        cyc8([(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]),
+        cyc8([
+            (0, 1),
+            (1, 3),
+            (0, 1),
+            (-2, 3),
+            (1, 1),
+            (-2, 3),
+            (0, 1),
+            (1, 3),
+        ]),
+        cyc8([
+            (-1, 1),
+            (1, 3),
+            (0, 1),
+            (1, 3),
+            (0, 1),
+            (1, 3),
+            (0, 1),
+            (-2, 3),
+        ]),
+        cyc8([
+            (0, 1),
+            (4, 3),
+            (0, 1),
+            (-2, 3),
+            (0, 1),
+            (-2, 3),
+            (0, 1),
+            (-2, 3),
+        ]),
+        cyc8([
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (-1, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+        ]),
+        cyc8([
+            (1, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+        ]),
+        cyc8([
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+        ]),
     ];
     let w1 = [
-        cyc8([(1, 5), (2, 5), (0, 1), (-1, 5), (-1, 5), (-1, 5), (0, 1), (-1, 5)]),
-        cyc8([(0, 1), (-1, 5), (0, 1), (2, 5), (1, 5), (2, 5), (0, 1), (-1, 5)]),
-        cyc8([(-1, 5), (-1, 5), (0, 1), (-1, 5), (0, 1), (-1, 5), (0, 1), (2, 5)]),
-        cyc8([(1, 5), (2, 5), (0, 1), (-1, 5), (-1, 5), (-1, 5), (0, 1), (-1, 5)]),
-        cyc8([(0, 1), (-1, 5), (0, 1), (2, 5), (1, 5), (2, 5), (0, 1), (-1, 5)]),
-        cyc8([(1, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]),
+        cyc8([
+            (1, 5),
+            (2, 5),
+            (0, 1),
+            (-1, 5),
+            (-1, 5),
+            (-1, 5),
+            (0, 1),
+            (-1, 5),
+        ]),
+        cyc8([
+            (0, 1),
+            (-1, 5),
+            (0, 1),
+            (2, 5),
+            (1, 5),
+            (2, 5),
+            (0, 1),
+            (-1, 5),
+        ]),
+        cyc8([
+            (-1, 5),
+            (-1, 5),
+            (0, 1),
+            (-1, 5),
+            (0, 1),
+            (-1, 5),
+            (0, 1),
+            (2, 5),
+        ]),
+        cyc8([
+            (1, 5),
+            (2, 5),
+            (0, 1),
+            (-1, 5),
+            (-1, 5),
+            (-1, 5),
+            (0, 1),
+            (-1, 5),
+        ]),
+        cyc8([
+            (0, 1),
+            (-1, 5),
+            (0, 1),
+            (2, 5),
+            (1, 5),
+            (2, 5),
+            (0, 1),
+            (-1, 5),
+        ]),
+        cyc8([
+            (1, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+            (0, 1),
+        ]),
     ];
     w0[0] = w0[0].add(&Cyc24::from_int(first_offset));
     let lam00 = surd(3192, -633, -326, 87, 50600);
@@ -175,7 +283,8 @@ pub(super) fn witness_state(first_offset: i64) -> [L1; 6] {
 fn matches_deposit(delta: &Cyc24, state: &[L1; 6]) -> bool {
     let mut expected = include_str!("../tests/fixtures/center_witness.txt").split_whitespace();
     let rows = std::iter::once(delta).chain(state.iter().flat_map(|z| [&z.p, &z.q]));
-    rows.flat_map(|row| &row.a).all(|r| expected.next() == Some(r.to_string().as_str()))
+    rows.flat_map(|row| &row.a)
+        .all(|r| expected.next() == Some(r.to_string().as_str()))
         && expected.next().is_none()
 }
 
@@ -254,7 +363,9 @@ struct Split {
 
 fn specialize(delta: &Cyc24, prime: u64) -> Result<Split, String> {
     if !is_prime(prime) || (prime - 1) % 24 != 0 {
-        return Err(format!("{prime} is not a split prime for the 24th cyclotomic"));
+        return Err(format!(
+            "{prime} is not a split prime for the 24th cyclotomic"
+        ));
     }
     let mut zeta = None;
     for candidate in 2..prime {
@@ -444,7 +555,12 @@ fn embed_state(state: &[L1; 6], split: &Split, prime: u64) -> Result<([u64; 6], 
     Ok((x, xb))
 }
 
-fn jet_at(state: &[L1; 6], delta: &Cyc24, prime: u64, omit_last_clock_class: bool) -> Result<JetCertificate, String> {
+fn jet_at(
+    state: &[L1; 6],
+    delta: &Cyc24,
+    prime: u64,
+    omit_last_clock_class: bool,
+) -> Result<JetCertificate, String> {
     let split = specialize(delta, prime)?;
     let (x, xb) = embed_state(state, &split, prime)?;
     let triples = monomials(3);
@@ -502,9 +618,7 @@ fn jet_at(state: &[L1; 6], delta: &Cyc24, prime: u64, omit_last_clock_class: boo
         let eval = |coords: &[u64; 6]| -> Vec<u64> {
             triples
                 .iter()
-                .map(|mono| {
-                    mono.iter().fold(1u64, |acc, &t| acc * coords[t] % prime)
-                })
+                .map(|mono| mono.iter().fold(1u64, |acc, &t| acc * coords[t] % prime))
                 .collect()
         };
         let f = eval(&y);
@@ -540,7 +654,12 @@ fn jet_at(state: &[L1; 6], delta: &Cyc24, prime: u64, omit_last_clock_class: boo
     })
 }
 
-fn locus_at(state: &[L1; 6], delta: &Cyc24, prime: u64, omit_last_cubic_point: bool) -> Result<LocusCertificate, String> {
+fn locus_at(
+    state: &[L1; 6],
+    delta: &Cyc24,
+    prime: u64,
+    omit_last_cubic_point: bool,
+) -> Result<LocusCertificate, String> {
     let split = specialize(delta, prime)?;
     let (x, xb) = embed_state(state, &split, prime)?;
     let mut points = Vec::new();
@@ -617,10 +736,18 @@ fn locus_at(state: &[L1; 6], delta: &Cyc24, prime: u64, omit_last_cubic_point: b
 /// and its radicand must match the deposited coefficients before reduction.
 pub fn certify_center_locus(options: CenterCheckOptions) -> Result<CenterReport, String> {
     let state = witness_state(i64::from(options.alter_first_coordinate));
-    certify_candidate(&state, options.omit_last_clock_class, options.omit_last_cubic_point)
+    certify_candidate(
+        &state,
+        options.omit_last_clock_class,
+        options.omit_last_cubic_point,
+    )
 }
 
-fn certify_candidate(state: &[L1; 6], omit_clock: bool, omit_point: bool) -> Result<CenterReport, String> {
+fn certify_candidate(
+    state: &[L1; 6],
+    omit_clock: bool,
+    omit_point: bool,
+) -> Result<CenterReport, String> {
     let delta = witness_delta();
     let mut jets = Vec::new();
     let mut loci = Vec::new();
@@ -629,7 +756,10 @@ fn certify_candidate(state: &[L1; 6], omit_clock: bool, omit_point: bool) -> Res
         loci.push(locus_at(state, &delta, prime, omit_point)?);
     }
     let ranks_match = jets.iter().all(|jet| {
-        jet.ray_count == 36 && jet.rows == CLOCK_CLASSES * JET_ROWS_PER_CLASS && jet.columns == 1048 && jet.rank == 132
+        jet.ray_count == 36
+            && jet.rows == CLOCK_CLASSES * JET_ROWS_PER_CLASS
+            && jet.columns == 1048
+            && jet.rank == 132
     }) && loci.iter().all(|locus| {
         locus.ray_count == 36
             && locus.cubic_eval_rank == 36
@@ -637,7 +767,10 @@ fn certify_candidate(state: &[L1; 6], omit_clock: bool, omit_point: bool) -> Res
             && locus.quartic_rank == 90
             && locus.quartic_ambient == 126
     });
-    let kernel_dimension = if jets.iter().all(|jet| jet.columns == 1048 && jet.rank == 132) {
+    let kernel_dimension = if jets
+        .iter()
+        .all(|jet| jet.columns == 1048 && jet.rank == 132)
+    {
         Some(1048 - 132)
     } else {
         None
@@ -663,7 +796,8 @@ mod tests {
         while cursor + 30 <= bytes.len() && &bytes[cursor..cursor + 4] == b"PK\x03\x04" {
             let flags = u16::from_le_bytes([bytes[cursor + 6], bytes[cursor + 7]]);
             let method = u16::from_le_bytes([bytes[cursor + 8], bytes[cursor + 9]]);
-            let compressed = u32::from_le_bytes(bytes[cursor + 18..cursor + 22].try_into().unwrap()) as usize;
+            let compressed =
+                u32::from_le_bytes(bytes[cursor + 18..cursor + 22].try_into().unwrap()) as usize;
             let name_len = u16::from_le_bytes([bytes[cursor + 26], bytes[cursor + 27]]) as usize;
             let extra_len = u16::from_le_bytes([bytes[cursor + 28], bytes[cursor + 29]]) as usize;
             let name_start = cursor + 30;
@@ -683,7 +817,9 @@ mod tests {
                     8 => {
                         let mut decoder = DeflateDecoder::new(&bytes[data_start..data_end]);
                         let mut inflated = Vec::new();
-                        decoder.read_to_end(&mut inflated).map_err(|err| err.to_string())?;
+                        decoder
+                            .read_to_end(&mut inflated)
+                            .map_err(|err| err.to_string())?;
                         inflated
                     }
                     other => return Err(format!("unsupported zip method {other}")),
@@ -699,11 +835,12 @@ mod tests {
 
     #[test]
     fn deposited_witness_member_has_the_recorded_digest() {
-        let path = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(
-            "../../../kits/one-equator-three-axes/proofs/T1-center-proof.zip",
-        );
-        let bytes = std::fs::read(&path).unwrap_or_else(|err| panic!("read {}: {err}", path.display()));
-        let digest = zip_member_sha256(&bytes, "input/mub6_t1_exact_attainment.py").expect("member");
+        let path = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+            .join("../../../kits/one-equator-three-axes/proofs/T1-center-proof.zip");
+        let bytes =
+            std::fs::read(&path).unwrap_or_else(|err| panic!("read {}: {err}", path.display()));
+        let digest =
+            zip_member_sha256(&bytes, "input/mub6_t1_exact_attainment.py").expect("member");
         assert_eq!(digest, WITNESS_MEMBER_SHA256);
     }
 
@@ -757,7 +894,10 @@ mod tests {
 
     #[test]
     fn selected_minor_uses_original_row_order() {
-        assert_eq!(minor_rank(&[vec![0, 1], vec![1, 0]], 1009).unwrap(), (2, 1008));
+        assert_eq!(
+            minor_rank(&[vec![0, 1], vec![1, 0]], 1009).unwrap(),
+            (2, 1008)
+        );
         assert_eq!(minor_rank(&[vec![0, 0], vec![2, 0]], 1009).unwrap(), (1, 2));
     }
 
