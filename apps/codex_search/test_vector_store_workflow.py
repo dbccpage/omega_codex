@@ -194,6 +194,41 @@ class VectorStoreDiscoveryAndCatalogTests(unittest.TestCase):
             self.assertIn("omega_codex/atlas/papers/000_genesis", index_md)
             self.assertIn("tfqm/atlas/archive/001_legacy", index_md)
 
+    def test_build_omega_markdown_discovers_atlas_papers_and_excludes_from_atlas(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            tmp_path = Path(tmp_dir)
+            repo_root = tmp_path / "repo"
+            papers_file = repo_root / "atlas" / "papers" / "000_genesis" / "sample.md"
+            atlas_file = repo_root / "atlas" / "README.md"
+            papers_file.parent.mkdir(parents=True, exist_ok=True)
+            papers_file.write_text("# Sample paper\n", encoding="utf-8")
+            atlas_file.write_text("# Atlas root\n", encoding="utf-8")
+
+            state_dir = tmp_path / "state"
+            gen_dir = tmp_path / "generated_md"
+            specs = (
+                ("omega_codex", repo_root, "atlas_archive", repo_root / "atlas" / "papers", frozenset({".md"}), "omega_codex", "omega_atlas_archive"),
+                ("omega_codex", repo_root, "atlas", repo_root / "atlas", frozenset({".md"}), "omega_codex", "omega_atlas"),
+            )
+            with (
+                patch.object(vsw, "REPO_ROOT", repo_root),
+                patch.object(vsw, "OMEGA_ATLAS_ARCHIVE", (repo_root / "atlas" / "papers").resolve()),
+                patch.object(vsw, "STATE_DIR", state_dir),
+                patch.object(vsw, "GENERATED_MD_DIR", gen_dir),
+                patch.object(vsw, "LOCAL_MANIFEST_PATH", state_dir / "local_corpus_manifest.json"),
+                patch.object(vsw, "ANA_LIBRARY_DIR", tmp_path / "no_ana"),
+                patch.object(vsw, "REPO_SECTION_SPECS", specs),
+                patch.object(vsw, "_get_git_head_sha_for", return_value="deadbeef"),
+            ):
+                ana_items, repo_items, summary = vsw.build_omega_markdown()
+
+            self.assertEqual(ana_items, [])
+            self.assertEqual(summary["repo_sections"]["omega_codex:atlas_archive"]["total"], 1)
+            self.assertEqual(summary["repo_sections"]["omega_codex:atlas"]["total"], 1)
+            by_sec = {it.attributes["section"]: it.attributes["repo_path"] for it in repo_items}
+            self.assertEqual(by_sec["atlas_archive"], "atlas/papers/000_genesis/sample.md")
+            self.assertEqual(by_sec["atlas"], "atlas/README.md")
+
 
 if __name__ == "__main__":
     unittest.main()
