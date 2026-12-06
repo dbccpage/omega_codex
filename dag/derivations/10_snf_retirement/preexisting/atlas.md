@@ -1,6 +1,6 @@
 # Preexisting atlas prose that states a simplex-normal-forms claim
 
-Searched `atlas/atlas.md` and `atlas/archive` markdown with ripgrep. A heading counts when its own prose states a simplex-normal-forms derivation-DAG claim (here, the `nf.classical.bcnf` v0 superkey criterion, the separate dependency-preservation failure, or the Heath lossless split). `atlas/atlas.md` has no such heading. No counted heading links a derivation-DAG node (`DER-`, `TFQ-`, `OWE-`, `IMG-`, or an id present in `dag/derivation_dag.json`).
+Searched `atlas/atlas.md` and `atlas/papers` markdown with ripgrep. A heading counts when its own prose states a simplex-normal-forms derivation-DAG claim (here, the `nf.classical.bcnf` v0 superkey criterion, the separate dependency-preservation failure, or the Heath lossless split). `atlas/atlas.md` has no such heading. No counted heading links a derivation-DAG node (`DER-`, `TFQ-`, `OWE-`, `IMG-`, or an id present in `dag/derivation_dag.json`).
 
 ## Closure has a certificate and a countermodel
 

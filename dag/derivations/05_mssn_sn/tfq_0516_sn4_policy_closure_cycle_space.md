@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim WDP-P000-009](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p000-009).
+[Eschaton claim WDP-P000-009](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#wdp-p000-009).
 
 S(4) applies a supplied pair-separation closure policy. The sealed source derives no object-language endogenous demand generator; under the declared policy, which reads admitted structure and automorphism orbits and issues one requirement per orbit, the fixed finite datum set reaches the all-pairs-separated fixpoint, and a closed run from an empty requirement store makes at most n(n−1)/2 rounds (closedRun_round_bound_from_empty). At that terminal state the active separation-demand set is empty, so W₄ = ∅ and s₄ = 0, while the retained history H₄ stays nonempty. A complete graph K_m records the separated pairs of m data; for m ≥ 1 it is connected with cycle-space dimension m(m−1)/2 − m + 1.
 
@@ -37,10 +37,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity`](../../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`](../../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Rounds.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
+- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Rounds.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the S(4) ledger or of K_m cycle-space dimension`
@@ -57,6 +57,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-537`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-537`
   - `external:sha256:2e70889e739a5d0f329fc639a8a0a4b2e80e6a83d5232a9f2e92ae029c31fcca:24-27`
   - `external:sha256:2e70889e739a5d0f329fc639a8a0a4b2e80e6a83d5232a9f2e92ae029c31fcca:35-37`

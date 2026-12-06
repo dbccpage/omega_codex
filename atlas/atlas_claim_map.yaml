@@ -118443,7 +118443,7 @@ atlas_passages:
     text: '[DER-10605](atlas_claim_ledger.md#der-10605) checks whether finite observations distinguish the declared capability
       profiles. [DER-10606](atlas_claim_ledger.md#der-10606) records identical verdicts on the 27-case Rust fixture under
       the shared schedule supplied by [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607)
-      checks the distinct-voice guard for correction. [Replay and source audit](archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md).'
+      checks the distinct-voice guard for correction. [Replay and source audit](papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md).'
   2117:
     section: Omega Engine evidence and resource contracts
     url: https://github.com/dbccpage/omega_codex/blob/3a3156419a79ff802a0ebe9df868294a55c50b33/atlas/atlas.md?plain=1#L2117

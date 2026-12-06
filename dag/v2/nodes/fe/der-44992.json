@@ -40,13 +40,13 @@
     {
       "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
       "kind": "local_disk",
-      "path": "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
+      "path": "atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "5e680291b8e15c555fe991d022158ab40ed8930aa8e2b9ecf9f07c1fb99cf9a0",
       "kind": "local_disk",
-      "path": "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md",
+      "path": "atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md",
       "role": "document_reference"
     }
   ],

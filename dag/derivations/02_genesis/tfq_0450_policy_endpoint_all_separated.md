@@ -33,7 +33,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Paper.lean::policy_terminal_separates`](../../../lean4/Imported/GenesisDerivation/Paper.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/closure.rs::the_fixpoint_is_empty_and_genesis_has_no_demand`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/closure.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs::the_fixpoint_is_empty_and_genesis_has_no_demand`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs)
 
 ---
 
@@ -48,4 +48,4 @@ In accordance with strict constructive principles:
 - **Cited Source Lines**:
   - [Source-edition lines 366–371](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L366-L371)
   - [Source-edition lines 370–371](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L370-L371)
-  - `atlas/archive/000_genesis/003_u1_genesis/lean4/axiom_report.txt:1042`
+  - `atlas/papers/000_genesis/003_u1_genesis/lean4/axiom_report.txt:1042`

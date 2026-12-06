@@ -1395,10 +1395,13 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
-        "experiments/mub_derivations/quantitative-gap/README.md"
+        "experiments/mub_derivations/quantitative-gap/README.md",
+        "experiments/mub_derivations/code/src/mub_gap_identities.rs",
+        "experiments/mub_derivations/quantitative-gap/slice_C_stall.md"
       ],
       "depends_on": [],
-      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/04_shorter_geometry.md"
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/04_shorter_geometry.md",
+      "boundary": "The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix. Rows 0 and 3 give three copies each of +1 and −1. This counterexample leaves the common-clock question for exact triples open."
     },
     {
       "id": "Q6-BOUND",
@@ -1412,14 +1415,27 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
-        "experiments/mub_derivations/quantitative-gap/README.md"
+        "experiments/mub_derivations/quantitative-gap/README.md",
+        "experiments/mub_derivations/lean4/MUB/ConditionalGap.lean",
+        "experiments/mub_derivations/quantitative-gap/slice_C_stall.md"
       ],
       "depends_on": [
         "Q6-REDUCE",
         "Q6-TRIPLES",
         "Q6-HEIGHT"
       ],
-      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/06_synthesis.md"
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/06_synthesis.md",
+      "source_interfaces": [
+        {
+          "path": "experiments/mub_derivations/lean4/MUB/ConditionalGap.lean",
+          "names": [
+            "exists_dev_gt_two_eta",
+            "conditional_gap"
+          ],
+          "role": "Lean proves the final implication for 126 rational readings with zero Gram defect and a supplied residual lower bound."
+        }
+      ],
+      "boundary": "A kernel proof for physical bases still requires a real-valued reading and a proof of its residual bound."
     },
     {
       "id": "Q6-WITNESS",

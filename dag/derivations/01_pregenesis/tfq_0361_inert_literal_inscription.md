@@ -8,7 +8,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-01](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-01).
+[Eschaton claim E-01](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#e-01).
 
 The derivation_dag.json node PG-INERT-DIAMOND records literal <> as supplied or mentioned text with no object-language meaning until a separate admission treats it as a datum. Opened Pre-Genesis paper.md section 1 and Genesis paper.md section 1 call that mark two host characters or one opaque lexer token, and they say an empty set or a singleton carrier does not follow. The finite statement still required is a typed host token for <> kept apart from an absent payload and from an empty word. This inventory does not build that token.
 
@@ -33,7 +33,7 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation`](../../code/lean4/)
-- [`missing declaration obligation: a literal inscription type in atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Paper.lean, which was opened and does not declare that token`](../../code/lean4/)
+- [`missing declaration obligation: a literal inscription type in atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean, which was opened and does not declare that token`](../../code/lean4/)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/GenesisConstruction.lean::literalRoot`](../../code/lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
@@ -41,7 +41,7 @@ In accordance with strict constructive principles:
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`](../../code/rust/src/)
 - [`external:sha256:2252c69f4bba9c28eb9ab8a435a9a62ed96fb8314f053e8de431be4b50ed2526::GenesisConstruction`](../../code/rust/src/)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/token.rs`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/token.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/token.rs`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/token.rs)
 
 ---
 

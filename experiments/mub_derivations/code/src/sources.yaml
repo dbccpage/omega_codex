@@ -108,6 +108,7 @@ groups:
     - "experiments/mub_derivations/code/src/jaswal_appendix_a2.rs"
     - "experiments/mub_derivations/code/src/local_witness.rs"
     - "experiments/mub_derivations/code/src/mub_cover.rs"
+    - "experiments/mub_derivations/code/src/mub_gap_identities.rs"
     - "experiments/mub_derivations/code/src/mub_invariant_systems.rs"
     - "experiments/mub_derivations/code/src/mub_math.rs"
     - "experiments/mub_derivations/code/src/mub_n6_cover.rs"

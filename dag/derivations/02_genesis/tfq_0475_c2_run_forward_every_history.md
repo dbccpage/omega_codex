@@ -56,6 +56,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:262`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:910-922`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:262`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:910-922`
   - `lean4/Imported/GenesisDerivation/SecondRun/Run.lean:276-280`

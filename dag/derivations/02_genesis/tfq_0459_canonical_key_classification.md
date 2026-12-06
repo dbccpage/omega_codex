@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/PaperWire.lean::portableBytes_injective`](../../../lean4/Imported/GenesisDerivation/PaperWire.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/canonical.rs::portable_key_v1`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/canonical.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/canonical.rs::portable_key_v1`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/canonical.rs)
 
 ---
 
@@ -52,4 +52,4 @@ In accordance with strict constructive principles:
 - **Cited Source Lines**:
   - [Source-edition lines 484–492](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L484-L492)
   - [Source-edition lines 508–521](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L508-L521)
-  - `atlas/archive/000_genesis/003_u1_genesis/code/fixtures/historical_claim_ledger.md:33`
+  - `atlas/papers/000_genesis/003_u1_genesis/code/fixtures/historical_claim_ledger.md:33`

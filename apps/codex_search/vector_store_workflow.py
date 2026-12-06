@@ -43,7 +43,7 @@ CORPUS_CHOICES = ("all", "literature", "ana_library", "omega_codex", "tfqm", "re
 ANA_LIBRARY_DIR = Path(r"C:\.ana\library")
 TFQM_REPO_ROOT = Path(r"C:\Users\a343o\source\repos\theory_of_finite_quantum_mechanics")
 
-OMEGA_ATLAS_ARCHIVE = (REPO_ROOT / "atlas" / "archive").resolve()
+OMEGA_ATLAS_ARCHIVE = (REPO_ROOT / "atlas" / "papers").resolve()
 TFQM_DAG_EDITION = REPO_ROOT / "dag" / "derivations" / "tfqm"
 TFQM_DERIVATIONS = TFQM_DAG_EDITION / "derivations"
 
@@ -52,7 +52,7 @@ REPO_SECTION_SPECS: tuple[tuple[str, Path, str, Path, frozenset[str], str, str],
     ("omega_codex", REPO_ROOT, "dag_derivations", REPO_ROOT / "dag" / "derivations", frozenset({".md", ".lean", ".rs"}), "omega_codex", "dag_derivations"),
     ("omega_codex", REPO_ROOT, "lean4", REPO_ROOT / "lean4", frozenset({".md", ".lean", ".rs"}), "omega_codex", "lean4"),
     ("omega_codex", REPO_ROOT, "code", REPO_ROOT / "code", frozenset({".md", ".lean", ".rs"}), "omega_codex", "code"),
-    ("omega_codex", REPO_ROOT, "atlas_archive", REPO_ROOT / "atlas" / "archive", frozenset({".md"}), "omega_codex", "omega_atlas_archive"),
+    ("omega_codex", REPO_ROOT, "atlas_archive", REPO_ROOT / "atlas" / "papers", frozenset({".md"}), "omega_codex", "omega_atlas_archive"),
     ("omega_codex", REPO_ROOT, "atlas", REPO_ROOT / "atlas", frozenset({".md"}), "omega_codex", "omega_atlas"),
     ("tfqm", TFQM_DAG_EDITION, "dag_derivations", TFQM_DERIVATIONS, frozenset({".md"}), "theory_of_finite_quantum_mechanics", "tfqm_dag_derivations"),
     ("tfqm", TFQM_REPO_ROOT, "atlas_archive", TFQM_REPO_ROOT / "atlas" / "archive", frozenset({".md"}), "theory_of_finite_quantum_mechanics", "tfqm_atlas_archive"),
@@ -1259,7 +1259,7 @@ def cmd_catalog(_args: argparse.Namespace) -> int:
         if r["section"] == "dag_derivations" and len(parts) >= 3:
             repo_subtrees[f"{prefix}/dag/derivations/{parts[2]}"] += 1
         elif r["section"] == "atlas_archive" and len(parts) >= 3:
-            repo_subtrees[f"{prefix}/atlas/archive/{parts[2]}"] += 1
+            repo_subtrees[f"{prefix}/{parts[0]}/{parts[1]}/{parts[2]}"] += 1
         elif r["section"] == "atlas" and len(parts) >= 2:
             repo_subtrees[f"{prefix}/atlas/{parts[1]}"] += 1
         elif r["section"] == "lean4" and len(parts) >= 2:

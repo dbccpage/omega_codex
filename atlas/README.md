@@ -10,11 +10,11 @@ To rebuild this edition and its offline ZIP from the repository root, run
 `python3 -B apps/codex_search/atlas/refresh_wall_atlas.py --zip omega-codex-wall-atlas.zip`.
 Use `--revision COMMIT` to select another committed DAG edition. The build uses Python, Git, Playwright with Chromium, and Inkscape.
 
-The [Genesis archive](archive/000_genesis/README.md) holds the Genesis monograph with its Pre-Genesis and S(n) sources. The education strands are [Pre-Genesis](../education/001_pregenesis/README.md), [S(n)](../education/002_sn/README.md), and [MSS-N](../education/003_mssn/README.md).
+The [Genesis archive](papers/000_genesis/README.md) holds the Genesis monograph with its Pre-Genesis and S(n) sources. The education strands are [Pre-Genesis](../education/001_pregenesis/README.md), [S(n)](../education/002_sn/README.md), and [MSS-N](../education/003_mssn/README.md).
 
-The [cognitive warfare and limits of knowing archive](archive/004_cognitive_warfare_and_limits_of_knowing/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](archive/005_local_green_global_red_lggr/) contains volumes I through VIII.
+The [cognitive warfare and limits of knowing archive](papers/004_cognitive_warfare_and_limits_of_knowing/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](papers/005_local_green_global_red_lggr/) contains volumes I through VIII.
 
-The [quantum mechanics and gravity archive](archive/006_quantum_mechanics_and_gravity/README.md) holds general relativity, the records on quantum waves computed exactly from classical action, the Majorana problem, and the meron, Hubbard and fermion sign-problem records. The [computation and information archive](archive/007_computation_and_information/README.md) holds the [From U0 to computation archive](archive/007_computation_and_information/000_from_u0_to_computation/README.md) and indexes the computation and information spine. The [proposal fidelity protocol archive](archive/008_proposal_fidelity_protocol/README.md) is the reading home for the deposited PFP research; the deposit stays in `experiments/pfp/`.
+The [quantum mechanics and gravity archive](papers/006_quantum_mechanics_and_gravity/README.md) holds general relativity, the records on quantum waves computed exactly from classical action, the Majorana problem, and the meron, Hubbard and fermion sign-problem records. The [computation and information archive](papers/007_computation_and_information/README.md) holds the [From U0 to computation archive](papers/007_computation_and_information/000_from_u0_to_computation/README.md) and indexes the computation and information spine. The [proposal fidelity protocol archive](papers/008_proposal_fidelity_protocol/README.md) is the reading home for the deposited PFP research; the deposit stays in `experiments/pfp/`.
 
 The integrated [TFQM book](atlas.md#tfqm-edition), [ledger](atlas_claim_ledger.md#tfqm-edition), and [change log](atlas_change_log.md#tfqm-edition) keep the landed text. The archive copies under `archive/tfqm/` are removed.
 
@@ -44,7 +44,7 @@ Regenerate or check via `python -I -X utf8 ops/dag_reports/build_atlas.py --writ
 
 ## Where the folders are
 
-On 2026-11-16 every study folder (`classical_action_waves`, `everett_mw`, `finite_carriers_to_born`, `finite_dynamics_and_action`, `finite_quantum_mechanics`) was moved into [`archive/`](archive) with the former `papers/` and `education/` trees. The move changed paths only; the paths named below without `archive/` are relative to `atlas/archive/`.
+On 2026-11-16 every study folder (`classical_action_waves`, `everett_mw`, `finite_carriers_to_born`, `finite_dynamics_and_action`, `finite_quantum_mechanics`) was moved into [`papers/`](papers) with the former `papers/` and `education/` trees. The move changed paths only; the paths named below without `archive/` are relative to `atlas/papers/`.
 
 ## What this is
 
@@ -62,7 +62,7 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## Classical action and quantum waves, 2026-11-12
 
-[`classical_action_waves`](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/classical_action_waves.md), a draft [note to the authors](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
+[`classical_action_waves`](papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/classical_action_waves.md), a draft [note to the authors](papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
 
 ## Finite dynamics and action, 2026-11-16
 
@@ -74,7 +74,7 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## The fermion sign on finite graphs, 2026-11-17
 
-The [fermion sign on finite graphs](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md) covers the 41 records of the `FERMION_SIGN` stage, including diagonal sign gauges, cancellation by pairing, and Hubbard determinant sectors. The [meron benchmark](archive/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md), [Hubbard controls](archive/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md), and [fermion-sign claim ledger](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign_claim_ledger.md) are collected in archive band 006. The [companion references](archive/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/references.md) identify the Lean statements and Rust controls.
+The [fermion sign on finite graphs](papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md) covers the 41 records of the `FERMION_SIGN` stage, including diagonal sign gauges, cancellation by pairing, and Hubbard determinant sectors. The [meron benchmark](papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md), [Hubbard controls](papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md), and [fermion-sign claim ledger](papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign_claim_ledger.md) are collected in archive band 006. The [companion references](papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/references.md) identify the Lean statements and Rust controls.
 
 ## QM and computation consolidation, 2026-11-05
 

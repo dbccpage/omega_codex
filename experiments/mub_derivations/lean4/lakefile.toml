@@ -24,6 +24,7 @@ roots = [
   "MUB.TensorComposition",
   "MUB.FiniteCornerReduction",
   "MUB.CombinatorialGluing",
+  "MUB.ConditionalGap",
 ]
 
 [[lean_lib]]

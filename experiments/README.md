@@ -16,6 +16,7 @@ Rules for this folder:
 
 | Folder | What it is | Landed |
 |---|---|---|
+| [Frontier salvage](frontier_salvage/README.md) | Two-cycle L1 witness and the Wigner–Yanase channel counterexamples kept from the August 2026 frontier dump. | Nothing landed. |
 | [External papers](external_papers/README.md) | External research review, OpenAI math review, Anthropic formal-math papers, Cogentic papers, and the library cards those subjects use. | Source shelf. Nothing in this folder is an Omega theorem. |
 | [Authorization as an Incompleteness Theory](0_u0_u1_genesis_results/authorization_incompleteness/README.md) | Consolidated into `experiments/0_u0_u1_genesis_results/authorization_incompleteness/`. Maintained manuscript (`paper.md`), Genesis reading/replay guide, recovered research prospectus (`sources/`), formal sources, and replay evidence (`evidence/`). | [Recovery notes](0_u0_u1_genesis_results/authorization_incompleteness/RECOVERY_NOTES.md), [maintained Rust replay](../code/rust/auth_incompleteness/), and [replay audit](../dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md); `OWE-4264` stays `OPEN`. |
 | [MUB invariant systems](mub_derivations/README.md) | Noah Erlwein’s original work and December supplement, the Omega extension, and the MUB(6) archive. | [Native MUB crate](../code/rust/sciences/physics/quantum_physics/mub/) |

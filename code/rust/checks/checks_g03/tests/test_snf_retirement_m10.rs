@@ -176,7 +176,7 @@ fn check_global(w: &World) {
     assert!(base.g("nodes").items().iter().all(|n| n.g("id").as_str() != Some(NODE)), "{NODE} was on main");
 
     let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
-    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
+    assert!(added.is_empty(), "a Python file was added outside atlas/papers/: {added:?}");
     let untracked = worktree_git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file is present: {untracked:?}");
     assert!(!Source::repo().is_file("code/python/replay_bqnf.py"), "inventory Python file was copied");

@@ -1,6 +1,6 @@
 # Stage 05 demand, tags and recovery
 
-TFQM source records TFQ-0333 through TFQ-0335 refer to the finite proofs in WDP Paper 001. Omega already holds the original file. Its SHA-256 is `b90693440dd9596e12bdd2eeb424bb4d3709bca64b7e2a560e553432cf36b092`, the digest named in TFQM's import header. Removing that header and normalizing line endings gives the same Lean body and all 46 explicit theorems. The TFQM file elaborated on 4.35.0 and the archived file on Omega's 4.33.0. [Archived proof](../../../../atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean) · [TFQM import](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/SnMssn/Paper001.lean)
+TFQM source records TFQ-0333 through TFQ-0335 refer to the finite proofs in WDP Paper 001. Omega already holds the original file. Its SHA-256 is `b90693440dd9596e12bdd2eeb424bb4d3709bca64b7e2a560e553432cf36b092`, the digest named in TFQM's import header. Removing that header and normalizing line endings gives the same Lean body and all 46 explicit theorems. The TFQM file elaborated on 4.35.0 and the archived file on Omega's 4.33.0. [Archived proof](../../../../atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean) · [TFQM import](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/SnMssn/Paper001.lean)
 
 | Source record | What the checked theorem supplies | Boundary checked |
 |---|---|---|

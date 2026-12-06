@@ -2416,8 +2416,8 @@ dag/derivations/evidence/ravera_dfm/dossier.json -text
 /dag/derivations/integration/mark_i_mark_ii_witness/** -text -whitespace
 /dag/derivations/cw_migration/source/** -text
 # Preserve source hashes in the institutional experiment receipts.
-atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/lean4/ObserverCompletionModel.lean text eol=lf
-atlas/archive/004_cognitive_warfare_and_limits_of_knowing/a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md text eol=lf
+atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/lean4/ObserverCompletionModel.lean text eol=lf
+atlas/papers/004_cognitive_warfare_and_limits_of_knowing/a_checked_media_protocol_with_zero_articles/ast07_media_protocol_preregistration.md text eol=lf
 
 # Preserve the imported TFQM source bytes.
 /code/rust/src/tfqm_import/** -text
@@ -2608,13 +2608,13 @@ fm/lean/SmallMatrixFixtures.lean text eol=lf
 /dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv text eol=lf
 
 # Preserve exact bytes of Reader E supplemental-pin sources across checkouts.
-/atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/chatgpt_vs_jeremy_what_is_a_computation.md -text
-/atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/classical_computation_definitions.md -text
-/atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/deepseek.md -text
-/atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/fugu.md -text
-/atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/gemini_carbon_high.md -text
+/atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/chatgpt_vs_jeremy_what_is_a_computation.md -text
+/atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/classical_computation_definitions.md -text
+/atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/deepseek.md -text
+/atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/fugu.md -text
+/atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/gemini_carbon_high.md -text
 
 # Provider prompt and answer records retain the bytes used for the run receipts.
-/atlas/archive/000_genesis/000_u0_eschaton/prompt_*.md -text -whitespace
+/atlas/papers/000_genesis/000_u0_eschaton/prompt_*.md -text -whitespace
 # Preserve the archived checker receipt with its original CRLF bytes.
-/atlas/archive/000_genesis/000_u0_eschaton/genesis/refutation_queue_receipt.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/atlas/papers/000_genesis/000_u0_eschaton/genesis/refutation_queue_receipt.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

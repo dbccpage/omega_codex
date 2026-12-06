@@ -38,7 +38,7 @@ The second theorem is reflexivity after unfolding the function of stage and
 depth. The next evidence needed for the topological comparison is the
 realization, its maps and the term connecting its component counts to the
 declared finite function. [Source comparison](../integration/tfqm/stage_05_records.md) ·
-[Ledger disposition WDP-P001-017](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p001-017)
+[Ledger disposition WDP-P001-017](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#wdp-p001-017)
 
 The native DAG places this result in stage 06. The imported TFQM stage record
 preserves its own source statement and neighboring records. [Native DAG node](../../v2/nodes/fd/tfq-0520.json) ·

@@ -40,7 +40,7 @@
         {
           "kind": "local_disk",
           "role": "review_evidence",
-          "path": "atlas/archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/bounded_kernel_followup.md",
+          "path": "atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/bounded_kernel_followup.md",
           "content_sha256": "23b764b539adf51ede90f3ad8c7ba765b0525ef6a4f8b40c66e1d87c59e371d0"
         },
         {
@@ -93,7 +93,7 @@
         {
           "kind": "local_disk",
           "role": "review_evidence",
-          "path": "atlas/archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/bounded_kernel_followup.md",
+          "path": "atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/bounded_kernel_followup.md",
           "content_sha256": "23b764b539adf51ede90f3ad8c7ba765b0525ef6a4f8b40c66e1d87c59e371d0"
         },
         {
@@ -146,7 +146,7 @@
         {
           "kind": "local_disk",
           "role": "review_evidence",
-          "path": "atlas/archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/paper.md",
+          "path": "atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/paper.md",
           "content_sha256": "fdea80bc13ad38e2b2552c0054782a2b60b3bad1fdd9d2e3a90b3bc71ea82794"
         },
         {

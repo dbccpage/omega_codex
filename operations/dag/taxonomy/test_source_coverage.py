@@ -56,7 +56,7 @@ class CoverageTests(unittest.TestCase):
     def test_physical_homes_and_relocated_contracts_count_once(self):
         old = "lean4/OldFinite.lean"
         tree = Tree({LEAN: b"source", RUST: b"source", "lean4/StillHere.lean": b"legacy",
-                     "atlas/archive/Recovery.rs": b"archive", "atlas/Bib.lean": b"atlas",
+                     "atlas/papers/Recovery.rs": b"archive", "atlas/Bib.lean": b"atlas",
                      "experiments/paper/Proof.lean": b"experiment", "examples/probe.rs": b"other",
                      "fm/lean/Archive/Evidence.lean": b"frozen", "code/rust/math/README.md": b"docs"})
         bindings = Bindings({LEAN: "relocated", RUST: "current"}, {old: LEAN})
@@ -65,7 +65,7 @@ class CoverageTests(unittest.TestCase):
         result = coverage(tree, iter(nodes), bindings)
         self.assertEqual(result["source_files_by_estate"], {
             "fm/lean": {"lean": 2, "rust": 0}, "code/rust": {"lean": 0, "rust": 1},
-            "lean4": {"lean": 1, "rust": 0}, "atlas/archive": {"lean": 0, "rust": 1},
+            "lean4": {"lean": 1, "rust": 0}, "atlas/papers": {"lean": 0, "rust": 1},
             "atlas": {"lean": 1, "rust": 0}, "experiments": {"lean": 1, "rust": 0},
             "other": {"lean": 0, "rust": 1}})
         lean = result["artifact_roles"]["primary_lean_proof"]

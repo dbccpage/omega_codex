@@ -41,7 +41,7 @@ In accordance with strict constructive principles:
 - [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.witness_sound`](../../../lean4/GenesisContextDecision.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/context.rs::contexts`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/context.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs::contexts`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs)
 
 ---
 
@@ -54,7 +54,7 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1073-1076`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:484`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:171-175`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1073-1076`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:484`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:171-175`
   - `dag/derivations/independent/pgw-context-decision-procedure.md:5-8`

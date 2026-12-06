@@ -145,9 +145,23 @@ fn relocated_input(relative: &str) -> &str {
     moves.get(relative).copied().unwrap_or(relative)
 }
 
+fn archive_papers_fallback(root: &Path, key: &str, direct: PathBuf) -> PathBuf {
+    if direct.exists() {
+        return direct;
+    }
+    if let Some(rest) = key.strip_prefix("atlas/archive/") {
+        let papers = root.join("atlas/papers").join(rest);
+        if papers.exists() {
+            return papers;
+        }
+    }
+    direct
+}
+
 /// A registered Lean move fixes the source used by both builds and receipt readers.
 pub fn recorded_lean_path(root: &Path, relative: &str) -> PathBuf {
-    root.join(current_lean_source(relative))
+    let target = current_lean_source(relative);
+    archive_papers_fallback(root, target, root.join(target))
 }
 
 /// Locate the current bytes of a repository-relative input named in an older receipt.
@@ -170,10 +184,11 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
     }
     let target = if key.starts_with("lean4/") { relocated_input(&key) } else { current_lean_source(&key) };
     if target != key {
-        return root.join(target);
+        return archive_papers_fallback(root, target, root.join(target));
     }
-    if direct.exists() {
-        return direct;
+    let resolved = archive_papers_fallback(root, &key, direct);
+    if resolved.exists() {
+        return resolved;
     }
     static MOVES: OnceLock<HashMap<&str, &str>> = OnceLock::new();
     let moves = MOVES.get_or_init(|| {
@@ -184,7 +199,7 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
             })
             .collect()
     });
-    moves.get(key.as_str()).map_or(direct, |target| recorded_lean_path(root, target))
+    moves.get(key.as_str()).map_or(resolved, |target| recorded_lean_path(root, target))
 }
 
 /// Lower-case hex SHA-256 of raw bytes.
@@ -238,5 +253,26 @@ mod tests {
     fn dag_loads() {
         let d = dag().unwrap();
         assert!(dag_nodes(&d).len() >= 490);
+    }
+
+    #[test]
+    fn recorded_archive_lean_paths_resolve_to_atlas_papers() {
+        let root = repo_root();
+        let expected = root.join(
+            "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
+        );
+        assert!(expected.is_file(), "expected moved Lean source at {}", expected.display());
+
+        let legacy_100 = "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean";
+        assert_eq!(recorded_lean_path(&root, legacy_100), expected);
+        assert_eq!(recorded_path(&root, legacy_100), expected);
+
+        let moved_004 = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean";
+        assert_eq!(recorded_lean_path(&root, moved_004), expected);
+        assert_eq!(recorded_path(&root, moved_004), expected);
+
+        let missing = "atlas/archive/nonexistent_sentinel.lean";
+        assert_eq!(recorded_lean_path(&root, missing), root.join(missing));
+        assert_eq!(recorded_path(&root, missing), root.join(missing));
     }
 }

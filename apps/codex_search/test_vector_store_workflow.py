@@ -118,6 +118,117 @@ class VectorStoreDiscoveryAndCatalogTests(unittest.TestCase):
             self.assertIn("`anomalon_vec_store_002`", heading)
             self.assertIn("`anomalon_vec_store_003`", heading)
 
+    def test_omega_atlas_papers_discovery_and_section_partitioning(self) -> None:
+        expected_dir = (vsw.REPO_ROOT / "atlas" / "papers").resolve()
+        self.assertEqual(vsw.OMEGA_ATLAS_ARCHIVE, expected_dir)
+        self.assertTrue(vsw.OMEGA_ATLAS_ARCHIVE.is_dir())
+        md_files = list(vsw.OMEGA_ATLAS_ARCHIVE.rglob("*.md"))
+        self.assertGreater(len(md_files), 0)
+        self.assertTrue((vsw.OMEGA_ATLAS_ARCHIVE / "GENESIS.md").is_file())
+
+        specs = {(c, s): sr for c, _, s, sr, _, _, _ in vsw.REPO_SECTION_SPECS}
+        self.assertEqual(specs[("omega_codex", "atlas_archive")], vsw.REPO_ROOT / "atlas" / "papers")
+        self.assertEqual(specs[("tfqm", "atlas_archive")], vsw.TFQM_REPO_ROOT / "atlas" / "archive")
+
+        self.assertTrue(
+            vsw._belongs_to_other_section("omega_codex", "atlas", vsw.REPO_ROOT / "atlas" / "papers" / "GENESIS.md")
+        )
+        self.assertFalse(
+            vsw._belongs_to_other_section("omega_codex", "atlas", vsw.REPO_ROOT / "atlas" / "README.md")
+        )
+
+    def test_cmd_catalog_preserves_atlas_papers_vs_tfqm_archive_subtrees(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            tmp_path = Path(tmp_dir)
+            inv_path = tmp_path / "remote_inventory.json"
+            tsv_path = tmp_path / "vector_store_documents.tsv"
+            md_path = tmp_path / "VECTOR_STORE_DOCUMENT_INDEX.md"
+            inv_payload = {
+                "generated_at": "2026-12-06T00:00:00+00:00",
+                "stores": [
+                    {
+                        "id": "vs_001",
+                        "name": "anomalon_vec_store_001",
+                        "files": [
+                            {
+                                "id": "file-omega",
+                                "filename": "omega.md",
+                                "bytes": 10,
+                                "status": "completed",
+                                "attributes": {
+                                    "corpus": "omega_codex",
+                                    "section": "atlas_archive",
+                                    "orig_ext": ".md",
+                                    "repo_path": "atlas/papers/000_genesis/README.md",
+                                    "sha256": "abc",
+                                },
+                            },
+                            {
+                                "id": "file-tfqm",
+                                "filename": "tfqm.md",
+                                "bytes": 10,
+                                "status": "completed",
+                                "attributes": {
+                                    "corpus": "tfqm",
+                                    "section": "atlas_archive",
+                                    "orig_ext": ".md",
+                                    "repo_path": "atlas/archive/001_legacy/README.md",
+                                    "sha256": "def",
+                                },
+                            },
+                        ],
+                    }
+                ],
+            }
+            inv_path.write_text(json.dumps(inv_payload), encoding="utf-8")
+
+            with (
+                patch.object(vsw, "REMOTE_INVENTORY_PATH", inv_path),
+                patch.object(vsw, "DOCUMENTS_TSV_PATH", tsv_path),
+                patch.object(vsw, "DOCUMENT_INDEX_MD_PATH", md_path),
+            ):
+                rc = vsw.cmd_catalog(SimpleNamespace())
+
+            self.assertEqual(rc, 0)
+            index_md = md_path.read_text(encoding="utf-8")
+            self.assertIn("omega_codex/atlas/papers/000_genesis", index_md)
+            self.assertIn("tfqm/atlas/archive/001_legacy", index_md)
+
+    def test_build_omega_markdown_discovers_atlas_papers_and_excludes_from_atlas(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            tmp_path = Path(tmp_dir)
+            repo_root = tmp_path / "repo"
+            papers_file = repo_root / "atlas" / "papers" / "000_genesis" / "sample.md"
+            atlas_file = repo_root / "atlas" / "README.md"
+            papers_file.parent.mkdir(parents=True, exist_ok=True)
+            papers_file.write_text("# Sample paper\n", encoding="utf-8")
+            atlas_file.write_text("# Atlas root\n", encoding="utf-8")
+
+            state_dir = tmp_path / "state"
+            gen_dir = tmp_path / "generated_md"
+            specs = (
+                ("omega_codex", repo_root, "atlas_archive", repo_root / "atlas" / "papers", frozenset({".md"}), "omega_codex", "omega_atlas_archive"),
+                ("omega_codex", repo_root, "atlas", repo_root / "atlas", frozenset({".md"}), "omega_codex", "omega_atlas"),
+            )
+            with (
+                patch.object(vsw, "REPO_ROOT", repo_root),
+                patch.object(vsw, "OMEGA_ATLAS_ARCHIVE", (repo_root / "atlas" / "papers").resolve()),
+                patch.object(vsw, "STATE_DIR", state_dir),
+                patch.object(vsw, "GENERATED_MD_DIR", gen_dir),
+                patch.object(vsw, "LOCAL_MANIFEST_PATH", state_dir / "local_corpus_manifest.json"),
+                patch.object(vsw, "ANA_LIBRARY_DIR", tmp_path / "no_ana"),
+                patch.object(vsw, "REPO_SECTION_SPECS", specs),
+                patch.object(vsw, "_get_git_head_sha_for", return_value="deadbeef"),
+            ):
+                ana_items, repo_items, summary = vsw.build_omega_markdown()
+
+            self.assertEqual(ana_items, [])
+            self.assertEqual(summary["repo_sections"]["omega_codex:atlas_archive"]["total"], 1)
+            self.assertEqual(summary["repo_sections"]["omega_codex:atlas"]["total"], 1)
+            by_sec = {it.attributes["section"]: it.attributes["repo_path"] for it in repo_items}
+            self.assertEqual(by_sec["atlas_archive"], "atlas/papers/000_genesis/sample.md")
+            self.assertEqual(by_sec["atlas"], "atlas/README.md")
+
 
 if __name__ == "__main__":
     unittest.main()

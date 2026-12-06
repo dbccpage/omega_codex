@@ -16,15 +16,15 @@ why = "The Rust kernels and every check crate (code/rust/checks/*) must compile.
 id = "zed_adapter_tests"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/solvers/zed/Cargo.toml", "-p", "omega_zed_solver"]
-paths = ["code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml", "atlas/archive/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
+paths = ["code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml", "atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
 timeout = 1200
 why = "Compare the standalone Zed adapter with enumeration and DPLL and exercise its refusal of wider contexts."
 
 [[gate]]
 id = "zed_witnessed_pairs_replay"
 disposition = "REQUIRED"
-run = ["cargo", "run", "--offline", "--locked", "--manifest-path", "atlas/archive/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
-paths = ["atlas/archive/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/**", "code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml"]
+run = ["cargo", "run", "--offline", "--locked", "--manifest-path", "atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
+paths = ["atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/**", "code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml"]
 timeout = 1200
 why = "Replay the Zed predicates and check the feasibility verdicts and returned assignments on all 1,024 labelled five-vertex graphs."
 
@@ -48,7 +48,7 @@ why = "Every default Lean target builds with the pinned toolchain (lean-toolchai
 id = "u0_lean_build"
 disposition = "REQUIRED"
 run = ["lake", "build", "U0Studies"]
-paths = ["fm/lean/U0/**", "fm/lean/LGGR/LggrVIII.lean", "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+paths = ["fm/lean/U0/**", "fm/lean/LGGR/LggrVIII.lean", "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
 timeout = 120
 why = "Compile the U0 studies and their executable controls, including the decision-memory proof."
 
@@ -159,7 +159,7 @@ why = "Build the imported LGGR Lean package (its own Lake package, pinned v4.33.
 id = "lggr_rust"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "lggr_derivations"]
-paths = ["code/rust/lggr/**", "code/rust/tests/lggr/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/lggr/**", "atlas/archive/005_local_green_global_red_lggr/**", "atlas/archive/120_lggr_retired_code/**", "fm/lean/LGGR/**", "operations/cicd/gates.toml"]
+paths = ["code/rust/lggr/**", "code/rust/tests/lggr/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/lggr/**", "atlas/papers/005_local_green_global_red_lggr/**", "atlas/archive/120_lggr_retired_code/**", "fm/lean/LGGR/**", "operations/cicd/gates.toml"]
 timeout = 1200
 why = "Execute the imported LGGR checks as a member of the shared Rust workspace: 93 exact Rust tests, DAG/ledger agreement, 941-file archive byte preservation and Volume I review receipts, plus the path-map test. The Lean package lakefile is fm/lean/LGGR/lakefile.lean."
 

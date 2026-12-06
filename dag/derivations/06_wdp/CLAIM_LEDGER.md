@@ -566,7 +566,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Lean verification receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/WitnessRoleAdapter.verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/port/wdp.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md`, `atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md`, `atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md`
+  - **Dossier / source references**: `dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md`, `atlas/papers/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md`, `atlas/papers/001_witnessed_difference_programme/witnessed_difference_programme.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/WitnessedDifference/WitnessRoleAdapter.lean`; no unconstructed continuum or external physical closure is claimed.
 

@@ -49,4 +49,4 @@ In accordance with strict constructive principles:
 - **Cited Source Lines**:
   - [Source-edition lines 469–482](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L469-L482)
   - `lean4/Imported/GenesisDerivation/Derivation/PresentationDescent.lean:32-36`
-  - `atlas/archive/000_genesis/003_u1_genesis/code/fixtures/historical_claim_ledger.md:32`
+  - `atlas/papers/000_genesis/003_u1_genesis/code/fixtures/historical_claim_ledger.md:32`

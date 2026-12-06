@@ -123,7 +123,7 @@ fn custody_ledger() {
 
 fn observer_ranks() {
     let source: serde_json::Value = serde_json::from_str(include_str!(
-        "../../../../../../atlas/archive/001_witnessed_difference_programme/code/observer_completion/observer_completion_certificates.json"
+        "../../../../../../atlas/papers/001_witnessed_difference_programme/code/observer_completion/observer_completion_certificates.json"
     )).unwrap();
     for (name, expected) in [
         ("three_patch", (15, 12, 12)),
