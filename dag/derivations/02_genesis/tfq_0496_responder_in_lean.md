@@ -36,7 +36,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the responder's minimum, cost or tie (S-3)`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/minima.rs::min_responses`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/minima.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs::min_responses`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs)
 
 ---
 
@@ -49,6 +49,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1081-1084`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:217-223`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1054-1059`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1081-1084`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:217-223`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1054-1059`

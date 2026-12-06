@@ -39,9 +39,9 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the exported trees; they are finite computations`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/role.rs::role`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/role.rs)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_f_mu2_is_1847_nodes_with_the_sealed_roles`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/tree.rs)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_l_mu2_is_963_nodes_and_merges_carry_witnesses`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/tree.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/role.rs::role`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/role.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_f_mu2_is_1847_nodes_with_the_sealed_roles`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs::depth_fifteen_reading_l_mu2_is_963_nodes_and_merges_carry_witnesses`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/tree.rs)
 
 ---
 
@@ -54,6 +54,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:449-458`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:466-473`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:480-487`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:449-458`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:466-473`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:480-487`

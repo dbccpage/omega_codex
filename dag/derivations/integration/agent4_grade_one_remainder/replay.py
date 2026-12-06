@@ -61,7 +61,7 @@ def check_excerpts(records):
 
 
 def check_normal_forms(root):
-    source = root / "atlas/archive/080_simplex_normal_forms_source/code/python"
+    source = root / "atlas/papers/080_simplex_normal_forms_source/code/python"
     table = root / "dag/derivations/10_snf_retirement/inventory/normal_forms.tsv"
     with table.open() as rows:
         pins = {r["path"]: r["sha256"] for r in csv.DictReader(rows, delimiter="\t")}

@@ -23,7 +23,7 @@
     {
       "content_sha256": "9369449e15db27a3691e939214b1ac81bdd456bebbae416c8a74de83f937c1d3",
       "kind": "local_disk",
-      "path": "atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json",
+      "path": "atlas/papers/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json",
       "role": "document_reference"
     }
   ],

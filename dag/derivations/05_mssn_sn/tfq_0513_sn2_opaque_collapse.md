@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim SN-C04](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#sn-c04).
+[Eschaton claim SN-C04](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#sn-c04).
 
 S(2) retains opaque wholes: reading L admits (<a>, <ab>) and reading F admits (<>, <a>, <ab>). R2L_collapsed and R2F_collapsed show that every pair of admitted data stays observationally collapsed before distinguishing instances are admitted, so two externally different inscriptions remain internally indistinguishable, and the source does not decompose <ab> into a and b. A collapsed pair by itself is not an active obstruction; it becomes one only when a supplied question or separation requirement demands different answers. The later flat grammar sn.ebnf parses <ab> as a pair of glyphs, which is a new interpretation with its own parser.
 
@@ -34,8 +34,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2F_collapsed`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2L_collapsed`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2F_collapsed`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2L_collapsed`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of opaque collapse in the S(n) strand`
@@ -51,6 +51,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:243-248`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-533`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:243-248`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-533`
   - `external:sha256:75489b76e5af44bcf0edfd71b8b4e127881c8275ecc8b3bfb767d121d38f6d9b:33-35`

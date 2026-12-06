@@ -46,7 +46,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean demand generator for the harness; Generator.generation_never_dries concerns the reflective composite (TFQ-0487)`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/outside.rs::Outside`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/outside.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs::Outside`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs)
 
 ---
 
@@ -59,7 +59,7 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-537`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/closeout.txt:70-71`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-537`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/closeout.txt:70-71`
   - `github:dbccpage/19L57G1@85a83ae7c/docs/ALPHA_HANDOFF.md:78-88`
   - `dag/derivations/independent/pgw-endogenous-demand-ob1.md:1`

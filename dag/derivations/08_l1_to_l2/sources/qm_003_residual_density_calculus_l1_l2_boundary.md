@@ -7,7 +7,7 @@
 
 Residual Density Calculus is retired as a standalone paper; its mathematical content was absorbed into:
 
-- **Canonical Monograph:** [`../finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-04`](../../../../atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md#chapter-04) (Chapter 4, §4.2.2).
+- **Canonical Monograph:** [`../finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-04`](../../../../atlas/papers/001_witnessed_difference_programme/witnessed_difference_programme.md#chapter-04) (Chapter 4, §4.2.2).
 - **Companion Paper:** `qm_004_general_obstruction_management_calculus.md`.
 - **Encyclopedia Entry:** `omega_engine_library/coda_library/encyclopedia/entries/quantum/enc-1111-residual-density-representation-bridge.md` (ENC-1111: Residual Density Representation Bridge).
 - **Source Notes:** [`../finite_quantum_mechanics/finite_quantum_mechanics_source_notes.md#114-residual-density-across-the-l1l2-boundary`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md#L383) (§11.4).

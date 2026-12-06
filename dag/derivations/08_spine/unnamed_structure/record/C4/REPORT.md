@@ -53,7 +53,7 @@ Whether these constructions describe our world or a different one remains OPEN.
 
 Omega Codex main was `0fe1da579f0bb67baf650fe6ee79447f995c61bc`.
 The cognitive warfare repository at `d469ec21e919b4e06d5ec557f60e6e20920d65` holds
-papers 001 and 003 in `atlas/archive`. Paper 003 measures a residual after minimizing
+papers 001 and 003 in `atlas/papers`. Paper 003 measures a residual after minimizing
 distance to the convex class of Bell-local tables. Its `Bell.Observer.same_fiber_error_limit`
 quantifies a different loss when two inputs share a readout. Paper 001 treats contextual
 prediction and restricted recovery from observation fibres. TFQ-0607 proves idempotence and

@@ -8,7 +8,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-02](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-02).
+[Eschaton claim E-02](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#e-02).
 
 PG-PREGEN-CONSTRUCTIVE-SUMMARY names a choice-free listed-history criterion, with declarations recon_of_fiberConstant and fiberConstant_of_recon. The reading note says draft work for that node is not counted on main. The education path cited by the DAG was not opened, and 000_pre_genesis_to_mssn/lean4 has no ListedHistorySummary file in the directory listing. Opened Paper.lean still uses Classical.choose for arbitrary images. The finite statement still required is a choice-free first-match reconstruction whose domain is an explicit finite list of histories, with unlisted populations left outside that statement.
 

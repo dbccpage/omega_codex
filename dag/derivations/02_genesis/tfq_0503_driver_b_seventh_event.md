@@ -44,7 +44,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisDriverBSeventhEvent.lean::six_labels_admitted`](../../../lean4/PregenesisDriverBSeventhEvent.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/event.rs::Event`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/event.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs::Event`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs)
 
 ---
 
@@ -57,8 +57,8 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/closeout.txt:70-71`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/closeout.txt:176`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/closeout.txt:70-71`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/closeout.txt:176`
   - `github:dbccpage/19L57G1@85a83ae7c/docs/ALPHA_HANDOFF.md:179-192`
   - `dag/derivations/independent/pgw-driver-b-seventh-event.md:5`
   - `dag/derivations/evidence/lean_receipts/campaign_pgw-driver-b-seventh-event_lean_replay.json:6`

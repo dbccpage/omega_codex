@@ -38,8 +38,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::aritySum`](../../../lean4/Imported/GenesisDerivation/Derivation/Minimality.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/measure.rs::arity_sum`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/measure.rs)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/response.rs::response_valid_naive`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/response.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/measure.rs::arity_sum`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/measure.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/response.rs::response_valid_naive`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/response.rs)
 
 ---
 
@@ -52,6 +52,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:154-163`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:164-167`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:154-163`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:164-167`
   - [Source-edition lines 339–341](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L339-L341)

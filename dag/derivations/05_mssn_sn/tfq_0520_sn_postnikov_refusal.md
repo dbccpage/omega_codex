@@ -35,8 +35,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.postnikov_preserves_pi0_refutes_sn_tower`](../../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.sn_stage_and_postnikov_depth_independent`](../../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean)
+- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.postnikov_preserves_pi0_refutes_sn_tower`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean)
+- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.sn_stage_and_postnikov_depth_independent`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of Postnikov truncations`

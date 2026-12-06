@@ -41,7 +41,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::Iso`](../../../lean4/Imported/GenesisDerivation/Derivation/Minimality.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/canonical.rs::find_iso`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/canonical.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/canonical.rs::find_iso`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/canonical.rs)
 
 ---
 
@@ -56,5 +56,5 @@ In accordance with strict constructive principles:
 
 - **Cited Source Lines**:
   - [Source-edition lines 206–212](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L206-L212)
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:168-173`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:168-173`
   - `lean4/Imported/GenesisDerivation/Derivation/IsoCanon.lean:44-47`

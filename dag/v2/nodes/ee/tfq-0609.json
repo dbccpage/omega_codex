@@ -126,19 +126,19 @@
     {
       "content_sha256": "02c9b972404a291a1b2eddb62ef10769344334de25431dac3712fe757162c0ab",
       "kind": "local_disk",
-      "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+      "path": "atlas/papers/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "bf4bf10436aebaf714b44113d3794a80f1a589bcfb0181c1525cf5860f228263",
       "kind": "local_disk",
-      "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/critical_window.json",
+      "path": "atlas/papers/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/critical_window.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "d2ba67aaf934b87c19cc38c929be27bd5f7585256c327fa35109007cd482f25e",
       "kind": "local_disk",
-      "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+      "path": "atlas/papers/003_projection_obstruction/010_projection_obstruction/code/rust/README.md",
       "role": "document_reference"
     },
     {

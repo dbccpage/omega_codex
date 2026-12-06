@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-07](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-07).
+[Eschaton claim E-07](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#e-07).
 
 Example E12 takes the oriented triangle a→b→c→a with C₀ = C₁ = ℤ³, coboundary d₀ and supplied edge record x = (1,0,0). On the open path a→b→c the potential g = (0,1,1) realizes the first two records but predicts −1 on ca. The circulation I(x) = x_ab + x_bc + x_ca vanishes on every d₀g and I(x) = 1, so no integer or rational potential realizes all three records; conversely I(x) = 0 gives the potential (0, x_ab, x_ab + x_bc), so im d₀ = ker I and C¹/im d₀ ≅ ℤ. The combined paper states the same criterion over ℤ, and Cochain.lean establishes it as triangle_repair_invariant and triangle_repair_exact_iff.
 
@@ -37,8 +37,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_exact_iff`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Cochain.lean)
-- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_invariant`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Cochain.lean)
+- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_exact_iff`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Cochain.lean)
+- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_invariant`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Cochain.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the converse potential (0, x_ab, x_ab + x_bc); the MSS-N circulation audit is recorded under TFQ-0534`

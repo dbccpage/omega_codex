@@ -1,0 +1,176 @@
+# Paths in each entry are relative to its named Git root.
+schema_version: 2
+title: When does classical action give an exact quantum wave?
+roots:
+  omega:
+    repository: https://github.com/dbccpage/omega_codex
+    rust_inputs_revision: a69ef5b335b321d9b97da6b15d4e906f7deea80a
+    manuscript_revision_location: REPRODUCTION.json field omega_revision in the edition ZIP
+    map_relative_to_root: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/source_map.yaml
+  tfqm:
+    repository: https://github.com/dbccpage/theory_of_finite_quantum_mechanics
+    revision: be848a5c3858ec1babe9201464bfc3cb66a2413a
+    crate_git_tree: 78f0ed2d63a45059c98dfca91175e89d3041e41c
+    original_omega_import_from_tfqm: f80d98a507de34edfb3e77527ffd59ffc73ae73b
+
+manuscript:
+  root: omega
+  version: "0.3"
+  guide: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/README.md
+  paper: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/paper.md
+  claims: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/paper_claim_ledger.md
+  structured_claims: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/paper_claim_ledger.yaml
+  changes: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/paper_change_log.md
+  map: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/source_map.yaml
+  reproduction: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/TEST_READY.md
+
+paper_checks:
+  root: omega
+  symbolic: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/code/replay_paper.py
+  exact_receipt: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/docs/proof_artifacts/analytic_checks.json
+  figure_source: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/code/plot_gaussian.py
+  figure: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/docs/figures/gaussian_transport.png
+  package_verifier: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/tools/verify_paper.py
+  packager: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/tools/pack_review.py
+  review_replay: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/tools/replay_review.py
+  supplied_review: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/docs/proof_artifacts/classical_action_review_checks.zip
+  reviewed_texts: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/docs/proof_artifacts/reviewed_texts_v02.zip
+
+sources:
+  published:
+    title: On computing quantum waves exactly from classical action
+    authors: [Winfried Lohmiller, Jean-Jacques Slotine]
+    url: https://doi.org/10.1098/rspa.2025.0413
+    license: CC-BY-4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    modified: false
+    root: omega
+    path: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/rspa.2025.0413.pdf
+    sha256: 30007304f25f555df0aa179180354117d1d381ec6afbd1450f3913a2493c71d8
+    pages: {branch_and_kernel: "5–6", box: "10–11", step: "11–12"}
+  reply:
+    version: v5
+    url: https://arxiv.org/abs/2605.20443v5
+  nonlinear_followup:
+    version: v2
+    url: https://arxiv.org/abs/2609.14480v2
+  previous_comment:
+    author: Gabor Vattay
+    url: https://arxiv.org/abs/2605.02621
+  subsequent_comment:
+    author: Gabor Vattay
+    url: https://arxiv.org/abs/2606.05197
+  time_only_prefactor:
+    authors: [İbrahim Semiz, Koray Düztaş]
+    url: https://doi.org/10.1088/0305-4470/39/47/011
+  short_time_source:
+    authors: [Maurice de Gosson, Basil Hiley]
+    url: https://arxiv.org/abs/1304.4771
+  short_time_action:
+    authors: [Nancy Makri, William H. Miller]
+    url: https://doi.org/10.1016/0009-2614(88)80058-7
+  hydrodynamic_form:
+    author: Erwin Madelung
+    url: https://doi.org/10.1007/BF01400394
+  classical_action_determinant:
+    author: J. H. Van Vleck
+    url: https://doi.org/10.1073/pnas.14.2.178
+  image_construction:
+    authors: [Ernesto Flores-González, Hugo A. Morales-Técotl, Juan D. Reyes]
+    url: https://arxiv.org/abs/1302.1906
+
+earlier_notes:
+  root: omega
+  paths:
+    - atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/classical_action_waves.md
+    - atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/quantum_waves_from_classical_action.md
+    - atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/references.md
+    - atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/note_to_the_authors.md
+  upstream_directory:
+    root: tfqm
+    path: atlas/archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action
+    url: https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action
+  note: The historical reference sheet uses relative paths in the TFQM archive. The locations below resolve the corresponding Omega records.
+
+omega_dag:
+  root: omega
+  graph: dag/derivation_dag.json
+  records:
+    DER-11514:
+      topic: Single-branch residual, harmonicity criterion and formal Gaussian witness
+      graph_status: LEAN4_AND_RUST_VERIFIED
+      derivation: dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md
+      lean: fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean
+      receipt: dag/derivations/10_finite_qm_core/phase_kernels/classical_branch_residual/lean.json
+      rust: code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs
+      cargo_test_target: {package: checks_g07, target: test_phase_kernels_m5_extensions}
+      test_at_omega_comparison_base: https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs
+    DER-15101:
+      topic: Additivity of the one-dimensional residual and finite cancellation
+      graph_status: LEAN4_VERIFIED
+      derivation: dag/derivations/integration/tfqm/classical_action_wave.md
+      lean: fm/lean/Math/Analysis/ClassicalActionWave.lean
+      receipt: dag/derivations/integration/tfqm/classical_action_wave_verification.json
+    DER-336:
+      topic: Exact finite Fisher variation on a ring
+      graph_status: LEAN4_AND_RUST_VERIFIED
+      derivation: dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md
+      lean: fm/lean/Math/WitnessedDifference/DiscreteFisher.lean
+      receipt: dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json
+  open_nodes:
+    OWE-4017: Specific cancellation witness intake
+    OWE-4020: Box reflection and step-density example intake
+    OWE-120: Finite path sum to continuum amplitude and variation
+  supplemental_record: dag/derivations/integration/tfqm/classical_action_wave_boundary_examples.md
+  rust_replay_receipt: dag/derivations/integration/tfqm/classical_action_wave_boundary_replay.json
+
+rust:
+  root: omega
+  workspace: code/rust/Cargo.toml
+  crate: code/rust/src/classical_action_wave
+  manifest: code/rust/src/classical_action_wave/Cargo.toml
+  upstream_manifest: code/rust/src/classical_action_wave/Cargo.toml.tfqm
+  paper_crate: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/code/rust
+  paper_lockfile: atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/code/rust/Cargo.lock
+  implementation:
+    - code/rust/src/classical_action_wave/lib.rs
+    - code/rust/src/classical_action_wave/laurent.rs
+    - code/rust/src/classical_action_wave/wave.rs
+    - code/rust/src/classical_action_wave/cases.rs
+  imported_tests:
+    - code/rust/src/classical_action_wave/tests/case_tests.rs
+    - code/rust/src/classical_action_wave/tests/properties.rs
+    - code/rust/src/classical_action_wave/tests/mutation_campaign.rs
+    - code/rust/src/classical_action_wave/tests/reference_agreement.rs
+  paper_tests:
+    - code/rust/src/classical_action_wave/tests/published_boundary_examples.rs
+    - code/rust/src/classical_action_wave/tests/quartic_point_source.rs
+  hook_source: code/rust/src/classical_action_wave/build.rs
+  contract_location: Each of the eight imported Rust implementation and test files has a sibling .contract.score.yaml from TFQM. Omega disables the archived build hook in its manifest.
+  historical_inputs:
+    - dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json
+    - dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl
+    - dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json
+  replay_cwd: omega
+  replay_environment_unset: [TFQM_WRITE_EVIDENCE]
+  replay_command: cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p tfqm_classical_action_wave -- --include-ignored
+  paper_replay_command: cargo test --offline --locked --release --manifest-path atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/code/rust/Cargo.toml -- --include-ignored
+
+upstream:
+  root: tfqm
+  crate: code/rust/src/classical_action_wave
+  records:
+    TFQ-2622: dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md
+    TFQ-2623: dag/derivations/20_continuum_interface/tfq_2623_caw_schrodinger_residual_identity.md
+    TFQ-2624: dag/derivations/20_continuum_interface/tfq_2624_caw_exactness_iff_harmonic_amplitude.md
+    TFQ-2625: dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md
+    TFQ-2626: dag/derivations/20_continuum_interface/tfq_2626_caw_branch_sum_of_exact_branches.md
+    TFQ-2627: dag/derivations/20_continuum_interface/tfq_2627_caw_paper_examples_harmonic_class.md
+    TFQ-2628: dag/derivations/20_continuum_interface/tfq_2628_caw_step_barrier_matching.md
+    TFQ-2635: dag/derivations/20_continuum_interface/tfq_2635_caw_box_example_reflection_sign.md
+    TFQ-2637: dag/derivations/20_continuum_interface/tfq_2637_caw_kernel_restricted_claim.md
+    TFQ-2638: dag/derivations/20_continuum_interface/tfq_2638_caw_kernel_propagator_equivalence.md
+    TFQ-2648: dag/derivations/20_continuum_interface/tfq_2648_var_fisher_el_is_q_lean.md
+    TFQ-2649: dag/derivations/20_continuum_interface/tfq_2649_var_wave_exact_with_q_lean.md
+    TFQ-2650: dag/derivations/20_continuum_interface/tfq_2650_caw_lemma31_gaussian_counterexample_lean.md
+    TFQ-2652: dag/derivations/20_continuum_interface/tfq_2652_caw_residual_engine_rust.md

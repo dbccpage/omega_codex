@@ -52,7 +52,7 @@ then check the current node and its artifacts before citing a verification
 status. The older dossiers and their checker outputs record their own
 editions. Some relative links in those dossiers describe source trees that
 have since moved. For the recorded finite Genesis results, use the
-[historical sources and ledger](../../../atlas/archive/000_genesis/003_u1_genesis/README.md).
+[historical sources and ledger](../../../atlas/papers/000_genesis/003_u1_genesis/README.md).
 For the current question of attributing a witnessed act to a party and a
 particular choice, use the [U1 proof queue](../../../fm/lean/U1/WORK_QUEUE.md)
 and [U1 course](../../../education/004_u1_genesis/README.md).

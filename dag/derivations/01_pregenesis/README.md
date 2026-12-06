@@ -18,7 +18,7 @@ The [Pregenesis teaching strand](../../../education/001_pregenesis/README.md)
 distinguishes the three historical model runs from the two mathematical
 arguments they motivated. The [source register](../../../education/001_pregenesis/sources/README.md)
 links the reproduced prompts and responses to archived bytes. The
-[Genesis claim ledger](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-02)
+[Genesis claim ledger](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#e-02)
 states the report-fiber theorem. The local
 [first-match Lean reconstruction](../../../education/001_pregenesis/lean4/ListedHistorySummary.lean)
 takes a supplied finite list and decidable equality of reports. A complete
