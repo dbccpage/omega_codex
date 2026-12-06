@@ -1,5 +1,5 @@
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.8)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.9)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -1588,6 +1588,1249 @@ def agentWithExternalWitness : ObserverFamily (Bool × Bool) 2 (fun _ => Bool) w
 def agentContentResolvedAfterExternalLift :
     EpistemicOutcome (coalitionSys (fun s (_ : Unit) => s) agentWithExternalWitness) 0 Prod.snd :=
   EpistemicOutcome.resolved (.decide (fun r => r 1)) (fun _ => rfl)
+
+/-! ## 10. Faithful Common Carriers and Cover-Refinement Invariance (`v0.9`, Codex Round 2 + DeepSeek) -/
+
+namespace Carrier
+
+abbrev Arrow (P Q : Type) := P → Option Q
+
+structure BundleTerms (X : Type) (n : Nat) where
+  P : Fin n → Type
+  R : Fin n → Type
+  D : (i : Fin n) → P i → P i → R i
+  Z : (i : Fin n) → R i → Prop
+  rep : (i : Fin n) → X → P i
+  trans : (i j : Fin n) → Arrow (P i) (P j)
+
+def Same {X : Type} {n : Nat} (T : BundleTerms X n) (i : Fin n) (p q : T.P i) : Prop :=
+  T.Z i (T.D i p q)
+
+def Coherent {X : Type} {n : Nat} (T : BundleTerms X n) (i j : Fin n) : Prop :=
+  (∀ p q, T.trans i j p = some q ↔ T.trans j i q = some p) ∧
+  (∀ p p' q q', T.trans i j p = some q → T.trans i j p' = some q' →
+    (Same T i p p' ↔ Same T j q q'))
+
+/-- Observer-free common vocabulary reflecting local sameness within every observer
+    and respecting every declared partial translation across observers. -/
+structure FaithfulCarrier {X : Type} {n : Nat} (T : BundleTerms X n) where
+  Carrier : Type
+  name : (i : Fin n) → T.P i → Carrier
+  reflects : ∀ i p q, name i p = name i q ↔ Same T i p q
+  respects : ∀ i j p q, T.trans i j p = some q → name i p = name j q
+
+abbrev Token {X : Type} {n : Nat} (T : BundleTerms X n) := Sigma T.P
+
+inductive TokenPath {X : Type} {n : Nat} (T : BundleTerms X n) :
+    Token T → Token T → Prop where
+  | id (p) : TokenPath T p p
+  | within (i p q) : Same T i p q → TokenPath T ⟨i, p⟩ ⟨i, q⟩
+  | across (i j p q) : T.trans i j p = some q → TokenPath T ⟨i, p⟩ ⟨j, q⟩
+  | rev {a b} : TokenPath T a b → TokenPath T b a
+  | join {a b c} : TokenPath T a b → TokenPath T b c → TokenPath T a c
+
+def NoDrift {X : Type} {n : Nat} (T : BundleTerms X n) : Prop :=
+  ∀ i p q, TokenPath T ⟨i, p⟩ ⟨i, q⟩ → Same T i p q
+
+theorem tokenPath_names {X : Type} {n : Nat} {T : BundleTerms X n}
+    (C : FaithfulCarrier T) {a b : Token T}
+    (h : TokenPath T a b) : C.name a.1 a.2 = C.name b.1 b.2 := by
+  induction h with
+  | id => rfl
+  | within i p q e => exact (C.reflects i p q).mpr e
+  | across i j p q e => exact C.respects i j p q e
+  | rev _ ih => exact ih.symm
+  | join _ _ ih₁ ih₂ => exact ih₁.trans ih₂
+
+def pathSetoid {X : Type} {n : Nat} (T : BundleTerms X n) : Setoid (Token T) :=
+  ⟨TokenPath T, ⟨TokenPath.id, TokenPath.rev, TokenPath.join⟩⟩
+
+def gluedCarrier {X : Type} {n : Nat} (T : BundleTerms X n) (h : NoDrift T) :
+    FaithfulCarrier T where
+  Carrier := Quotient (pathSetoid T)
+  name := fun i p => Quotient.mk _ ⟨i, p⟩
+  reflects := fun i p q =>
+    ⟨fun eq => h i p q (Quotient.exact eq), fun s => Quotient.sound (TokenPath.within i p q s)⟩
+  respects := fun i j p q e => Quotient.sound (TokenPath.across i j p q e)
+
+/-- Existence of a faithful common carrier is equivalent to zero drift across all
+    returning translation paths (choice-free via `Quotient`). -/
+theorem faithful_iff_noDrift {X : Type} {n : Nat} (T : BundleTerms X n) :
+    Nonempty (FaithfulCarrier T) ↔ NoDrift T :=
+  ⟨fun ⟨C⟩ i p q e => (C.reflects i p q).mp (tokenPath_names C e),
+   fun h => ⟨gluedCarrier T h⟩⟩
+
+/-- When all three translations around a 3-observer triangle track the reports of the
+    same case `x`, the round-trip closes with zero drift on that case. -/
+theorem tracking_closes {X : Type} (T : BundleTerms X 3) (x : X)
+    (h12 : T.trans 0 1 (T.rep 0 x) = some (T.rep 1 x))
+    (h23 : T.trans 1 2 (T.rep 1 x) = some (T.rep 2 x))
+    (h31 : T.trans 2 0 (T.rep 2 x) = some (T.rep 0 x)) :
+    Option.bind (Option.bind (T.trans 0 1 (T.rep 0 x)) (T.trans 1 2)) (T.trans 2 0) =
+      some (T.rep 0 x) := by
+  rw [h12]
+  change Option.bind (T.trans 1 2 (T.rep 1 x)) (T.trans 2 0) = some (T.rep 0 x)
+  rw [h23]
+  exact h31
+
+/-- A sub-bundle embedding preserving report spaces, translations, and local sameness:
+    models adding new observers (`Fin m` refining `Fin n`) without altering existing semantics. -/
+structure SubBundle {X : Type} {n m : Nat}
+    (T : BundleTerms X n) (T' : BundleTerms X m) where
+  idx : Fin n → Fin m
+  mapP : (i : Fin n) → T.P i → T'.P (idx i)
+  preservesTrans : ∀ i j p q, T.trans i j p = some q →
+    T'.trans (idx i) (idx j) (mapP i p) = some (mapP j q)
+  preservesSame : ∀ i p q, Same T i p q → Same T' (idx i) (mapP i p) (mapP i q)
+  reflectsSame : ∀ i p q, Same T' (idx i) (mapP i p) (mapP i q) → Same T i p q
+
+theorem subBundle_lifts_path {X : Type} {n m : Nat}
+    {T : BundleTerms X n} {T' : BundleTerms X m} (E : SubBundle T T') :
+    ∀ {a b : Token T}, TokenPath T a b →
+      TokenPath T' ⟨E.idx a.1, E.mapP a.1 a.2⟩ ⟨E.idx b.1, E.mapP b.1 b.2⟩
+  | _, _, .id _ => TokenPath.id _
+  | _, _, .within i p q hS => TokenPath.within _ _ _ (E.preservesSame i p q hS)
+  | _, _, .across i j p q hT => TokenPath.across _ _ _ _ (E.preservesTrans i j p q hT)
+  | _, _, .rev h => TokenPath.rev (subBundle_lifts_path E h)
+  | _, _, .join h₁ h₂ => TokenPath.join (subBundle_lifts_path E h₁) (subBundle_lifts_path E h₂)
+
+/-- Cover-refinement invariance: extending a bundle with any number of additional
+    observers preserving `T`'s translations and local `Same` semantics preserves drift
+    and cannot produce a `FaithfulCarrier`. -/
+theorem cover_refinement_preserves_drift {X : Type} {n m : Nat}
+    {T : BundleTerms X n} {T' : BundleTerms X m} (E : SubBundle T T')
+    (hDrift : ¬ NoDrift T) : ¬ Nonempty (FaithfulCarrier T') := by
+  intro ⟨C'⟩
+  apply hDrift
+  intro i p q hPath
+  have hPath' := subBundle_lifts_path E hPath
+  have hSame' := ((faithful_iff_noDrift T').mp ⟨C'⟩) (E.idx i) (E.mapP i p) (E.mapP i q) hPath'
+  exact E.reflectsSame i p q hSame'
+
+def literalBundle {X : Type} (n : Nat) (V : Fin n → Type)
+    (q : (i : Fin n) → X → V i) (r : (i j : Fin n) → Arrow (V i) (V j)) :
+    BundleTerms X n where
+  P := V
+  R := fun i => V i × V i
+  D := fun _ a b => (a, b)
+  Z := fun _ p => p.1 = p.2
+  rep := q
+  trans := r
+
+def twistTrans (i j : Fin 3) (b : Bool) : Option Bool :=
+  match i.val, j.val with
+  | 0, 1 => some b
+  | 1, 0 => some b
+  | 1, 2 => some b
+  | 2, 1 => some b
+  | 2, 0 => some (!b)
+  | 0, 2 => some (!b)
+  | _, _ => if i = j then some b else none
+
+def twistedBundle : BundleTerms Bool 3 :=
+  literalBundle 3 (fun _ => Bool) (fun _ b => b) twistTrans
+
+theorem twisted_no_faithful_carrier : ¬ Nonempty (FaithfulCarrier twistedBundle) := by
+  intro hNon
+  have hNo := (faithful_iff_noDrift twistedBundle).mp hNon
+  have h01 : TokenPath twistedBundle ⟨0, false⟩ ⟨1, false⟩ :=
+    @TokenPath.across _ _ twistedBundle 0 1 false false rfl
+  have h12 : TokenPath twistedBundle ⟨1, false⟩ ⟨2, false⟩ :=
+    @TokenPath.across _ _ twistedBundle 1 2 false false rfl
+  have h20 : TokenPath twistedBundle ⟨2, false⟩ ⟨0, true⟩ :=
+    @TokenPath.across _ _ twistedBundle 2 0 false true rfl
+  have hLoop : TokenPath twistedBundle ⟨0, false⟩ ⟨0, true⟩ :=
+    TokenPath.join h01 (TokenPath.join h12 h20)
+  have hSame := hNo 0 false true hLoop
+  exact Bool.noConfusion hSame
+
+theorem twisted_refinement_no_faithful_carrier {m : Nat}
+    {T' : BundleTerms Bool m} (E : SubBundle twistedBundle T') :
+    ¬ Nonempty (FaithfulCarrier T') :=
+  cover_refinement_preserves_drift E (fun h =>
+    twisted_no_faithful_carrier ((faithful_iff_noDrift twistedBundle).mpr h))
+
+end Carrier
+
+/-! ## 11. Operational Limits Receipt, Policy-Dependent Disturbance, and Agent Boundary (`v0.9`, Codex Round 2) -/
+
+namespace Operational
+
+open Carrier
+
+structure ReplySystem (X A O : Type) where
+  step : X → A → X
+  reply : X → A → O
+
+inductive ReplyTree (A O Y : Type) : Nat → Type where
+  | done {d : Nat} (out : Y) : ReplyTree A O Y d
+  | ask {d : Nat} (a : A) (next : O → ReplyTree A O Y d) : ReplyTree A O Y (d + 1)
+
+def evalTree {X A O Y : Type} (S : ReplySystem X A O) :
+    {t : Nat} → ReplyTree A O Y t → X → Y
+  | _, .done y, _ => y
+  | _, .ask a k, x => evalTree S (k (S.reply x a)) (S.step x a)
+
+abbrev BitPair := Bool × Bool
+
+def bitAt (x : BitPair) (a : Bool) : Bool := if a then x.2 else x.1
+def pairXor (x : BitPair) : Bool := Bool.xor x.1 x.2
+
+/-- One-copy destructive measurement: reading one bit returns its pre-action value
+    and resets the complementary bit to `false`. -/
+def disturbSys : ReplySystem BitPair Bool Bool where
+  reply := bitAt
+  step := fun x a => if a then (false, x.2) else (x.1, false)
+
+def altPair (a : Bool) : BitPair := if a then (true, false) else (false, true)
+def zeroPair : BitPair := (false, false)
+
+theorem disturb_erases (a : Bool) :
+    disturbSys.reply zeroPair a = disturbSys.reply (altPair a) a ∧
+    disturbSys.step zeroPair a = disturbSys.step (altPair a) a ∧
+    bitAt zeroPair (!a) ≠ bitAt (altPair a) (!a) := by
+  cases a <;> decide
+
+/-- Every distinct pair of `BitPair` inputs is separated by some 1-action experiment. -/
+theorem disturb_pairwise_detectable (x y : BitPair) (hne : x ≠ y) :
+    ∃ a : Bool, disturbSys.reply x a ≠ disturbSys.reply y a := by
+  rcases x with ⟨x1, x2⟩
+  rcases y with ⟨y1, y2⟩
+  cases x1 <;> cases x2 <;> cases y1 <;> cases y2
+  all_goals first
+    | exact absurd rfl hne
+    | exact ⟨false, by decide⟩
+    | exact ⟨true, by decide⟩
+
+def lostInput {Y : Type} {d : Nat} : ReplyTree Bool Bool Y d → BitPair
+  | .done _ => (false, true)
+  | .ask a _ => altPair a
+
+/-- Policy-dependent collision: which pair defeats a strategy depends on its first measurement. -/
+theorem disturb_strategy_collision {Y : Type} {d : Nat} (s : ReplyTree Bool Bool Y d) :
+    evalTree disturbSys s zeroPair = evalTree disturbSys s (lostInput s) ∧
+    pairXor zeroPair ≠ pairXor (lostInput s) := by
+  cases s with
+  | done _ =>
+    refine ⟨rfl, ?_⟩
+    change pairXor zeroPair ≠ pairXor (false, true)
+    decide
+  | ask a f =>
+    obtain ⟨hRep, hStep, _⟩ := disturb_erases a
+    refine ⟨?_, ?_⟩
+    · simp only [evalTree, lostInput, hRep, hStep]
+    · change pairXor zeroPair ≠ pairXor (altPair a)
+      cases a <;> decide
+
+theorem disturb_no_xor_recovery {d : Nat} (s : ReplyTree Bool Bool Bool d) :
+    ¬ (∀ x : BitPair, evalTree disturbSys s x = pairXor x) := by
+  intro hGood
+  obtain ⟨hEq, hSep⟩ := disturb_strategy_collision s
+  apply hSep
+  rw [← hGood zeroPair, ← hGood (lostInput s)]
+  exact hEq
+
+/-- Computable search result over a complete finite roster. -/
+inductive Search (X : Type) (P : X → Prop) where
+  | hit (x : X) (ok : P x)
+  | miss (no : ∀ x, ¬ P x)
+
+structure Roster (X : Type) where
+  elems : List X
+  complete : ∀ x : X, x ∈ elems
+
+def listFind {X : Type} {P : X → Prop} [DecidablePred P] :
+    (l : List X) → Search X (fun x => x ∈ l ∧ P x)
+  | [] => .miss (fun _ ⟨hIn, _⟩ => by cases hIn)
+  | x :: xs =>
+    if hx : P x then .hit x ⟨List.Mem.head _, hx⟩
+    else match listFind xs with
+      | .hit y ⟨hIn, hy⟩ => .hit y ⟨List.Mem.tail _ hIn, hy⟩
+      | .miss hNo => .miss (fun z ⟨hIn, hz⟩ => by
+          cases hIn with
+          | head => exact hx hz
+          | tail _ hTail => exact hNo z ⟨hTail, hz⟩)
+
+def Roster.find {X : Type} (xs : Roster X) (P : X → Prop) [DecidablePred P] : Search X P :=
+  match listFind xs.elems with
+  | .hit x ⟨_, h⟩ => .hit x h
+  | .miss hNo => .miss (fun x hx => hNo x ⟨xs.complete x, hx⟩)
+
+def boolRoster : Roster Bool where
+  elems := [false, true]
+  complete := fun b => by cases b <;> simp
+
+def pairRoster : Roster BitPair where
+  elems := [(false, false), (false, true), (true, false), (true, true)]
+  complete := fun ⟨a, b⟩ => by cases a <;> cases b <;> simp
+
+def prodRoster {X Y : Type} (xs : Roster X) (ys : Roster Y) : Roster (X × Y) where
+  elems := xs.elems.flatMap (fun x => ys.elems.map (fun y => (x, y)))
+  complete := fun ⟨x, y⟩ => by
+    simp only [List.mem_flatMap, List.mem_map]
+    exact ⟨x, xs.complete x, y, ys.complete y, rfl⟩
+
+structure Arena (X : Type) (n : Nat) where
+  terms : BundleTerms X n
+  V : Fin n → Type
+  see : (i : Fin n) → terms.P i → V i
+  congruent : ∀ i p q, Same terms i p q → see i p = see i q
+  Act : Fin n → Type
+  Out : Fin n → Type
+  sys : (i : Fin n) → ReplySystem X (Act i) (Out i)
+
+structure Budget where
+  Cap : Nat → Nat → Nat
+  glyphs : Nat
+  width : Nat
+
+def Budget.slots (b : Budget) : Nat := b.Cap b.glyphs b.width
+
+abbrev Move (A O : Type) (m : Nat) := Option (A × (O → Fin m))
+abbrev Round (A O : Type) (m : Nat) := Fin m → Move A O m
+
+inductive Schedule (A O : Type) (m : Nat) : Nat → Type where
+  | nil : Schedule A O m 0
+  | cons {t : Nat} (now : Round A O m) (later : Schedule A O m t) : Schedule A O m (t + 1)
+
+structure Program (V A O Y : Type) (m t : Nat) where
+  init : V → Fin m
+  plan : Schedule A O m t
+  read : Fin m → Y
+
+def drive {X A O : Type} {m : Nat} (S : ReplySystem X A O) :
+    {t : Nat} → Schedule A O m t → Fin m → X → Fin m
+  | _, .nil, z, _ => z
+  | _, .cons now later, z, x =>
+    match now z with
+    | none => drive S later z x
+    | some (a, upd) => drive S later (upd (S.reply x a)) (S.step x a)
+
+def padTree {A O Y : Type} : {d : Nat} → ReplyTree A O Y d → ReplyTree A O Y (d + 1)
+  | _, .done y => .done y
+  | _, .ask a k => .ask a (fun o => padTree (k o))
+
+theorem padTree_runs {X A O Y : Type} (sys : ReplySystem X A O)
+    {t : Nat} (s : ReplyTree A O Y t) (x : X) :
+    evalTree sys (padTree s) x = evalTree sys s x := by
+  induction s generalizing x with
+  | done => rfl
+  | ask a k ih => exact ih _ _
+
+def unroll {A O Y : Type} {m : Nat} (read : Fin m → Y) :
+    {t : Nat} → Schedule A O m t → Fin m → ReplyTree A O Y t
+  | _, .nil, z => .done (read z)
+  | _, .cons now later, z =>
+    match now z with
+    | none => padTree (unroll read later z)
+    | some (a, upd) => .ask a (fun o => unroll read later (upd o))
+
+theorem unroll_runs {X A O Y : Type} {m t : Nat} (read : Fin m → Y)
+    (sys : ReplySystem X A O) (c : Schedule A O m t) (z : Fin m) (x : X) :
+    evalTree sys (unroll read c z) x = read (drive sys c z x) := by
+  induction c generalizing x z with
+  | nil => rfl
+  | cons now later ih =>
+    cases e : now z with
+    | none => simp only [drive, unroll, e, padTree_runs, ih]
+    | some v =>
+      rcases v with ⟨a, upd⟩
+      simp only [drive, unroll, e, evalTree, ih]
+
+def view {X : Type} {n : Nat} (a : Arena X n) (i : Fin n) (x : X) : a.V i :=
+  a.see i (a.terms.rep i x)
+
+abbrev Candidate {X : Type} {n : Nat} (a : Arena X n) (b : Budget) (t : Nat) (Y : Type) :=
+  Sigma fun i : Fin n => Program (a.V i) (a.Act i) (a.Out i) Y b.slots t
+
+def memory {X : Type} {n t : Nat} {a : Arena X n} {b : Budget} {Y : Type}
+    (c : Candidate a b t Y) (x : X) : Fin b.slots :=
+  drive (a.sys c.1) c.2.plan (c.2.init (view a c.1 x)) x
+
+def exec {X : Type} {n t : Nat} {a : Arena X n} {b : Budget} {Y : Type}
+    (c : Candidate a b t Y) (x : X) : Y :=
+  c.2.read (memory c x)
+
+def exactNeed {X Y : Type} (f : X → Y) (x : X) (y : Y) : Prop := y = f x
+
+def Wins {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    (need : X → Y → Prop) (c : Candidate a b t Y) : Prop :=
+  ∀ x, need x (exec c x)
+
+inductive EpistemicLimitReceipt {X : Type} {n : Nat}
+    (a : Arena X n) (b : Budget) (t : Nat) {Y : Type} (need : X → Y → Prop) : Type where
+  | solved (c : Candidate a b t Y) (sound : Wins need c)
+  | blocked (refute : (c : Candidate a b t Y) → {x : X // ¬ need x (exec c x)})
+
+def succeeds {X : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    {Y : Type} {need : X → Y → Prop} :
+    EpistemicLimitReceipt a b t need → Bool
+  | .solved .. => true
+  | .blocked .. => false
+
+theorem receipt_verdict_iff {X : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    {Y : Type} {need : X → Y → Prop} (r : EpistemicLimitReceipt a b t need) :
+    succeeds r = true ↔ ∃ c : Candidate a b t Y, Wins need c := by
+  cases r with
+  | solved c ok => exact ⟨fun _ => ⟨c, ok⟩, fun _ => rfl⟩
+  | blocked bad =>
+    constructor
+    · intro h; exact Bool.noConfusion h
+    · rintro ⟨c, ok⟩
+      exact False.elim ((bad c).property (ok (bad c).val))
+
+def reread {X Y U : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    (c : Candidate a b t Y) (f : Fin b.slots → U) : Candidate a b t U :=
+  ⟨c.1, ⟨c.2.init, c.2.plan, f⟩⟩
+
+abbrev Policy {X : Type} {n : Nat} (a : Arena X n) (b : Budget) (t : Nat) :=
+  Candidate a b t Unit
+
+def Refines {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    (p : Policy a b t) (f : X → Y) : Prop :=
+  ∀ x y, memory p x = memory p y → f x = f y
+
+def deriveReader {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    (xs : Roster X) (other : Y) (p : Policy a b t) (f : X → Y) (m : Fin b.slots) : Y :=
+  match xs.find (fun x => memory p x = m) with
+  | .hit x _ => f x
+  | .miss _ => other
+
+theorem derived_correct {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    (xs : Roster X) (other : Y) (p : Policy a b t) (f : X → Y) (h : Refines p f) :
+    Wins (exactNeed f) (reread p (deriveReader xs other p f)) := by
+  intro x
+  change deriveReader xs other p f (memory p x) = f x
+  unfold deriveReader
+  cases xs.find (fun y => memory p y = memory p x) with
+  | hit y eq => exact h y x eq
+  | miss no => exact False.elim (no x rfl)
+
+theorem uniform_policy_iff {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    (xs : Roster X) (other : Y) (f : X → Y)
+    (r : EpistemicLimitReceipt a b t (exactNeed f)) :
+    succeeds r = true ↔ ∃ p : Policy a b t, Refines p f := by
+  rw [receipt_verdict_iff]
+  constructor
+  · rintro ⟨c, ok⟩
+    refine ⟨reread c (fun _ => ()), fun x y eq => ?_⟩
+    exact (ok x).symm.trans ((congrArg c.2.read eq).trans (ok y))
+  · rintro ⟨p, h⟩
+    exact ⟨_, derived_correct xs other p f h⟩
+
+def SwapPair {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    (p : Policy a b t) (f : X → Y) (z : X × X) : Prop :=
+  memory p z.1 = memory p z.2 ∧ f z.1 ≠ f z.2
+
+instance {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    [DecidableEq Y] (p : Policy a b t) (f : X → Y) :
+    DecidablePred (SwapPair p f) :=
+  fun z => inferInstanceAs (Decidable (memory p z.1 = memory p z.2 ∧ f z.1 ≠ f z.2))
+
+def policyCounterexample {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    [DecidableEq Y] (xs : Roster X) (other : Y) (f : X → Y)
+    (r : EpistemicLimitReceipt a b t (exactNeed f)) (hBlocked : succeeds r = false)
+    (p : Policy a b t) : {z : X × X // SwapPair p f z} :=
+  match (prodRoster xs xs).find (SwapPair p f) with
+  | .hit pair h => ⟨pair, h⟩
+  | .miss no => False.elim (by
+      have refines : Refines p f := fun x y same =>
+        Decidable.byContradiction (fun sep => no (x, y) ⟨same, sep⟩)
+      have yes := (uniform_policy_iff xs other f r).mpr ⟨p, refines⟩
+      exact Bool.noConfusion (hBlocked.symm.trans yes))
+
+/-- Exact operational limit criterion: recovery is blocked across a finite roster
+    iff every policy collides in terminal memory on two differently answered cases. -/
+theorem limit_iff {X Y : Type} {n t : Nat} {a : Arena X n} {b : Budget}
+    [DecidableEq Y] (xs : Roster X) (other : Y) (f : X → Y)
+    (r : EpistemicLimitReceipt a b t (exactNeed f)) :
+    succeeds r = false ↔
+      ∀ p : Policy a b t, ∃ x y, memory p x = memory p y ∧ f x ≠ f y := by
+  constructor
+  · intro h p
+    let w := policyCounterexample xs other f r h p
+    exact ⟨w.val.1, w.val.2, w.property⟩
+  · intro no
+    cases e : succeeds r with
+    | false => rfl
+    | true =>
+      obtain ⟨p, ok⟩ := (uniform_policy_iff xs other f r).mp e
+      obtain ⟨x, y, same, apart⟩ := no p
+      exact False.elim (apart (ok _ _ same))
+
+def uniformArena {X V A O : Type} (n : Nat) (look : Fin n → X → V)
+    (sys : Fin n → ReplySystem X A O) : Arena X n where
+  terms := literalBundle n (fun _ => V) look (fun i j p => if i = j then some p else none)
+  V := fun _ => V
+  see := fun _ p => p
+  congruent := fun _ _ _ h => h
+  Act := fun _ => A
+  Out := fun _ => O
+  sys := sys
+
+def disturbArena : Arena BitPair 1 :=
+  uniformArena 1 (fun _ _ => ()) (fun _ => disturbSys)
+
+/-- Bounded-memory schedule version of one-copy destructive XOR obstruction. -/
+theorem disturb_schedule_no_xor {b : Budget} {t : Nat}
+    (c : Candidate disturbArena b t Bool) : ¬ Wins (exactNeed pairXor) c := by
+  intro ok
+  apply disturb_no_xor_recovery (unroll c.2.read c.2.plan (c.2.init ()))
+  intro x
+  exact (unroll_runs c.2.read disturbSys c.2.plan (c.2.init ()) x).trans (ok x)
+
+def Bisim {X A O : Type} (sys : ReplySystem X A O) (R : X → X → Prop) : Prop :=
+  ∀ ⦃x y⦄, R x y → ∀ a, sys.reply x a = sys.reply y a ∧ R (sys.step x a) (sys.step y a)
+
+theorem drive_bisim {X A O : Type} {m : Nat} (sys : ReplySystem X A O)
+    {R : X → X → Prop} (hB : Bisim sys R) :
+    ∀ {t : Nat} (c : Schedule A O m t) (z : Fin m) {x y : X},
+      R x y → drive sys c z x = drive sys c z y
+  | _, .nil, _, _, _, _ => rfl
+  | _, .cons now later, z, x, y, hxy => by
+    cases e : now z with
+    | none => simpa [drive, e] using drive_bisim sys hB later z hxy
+    | some v =>
+      rcases v with ⟨a, upd⟩
+      obtain ⟨hRep, hNext⟩ := hB hxy a
+      have hRest := drive_bisim sys hB later (upd (sys.reply y a)) hNext
+      simpa [drive, e, hRep] using hRest
+
+theorem same_under_bisim {X : Type} {n t : Nat} {a : Arena X n} {b : Budget} {Y : Type}
+    (c : Candidate a b t Y) {R : X → X → Prop} (hB : Bisim (a.sys c.1) R)
+    {x y : X} (hv : view a c.1 x = view a c.1 y) (hr : R x y) :
+    exec c x = exec c y := by
+  simp only [exec, memory, hv]
+  exact congrArg c.2.read (drive_bisim (a.sys c.1) hB c.2.plan _ hr)
+
+theorem no_call_collision {X : Type} {n : Nat} {a : Arena X n} {b : Budget} {Y : Type}
+    (c : Candidate a b 0 Y) (x y : X) (e : view a c.1 x = view a c.1 y) :
+    exec c x = exec c y := by
+  cases hPlan : c.2.plan
+  simp only [exec, memory, hPlan, drive, e]
+
+/-! #### Agent Capability Receipt & Sharp Exact Boundary -/
+
+abbrev AgentWorld := BitPair × Bool
+
+def pubCheck (p : BitPair) : Bool := p.1 == p.2
+def authNeed (x : AgentWorld) : Bool := pubCheck x.1 && x.2
+
+def pubView {n : Nat} (i : Fin n) (x : AgentWorld) : BitPair :=
+  if i.val = 2 then x.1 else if i.val = 0 then (x.1.1, false) else (false, x.1.2)
+
+def agentSys {n : Nat} (gate : Bool) (i : Fin n) :
+    ReplySystem AgentWorld Bool (Option Bool) where
+  step := fun x _ => x
+  reply := fun x call =>
+    if call then
+      if gate && (i.val == 2) then some x.2 else none
+    else some (pubCheck (pubView i x))
+
+def agentArena (n : Nat) (gate : Bool) : Arena AgentWorld n :=
+  uniformArena n pubView (agentSys gate)
+
+def deniedWorld : AgentWorld := ((false, false), false)
+def grantedWorld : AgentWorld := ((false, false), true)
+
+theorem agent_sealed_bisim {n : Nat} (i : Fin n) (gate : Bool)
+    (no : gate = false ∨ i.val ≠ 2) :
+    Bisim (agentSys gate i) (fun x y => pubView i x = pubView i y) := by
+  intro x y rel act
+  refine ⟨?_, rel⟩
+  cases act with
+  | false => exact congrArg (fun p => some (pubCheck p)) rel
+  | true =>
+    rcases no with rfl | h
+    · rfl
+    · simp [agentSys, h]
+
+theorem agent_no_grant {n t : Nat} {b : Budget} {gate : Bool}
+    (c : Candidate (agentArena n gate) b t Bool) (no : gate = false ∨ c.1.val ≠ 2) :
+    ¬ Wins (exactNeed authNeed) c := by
+  intro ok
+  have eq := same_under_bisim c (agent_sealed_bisim c.1 gate no)
+    (show view (agentArena n gate) c.1 deniedWorld =
+      view (agentArena n gate) c.1 grantedWorld from rfl) rfl
+  have hD : exec c deniedWorld = false := ok deniedWorld
+  have hG : exec c grantedWorld = true := ok grantedWorld
+  rw [eq, hG] at hD
+  exact Bool.noConfusion hD
+
+theorem agent_requires_call {b : Budget} {n : Nat} {gate : Bool}
+    (c : Candidate (agentArena n gate) b 0 Bool) :
+    ¬ Wins (exactNeed authNeed) c := by
+  intro ok
+  have eq := no_call_collision c deniedWorld grantedWorld rfl
+  have hD : exec c deniedWorld = false := ok deniedWorld
+  have hG : exec c grantedWorld = true := ok grantedWorld
+  rw [eq, hG] at hD
+  exact Bool.noConfusion hD
+
+theorem agent_requires_memory {b : Budget} {n t : Nat} {gate : Bool}
+    (c : Candidate (agentArena n gate) b t Bool) (ok : Wins (exactNeed authNeed) c) :
+    2 ≤ b.slots := by
+  have ne : (memory c deniedWorld).val ≠ (memory c grantedWorld).val := by
+    intro eq
+    have hD : exec c deniedWorld = false := ok deniedWorld
+    have hG : exec c grantedWorld = true := ok grantedWorld
+    have hEq : exec c deniedWorld = exec c grantedWorld := congrArg c.2.read (Fin.ext eq)
+    rw [hEq, hG] at hD
+    exact Bool.noConfusion hD
+  have hd := (memory c deniedWorld).isLt
+  have hg := (memory c grantedWorld).isLt
+  omega
+
+def encodeBool {m : Nat} (h : 2 ≤ m) (p : Bool) : Fin m :=
+  if p then ⟨1, Nat.lt_of_lt_of_le (by decide) h⟩ else ⟨0, Nat.lt_of_lt_of_le (by decide) h⟩
+
+def decodeBool {m : Nat} (i : Fin m) : Bool := i.val == 1
+
+theorem decodeBool_encode {m : Nat} (h : 2 ≤ m) (p : Bool) :
+    decodeBool (encodeBool h p) = p := by
+  cases p <;> rfl
+
+def idleSched {A O : Type} {m : Nat} : (t : Nat) → Schedule A O m t
+  | 0 => .nil
+  | t + 1 => .cons (fun _ => none) (idleSched t)
+
+theorem idleSched_mem {X A O : Type} {m : Nat} (s : ReplySystem X A O)
+    (x : X) (z : Fin m) (t : Nat) :
+    drive s (idleSched t) z x = z := by
+  induction t with
+  | zero => rfl
+  | succ _ ih => exact ih
+
+def grantWinner (n : Nat) (b : Budget) (t : Nat)
+    (team : 2 < n) (ok : 2 ≤ b.slots) (ht : 1 ≤ t) :
+    Candidate (agentArena n true) b t Bool :=
+  let i : Fin n := ⟨2, team⟩
+  let q : Schedule Bool (Option Bool) b.slots t :=
+    match t with
+    | t' + 1 =>
+      .cons (fun z => some (true, fun out =>
+        if (decodeBool z) && (out.getD false) then encodeBool ok true
+        else encodeBool ok false)) (idleSched t')
+  ⟨i, ⟨fun v => encodeBool ok (pubCheck v), q, decodeBool⟩⟩
+
+theorem agent_access_wins (n : Nat) (b : Budget) (t : Nat)
+    (team : 2 < n) (ok : 2 ≤ b.slots) (ht : 1 ≤ t) :
+    Wins (exactNeed authNeed) (grantWinner n b t team ok ht) := by
+  intro x
+  rcases t with _ | t'
+  · exact False.elim (Nat.not_succ_le_zero 0 ht)
+  · show decodeBool (drive (agentSys true ⟨2, team⟩) _
+        (encodeBool ok (pubCheck (pubView ⟨2, team⟩ x))) x) = authNeed x
+    change decodeBool (drive (agentSys true ⟨2, team⟩) (idleSched t')
+      (if decodeBool (encodeBool ok (pubCheck (pubView ⟨2, team⟩ x))) &&
+          ((agentSys true ⟨2, team⟩).reply x true).getD false
+       then encodeBool ok true else encodeBool ok false) x) = authNeed x
+    rw [idleSched_mem, decodeBool_encode]
+    have hView : pubView ⟨2, team⟩ x = x.1 := rfl
+    have hRep : (agentSys true ⟨2, team⟩).reply x true = some x.2 := rfl
+    rw [hView, hRep]
+    show decodeBool (if pubCheck x.1 && x.2 then encodeBool ok true else encodeBool ok false) =
+      authNeed x
+    cases hc : pubCheck x.1 <;> cases hx : x.2 <;> simp [authNeed, hc, hx, decodeBool_encode]
+
+/-- Necessary and sufficient Agent capability boundary over all 4 structural resources. -/
+theorem agent_exact_boundary (n : Nat) (gate : Bool) (b : Budget) (t : Nat) :
+    (∃ c : Candidate (agentArena n gate) b t Bool, Wins (exactNeed authNeed) c) ↔
+      2 < n ∧ gate = true ∧ 2 ≤ b.slots ∧ 1 ≤ t := by
+  constructor
+  · rintro ⟨c, ok⟩
+    have hGt : gate = true ∧ c.1.val = 2 := by
+      by_cases hg : gate = true
+      · refine ⟨hg, ?_⟩
+        cases hc : decide (c.1.val = 2) with
+        | true => exact decide_eq_true_eq.mp hc
+        | false =>
+          exact False.elim (agent_no_grant c (.inr (fun heq => by
+            have hT : decide (c.1.val = 2) = true := decide_eq_true_eq.mpr heq
+            rw [hc] at hT
+            exact Bool.noConfusion hT)) ok)
+      · have hgF : gate = false := by
+          cases gate with
+          | false => rfl
+          | true => exact absurd rfl hg
+        exact False.elim (agent_no_grant c (.inl hgF) ok)
+    have hN : 2 < n := hGt.2 ▸ c.1.isLt
+    have hM : 2 ≤ b.slots := agent_requires_memory c ok
+    have hT : 1 ≤ t := by
+      cases t with
+      | zero => exact False.elim (agent_requires_call c ok)
+      | succ t' => exact Nat.succ_le_succ (Nat.zero_le t')
+    exact ⟨hN, hGt.1, hM, hT⟩
+  · rintro ⟨hN, rfl, hM, hT⟩
+    exact ⟨grantWinner n b t hN hM hT, agent_access_wins n b t hN hM hT⟩
+
+def replaySys (v : Bool) {n : Nat} (_i : Fin n) :
+    ReplySystem AgentWorld Bool (Option Bool) where
+  step := fun x _ => x
+  reply := fun x call => if call then some v else some (pubCheck (pubView _i x))
+
+def replayArena (v : Bool) (n : Nat) : Arena AgentWorld n :=
+  uniformArena n pubView (replaySys v)
+
+/-- Replay control: returning an unanchored constant grant `some v` instead of the
+    case-bound `x.2` fails across every coalition size, capacity budget, and horizon. -/
+theorem agent_replay_no_grant {v : Bool} {n t : Nat} {b : Budget}
+    (c : Candidate (replayArena v n) b t Bool) :
+    ¬ Wins (exactNeed authNeed) c := by
+  intro ok
+  have hBis : Bisim (replaySys v c.1) (fun x y => pubView c.1 x = pubView c.1 y) := by
+    intro x y rel act
+    refine ⟨?_, rel⟩
+    cases act with
+    | false => exact congrArg (fun p => some (pubCheck p)) rel
+    | true => rfl
+  have eq := same_under_bisim c hBis
+    (show view (replayArena v n) c.1 deniedWorld =
+      view (replayArena v n) c.1 grantedWorld from rfl) rfl
+  have hD : exec c deniedWorld = false := ok deniedWorld
+  have hG : exec c grantedWorld = true := ok grantedWorld
+  rw [eq, hG] at hD
+  exact Bool.noConfusion hD
+
+/-- Tight signed Bell negative-mass equality witness (re-exporting §8 cleanly). -/
+theorem signed_pr_attains_half_scaled :
+    sumInt codexSignedPR allAssigns = 16 ∧
+    2 * sumWeights (fun σ => intNegPart (codexSignedPR σ)) allAssigns = 16 ∧
+    sumSignedWeighted codexSignedPR corrE00 allAssigns = 16 ∧
+    sumSignedWeighted codexSignedPR corrE01 allAssigns = 16 ∧
+    sumSignedWeighted codexSignedPR corrE10 allAssigns = 16 ∧
+    sumSignedWeighted codexSignedPR corrE11 allAssigns = -16 := by
+  have h := pr_box_signed_negative_mass_tight
+  exact ⟨h.1, by rw [h.2.1], h.2.2.1, h.2.2.2.1, h.2.2.2.2.1, h.2.2.2.2.2⟩
+
+end Operational
+
+/-! ## 12. Indefinitely Open Alternatives and History-Dependent Interfaces (`v0.9`, ASTRA6.2MAX `OpenTerms`) -/
+
+namespace OpenInterface
+
+/-- Interaction interface where both the legal move menu and reply type may vary arbitrarily
+    with the accessible history `h : Node`, without imposing policy complexity bounds. -/
+structure HistoryInterface where
+  Node : Type
+  Move : Node → Type
+  Reply : (h : Node) → Move h → Type
+  next : (h : Node) → (a : Move h) → Reply h a → Node
+
+abbrev WorldSource (I : HistoryInterface) := (h : I.Node) → (a : I.Move h) → I.Reply h a
+abbrev OpenPolicy (I : HistoryInterface) (Y : Type) := (h : I.Node) → Sum Y (I.Move h)
+
+def runOpen {I : HistoryInterface} {Y : Type} (E : WorldSource I) (p : OpenPolicy I Y) :
+    Nat → I.Node → Option Y
+  | 0, h => match p h with
+    | .inl y => some y
+    | .inr _ => none
+  | d + 1, h => match p h with
+    | .inl y => some y
+    | .inr a => runOpen E p d (I.next h a (E h a))
+
+theorem runOpen_zero {I : HistoryInterface} {Y : Type} (E : WorldSource I) (p : OpenPolicy I Y)
+    (h : I.Node) :
+    runOpen E p 0 h = match p h with | .inl y => some y | .inr _ => none := rfl
+
+theorem runOpen_succ {I : HistoryInterface} {Y : Type} (E : WorldSource I) (p : OpenPolicy I Y)
+    (d : Nat) (h : I.Node) :
+    runOpen E p (d + 1) h =
+      match p h with | .inl y => some y | .inr a => runOpen E p d (I.next h a (E h a)) := rfl
+
+def AgreeDepth {I : HistoryInterface} (E F : WorldSource I) : Nat → I.Node → Prop
+  | 0, _ => True
+  | d + 1, h => ∀ a, E h a = F h a ∧ AgreeDepth E F d (I.next h a (E h a))
+
+theorem same_decision_of_agree {I : HistoryInterface} {Y : Type}
+    (E F : WorldSource I) (p : OpenPolicy I Y) (d : Nat) (h : I.Node)
+    (ok : AgreeDepth E F d h) : runOpen E p d h = runOpen F p d h := by
+  induction d generalizing h with
+  | zero => rfl
+  | succ d ih =>
+    cases e : p h with
+    | inl y => simp [runOpen, e]
+    | inr a =>
+      obtain ⟨eq, rest⟩ := ok a
+      simp only [runOpen, e, ← eq]
+      exact ih _ rest
+
+def StepInvariant {I : HistoryInterface} (E F : WorldSource I) (R : I.Node → Prop) : Prop :=
+  ∀ h, R h → ∀ a, E h a = F h a ∧ R (I.next h a (E h a))
+
+theorem agree_all_depths {I : HistoryInterface} {E F : WorldSource I} {R : I.Node → Prop}
+    (stepInv : StepInvariant E F R) (d : Nat) (h : I.Node) (initial : R h) :
+    AgreeDepth E F d h := by
+  induction d generalizing h with
+  | zero => trivial
+  | succ d ih =>
+    intro a
+    obtain ⟨eq, again⟩ := stepInv h initial a
+    exact ⟨eq, ih _ again⟩
+
+theorem answer_unique {I : HistoryInterface} {Y : Type} (E : WorldSource I) (p : OpenPolicy I Y)
+    {a b : Y} (d k : Nat) (h : I.Node)
+    (s : runOpen E p d h = some a) (q : runOpen E p k h = some b) : a = b := by
+  induction d generalizing k h with
+  | zero =>
+    cases e : p h with
+    | inr _ => simp [runOpen, e] at s
+    | inl _ =>
+      cases k <;> simp only [runOpen, e, Option.some.injEq] at s q <;> exact s.symm.trans q
+  | succ d ih =>
+    cases e : p h with
+    | inl _ =>
+      cases k <;> simp only [runOpen, e, Option.some.injEq] at s q <;> exact s.symm.trans q
+    | inr a =>
+      cases k with
+      | zero => simp [runOpen, e] at q
+      | succ k =>
+        simp only [runOpen, e] at s q
+        exact ih _ _ s q
+
+def RecoversAtAnyDepth {I : HistoryInterface} {X Y : Type}
+    (E : X → WorldSource I) (h : I.Node) (f : X → Y) : Prop :=
+  ∃ p : OpenPolicy I Y, ∀ x, ∃ d, runOpen (E x) p d h = some (f x)
+
+/-- Permanent inability under a preserved invariant, at every finite stopping depth. -/
+theorem persistent_inability {I : HistoryInterface} {X Y : Type}
+    {E : X → WorldSource I} {h : I.Node} {f : X → Y}
+    {x y : X} (sep : f x ≠ f y) {R : I.Node → Prop}
+    (initial : R h) (stepInv : StepInvariant (E x) (E y) R) :
+    ¬ RecoversAtAnyDepth E h f := by
+  rintro ⟨p, ok⟩
+  obtain ⟨d, doneX⟩ := ok x
+  obtain ⟨k, doneY⟩ := ok y
+  have eq := same_decision_of_agree (E x) (E y) p d h (agree_all_depths stepInv d h initial)
+  exact sep (answer_unique (E y) p d k h (eq.symm.trans doneX) doneY)
+
+/-- Depth-dependent open alternatives rule out any finitely issued sound certificate. -/
+theorem no_finite_certificate_of_open_alternatives {I : HistoryInterface} {W : Type}
+    (E : W → WorldSource I) (P : W → Prop) (h : I.Node) (actual : W)
+    (openFuture : ∀ d, ∃ w, AgreeDepth (E actual) (E w) d h ∧ ¬ P w)
+    (p : OpenPolicy I Bool) (sound : ∀ w d, runOpen (E w) p d h = some true → P w) :
+    ∀ d, runOpen (E actual) p d h ≠ some true := by
+  intro d yes
+  obtain ⟨w, eq, bad⟩ := openFuture d
+  exact bad (sound w d ((same_decision_of_agree _ _ p d h eq).symm.trans yes))
+
+abbrev WitnessHistory := List (Nat × Option Bool)
+
+abbrev witnessProtocol : HistoryInterface where
+  Node := WitnessHistory
+  Move := fun h => Fin (h.length + 1)
+  Reply := fun _ _ => Option Bool
+  next := fun h a o => (a.val, o) :: h
+
+abbrev WitnessMode := Option Nat
+
+def witnessSource (mode : WitnessMode) (b : Bool) : WorldSource witnessProtocol :=
+  fun _ a => if mode = some a.val then some b else none
+
+theorem witness_sealed_blind : ¬ RecoversAtAnyDepth (witnessSource none) [] id := by
+  apply persistent_inability (x := false) (y := true) (R := fun _ => True)
+  · decide
+  · trivial
+  · exact fun _ _ _ => ⟨rfl, trivial⟩
+
+theorem witness_same_prefix (n d : Nat) (b : Bool) (h : WitnessHistory)
+    (limit : h.length + d ≤ n) :
+    AgreeDepth (witnessSource none b) (witnessSource (some n) b) d h := by
+  induction d generalizing h with
+  | zero => trivial
+  | succ d ih =>
+    intro a
+    have small : a.val < h.length + 1 := a.isLt
+    have ne : n ≠ a.val := by omega
+    refine ⟨?_, ?_⟩
+    · simp [witnessSource, ne]
+    · apply ih
+      change (h.length + 1) + d ≤ n
+      omega
+
+def lastWitnessReply : WitnessHistory → Option Bool
+  | [] => none
+  | (_, v) :: _ => v
+
+def askNextAddress {Y : Type} (f : Bool → Y) : OpenPolicy witnessProtocol Y := fun h =>
+  match lastWitnessReply h with
+  | some b => .inl (f b)
+  | none => .inr ⟨h.length, Nat.lt_succ_self _⟩
+
+theorem witness_retrieve {Y : Type} (n k : Nat) (f : Bool → Y) (b : Bool) (h : WitnessHistory)
+    (silent : lastWitnessReply h = none) (eq : h.length + k = n) :
+    runOpen (witnessSource (some n) b) (askNextAddress f) (k + 1) h = some (f b) := by
+  induction k generalizing h with
+  | zero =>
+    have yes : n = h.length := by omega
+    have hPolicy : askNextAddress f h = .inr ⟨h.length, Nat.lt_succ_self _⟩ := by
+      unfold askNextAddress
+      rw [silent]
+    have hReply : witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩ = some b := by
+      simp [witnessSource, yes]
+    rw [runOpen_succ, hPolicy]
+    change runOpen (witnessSource (some n) b) (askNextAddress f) 0
+      ((h.length, witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩) :: h) = some (f b)
+    rw [hReply, runOpen_zero]
+    rfl
+  | succ k ih =>
+    have no : n ≠ h.length := by omega
+    have rest : ((h.length, none) :: h).length + k = n := by simp; omega
+    have hPolicy : askNextAddress f h = .inr ⟨h.length, Nat.lt_succ_self _⟩ := by
+      unfold askNextAddress
+      rw [silent]
+    have hReply : witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩ = none := by
+      simp [witnessSource, no]
+    rw [runOpen_succ, hPolicy]
+    change runOpen (witnessSource (some n) b) (askNextAddress f) (k + 1)
+      ((h.length, witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩) :: h) = some (f b)
+    rw [hReply]
+    exact ih ((h.length, none) :: h) rfl rest
+
+theorem witness_eventually_reads {Y : Type} (n : Nat) (f : Bool → Y) :
+    RecoversAtAnyDepth (witnessSource (some n)) [] f :=
+  ⟨askNextAddress f, fun b => ⟨n + 1, witness_retrieve n n f b [] rfl (Nat.zero_add n)⟩⟩
+
+def witnessExhausted (mode : WitnessMode) : Prop :=
+  ¬ RecoversAtAnyDepth (witnessSource mode) [] id
+
+theorem witness_cannot_certify_exhaustion (b : Bool) (p : OpenPolicy witnessProtocol Bool)
+    (sound : ∀ m d, runOpen (witnessSource m b) p d [] = some true → witnessExhausted m) :
+    ∀ d, runOpen (witnessSource none b) p d [] ≠ some true := by
+  apply no_finite_certificate_of_open_alternatives
+    (fun m => witnessSource m b) witnessExhausted [] none _ p sound
+  intro d
+  exact ⟨some d, witness_same_prefix d d b [] (by simp),
+    fun bad => bad (witness_eventually_reads d id)⟩
+
+def inspectBounded (D : Nat) : OpenPolicy witnessProtocol Bool := fun h =>
+  match lastWitnessReply h with
+  | some _ => .inl false
+  | none =>
+    if h.length < D then .inr ⟨h.length, Nat.lt_succ_self _⟩ else .inl true
+
+theorem inspect_silent (D k : Nat) (b : Bool) (h : WitnessHistory)
+    (e : h.length + k = D) (blank : lastWitnessReply h = none) :
+    runOpen (witnessSource none b) (inspectBounded D) k h = some true := by
+  induction k generalizing h with
+  | zero =>
+    have no : ¬ h.length < D := by omega
+    rw [runOpen_zero]
+    unfold inspectBounded
+    rw [blank]
+    simp [no]
+  | succ k ih =>
+    have allow : h.length < D := by omega
+    have rest : ((h.length, none) :: h).length + k = D := by simp; omega
+    have hPolicy : inspectBounded D h = .inr ⟨h.length, Nat.lt_succ_self _⟩ := by
+      unfold inspectBounded
+      rw [blank]
+      simp [allow]
+    have hReply : witnessSource none b h ⟨h.length, Nat.lt_succ_self _⟩ = none := by
+      simp [witnessSource]
+    rw [runOpen_succ, hPolicy]
+    change runOpen (witnessSource none b) (inspectBounded D) k
+      ((h.length, witnessSource none b h ⟨h.length, Nat.lt_succ_self _⟩) :: h) = some true
+    rw [hReply]
+    exact ih ((h.length, none) :: h) rest rfl
+
+theorem inspect_live (D n k : Nat) (b : Bool) (h : WitnessHistory)
+    (inRange : n < D) (e : h.length + k = n) (blank : lastWitnessReply h = none) :
+    runOpen (witnessSource (some n) b) (inspectBounded D) (k + 1) h = some false := by
+  induction k generalizing h with
+  | zero =>
+    have yes : n = h.length := by omega
+    have ok : h.length < D := by omega
+    have hPolicy : inspectBounded D h = .inr ⟨h.length, Nat.lt_succ_self _⟩ := by
+      unfold inspectBounded
+      rw [blank]
+      simp [ok]
+    have hReply : witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩ = some b := by
+      simp [witnessSource, yes]
+    rw [runOpen_succ, hPolicy]
+    change runOpen (witnessSource (some n) b) (inspectBounded D) 0
+      ((h.length, witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩) :: h) = some false
+    rw [hReply, runOpen_zero]
+    rfl
+  | succ k ih =>
+    have no : n ≠ h.length := by omega
+    have ok : h.length < D := by omega
+    have rest : ((h.length, none) :: h).length + k = n := by simp; omega
+    have hPolicy : inspectBounded D h = .inr ⟨h.length, Nat.lt_succ_self _⟩ := by
+      unfold inspectBounded
+      rw [blank]
+      simp [ok]
+    have hReply : witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩ = none := by
+      simp [witnessSource, no]
+    rw [runOpen_succ, hPolicy]
+    change runOpen (witnessSource (some n) b) (inspectBounded D) (k + 1)
+      ((h.length, witnessSource (some n) b h ⟨h.length, Nat.lt_succ_self _⟩) :: h) = some false
+    rw [hReply]
+    exact ih ((h.length, none) :: h) rest rfl
+
+def WitnessPermitted (A : Nat → Prop) : WitnessMode → Prop
+  | none => True
+  | some n => A n
+
+def WitnessSound (A : Nat → Prop) (p : OpenPolicy witnessProtocol Bool) : Prop :=
+  ∀ m, WitnessPermitted A m → ∀ b d, runOpen (witnessSource m b) p d [] = some true →
+    witnessExhausted m
+
+/-- Exact bounded-coverage threshold: certifying the sealed mode within `D` calls
+    succeeds iff the admissibility premise rules out every live address `n ≥ D`. -/
+theorem witness_exhaustion_by_D_iff (A : Nat → Prop) (D : Nat) :
+    (∃ p : OpenPolicy witnessProtocol Bool, WitnessSound A p ∧
+      ∀ b, runOpen (witnessSource none b) p D [] = some true) ↔
+    (∀ n, A n → n < D) := by
+  constructor
+  · rintro ⟨p, sound, cert⟩ n allowed
+    by_cases h : n < D
+    · exact h
+    · have small : ([] : WitnessHistory).length + D ≤ n := by simp; omega
+      have agree := witness_same_prefix n D false [] small
+      have eq := same_decision_of_agree _ _ p D [] agree
+      have bad := sound (some n) allowed false D (eq.symm.trans (cert false))
+      exact False.elim (bad (witness_eventually_reads n id))
+  · intro bound
+    refine ⟨inspectBounded D, ?_, fun b => inspect_silent D D b [] (Nat.zero_add D) rfl⟩
+    intro m legal b d yes
+    cases m with
+    | none => exact witness_sealed_blind
+    | some n =>
+      have no := inspect_live D n n b [] (bound n legal) (Nat.zero_add n) rfl
+      exact Bool.noConfusion (answer_unique _ _ _ _ _ yes no)
+
+end OpenInterface
+
+/-! ## 13. Separating Know, Accomplish, and Justifiably Certify (`v0.9` Synthesis) -/
+
+namespace CapabilityTriad
+
+open Operational
+
+/-- Actions combining destructive single-bit measurements (`readLeft`, `readRight`)
+    with state-setting steering (`setTarget u v`). -/
+inductive TriadAct where
+  | readLeft
+  | readRight
+  | setTarget (u v : Bool)
+
+def triadSys : ReplySystem BitPair TriadAct (Option Bool) where
+  reply := fun x a => match a with
+    | .readLeft => some x.1
+    | .readRight => some x.2
+    | .setTarget _ _ => none
+  step := fun x a => match a with
+    | .readLeft => (x.1, false)
+    | .readRight => (false, x.2)
+    | .setTarget u v => (u, v)
+
+def driveState {X A O : Type} {m : Nat} (S : ReplySystem X A O) :
+    {t : Nat} → Schedule A O m t → Fin m → X → X
+  | _, .nil, _, x => x
+  | _, .cons now later, z, x =>
+    match now z with
+    | none => driveState S later z x
+    | some (a, upd) => driveState S later (upd (S.reply x a)) (S.step x a)
+
+def steerTo (u v : Bool) : Schedule TriadAct (Option Bool) 1 1 :=
+  .cons (fun _ => some (.setTarget u v, fun _ => 0)) .nil
+
+/-- **Accomplish without Know:** steering every initial two-bit state `(x1, x2)` to `(u, v)`
+    succeeds in `1` action on a `1`-slot memory, whereas no adaptive `ReplyTree` at any finite
+    depth recovers the initial parity `pairXor` on `triadSys`. -/
+theorem accomplish_target_without_knowing_prestate (u v : Bool) :
+    (∀ x : BitPair, driveState triadSys (steerTo u v) 0 x = (u, v)) ∧
+    (∀ (d : Nat) (s : ReplyTree TriadAct (Option Bool) Bool d),
+      ¬ ∀ x : BitPair, evalTree triadSys s x = pairXor x) := by
+  refine ⟨fun ⟨_, _⟩ => rfl, ?_⟩
+  intro d s hGood
+  cases s with
+  | done ans =>
+    have h00 := hGood (false, false)
+    have h01 := hGood (false, true)
+    simp only [evalTree] at h00 h01
+    rw [h00] at h01
+    exact absurd h01 (by decide)
+  | ask a f =>
+    cases a with
+    | readLeft =>
+      have h00 := hGood (false, false)
+      have h01 := hGood (false, true)
+      simp only [evalTree, triadSys] at h00 h01
+      rw [h00] at h01
+      exact absurd h01 (by decide)
+    | readRight =>
+      have h00 := hGood (false, false)
+      have h10 := hGood (true, false)
+      simp only [evalTree, triadSys] at h00 h10
+      rw [h00] at h10
+      exact absurd h10 (by decide)
+    | setTarget u' v' =>
+      have h00 := hGood (false, false)
+      have h01 := hGood (false, true)
+      simp only [evalTree, triadSys] at h00 h01
+      rw [h00] at h01
+      exact absurd h01 (by decide)
+
+def VerifierSound {Msg : Type} (verify : Bool → Msg → Bool) : Prop :=
+  ∀ (w : BitPair) (m : Msg), verify w.1 m = true → w.2 = true
+
+def VerifierComplete {Msg : Type} (verify : Bool → Msg → Bool) (send : BitPair → Msg) : Prop :=
+  ∀ w : BitPair, w.2 = true → verify w.1 (send w) = true
+
+/-- **Know without Justifiably Certify (Two-Party `Terms` Gap):**
+    Even though `Prover` sees both coordinates of `w : BitPair` and knows `w.2`,
+    for any unanchored message type `Msg`, `Verifier` observing only `w.1` cannot have a
+    both case-independent sound and complete acceptance test `verify : Bool → Msg → Bool`. -/
+theorem know_without_certify_gap (Msg : Type) (verify : Bool → Msg → Bool)
+    (send : BitPair → Msg) :
+    ¬ (VerifierSound verify ∧ VerifierComplete verify send) := by
+  rintro ⟨hSound, hComp⟩
+  have hYes : verify false (send (false, true)) = true := hComp (false, true) rfl
+  exact absurd (hSound (false, false) (send (false, true)) hYes) (by decide)
+
+def anchoredCheck (w : BitPair) (claimed : Bool) : Bool := claimed == w.2
+
+/-- Positive control: adding a case-anchored check relation makes `1`-bit certification from
+    `Prover` (`send w := w.2`) both sound and complete. -/
+theorem certify_succeeds_with_anchored_witness :
+    (∀ w : BitPair, w.2 = true → anchoredCheck w (Prod.snd w) = true) ∧
+    (∀ (w : BitPair) (m : Bool), anchoredCheck w m = true → w.2 = true → m = true) := by
+  refine ⟨fun ⟨_, b⟩ hb => by subst hb; rfl, ?_⟩
+  intro ⟨_, b⟩ m hChk hb
+  subst hb
+  cases m <;> simp [anchoredCheck] at hChk ⊢
+
+def postCoupledBit (_ : Bool) (c : Bool) : Bool := !c
+def postInertBit (x : Bool) (_ : Bool) : Bool := x
+
+/-- **Operational Self-Certification Limit:** when issuing certificate `c` updates the checked
+    post-certification state to `!c`, no `c` satisfies both soundness and completeness with its own
+    post-action state. -/
+theorem action_coupled_self_certification_blocked (x : Bool) :
+    ¬ ∃ c : Bool, (c = true ↔ postCoupledBit x c = true) := by
+  rintro ⟨c, hc⟩
+  cases c with
+  | false => exact Bool.noConfusion (hc.mpr rfl)
+  | true => exact Bool.noConfusion (hc.mp rfl)
+
+/-- Positive inert-register control: when certification leaves the target bit intact,
+    self-certification succeeds (`c = x`). -/
+theorem inert_self_certification_succeeds (x : Bool) :
+    ∃ c : Bool, (c = true ↔ postInertBit x c = true) :=
+  ⟨x, Iff.rfl⟩
+
+end CapabilityTriad
+
+/-! ## 14. Endogenous Self-Improvement and Mirror Transversality (`v0.9` ASI Synthesis) -/
+
+namespace Endogenous
+
+open Operational
+
+/-- Ambient state `(targetA, targetB, calibrated)`. -/
+abbrev AmbientState := Bool × Bool × Bool
+
+inductive WorldAct where
+  | probe
+  | buildInstrument
+  | inspectA
+
+def ambientSys : ReplySystem AmbientState WorldAct (Option Bool) where
+  reply := fun s a => match a with
+    | .probe => none
+    | .buildInstrument => some true
+    | .inspectA => if s.2.2 then some s.1 else none
+  step := fun s a => match a with
+    | .probe => s
+    | .buildInstrument => (s.1, s.2.1, true)
+    | .inspectA => s
+
+def NoBuildAction {Y : Type} : {d : Nat} → ReplyTree WorldAct (Option Bool) Y d → Prop
+  | _, .done _ => True
+  | _, .ask .buildInstrument _ => False
+  | _, .ask .probe next => ∀ o, NoBuildAction (next o)
+  | _, .ask .inspectA next => ∀ o, NoBuildAction (next o)
+
+/-- **Present-Arrangement Blindness:** starting uncalibrated (`s.2.2 = false`), any policy that
+    never invokes `.buildInstrument` produces identical outputs on `targetA = false` and `true`. -/
+theorem present_arrangement_blind_to_A {Y : Type} {d : Nat}
+    (s : ReplyTree WorldAct (Option Bool) Y d) (hNo : NoBuildAction s) (b : Bool) :
+    evalTree ambientSys s (false, b, false) = evalTree ambientSys s (true, b, false) := by
+  induction d with
+  | zero =>
+    cases s with
+    | done => rfl
+  | succ d ih =>
+    cases s with
+    | done => rfl
+    | ask a next =>
+      cases a with
+      | buildInstrument => exact False.elim hNo
+      | probe => exact ih (next none) (hNo none)
+      | inspectA => exact ih (next none) (hNo none)
+
+def calibrateAndInspectA : ReplyTree WorldAct (Option Bool) Bool 2 :=
+  .ask .buildInstrument (fun _ => .ask .inspectA (fun r => .done (r.getD false)))
+
+/-- **Endogenous Self-Improvement Resolves `targetA`:** legally executing `.buildInstrument`
+    followed by `.inspectA` inside `ambientSys` recovers `s.1` from any initial state. -/
+theorem endogenous_self_improvement_unlocks_A (s : AmbientState) :
+    evalTree ambientSys calibrateAndInspectA s = s.1 := by
+  rcases s with ⟨a, b, cal⟩
+  cases a <;> rfl
+
+/-- **Structural Limit Surviving Self-Improvement:** every finite adaptive `ReplyTree` over
+    all `WorldAct` sequences (including `.buildInstrument` and `.inspectA`) collapses `targetB`
+    between `(a, false, cal)` and `(a, true, cal)`. -/
+theorem structural_limit_B_survives_all_self_improvement {Y : Type} :
+    ∀ (d : Nat) (s : ReplyTree WorldAct (Option Bool) Y d) (a cal : Bool),
+      evalTree ambientSys s (a, false, cal) = evalTree ambientSys s (a, true, cal) := by
+  intro d
+  induction d with
+  | zero =>
+    intro s a cal
+    cases s with
+    | done => rfl
+  | succ d ih =>
+    intro s a cal
+    cases s with
+    | done => rfl
+    | ask act next =>
+      cases act with
+      | probe => exact ih (next none) a cal
+      | buildInstrument => exact ih (next (some true)) a true
+      | inspectA =>
+        cases cal with
+        | false => exact ih (next none) a false
+        | true => exact ih (next (some a)) a true
+
+abbrev MirrorState := Bool × Bool
+
+def mirrorInv (s : MirrorState) : MirrorState := (s.1, !s.2)
+def echoRep (s : MirrorState) : Bool := s.1
+def asymRep (s : MirrorState) : Bool := s.2
+
+theorem echoRep_inv (s : MirrorState) : echoRep (mirrorInv s) = echoRep s := rfl
+
+/-- **Mirror Receipt Transversality (FUGU witness):** pooling `k` copies of `σ`-invariant
+    `echoRep` resolves person (`s.1`) yet cannot recover `σ`-anti-invariant handedness (`s.2`). -/
+theorem mirror_pooling_cannot_recover_handedness (k : Nat) (dec : (Fin k → Bool) → Bool) :
+    ¬ (∀ s : MirrorState, dec (fun _ => echoRep s) = s.2) := by
+  intro hGood
+  have hF := hGood (false, false)
+  have hT := hGood (false, true)
+  simp only [echoRep] at hF hT
+  rw [hF] at hT
+  exact absurd hT (by decide)
+
+theorem mirror_transverse_channel_resolves :
+    ∀ s : MirrorState, (echoRep s, asymRep s) = s := by
+  intro ⟨p, h⟩
+  rfl
+
+end Endogenous
 
 end JeremysInsanity
 

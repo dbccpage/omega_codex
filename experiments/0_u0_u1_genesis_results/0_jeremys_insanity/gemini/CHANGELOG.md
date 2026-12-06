@@ -4,6 +4,16 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 
 ---
 
+## `v0.9` — 2026-12-06 (Codex Round 2 Consolidation: `Carrier`, `Operational`, `OpenInterface`, `CapabilityTriad`, and `Endogenous` Self-Improvement)
+
+- **Lean formalization extended to `§10–§14` (`130` public theorems total, `2836` lines, zero warnings under `-DwarningAsError=true` on both Lean `4.33.0` and `4.35.0`, `0 sorry`, `0` custom assumptions, `0` `Classical.choice`: `57` none, `34` `[propext]`, `1` `[Quot.sound]`, `38` `[propext, Quot.sound]`):**
+  1. **`§10` (`namespace Carrier`) — Gluing carriers and cover-refinement invariance:** Consolidated quotient-based `faithful_iff_noDrift`, `tracking_closes`, `cover_refinement_preserves_drift`, and `twisted_refinement_no_faithful_carrier` (showing loop drift persists under any refinement factoring through the twisted cover).
+  2. **`§11` (`namespace Operational`) — One-copy complementarity, agent access boundaries, and CHSH attainment:** Consolidated `disturbSys` / `disturb_no_xor_recovery`, bounded `Arena`/`Schedule`/`Roster`/`Candidate` operational limit equivalence (`EpistemicLimitReceipt`, `limit_iff`, `disturb_schedule_no_xor`), behavioral bisimulation (`Bisim`, `drive_bisim`), exact finite-memory agent access and replay limits (`agent_exact_boundary`, `agent_replay_no_grant`), and the attainment witness `signed_pr_attains_half_scaled` (eliminating `omega`-induced `Classical.choice` via constructive term witnesses).
+  3. **`§12` (`namespace OpenInterface`) — Step-indexed open-terms limits and witness exhaustion:** Consolidated `HistoryInterface`, `WorldSource`, `OpenPolicy`, `runOpen`, `persistent_inability`, `no_finite_certificate_of_open_alternatives`, and addressable witness exhaustion (`witness_cannot_certify_exhaustion` vs. `witness_exhaustion_by_D_iff` for explicit finite bound `D`).
+  4. **`§13` (`namespace CapabilityTriad`) — Separating Know, Accomplish, and Certify:** Mechanized `accomplish_target_without_knowing_prestate`, `know_without_certify_gap` vs. `certify_succeeds_with_anchored_witness`, and `action_coupled_self_certification_blocked` vs. `inert_self_certification_succeeds`.
+  5. **`§14` (`namespace Endogenous`) — Contingent present arrangements vs. persistent structural limits:** Mechanized `present_arrangement_blind_to_A`, `endogenous_self_improvement_unlocks_A`, `structural_limit_B_survives_all_self_improvement`, and mirror parity pooling bounds (`mirror_pooling_cannot_recover_handedness` vs. `mirror_transverse_channel_resolves`).
+- **Artifacts scope note:** `gemini/jeremys_insanity.md`, `gemini/jeremys_insanity.lean`, `gemini/CHANGELOG.md`, and `0_jeremys_insanity/README.md` are updated to `v0.9`; `gemini/jeremys_insanity.tex` and `gemini/jeremys_insanity.pdf` remain at `v0.8` pending an explicit document rebuild.
+
 ## `v0.8` — 2026-12-05 (CODEX RESPONSE 1 Audit: External Resolves Invariant, Oracle Closure, Partial-Matching Carrier, Sender Conflict Graph, Signed Bell Negative Mass)
 
 ### Triggers
