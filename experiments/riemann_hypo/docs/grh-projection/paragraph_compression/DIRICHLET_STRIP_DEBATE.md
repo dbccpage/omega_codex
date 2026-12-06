@@ -1,12 +1,24 @@
 # Dirichlet strip debate
 
-Twenty-four attributed turns. Roles: proposer, evaluator, falsifier, authorizer. A claim is accepted only when it names a declaration in `DirichletC0.lean`. The strip candidate has no such declaration, so it is refused. The t-shirt line is only the proved identity.
+**Statement** For every supplied rational $\sigma$, $(\sigma-1/2)^2=0$ exactly when $\sigma=1/2$. A finite list has zero total squared displacement exactly when every entry equals $1/2$.
+
+**Holds On (Terms)** The Lean carrier is rational. The cycle flags, geometric scale and finite character values in the 24 turns below are supplied inputs.
+
+**Discharges / Extends** `shirt_identity` names the scalar equivalence. `total_zero_iff_all_on_line` proves the finite-list form. The four roles below record which proposed implications the declarations support.
+
+**Counterexamples / Excluded Scope** The rational controls test the proposed inferences. Locating the real parts of zeros of complex Dirichlet $L$-functions remains open on this route.
+
+**Lean / Rust / Receipt Pointers** [Lean declarations](DirichletC0.lean) · [Degree-zero controls](DIRICHLET_C0.md) · [Character-sum proofs and Rust replay](CHI4_LAMBDA.md) · [Public identity](TSHIRT.txt)
+
+countermodel: The reflected rational pair $\{1/4,3/4\}$ has mean $1/2$ and total squared displacement $1/8$.
+
+obstructs: Reflection symmetry and the mean alone do not force the displacement of each coordinate to vanish.
 
 ## Turns
 
 ### Turn 1 — Proposer
 
-Candidate, marked refused. For every integer \(q \ge 1\), every complex Dirichlet character \(\chi \bmod q\), and every \(\rho = \beta + it\), the proposer asks the kernel to accept \(0 < \beta < 1\) and \(L(\rho, \chi) = 0\) implies \(Z(D(\beta, 1/2))\). No declaration in `DirichletC0.lean` states that. Refused.
+Candidate, marked refused. For every integer \(q \ge 1\), every complex Dirichlet character \(\chi \bmod q\), and all real \(\beta,t\), the proposed implication is that \(0 < \beta < 1\) and \(L(\beta+it, \chi)=0\) imply \((\beta-1/2)^2=0\) in \(\mathbb R\). No declaration in `DirichletC0.lean` states that. Refused.
 
 ### Turn 2 — Proposer
 
@@ -46,11 +58,11 @@ Accepts `reflection_mean_countermodel` and `off_line_displacement_total`. The me
 
 ### Turn 11 — Proposer
 
-Repair, marked refused. The two cycle systems at \(q = 8\) carry the same flags `exactRecovery` and `costPreservingReversal`. The proposer claims the flags determine the readout.
+Repair, marked refused. The two cycle systems at geometric scale \(u=16^{3/4}=8\) carry the same flags `exactRecovery` and `costPreservingReversal`. The proposer claims the flags determine the readout.
 
 ### Turn 12 — Falsifier
 
-Countermodel `same_flags_do_not_determine_readout`. `quantity` of the keep cycle at \(q = 8\) is \(0\), and `quantity` of the drop cycle is \(-1\). The formulas are \((1 - 8/q)/(1 - 16/q)\) and \(1/(1 - 16/q)\). Same flags, different readouts.
+Countermodel `same_flags_do_not_determine_readout`. `quantity` of the keep cycle at geometric scale \(u=16^{3/4}=8\) is \(0\), and `quantity` of the drop cycle is \(-1\). The formulas are \((1 - 8/u)/(1 - 16/u)\) and \(1/(1 - 16/u)\). Same flags, different readouts.
 
 ### Turn 13 — Proposer
 
@@ -74,7 +86,7 @@ Countermodel `no_uniform_positive_gap`. For every \(\varepsilon > 0\), \(\delta 
 
 ### Turn 18 — Evaluator
 
-Accepts `quantity_separates_both_controls`. One arithmetic quantity, `quantity`, reads \(0\) on \(\{1/2, 1/2\}\), \(1/8\) on \(\{1/4, 3/4\}\), \(0\) on the keep cycle at \(q = 8\), and \(-1\) on the drop cycle. The flags are not that quantity.
+Accepts `quantity_separates_both_controls`. One arithmetic quantity, `quantity`, reads \(0\) on \(\{1/2, 1/2\}\), \(1/8\) on \(\{1/4, 3/4\}\), \(0\) on the keep cycle at geometric scale \(u=16^{3/4}=8\), and \(-1\) on the drop cycle. The flags are not that quantity.
 
 ### Turn 19 — Proposer
 
@@ -86,11 +98,11 @@ Countermodel `truncated_sub_is_not_D`. The truncated difference prints \(0\), wh
 
 ### Turn 21 — Falsifier
 
-`chi4_prime_sum_to_twenty` survives as an integer identity: the signed sum of \(\chi_4\) on primes through \(20\) equals \(-1\). The attack that this bound is \(|\sum_{n \le x} \Lambda(n) \chi_4(n)| \le C_\varepsilon x^{1/2 + \varepsilon}\) is refused. The finite sum does not quantify \(x\) or \(\varepsilon\). The proved theorem survived. The analytic bound did not.
+`chi4_prime_sum_to_twenty` gives \(-1\) for the signed sum over primes through \(20\). Including higher prime powers gives \(0\) at the same cutoff. The finite checks omit the weights \(\log p\) and give no asymptotic estimate.
 
 ### Turn 22 — Evaluator
 
-`conjugate_character_differs` shows \(i\) is not fixed by conjugation and \(i^2 = -1\). `finite_euler_factor_nonzero` shows the rational \(1 - 1/2 \ne 0\). `principal_mod_two_euler_marker` keeps the principal character modulo \(2\) equal to \(0\) at \(n = 2\) and \(1\) at \(n = 1\). These are not the functional equation, not the analytic Euler product, and not a deletion of the pole at \(s = 1\) or of the negative even zeros. Those analytic steps stay refused.
+`conjugate_character_differs` shows \(i\) is not fixed by conjugation and \(i^2 = -1\). `finite_euler_factor_nonzero` shows the rational \(1 - 1/2 \ne 0\). `principal_mod_two_euler_marker` keeps the principal character modulo \(2\) equal to \(0\) at \(n = 2\) and \(1\) at \(n = 1\). The analytic functional equation and Euler product remain outside these finite checks. The pole at \(s=1\) concerns principal characters. The locations of trivial zeros depend on character parity.
 
 ### Turn 23 — Falsifier
 
@@ -98,9 +110,9 @@ Countermodel `truncated_sub_is_not_D`. The truncated difference prints \(0\), wh
 
 ### Turn 24 — Authorizer
 
-The strongest kernel-checked theorems are `shirt_identity`, `displacement_zero_iff`, `half_lt_not_Z`, and `total_zero_iff_all_on_line`, together with `quantity_separates_both_controls`. The checks that were run are the Init proofs and the two control evaluations. Still unrun is any identification of a complex zero of \(L(\,\cdot\,, \chi)\) with a rational real part. The countermodel that still satisfies the proved terms is \(\sigma = 3/4\), where \(D(3/4, 1/2) = 1/16\) and \(Z\) fails. The one next calculation is \(|\sum_{n \le x} \Lambda(n) \chi_4(n)| \le C_\varepsilon x^{1/2 + \varepsilon}\).
+Lean checks `shirt_identity`, `total_zero_iff_all_on_line` and `quantity_separates_both_controls`. At the supplied coordinate \(3/4\) the displacement is \(1/16\). This refutes the inference from interval membership alone. The example supplies only the coordinate. `five_coordinates_repeat_the_obstruction` gives the same total \(1/16\) after adjoining four copies of \(1/2\). The separate `four_is_square_of_prime_two` checks that \(2\) is prime and its square \(4\) is composite.
 
-The missing implication, which is not a theorem of this file, is: for every integer \(q \ge 1\), every Dirichlet character \(\chi \bmod q\), and every real \(\beta, t\), \(0 < \beta < 1\) and \(L(\beta + it, \chi) = 0\) imply \(Z(D(\beta, 1/2))\). Citing the frozen endpoint proofs would not be a new derivation, and this debate does not use them as inputs. `CLAIM-RH` stays open.
+The open implication is over real \(\beta,t\). For every integer \(q\ge1\) and Dirichlet character \(\chi\bmod q\), the hypotheses \(0<\beta<1\) and \(L(\beta+it,\chi)=0\) must imply \(\beta=1/2\). The analytic problem allows arbitrary real parts in the strip. The weighted square-root estimate for \(\chi_4\) is one open arithmetic case. The finite sums above leave `CLAIM-RH` open. [Weighted target and finite replay](CHI4_LAMBDA.md)
 
 the strip is refused
 

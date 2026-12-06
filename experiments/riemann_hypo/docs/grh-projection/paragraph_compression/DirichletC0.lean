@@ -17,8 +17,9 @@ square. No positive rational lower bound works on the whole right half-line.
 
 Separately, `residueSum` evaluates a supplied arithmetic function on a
 complete period. At modulus four it distinguishes the nonprincipal and
-principal functions, and `chi4PrimeSumTo` gives a finite unweighted prime
-sum. The estimate on the von Mangoldt weighted sum and the implication for
+principal functions. For each cutoff the absolute unweighted sign sum
+over prime powers is at most the number of odd prime powers.
+The estimate on the von Mangoldt weighted sum and the implication for
 actual complex Dirichlet zeros remain open in this route. See DIRICHLET_C0.md.
 -/
 
@@ -466,8 +467,33 @@ theorem chi4_even_zero (n : Nat) (h : n % 2 = 0) : chi4 n = 0 := by
   unfold chi4
   rw [if_pos h]
 
+private theorem term_natAbs (n : Nat) :
+    (chi4PrimePowerTerm n).natAbs = (if isPrimePower n && n % 2 = 1 then 1 else 0) := by
+  cases hp : isPrimePower n with
+  | false => simp [chi4PrimePowerTerm, hp]
+  | true =>
+    rcases Nat.mod_two_eq_zero_or_one n with he | ho
+    · simp [chi4PrimePowerTerm, hp, chi4, he]
+    · by_cases h : n % 4 = 1 <;> simp [chi4PrimePowerTerm, hp, chi4, ho, h]
+
+theorem signed_within_majorant (x : Nat) :
+    (chi4OnPrimePowers x).natAbs ≤ oddPrimePowerCount x := by
+  induction x with
+  | zero => exact Nat.le_refl 0
+  | succ n ih =>
+    calc
+      _ ≤ (chi4OnPrimePowers n).natAbs + (chi4PrimePowerTerm (n + 1)).natAbs :=
+        Int.natAbs_add_le _ _
+      _ ≤ oddPrimePowerCount n + (chi4PrimePowerTerm (n + 1)).natAbs :=
+        Nat.add_le_add_right ih _
+      _ = oddPrimePowerCount (n + 1) := by rw [term_natAbs, oddPrimePowerCount]
+
 theorem signed_within_majorant_at_thirty :
-    (chi4OnPrimePowers 30).natAbs ≤ oddPrimePowerCount 30 := by
+    (chi4OnPrimePowers 30).natAbs ≤ oddPrimePowerCount 30 :=
+  signed_within_majorant 30
+
+theorem prime_power_checkpoints :
+    chi4OnPrimePowers 20 = 0 ∧ chi4OnPrimePowers 30 = 0 ∧ oddPrimePowerCount 30 = 12 := by
   decide
 
 theorem counting_majorant_exceeds_square_root :
@@ -483,9 +509,8 @@ theorem shirt_identity (σ : Rat) :
     Z (D σ ((1 : Rat) / 2)) ↔ σ = (1 : Rat) / 2 :=
   displacement_zero_iff σ
 
-/-- A composite is the product of a prime obstruction with itself.
-Building that product does not move a real part onto 1/2. -/
-theorem composite_is_product_of_prime_obstruction :
+/-- The prime 2 has composite square 4. -/
+theorem four_is_square_of_prime_two :
     isPrime 2 = true ∧ isPrime 4 = false ∧ 2 * 2 = 4 := by
   decide
 
@@ -542,11 +567,13 @@ theorem five_coordinates_repeat_the_obstruction :
 #print axioms conjugate_character_differs
 #print axioms chi4_prime_sum_to_twenty
 #print axioms chi4_even_zero
+#print axioms signed_within_majorant
 #print axioms signed_within_majorant_at_thirty
+#print axioms prime_power_checkpoints
 #print axioms counting_majorant_exceeds_square_root
 #print axioms prime_sum_differs_from_prime_power_sum
 #print axioms shirt_identity
-#print axioms composite_is_product_of_prime_obstruction
+#print axioms four_is_square_of_prime_two
 #print axioms five_coordinates_repeat_the_obstruction
 
 end GRH.DirichletC0

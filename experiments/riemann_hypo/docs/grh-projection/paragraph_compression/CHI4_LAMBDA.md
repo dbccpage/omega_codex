@@ -1,17 +1,55 @@
-# The next χ₄ calculation, as far as it typechecks
+# The unweighted prime-power sum for χ₄
 
-The target named in `DIRICHLET_STRIP_DEBATE.md` is
+**Statement** For every natural cutoff $x$, the absolute value of the unweighted $\chi_4$ sum over prime powers up to $x$ is at most the number of odd prime powers up to $x$. At $x=30$ the signed sum is $0$ and the count is $12$.
+
+**Holds On (Terms)** Both sums include each integer $p^k\le x$ once, for primes $p$ and integers $k\ge1$. The character is $0$ on even inputs, $+1$ on $1\bmod4$ and $-1$ on $3\bmod4$. Lean uses natural-number cutoffs. The standalone Rust replay accepts `u32` cutoffs.
+
+**Discharges / Extends** `signed_within_majorant` proves the bound by induction. An even prime power contributes zero. An odd prime power contributes one to the count and a term of absolute value one to the sum. The integer triangle inequality gives the induction step. `prime_power_checkpoints` checks the counts and sums at the displayed cutoffs together with `chi4_prime_sum_to_twenty`.
+
+**Counterexamples / Excluded Scope** The target estimate for the logarithmically weighted sum remains open on this route. A comparison at a single cutoff only tests the specified threshold at that cutoff.
+
+**Lean / Rust / Receipt Pointers** [Lean proofs](DirichletC0.lean) · [Rust replay and tests](chi4_lambda_sum.rs) · [Dirichlet strip review](DIRICHLET_STRIP_DEBATE.md)
+
+countermodel: Through $20$ the prime-only sum is $-1$. The extra odd prime power $9$ contributes $+1$, giving a prime-power sum of $0$.
+
+obstructs: Substituting the prime-only sum for the prime-power sum changes the observable even before introducing weights.
+
+## Exact values
+
+| Cutoff $x$ | Observable | Value |
+| --- | --- | ---: |
+| 20 | Sum of $\chi_4(p)$ over primes $p\le x$ | $-1$ |
+| 20 | Sum of $\chi_4(p^k)$ over prime powers $p^k\le x$ | $0$ |
+| 30 | Same prime-power sum | $0$ |
+| 30 | Number of odd prime powers | $12$ |
+
+At $30$ the positive terms occur at $5,9,13,17,25,29$ and the negative terms at $3,7,11,19,23,27$. The unit-constant comparison $N(30)\le\sqrt{30}$ fails because $12^2=144>30$. This calculation gives no restriction on the constant or starting cutoff of an asymptotic estimate.
+
+## Open weighted estimate
+
+For this character, the analytic task is to prove that for every $\varepsilon>0$ there are $C_\varepsilon>0$ and $x_\varepsilon$ such that for every real $x\ge x_\varepsilon$,
 
 \[
-\Bigl|\sum_{n \le x} \Lambda(n)\chi_4(n)\Bigr| \le C_\varepsilon x^{1/2+\varepsilon}
+\left|\sum_{p^k\le x}(\log p)\,\chi_4(p^k)\right|
+=\left|\sum_{n\le x}\Lambda(n)\chi_4(n)\right|
+\le C_\varepsilon x^{1/2+\varepsilon}.
 \]
 
-for every \(\varepsilon > 0\) and all sufficiently large \(x\). That bound is not proved. It is not a consequence of the triangle inequality, and it is not the finite identity `chi4PrimeSumTo 20 = -1`.
+The factor $\log p$ is positive. Cancellation must come from the signs of the character terms. The full Dirichlet strip implication also ranges over other characters.
 
-What is proved, in `DirichletC0.lean` and in `chi4_lambda_sum.rs`, is the integer shadow of that sum. \(\chi_4(2^k) = 0\), so even prime powers contribute nothing. On odd prime powers, \(\chi_4 = \pm 1\). Therefore the absolute value of the sign sum is at most the number of odd prime powers. At \(x = 30\) that count \(N\) satisfies \(N^2 > 30\), so \(N > \sqrt{30}\). The triangle majorant already exceeds \(x^{1/2}\). Cancellation in the weights \(\log p\), not the triangle inequality, would be required for a square-root bound.
+## Replay
 
-The prime sum through 20 and the prime-power sum through 20 are different integers (`prime_sum_differs_from_prime_power_sum`). The extra prime powers are the gap between `signedPrime` and `chi4PrimePowerTerm`.
+Run in this directory with the pinned Lean 4.33.0 toolchain and Rust. The commands check the proofs, run the Rust tests and compare the two reports.
 
-The strip implication is unchanged. The point \(\sigma = 3/4\) still has \(D(3/4, 1/2) = 1/16\). `CLAIM-RH` stays open.
-
-Declarations: `chi4_even_zero`, `signed_within_majorant_at_thirty`, `counting_majorant_exceeds_square_root`, `prime_sum_differs_from_prime_power_sum`.
+```sh
+set -eu
+out=$(mktemp -d)
+trap 'rm -rf "$out"' EXIT
+lean -DwarningAsError=true DirichletC0.lean > "$out/lean.log"
+rustc --edition=2021 -D warnings --test chi4_lambda_sum.rs -o "$out/tests"
+"$out/tests"
+rustc --edition=2021 -D warnings chi4_lambda_sum.rs -o "$out/report"
+report=$("$out/report")
+test "$report" = 'signed=0 count=12 primeTo20=-1 powerTo20=0'
+grep -Fx "\"$report\"" "$out/lean.log"
+```
