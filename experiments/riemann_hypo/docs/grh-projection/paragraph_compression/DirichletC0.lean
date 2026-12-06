@@ -3,126 +3,23 @@ import Init
 set_option autoImplicit false
 
 /-!
-# Degree-zero Dirichlet displacement
+# Rational displacement and finite Dirichlet controls
 
-The 3,000-token atlas packet is not in this tree. The paragraph-compression
-readme records that the Atlas CLI and the offline sqlite cache were unavailable.
-The sources used here are the pinned local files: `Statements.lean`, `Main.lean`,
-`PrimeMomentDisplacement.lean`, the necklace at `s = 3/4` in
-`DualAccountAmplification.lean`, and the DDC modules under `code/rust/wdp/ddc`.
+At degree zero, a record carries either supplied rational coordinates or a
+choice between two cycle models at a supplied scale. At `s = 3/4` the
+geometric scale is `16^s = 8`. The input to `quantity` contains no Dirichlet
+character, conductor, complex zero or proof that any input is a zero.
+The shared flags omit the choice of numerator.
 
-## Carrier
+The squared displacement vanishes exactly at `1/2`. Its sum on a finite
+list vanishes exactly when every entry is `1/2`. Reflection preserves each
+square. No positive rational lower bound works on the whole right half-line.
 
-Degree `k = 0`. A record is one rational readout for one Dirichlet character.
-The presentation index `n` enumerates two kinds of record:
-
-* a finite list of rational real parts of hypothetical zeros of `L(s, χ)`;
-* a cycle probe `(keepNumerator, q)` for the geometric comparison
-  `(1 - 8/q) / (1 - 16/q)` against the full shift `1 / (1 - 16/q)`.
-
-`S(0)` expresses that one rational, nothing about the ordinate `t`, and nothing
-about a second presentation. Coefficient domain: `Rat` for the readout, `Int`
-for real character values, and Gaussian integers for the conjugate of a
-generator character modulo 5.
-
-## Observable
-
-`quantity` is the arithmetic quantity. It is available once a character is
-given: the list is a list of real parts for that character, and `q` is a
-conductor marker for that character (the control uses the legitimate conductor
-`q = 8`). The flags exact recovery and cost-preserving reversal are not inputs.
-
-* `quantity` of `[1/2, 1/2]` is the total squared displacement `0`.
-* `quantity` of `[1/4, 3/4]` is `1/8`.
-* `quantity` of the kept numerator at `q = 8` is `0`.
-* `quantity` of the dropped numerator at `q = 8` is `-1`.
-
-A degree-zero record distinguishes two inputs when these rationals differ.
-It does not distinguish two zeros with the same real part and different
-heights, and it does not distinguish two flag pairs that share a readout.
-
-## Allowed moves
-
-Permute a displacement list. Replace a real part `σ` by `1 - σ`
-(`reflection_preserves_displacement`). Replace the attached character by
-another character with the same list and the same cycle probe. These moves
-preserve `quantity` on displacement records. Changing `keepNumerator` is not
-an allowed move: that is how the two same-flag systems separate.
-
-## How the answer is read
-
-`Z r` means `r = 0`. For a one-point list `[β]`, the target conclusion
-`Z (D β (1/2))` is exactly `quantity` of that list being zero.
-`displacement_zero_iff` says this holds if and only if `β = 1/2`.
-For a finite list, `total_zero_iff_all_on_line` says the total vanishes if and
-only if every entry is `1/2`, because each term is a square.
-
-## Proved inequality
-
-`half_lt_not_Z`: for every rational `σ`, if `1/2 < σ` then `¬ Z (D σ (1/2))`.
-There is no positive lower bound that works for every such `σ`
-(`no_uniform_positive_gap`). Each positive rational gap still has positive
-square, so the pointwise failure of `Z` does not need a uniform `ε`.
-
-If a zero of `L(s, χ)` forced `Z (D β (1/2))`, this inequality would forbid
-every rational `β > 1/2`, however small `β - 1/2` is. That forcing is not
-proved. The identity `D` alone does not mention `L`.
-
-## Refuted repairs
-
-* Reflection-invariance and mean `1/2` do not force the line.
-  Countermodel: `[1/4, 3/4]`, total `1/8` (`reflection_mean_countermodel`).
-* The shared flags do not determine the readout at `3/4`.
-  Countermodel: `q = 8`, readouts `0` and `-1`
-  (`same_flags_do_not_determine_readout`).
-* `∀ σ, 1/2 < σ < 1 → Z (D σ (1/2))` is false.
-  Countermodel: `σ = 3/4`, displacement `1/16` (`falseStripZero_fails`).
-* A uniform positive lower bound on `D` over `σ > 1/2` is false
-  (`no_uniform_positive_gap`). Witness at a given `ε > 0`:
-  `σ = 1/2 + ε/(ε+1)`, whose displacement is strictly less than `ε`.
-
-## Character arithmetic that the quantity can see
-
-`χ₄` has residue sum `0`. The principal character modulo `8` has residue sum
-`4`. The principal character modulo `2` vanishes at `2`, and the rational
-specialization `1 - 1/2` of the removed Euler factor is nonzero. A Gaussian
-value `i` is not fixed by conjugation, so a conjugate character need not equal
-the original character. None of these statements is an identification of an
-`L`-function zero.
-
-`DNat` is the absolute difference on `Nat`. Truncated subtraction is not that
-detector: `(49 : Nat) - 56 = 0` while `DNat 49 56 = 7`.
-
-## Strongest theorem
-
-`displacement_zero_iff`, `half_lt_not_Z`, and `total_zero_iff_all_on_line`,
-together with the character evaluations above. Inputs: the definitions in this
-file and `Init` lemmas about `Rat` and `List`. No endpoint theorem is an input.
-
-## Open run
-
-The strip implication is not closed. Checks run: the theorems in this file, on
-Lean `4.33.0`, `Init` only. Still unrun: partial summation, the Landau transfer
-from a prime-sum bound to a pole of `-L'/L`, the functional equation, and the
-finite Euler product as an identity of analytic functions. The completed
-compact proof on Lean `4.35.0` is not rebuilt here.
-
-First missing implication, for every integer `q ≥ 1`, every Dirichlet
-character `χ` modulo `q`, and every real `β, t`:
-
-`0 < β ∧ β < 1 ∧ L(β + i t, χ) = 0 → Z (D β (1/2))`.
-
-Countermodel that still satisfies the present terms: `β = 3/4` has
-`D(3/4, 1/2) = 1/16 ≠ 0`, and nothing proved here says `L(3/4 + i t, χ) ≠ 0`.
-The same-flag cycle at `q = 8` still reads `0` and `-1`.
-
-Next calculation: for the non-principal character `χ₄`, decide whether
-`|∑_{n ≤ x} Λ(n) χ₄(n)| ≤ Cε x^{1/2+ε}` holds for every `ε > 0` and all large
-`x`. The finite signed prime sum `chi4PrimeSumTo 20 = -1` is only a value of
-the character on primes; it is not that bound.
-
-No Alpöge–Sernau lemma is used. The historical compact proof stays untouched.
-The laboratory continuum claim stays open.
+Separately, `residueSum` evaluates a supplied arithmetic function on a
+complete period. At modulus four it distinguishes the nonprincipal and
+principal functions, and `chi4PrimeSumTo` gives a finite unweighted prime
+sum. The estimate on the von Mangoldt weighted sum and the implication for
+actual complex Dirichlet zeros remain open in this route. See DIRICHLET_C0.md.
 -/
 
 namespace GRH.DirichletC0
@@ -148,16 +45,17 @@ def DNat (x y : Nat) : Nat := (x - y) + (y - x)
 
 abbrev ZNat (t : Nat) : Prop := t = 0
 
-def cycleKeep (q : Rat) : Rat := (1 - (8 : Rat) / q) / (1 - (16 : Rat) / q)
+def cycleKeep (scale : Rat) : Rat := (1 - (8 : Rat) / scale) / (1 - (16 : Rat) / scale)
 
-def cycleDrop (q : Rat) : Rat := 1 / (1 - (16 : Rat) / q)
+def cycleDrop (scale : Rat) : Rat := 1 / (1 - (16 : Rat) / scale)
 
-/-- Flags that the cycle control shows are not the observable. -/
+/-- The two observations retained in the cycle control. -/
 structure FlagPair where
   exactRecovery : Bool
   costPreservingReversal : Bool
 
-def sameFlags : FlagPair := { exactRecovery := true, costPreservingReversal := true }
+/-- Both choices of numerator retain the same two flags. -/
+def cycleFlags (_keepNumerator : Bool) : FlagPair := ⟨true, true⟩
 
 /-- Non-principal real character modulo 4. -/
 def chi4 (n : Nat) : Int :=
@@ -171,14 +69,17 @@ def principal (q n : Nat) : Int :=
   else if Nat.gcd n q = 1 then 1
   else 0
 
+/-- Sum over the representatives 1 through q of a supplied period. -/
+def residueSum (q : Nat) (χ : Nat → Int) : Int := ((List.range' 1 q).map χ).sum
+
 inductive Record where
   | displacement (points : List Rat)
-  | cycle (keepNumerator : Bool) (q : Rat)
+  | cycle (keepNumerator : Bool) (scale : Rat)
 
 def quantity : Record → Rat
   | Record.displacement ts => totalSqDisp ts
-  | Record.cycle true q => cycleKeep q
-  | Record.cycle false q => cycleDrop q
+  | Record.cycle true scale => cycleKeep scale
+  | Record.cycle false scale => cycleDrop scale
 
 structure Gauss where
   re : Int
@@ -212,18 +113,9 @@ def chi4PrimeSumTo : Nat → Int
   | 0 => 0
   | n + 1 => chi4PrimeSumTo n + signedPrime (n + 1)
 
-def showRat (q : Rat) : String :=
-  if q = 0 then "0"
-  else if q = (1 : Rat) / 8 then "1/8"
-  else if q = -1 then "-1"
-  else if q = (1 : Rat) / 16 then "1/16"
-  else s!"num={q.num} den={q.den}"
-
 def controlReport : String :=
-  "displacement " ++ showRat (quantity (Record.displacement onLinePair)) ++ " " ++
-    showRat (quantity (Record.displacement offLinePair)) ++
-    " readouts " ++ showRat (quantity (Record.cycle true (8 : Rat))) ++ " " ++
-    showRat (quantity (Record.cycle false (8 : Rat)))
+  s!"displacement {quantity (.displacement onLinePair)} {quantity (.displacement offLinePair)} " ++
+    s!"readouts {quantity (.cycle true 8)} {quantity (.cycle false 8)}"
 
 def truncationReport : String :=
   s!"truncatedNat {(49 : Nat) - 56} detector {DNat 49 56}"
@@ -256,20 +148,20 @@ theorem off_pair_is_reflection_closed :
   unfold reflectReal
   with_unfolding_all decide
 
-theorem cycle_readouts_at_conductor_eight :
+theorem cycle_readouts_at_eight :
     quantity (Record.cycle true (8 : Rat)) = 0 ∧
       quantity (Record.cycle false (8 : Rat)) = -1 := by
   unfold quantity cycleKeep cycleDrop
   with_unfolding_all decide
 
 theorem same_flags_do_not_determine_readout :
-    sameFlags.exactRecovery = true ∧
-      sameFlags.costPreservingReversal = true ∧
-      quantity (Record.cycle true (8 : Rat)) = 0 ∧
-      quantity (Record.cycle false (8 : Rat)) = -1 ∧
-      quantity (Record.cycle true (8 : Rat)) ≠ quantity (Record.cycle false (8 : Rat)) := by
-  unfold quantity cycleKeep cycleDrop sameFlags
-  with_unfolding_all decide
+    ¬ ∃ decode : FlagPair → Rat, ∀ keep : Bool,
+      decode (cycleFlags keep) = quantity (.cycle keep 8) := by
+  rintro ⟨decode, h⟩
+  have collision : quantity (.cycle true 8) = quantity (.cycle false 8) :=
+    (h true).symm.trans (h false)
+  exact (by decide : (0 : Rat) ≠ -1)
+    (cycle_readouts_at_eight.1.symm.trans (collision.trans cycle_readouts_at_eight.2))
 
 theorem reflection_mean_countermodel :
     reflectReal ((1 : Rat) / 4) = (3 : Rat) / 4 ∧
@@ -293,7 +185,7 @@ theorem quantity_separates_both_controls :
       quantity (Record.cycle true (8 : Rat)) = 0 ∧
       quantity (Record.cycle false (8 : Rat)) = -1 :=
   ⟨on_line_displacement_total, off_line_displacement_total,
-    cycle_readouts_at_conductor_eight.1, cycle_readouts_at_conductor_eight.2⟩
+    cycle_readouts_at_eight.1, cycle_readouts_at_eight.2⟩
 
 theorem falseStripZero_fails : ¬ falseStripZero := by
   intro h
@@ -505,6 +397,10 @@ theorem no_uniform_positive_gap :
 theorem chi4_residue_sum : chi4 1 + chi4 2 + chi4 3 + chi4 4 = 0 := by
   decide
 
+theorem same_modulus_residue_control :
+    residueSum 4 chi4 = 0 ∧ residueSum 4 (principal 4) = 2 := by
+  decide
+
 theorem principal_mod_eight_sum :
     principal 8 1 + principal 8 2 + principal 8 3 + principal 8 4 +
         principal 8 5 + principal 8 6 + principal 8 7 + principal 8 8 = 4 := by
@@ -535,7 +431,7 @@ theorem chi4_prime_sum_to_twenty : chi4PrimeSumTo 20 = -1 := by
 #print axioms off_line_displacement_total
 #print axioms both_pairs_have_mean_half
 #print axioms off_pair_is_reflection_closed
-#print axioms cycle_readouts_at_conductor_eight
+#print axioms cycle_readouts_at_eight
 #print axioms same_flags_do_not_determine_readout
 #print axioms reflection_mean_countermodel
 #print axioms strip_zero_inequality_countermodel
@@ -562,6 +458,7 @@ theorem chi4_prime_sum_to_twenty : chi4PrimeSumTo 20 = -1 := by
 #print axioms div_pos
 #print axioms no_uniform_positive_gap
 #print axioms chi4_residue_sum
+#print axioms same_modulus_residue_control
 #print axioms principal_mod_eight_sum
 #print axioms principal_mod_two_euler_marker
 #print axioms finite_euler_factor_nonzero
