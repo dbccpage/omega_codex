@@ -22,7 +22,7 @@
 | **GLM 5.3 Flash (`v1`)** | [glm/jeremys_insanity_cot_incomplete.md](glm/jeremys_insanity_cot_incomplete.md) | Saved raw partial reasoning trace preceding GLM's `v1` files | Reference snapshot |
 | **Grok** | [grok/CHARTER.md](grok/CHARTER.md) | Third side draft. Forty finite packets under four teams. `AuthorityEffect: None`. Not a compiled cosmos yet. | In progress |
 | **Audio Transcripts** | [audio/README.md](audio/README.md) | Four verbatim transcripts (`01_*`–`04_*`, `739` turns, `14,505` spoken words) of external `.m4a` audio discussions (`AuthorityEffect: None`) | Reference archive |
-| **ASI Responses** | [ASI/README.md](ASI/README.md) | Prompt ([asi_prompt.md](ASI/asi_prompt.md)) and per-LLM external answers (starting with [deepseek.md](ASI/deepseek.md); `AuthorityEffect: None`) | Reference archive |
+| **ASI Responses** | [ASI/README.md](ASI/README.md) | Prompt ([asi_prompt.md](ASI/asi_prompt.md)) and per-LLM external answers ([deepseek.md](ASI/deepseek.md), [astra6_2_max.md](ASI/astra6_2_max.md) + compiled [OpenTerms.lean](ASI/OpenTerms.lean); `AuthorityEffect: None`) | Reference archive |
 
 ---
 

@@ -1,6 +1,6 @@
 # `0_jeremys_insanity/ASI/` — External Model Responses to `ASI_prompt.md`
 
-> **Custody & Authority (`AuthorityEffect: None`):** Per-LLM external responses to [asi_prompt.md](asi_prompt.md), stored verbatim one Markdown file per generating model. These files carry no operational authority and do not supersede repository code, Lean 4 formalizations, or DAG claims.
+> **Custody & Authority (`AuthorityEffect: None`):** Per-LLM external responses to [asi_prompt.md](asi_prompt.md), stored verbatim one Markdown file per generating model (plus accompanying Lean 4 artifacts when supplied). These files carry no operational authority and do not supersede repository code, existing Lean 4 modules, or DAG claims.
 
 ---
 
@@ -10,12 +10,14 @@
 | --- | --- | --- | --- |
 | **Prompt** | [asi_prompt.md](asi_prompt.md) | Verbatim text of `ASI_prompt.md` (from Codex Round 2 `omega_limits_v08.zip`) | Reference prompt |
 | **DeepSeek** | [deepseek.md](deepseek.md) | DeepSeek verbatim answer proposing three surviving limit classes (cohomological/gluing with `Fin 3` circular surveyors, complementarity/disturbance, and self-certification) vs. liftable present-arrangement limits | Archived (`AuthorityEffect: None`) |
+| **ASTRA6.2MAX** | [astra6_2_max.md](astra6_2_max.md) | ASTRA6.2MAX verbatim answer separating fixed-invariant permanent inability (`persistent_limit`), depth-dependent open alternatives (`no_finite_certificate`), and an expanding witness-address model (`OpenTerms.Witness`) | Verified Lean replay (`AuthorityEffect: None`) |
+| **ASTRA6.2MAX** | [OpenTerms.lean](OpenTerms.lean) | Standalone `296`-line core Lean 4 formalization (`Init` only, SHA-256 `8f0462cad947`); compiled locally with `-DwarningAsError=true` under **Lean `4.33.0` and `4.35.0`** (`exit 0`, `16` theorems: `1` dependency-free, `5` `[propext]`, `10` `[propext, Quot.sound]`, `0` `Classical.choice`, `0 sorryAx`) | Verified (`4.33.0` & `4.35.0`) |
 
 ---
 
 ## 2. Claim Hygiene Summary
 
-1. **What this folder supports:** Preserving [asi_prompt.md](asi_prompt.md) and per-LLM external answers (currently [deepseek.md](deepseek.md)) verbatim under `AuthorityEffect: None` for side-by-side review.
-2. **What it does not support:** Mathematical verification or Lean 4 kernel checking of any model's philosophical or formal claims recorded here.
-3. **Narrowest defensible claim:** [deepseek.md](deepseek.md) records DeepSeek's response verbatim alongside [asi_prompt.md](asi_prompt.md) without modifying existing repository proofs or DAG claims.
-4. **Next test needed:** Collect any additional LLM answers to [asi_prompt.md](asi_prompt.md) into `ASI/<model>.md` and test any formalizable claims (for instance, operational self-certification or cover refinement invariance) in Lean 4 before promoting them.
+1. **What this folder supports:** Preserving [asi_prompt.md](asi_prompt.md) alongside external model answers ([deepseek.md](deepseek.md), [astra6_2_max.md](astra6_2_max.md)) under `AuthorityEffect: None`, and confirming local Lean `4.33.0` / `4.35.0` (`-DwarningAsError=true`) compilation of [OpenTerms.lean](OpenTerms.lean) (`16` declared theorems, `#eval` `(some true, some true, some false, some true)`, `0 sorryAx`, `0 Classical.choice`).
+2. **What it does not support:** Formal verification of DeepSeek's unmechanized prose claims, empirical claims beyond the declared deterministic finite-depth policy models in [OpenTerms.lean](OpenTerms.lean), or repository-wide authority.
+3. **Narrowest defensible claim:** `0_jeremys_insanity/ASI/` archives DeepSeek's prose answer and ASTRA6.2MAX's locally compiled `OpenTerms.lean` formalization of finite-depth policy indistinguishability (`same_decision`, `persistent_limit`, `no_finite_certificate`, `exhaustion_by_D_iff`) side by side without modifying existing repository proofs or DAG claims.
+4. **Next test needed:** Collect any further external model responses (`<llm>.md`), decide how `OpenTerms` finite-horizon / open-alternative distinctions fit alongside Codex Round 2's `OmegaLimits.lean`, and test any integrated claims against `gemini/` `v0.9`.
