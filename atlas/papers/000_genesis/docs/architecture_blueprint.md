@@ -16,7 +16,7 @@ This blueprint governs the phased recomposition of the Omega Codex Genesis arc �
   - Top level: `README.md`, `paper.md`, [claim_ledger.md](../claim_ledger.md), [change_log.md](../change_log.md).
   - `code/`: self-contained finite executable controls, countermodels, and mutation-sensitive regression tests (zero mocks/stubs).
   - `docs/`: [architecture_blueprint.md](architecture_blueprint.md), [provenance_crosswalk.md](provenance_crosswalk.md), [provenance_crosswalk.tsv](provenance_crosswalk.tsv), [refuted_and_open_register.md](refuted_and_open_register.md), [caller_impact_audit.md](caller_impact_audit.md), and consolidated worked appendices.
-  - `lean4/`: unified `Init`-only (or explicitly audited) Lean 4 formalization compiled under `leanprover/lean4:v4.33.0` with `-DwarningAsError=true`, `0 sorry`, `0` custom declarations, and a 100% `#print axioms` census across every public theorem.
+  - `lean4/`: unified `Init`-only (or explicitly audited) Lean 4 formalization compiled under `leanprover/lean4:v4.33.0` with `-DwarningAsError=true`, `0 sorry`, `0` custom `axiom` declarations, and a 100% `#print axioms` census across every public theorem.
 - **Preservation Rule (Chunks 0–4):** Existing legacy subtrees (`000_u0_eschaton/`, `001_pregenesis_mssn/`, `002_sn_mssn/`, `003_u1_genesis/`, `004_genesis_ongoing/`, `paper/`, `README.md`, `.gitkeep`) remain byte-untouched until Chunk 5 cutover after PRs #1–#5 are merged.
 
 ---
@@ -28,7 +28,7 @@ Counts below reflect tracked files on `origin/main` (`10f3346a48`) computed by `
 | # | Source Root | Total Tracked | `.lean` | `.md` | `.py` | `.rs` | Role in Recomposition |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 1 | [experiments/0_u0_u1_genesis_results/](../../../../experiments/0_u0_u1_genesis_results/README.md) | `385` | `15` | `177` | `7` | `0` | Unified [GENESIS.md](../../../../experiments/0_u0_u1_genesis_results/GENESIS.md), [FINDINGS_AND_ROADMAP.md](../../../../experiments/0_u0_u1_genesis_results/FINDINGS_AND_ROADMAP.md), reading path (`00`–`06`), `01`–`08` trials, `authorization_incompleteness/`, `0_jeremys_insanity/` (`gemini/` `v0.9`, `glm/` `v2`, `ASI/` + `OpenTerms.lean`, `genesis_original/` chain, `audio/`, `grok/`), `02_genesis_original_open/` |
-| 2 | `documentation/grok_passes/` *(untracked local)* | `0` tracked (`3` local) | `0` | `3` local | `0` | `0` | Mandatory anti-inflation & drift firewall (`grok_passes_0-4_results.md`, `grok_passes_5_plus_results.md`, `slice_1_tfq_0581_covering_bound.md` read in primary workspace) |
+| 2 | [documentation/grok_passes/](../../../../documentation/grok_passes/grok_passes_0-4_results.md) | `3` | `0` | `3` | `0` | `0` | Mandatory anti-inflation & drift firewall ([grok_passes_0-4_results.md](../../../../documentation/grok_passes/grok_passes_0-4_results.md), [grok_passes_5_plus_results.md](../../../../documentation/grok_passes/grok_passes_5_plus_results.md), [slice_1_tfq_0581_covering_bound.md](../../../../documentation/grok_passes/slice_1_tfq_0581_covering_bound.md), committed verbatim) |
 | 3 | [dag/derivations/01_pregenesis/](../../../../dag/derivations/01_pregenesis/CLAIM_LEDGER.md) | `334` | `0` | `204` | `0` | `0` | Rungs 0–1 claim ledger (`522` primary claims), `<>` grammar, mirror non-identification, zero equivalence, torsor, minimal separation, retention |
 | 4 | [dag/derivations/02_genesis/](../../../../dag/derivations/02_genesis/README.md) | `120` | `0` | `107` | `0` | `0` | Stage 02 transition algebra, regime tuples, erasure/replay (`TFQ-0377..0449`), `genesis_proofs.md` |
 | 5 | [dag/derivations/03_finite_obstruction/](../../../../dag/derivations/03_finite_obstruction/README.md) | `263` | `0` | `94` | `0` | `0` | Rung 3 carrier residuals, observer gauge, CHSH / Bell fragment reconstruction, signed negative-mass bounds (`91` primary claims) |
@@ -94,7 +94,7 @@ flowchart TD
 
 | Chunk | Branch Name (off `origin/main`) | Scope | Blocking Gate Before Human PR Review |
 | --- | --- | --- | --- |
-| **Chunk 0 (current)** | `genesis-cosmos-atlas-chunk-0` | Inventory, blueprint, provenance crosswalk (`2,537` rows), refuted/open register, caller audit, ledger/changelog skeleton; **zero deletions** | Crosswalk parity with `origin/main`, zero broken internal links, zero Claim Hygiene / `Terms` violations, existing Python tests passing |
+| **Chunk 0 / 0.1 (current)** | `genesis-cosmos-atlas-chunk-0` / `-corrections` | Inventory, blueprint, provenance crosswalk (`2,537` rows), per-file caller TSV (`419` rows), refuted/open register (`PGM-031` split), custody verifier, committed Grok rejection records; **zero deletions** | `python -B atlas/papers/000_genesis/code/verify_chunk0_custody.py --check-callers`, zero broken links, zero Claim Hygiene / `Terms` violations, existing Python tests passing |
 | **Chunk 1** | `genesis-cosmos-atlas-chunk-1` | `lean4/Ch01..Ch02` + `code/` Rung 0–1 controls + `paper.md` Ch. 1–2 + ledger | Lean `v4.33.0` `-DwarningAsError=true`, 100% `#print axioms`, `code/` tests green, Red-Team audit |
 | **Chunk 2** | `genesis-cosmos-atlas-chunk-2` | `lean4/Ch03..Ch04` + `code/` `S(n)`/capacity/endogenous controls + `paper.md` Ch. 3–4 | Lean `v4.33.0` `-DwarningAsError=true`, 100% `#print axioms`, refutation parity, Red-Team audit |
 | **Chunk 3** | `genesis-cosmos-atlas-chunk-3` | `lean4/Ch05..Ch06` + `code/` gluing/monodromy/CHSH controls + `paper.md` Ch. 5–6 | Lean `v4.33.0` `-DwarningAsError=true`, 100% `#print axioms`, five `14/5` distinction check, Red-Team audit |
@@ -105,7 +105,7 @@ flowchart TD
 
 ## 6. Claim Hygiene Summary
 
-1. **What it supports:** Exact baseline file census across all `10` authorized source roots on `origin/main` (`10f3346a48`) plus the `3` untracked local `documentation/grok_passes/` inventories read in the workspace, defining the 8-chapter architecture and 6-chunk PR sequence.
+1. **What it supports:** Exact pre-Chunk-0 baseline file census across all `10` authorized source roots (`10f3346a48`) together with the `3` mandatory `documentation/grok_passes/` rejection records committed verbatim, defining the 8-chapter architecture and 6-chunk PR sequence.
 2. **What it does not support:** Any new mathematical theorem, Lean compilation claim for planned `Ch01`–`Ch08` modules, or completion of open obligations listed in [refuted_and_open_register.md](refuted_and_open_register.md).
-3. **Narrowest defensible claim:** Chunk 0 establishes the complete file-level map (`2,537` legacy files under `atlas/papers/000_genesis/`), external caller census (`347` editable active paths), and scoped recomposition plan without mutating or deleting any repository artifact.
+3. **Narrowest defensible claim:** Chunk 0 / 0.1 establishes the complete file-level map (`2,537` legacy files under `atlas/papers/000_genesis/`), per-file caller census (`419` matched files, `354` editable active paths across `28` areas), and scoped recomposition plan without mutating or deleting any baseline artifact.
 4. **Next test needed:** Review and merge Chunk 0 PR #1 on `main`, then execute Chunk 1 (`Ch01_GroundAndDiff.lean`, `Ch02_FibersAndU1.lean`, Rungs 0–1 finite controls, and Chapters 1–2 of `paper.md`).

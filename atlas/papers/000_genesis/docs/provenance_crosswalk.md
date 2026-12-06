@@ -44,7 +44,14 @@ The exact pre-Chunk-0 package files already under `code/`, `docs/`, `lean4/`, an
 
 ---
 
-## 4. Chunk 5 Cutover Checklist
+## 4. Baseline Verification vs. Current-Tree Preservation
+
+Baseline accuracy and current-tree integrity are checked in two separate phases by [verify_chunk0_custody.py](../code/verify_chunk0_custody.py):
+
+1. **Phase A — Pinned Baseline Verification (`10f3346a48`):** Compares [provenance_crosswalk.tsv](provenance_crosswalk.tsv) 1-to-1 against `git ls-tree -r -l 10f3346a48 -- atlas/papers/000_genesis/` (`2,537` rows) and compares [caller_impact_audit.tsv](caller_impact_audit.tsv) against `10f3346a48` `git grep` (`419` rows when `--check-callers` is passed).
+2. **Phase B — Current-Tree Preservation (`HEAD` / working tree):** Verifies that all `2,537` baseline files still exist in the current working tree with identical Git blob SHA-1s (`0` baseline modifications, `0` deletions), that additive files under `atlas/papers/000_genesis/` match the declared Chunk 0/0.1 list, and that all Markdown deliverables pass hygiene/link/4-point checks.
+
+## 5. Chunk 5 Cutover Checklist
 
 1. Confirm PRs for Chunks 0, 1, 2, 3, and 4 are merged to `main` and every claim in `paper.md` traces 1-to-1 to [claim_ledger.md](../claim_ledger.md), `lean4/`, and `code/`.
 2. Confirm [provenance_crosswalk.tsv](provenance_crosswalk.tsv) matches the final pre-cutover `git ls-tree -r -l` snapshot.
@@ -54,9 +61,9 @@ The exact pre-Chunk-0 package files already under `code/`, `docs/`, `lean4/`, an
 
 ---
 
-## 5. Claim Hygiene Summary
+## 6. Claim Hygiene Summary
 
 1. **What it supports:** Complete deterministic accounting of all `2,537` tracked files (`17,572,063` bytes across `11` top-level entries) currently under `atlas/papers/000_genesis/` on `origin/main` (`10f3346a48`), with each path mapped to its target recomposition chunk and SHA-1 blob in [provenance_crosswalk.tsv](provenance_crosswalk.tsv).
 2. **What it does not support:** Retirement or deletion of any file in Chunk 0, semantic verification of individual `004_genesis_ongoing/` seeds, or active caller updates outside `atlas/papers/000_genesis/`.
 3. **Narrowest defensible claim:** The crosswalk establishes a zero-loss, byte-pinned (`git_blob_sha1`) disposition ledger for every existing file in `atlas/papers/000_genesis/` prior to Chunks 1–5 recomposition.
-4. **Next test needed:** Verify `provenance_crosswalk.tsv` row count (`2,537`) and SHA-1 parity programmatically against `git ls-tree -r -l origin/main -- atlas/papers/000_genesis/` via `verify_chunk0.py`, and leave all legacy subtrees untouched until Chunk 5.
+4. **Next test needed:** Run `python -B atlas/papers/000_genesis/code/verify_chunk0_custody.py --check-callers` to verify `provenance_crosswalk.tsv` (`2,537` rows) against pinned `10f3346a48` and confirm zero baseline mutations on the current working tree until Chunk 5.

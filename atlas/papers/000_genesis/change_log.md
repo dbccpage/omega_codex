@@ -5,6 +5,18 @@
 
 ---
 
+## Chunk 0.1 — 2026-12-06 (Review Corrections, Per-File Caller TSV, Custody Verifier & Recoverable Rejection Records)
+
+- **Branch:** `genesis-cosmos-atlas-chunk-0-corrections` off merged Chunk 0 `origin/main` (`786d6cfd1f`).
+- **Changeset (`3` verbatim rejection records committed, `1` Python verifier + `1` caller TSV added, `5` Chunk 0 `.md` files updated; `0` baseline legacy files modified or deleted):**
+  1. **Three wording/preservation corrections:**
+     - Split `PGM-031` out of the blanket withdrawal row in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) into `WITHDRAWN; FINITE DIFFUSION RETAINED` matching [paper/paper_claim_ledger.md#L144](paper/paper_claim_ledger.md#L144).
+     - Clarified in Table B that $\neg Z(D(x, y)) \Rightarrow x \neq y$ (`noSameness_ne`) is the contrapositive of diagonal zero ($x = y \Rightarrow Z(D(x, y))$), not of $Z(D(x, y)) \Rightarrow x = y$.
+     - Updated [docs/architecture_blueprint.md](docs/architecture_blueprint.md) line 19 from `0 custom declarations` to `0` custom `axiom` declarations.
+  2. **Regenerated caller census & per-file TSV:** Re-ran the pinned `10f3346a48` census adding the `"000_genesis"` pattern, emitted [docs/caller_impact_audit.tsv](docs/caller_impact_audit.tsv) (`419` rows), and reconciled [docs/caller_impact_audit.md](docs/caller_impact_audit.md) with zero area truncation (`354` `editable_active` files across all `28` areas summing to `419` total).
+  3. **Committed baseline vs. current-tree custody verifier:** Added [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) separating Phase A (`10f3346a48` baseline parity) from Phase B (current-tree `2,537`-file preservation and Markdown hygiene checks).
+  4. **Mandatory rejection records tracked in Git:** Added verbatim `documentation/grok_passes/` files (`grok_passes_0-4_results.md`, `grok_passes_5_plus_results.md`, `slice_1_tfq_0581_covering_bound.md`) and linked them directly from [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) and [docs/architecture_blueprint.md](docs/architecture_blueprint.md).
+
 ## Chunk 0 — 2026-12-06 (Corpus Census, Architecture Blueprint, Crosswalk, Open Register & Caller Audit)
 
 - **Baseline:** Branched cleanly as `genesis-cosmos-atlas-chunk-0` from `origin/main` at `10f3346a481c132021f9f1745357cba772fbfb43` (`Record why the GRH error budget is paid once (#1025)`).
