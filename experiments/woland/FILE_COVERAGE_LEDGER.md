@@ -970,7 +970,7 @@ Source manifest: `omega_engine_woland_all.txt` (`anomalon` `main` @ `ea049b0a`, 
 
 ## 2. `omega_engine/crates_rs/` (`56 / 56` In-Scope Crates, `tests/` Subdirs & `1,603 / 1,603` Manifest Files)
 
-Workspace manifest: `omega_engine/crates_rs/Cargo.toml` (**60** workspace members = **59** crates + `tests`). **56** crates are in scope (**12** in [05](./05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md) + **44** in [06](./06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md)), and **3** leaf domain scaffolds (`omega_biology`, `omega_economics`, `omega_machine_learning`; `153` crate files + `3` test files = `156` total) are excluded from deep review and documented in [06](./06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md) `§ 5.4`. All **4,049** in-scope files on disk (`4,047` in `05`/`06` + `2` shared `include!` root helpers; `4,049 + 156 = 4,205` total workspace files) are accounted for below.
+Workspace manifest: `omega_engine/crates_rs/Cargo.toml` (**60** workspace members = **59** crates + `tests`). **56** crates are in scope (**12** in [05](./05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md) + **44** in [06](./06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md)), and **3** leaf domain scaffolds (`omega_biology`, `omega_economics`, `omega_machine_learning`; `153` crate files + `3` test files = `156` total) are excluded from deep review and documented in [06](./06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md) `§ 5.4`. All **4,049** in-scope files on disk (`705` in `05` + `3,341` in `06` + `Cargo.lock` and `2` shared `include!` root helpers; `4,049 + 156 = 4,205` total tracked workspace files) are accounted for below.
 
 ### 2.1 Workspace Root Files, All 59 Workspace Crates (`56` In-Scope + `3` Excluded) & All `60` `tests/` Subdirectories
 
@@ -2707,7 +2707,7 @@ All files under `omega_engine_pfp/` (`[MAIN_ea049b0a]`) are covered by [08](./08
 
 ### 3.2 Homogeneous Numbered / Hash / Payload Series (Explicit Prefix & Range Rules)
 
-Per `SPEC.md` § 5.1 Gate 1.4, only the following homogeneous series use explicit unambiguous prefix/range rules with exact counts (all other manifest files are listed verbatim in § 3.3 and § 3.4):
+The table gives the prefix and inclusion rule for each grouped series. Sections 3.3 and 3.4 list the remaining manifest paths individually.
 
 | Series ID | Directory Prefix (`anomalon`) | Exact Inclusion Rule | Exact Count | Covering Document & Section |
 |---|---|---|---:|---|

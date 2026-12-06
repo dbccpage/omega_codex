@@ -2,8 +2,8 @@
 
 **AuthorityEffect:** None.
 **Milestone:** M3 (Rust Crates: Woland, Symbol Game, Sandbox, Replay & Runtime)
-**Primary Source Baseline:** `dbccpage/anomalon` `main` @ `ea049b0a` (`anomalon_remote\omega_engine\crates_rs\`, tagged `[MAIN_ea049b0a]`)
-**Local WIP Baseline:** `C:\Users\a343o\source\repos\anomalon\` `HEAD` @ `ac4370501c60a8c1dc61d41063eaecc88799a4b1` (11 commits behind `main`) + dirty working tree (tagged `[LOCAL_WIP]`)
+**Primary Source Baseline:** `dbccpage/anomalon` `main` @ `ea049b0a` (`omega_engine/crates_rs/`, tagged `[MAIN_ea049b0a]`)
+**Local WIP Baseline:** local `anomalon` checkout at `HEAD` @ `ac4370501c60a8c1dc61d41063eaecc88799a4b1` (11 commits behind `main`) + dirty working tree (tagged `[LOCAL_WIP]`)
 **Scope Summary:** **12** workspace crates (**437** files) + **2** workspace/test manifests (`omega_engine/crates_rs/Cargo.toml`, `omega_engine/crates_rs/tests/Cargo.toml`) + **18** test subdirectories (**266** files) = **705** files total.
 
 | Metric | Count | Breakdown |
@@ -60,8 +60,8 @@ The Rust workspace at `omega_engine/crates_rs/Cargo.toml` defines **60** workspa
 
 ### 1.2 Sovereign Single-Seam Rules Observed in Code
 
-1. **Single HTTP Provider Stack (`omega_woland::providers::transport`):** Verified by `omega_engine/crates_rs/tests/omega_woland/providers/post_caller_census.rs`, `reqwest::` appears **only** in `omega_engine/crates_rs/omega_woland/src/providers/transport.rs` (4 occurrences), and `VerifiedHttpClient::new(` is restricted to 6 pinned callers across the entire workspace (`alpha_engine/src/proposer.rs`, `omega_symbol_game/src/anthropic_host.rs`, `omega_symbol_game/src/server.rs`, `omega_symbol_game/src/woland_host.rs`, `omega_woland/src/providers/transport.rs`, `omega_woland_bench/src/model_port.rs`). Every outbound call in `VerifiedHttpClient::post_with_status` passes through `verified_body(body)` (`ar_008`: PFP turn verification before opening a socket) with redirects disabled (`Policy::none()`).
-2. **Process-Isolated Verifier Seam (`omega_context_verify`):** `omega_engine/crates_rs/omega_context_verify/Cargo.toml` explicitly forbids linking `omega_symbol_game`; it spawns the implementation binary as a child process (`context-replay`) with an empty environment so no provider key reaches it, and links `omega_wdp::observation_cost::verify_certificate_json` directly to verify answers independently.
+1. **HTTP Provider Source Census (`omega_woland::providers::transport`):** `omega_engine/crates_rs/tests/omega_woland/providers/post_caller_census.rs` scans Rust sources under each workspace crate's `src/`. It expects four lines containing `reqwest::` in `omega_woland/src/providers/transport.rs` and seven lines containing `VerifiedHttpClient::new(` across six files, including two lines in `omega_symbol_game/src/server.rs`. In the inspected production client, `post_with_status` runs `verified_body(body)` before sending the request, and the client disables redirects.
+2. **Process-Isolated Verifier Seam (`omega_context_verify`):** `omega_engine/crates_rs/omega_context_verify/Cargo.toml` omits a direct dependency on `omega_symbol_game`. Replay spawns the implementation binary as a child process (`context-replay`) with a cleared environment. The verifier links `omega_wdp::observation_cost::verify_certificate_json` directly to check recorded answers.
 3. **One Runtime Dispatch Table (`omega_symbol_game::invoke`):** `omega_engine/crates_rs/omega_symbol_game/src/invoke.rs` defines the `runtime_actions!` macro (`RUNTIME_ACTIONS`), and `--describe-runtime` derives both `advertised_adapters()` and `describe_actions()` directly from that table so callers (`omega_engine_pfp/ffi.py` via `omega_engine_operating_system/adapters/rust_host/ffi.py`) do not maintain duplicate action/binding tables.
 4. **Uniform `AuthorityEffect: None` Boundary:** Every crate in M3 emits `AuthorityEffect: None` on its outcomes, receipts, and diagnostics. Only `omega_replay/src/t3_authority.rs` wires an admitted `T3Verifier` replay (`m_primal == m_dual` over `BigRational`) into `omega_types::authority::DescentWitness::from_verified_replay` (`AuthorityTerminal::ExactRuleDerived`), explicitly scoped as family-local (AUTH-023) rather than general C4 soundness.
 
@@ -228,7 +228,7 @@ Owns immutable execution traces, run-folder custody, secret scrubbing, retention
 
 ### 4.3 Baseline Drift (`ac437050` vs `[MAIN_ea049b0a]`) & `[LOCAL_WIP]` Diffs
 
-Inspection of `C:\Users\a343o\source\repos\anomalon\omega_engine\crates_rs\` (`HEAD` `ac437050`, 11 commits behind `ea049b0a`, plus dirty working tree) identifies two distinct sets of differences:
+Inspection of `omega_engine/crates_rs/` in the local `anomalon` checkout (`HEAD` `ac437050`, 11 commits behind `ea049b0a`, plus dirty working tree) identifies two distinct sets of differences:
 
 1. **Commits landed on `[MAIN_ea049b0a]` after `ac437050` (5 M3 files + `omega_engine/crates_rs/Cargo.lock` differ between `ac437050` and `ea049b0a`):**
    - `omega_engine/crates_rs/omega_woland/Cargo.toml`, `omega_engine/crates_rs/omega_symbol_game/Cargo.toml`, `omega_engine/crates_rs/omega_context_verify/Cargo.toml`: Pin `ed25519-dalek = "=3.0.0"` (upgraded/pinned from `2.2` in `omega_context_verify/Cargo.toml`).
@@ -236,7 +236,7 @@ Inspection of `C:\Users\a343o\source\repos\anomalon\omega_engine\crates_rs\` (`H
    - `omega_engine/crates_rs/omega_symbol_game_runtime/src/lean_verify.rs` (`#1778`): Adds `"run_elab"`, `"run_meta"`, and `"run_tac"` to `DEFAULT_FORBIDDEN_CONSTRUCTS` and enforces `MANDATORY_FORBIDDEN_CONSTRUCTS = ["run_cmd", "run_elab", "run_meta", "run_tac"]` in `scan_lean_sources` regardless of caller-supplied lists.
    - `omega_engine/crates_rs/Cargo.lock`: Post-`ac437050` lockfile updates on `[MAIN_ea049b0a]` (`#1784`/`#1785`, `75,959 -> 78,950` bytes), distinct from the `[LOCAL_WIP]` dirty addition of `"hmac"` (`0.12`) under `omega_policy`.
 
-2. **Uncommitted `[LOCAL_WIP]` Dirty-Tree Edits (9 M3 files in `C:\Users\a343o\source\repos\anomalon\`):**
+2. **Uncommitted `[LOCAL_WIP]` Dirty-Tree Edits (9 M3 files in the local `anomalon` checkout):**
    - `[LOCAL_WIP]` `omega_engine/crates_rs/omega_sandbox/src/windows.rs` (**+987 lines**): Replaces `std::process::Command` spawning with a full **Windows Restricted Token + Explicit Handle-List** launcher (`restrict_current_token` via `CreateRestrictedToken` with `SANDBOX_INERT`, `WIN_BUILTIN_ADMINISTRATORS_SID` set `SE_GROUP_USE_FOR_DENY_ONLY`, deleting all privileges except `SeChangeNotifyPrivilege`, restricting to user + enabled groups + `WIN_RESTRICTED_CODE_SID`; `StartupInfoExW` + `UpdateProcThreadAttribute(PROC_THREAD_ATTRIBUTE_HANDLE_LIST)` so only stdin/stdout/stderr pipes are inherited; `CreateProcessAsUserW(..., CREATE_SUSPENDED | CREATE_NO_WINDOW | CREATE_UNICODE_ENVIRONMENT | EXTENDED_STARTUPINFO_PRESENT, ...)` + `RestrictedChild` handle lifecycle).
    - `[LOCAL_WIP]` `omega_engine/crates_rs/omega_symbol_game/src/challenge.rs`, `omega_engine/crates_rs/omega_symbol_game/src/invoke/workflow.rs`, `omega_engine/crates_rs/omega_symbol_game/src/invoke/tests.rs`, `omega_engine/crates_rs/tests/omega_symbol_game/challenge_commit_reveal.rs`: Adds `canonical_hidden_case_manifest` / `hidden_case_manifest_sha256` and `verify_challenge_commitment_binding`, closing a commit-reveal gap where `run_challenge_score` previously did not bind `JudgePacketV1.hidden_cases` back to `JudgeCommitmentV1.manifest_sha256` or check `committed_at_utc`/`operator`/`version`.
    - `[LOCAL_WIP]` `omega_engine/crates_rs/omega_symbol_game/src/report_operation.rs`: Replaces direct `LicensingBoundary.mint(&proposal, &invariants)` with `EvaluatorKeyStore` (`REPORT_EVALUATOR = "omega_wdp::genesis_report_runtime::verify"`), producing a MAC-certified packet (`keys.certify(...)`) before `LicensingBoundary.mint(keys, &packet)` and `commit(&mut current, &post, &license, &keys)` (paired with M4 `[LOCAL_WIP]` changes in `omega_policy` and `omega_engines`).

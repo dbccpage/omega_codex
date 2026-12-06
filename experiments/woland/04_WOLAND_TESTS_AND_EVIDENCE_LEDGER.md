@@ -21,16 +21,16 @@ The `omega_engine_woland/tests/` hierarchy reflects the architecture's separatio
 | `ion_filter/` | 1 | 16 | KcsA `1K4C`/`1K4D` geometry extraction, OpenMM/Drude charge checks, Rust grid/search kernel |
 | `mub6/` | 8 | 0 | MUB(6) torus cover & Conjecture 2 prompts, YAML proposals, `mub6_cover_gate_runner.py` (`omega_mub` Cargo test) |
 | `native_boundary/` | 2 | 24 | Malformed native envelope typed refusals + literal `support_port` boundary checks |
-| `providers/` | 34 | 231 | Single-OpenRouter call-site AST gate, `BudgetLedger`, HTTP error-body custody, Anthropic/OpenRouter bounded transports |
+| `providers/` | 34 | 231 | OpenRouter call-site source scan, `BudgetLedger`, HTTP error-body custody, Anthropic/OpenRouter bounded transports |
 | `research/` | 59 | 460 | OEARS host `s1`–`s8` + `scale_001`–`007`, Harness Evolution (`checker_adapter`, `harness_*`), ingress & PFP boundary |
 | `researcher/` | 3 | 21 | `WF_RESEARCH_PFP` crash-boundary recovery (`os._exit`), executor retirement, reply validation |
 | `spine/` | 19 | 121 | Swarm specialization gate, Black Rod halt gap, OEEIS candidate custody, retired module path absence |
 | `swarm/` | 14 | 103 | PFP loopback wire (`W03`), W01 triangle & seat-cover host/certificate suites, Git-pin inventory |
-| **Total** | **380** | **2,489** | **Zero ambient network sockets; host/native seams tested against pinned doubles or compiled Rust** |
+| **Total** | **380** | **2,489** | **Inventory of test definitions and fixtures, including host/native checks with pinned doubles, loopback transports, or compiled Rust** |
 
 **Shared Test Patterns:**
 - Most boundary tests inject `DefaultNativeOperationPort` / `RustSymbolGameHost` (`omega_symbol_game`) or deterministic `OearsLlmGateway.builtin()` / loopback HTTP fixtures (`http.exchange` monkeypatch) rather than mocking internal domain methods.
-- Several suites (`test_domain_research_disk_io_ast.py`, `test_domain_no_file_io.py`, `test_architecture_fitness.py`, `test_single_openrouter_call_site.py`, `test_swarm_specialization_gate.py`, `test_no_retired_module_paths.py`, `test_legacy_rip_manifest_absence_gate.py`) act as **executable structural AST gates** over the source tree.
+- Several suites (`test_domain_research_disk_io_ast.py`, `test_domain_no_file_io.py`, `test_architecture_fitness.py`, `test_single_openrouter_call_site.py`, `test_swarm_specialization_gate.py`, `test_no_retired_module_paths.py`, `test_legacy_rip_manifest_absence_gate.py`) act as **executable structural gates** over the source tree.
 
 ---
 
@@ -78,7 +78,7 @@ The `omega_engine_woland/tests/` hierarchy reflects the architecture's separatio
 ## 4. Observed Smells, Test Gaps, Drift & Open Residuals
 
 1. **Draft Pilot Relocation Debt (`omega_engine_woland/tests/PILOTS_RELOCATED.md`):**
-   - The former pilot directory (`pilots/` under `omega_engine_woland/tests/`, `25,330` files / `223,481,649` bytes) was moved to `proposal_fidelity_protocol_pfp` (`pilots/anomalon_woland/`). As `omega_engine_woland/tests/PILOTS_RELOCATED.md` explicitly records, this leaves **138 references in 53 remaining Python files** inside `anomalon` still requiring triage/retirement before final merge; no shim exists at the old path.
+   - The former pilot directory (`pilots/` under `omega_engine_woland/tests/`, `25,330` files / `223,481,649` bytes) was moved to `proposal_fidelity_protocol_pfp` (`pilots/anomalon_woland/`). As `omega_engine_woland/tests/PILOTS_RELOCATED.md` explicitly records, the relocation scan reported **138 references in 53 remaining Python files** inside `anomalon` for triage. The note records that the old path has no compatibility shim.
 2. **Pre-Consolidation Evidence Snapshot (`evidence/provider_review_repair_20261010/`):**
    - `receipt.json`, `mutations.json`, and `coverage.txt` record `471` Python tests (`506/710` = `71.27%` branch coverage, explicitly flagged `"proposed_95_percent_target_claimed": false`), `31` passed + `1` ignored native `omega_providers` Rust tests, and `7/7` killed mutations against pre-consolidation `omega_engine_providers/...` paths (`79fd9db7`). No refreshed post-merge coverage snapshot sits under `omega_engine_woland/evidence/`.
 3. **Shrink-Only OpenRouter Call-Site Debt (`tests/providers/openrouter_call_site_debt.json`):**
