@@ -13,6 +13,7 @@ ROOT = HERE.parents[1]
 LEAN = ROOT / "fm/lean"
 COVER = ROOT / "code/rust/math/mub"
 CODE = HERE / "code"
+STANDALONE_LEAN_ROOTS = ["MUB.ConditionalGap"]
 QUARTET_SHA = "7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c"
 
 
@@ -75,6 +76,7 @@ def standalone_math_source(source, relative):
         data = data.replace(origin, namespace)
     if relative.as_posix() == "lib.rs":
         data = data.replace("pub(crate) mod archive_io;", "pub mod arithmetic;\npub(crate) mod archive_io;")
+        data = data.replace("pub mod jaswal_appendix_a2;", "pub mod jaswal_appendix_a2;\npub mod mub_gap_identities;")
     if relative.as_posix() == "interval_lean.rs":
         data = data.replace('.nth(4)\n        .unwrap();', '.nth(3)\n        .unwrap().join("lean4");')
     else:
@@ -144,7 +146,7 @@ def expected_files():
     files[standalone / "lean-toolchain"] = ROOT / "lean-toolchain"
     files[standalone / "lakefile.toml"] = (
         'name = "MUBStandalone"\ndefaultTargets = ["MUB"]\n\n[[lean_lib]]\nname = "MUB"\n'
-        + "roots = [\n" + "".join(f"  {json.dumps(m)},\n" for m in roots) + "]\n"
+        + "roots = [\n" + "".join(f"  {json.dumps(m)},\n" for m in roots + STANDALONE_LEAN_ROOTS) + "]\n"
         + "".join(f'\n[[lean_lib]]\nname = "{lib["name"]}"\nroots = {json.dumps(lib["roots"])}\n'
                   for lib in config(ROOT / "lakefile.toml")["lean_lib"]
                   if lib["name"] in ("MUBPairingSource", "MUBPairingImplementation"))).encode()
@@ -200,12 +202,16 @@ def check(write=False):
                 dest.write_bytes(data)
             else:
                 errors.append(f"missing or different: {dest.relative_to(HERE)}")
+    local = {HERE / "lean4" / Path(*m.split(".")).with_suffix(".lean") for m in STANDALONE_LEAN_ROOTS}
+    for path in local:
+        if path.is_symlink() or not path.is_file():
+            errors.append(f"missing or non-regular standalone module: {path.relative_to(HERE)}")
     for actual in (HERE / "lean4").rglob("*.lean"):
-        if ".lake" not in actual.parts and actual not in files:
+        if ".lake" not in actual.parts and actual not in files and actual not in local:
             errors.append(f"unregistered standalone module: {actual.relative_to(HERE)}")
     if errors:
         raise ValueError("\n".join(errors))
-    return sum(p.suffix == ".lean" for p in files)
+    return sum(p.suffix == ".lean" for p in files) + len(local)
 
 
 def check_dependencies(metadata, workspace):
