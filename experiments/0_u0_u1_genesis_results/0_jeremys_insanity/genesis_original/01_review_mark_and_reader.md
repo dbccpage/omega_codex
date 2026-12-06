@@ -6,7 +6,7 @@ Phases. Review, development, opposition, and arbitration below were carried out 
 
 ## Review
 
-Packet OWE-05 at snapshot `a97fc6d1c2b2a60dfb54cbfe5d4346925c2068d4` is open on `pg_r_gap_diamond_to_root_terms`. The question is what the inscription `<>` gives a reader. Astra’s table keeps four rows distinct: the bytes `3c 3e`, a grammar-relative parse, a two-place comparison, and an occurrence. With no grammar, the parse stays open. With the S(n) ground grammar, both bytes are one opaque token. With the MSS-N starts, `raw_glyphs` accepts the sequence and `word` rejects the full input. Fugu’s audit reaches the same split and adds the oriented witness `D2 = (0,1,0,0)`: irreflexive and inhabited, and not symmetric. Nemotron’s worked case agrees that a supplied grammar can parse and that the mark does not name an act.
+Packet OWE-05 at snapshot `a97fc6d1c2b2a60dfb54cbfe5d4346925c2068d4` recorded an open obligation on `pg_r_gap_diamond_to_root_terms`. The question is what the inscription `<>` gives a reader. Astra’s table keeps four rows distinct: the bytes `3c 3e`, a grammar-relative parse, a two-place comparison, and an occurrence. With no grammar, the parse stays open. With the S(n) ground grammar, both bytes are one opaque token. With the MSS-N starts, `raw_glyphs` accepts the sequence and `word` rejects the full input. Fugu’s audit reaches the same split and adds the oriented witness `D2 = (0,1,0,0)`: irreflexive and inhabited, and not symmetric. Nemotron’s worked case agrees that a supplied grammar can parse and that the mark does not name an act.
 
 The positive finite comparison the answers do keep is the free orbit on `{0,1}`: verdicts `0,1,1,0` in input order `00,01,10,11`, stable under exchange and under the swap. That comparison is an extra supplied term. It is not read off the two bytes.
 
@@ -28,4 +28,4 @@ A decoder of the byte report would need two answers on one report. Fugu records 
 - Kept, and matched in the chain: diagonal-zero sameness on `{0,1}` forces inequality of the apart pair (`Sameness`, `NoSameness`, `ne_of_noSameness`).
 - Kept, and matched as the obstruction: without diagonal zero, no-sameness does not force inequality (`diag_zero_failure_countermodel`).
 - Rejected: the two bytes, a ground parse, or an MSS-N `raw_glyphs` accept identify an actor, an occasion, or a reciprocal performance.
-- Still open: OWE-05, including the licence to supply the occurrence and both directed performances. The free-orbit comparison stays an extra term.
+- The supplied-record case in `owe05_occurrence.md` checks both directed performances on a named occasion. The byte-only reading stays blocked. The free-orbit verdicts are computed and are not a reading of the mark.

@@ -37,7 +37,7 @@ Each later function calls an earlier one. The tests call these functions from a 
 
 The inference “this chain finishes the Omega Codex cosmos” is blocked by the roadmap’s own open list, and by the obstructions in reviews 01–09.
 
-- OWE-05: the mark does not supply an occurrence (`01_review_mark_and_reader.md`).
+- OWE-05: the mark does not supply an occurrence. The checker reconstructs the reciprocal pair from the supplied occasion and both performances. Binding that pair to this byte receipt remains open (`owe05_occurrence.md`, `01_review_mark_and_reader.md`).
 - A stopped search is not a completion (`02_review_finite_completion.md`).
 - Item cost 2 is not a glyph increment. The word witness inside `fixed_length_glyph_floor` returns 0 fresh types (`03_review_glyph_growth.md`).
 - A retraction does not choose the update at `z` (`04_review_read_and_update.md`).
