@@ -758,7 +758,9 @@ Seek a math-only proof of the order-three symmetry for every exact MUB triple
 
 **Holds On (Terms)** Common order-three unitary of eigenvalue multiplicities 2,2,2, fixes one basis raywise and cycles each other basis in two cycles of length three. · This would replace the imported coverage step. The Fourier bridge and Sun Theorem 8.2 then give positivity without a classification into strata. · Current certified ray regions are local and do not imply this symmetry.
 
-**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
+The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix. Rows 0 and 3 give three copies each of +1 and −1. This counterexample leaves the common-clock question for exact triples open.
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [mub_gap_identities.rs](code/src/mub_gap_identities.rs) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md)
 
 ## Q6-BOUND
 
@@ -770,7 +772,11 @@ Prove a strict uniform rational deviation bound using exact triples and a positi
 
 **Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce), [Q6-TRIPLES](#q6-triples), [Q6-HEIGHT](#q6-height)
 
-**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md)
+A kernel proof for physical bases still requires a real-valued reading and a proof of its residual bound.
+
+Lean proves the final implication for 126 rational readings with zero Gram defect and a supplied residual lower bound. `exists_dev_gt_two_eta`, `conditional_gap`. [ConditionalGap.lean](lean4/MUB/ConditionalGap.lean)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [ConditionalGap.lean](lean4/MUB/ConditionalGap.lean) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md)
 
 ## Q6-WITNESS
 

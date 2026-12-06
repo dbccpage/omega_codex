@@ -294,6 +294,7 @@ groups:
     - "experiments/mub_derivations/lean4/MUB/CompactCoverData.lean"
     - "experiments/mub_derivations/lean4/MUB/CompactCoverGluing.lean"
     - "experiments/mub_derivations/lean4/MUB/CompactCoverLoader.lean"
+    - "experiments/mub_derivations/lean4/MUB/ConditionalGap.lean"
     - "experiments/mub_derivations/lean4/MUB/CoverTreeSoundness.lean"
     - "experiments/mub_derivations/lean4/MUB/CubeFibers.lean"
     - "experiments/mub_derivations/lean4/MUB/DimensionTenStabilizer.lean"
@@ -495,9 +496,6 @@ groups:
   "other repository source":
     - "fm/lean/GaussianIntQuantumReadout.lean"
   "other root Lean source":
-    - "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/LpWeakDuality.lean"
-    - "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean"
-    - "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TerminalizerPolicy.lean"
     - "fm/lean/Archive/Tfqm/Integration/GleasonBuildInputs/lakefile.lean"
     - "fm/lean/FiniteQM.lean"
     - "fm/lean/MUB/AuditMub6Axioms.lean"
