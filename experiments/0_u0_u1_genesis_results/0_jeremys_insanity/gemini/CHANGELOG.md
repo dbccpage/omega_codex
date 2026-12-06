@@ -4,6 +4,22 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 
 ---
 
+## `v0.8` — 2026-12-05 (CODEX RESPONSE 1 Audit: External Resolves Invariant, Oracle Closure, Partial-Matching Carrier, Sender Conflict Graph, Signed Bell Negative Mass)
+
+### Triggers
+- External `CODEX RESPONSE 1` audit reviewed against `v0.7`, closing a live override vulnerability in `ExtensionClass.resolves`, explicitly documenting cost-0 oracle blocking, and mechanizing common-carrier partial matchings, sender-view conflict chromaticity (`K = 2` vs `3`), and the tight signed Bell negative-mass bound `W ≤ 2·N`.
+
+### Accepted & Mechanized Changes
+1. **External `Resolves` invariant (`§3`, Codex Prompt 9):** Moved `Resolves need S'` outside `ExtensionClass` so callers cannot override `resolves` to `True` or `False` inside `EvolutionStep`, backed by `resolves_blocks_constant_report_on_bool`.
+2. **Explicit `oracleSuccess` exploit block (`§3`, Codex Prompt 5):** Documented why `zeroCost_surj` rejects `E' = E ⊕ (E × Y)` at `addedGlyphs = 0` (`oracle_sum_cheat_blocked_by_zeroCost_surj`), complementing `HasCapacity` / `capacity_lower_bound_of_resolves` for `k ≥ 1`.
+3. **Partial-matching common-carrier criterion (`§4`, Codex Prompt 8):** Added `TransIdent`, `PartialMatching`, `common_carrier_requires_partial_matching`, `coherent_implies_partial_matching`, and `asymmetric_collapse_fails_partial_matching`.
+4. **Sender-view conflict graph vs. fiber size `K` (`§5b`, Codex Prompt 10):** Added `ViewConflict`, `ValidViewTag`, `validViewTag_iff_proper_coloring`, `view_conflict_self_loop_blocks_all_tags`, and the 5-state / 3-view `sender_view_k2_needs_three_tags` witness where every `q`-fiber has size at most `K = 2` yet valid view tagging requires `3` tags.
+5. **Exact signed Bell negative-mass bound `W ≤ 2·N` (`§8`, Codex Prompt 10):** Added `intPosPart`, `intNegPart`, `sumInt`, `sumSignedWeighted`, `pr_box_signed_negative_mass_lower_bound` (`N / W ≥ 1/2`), and tight witness `pr_box_signed_negative_mass_tight` (`codexSignedPR`, `W = 16`, `N = 8`), pinpointing nonnegativity as the failed constraint on the PR-box without `Rat` or `Classical.choice`.
+6. **Prose sharpenings & strict-blind posture:** Expanded the Black-Wall check (`9 → 12` modes adding asymmetric acceptance, different legends, incompatible joint possibilities), recorded the binary-tree depth recurrence $B_{d+1} = m + B_d^2$, documented Codex's 3-state `cc` and 5-state non-uniform greedy ties alongside the Selection Theorem and $|X| - |\mathrm{im}(q_0)|$ refinement ceiling, and synced Section 5's embedded Lean code block verbatim with `v0.8`. (Note: Codex's reply cited the pinned repo toolchain URL, while our checkout kept its blind-to-repo-Lean rule intact and mechanized everything cleanly in zero-`Std` core Lean 4.)
+7. **Constructive Purity Verified:** All `73` public theorems pass Lean `4.33.0` and `4.35.0` with `0` warnings, `0 sorry`, `0` custom axioms, and `0` `Classical.choice` (`34` none, `16` `[propext]`, `1` `[Quot.sound]`, `22` `[propext, Quot.sound]`). `.tex`/`.pdf` stay at `v0.1`.
+
+---
+
 ## `v0.7` — 2026-12-05 (FUGU Prompts 1–4 Audit: Full H¹(C₃) Classification, Coalition Exclusivity Witness, AgentWorld Lift)
 
 ### Triggers

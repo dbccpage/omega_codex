@@ -1,5 +1,5 @@
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.7)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.8)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -9,7 +9,7 @@ set_option autoImplicit false
 
 namespace JeremysInsanity
 
-universe u v w r
+universe u v w r s
 
 /-! ## 1. Containerless Comparison (`D`, `Z`) and Minimal Countermodels -/
 
@@ -255,6 +255,15 @@ theorem no_zeroCost_lift_unit_to_bool {X : Type} (S S' : Stage.{0, 0} X)
   rw [hEqExpr, he₂] at he₁
   exact cast_true_ne_false hS' he₁.symm
 
+/-- Codex Prompt 5: `zeroCost_surj` blocks extending `E` to `E ⊕ (E × Y)` at zero added
+    glyph cost whenever `E` and `Y` are inhabited, because `Sum.inl` misses `Sum.inr (e₀, y₀)`. -/
+theorem oracle_sum_cheat_blocked_by_zeroCost_surj {E : Type u} {Y : Type w}
+    (e₀ : E) (y₀ : Y) :
+    ¬ Function.Surjective (Sum.inl : E → E ⊕ (E × Y)) := by
+  intro hSurj
+  rcases hSurj (Sum.inr (e₀, y₀)) with ⟨e, hEq⟩
+  cases hEq
+
 /-- Rule 1 (`addedGlyphs = 0`) remains genuinely inhabited under `zeroCost_surj`
     and `forget_rep` when unused existing stage capacity is put to work. -/
 theorem rule1_elimination_nonvacuous :
@@ -297,11 +306,21 @@ theorem repCompat_blocks_obstruction_resolution {X : Type u} {Y : Type w}
   rw [hCompat obs.x, hCompat obs.y]
   exact congrArg l.embed obs.sameRep
 
+/-- External resolution condition (Codex Prompt 9): fixed independently of `ExtensionClass`
+    so callers cannot override `resolves` to `True` or `False`. -/
+def Resolves {X : Type u} {Y : Type w} (need : X → Y) (S' : Stage.{u, v} X) : Prop :=
+  ∀ x y, S'.rep x = S'.rep y → need x = need y
+
 /-- Permitted extensions at a given stage for demand `need : X → Y`. -/
 structure ExtensionClass (X : Type u) (Y : Type w) (S : Stage.{u, v} X) (need : X → Y) where
   Admissible : (S' : Stage.{u, v} X) → LawfulLift S S' → Prop
-  resolves (S' : Stage.{u, v} X) : Prop :=
-    ∀ x y, S'.rep x = S'.rep y → need x = need y
+
+/-- Negative control (Codex Prompt 9): with external `Resolves`, no `ExtensionClass` can
+    treat a constant `Unit` report on `Bool` as resolving `id`. -/
+theorem resolves_blocks_constant_report_on_bool :
+    ¬ Resolves (id : Bool → Bool) { glyphCount := 1, Expr := Unit, rep := fun _ : Bool => () } := by
+  intro hRes
+  exact Bool.noConfusion (hRes false true rfl)
 
 /-- Jeremy's Two Laws plus an explicit `stuck` outcome when no admissible
     finite resolution exists under `C`. -/
@@ -312,7 +331,7 @@ inductive EvolutionStep {X : Type u} {Y : Type w}
       (lift : LawfulLift S S')
       (zeroCost : lift.addedGlyphs = 0)
       (admitted : C.Admissible S' lift)
-      (resolved : C.resolves S')
+      (resolved : Resolves need S')
   | minimalLift
       (k : Nat)
       (kPos : 0 < k)
@@ -320,30 +339,30 @@ inductive EvolutionStep {X : Type u} {Y : Type w}
       (lift : LawfulLift S S')
       (exactCost : lift.addedGlyphs = k)
       (admitted : C.Admissible S' lift)
-      (resolved : C.resolves S')
+      (resolved : Resolves need S')
       (minimal : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
-        C.Admissible S₀ l₀ → C.resolves S₀ → k ≤ l₀.addedGlyphs)
+        C.Admissible S₀ l₀ → Resolves need S₀ → k ≤ l₀.addedGlyphs)
   | stuck
       (noRes : ∀ (S' : Stage.{u, v} X) (lift : LawfulLift S S'),
-        C.Admissible S' lift → ¬ C.resolves S')
+        C.Admissible S' lift → ¬ Resolves need S')
 
 /-- `eliminate` rules out `minimalLift` for the same `(S, need, C)`. -/
 theorem eliminate_not_minimalLift {X : Type u} {Y : Type w}
     {S : Stage.{u, v} X} {need : X → Y} {C : ExtensionClass.{u, v, w} X Y S need}
     (S₁ : Stage.{u, v} X) (l₁ : LawfulLift S S₁)
-    (hz : l₁.addedGlyphs = 0) (ha₁ : C.Admissible S₁ l₁) (hr₁ : C.resolves S₁)
+    (hz : l₁.addedGlyphs = 0) (ha₁ : C.Admissible S₁ l₁) (hr₁ : Resolves need S₁)
     (k : Nat) (hk : 0 < k)
     (min : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
-      C.Admissible S₀ l₀ → C.resolves S₀ → k ≤ l₀.addedGlyphs) : False := by
+      C.Admissible S₀ l₀ → Resolves need S₀ → k ≤ l₀.addedGlyphs) : False := by
   have hkLe : k ≤ l₁.addedGlyphs := min S₁ l₁ ha₁ hr₁
   omega
 
 /-- `stuck` rules out both `eliminate` and `minimalLift`. -/
 theorem stuck_not_resolvable {X : Type u} {Y : Type w}
     {S : Stage.{u, v} X} {need : X → Y} {C : ExtensionClass.{u, v, w} X Y S need}
-    (hStuck : ∀ (S' : Stage.{u, v} X) (l : LawfulLift S S'), C.Admissible S' l → ¬ C.resolves S')
+    (hStuck : ∀ (S' : Stage.{u, v} X) (l : LawfulLift S S'), C.Admissible S' l → ¬ Resolves need S')
     (S₁ : Stage.{u, v} X) (l₁ : LawfulLift S S₁)
-    (ha₁ : C.Admissible S₁ l₁) (hr₁ : C.resolves S₁) : False :=
+    (ha₁ : C.Admissible S₁ l₁) (hr₁ : Resolves need S₁) : False :=
   hStuck S₁ l₁ ha₁ hr₁
 
 /-- Any `minimalLift` witness rules out zero-cost admissible resolutions. -/
@@ -351,9 +370,9 @@ theorem minimalLift_rules_out_zero_cost {X : Type u} {Y : Type w}
     {S : Stage.{u, v} X} {need : X → Y} {C : ExtensionClass.{u, v, w} X Y S need}
     {k : Nat} (hk : 0 < k)
     (min : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
-      C.Admissible S₀ l₀ → C.resolves S₀ → k ≤ l₀.addedGlyphs) :
+      C.Admissible S₀ l₀ → Resolves need S₀ → k ≤ l₀.addedGlyphs) :
     ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
-      C.Admissible S₀ l₀ → C.resolves S₀ → l₀.addedGlyphs ≠ 0 := by
+      C.Admissible S₀ l₀ → Resolves need S₀ → l₀.addedGlyphs ≠ 0 := by
   intro S₀ l₀ ha hr hZero
   have hkLe : k ≤ l₀.addedGlyphs := min S₀ l₀ ha hr
   omega
@@ -363,12 +382,12 @@ theorem minimalLift_cost_unique {X : Type u} {Y : Type w}
     {S : Stage.{u, v} X} {need : X → Y} {C : ExtensionClass.{u, v, w} X Y S need}
     {k₁ k₂ : Nat}
     {S₁ S₂ : Stage.{u, v} X} {l₁ : LawfulLift S S₁} {l₂ : LawfulLift S S₂}
-    (hc₁ : l₁.addedGlyphs = k₁) (ha₁ : C.Admissible S₁ l₁) (hr₁ : C.resolves S₁)
+    (hc₁ : l₁.addedGlyphs = k₁) (ha₁ : C.Admissible S₁ l₁) (hr₁ : Resolves need S₁)
     (min₁ : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
-      C.Admissible S₀ l₀ → C.resolves S₀ → k₁ ≤ l₀.addedGlyphs)
-    (hc₂ : l₂.addedGlyphs = k₂) (ha₂ : C.Admissible S₂ l₂) (hr₂ : C.resolves S₂)
+      C.Admissible S₀ l₀ → Resolves need S₀ → k₁ ≤ l₀.addedGlyphs)
+    (hc₂ : l₂.addedGlyphs = k₂) (ha₂ : C.Admissible S₂ l₂) (hr₂ : Resolves need S₂)
     (min₂ : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
-      C.Admissible S₀ l₀ → C.resolves S₀ → k₂ ≤ l₀.addedGlyphs) :
+      C.Admissible S₀ l₀ → Resolves need S₀ → k₂ ≤ l₀.addedGlyphs) :
     k₁ = k₂ := by
   have h12 : k₁ ≤ l₂.addedGlyphs := min₁ S₂ l₂ ha₂ hr₂
   have h21 : k₂ ≤ l₁.addedGlyphs := min₂ S₁ l₁ ha₁ hr₁
@@ -599,6 +618,73 @@ theorem r12_inj_with_r21_collapse_not_coherent :
       coherent_r21_inj (q₁ := false) (q₂ := true) (p := false) hc rfl rfl
     exact Bool.noConfusion hEq
 
+/-- Joint translation identification relation induced by `PartialTranslation`. -/
+def TransIdent {P₁ : Type u} {P₂ : Type v} (t : PartialTranslation P₁ P₂)
+    (p : P₁) (q : P₂) : Prop :=
+  t.r12 p = some q ∨ t.r21 q = some p
+
+/-- Bidirectional partial-matching condition on an arbitrary pair relation `J`. -/
+def PartialMatching {P₁ : Type u} {P₂ : Type v} (J : P₁ → P₂ → Prop) : Prop :=
+  (∀ p q q', J p q → J p q' → q = q') ∧
+  (∀ p p' q, J p q → J p' q → p = p')
+
+/-- Codex Prompt 8: a common carrier `(C, i₁, i₂)` with injective maps equating every pair
+    in `TransIdent t` forces `TransIdent t` to be a partial matching. -/
+theorem common_carrier_requires_partial_matching
+    {P₁ : Type u} {P₂ : Type v} {C : Type w}
+    (t : PartialTranslation P₁ P₂)
+    (i₁ : P₁ → C) (i₂ : P₂ → C)
+    (hi₁ : Function.Injective i₁) (hi₂ : Function.Injective i₂)
+    (hCompat : ∀ p q, TransIdent t p q → i₁ p = i₂ q) :
+    PartialMatching (TransIdent t) := by
+  refine ⟨?_, ?_⟩
+  · intro p q q' hq hq'
+    apply hi₂
+    rw [← hCompat p q hq, ← hCompat p q' hq']
+  · intro p p' q hp hp'
+    apply hi₁
+    rw [hCompat p q hp, hCompat p' q hp']
+
+/-- Bidirectional partial-bijection coherence yields `PartialMatching (TransIdent t)`. -/
+theorem coherent_implies_partial_matching {P₁ : Type u} {P₂ : Type v}
+    {t : PartialTranslation P₁ P₂} (hc : Coherent t) :
+    PartialMatching (TransIdent t) := by
+  refine ⟨?_, ?_⟩
+  · intro p q q' hq hq'
+    have hr1 : t.r21 q = some p := by
+      rcases hq with h12 | h21
+      · exact (hc p q).mp h12
+      · exact h21
+    have hr2 : t.r21 q' = some p := by
+      rcases hq' with h12 | h21
+      · exact (hc p q').mp h12
+      · exact h21
+    exact coherent_r21_inj hc hr1 hr2
+  · intro p p' q hp hp'
+    have hf1 : t.r12 p = some q := by
+      rcases hp with h12 | h21
+      · exact h12
+      · exact (hc p q).mpr h21
+    have hf2 : t.r12 p' = some q := by
+      rcases hp' with h12 | h21
+      · exact h12
+      · exact (hc p' q).mpr h21
+    exact coherent_r12_inj hc hf1 hf2
+
+/-- Codex Prompt 8 countermodel (`() ↦ some false`, `true ↦ some ()`):
+    the forward-backward check passes at `((), false)`, yet `TransIdent t` fails
+    `PartialMatching` because both `false` and `true` map to `()`. -/
+theorem asymmetric_collapse_fails_partial_matching :
+    let t : PartialTranslation Unit Bool :=
+      { r12 := fun _ => some false, r21 := fun _ => some () }
+    (t.r12 () = some false ∧ t.r21 false = some ()) ∧
+    ¬ PartialMatching (TransIdent t) := by
+  refine ⟨⟨rfl, rfl⟩, ?_⟩
+  intro hMatch
+  have hEq : (false : Bool) = true :=
+    hMatch.1 () false true (Or.inl rfl) (Or.inr rfl)
+  exact Bool.noConfusion hEq
+
 /-! ## 5. Linear-Code Fiber Shrinkage Witness (Prompt 10) -/
 
 def evenParity (x : Bool × Bool × Bool) : Bool :=
@@ -645,6 +731,90 @@ theorem path_cochain_determined_by_diff_and_offset {f g : Fin 3 → Bool}
   | 1 => exact h1
   | 2 => exact h2
   | k + 3 => omega
+
+/-! ## 5b. Sender-View Conflict Graph Exceeding Fiber Bound `K` (Codex Prompt 10) -/
+
+/-- Conflict graph induced on sender views `H` by pairs `(x, y)` sharing report `q`
+    and needing different answers `f`. -/
+def ViewConflict {X : Type u} {P : Type v} {H : Type w} {Y : Type r}
+    (q : X → P) (h : X → H) (f : X → Y) (u v : H) : Prop :=
+  ∃ x y : X, h x = u ∧ h y = v ∧ q x = q y ∧ f x ≠ f y
+
+/-- Tag map `c : H → T` that separates every `q`-colliding pair with unequal `f`. -/
+def ValidViewTag {X : Type u} {P : Type v} {H : Type w} {Y : Type r} {T : Type s}
+    (q : X → P) (h : X → H) (f : X → Y) (c : H → T) : Prop :=
+  ∀ x y : X, q x = q y → c (h x) = c (h y) → f x = f y
+
+/-- Exact equivalence between valid sender-view tags and proper colorings of `ViewConflict`. -/
+theorem validViewTag_iff_proper_coloring {X : Type u} {P : Type v} {H : Type w}
+    {Y : Type r} {T : Type s} [DecidableEq Y]
+    (q : X → P) (h : X → H) (f : X → Y) (c : H → T) :
+    ValidViewTag q h f c ↔ ∀ u v : H, ViewConflict q h f u v → c u ≠ c v := by
+  constructor
+  · intro hValid u v ⟨x, y, hx, hy, hq, hf⟩ hcu
+    apply hf
+    apply hValid x y hq
+    rw [hx, hy, hcu]
+  · intro hCol x y hq hch
+    if hf : f x = f y then
+      exact hf
+    else
+      exact False.elim (hCol (h x) (h y) ⟨x, y, rfl, rfl, hq, hf⟩ hch)
+
+/-- A self-loop in `ViewConflict` blocks valid view-only tagging at every finite tag budget. -/
+theorem view_conflict_self_loop_blocks_all_tags {X : Type u} {P : Type v} {H : Type w}
+    {Y : Type r} (q : X → P) (h : X → H) (f : X → Y) {u : H}
+    (hLoop : ViewConflict q h f u u) :
+    ¬ ∃ (T : Type s) (c : H → T), ValidViewTag q h f c := by
+  rintro ⟨T, c, hValid⟩
+  rcases hLoop with ⟨x, y, hx, hy, hq, hf⟩
+  apply hf
+  apply hValid x y hq
+  rw [hx, hy]
+
+inductive SenderState where
+  | s0 | s1 | s2 | s3 | s4
+  deriving DecidableEq
+
+inductive SenderView where
+  | u | v | w
+  deriving DecidableEq
+
+def senderQ : SenderState → Bool
+  | .s0 | .s1 | .s2 => false
+  | .s3 | .s4 => true
+
+def senderH : SenderState → SenderView
+  | .s0 => .u
+  | .s1 => .v
+  | .s2 => .w
+  | .s3 => .v
+  | .s4 => .w
+
+def senderF : SenderState → Bool
+  | .s0 => false
+  | .s1 => true
+  | .s2 => true
+  | .s3 => false
+  | .s4 => true
+
+/-- Codex Prompt 10 witness (`K = 2` vs chromatic number `3`): every `senderQ`-fiber has at most
+    `2` target values (`Bool`), yet `ViewConflict` forms a triangle `{u, v, w}`, blocking every
+    2-tag view encoder `c : SenderView → Bool` while `3` tags (`id`) resolve `senderF`. -/
+theorem sender_view_k2_needs_three_tags :
+    (¬ ∃ c : SenderView → Bool, ValidViewTag senderQ senderH senderF c) ∧
+    ValidViewTag senderQ senderH senderF id := by
+  refine ⟨?_, ?_⟩
+  · rintro ⟨c, hc⟩
+    have huv : c .u ≠ c .v := fun hEq =>
+      Bool.noConfusion (hc .s0 .s1 rfl hEq)
+    have huw : c .u ≠ c .w := fun hEq =>
+      Bool.noConfusion (hc .s0 .s2 rfl hEq)
+    have hvw : c .v ≠ c .w := fun hEq =>
+      Bool.noConfusion (hc .s3 .s4 rfl hEq)
+    cases hcu : c .u <;> cases hcv : c .v <;> cases hcw : c .w <;> simp_all
+  · intro x y hq hch
+    cases x <;> cases y <;> simp [senderQ, senderH, senderF] at hq hch ⊢
 
 /-! ## 6. Multi-Observer Bundles and 3-Patch Cocycle Monodromy (Self-Prompt 1) -/
 
@@ -1076,6 +1246,137 @@ theorem pr_box_locally_consistent :
           ⟨(true, true, true, true), by decide⟩,
           ⟨(true, true, true, true), by decide⟩,
           ⟨(true, true, true, false), by decide⟩⟩
+
+def intPosPart : Int → Nat
+  | Int.ofNat n => n
+  | Int.negSucc _ => 0
+
+def intNegPart : Int → Nat
+  | Int.ofNat _ => 0
+  | Int.negSucc n => n + 1
+
+theorem int_pos_sub_neg (z : Int) :
+    z = (intPosPart z : Int) - (intNegPart z : Int) := by
+  cases z with
+  | ofNat n => simp [intPosPart, intNegPart]
+  | negSucc n =>
+    simp [intPosPart, intNegPart]
+    omega
+
+def sumInt (v : Assign → Int) : List Assign → Int
+  | [] => 0
+  | σ :: l => v σ + sumInt v l
+
+def sumSignedWeighted (v : Assign → Int) (f : Assign → Int) : List Assign → Int
+  | [] => 0
+  | σ :: l => v σ * f σ + sumSignedWeighted v f l
+
+theorem sumInt_eq_pos_sub_neg (v : Assign → Int) :
+    ∀ l : List Assign,
+      sumInt v l =
+        (sumWeights (fun σ => intPosPart (v σ)) l : Int) -
+        (sumWeights (fun σ => intNegPart (v σ)) l : Int)
+  | [] => by simp [sumInt, sumWeights]
+  | σ :: l => by
+    have ih := sumInt_eq_pos_sub_neg v l
+    have hz := int_pos_sub_neg (v σ)
+    simp only [sumInt, sumWeights]
+    omega
+
+theorem sumSignedWeighted_eq_pos_sub_neg (v f : Assign → Int) :
+    ∀ l : List Assign,
+      sumSignedWeighted v f l =
+        sumWeighted (fun σ => intPosPart (v σ)) f l -
+        sumWeighted (fun σ => intNegPart (v σ)) f l
+  | [] => by simp [sumSignedWeighted, sumWeighted]
+  | σ :: l => by
+    have ih := sumSignedWeighted_eq_pos_sub_neg v f l
+    have hz := int_pos_sub_neg (v σ)
+    have hMul : v σ * f σ =
+        ((intPosPart (v σ) : Int) * f σ) - ((intNegPart (v σ) : Int) * f σ) :=
+      (congrArg (· * f σ) hz).trans (Int.sub_mul _ _ _)
+    simp only [sumSignedWeighted, sumWeighted, hMul, ih]
+    omega
+
+theorem sumSignedWeighted_chshTerm_decomp (v : Assign → Int) :
+    ∀ l : List Assign,
+      sumSignedWeighted v chshTerm l =
+        sumSignedWeighted v corrE00 l + sumSignedWeighted v corrE01 l +
+        sumSignedWeighted v corrE10 l - sumSignedWeighted v corrE11 l
+  | [] => by simp [sumSignedWeighted]
+  | σ :: l => by
+    have ih := sumSignedWeighted_chshTerm_decomp v l
+    have hTerm : chshTerm σ = corrE00 σ + corrE01 σ + corrE10 σ - corrE11 σ := rfl
+    have hMul : v σ * chshTerm σ =
+        v σ * corrE00 σ + v σ * corrE01 σ +
+        v σ * corrE10 σ - v σ * corrE11 σ := by
+      rw [hTerm, Int.mul_sub, Int.mul_add, Int.mul_add]
+    simp only [sumSignedWeighted, hMul, ih]
+    omega
+
+/-- Codex Prompt 10 (Exact Signed Bell Negative-Mass Lower Bound): for any integer-weighted
+    affine combination `v` with total signed sum `W` realizing the PR-box correlators `(W, W, W, -W)`,
+    the negative mass `N` satisfies `W ≤ 2 * N` (`N / W ≥ 1/2`). -/
+theorem pr_box_signed_negative_mass_lower_bound (v : Assign → Int) (W : Nat)
+    (hSum : sumInt v allAssigns = (W : Int))
+    (h00 : sumSignedWeighted v corrE00 allAssigns = (W : Int))
+    (h01 : sumSignedWeighted v corrE01 allAssigns = (W : Int))
+    (h10 : sumSignedWeighted v corrE10 allAssigns = (W : Int))
+    (h11 : sumSignedWeighted v corrE11 allAssigns = -(W : Int)) :
+    W ≤ 2 * sumWeights (fun σ => intNegPart (v σ)) allAssigns := by
+  have hBoundPos : sumWeighted (fun σ => intPosPart (v σ)) chshTerm allAssigns ≤
+      2 * (sumWeights (fun σ => intPosPart (v σ)) allAssigns : Int) :=
+    (finite_chsh_bound (fun σ => intPosPart (v σ)) allAssigns).2
+  have hBoundNeg : -2 * (sumWeights (fun σ => intNegPart (v σ)) allAssigns : Int) ≤
+      sumWeighted (fun σ => intNegPart (v σ)) chshTerm allAssigns :=
+    (finite_chsh_bound (fun σ => intNegPart (v σ)) allAssigns).1
+  have hNegFlip : -sumWeighted (fun σ => intNegPart (v σ)) chshTerm allAssigns ≤
+      -(-2 * (sumWeights (fun σ => intNegPart (v σ)) allAssigns : Int)) :=
+    Int.neg_le_neg hBoundNeg
+  have hLeRaw : sumWeighted (fun σ => intPosPart (v σ)) chshTerm allAssigns +
+        (-sumWeighted (fun σ => intNegPart (v σ)) chshTerm allAssigns) ≤
+      2 * (sumWeights (fun σ => intPosPart (v σ)) allAssigns : Int) +
+        -(-2 * (sumWeights (fun σ => intNegPart (v σ)) allAssigns : Int)) :=
+    Int.add_le_add hBoundPos hNegFlip
+  have hDecomp := sumSignedWeighted_chshTerm_decomp v allAssigns
+  rw [h00, h01, h10, h11] at hDecomp
+  have hSplit := sumSignedWeighted_eq_pos_sub_neg v chshTerm allAssigns
+  have hLhsEq : sumWeighted (fun σ => intPosPart (v σ)) chshTerm allAssigns +
+        (-sumWeighted (fun σ => intNegPart (v σ)) chshTerm allAssigns) =
+      ((4 * W : Nat) : Int) := by
+    omega
+  have hRhsEq : 2 * (sumWeights (fun σ => intPosPart (v σ)) allAssigns : Int) +
+        -(-2 * (sumWeights (fun σ => intNegPart (v σ)) allAssigns : Int)) =
+      ((2 * sumWeights (fun σ => intPosPart (v σ)) allAssigns +
+        2 * sumWeights (fun σ => intNegPart (v σ)) allAssigns : Nat) : Int) := by
+    omega
+  rw [hLhsEq, hRhsEq] at hLeRaw
+  have hNatLe : 4 * W ≤
+      2 * sumWeights (fun σ => intPosPart (v σ)) allAssigns +
+      2 * sumWeights (fun σ => intNegPart (v σ)) allAssigns :=
+    Int.ofNat_le.mp hLeRaw
+  have hSumSplit := sumInt_eq_pos_sub_neg v allAssigns
+  have hBNInt : (sumWeights (fun σ => intPosPart (v σ)) allAssigns : Int) =
+      ((W + sumWeights (fun σ => intNegPart (v σ)) allAssigns : Nat) : Int) := by
+    omega
+  have hBN : sumWeights (fun σ => intPosPart (v σ)) allAssigns =
+      W + sumWeights (fun σ => intNegPart (v σ)) allAssigns :=
+    Int.ofNat.inj hBNInt
+  omega
+
+/-- Codex Prompt 10 tightness witness: `v σ = 1 + chshTerm σ` gives `8` weights `+3` and
+    `8` weights `-1`, with total weight `16`, negative mass `8 = 16 / 2`, and exact PR-box correlators. -/
+def codexSignedPR (σ : Assign) : Int :=
+  1 + chshTerm σ
+
+theorem pr_box_signed_negative_mass_tight :
+    sumInt codexSignedPR allAssigns = 16 ∧
+    sumWeights (fun σ => intNegPart (codexSignedPR σ)) allAssigns = 8 ∧
+    sumSignedWeighted codexSignedPR corrE00 allAssigns = 16 ∧
+    sumSignedWeighted codexSignedPR corrE01 allAssigns = 16 ∧
+    sumSignedWeighted codexSignedPR corrE10 allAssigns = 16 ∧
+    sumSignedWeighted codexSignedPR corrE11 allAssigns = -16 := by
+  decide
 
 /-- Edge coboundary map `δ f` around a 3-cycle `Fin 3 → Bool`. -/
 def cycle3Delta (f : Fin 3 → Bool) : Bool × Bool × Bool :=
