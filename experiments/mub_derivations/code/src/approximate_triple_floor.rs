@@ -23,9 +23,7 @@ fn dot(a: &Ray, b: &Ray) -> Z {
 
 fn probability(a: &Ray, b: &Ray) -> Z {
     let z = dot(a, b);
-    z.conj()
-        .mul(&z)
-        .mul_rat(&rq(1, a.norm_squared * b.norm_squared))
+    z.conj().mul(&z).mul_rat(&rq(1, a.norm_squared * b.norm_squared))
 }
 
 fn gaussian(re: i64, im: i64) -> Z {
@@ -157,14 +155,9 @@ fn verify_approximate_triple_floor() {
     };
     assert_eq!(dot(&v, &v), Z::from_int(v.norm_squared));
     let sums = triple.map(|basis| collision_sum(basis, &v));
-    assert_eq!(
-        sums,
-        [
-            rq(55964329, 326189645),
-            rq(129563, 756450),
-            rq(211157, 1260750),
-        ]
-    );
+    assert_eq!(sums, [
+        rq(55964329, 326189645), rq(129563, 756450), rq(211157, 1260750),
+    ]);
     let cost = sums.iter().sum::<Rational>() / ri(3);
     let margin = rq(409, 2400) - &cost;
     assert_eq!(cost, rq(37454688212, 220178010375));
@@ -178,10 +171,7 @@ fn verify_approximate_triple_floor() {
     assert!(gap > rq(1, 40));
 
     println!("108 intra-triple entries: maximum absolute discrepancy = {cap}");
-    println!(
-        "18 ray probabilities: collision sums = {}, {}, {}",
-        sums[0], sums[1], sums[2]
-    );
+    println!("18 ray probabilities: collision sums = {}, {}, {}", sums[0], sums[1], sums[2]);
     println!("C_T(v) = {cost}; 409/2400 - C_T(v) = {margin}");
     println!("R column 1 against v: probability = {p}; absolute discrepancy = {gap}");
 }

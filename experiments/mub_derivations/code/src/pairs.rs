@@ -34,8 +34,8 @@ use super::pluecker_kernel::{
     build_pluecker_q_raw_s, certify_cubic_with_l_s, certify_kernel_with_proposals_s,
     certify_quadratic_with_l_s, dh_bound_noah_s, dq_cubic_bound_noah_s, dq_quad_bound_s,
     dt_bound_noah_s, exact_measurements_s, form_unbiasedness_h_s, propose_cubic_l_s,
-    propose_kernel_and_pinv_s, propose_left_inv_s, scale_q_raw_to_cubic_s, select_rows_zero_float,
-    trace_covector_s, CMatrixS, S_SCALE,
+    propose_kernel_and_pinv_s, propose_left_inv_s, scale_q_raw_to_cubic_s,
+    select_rows_zero_float, trace_covector_s, CMatrixS, S_SCALE,
 };
 use super::regular::{parse_expanded_centers, run_parallel_krawczyk_384, CENTERS_MEMBER_PATH};
 use super::{
@@ -366,21 +366,19 @@ pub fn verify_pairs_bytes(
         for chunk in screen.candidate_edges.chunks(chunk_size) {
             let centers_ref = &centers;
             let meas_ref = &meas;
-            handles.push(
-                scope.spawn(move || -> Result<Vec<EdgeCertOutcome>, String> {
-                    let mut local = Vec::with_capacity(chunk.len());
-                    for &(i, j) in chunk {
-                        local.push(certify_single_pair_edge(
-                            (i, j),
-                            &centers_ref[i],
-                            &centers_ref[j],
-                            meas_ref,
-                            delta,
-                        )?);
-                    }
-                    Ok(local)
-                }),
-            );
+            handles.push(scope.spawn(move || -> Result<Vec<EdgeCertOutcome>, String> {
+                let mut local = Vec::with_capacity(chunk.len());
+                for &(i, j) in chunk {
+                    local.push(certify_single_pair_edge(
+                        (i, j),
+                        &centers_ref[i],
+                        &centers_ref[j],
+                        meas_ref,
+                        delta,
+                    )?);
+                }
+                Ok(local)
+            }));
         }
         let mut all = Vec::with_capacity(screen.candidate_edges.len());
         for h in handles {
@@ -593,12 +591,7 @@ fn certify_sign_flip_second_stage(
     let powers: [[Box24; 4]; 3] = [
         e[0].clone(),
         [half.neg(), sn.neg(), Box24::from_int(0), Box24::from_int(0)],
-        [
-            half.neg(),
-            sn.clone(),
-            Box24::from_int(0),
-            Box24::from_int(0),
-        ],
+        [half.neg(), sn.clone(), Box24::from_int(0), Box24::from_int(0)],
     ];
     let mut y: Vec<[Box24; 4]> = Vec::with_capacity(6);
     for r in 0..3 {
@@ -755,12 +748,8 @@ fn certify_single_sign_flip(center: &[i64; 20]) -> Result<SignFlipOutcome, Strin
             let sq = v.mul(v);
             Box24::raw(sq.lo.max(BigInt::zero()), sq.hi)
         };
-        let n0 = clamp_sq(&h[0])?
-            .add(&clamp_sq(&h[1])?)
-            .add(&clamp_sq(&h[2])?);
-        let n1 = clamp_sq(&h[3])?
-            .add(&clamp_sq(&h[4])?)
-            .add(&clamp_sq(&h[5])?);
+        let n0 = clamp_sq(&h[0])?.add(&clamp_sq(&h[1])?).add(&clamp_sq(&h[2])?);
+        let n1 = clamp_sq(&h[3])?.add(&clamp_sq(&h[4])?).add(&clamp_sq(&h[5])?);
         if n0.lo <= BigInt::zero() {
             continue;
         }
@@ -839,15 +828,13 @@ fn verify_sign_flip_pairs_zero_float(
     let outcomes: Vec<SignFlipOutcome> = std::thread::scope(|scope| {
         let mut handles = Vec::new();
         for chunk in pairs_vec.chunks(chunk_size) {
-            handles.push(
-                scope.spawn(move || -> Result<Vec<SignFlipOutcome>, String> {
-                    let mut local = Vec::with_capacity(chunk.len());
-                    for &(i, _j) in chunk {
-                        local.push(certify_single_sign_flip(&centers[i])?);
-                    }
-                    Ok(local)
-                }),
-            );
+            handles.push(scope.spawn(move || -> Result<Vec<SignFlipOutcome>, String> {
+                let mut local = Vec::with_capacity(chunk.len());
+                for &(i, _j) in chunk {
+                    local.push(certify_single_sign_flip(&centers[i])?);
+                }
+                Ok(local)
+            }));
         }
         let mut all = Vec::with_capacity(pairs_vec.len());
         for h in handles {
@@ -934,30 +921,21 @@ mod tests {
         // Pick a genuine k=11 cubic pair (237, 351) and a genuine k=8 quadratic pair (66, 140).
         let a_cub = build_pair_bra_s(&centers[237], &centers[351]);
         let (w_c, pa_c) = propose_kernel_and_pinv_s(&a_cub).unwrap();
-        let wc_cert =
-            certify_kernel_with_proposals_s(&a_cub, delta, w_c.clone(), &pa_c, true).unwrap();
+        let wc_cert = certify_kernel_with_proposals_s(&a_cub, delta, w_c.clone(), &pa_c, true).unwrap();
         let h_c = form_unbiasedness_h_s(&wc_cert.basis, &meas).unwrap();
         let dh_c = dh_bound_noah_s(wc_cert.error, wc_cert.norm_upper).unwrap();
         let rows_c = select_rows_zero_float(&h_c).unwrap();
         assert_eq!(rows_c.len(), 17);
         let h_sel_c = h_c.select_rows(&rows_c).unwrap();
         let (v_c, ph_c) = propose_kernel_and_pinv_s(&h_sel_c).unwrap();
-        let vc_cert =
-            certify_kernel_with_proposals_s(&h_sel_c, dh_c, v_c.clone(), &ph_c, true).unwrap();
+        let vc_cert = certify_kernel_with_proposals_s(&h_sel_c, dh_c, v_c.clone(), &ph_c, true).unwrap();
         let t_c = trace_covector_s(&wc_cert.basis, &vc_cert.basis).unwrap();
-        let dt_c = dt_bound_noah_s(
-            wc_cert.error,
-            wc_cert.norm_upper,
-            vc_cert.error,
-            vc_cert.norm_upper,
-        )
-        .unwrap();
+        let dt_c = dt_bound_noah_s(wc_cert.error, wc_cert.norm_upper, vc_cert.error, vc_cert.norm_upper).unwrap();
         let q_raw_c = build_pluecker_q_raw_s(&vc_cert.basis).unwrap();
         let q_cub_c = scale_q_raw_to_cubic_s(&q_raw_c, 11).unwrap();
         let dq_cub_c = dq_cubic_bound_noah_s(vc_cert.error, vc_cert.norm_upper, 66).unwrap();
         let l_c = propose_cubic_l_s(&t_c, &q_cub_c, 11).unwrap();
-        let good_cub =
-            certify_cubic_with_l_s(&t_c, &q_cub_c, &l_c, 11, dt_c, dq_cub_c, 1, 8).unwrap();
+        let good_cub = certify_cubic_with_l_s(&t_c, &q_cub_c, &l_c, 11, dt_c, dq_cub_c, 1, 8).unwrap();
 
         // NC1: Exact threshold equality fails closed (bound == threshold is rejected).
         let err_nc1a = certify_cubic_with_l_s(
@@ -984,8 +962,9 @@ mod tests {
         );
 
         // NC2: Exact trace error boundary 2 * dt == S / 2 (dt = S / 4) fails closed.
-        let err_nc2 = certify_cubic_with_l_s(&t_c, &q_cub_c, &l_c, 11, S_SCALE / 4, dq_cub_c, 1, 8)
-            .unwrap_err();
+        let err_nc2 =
+            certify_cubic_with_l_s(&t_c, &q_cub_c, &l_c, 11, S_SCALE / 4, dq_cub_c, 1, 8)
+                .unwrap_err();
         assert!(
             err_nc2.contains("TraceErrorNotStrict"),
             "unexpected NC2 err: {err_nc2}"
@@ -1105,10 +1084,7 @@ mod tests {
         // NC12: Perturb center[0][0] by +10^11 (breaks sign-flip partner check).
         let mut bad_centers = centers;
         bad_centers[0][0] += 100_000_000_000;
-        let max_img = BigRational::new(
-            BigInt::from(625_107),
-            BigInt::from(20_000_000_000_000_000i64),
-        );
+        let max_img = BigRational::new(BigInt::from(625_107), BigInt::from(20_000_000_000_000_000i64));
         let err_nc12 = verify_sign_flip_pairs_zero_float(&bad_centers, &max_img).unwrap_err();
         assert!(
             err_nc12.contains("sign-flip partner not unique"),

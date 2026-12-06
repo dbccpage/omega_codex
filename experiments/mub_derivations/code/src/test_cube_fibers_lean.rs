@@ -87,14 +87,8 @@ fn source_bound_lean_moments_match_the_rust_census() {
     let module = include_str!("../../lean4/MUB/CubeFibers.lean");
     let oracle = include_str!("../../lean4/MUB/Tests/CubeFibersOracle.lean");
     for (source, expected) in [
-        (
-            module,
-            "2ae886b605b4739fb8e4e9aeb6eec681a4af9e8059da5187a5f5fd36f5cf74d8",
-        ),
-        (
-            oracle,
-            "2e08c622bcbc37b5b01dec9add6791641996f84ba0875cfa65d330557c4c044b",
-        ),
+        (module, "2ae886b605b4739fb8e4e9aeb6eec681a4af9e8059da5187a5f5fd36f5cf74d8"),
+        (oracle, "2e08c622bcbc37b5b01dec9add6791641996f84ba0875cfa65d330557c4c044b"),
     ] {
         let digest = Sha256::digest(source.replace("\r\n", "\n"));
         assert_eq!(format!("{digest:x}"), expected);
@@ -111,10 +105,7 @@ fn rejects_a_changed_moment_and_missing_or_duplicate_keys() {
     let control_row = "3 0 0 3 0 0\t0 0\t6 0";
     let changed = FIXTURE.replace(control_row, "3 0 0 3 0 0\t0 0\t5 0");
     let error = check_oracle(&changed).unwrap_err();
-    assert!(
-        error.starts_with("moment 2 differs for 3 0 0 3 0 0:"),
-        "{error}"
-    );
+    assert!(error.starts_with("moment 2 differs for 3 0 0 3 0 0:"), "{error}");
 
     let omitted = FIXTURE
         .lines()

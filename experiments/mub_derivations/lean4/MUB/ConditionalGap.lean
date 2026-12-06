@@ -1,21 +1,16 @@
 import Std
 
 set_option autoImplicit false
--- Keep `9^156` and the height powers symbolic. Exponent 10 still reduces.
-set_option exponentiation.threshold 32
+-- Permit small coefficient powers while keeping the height-scale powers symbolic.
+set_option exponentiation.threshold 256
 
 /-!
 Conditional gap for a rational reading.
 
-`eta` is the original slice constant `10^(-6400 * 9^156)`. The opening of
-`quantitative-gap/proof.md` states the sharpened value `10^(-6379 * 9^156)`;
-that exponent is not used here.
-
-`conditional_gap` quantifies over a `Reading`: a map `Fin 126 → Rat` and a
-rational gram defect. It does not quantify over orthonormal bases of `ℂ^6`.
-Gram defect zero is a rational hypothesis, not orthonormality. A squared
-overlap `1/√6` is not a value of this type. The 126 coordinates are the
-reading itself, not squared overlaps computed from bases.
+We use the witness radius `10^(-6379 * 9^156)` from `quantitative-gap/proof.md`.
+A `Reading` contains 126 rational probabilities and a rational Gram defect.
+The theorem assumes zero Gram defect and the residual inequality. Connecting
+these data to the real squared overlaps of four orthonormal bases remains open.
 
 The open hypothesis is `ResidualLower`: `1 / 10^(12756 * 9^156) ≤ residual10`.
 The geometric clock-extraction sentence is not a field and not a theorem. It
@@ -36,10 +31,10 @@ theorem ten_pow_pos (n : Nat) : 0 < pow10 n := by
     rw [pow10, Nat.pow_succ]
     exact (Nat.mul_pos_iff_of_pos_right (by decide : 0 < 10)).mpr ih
 
-def eta : Rat := 1 / (pow10 (6400 * N) : Rat)
+def eta : Rat := 1 / (pow10 (6379 * N) : Rat)
 
 theorem eta_pos : 0 < eta := by
-  have hden : 0 < (pow10 (6400 * N) : Rat) := by
+  have hden : 0 < (pow10 (6379 * N) : Rat) := by
     exact Rat.natCast_pos.mpr (ten_pow_pos _)
   rw [eta, Rat.div_def, Rat.one_mul]
   simpa using (Rat.inv_pos.mpr hden)
@@ -796,11 +791,12 @@ theorem pow10_mul_pow10 (m n : Nat) : pow10 m * pow10 n = pow10 (m + n) := by
   unfold pow10
   exact (Nat.pow_add 10 m n).symm
 
+set_option exponentiation.threshold 13000 in
 theorem entry_l1_lt :
     1 + (pow10 10 + 156) * (8 * pow10 9) ^ 1258 < pow10 12600 := by
   have hA : 8 * pow10 9 < pow10 10 := by decide
   have hpow : (8 * pow10 9) ^ 1258 < (pow10 10) ^ 1258 :=
-    Nat.pow_lt_pow_left hA (by decide)
+    Nat.pow_lt_pow_left hA (by decide : (1258 : Nat) ≠ 0)
   have hC : pow10 10 + 156 < 2 * pow10 10 := by decide
   have hposC : 0 < pow10 10 + 156 := by decide
   have hstep1 :
@@ -836,7 +832,7 @@ theorem entry_l1_lt :
 theorem nine_pow_lt_ten : N < pow10 156 := by
   have h : 9 ^ 156 < 10 ^ 156 :=
     Nat.pow_lt_pow_left (by decide : 9 < 10) (by decide : (156 : Nat) ≠ 0)
-  simpa [N, pow10] using h
+  exact h
 
 theorem leibniz_height (q : Nat) (hq : q ≤ N) :
     fact q * (pow10 12600) ^ q ≤ pow10 (12756 * N) := by
@@ -1050,54 +1046,51 @@ theorem positive_rat_root_lower (c : Int) (cs : List Int) (z : Rat) (B : Nat)
 -- Strictness. `181440 < 10^6` and `6 < 44*N` are sufficient for the comparison
 -- with exponent `44*N`. They are not an equivalent form of that comparison.
 
-theorem exponent_split : 2 * 6400 = 12800 ∧ 12800 = 12756 + 44 := by decide
+theorem exponent_split : 2 * 6379 = 12758 ∧ 12758 = 12756 + 2 := by decide
 
-theorem six_lt_fortyfour_N : 6 < 44 * N := by
-  have hN : 1 ≤ N := by
-    simpa [N] using Nat.one_le_pow 156 9 (by decide)
-  have hmul : 44 * 1 ≤ 44 * N := Nat.mul_le_mul_left 44 hN
-  have h6 : 6 < 44 := by decide
-  exact Nat.lt_of_lt_of_le h6 (by simpa using hmul)
+theorem six_lt_two_N : 6 < 2 * N := by
+  have h : 9 ^ 1 ≤ N := Nat.pow_le_pow_right (by decide) (by decide : 1 ≤ 156)
+  omega
 
-theorem margin_lt_shifted_pow : 181440 < pow10 (44 * N) := by
+theorem margin_lt_shifted_pow : 181440 < pow10 (2 * N) := by
   have hsmall : 181440 < pow10 6 := by decide
-  have hpow : pow10 6 < pow10 (44 * N) :=
-    Nat.pow_lt_pow_right (by decide : 1 < 10) six_lt_fortyfour_N
+  have hpow : pow10 6 < pow10 (2 * N) :=
+    Nat.pow_lt_pow_right (by decide : 1 < 10) six_lt_two_N
   exact Nat.lt_trans hsmall hpow
 
-theorem eta_sq : eta * eta = 1 / (pow10 (12800 * N) : Rat) := by
-  have hadd : 6400 * N + 6400 * N = 12800 * N :=
-    (Nat.add_mul 6400 6400 N).symm.trans
-      (congrArg (fun a => a * N) (by decide : 6400 + 6400 = 12800))
-  have hprodNat : pow10 (6400 * N) * pow10 (6400 * N) = pow10 (12800 * N) :=
-    (pow10_mul_pow10 (6400 * N) (6400 * N)).trans (congrArg pow10 hadd)
-  have hprod : (pow10 (6400 * N) : Rat) * (pow10 (6400 * N) : Rat) =
-      (pow10 (12800 * N) : Rat) :=
+theorem eta_sq : eta * eta = 1 / (pow10 (12758 * N) : Rat) := by
+  have hadd : 6379 * N + 6379 * N = 12758 * N :=
+    (Nat.add_mul 6379 6379 N).symm.trans
+      (congrArg (fun a => a * N) (by decide : 6379 + 6379 = 12758))
+  have hprodNat : pow10 (6379 * N) * pow10 (6379 * N) = pow10 (12758 * N) :=
+    (pow10_mul_pow10 (6379 * N) (6379 * N)).trans (congrArg pow10 hadd)
+  have hprod : (pow10 (6379 * N) : Rat) * (pow10 (6379 * N) : Rat) =
+      (pow10 (12758 * N) : Rat) :=
     (Rat.natCast_mul _ _).symm.trans (congrArg (fun n : Nat => (n : Rat)) hprodNat)
   rw [eta, Rat.div_def, Rat.one_mul, ← Rat.inv_mul_rev, Rat.mul_comm, hprod]
-  exact ((Rat.div_def (1 : Rat) (pow10 (12800 * N) : Rat)).trans (Rat.one_mul _)).symm
+  exact ((Rat.div_def (1 : Rat) (pow10 (12758 * N) : Rat)).trans (Rat.one_mul _)).symm
 
-/-- The rational comparison is exactly `181440 < 10^(44*N)`.
-`181440 < 10^6` and `6 < 44*N` are a sufficient pair, not this equivalence. -/
+/-- The rational comparison is exactly `181440 < 10^(2*N)`.
+`181440 < 10^6` and `6 < 2*N` are a sufficient pair, not this equivalence. -/
 theorem strictness_iff :
     (181440 : Rat) * eta * eta < 1 / (pow10 (12756 * N) : Rat) ↔
-      181440 < pow10 (44 * N) := by
+      181440 < pow10 (2 * N) := by
   rw [Rat.mul_assoc, eta_sq]
-  have hApos : 0 < (pow10 (12800 * N) : Rat) := Rat.natCast_pos.mpr (ten_pow_pos _)
+  have hApos : 0 < (pow10 (12758 * N) : Rat) := Rat.natCast_pos.mpr (ten_pow_pos _)
   have hBpos : 0 < (pow10 (12756 * N) : Rat) := Rat.natCast_pos.mpr (ten_pow_pos _)
   have hBne : (pow10 (12756 * N) : Rat) ≠ 0 := Rat.ne_of_gt hBpos
-  have hsplit : (pow10 (12756 * N) : Rat) * (pow10 (44 * N) : Rat) =
-      (pow10 (12800 * N) : Rat) :=
+  have hsplit : (pow10 (12756 * N) : Rat) * (pow10 (2 * N) : Rat) =
+      (pow10 (12758 * N) : Rat) :=
     (Rat.natCast_mul _ _).symm.trans (congrArg (fun n : Nat => (n : Rat))
-      ((pow10_mul_pow10 (12756 * N) (44 * N)).trans (congrArg pow10
-        ((Nat.add_mul 12756 44 N).symm.trans
+      ((pow10_mul_pow10 (12756 * N) (2 * N)).trans (congrArg pow10
+        ((Nat.add_mul 12756 2 N).symm.trans
           (congrArg (fun a => a * N) exponent_split.2.symm)))))
-  have hdiv : (181440 : Rat) * (1 / (pow10 (12800 * N) : Rat)) =
-      (181440 : Rat) / (pow10 (12800 * N) : Rat) := by
+  have hdiv : (181440 : Rat) * (1 / (pow10 (12758 * N) : Rat)) =
+      (181440 : Rat) / (pow10 (12758 * N) : Rat) := by
     rw [Rat.div_def, Rat.div_def, Rat.one_mul]
   rw [hdiv, Rat.div_lt_iff hApos]
-  have hquot : (1 / (pow10 (12756 * N) : Rat)) * (pow10 (12800 * N) : Rat) =
-      (pow10 (44 * N) : Rat) := by
+  have hquot : (1 / (pow10 (12756 * N) : Rat)) * (pow10 (12758 * N) : Rat) =
+      (pow10 (2 * N) : Rat) := by
     rw [← hsplit, Rat.div_def, Rat.one_mul, ← Rat.mul_assoc, Rat.inv_mul_cancel _ hBne, Rat.one_mul]
   rw [hquot]
   exact Rat.natCast_lt_natCast
@@ -1863,14 +1856,18 @@ theorem quotient_sum {α} (R : StarRing α) (H : Fin 6 → Fin 6 → α)
   h.rows_orth r s hrs
 
 def cross {α} (R : StarRing α) (H K : Fin 6 → Fin 6 → α) (i j : Fin 6) : α :=
-  ringSum R 6 fun c => R.mul (R.star (H i c)) (K c j)
+  ringSum R 6 fun c => R.mul (R.star (H c i)) (K c j)
+
+theorem cross_self_off {α} (R : StarRing α) (H : Fin 6 → Fin 6 → α)
+    (h : Dephased R H) (i j : Fin 6) (hij : i ≠ j) : cross R H H i j = R.zero :=
+  h.cols_orth i j hij
 
 theorem cross_first_row {α} (R : StarRing α) (H K : Fin 6 → Fin 6 → α)
     (hH : Dephased R H) (_hK : Dephased R K) (j : Fin 6) :
     cross R H K 0 j = ringSum R 6 (fun c => K c j) := by
-  have hterm : ∀ c, R.mul (R.star (H 0 c)) (K c j) = K c j := by
+  have hterm : ∀ c, R.mul (R.star (H c 0)) (K c j) = K c j := by
     intro c
-    rw [hH.border_row, R.star_one, R.one_mul]
+    rw [hH.border_col, R.star_one, R.one_mul]
   simpa [cross] using ringSum_congr R hterm
 
 theorem cross_first_row_ne {α} (R : StarRing α) (H K : Fin 6 → Fin 6 → α)
@@ -1878,15 +1875,28 @@ theorem cross_first_row_ne {α} (R : StarRing α) (H K : Fin 6 → Fin 6 → α)
     cross R H K 0 j = R.zero := by
   rw [cross_first_row R H K hH hK, col_sum_ne R K hK j hj]
 
+theorem cross_zero_norm_sq {α} (R : StarRing α) (H K : Fin 6 → Fin 6 → α)
+    (hH : Dephased R H) (hK : Dephased R K) :
+    R.mul (R.star (cross R H K 0 0)) (cross R H K 0 0) = natCast R 36 := by
+  have hcross : cross R H K 0 0 = natCast R 6 := by
+    rw [cross_first_row R H K hH hK, col_sum_first R K hK]
+  rw [hcross, star_natCast, mul_natCast_natCast]
+
+/-- For H/√6 and K/√6 the physical unbiased target is |(H†K)ᵢⱼ|² = 6. -/
+theorem dephased_cross_not_unbiased {α} (R : StarRing α) (H K : Fin 6 → Fin 6 → α)
+    (hH : Dephased R H) (hK : Dephased R K)
+    (hinj : ∀ m n, natCast R m = natCast R n → m = n) :
+    ¬ ∀ i j, R.mul (R.star (cross R H K i j)) (cross R H K i j) = natCast R 6 := by
+  intro hall
+  exact (by decide : 36 ≠ 6) (hinj 36 6 ((cross_zero_norm_sq R H K hH hK).symm.trans (hall 0 0)))
+
 theorem dephased_cross_not_all_unimodular {α} (R : StarRing α)
     (H K : Fin 6 → Fin 6 → α) (hH : Dephased R H) (hK : Dephased R K)
     (hinj : ∀ m n, natCast R m = natCast R n → m = n) :
     ¬ ∀ i j, R.mul (R.star (cross R H K i j)) (cross R H K i j) = R.one := by
   intro hall
   have h00 := hall 0 0
-  have hcross : cross R H K 0 0 = natCast R 6 := by
-    rw [cross_first_row R H K hH hK, col_sum_first R K hK]
-  rw [hcross, star_natCast, mul_natCast_natCast] at h00
+  rw [cross_zero_norm_sq R H K hH hK] at h00
   have hone : R.one = natCast R 1 := by
     simp [natCast, R.zero_add]
   rw [hone] at h00

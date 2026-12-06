@@ -13,8 +13,12 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, ToPrimitive, Zero};
 
-use crate::archive_io::{ceil_sqrt_bigint, div_ceil_bigint, div_floor_bigint, isqrt_u128};
-use crate::family_bounds::fixed_int::{dot_z, omega_roots, scale_bigint, ScaleR, ScaleZ, I256};
+use crate::archive_io::{
+    ceil_sqrt_bigint, div_ceil_bigint, div_floor_bigint, isqrt_u128,
+};
+use crate::family_bounds::fixed_int::{
+    dot_z, omega_roots, scale_bigint, ScaleR, ScaleZ, I256,
+};
 
 pub(crate) const BALL_Q: i128 = 1_000_000_000_000_000; // 10^15
 pub(crate) const BALL_Q_U128: u128 = 1_000_000_000_000_000;
@@ -22,26 +26,11 @@ pub(crate) const BALL_Q_U128: u128 = 1_000_000_000_000_000;
 /// All 21 unordered pairs `(i, j)` with `0 <= i <= j < 6` matching
 /// `itertools.combinations_with_replacement(range(6), 2)`.
 pub(crate) const PAIRS_21: [(usize, usize); 21] = [
-    (0, 0),
-    (0, 1),
-    (0, 2),
-    (0, 3),
-    (0, 4),
-    (0, 5),
-    (1, 1),
-    (1, 2),
-    (1, 3),
-    (1, 4),
-    (1, 5),
-    (2, 2),
-    (2, 3),
-    (2, 4),
-    (2, 5),
-    (3, 3),
-    (3, 4),
-    (3, 5),
-    (4, 4),
-    (4, 5),
+    (0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5),
+    (1, 1), (1, 2), (1, 3), (1, 4), (1, 5),
+    (2, 2), (2, 3), (2, 4), (2, 5),
+    (3, 3), (3, 4), (3, 5),
+    (4, 4), (4, 5),
     (5, 5),
 ];
 
@@ -56,19 +45,11 @@ pub(crate) fn exact_gaussian_h(i: usize, j: usize) -> (i64, i64) {
     const ROW_C: [(i64, i64); 3] = [(1, 0), (1, 0), (-1, 0)];
     if i < 3 {
         let idx = (j % 3 + 3 - i % 3) % 3;
-        if j < 3 {
-            ROW_A[idx]
-        } else {
-            ROW_C[idx]
-        }
+        if j < 3 { ROW_A[idx] } else { ROW_C[idx] }
     } else {
         let idx = (i % 3 + 3 - j % 3) % 3;
         let (r, b) = if j < 3 { ROW_C[idx] } else { ROW_A[idx] };
-        if j < 3 {
-            (r, -b)
-        } else {
-            (-r, b)
-        }
+        if j < 3 { (r, -b) } else { (-r, b) }
     }
 }
 
@@ -111,11 +92,7 @@ pub(crate) fn alpha1_basis() -> Result<[[ScaleZ; 6]; 18], String> {
         for i in 0..6 {
             let u = i % 3;
             let z = if i < 3 {
-                if j < 3 {
-                    mat_a[u][v]
-                } else {
-                    mat_c[u][v]
-                }
+                if j < 3 { mat_a[u][v] } else { mat_c[u][v] }
             } else if j < 3 {
                 mat_c[v][u].conj()
             } else {
@@ -194,18 +171,10 @@ pub(crate) fn family_basis_build(
             let u = i % 3;
             let val = if i < 3 {
                 let idx = (v + 3 - u) % 3;
-                if j < 3 {
-                    a[idx]
-                } else {
-                    c[idx]
-                }
+                if j < 3 { a[idx] } else { c[idx] }
             } else {
                 let idx = (u + 3 - v) % 3;
-                if j < 3 {
-                    c[idx].conj()
-                } else {
-                    -a[idx].conj()
-                }
+                if j < 3 { c[idx].conj() } else { -a[idx].conj() }
             };
             out[6 + j][i] = val.checked_div_real(rt6)?;
 
@@ -236,11 +205,7 @@ pub(crate) fn ensure_gram(basis: &[[ScaleZ; 6]; 18]) -> Result<(), String> {
                 ScaleR::from_int(6)
             };
             let o = dot_z(a, b).abs2() * factor;
-            let expected = if m == n || m / 6 != n / 6 {
-                s_one
-            } else {
-                s_zero
-            };
+            let expected = if m == n || m / 6 != n / 6 { s_one } else { s_zero };
             if o.lo > expected || expected > o.hi {
                 return Err(format!("ensure_gram enclosure miss at ({m}, {n})"));
             }
@@ -421,11 +386,7 @@ pub(crate) fn div_floor_i128(a: i128, b: i128) -> i128 {
     debug_assert!(b > 0);
     let q = a / b;
     let r = a % b;
-    if r < 0 {
-        q - 1
-    } else {
-        q
-    }
+    if r < 0 { q - 1 } else { q }
 }
 
 #[inline]
@@ -433,11 +394,7 @@ pub(crate) fn up_i128(a: i128, b: i128) -> i128 {
     debug_assert!(b > 0);
     let q = a / b;
     let r = a % b;
-    if r > 0 {
-        q + 1
-    } else {
-        q
-    }
+    if r > 0 { q + 1 } else { q }
 }
 
 #[inline]
@@ -457,13 +414,7 @@ fn isqrt_sum_sq_i128(x: i128, y: i128) -> Result<i128, ChartArithErr> {
 }
 
 #[inline]
-fn mul_div_floor_q(
-    a: i128,
-    b: i128,
-    c: i128,
-    d: i128,
-    sub_second: bool,
-) -> Result<i128, ChartArithErr> {
+fn mul_div_floor_q(a: i128, b: i128, c: i128, d: i128, sub_second: bool) -> Result<i128, ChartArithErr> {
     // Compute floor((a * b +/- c * d) / Q) without i128 overflow.
     if let (Some(p1), Some(p2)) = (a.checked_mul(b), c.checked_mul(d)) {
         let combined = if sub_second {
@@ -485,9 +436,11 @@ fn mul_div_floor_q(
 
 #[inline]
 fn mul_rad_q(am: i128, br: i128, bm: i128, ar: i128) -> Result<i128, ChartArithErr> {
-    if let (Some(t1), Some(t2), Some(t3)) =
-        (am.checked_mul(br), bm.checked_mul(ar), ar.checked_mul(br))
-    {
+    if let (Some(t1), Some(t2), Some(t3)) = (
+        am.checked_mul(br),
+        bm.checked_mul(ar),
+        ar.checked_mul(br),
+    ) {
         if let Some(s) = t1.checked_add(t2).and_then(|v| v.checked_add(t3)) {
             return Ok(up_i128(s, BALL_Q) + 2);
         }
@@ -511,24 +464,9 @@ pub(crate) struct Ball {
 }
 
 impl Ball {
-    pub(crate) const ZERO: Self = Self {
-        x: 0,
-        y: 0,
-        r: 0,
-        m: 1,
-    };
-    pub(crate) const ONE: Self = Self {
-        x: BALL_Q,
-        y: 0,
-        r: 0,
-        m: BALL_Q + 1,
-    };
-    pub(crate) const IMAG: Self = Self {
-        x: 0,
-        y: BALL_Q,
-        r: 0,
-        m: BALL_Q + 1,
-    };
+    pub(crate) const ZERO: Self = Self { x: 0, y: 0, r: 0, m: 1 };
+    pub(crate) const ONE: Self = Self { x: BALL_Q, y: 0, r: 0, m: BALL_Q + 1 };
+    pub(crate) const IMAG: Self = Self { x: 0, y: BALL_Q, r: 0, m: BALL_Q + 1 };
 
     pub(crate) fn new(x: i128, y: i128, r: i128) -> Result<Self, ChartArithErr> {
         let m = isqrt_sum_sq_i128(x, y)? + 1;
@@ -761,13 +699,7 @@ impl Jet1 {
     pub(crate) fn inv(self) -> Result<Self, ChartArithErr> {
         let a = self.a.inv()?;
         let d = self.d.mul(a)?.mul(a)?.neg();
-        let dd = self
-            .d
-            .mul(d)?
-            .scale(2)?
-            .add(self.dd.mul(a)?)?
-            .neg()
-            .mul(a)?;
+        let dd = self.d.mul(d)?.scale(2)?.add(self.dd.mul(a)?)?.neg().mul(a)?;
         Ok(Self { a, d, dd })
     }
 
@@ -813,7 +745,11 @@ fn center_root_exact(a: Ball, sign: i128) -> Result<[Ball; 3], ChartArithErr> {
 
     let half_p = P / 2;
     let sq3_half_p = (isqrt_u128(3 * P_U128 * P_U128) / 2) as i128;
-    let starts: [(i128, i128); 3] = [(-half_p, -sq3_half_p), (P, 0), (-half_p, sq3_half_p)];
+    let starts: [(i128, i128); 3] = [
+        (-half_p, -sq3_half_p),
+        (P, 0),
+        (-half_p, sq3_half_p),
+    ];
 
     let cmul = |u: (i128, i128), v: (i128, i128)| -> (i128, i128) {
         let re = (BigInt::from(u.0) * BigInt::from(v.0) - BigInt::from(u.1) * BigInt::from(v.1))
@@ -863,16 +799,8 @@ fn center_root_exact(a: Ball, sign: i128) -> Result<[Ball; 3], ChartArithErr> {
             }
         }
         // Round to nearest Q = P / 10.
-        let rx = if z.0 >= 0 {
-            (z.0 + 5) / 10
-        } else {
-            (z.0 - 5) / 10
-        };
-        let ry = if z.1 >= 0 {
-            (z.1 + 5) / 10
-        } else {
-            (z.1 - 5) / 10
-        };
+        let rx = if z.0 >= 0 { (z.0 + 5) / 10 } else { (z.0 - 5) / 10 };
+        let ry = if z.1 >= 0 { (z.1 + 5) / 10 } else { (z.1 - 5) / 10 };
         ans[idx] = Ball::new(rx, ry, 0)?;
     }
     Ok(ans)
@@ -927,10 +855,7 @@ fn enclosed_alpha_roots(a: Ball, sign: i128) -> Result<(Ball, [Ball; 3]), ChartA
             if ds_b.is_zero() {
                 return Err(ChartArithErr::Arith("multiple center root".to_string()));
             }
-            let next_rho = div_ceil_bigint(
-                &(&rhs * &q_big * BigInt::from(21u32)),
-                &(&ds_b * BigInt::from(20u32)),
-            );
+            let next_rho = div_ceil_bigint(&(&rhs * &q_big * BigInt::from(21u32)), &(&ds_b * BigInt::from(20u32)));
             rho = (&rho + BigInt::from(5u32)).max(next_rho);
             if rho > BigInt::from(BALL_Q / 2) {
                 return Err(ChartArithErr::Arith("root enclosure too wide".to_string()));
@@ -974,16 +899,15 @@ fn jet_roots(v: Ball, zs: &[Ball; 3], axis_d: Ball) -> Result<[Jet1; 3], ChartAr
             .mul(dz)?;
         let term2 = z.scale(6)?.sub(v.scale(2)?)?.mul(dz)?.mul(dz)?;
         let ddz = term1.sub(term2)?.div(der)?;
-        ans[idx] = Jet1 {
-            a: z,
-            d: dz,
-            dd: ddz,
-        };
+        ans[idx] = Jet1 { a: z, d: dz, dd: ddz };
     }
     Ok(ans)
 }
 
-fn alpha_normbound(zd: &[(Ball, [Ball; 3]); 2], axis: Ball) -> Result<i128, ChartArithErr> {
+fn alpha_normbound(
+    zd: &[(Ball, [Ball; 3]); 2],
+    axis: Ball,
+) -> Result<i128, ChartArithErr> {
     let w3 = Ball::w3();
     let mut aw = [[Jet1::ZERO; 3]; 2];
     for (idx, ((v, zs), sg)) in zd.iter().zip([1i128, -1i128]).enumerate() {
@@ -999,14 +923,7 @@ fn alpha_normbound(zd: &[(Ball, [Ball; 3]); 2], axis: Ball) -> Result<i128, Char
     }
     let aa = aw[0];
     let cc = aw[1];
-    let first = [
-        aa[0],
-        aa[1],
-        aa[2],
-        cc[0].conj(),
-        cc[1].conj(),
-        cc[2].conj(),
-    ];
+    let first = [aa[0], aa[1], aa[2], cc[0].conj(), cc[1].conj(), cc[2].conj()];
     let second = [
         cc[0],
         cc[1],
@@ -1038,10 +955,11 @@ fn alpha_normbound(zd: &[(Ball, [Ball; 3]); 2], axis: Ball) -> Result<i128, Char
             for s in &products {
                 let f = s[a1];
                 let g = s[a2];
-                let term =
-                    f.dd.mul(g.a.conj())?
-                        .add(f.d.mul(g.d.conj())?.scale(2)?)?
-                        .add(f.a.mul(g.dd.conj())?)?;
+                let term = f
+                    .dd
+                    .mul(g.a.conj())?
+                    .add(f.d.mul(g.d.conj())?.scale(2)?)?
+                    .add(f.a.mul(g.dd.conj())?)?;
                 d2 = d2.add(term)?;
             }
             d2 = d2.over(324)?;
@@ -1223,7 +1141,10 @@ pub(crate) fn root_pair_jet(z: Jet1, x: Jet1) -> Result<(Jet1, Jet1), ChartArith
 }
 
 /// Matches `chart/curvature_chart.py::imask` (`true` = impossible/masked, `false` = possible).
-pub(crate) fn imask_is_impossible(base: &PreparedChart, min_radius: Option<&BigRational>) -> bool {
+pub(crate) fn imask_is_impossible(
+    base: &PreparedChart,
+    min_radius: Option<&BigRational>,
+) -> bool {
     let ab = base.alpha.a;
     let bx1 = ab.x + ab.r;
     let by0 = ab.y - ab.r;
@@ -1293,9 +1214,12 @@ pub(crate) fn classify_impossible(
 fn chart_hessian_entries(args: &PreparedChart) -> Result<Vec<(usize, usize, Ball)>, ChartArithErr> {
     let w3 = Ball::w3();
     let mut rows = [[Jet1::ZERO; 3]; 2];
-    for (idx, (unit, marked, x)) in [(args.z, args.a, args.x), (args.w, args.c, args.y)]
-        .iter()
-        .enumerate()
+    for (idx, (unit, marked, x)) in [
+        (args.z, args.a, args.x),
+        (args.w, args.c, args.y),
+    ]
+    .iter()
+    .enumerate()
     {
         let (_, rminus) = root_pair_jet(*unit, *x)?;
         let coeff = [Jet1::constant(Ball::ONE), marked.conj(), rminus];
@@ -1310,14 +1234,7 @@ fn chart_hessian_entries(args: &PreparedChart) -> Result<Vec<(usize, usize, Ball
     let aa = rows[0];
     let cc = rows[1];
     let seeds = [
-        [
-            aa[0],
-            aa[1],
-            aa[2],
-            cc[0].conj(),
-            cc[1].conj(),
-            cc[2].conj(),
-        ],
+        [aa[0], aa[1], aa[2], cc[0].conj(), cc[1].conj(), cc[2].conj()],
         [
             cc[0],
             cc[1],
@@ -1447,11 +1364,7 @@ pub(crate) fn second_bound_spectral(args: &PreparedChart) -> Result<i128, ChartA
                 let l = ids[j];
                 let t = grid[k][l];
                 let tx = BigInt::from(t.x);
-                let ty = if i != j {
-                    BigInt::from(t.y)
-                } else {
-                    BigInt::zero()
-                };
+                let ty = if i != j { BigInt::from(t.y) } else { BigInt::zero() };
                 mid[i][j] = (tx.clone(), ty.clone());
                 mid[j][i] = (tx, -ty);
                 let u = t.upper();

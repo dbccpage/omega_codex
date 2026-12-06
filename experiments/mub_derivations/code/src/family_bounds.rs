@@ -28,14 +28,14 @@ mod boundary;
 mod chart;
 #[path = "family_bounds_fixed_int.rs"]
 mod fixed_int;
+#[path = "family_bounds_sample.rs"]
+pub mod sample;
 #[path = "family_bounds_gram.rs"]
 mod gram;
 #[path = "family_bounds_maximum.rs"]
 mod maximum;
 #[path = "family_bounds_minimum.rs"]
 mod minimum;
-#[path = "family_bounds_sample.rs"]
-pub mod sample;
 
 use std::fmt;
 use std::path::Path;
@@ -43,14 +43,19 @@ use std::path::Path;
 use serde::Serialize;
 
 use crate::archive_io::{
-    parse_lfs_pointer, sha256_hex, sha256_reader, ZipBytesArchive, ZipFileArchive,
+    parse_lfs_pointer, sha256_reader, sha256_hex, ZipBytesArchive,
+    ZipFileArchive,
 };
 use boundary::{
     verify_boundary_from_source, ArchiveSource, BoundaryMutations, BOUNDARY_ZIP_SHA256,
 };
 use fixed_int::format_rational;
-use maximum::{verify_family_maximum_from_source, MaximumMutations, FAMILY_MAXIMUM_ZIP_SHA256};
-use minimum::{verify_family_minimum_from_zip, MinimumMutations, FAMILY_MINIMUM_ZIP_SHA256};
+use maximum::{
+    verify_family_maximum_from_source, MaximumMutations, FAMILY_MAXIMUM_ZIP_SHA256,
+};
+use minimum::{
+    verify_family_minimum_from_zip, MinimumMutations, FAMILY_MINIMUM_ZIP_SHA256,
+};
 
 /// Exact 134-byte Git LFS v1 pointer payload for `kits/family-minimum.zip` when unhydrated.
 pub const FAMILY_MINIMUM_LFS_POINTER: &[u8] = b"version https://git-lfs.github.com/spec/v1\noid sha256:85d24b5de08aa4c99a109659e1104de1cebec942f87d9affc5815a2cc1fe26d8\nsize 184784045\n";
@@ -67,14 +72,8 @@ pub const FAMILY_MINIMUM_ARCHIVE_SHA256: &str = FAMILY_MINIMUM_ZIP_SHA256;
 #[derive(Clone, Debug, PartialEq, Eq, Serialize)]
 pub enum FamilyBoundsError {
     Io(String),
-    LfsPointerDetected {
-        oid_sha256: String,
-        declared_size: u64,
-    },
-    ArchiveDigestMismatch {
-        expected: String,
-        actual: String,
-    },
+    LfsPointerDetected { oid_sha256: String, declared_size: u64 },
+    ArchiveDigestMismatch { expected: String, actual: String },
     InvalidArchive(String),
     CertificateFailed(String),
 }
@@ -191,9 +190,8 @@ fn check_digest(actual: &str, expected: Option<&str>) -> Result<(), FamilyBounds
 /// Verify `kits/boundary.zip` on disk (checks LFS pointer, pinned SHA-256, internal
 /// `SHA256.json`, and all 5 proof stages B1-B5).
 pub fn verify_boundary_archive(path: &Path) -> Result<BoundaryReport, FamilyBoundsError> {
-    let bytes = std::fs::read(path).map_err(|err| {
-        FamilyBoundsError::Io(format!("failed reading {}: {err}", path.display()))
-    })?;
+    let bytes = std::fs::read(path)
+        .map_err(|err| FamilyBoundsError::Io(format!("failed reading {}: {err}", path.display())))?;
     verify_boundary_bytes(&bytes, Some(BOUNDARY_ARCHIVE_SHA256))
 }
 
@@ -230,9 +228,8 @@ pub fn verify_boundary_bytes(
 pub fn verify_family_maximum_archive(
     path: &Path,
 ) -> Result<FamilyMaximumReport, FamilyBoundsError> {
-    let bytes = std::fs::read(path).map_err(|err| {
-        FamilyBoundsError::Io(format!("failed reading {}: {err}", path.display()))
-    })?;
+    let bytes = std::fs::read(path)
+        .map_err(|err| FamilyBoundsError::Io(format!("failed reading {}: {err}", path.display())))?;
     verify_family_maximum_bytes(&bytes, Some(FAMILY_MAXIMUM_ARCHIVE_SHA256))
 }
 
@@ -282,8 +279,7 @@ pub fn verify_family_minimum_archive_with_digest(
     expected_sha256: Option<&str>,
 ) -> Result<FamilyMinimumReport, FamilyBoundsError> {
     use std::io::Read;
-    let io_error =
-        |err: std::io::Error| FamilyBoundsError::Io(format!("{}: {err}", path.display()));
+    let io_error = |err: std::io::Error| FamilyBoundsError::Io(format!("{}: {err}", path.display()));
     let mut file = std::fs::File::open(path).map_err(io_error)?;
     if file.metadata().map_err(io_error)?.len() <= 1024 {
         let mut bytes = Vec::new();
@@ -292,8 +288,7 @@ pub fn verify_family_minimum_archive_with_digest(
     }
     let actual_sha = sha256_reader(&mut file).map_err(FamilyBoundsError::Io)?;
     check_digest(&actual_sha, expected_sha256)?;
-    let archive =
-        ZipFileArchive::from_file(file, path).map_err(FamilyBoundsError::InvalidArchive)?;
+    let archive = ZipFileArchive::from_file(file, path).map_err(FamilyBoundsError::InvalidArchive)?;
     minimum_report(&archive, actual_sha)
 }
 
@@ -442,10 +437,8 @@ mod tests {
     #[test]
     fn minimum_bytes_replays_members_after_zip_validation() {
         let bytes = std::fs::read(kits_dir().join("boundary.zip")).unwrap();
-        assert!(matches!(
-            verify_family_minimum_bytes(&bytes, None),
-            Err(FamilyBoundsError::CertificateFailed(_))
-        ));
+        assert!(matches!(verify_family_minimum_bytes(&bytes, None),
+            Err(FamilyBoundsError::CertificateFailed(_))));
     }
 
     #[test]
@@ -456,10 +449,7 @@ mod tests {
         bytes[last] ^= 0x01;
         let err = verify_boundary_bytes(&bytes, Some(BOUNDARY_ARCHIVE_SHA256))
             .expect_err("1-byte flip must fail digest check");
-        assert!(matches!(
-            err,
-            FamilyBoundsError::ArchiveDigestMismatch { .. }
-        ));
+        assert!(matches!(err, FamilyBoundsError::ArchiveDigestMismatch { .. }));
 
         let max_path = kits_dir().join("family-maximum.zip");
         let mut max_bytes = std::fs::read(&max_path).expect("read family-maximum.zip");
@@ -513,20 +503,14 @@ mod tests {
             },
         )
         .expect_err("perturbed cell-0 diagonal must fail certify_pd");
-        assert!(
-            err_pd.contains("nonpositive pivot"),
-            "unexpected err: {err_pd}"
-        );
+        assert!(err_pd.contains("nonpositive pivot"), "unexpected err: {err_pd}");
 
         // NC-B2: Tighten local cap radius to 300/10000 (< tangent ~0.03164) -> fails tangent < cap
         let err_cap = verify_boundary_from_source(
             &archive,
             false,
             &BoundaryMutations {
-                override_cap_radius: Some(BigRational::new(
-                    BigInt::from(300),
-                    BigInt::from(10_000),
-                )),
+                override_cap_radius: Some(BigRational::new(BigInt::from(300), BigInt::from(10_000))),
                 ..Default::default()
             },
         )
@@ -543,10 +527,7 @@ mod tests {
             },
         )
         .expect_err("dropped orbit ray must fail 12-ray check");
-        assert!(
-            err_orb.contains("12 distinct orbit rays"),
-            "unexpected err: {err_orb}"
-        );
+        assert!(err_orb.contains("12 distinct orbit rays"), "unexpected err: {err_orb}");
     }
 
     #[test]
@@ -594,10 +575,7 @@ mod tests {
             },
         )
         .expect_err("dropped witness leaf must fail quadtree completeness");
-        assert!(
-            err_leaf.contains("uncovered quadtree cell"),
-            "unexpected err: {err_leaf}"
-        );
+        assert!(err_leaf.contains("uncovered quadtree cell"), "unexpected err: {err_leaf}");
 
         // NC-M2: Perturb 1 entry of tip factor.json.gz -> lowers L and breaks Stage M4 gap check
         let err_fac = verify_family_maximum_from_source(
@@ -624,10 +602,7 @@ mod tests {
             },
         )
         .expect_err("corrupted symmetry permutation must fail");
-        assert!(
-            err_sym.contains("symmetry_exact"),
-            "unexpected err: {err_sym}"
-        );
+        assert!(err_sym.contains("symmetry_exact"), "unexpected err: {err_sym}");
 
         // NC-M4: Inflate moving-tip energy by 2/10^14 (pushes E - L = 4.682e-13 > 46/10^14)
         // -> fails Stage M4 exterior gap inequality E - L < e
@@ -635,10 +610,7 @@ mod tests {
             &archive,
             false,
             &MaximumMutations {
-                inflate_tip_energy: Some(BigRational::new(
-                    BigInt::from(2),
-                    BigInt::from(10u64).pow(14),
-                )),
+                inflate_tip_energy: Some(BigRational::new(BigInt::from(2), BigInt::from(10u64).pow(14))),
                 ..Default::default()
             },
         )
@@ -650,11 +622,7 @@ mod tests {
     fn read_process_vm_hwm() -> Option<String> {
         std::fs::read_to_string("/proc/self/status")
             .ok()
-            .and_then(|s| {
-                s.lines()
-                    .find(|l| l.starts_with("VmHWM:"))
-                    .map(str::to_string)
-            })
+            .and_then(|s| s.lines().find(|l| l.starts_with("VmHWM:")).map(str::to_string))
     }
 
     #[cfg(not(target_os = "linux"))]
@@ -705,10 +673,7 @@ mod tests {
             Some((0, 0, 1_000_000_000_000)),
         )
         .expect_err("perturbed chart factor.json.gz must fail");
-        assert!(
-            err_vfac.contains("replayed lower"),
-            "unexpected err: {err_vfac}"
-        );
+        assert!(err_vfac.contains("replayed lower"), "unexpected err: {err_vfac}");
 
         // NC-F2: Move 1 terminal open cell of outer-65536.json outside [-1/5000, +1/5000]^2
         let o65_raw = archive
@@ -733,10 +698,7 @@ mod tests {
         cells[0].0 = 20; // 20/65536 > 1/5000
         let err_term = verify_terminal_open_cells(&cells)
             .expect_err("terminal cell outside [-1/5000, +1/5000]^2 must fail");
-        assert!(
-            err_term.contains("outside [-1/5000, +1/5000]^2"),
-            "unexpected err: {err_term}"
-        );
+        assert!(err_term.contains("outside [-1/5000, +1/5000]^2"), "unexpected err: {err_term}");
 
         // NC-F3: Tamper inner-disk node (0, 0) lower below TARGET -> verify_disk fails 49/64
         let idx_raw = archive

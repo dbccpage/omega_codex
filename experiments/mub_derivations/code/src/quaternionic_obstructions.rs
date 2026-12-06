@@ -120,11 +120,7 @@ pub(crate) fn bareiss_invert_bigint_matrix(
         let mut r = Vec::with_capacity(2 * n);
         r.extend(row.iter().cloned());
         for j in 0..n {
-            r.push(if i == j {
-                BigInt::one()
-            } else {
-                BigInt::zero()
-            });
+            r.push(if i == j { BigInt::one() } else { BigInt::zero() });
         }
         aug.push(r);
     }
@@ -516,22 +512,10 @@ pub(crate) fn inner_numerator_center(
             x.checked_sub(y)
                 .ok_or("Overflow: i128 sub in inner_numerator_center")
         };
-        let t0 = cadd(
-            cadd(cmul(a, e)?, cmul(b, f)?)?,
-            cadd(cmul(c, g)?, cmul(d, h)?)?,
-        )?;
-        let t1 = cadd(
-            csub(csub(cmul(a, f)?, cmul(b, e)?)?, cmul(c, h)?)?,
-            cmul(d, g)?,
-        )?;
-        let t2 = csub(
-            csub(cadd(cmul(a, g)?, cmul(b, h)?)?, cmul(c, e)?)?,
-            cmul(d, f)?,
-        )?;
-        let t3 = csub(
-            cadd(csub(cmul(a, h)?, cmul(b, g)?)?, cmul(c, f)?)?,
-            cmul(d, e)?,
-        )?;
+        let t0 = cadd(cadd(cmul(a, e)?, cmul(b, f)?)?, cadd(cmul(c, g)?, cmul(d, h)?)?)?;
+        let t1 = cadd(csub(csub(cmul(a, f)?, cmul(b, e)?)?, cmul(c, h)?)?, cmul(d, g)?)?;
+        let t2 = csub(csub(cadd(cmul(a, g)?, cmul(b, h)?)?, cmul(c, e)?)?, cmul(d, f)?)?;
+        let t3 = csub(cadd(csub(cmul(a, h)?, cmul(b, g)?)?, cmul(c, f)?)?, cmul(d, e)?)?;
         ans[0] = ans[0]
             .checked_add(t0)
             .ok_or("Overflow: i128 add in inner_numerator_center ans[0]")?;
@@ -624,9 +608,9 @@ pub(crate) fn screen_upper_graph(
             let comp = inner_numerator_center(&centers[i], &centers[j], scale)?;
             let mut m: i128 = 0;
             for &v in &comp {
-                let av = v
-                    .checked_abs()
-                    .ok_or_else(|| "Overflow: i128::MIN in screen_upper_graph".to_string())?;
+                let av = v.checked_abs().ok_or_else(|| {
+                    "Overflow: i128::MIN in screen_upper_graph".to_string()
+                })?;
                 if av > m {
                     m = av;
                 }
@@ -769,10 +753,7 @@ impl Z24Int {
 
     pub fn as_integer(self) -> Result<i64, String> {
         if self.0[1..].iter().any(|&v| v != 0) {
-            return Err(format!(
-                "expected rational integer in Z24Int, got {:?}",
-                self.0
-            ));
+            return Err(format!("expected rational integer in Z24Int, got {:?}", self.0));
         }
         Ok(self.0[0])
     }
@@ -850,10 +831,7 @@ impl Box24 {
 
     pub fn from_int(v: i64) -> Self {
         let x = BigInt::from(v) * Self::scale();
-        Self {
-            lo: x.clone(),
-            hi: x,
-        }
+        Self { lo: x.clone(), hi: x }
     }
 
     pub fn from_rational(r: &BigRational) -> Result<Self, String> {
@@ -898,10 +876,7 @@ impl Box24 {
 
     pub fn reciprocal(&self) -> Result<Self, String> {
         if !self.lo.is_positive() {
-            return Err(format!(
-                "Box24::reciprocal requires lo > 0, got {}",
-                self.lo
-            ));
+            return Err(format!("Box24::reciprocal requires lo > 0, got {}", self.lo));
         }
         let s2 = Self::scale_sq();
         Ok(Self {
@@ -1056,7 +1031,8 @@ pub(crate) fn axrows_box24(x: &[[Box24; 4]; 6]) -> Vec<Vec<Box24>> {
 /// Resolve the repository's `One_equator_three_axes_verification` directory for tests.
 #[cfg(test)]
 pub(crate) fn verification_package_root() -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../kits/one-equator-three-axes")
+    PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+        .join("../../../kits/one-equator-three-axes")
 }
 
 #[cfg(test)]
@@ -1104,8 +1080,8 @@ mod tests {
         assert_eq!(comp, [0, i128::MIN, 0, 0]);
 
         let radius = BigRational::new(BigInt::one(), pow10_bigint(9));
-        let err =
-            screen_upper_graph(&[left, right], CENTER_SCALE_I64, &radius, 100_000_000).unwrap_err();
+        let err = screen_upper_graph(&[left, right], CENTER_SCALE_I64, &radius, 100_000_000)
+            .unwrap_err();
         assert!(
             err.contains("Overflow"),
             "expected Overflow on Witness B in screen_upper_graph, got: {err}"
@@ -1126,8 +1102,8 @@ mod tests {
             );
         }
 
-        let err =
-            screen_upper_graph(&centers, CENTER_SCALE_I64, &neg_radius, 100_000_000).unwrap_err();
+        let err = screen_upper_graph(&centers, CENTER_SCALE_I64, &neg_radius, 100_000_000)
+            .unwrap_err();
         assert!(
             err.contains("InvalidParameter"),
             "expected InvalidParameter for negative radius, got: {err}"
@@ -1145,9 +1121,15 @@ mod tests {
         let constraints = quartet_constraints_zsqrt3();
         let root_scale = pow10_bigint(50);
         let root_lo = (BigInt::from(3) * &root_scale * &root_scale).sqrt();
-        let err =
-            krawczyk_contract_center(&centers[0], 0, &radius, &constraints, &root_scale, &root_lo)
-                .unwrap_err();
+        let err = krawczyk_contract_center(
+            &centers[0],
+            0,
+            &radius,
+            &constraints,
+            &root_scale,
+            &root_lo,
+        )
+        .unwrap_err();
         assert!(
             err.contains("InvalidParameter"),
             "expected InvalidParameter for krawczyk scale=0, got: {err}"

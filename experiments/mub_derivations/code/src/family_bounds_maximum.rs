@@ -107,11 +107,7 @@ fn div_floor_i64(a: i64, b: i64) -> i64 {
     debug_assert!(b > 0);
     let q = a / b;
     let r = a % b;
-    if r < 0 {
-        q - 1
-    } else {
-        q
-    }
+    if r < 0 { q - 1 } else { q }
 }
 
 // ---------------------------------------------------------------------------
@@ -308,7 +304,9 @@ fn parse_peak_witnesses(raw: &[u8]) -> Result<Vec<WitnessLeaf>, String> {
     Ok(out)
 }
 
-fn verify_stage_m1(leaves: &[WitnessLeaf]) -> Result<(BigRational, usize, usize), String> {
+fn verify_stage_m1(
+    leaves: &[WitnessLeaf],
+) -> Result<(BigRational, usize, usize), String> {
     let mut initial_roots = Vec::with_capacity(49);
     for i in -5..2i64 {
         for j in -5..2i64 {
@@ -359,8 +357,9 @@ fn verify_stage_m1(leaves: &[WitnessLeaf]) -> Result<(BigRational, usize, usize)
         .unwrap_or(1)
         .min(4);
     let corner_next = AtomicUsize::new(0);
-    let corner_out: Vec<Mutex<Option<Result<[[ScaleZ; 6]; 18], String>>>> =
-        (0..corners_vec.len()).map(|_| Mutex::new(None)).collect();
+    let corner_out: Vec<Mutex<Option<Result<[[ScaleZ; 6]; 18], String>>>> = (0..corners_vec.len())
+        .map(|_| Mutex::new(None))
+        .collect();
     std::thread::scope(|s| {
         for _ in 0..workers {
             s.spawn(|| loop {
@@ -377,10 +376,7 @@ fn verify_stage_m1(leaves: &[WitnessLeaf]) -> Result<(BigRational, usize, usize)
     let mut corner_map: HashMap<(BigRational, BigRational), [[ScaleZ; 6]; 18]> =
         HashMap::with_capacity(corners_vec.len());
     for (idx, slot) in corner_out.into_iter().enumerate() {
-        let rays = slot
-            .into_inner()
-            .expect("unlock")
-            .ok_or("missing corner")??;
+        let rays = slot.into_inner().expect("unlock").ok_or("missing corner")??;
         corner_map.insert(corners_vec[idx].clone(), rays);
     }
 
@@ -388,8 +384,9 @@ fn verify_stage_m1(leaves: &[WitnessLeaf]) -> Result<(BigRational, usize, usize)
     let root_jobs: Vec<((i64, i64, i64), BTreeMap<(i64, i64, i64), usize>)> =
         groups.into_iter().collect();
     let job_next = AtomicUsize::new(0);
-    let job_out: Vec<Mutex<Option<Result<(BigRational, usize), String>>>> =
-        (0..root_jobs.len()).map(|_| Mutex::new(None)).collect();
+    let job_out: Vec<Mutex<Option<Result<(BigRational, usize), String>>>> = (0..root_jobs.len())
+        .map(|_| Mutex::new(None))
+        .collect();
     let eight_q = BigInt::from(8i128 * BALL_Q);
 
     std::thread::scope(|s| {
@@ -436,7 +433,9 @@ fn verify_stage_m1(leaves: &[WitnessLeaf]) -> Result<(BigRational, usize, usize)
                                 * BigRational::new(BigInt::from(curv.0 + curv.1), eight_q.clone());
                             let val = max_cap + interp;
                             if val != leaf.bound {
-                                return Err(format!("peak-witness bound mismatch on cell {c:?}"));
+                                return Err(format!(
+                                    "peak-witness bound mismatch on cell {c:?}"
+                                ));
                             }
                             if val > largest {
                                 largest = val;
@@ -467,10 +466,7 @@ fn verify_stage_m1(leaves: &[WitnessLeaf]) -> Result<(BigRational, usize, usize)
     let mut global_max = BigRational::zero();
     let mut total_seen = 0usize;
     for slot in job_out {
-        let (m, cnt) = slot
-            .into_inner()
-            .expect("unlock")
-            .ok_or("missing M1 job")??;
+        let (m, cnt) = slot.into_inner().expect("unlock").ok_or("missing M1 job")??;
         if m > global_max {
             global_max = m;
         }
@@ -1260,14 +1256,12 @@ fn verify_moving_caps_germ(tip_rays: &[[ScaleZ; 6]; 18]) -> Result<(), String> {
                     if !nearzero(frame[r][0][c] - tip_rays[r][c]) {
                         return Err("moving_caps germ frame value mismatch".to_string());
                     }
-                    if !nearzero(
-                        frame[r][1][c] - ScaleZ::from_int(sp as i128, 0) * nominal[r][1][c],
-                    ) {
+                    if !nearzero(frame[r][1][c] - ScaleZ::from_int(sp as i128, 0) * nominal[r][1][c])
+                    {
                         return Err("moving_caps germ du sign flip mismatch".to_string());
                     }
-                    if !nearzero(
-                        frame[r][2][c] - ScaleZ::from_int(sm as i128, 0) * nominal[r][2][c],
-                    ) {
+                    if !nearzero(frame[r][2][c] - ScaleZ::from_int(sm as i128, 0) * nominal[r][2][c])
+                    {
                         return Err("moving_caps germ dv sign flip mismatch".to_string());
                     }
                 }
@@ -1340,8 +1334,9 @@ fn envelope_hess_branch(
             (&mut auv_sum, (0, 1)),
             (&mut avv_sum, (1, 1)),
         ] {
-            let term =
-                two * (pa[i] * pa[j] + two * p * (der[i].conj() * der[j] + v.conj() * sec[i][j]).r);
+            let term = two
+                * (pa[i] * pa[j]
+                    + two * p * (der[i].conj() * der[j] + v.conj() * sec[i][j]).r);
             *slot = *slot + term;
         }
     }
@@ -1442,8 +1437,14 @@ fn verify_stage_m6_moving_hessian(
                             ys[i] = sa * y[i];
                             zs[i] = sb * z[i];
                         }
-                        let h =
-                            envelope_hess_branch(&branch_frames[b_idx], x, &ys, &zs, rad, delta)?;
+                        let h = envelope_hess_branch(
+                            &branch_frames[b_idx],
+                            x,
+                            &ys,
+                            &zs,
+                            rad,
+                            delta,
+                        )?;
                         for k in 0..3 {
                             sum_h[k] = sum_h[k] + h[k];
                         }
@@ -1651,11 +1652,7 @@ fn field8_tip_bases() -> Result<Vec<[Field8; 6]>, String> {
         for i in 0..6 {
             col[i] = if i < 3 {
                 let idx = (v + 3 - i) % 3;
-                if j < 3 {
-                    a[idx].clone()
-                } else {
-                    c[idx].clone()
-                }
+                if j < 3 { a[idx].clone() } else { c[idx].clone() }
             } else {
                 let idx = (i + 3 - v) % 3;
                 if j < 3 {
@@ -1702,7 +1699,8 @@ fn verify_field8_symmetry(g: &SymmetryAction, b_rays: &[[Field8; 6]]) -> Result<
     let b_tar = &b_rays[base_off..base_off + 6];
     let mut phase: [Field8; 6] = std::array::from_fn(|_| Field8::zero());
     for k in 0..6 {
-        phase[k] = field8_dot(&b_tar[k], &b_rays[g.target_ray]).mul(&b_rays[6][g.perm[k]].conj());
+        phase[k] = field8_dot(&b_tar[k], &b_rays[g.target_ray])
+            .mul(&b_rays[6][g.perm[k]].conj());
     }
     let norm0 = phase[0].mul(&phase[0].conj());
     if norm0.is_zero() {
@@ -1853,9 +1851,7 @@ fn verify_stage_m7_symmetry_and_height(
         }
         let bound = BigRational::new(&s_big - minover.to_bigint(), s_big.clone());
         if bound >= tol_1e12 {
-            return Err(format!(
-                "symmetry_exact cap_images distance {bound} >= 10^-12"
-            ));
+            return Err(format!("symmetry_exact cap_images distance {bound} >= 10^-12"));
         }
 
         selected_perms.push(g.rays);
@@ -1938,7 +1934,8 @@ fn verify_stage_m7_symmetry_and_height(
     }
 
     // tip_height.py: exact interval Newton on cap 0 -> 37-digit outward enclosure of 100 E_+
-    let (c0_vec, tan0) = build_householder_tangent(&centers[0], scale_den, newton_prop0.pivot)?;
+    let (c0_vec, tan0) =
+        build_householder_tangent(&centers[0], scale_den, newton_prop0.pivot)?;
     let mut coords: Vec<(ScaleZ, [ScaleZ; 10])> = Vec::with_capacity(18);
     for row in tip_rays {
         let mut t_dots = [ScaleZ::ZERO; 10];
@@ -2038,13 +2035,7 @@ fn verify_stage_m7_symmetry_and_height(
         let frac_part = v % &grid37;
         format!("{int_part}.{:0>37}", frac_part.to_string())
     };
-    Ok((
-        gen_count,
-        diameter,
-        floor_lo,
-        floor_hi,
-        [fmt37(&lp), fmt37(&up)],
-    ))
+    Ok((gen_count, diameter, floor_lo, floor_hi, [fmt37(&lp), fmt37(&up)]))
 }
 
 // ---------------------------------------------------------------------------
@@ -2080,9 +2071,8 @@ pub(crate) fn verify_family_maximum_from_source<A: ArchiveSource>(
     let (u_peak, rows_squares, spectral_squares) = verify_stage_m1(&leaves)?;
 
     // Stage M2: Algebraic tip & exact-tip-tight factor replay
-    let tip_factor_raw = archive.read_member(&format!(
-        "{base}/exact-tip-tight/vertices/0-1_0-1/factor.json.gz"
-    ))?;
+    let tip_factor_raw =
+        archive.read_member(&format!("{base}/exact-tip-tight/vertices/0-1_0-1/factor.json.gz"))?;
     let tip_factor = replay_factor_gz_bytes(
         &tip_factor_raw,
         |u, v| {
@@ -2212,10 +2202,7 @@ pub(crate) fn verify_family_maximum_from_source<A: ArchiveSource>(
         && iso_margin.is_positive()
         && &iso_margin * &iso_margin > BigRational::from_integer(BigInt::from(6));
     if !strictly_below_isolated_wall {
-        return Err(
-            "Stage M3 continuous family upper bound not strictly below isolated T0 wall"
-                .to_string(),
-        );
+        return Err("Stage M3 continuous family upper bound not strictly below isolated T0 wall".to_string());
     }
 
     // Parse shared tip-equality assets (`observed-rays.json`, `exterior-proposal.json`, `newton-proposals.json`, `slopes.json`, `symmetry-proposals.json`)
@@ -2348,21 +2335,16 @@ pub(crate) fn verify_family_maximum_from_source<A: ArchiveSource>(
         });
     }
 
-    let (
-        unitary_generators,
-        unitary_orbit_diameter,
-        tip_height_lower,
-        tip_height_upper,
-        tip_percent_outward,
-    ) = verify_stage_m7_symmetry_and_height(
-        &obs_centers,
-        obs_scale,
-        &sym_actions,
-        &newton_props[0],
-        &tip_rays,
-        &newton_rad,
-        mutations.corrupt_symmetry_perm,
-    )?;
+    let (unitary_generators, unitary_orbit_diameter, tip_height_lower, tip_height_upper, tip_percent_outward) =
+        verify_stage_m7_symmetry_and_height(
+            &obs_centers,
+            obs_scale,
+            &sym_actions,
+            &newton_props[0],
+            &tip_rays,
+            &newton_rad,
+            mutations.corrupt_symmetry_perm,
+        )?;
 
     // Final cross-checks matching replay_equality.py!
     let hundred = BigRational::from_integer(BigInt::from(100));

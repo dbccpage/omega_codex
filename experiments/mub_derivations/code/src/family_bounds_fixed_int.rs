@@ -25,7 +25,12 @@ pub(crate) const SCALE_LIMBS: [u64; 3] = [
 ];
 
 /// `S = 10^55` as `U256`.
-pub(crate) const SCALE_U256: U256 = U256([SCALE_LIMBS[0], SCALE_LIMBS[1], SCALE_LIMBS[2], 0]);
+pub(crate) const SCALE_U256: U256 = U256([
+    SCALE_LIMBS[0],
+    SCALE_LIMBS[1],
+    SCALE_LIMBS[2],
+    0,
+]);
 
 /// `S^2 = 10^110` in little-endian 64-bit limbs (`6` limbs).
 pub(crate) const SCALE_SQ_LIMBS: [u64; 6] = [
@@ -307,7 +312,8 @@ pub(crate) fn div_rem_limbs(num: &[u64], den: &[u64]) -> ([u64; 8], bool) {
             (num_hi / vn_top, num_hi % vn_top)
         };
 
-        while rhat < (1u128 << 64) && qhat * vn_next > ((rhat << 64) | (un[j + d_len - 2] as u128))
+        while rhat < (1u128 << 64)
+            && qhat * vn_next > ((rhat << 64) | (un[j + d_len - 2] as u128))
         {
             qhat -= 1;
             rhat += vn_top;
@@ -899,7 +905,10 @@ impl ScaleZ {
 
     #[inline]
     pub(crate) fn from_re(r: ScaleR) -> Self {
-        Self { r, i: ScaleR::ZERO }
+        Self {
+            r,
+            i: ScaleR::ZERO,
+        }
     }
 
     #[inline]
@@ -1022,9 +1031,7 @@ pub(crate) fn norm2_z(a: &[ScaleZ]) -> ScaleR {
 
 pub(crate) fn omega_roots() -> Result<[ScaleZ; 3], String> {
     let half = ScaleR::from_int(1).checked_div(ScaleR::from_int(2))?;
-    let rt3_half = ScaleR::from_int(3)
-        .sqrt()?
-        .checked_div(ScaleR::from_int(2))?;
+    let rt3_half = ScaleR::from_int(3).sqrt()?.checked_div(ScaleR::from_int(2))?;
     let omega = ScaleZ::new(-half, rt3_half);
     Ok([ScaleZ::ONE, omega, omega.conj()])
 }
@@ -1401,47 +1408,19 @@ pub(crate) const JET3_POWERS: [(usize, usize); 10] = [
 
 const JET3_CONVOL: &[(usize, usize, usize)] = &[
     // i=0 (0,0)
-    (0, 0, 0),
-    (0, 1, 1),
-    (0, 2, 2),
-    (0, 3, 3),
-    (0, 4, 4),
-    (0, 5, 5),
-    (0, 6, 6),
-    (0, 7, 7),
-    (0, 8, 8),
-    (0, 9, 9),
+    (0, 0, 0), (0, 1, 1), (0, 2, 2), (0, 3, 3), (0, 4, 4), (0, 5, 5), (0, 6, 6), (0, 7, 7), (0, 8, 8), (0, 9, 9),
     // i=1 (1,0)
-    (1, 0, 1),
-    (1, 1, 3),
-    (1, 2, 4),
-    (1, 3, 6),
-    (1, 4, 7),
-    (1, 5, 8),
+    (1, 0, 1), (1, 1, 3), (1, 2, 4), (1, 3, 6), (1, 4, 7), (1, 5, 8),
     // i=2 (0,1)
-    (2, 0, 2),
-    (2, 1, 4),
-    (2, 2, 5),
-    (2, 3, 7),
-    (2, 4, 8),
-    (2, 5, 9),
+    (2, 0, 2), (2, 1, 4), (2, 2, 5), (2, 3, 7), (2, 4, 8), (2, 5, 9),
     // i=3 (2,0)
-    (3, 0, 3),
-    (3, 1, 6),
-    (3, 2, 7),
+    (3, 0, 3), (3, 1, 6), (3, 2, 7),
     // i=4 (1,1)
-    (4, 0, 4),
-    (4, 1, 7),
-    (4, 2, 8),
+    (4, 0, 4), (4, 1, 7), (4, 2, 8),
     // i=5 (0,2)
-    (5, 0, 5),
-    (5, 1, 8),
-    (5, 2, 9),
+    (5, 0, 5), (5, 1, 8), (5, 2, 9),
     // i=6..9
-    (6, 0, 6),
-    (7, 0, 7),
-    (8, 0, 8),
-    (9, 0, 9),
+    (6, 0, 6), (7, 0, 7), (8, 0, 8), (9, 0, 9),
 ];
 
 impl Jet3 {
@@ -1534,14 +1513,16 @@ impl Jet3 {
             -1 => (one - x + x2 - x3).div_real(n),
             1 => {
                 let s = n.sqrt()?;
-                let term = one + x.div_real(ScaleR::from_int(2))?
+                let term = one
+                    + x.div_real(ScaleR::from_int(2))?
                     - x2.div_real(ScaleR::from_int(8))?
                     + x3.div_real(ScaleR::from_int(16))?;
                 Ok(term.scale(ScaleZ::from_re(s)))
             }
             -2 => {
                 let s = n.sqrt()?;
-                let term = one - x.div_real(ScaleR::from_int(2))?
+                let term = one
+                    - x.div_real(ScaleR::from_int(2))?
                     + x2.scale(ScaleZ::from_int(3, 0))
                         .div_real(ScaleR::from_int(8))?
                     - x3.scale(ScaleZ::from_int(5, 0))

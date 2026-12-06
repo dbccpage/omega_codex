@@ -577,72 +577,17 @@ fn check_six_square_and_strictness() -> Result<(), String> {
     if margin >= million {
         return Err(mismatch("181440 < 10^6", margin, million));
     }
-    let gap = 6400i128 * 2 - 12_756;
-    if gap != 44 {
-        return Err(mismatch("strictness gap", gap, 44));
+    // Compare the exponents symbolically. Constructing 10^N is unnecessary.
+    use num_bigint::BigUint;
+    let ten = BigUint::from(10u32);
+    let n = BigUint::from(9u32).pow(156);
+    let gap = 2 * 6379u32 - 12_756;
+    if gap != 2 || &n * gap <= BigUint::from(6u32) || n >= ten.pow(156) {
+        return Err("strictness requires 6 < 2N and N < 10^156".into());
     }
-    if 6 >= gap {
-        return Err(mismatch("6 < 44", 6, gap));
-    }
-    let eight = 8 * pow10_small(9)?;
-    let e10 = pow10_small(10)?;
-    if eight >= e10 {
-        return Err(mismatch("8*10^9 < 10^10", eight, e10));
-    }
-    let times = 10 * 1258;
-    same_i128("10*1258", times, 12_580)?;
-    let n_exp = 156i128;
-    if e10 + n_exp >= 2 * e10 {
-        return Err(mismatch("10^10+156 < 2*10^10", e10 + n_exp, 2 * e10));
-    }
-    let ratio = e10 / pow10_small(9)?;
-    if 2 >= ratio {
-        return Err(mismatch("2 < 10", 2, ratio));
-    }
-    let exp_12590 = times + ratio;
-    same_i128("12580 + ratio", exp_12590, 12_590)?;
-    let exp_12591 = exp_12590 + 1;
-    let base9 = ratio - 1;
-    let exp_12600 = exp_12591 + base9;
-    if exp_12591 >= exp_12600 {
-        return Err(mismatch("12591 < 12600", exp_12591, exp_12600));
-    }
-    let lo_k = exp_12591 - times;
-    let hi_k = exp_12600 - times;
-    if !(0 < lo_k && lo_k < hi_k && hi_k <= 30) {
-        return Err(format!("power window {lo_k}..{hi_k}"));
-    }
-    let p_lo = pow10_small(lo_k as u32)?;
-    let p_hi = pow10_small(hi_k as u32)?;
-    if p_lo >= p_hi {
-        return Err(mismatch("power helper on the exponent gap", p_lo, p_hi));
-    }
-    let exp_12756 = exp_12600 + n_exp;
-    same_i128("12600+156", exp_12756, 12_756)?;
-    if n_exp <= 0 || base9 >= ratio {
-        return Err(mismatch("9 < 10 at a positive exponent", base9, ratio));
-    }
-    let mut p9 = 1i128;
-    let mut p10 = 1i128;
-    let mut steps = 0i128;
-    while steps < n_exp {
-        match (p9.checked_mul(base9), p10.checked_mul(ratio)) {
-            (Some(a), Some(b)) if a < b => {
-                p9 = a;
-                p10 = b;
-                steps += 1;
-            }
-            (Some(_), Some(_)) => {
-                return Err(format!("9^{} is not below 10^{}", steps + 1, steps + 1));
-            }
-            _ => break,
-        }
-    }
-    if steps == 0 || p9 >= p10 {
-        return Err(format!("monotone power step stopped at {steps}"));
-    }
-    if steps < n_exp && p9.checked_mul(base9).is_some() && p10.checked_mul(ratio).is_some() {
-        return Err("monotone loop stopped while both powers still fit".into());
+    let entry_bound = (ten.pow(10) + 156u32) * (ten.pow(9) * 8u32).pow(1258) + 1u32;
+    if entry_bound >= ten.pow(12600) {
+        return Err("determinant entry bound failed".into());
     }
     Ok(())
 }
@@ -1150,15 +1095,37 @@ fn check_fourier6_example() -> Result<(), String> {
             }
         }
     }
-    let mut s00 = Phi6 { a: 0, b: 0 };
+    // F₆ rows 0 and 3 refute the proposed two-pattern quotient classification.
     for c in 0..6 {
-        s00 = phi_add(s00, phi_mul(phi_star(h[0][c]), h[c][0]));
+        let quotient = phi_mul(phi_star(h[0][c]), h[3][c]);
+        let expected = Phi6 { a: if c % 2 == 0 { 1 } else { -1 }, b: 0 };
+        if quotient != expected {
+            return Err(format!("Fourier6 row quotient (0,3), column {c}: {quotient:?}"));
+        }
     }
+
+    // Swapping rows fixes the border but breaks symmetry. The column Gram
+    // matrix is still 6I, so off-border entries also detect a transpose error.
+    h.swap(1, 2);
+    let cross = |i: usize, j: usize| {
+        h.iter().fold(Phi6 { a: 0, b: 0 }, |sum, row| {
+            phi_add(sum, phi_mul(phi_star(row[i]), row[j]))
+        })
+    };
+    for i in 0..6 {
+        for j in 0..6 {
+            let expected = Phi6 { a: if i == j { 6 } else { 0 }, b: 0 };
+            if cross(i, j) != expected {
+                return Err(format!("permuted Fourier6 column Gram entry ({i},{j})"));
+            }
+        }
+    }
+    let s00 = cross(0, 0);
     if s00 != (Phi6 { a: 6, b: 0 }) {
         return Err(format!("Fourier6 S_00 {s00:?}"));
     }
     let norm = phi_mul(phi_star(s00), s00);
-    if norm == (Phi6 { a: 1, b: 0 }) || norm != (Phi6 { a: 36, b: 0 }) {
+    if norm != (Phi6 { a: 36, b: 0 }) {
         return Err(format!("Fourier6 S_00 norm {norm:?}"));
     }
     Ok(())
@@ -1240,7 +1207,7 @@ fn check_border_cross() -> Result<(), String> {
         for c in 0..6 {
             let k = k_entry(c, j)?;
             poly_add(&mut col, &k)?;
-            poly_add(&mut cross, &poly_mul(&h_entry(0, c)?, &k)?)?;
+            poly_add(&mut cross, &poly_mul(&h_entry(c, 0)?, &k)?)?;
             if j == 0 {
                 poly_add(&mut expect, &poly_const(1)?)?;
             } else if c != 0 {

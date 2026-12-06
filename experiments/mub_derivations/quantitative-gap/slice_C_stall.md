@@ -1,42 +1,28 @@
-# Slice C stall at C2
+# Slice C. Conditional gap and a counterexample to C2
 
-C2 is not proved. C3, C4, and C5 were not started. No numerical search was run, and no exact algebraic counterexample was produced.
+**Statement.** The proposed C2 classification of row quotients of every dephased order-six complex Hadamard fails for the order-six Fourier matrix. The independent clock-extraction question for exact MUB triples remains open.
 
-## Unresolved statement
+**Holds on (terms).** Write the unnormalized matrix as $H_{rc}=\zeta^{rc}$ for $0\le r,c<6$, with $\zeta=e^{2\pi i/6}$. Its first row and column are one, and $H^*H=HH^*=6I$ by the finite geometric sum. For distinct rows the quotient at column $c$ is $\overline{H_{rc}}H_{sc}$.
 
-Slice C, Section 2, lines 83–97. Let H be a dephased 6×6 complex Hadamard. For every pair of distinct rows r ≠ s, the quotient tuple u_c = conj(H_rc) * H_sc is, up to one global phase, either
+**Discharges / extends.** Rows 0 and 3 have quotient $\zeta^{3c}=(-1)^c$. The six entries consist of two distinct values with multiplicities $(3,3)$. A common phase and a permutation preserve these multiplicities. The doubled cube roots have multiplicities $(2,2,2)$, and a rotated regular hexagon has six distinct vertices.
 
-- (a) each cube root of unity twice, or
-- (b) a rotated regular hexagon {l, −l, lm, −lm, lm², −lm²}.
+**Counterexamples / excluded scope.** This example obeys column orthogonality as well as row orthogonality. It blocks the proposed two-pattern inference from the Hadamard conditions. A common order-three unitary acting on three bases is a separate statement. C3–C5 have no proofs in this slice.
 
-No other closed unit hexagon occurs. A proof has to use the column-sum constraints. The row condition alone leaves a 4-real-parameter family of zero-sum unit 6-tuples.
+**Lean / Rust / receipt pointers.** The Rust verifier checks the six alternating quotients using exact arithmetic in the sixth roots of unity. [Rust verifier](../code/src/mub_gap_identities.rs) · [Lean module](../lean4/MUB/ConditionalGap.lean)
 
-## Last verified result
+## What the conditional gap proves
 
-`lake build MUB.ConditionalGap` from `experiments/mub_derivations/lean4` completed with exit 0. The module has zero `sorry` and zero `axiom`.
+A Lean `Reading` supplies 126 rational entries and a rational Gram defect. Set $N=9^{156}$ and $\eta=10^{-6379N}$. With zero Gram defect and the lower bound
+$$
+10^{-12756N}\le 10\,\mathrm{gramDefect}
+  +360\sum_{k=0}^{125}(p_k-1/6)^2,
+$$
+`exists_dev_gt_two_eta` gives an index with $|p_k-1/6|>2\eta$, and `conditional_gap` gives $|p_k-1/6|>\eta$. Indeed, $181440<10^6<10^{2N}$ and $2\cdot6379=12756+2$. The module takes the displayed inequality as `ResidualLower`. Connecting actual complex bases and their generally real probabilities to the geometric residual bound remains a separate obligation. [Quantitative proof](proof.md)
 
-C0 proves one conditional theorem, `conditional_gap`, for every rational `Reading` whose gram defect is zero and which satisfies `ResidualLower`. A `Reading` is a map `Fin 126 → Rat` plus a rational gram defect. The theorem does not quantify over orthonormal bases of `ℂ^6`. Gram defect zero is not orthonormality, and `1/√6` is not a value of the type.
+For unnormalized Hadamards $H,K$ in **one common coordinate system**, the transition of the normalized column bases is $H^*K/6$. If both matrices have first column all ones, their normalized first columns coincide. The Lean border identities give $|(H^*K)_{00}|^2=36$, hence physical probability one, while unbiasedness would require the raw squared modulus to be six. Independent row dephasings of the two inputs can change their cross probabilities.
 
-The only field of `ResidualLower` is the residual inequality
+## Remaining formal steps
 
-`1 / 10^(12756 * 9^156) ≤ residual10`.
+The order-three Fourier inversion in `fourier_column_opposite` is proved over Eisenstein integers. The geometric argument requires a common order-three unitary that fixes one basis raywise and cycles the original rays of the other two bases. The paper uses published symmetry coverage and Sun’s Theorem 8.2 to exclude an extra unbiased ray. This module assumes the residual bound downstream of those steps. [Geometric terms](proof.md#2-the-dimension-six-obstruction)
 
-The formal eta is the original slice value `10^(-6400 * N)`, with `N = 9^156`. `proof.md` states the sharpened `10^(-6379 * N)`. This development does not use that sharpened exponent. The conclusion is that some coordinate of the rational reading differs from `1/6` by more than eta. The proof route is: if every absolute deviation is at most `2 * eta`, the residual is strictly below that lower bound.
-
-C1, over a commutative star ring with injective natural-number cast, proves the dephased identities that are actually true: the first row sum and the first column sum are the ring's 6; every other row sum and column sum is zero; each row quotient is a unit and, for distinct rows, the quotient sum is zero (row orthogonality only); `S_00` equals the ring's 6, so its squared modulus is 36, which is not 1. Two fully dephased Hadamards are therefore not a complex Hadamard pair with every cross sum of modulus 1.
-
-`fourier_column_opposite` proves that a vanishing order-3 Fourier sum forces `d1 j = - d0 j`. That is the bridge step from `proof.md` Section 2. It does not classify order-6 row quotients.
-
-## Why this is not CET
-
-Row-sum vanishing, quotient sums, and one Fourier inversion do not exclude a generic unit hexagon. The column-sum constraints are proved as separate identities and are not consumed as a classification. Sun's Theorem 8.2 and the identification of `10μ` as a root of the critical determinant are not theorems.
-
-The geometric clock-extraction sentence is unresolved. For every ordered exact mutually unbiased triple of orthonormal bases of `ℂ^6`, the sentence asks for a relabeling, a global unitary, and unit phases such that the gauged triple is `(I, K_ξ, V)` and the six rays of `V` are setwise invariant under `D = diag_j(ω^j I_2)`. The missing positivity step is Sun's Theorem 8.2 applied to the assumed normal form `(I, K_ξ, V)` with the six rays of `V` setwise `D`-invariant, after the Section 0 bridge (gauge, flattening, Fourier inversion, and the `K_ξ` form). The order-6 quotient dichotomy is the separate unresolved C2 statement (Section 2, lines 83–97), not a premise of applying an assumed clock. Neither that positivity step nor the quotient dichotomy is proved in this module.
-
-The multivariate face and critical identities are also not proved. The missing coefficient identity, on the face of `F` cut out by the standard-basis and dephasing coordinates, is
-
-`x_i^9 = -t^{-1} * ∂F_S/∂x_i`,
-
-together with the equality of coefficients obtained by substituting that right-hand side for every factor `x_i^9` in the cleared critical polynomial. `cleared_critical` is only the univariate derivative identity `deriv(10*f + t*x^10) = 10*(deriv f + t*x^9)`. `positive_rat_root_lower` is a univariate rational-root bound. It is not applied to the residual polynomial and is not a lower bound for a real number `10μ`.
-
-`ResidualLower` is the open input of `conditional_gap`. It is the residual inequality above, not the geometric sentence.
+The height argument still needs its multivariate critical equations and the link to a real minimum in Lean. On a fixed face of the cube, at a relative-interior minimizer of $10F_S+t\sum_i x_i^{10}$ with $t>0$, each free coordinate satisfies $x_i^9=-t^{-1}\partial_iF_S$. Replacing $x_i^9$ preserves evaluation at that point. The univariate lemma `cleared_critical` checks differentiation. The lemma `positive_rat_root_lower` applies to a positive rational root. The argument that the real minimum $10\mu$ is a root of the bounded-height polynomial remains in the paper. [Height estimate](proof.md#3-an-explicit-algebraic-lower-bound)

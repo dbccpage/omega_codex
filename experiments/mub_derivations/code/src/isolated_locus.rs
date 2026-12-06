@@ -268,7 +268,10 @@ fn build_exact_projector_rho(perturb: bool) -> [[L1; 6]; 6] {
     rho
 }
 
-fn check_char_zero_orbit(rho: &[[L1; 6]; 6], omit_parity_flip: bool) -> (bool, usize, bool) {
+fn check_char_zero_orbit(
+    rho: &[[L1; 6]; 6],
+    omit_parity_flip: bool,
+) -> (bool, usize, bool) {
     let mut hermitian = true;
     for i in 0..6 {
         for j in 0..6 {
@@ -312,8 +315,7 @@ fn check_char_zero_orbit(rho: &[[L1; 6]; 6], omit_parity_flip: bool) -> (bool, u
                         for i in 0..2i32 {
                             for j in 0..3i32 {
                                 let u = (3 * i + j) as usize;
-                                perm[u] =
-                                    (3 * ((i + a) % 2) + (sign * j + c).rem_euclid(3)) as usize;
+                                perm[u] = (3 * ((i + a) % 2) + (sign * j + c).rem_euclid(3)) as usize;
                                 let neg_sign = if (b * i) % 2 == 1 { -1 } else { 1 };
                                 let ph = Cyc24::zeta3_pow(d * j).mul(&Cyc24::from_int(neg_sign));
                                 let ph_inv = ph.conj(); // unitary phase: inverse == conj
@@ -401,8 +403,7 @@ fn certify_orbit_mod_p(
                         for i in 0..2i32 {
                             for j in 0..3i32 {
                                 let u = (3 * i + j) as usize;
-                                perm[u] =
-                                    (3 * ((i + a) % 2) + (sign * j + c).rem_euclid(3)) as usize;
+                                perm[u] = (3 * ((i + a) % 2) + (sign * j + c).rem_euclid(3)) as usize;
                                 let neg_f = if (b * i) % 2 == 1 { prime - 1 } else { 1 };
                                 let om_pow = pow_mod_u64(om, (d * j) as u64, prime);
                                 let hu = ((neg_f as u128 * om_pow as u128) % pm) as u64;
@@ -483,15 +484,10 @@ fn certify_orbit_mod_p(
 }
 
 /// 100% self-contained exact 72-ray lower bound (characteristic zero + split primes `241` & `1201`).
-pub fn certify_isolated_orbit_72(
-    options: OrbitCheckOptions,
-) -> Result<IsolatedOrbitReport, String> {
+pub fn certify_isolated_orbit_72(options: OrbitCheckOptions) -> Result<IsolatedOrbitReport, String> {
     let rho = build_exact_projector_rho(options.perturb_projector_entry);
-    let (
-        char_zero_projector_valid,
-        char_zero_distinct_projectors,
-        char_zero_uniform_sum_12_identity,
-    ) = check_char_zero_orbit(&rho, options.omit_parity_flip);
+    let (char_zero_projector_valid, char_zero_distinct_projectors, char_zero_uniform_sum_12_identity) =
+        check_char_zero_orbit(&rho, options.omit_parity_flip);
 
     let mut prime_replays = Vec::with_capacity(SPLIT_PRIMES.len());
     for &prime in &SPLIT_PRIMES {
@@ -687,7 +683,13 @@ pub fn verify_isolated_kit_archive(
 // ---------------------------------------------------------------------------
 
 fn generate_multisets(start: usize, vars_end: usize, deg: usize) -> Vec<Vec<usize>> {
-    fn rec(lo: usize, hi: usize, rem: usize, cur: &mut Vec<usize>, out: &mut Vec<Vec<usize>>) {
+    fn rec(
+        lo: usize,
+        hi: usize,
+        rem: usize,
+        cur: &mut Vec<usize>,
+        out: &mut Vec<Vec<usize>>,
+    ) {
         if rem == 0 {
             out.push(cur.clone());
             return;
@@ -791,12 +793,10 @@ pub fn certify_q_macaulay_ranks_mod_p(
         return Err(IsolatedLocusError::DenominatorNotInvertible { prime });
     }
     let pm = prime as u128;
-    let s2 =
-        find_quad_root(2, prime, use_largest_roots).ok_or(IsolatedLocusError::BadPrime(prime))?;
-    let s3 =
-        find_quad_root(3, prime, use_largest_roots).ok_or(IsolatedLocusError::BadPrime(prime))?;
-    let imag_unit = find_quad_root(prime - 1, prime, use_largest_roots)
-        .ok_or(IsolatedLocusError::BadPrime(prime))?;
+    let s2 = find_quad_root(2, prime, use_largest_roots).ok_or(IsolatedLocusError::BadPrime(prime))?;
+    let s3 = find_quad_root(3, prime, use_largest_roots).ok_or(IsolatedLocusError::BadPrime(prime))?;
+    let imag_unit =
+        find_quad_root(prime - 1, prime, use_largest_roots).ok_or(IsolatedLocusError::BadPrime(prime))?;
     let s6 = ((s2 as u128 * s3 as u128) % pm) as u64;
 
     // Assemble symmetric Q mod p.
@@ -1102,12 +1102,15 @@ pub fn verify_isolated_ranks_from_v13_zip(
             actual: actual_outer,
         });
     }
-    let outer = ZipBytesArchive::from_bytes(&bytes).map_err(IsolatedLocusError::ArchiveFormat)?;
+    let outer =
+        ZipBytesArchive::from_bytes(&bytes).map_err(IsolatedLocusError::ArchiveFormat)?;
     let v1_entry = outer
         .entries()
         .iter()
         .find(|e| e.name.ends_with("baseline/mub6-wall-artifacts-v1.zip"))
-        .ok_or_else(|| IsolatedLocusError::ArchiveFormat("nested v1.zip not found".to_string()))?;
+        .ok_or_else(|| {
+            IsolatedLocusError::ArchiveFormat("nested v1.zip not found".to_string())
+        })?;
     let v1_bytes = outer
         .read_member_entry(v1_entry)
         .map_err(IsolatedLocusError::ArchiveFormat)?;
@@ -1197,10 +1200,7 @@ mod tests {
         assert!(p1201.idempotent);
         assert_eq!(p1201.distinct_projectors, 72);
         assert!(p1201.uniform_sum_12_identity);
-        assert_eq!(
-            p1201.sorted_images_sha256,
-            EXPECTED_SORTED_IMAGES_SHA256_1201
-        );
+        assert_eq!(p1201.sorted_images_sha256, EXPECTED_SORTED_IMAGES_SHA256_1201);
         assert!(p1201.matches_archived_digest);
 
         assert!(report.accepted);

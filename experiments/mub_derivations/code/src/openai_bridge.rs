@@ -26,11 +26,11 @@
 //! Zero floating-point arithmetic anywhere in this module.
 //! AuthorityEffect: None.
 
-use crate::arithmetic::cyclotomic::{Cyc12, Cyc24, EisensteinRat};
-use crate::arithmetic::enumeration::next_permutation;
-use crate::arithmetic::rational::{ri, rq, Rational};
 use crate::balanced_words::gamma1_permutations;
 use crate::exceptional_corners::Zeta6Int;
+use crate::arithmetic::enumeration::next_permutation;
+use crate::arithmetic::cyclotomic::{Cyc12, Cyc24, EisensteinRat};
+use crate::arithmetic::rational::{ri, rq, Rational};
 use num_bigint::BigInt;
 use num_traits::Zero;
 use serde::Serialize;
@@ -225,9 +225,9 @@ pub fn verify_tao_phase_bridges() -> Result<TaoBridgeReport, String> {
         }
     }
 
-    let tao_perm_present = solutions
-        .iter()
-        .any(|s| s.perm == [0, 1, 2, 5, 4, 3] && !s.negate_sign);
+    let tao_perm_present = solutions.iter().any(|s| {
+        s.perm == [0, 1, 2, 5, 4, 3] && !s.negate_sign
+    });
     let all_fix_zero = solutions.iter().all(|s| s.perm[0] == 0);
 
     if total_candidates_checked != 1440
@@ -342,8 +342,7 @@ pub fn check_cyc12_mub_triple(bases: &[[[Cyc12; 6]; 6]; 3], norms: [i64; 3]) -> 
     }
     for b1 in 0..3 {
         for b2 in (b1 + 1)..3 {
-            let target_prod =
-                Rational::from_integer(BigInt::from(norms[b1]) * BigInt::from(norms[b2]));
+            let target_prod = Rational::from_integer(BigInt::from(norms[b1]) * BigInt::from(norms[b2]));
             let target = Cyc12::one().scale_rat(&target_prod);
             for c1 in 0..6 {
                 for c2 in 0..6 {
@@ -489,9 +488,7 @@ pub fn verify_constructive_mub6_triple() -> Result<ConstructiveTripleReport, Str
             residuals_rat.push(res);
         }
         if !basis_sum.is_zero() {
-            return Err(format!(
-                "OWE-3527 Bianchi closure failed on basis {b}: {basis_sum}"
-            ));
+            return Err(format!("OWE-3527 Bianchi closure failed on basis {b}: {basis_sum}"));
         }
         bianchi[b] = basis_sum.to_string();
     }
@@ -568,10 +565,7 @@ pub fn is_cube_root_hadamard(table: &[[u8; 6]; 6]) -> bool {
 }
 
 /// Compute `g_raw(charge)` for a cube-root matrix `table` on a balanced `±1` charge vector.
-pub fn cube_root_fourier_sum(
-    table: &[[u8; 6]; 6],
-    charge: &[i64; 6],
-) -> Result<EisensteinRat, String> {
+pub fn cube_root_fourier_sum(table: &[[u8; 6]; 6], charge: &[i64; 6]) -> Result<EisensteinRat, String> {
     let pos_count = charge.iter().filter(|&&v| v == 1).count();
     let neg_count = charge.iter().filter(|&&v| v == -1).count();
     if pos_count != 3 || neg_count != 3 {
@@ -761,14 +755,10 @@ fn laurent4_add_term(poly: &mut Laurent4ZOmega, exp: (i8, i8, i8, i8), coeff: (i
 type Laurent4Product = BTreeMap<(i16, i16, i16, i16), (BigInt, BigInt)>;
 
 fn laurent4_terms(poly: &Laurent4ZOmega) -> impl Iterator<Item = (&(i8, i8, i8, i8), &(i64, i64))> {
-    poly.iter()
-        .filter(|(_, coefficient)| **coefficient != (0, 0))
+    poly.iter().filter(|(_, coefficient)| **coefficient != (0, 0))
 }
 
-fn laurent4_inner_product(
-    col_a: &[Laurent4ZOmega; 6],
-    col_b: &[Laurent4ZOmega; 6],
-) -> Laurent4Product {
+fn laurent4_inner_product(col_a: &[Laurent4ZOmega; 6], col_b: &[Laurent4ZOmega; 6]) -> Laurent4Product {
     let mut product = Laurent4Product::new();
     for (left, right) in col_a.iter().zip(col_b) {
         for (&(ax, ay, az, aw), &(a0, a1)) in laurent4_terms(left) {
@@ -777,12 +767,8 @@ fn laurent4_inner_product(
             let a0 = BigInt::from(a0) - &a1;
             let a1 = -a1;
             for (&(bx, by, bz, bw), &(b0, b1)) in laurent4_terms(right) {
-                let powers = (
-                    i16::from(bx) - i16::from(ax),
-                    i16::from(by) - i16::from(ay),
-                    i16::from(bz) - i16::from(az),
-                    i16::from(bw) - i16::from(aw),
-                );
+                let powers = (i16::from(bx) - i16::from(ax), i16::from(by) - i16::from(ay),
+                              i16::from(bz) - i16::from(az), i16::from(bw) - i16::from(aw));
                 let (constant, omega) = product.entry(powers).or_default();
                 *constant += &a0 * b0 - &a1 * b1;
                 *omega += &a0 * b1 + &a1 * b0 - &a1 * b1;
@@ -1043,13 +1029,7 @@ pub fn verify_entry179_circulant_hadamard() -> Result<Entry179Report, String> {
     let one = Cyc12::one();
     let neg_one = one.neg();
     for mask in 0..64usize {
-        let bit = |k: usize| {
-            if (mask >> k) & 1 == 1 {
-                one.clone()
-            } else {
-                neg_one.clone()
-            }
-        };
+        let bit = |k: usize| if (mask >> k) & 1 == 1 { one.clone() } else { neg_one.clone() };
         let a_row = [bit(0), bit(1), bit(2)];
         let b_row = [bit(3), bit(4), bit(5)];
         let mat = signed_adjoint_two_circulant_cyc12(&a_row, &b_row);
@@ -1203,9 +1183,7 @@ mod tests {
         );
         assert_eq!(report.constructive_triple.mu6_vectors_checked, 7776);
         assert_eq!(
-            report
-                .constructive_triple
-                .mu6_vectors_unbiased_to_f2_kron_f3,
+            report.constructive_triple.mu6_vectors_unbiased_to_f2_kron_f3,
             0
         );
 
@@ -1334,17 +1312,9 @@ mod tests {
         left[0][0] = Laurent4ZOmega::from([((i8::MIN, 0, 0, 0), (i64::MIN, 0))]);
         right[3][0] = Laurent4ZOmega::from([((i8::MAX, 0, 0, 0), (i64::MAX, 0))]);
         let product = laurent4_inner_product(&left[0], &right[3]);
-        assert_eq!(
-            product[&(255, 0, 0, 0)],
-            (
-                BigInt::from(i64::MIN) * BigInt::from(i64::MAX),
-                BigInt::from(0)
-            )
-        );
-        assert_eq!(
-            check_f6_symbolic_laurent_obstruction(&left, &right),
-            (false, false)
-        );
+        assert_eq!(product[&(255, 0, 0, 0)],
+                   (BigInt::from(i64::MIN) * BigInt::from(i64::MAX), BigInt::from(0)));
+        assert_eq!(check_f6_symbolic_laurent_obstruction(&left, &right), (false, false));
         right[0][0].insert((0, 1, 2, 3), (0, 0));
         assert_eq!(laurent4_terms(&right[0][0]).count(), 1);
     }
@@ -1433,14 +1403,8 @@ mod tests {
         let mut sym_b = build_f6_chart_symbolic_laurent(true);
         sym_b[0][0].insert((1, 0, 0, 0), (0, 0));
         sym_b[3][0].insert((0, 1, 0, 0), (0, 0));
-        assert_eq!(
-            check_f6_symbolic_laurent_obstruction(&sym_a, &sym_b),
-            (true, true)
-        );
-        assert_eq!(
-            check_f6_symbolic_laurent_obstruction(&sym_b, &sym_a),
-            (true, true)
-        );
+        assert_eq!(check_f6_symbolic_laurent_obstruction(&sym_a, &sym_b), (true, true));
+        assert_eq!(check_f6_symbolic_laurent_obstruction(&sym_b, &sym_a), (true, true));
     }
 
     #[test]
@@ -1449,10 +1413,7 @@ mod tests {
         let mut sym2 = build_f6_chart_symbolic_laurent(true);
 
         // Baseline: exact symbolic verification passes on unperturbed F_6(x_1, y_1) vs F_6(x_2, y_2).
-        assert_eq!(
-            check_f6_symbolic_laurent_obstruction(&sym1, &sym2),
-            (true, true)
-        );
+        assert_eq!(check_f6_symbolic_laurent_obstruction(&sym1, &sym2), (true, true));
 
         // Perturb one sign in the lower-right block (col = 3, row = 4, carrying indeterminate x_2).
         for coeff in sym2[3][4].values_mut() {
@@ -1461,14 +1422,12 @@ mod tests {
         }
         let (shared_ok, cross_ok) = check_f6_symbolic_laurent_obstruction(&sym1, &sym2);
         assert!(shared_ok, "shared columns 0..3 were not touched");
-        assert!(
-            !cross_ok,
-            "sign perturbation in lower-right block must break cross-block vanishing"
-        );
+        assert!(!cross_ok, "sign perturbation in lower-right block must break cross-block vanishing");
 
         // Confirm the exact nonzero symbolic Laurent residual is 2 * x_2 on <col_0(x_1,y_1), col_3(x_2,y_2)>.
         let residual = laurent4_inner_product(&sym1[0], &sym2[3]);
-        let expected = Laurent4Product::from([((0, 0, 1, 0), (BigInt::from(2), BigInt::from(0)))]);
+        let expected =
+            Laurent4Product::from([((0, 0, 1, 0), (BigInt::from(2), BigInt::from(0)))]);
         assert_eq!(residual, expected);
 
         // Also verify perturbing a shared column entry breaks symbolic_shared_cols_identical.
@@ -1526,3 +1485,4 @@ mod tests {
         }
     }
 }
+

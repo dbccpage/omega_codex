@@ -33,11 +33,11 @@ use num_rational::BigRational;
 use num_traits::{One, Signed, ToPrimitive, Zero};
 use serde::Serialize;
 
+use crate::center_locus::{certify_center_locus, witness_delta, witness_state, CenterReport, L1};
 use crate::archive_io::{
     ceil_sqrt_bigint, ceil_sqrt_u128, div_ceil_bigint, div_floor_bigint, parse_json,
     parse_npy_i64_2d, rounddiv_bigint, sha256_hex, JsonValue, ZipBytesArchive,
 };
-use crate::center_locus::{certify_center_locus, witness_delta, witness_state, CenterReport, L1};
 
 pub const T1_CENTER_ZIP_SHA256: &str =
     "80ed1c7b0aea532d55e0ab50f52de0ff821c9da9d69ce1fe89cbbcd9c3f8f72f";
@@ -237,7 +237,10 @@ pub(crate) fn verify_t1_manifest(
     }
     let files = doc.get("files")?.as_object()?;
     if files.len() != 18 {
-        return Err(format!("MANIFEST.json files count {} != 18", files.len()));
+        return Err(format!(
+            "MANIFEST.json files count {} != 18",
+            files.len()
+        ));
     }
     for (name, entry) in files {
         let expected_bytes = entry.get("bytes")?.as_usize()?;
@@ -673,9 +676,7 @@ fn row_and_col_abs_bounds(
     let max_im = max_abs_i64(im) as u128;
     let guard = (max_re + max_im) * (rows.max(cols) as u128);
     if guard >= (1u128 << 63) {
-        return Err(format!(
-            "row/col bound overflow guard failed: {guard} >= 2^63"
-        ));
+        return Err(format!("row/col bound overflow guard failed: {guard} >= 2^63"));
     }
     let mut max_row = 0u128;
     let mut col_sums = vec![0u128; cols];
@@ -745,8 +746,7 @@ pub(crate) fn verify_conditioning_matrices(
 
     // 1. W W^* (rank_dim x rank_dim)
     let (ws_re, ws_im) = adjoint_i64(w_re, w_im, rank_dim, row_dim);
-    let (ww_re, ww_im) =
-        exact_complex_matmul(w_re, w_im, &ws_re, &ws_im, rank_dim, row_dim, rank_dim)?;
+    let (ww_re, ww_im) = exact_complex_matmul(w_re, w_im, &ws_re, &ws_im, rank_dim, row_dim, rank_dim)?;
     check_hermitian_i64(&ww_re, &ww_im, rank_dim, "W W^*")?;
     let (ww_row, ww_col) = row_and_col_abs_bounds(&ww_re, &ww_im, rank_dim, rank_dim)?;
     if ww_row != ww_col {
@@ -762,8 +762,7 @@ pub(crate) fn verify_conditioning_matrices(
 
     // 2. R^* R (rank_dim x rank_dim)
     let (rs_re, rs_im) = adjoint_i64(r_re, r_im, col_dim, rank_dim);
-    let (rr_re, rr_im) =
-        exact_complex_matmul(&rs_re, &rs_im, r_re, r_im, rank_dim, col_dim, rank_dim)?;
+    let (rr_re, rr_im) = exact_complex_matmul(&rs_re, &rs_im, r_re, r_im, rank_dim, col_dim, rank_dim)?;
     check_hermitian_i64(&rr_re, &rr_im, rank_dim, "R^* R")?;
     let (rr_row, rr_col) = row_and_col_abs_bounds(&rr_re, &rr_im, rank_dim, rank_dim)?;
     if rr_row != rr_col {
@@ -800,10 +799,7 @@ pub(crate) fn verify_conditioning_matrices(
     }
     let rounding_frob_sq = sum_squares_u128(&rounding_re, &rounding_im)?;
     let q2_big = BigInt::from(COND_Q2);
-    let rounding_frob = BigRational::new(
-        BigInt::from(ceil_sqrt_u128(rounding_frob_sq)),
-        q2_big.clone(),
-    );
+    let rounding_frob = BigRational::new(BigInt::from(ceil_sqrt_u128(rounding_frob_sq)), q2_big.clone());
 
     // 4. err = rounded * R - q^2 * I
     let (mut err_re, err_im) = exact_complex_matmul(
@@ -831,12 +827,10 @@ pub(crate) fn verify_conditioning_matrices(
     let compressed_upper = BigRational::new(BigInt::from(ceil_sqrt_u128(min_sq)), q2_big);
 
     // 5. Triangle inequality & singular-value floor.
-    let final_bound =
-        &compressed_upper + BigRational::from_integer(BigInt::from(4)) * &rounding_frob;
+    let final_bound = &compressed_upper + BigRational::from_integer(BigInt::from(4)) * &rounding_frob;
     let half = rq(1, 2);
     let final_bound_lt_half = final_bound < half;
-    let sigma916_lower =
-        (BigRational::one() - &final_bound) / BigRational::from_integer(BigInt::from(8));
+    let sigma916_lower = (BigRational::one() - &final_bound) / BigRational::from_integer(BigInt::from(8));
     let sigma916_gt_one_sixteenth = sigma916_lower > rq(1, 16);
 
     let rounding_str = format_rational(&rounding_frob);
@@ -968,10 +962,7 @@ impl DyadicInterval {
 
     fn of_int(n: i64) -> Self {
         let v = BigInt::from(n) << INTERVAL_BITS;
-        Self {
-            lo: v.clone(),
-            hi: v,
-        }
+        Self { lo: v.clone(), hi: v }
     }
 
     fn add(&self, other: &Self) -> Self {
@@ -1074,7 +1065,8 @@ fn build_t1_bases() -> [[[Cyc24; 6]; 6]; 3] {
     let inv_s3 = Cyc24::sqrt3().mul_rat(&rq(1, 3));
     let imag = Cyc24::i();
 
-    let mut b0: [[Cyc24; 6]; 6] = std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
+    let mut b0: [[Cyc24; 6]; 6] =
+        std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
     for m in 0..6 {
         b0[m][m] = Cyc24::one();
     }
@@ -1086,7 +1078,8 @@ fn build_t1_bases() -> [[[Cyc24; 6]; 6]; 3] {
     let f3: [[Cyc24; 3]; 3] = std::array::from_fn(|j| {
         std::array::from_fn(|m| Cyc24::zeta24((8 * ((j * m) % 3)) as i32).mul(&inv_s3))
     });
-    let mut b1: [[Cyc24; 6]; 6] = std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
+    let mut b1: [[Cyc24; 6]; 6] =
+        std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
     let mut col = 0usize;
     for m2 in 0..2 {
         for m3 in 0..3 {
@@ -1109,7 +1102,8 @@ fn build_t1_bases() -> [[[Cyc24; 6]; 6]; 3] {
     let hw: [[Cyc24; 3]; 3] = std::array::from_fn(|j| {
         std::array::from_fn(|m| Cyc24::zeta24((8 * hw_exp[j][m]) as i32).mul(&inv_s3))
     });
-    let mut b2: [[Cyc24; 6]; 6] = std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
+    let mut b2: [[Cyc24; 6]; 6] =
+        std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
     for m in 0..3 {
         for j2 in 0..2 {
             for j3 in 0..3 {
@@ -1133,29 +1127,20 @@ fn check_target_jet(
     target: &Cyc24,
 ) -> Result<(), String> {
     let zero = || L1::base(Cyc24::zero());
-    let measured_norm = z
-        .iter()
-        .fold(zero(), |sum, x| sum.add(&x.conj().mul(x, delta)));
+    let measured_norm = z.iter().fold(zero(), |sum, x| sum.add(&x.conj().mul(x, delta)));
     if measured_norm != L1::base(norm_sq.clone()) || norm_sq == &Cyc24::zero() {
         return Err("exact orbit norm differs from the normalization".into());
     }
     let mut gradient: [L1; 6] = std::array::from_fn(|_| zero());
     for column in bases.iter().flatten() {
-        let overlap = z
-            .iter()
-            .zip(column)
-            .fold(zero(), |sum, (x, b)| sum.add(&x.mul_cyc(&b.conj())));
+        let overlap = z.iter().zip(column).fold(zero(), |sum, (x, b)| sum.add(&x.mul_cyc(&b.conj())));
         let weight = overlap.conj().mul(&overlap, delta).mul(&overlap, delta);
         for (entry, b) in gradient.iter_mut().zip(column) {
             *entry = entry.add(&weight.mul_cyc(b));
         }
     }
     let factor = target.mul(norm_sq).mul_rat(&ri(3));
-    if gradient
-        .iter()
-        .zip(z)
-        .any(|(g, x)| g != &x.mul_cyc(&factor))
-    {
+    if gradient.iter().zip(z).any(|(g, x)| g != &x.mul_cyc(&factor)) {
         return Err("target value or first derivative differs at the orbit ray".into());
     }
     Ok(())
@@ -1163,7 +1148,7 @@ fn check_target_jet(
 
 struct RegeneratedFaceData {
     measurement_vectors: Vec<Vec<Vec<[BigInt; 2]>>>, // [3][6][6][2]
-    rays: Vec<Vec<[BigInt; 2]>>,                     // [36][6][2]
+    rays: Vec<Vec<[BigInt; 2]>>,                    // [36][6][2]
     rep_indices: [usize; 12],
     f_mean_agreement: BigInt,
     sum_collision_3f: BigInt,
@@ -1232,8 +1217,8 @@ fn regenerate_face_data_70() -> Result<RegeneratedFaceData, String> {
                     for (i, u) in z.iter().enumerate() {
                         let s = i / 3;
                         let r = i % 3;
-                        let exp =
-                            (8 * b * r) as i32 + if e != 0 { 6 * (1 - 2 * s as i32) } else { 0 };
+                        let exp = (8 * b * r) as i32
+                            + if e != 0 { 6 * (1 - 2 * s as i32) } else { 0 };
                         let phase = Cyc24::zeta24(exp);
                         let src = if k != 0 { u.conj() } else { u.clone() };
                         out[3 * (s ^ e) + (r + a) % 3] = src.mul_cyc(&phase);
@@ -1298,20 +1283,10 @@ fn verify_face_data_70_parity(
     regen: &RegeneratedFaceData,
     doc: &JsonValue,
 ) -> Result<bool, String> {
-    if doc
-        .get("encoding")?
-        .get("denominator_power_of_two")?
-        .as_usize()?
-        != 70
-    {
+    if doc.get("encoding")?.get("denominator_power_of_two")?.as_usize()? != 70 {
         return Err("face-data-70.json denominator_power_of_two != 70".to_string());
     }
-    if doc
-        .get("encoding")?
-        .get("component_radius_numerator")?
-        .as_usize()?
-        != 1
-    {
+    if doc.get("encoding")?.get("component_radius_numerator")?.as_usize()? != 1 {
         return Err("face-data-70.json component_radius_numerator != 1".to_string());
     }
     if doc.get("F_exact")?.as_str()? != "(861-38*sqrt(3))/4554" {
@@ -1447,11 +1422,7 @@ fn mono_big(v: &[[BigInt; 2]], t: &[usize]) -> (BigInt, BigInt) {
     acc
 }
 
-fn op_frob_big(
-    re: &[Vec<BigInt>],
-    im: &[Vec<BigInt>],
-    den: &BigInt,
-) -> Result<BigRational, String> {
+fn op_frob_big(re: &[Vec<BigInt>], im: &[Vec<BigInt>], den: &BigInt) -> Result<BigRational, String> {
     let mut sum_sq = BigInt::zero();
     for (r_row, i_row) in re.iter().zip(im.iter()) {
         for (rv, iv) in r_row.iter().zip(i_row.iter()) {
@@ -1676,10 +1647,7 @@ pub fn verify_enclosures_and_bridge(
         }
     }
     if rows.len() != 1048 {
-        return Err(format!(
-            "expected 1048 clock-invariant rows, got {}",
-            rows.len()
-        ));
+        return Err(format!("expected 1048 clock-invariant rows, got {}", rows.len()));
     }
 
     // Load A_low from condition.npz and face blocks from face-data.npz.
@@ -1691,11 +1659,7 @@ pub fn verify_enclosures_and_bridge(
         a_low_re[0] += COND_Q;
     }
     let a_bound = 4 * COND_Q;
-    if a_low_re
-        .iter()
-        .chain(a_low_im.iter())
-        .any(|&x| x <= -a_bound || x >= a_bound)
-    {
+    if a_low_re.iter().chain(a_low_im.iter()).any(|&x| x <= -a_bound || x >= a_bound) {
         return Err("A_low entry out of (-4q, 4q) range".to_string());
     }
 
@@ -1706,7 +1670,8 @@ pub fn verify_enclosures_and_bridge(
     let sum_2: Vec<usize> = mons_2.iter().map(|m| m.iter().sum()).collect();
     for basis in &regen.measurement_vectors {
         for v in basis {
-            let mono_vals: Vec<(BigInt, BigInt)> = mons_2.iter().map(|m| mono_big(v, m)).collect();
+            let mono_vals: Vec<(BigInt, BigInt)> =
+                mons_2.iter().map(|m| mono_big(v, m)).collect();
             for (pi, p) in mons_2.iter().enumerate() {
                 for (ui, u) in mons_2.iter().enumerate() {
                     if (sum_2[pi] as isize - sum_2[ui] as isize).rem_euclid(3) != 0 {
@@ -1854,8 +1819,7 @@ pub fn verify_enclosures_and_bridge(
         }
 
         let (zs_re, zs_im) = mm_big(&z_re, &z_im, &s_re, &s_im);
-        let zson = op_frob_big(&zs_re, &zs_im, &den_h2)?
-            + BigRational::from_integer(BigInt::from(2)) * &zd;
+        let zson = op_frob_big(&zs_re, &zs_im, &den_h2)? + BigRational::from_integer(BigInt::from(2)) * &zd;
         let pd = (&fn_bound * &zson) / (BigRational::one() - &rerr);
         let pd_lt_quarter = pd < rq(1, 4);
         if !pd_lt_quarter {
@@ -1993,9 +1957,8 @@ pub fn verify_enclosures_and_bridge(
     let max_mult = row_counts.into_iter().max().unwrap_or(0);
     let agg = ceil_sqrt_u128(max_mult as u128) as usize;
     let map_error = BigRational::from_integer(BigInt::from(agg)) * &a_error
-        + BigRational::from_integer(BigInt::from(ceil_sqrt_u128(
-            (2 * rows.len() * col_offset) as u128,
-        ))) * &quant_error;
+        + BigRational::from_integer(BigInt::from(ceil_sqrt_u128((2 * rows.len() * col_offset) as u128)))
+            * &quant_error;
     let map_error_lt_one_32nd = map_error < rq(1, 32);
     if !map_error_lt_one_32nd {
         return Err(format!(
@@ -2093,8 +2056,7 @@ pub fn certify_t1_center_gram(
     }
     let positive_blocks = verify_positive_blocks(&face_npz_bytes, options)?;
     let conditioning = verify_conditioning(&cond_npz_bytes, options)?;
-    let bridge =
-        verify_enclosures_and_bridge(&face_70_bytes, &face_npz_bytes, &cond_npz_bytes, options)?;
+    let bridge = verify_enclosures_and_bridge(&face_70_bytes, &face_npz_bytes, &cond_npz_bytes, options)?;
 
     let accepted =
         manifest.accepted && positive_blocks.accepted && conditioning.accepted && bridge.accepted;
@@ -2143,17 +2105,11 @@ mod tests {
         assert!(report.positive_blocks.all_minors_sha256_matched);
         for (idx, block) in report.positive_blocks.blocks.iter().enumerate() {
             assert_eq!(block.dimension, BLOCK_SIZES[idx]);
-            assert_eq!(
-                block.minors_sha256_at_512,
-                EXPECTED_MINORS_SHA256_SHIFT9[idx]
-            );
+            assert_eq!(block.minors_sha256_at_512, EXPECTED_MINORS_SHA256_SHIFT9[idx]);
         }
 
         // Step 2: Exact integer-only conditioning matching every center-integer.json number
-        assert_eq!(
-            report.conditioning.condition_npz_sha256,
-            CONDITION_NPZ_SHA256
-        );
+        assert_eq!(report.conditioning.condition_npz_sha256, CONDITION_NPZ_SHA256);
         assert_eq!(
             report.conditioning.wwstar_abs_row_bound_num,
             EXPECTED_WWSTAR_ABS_ROW_NUM.to_string()
@@ -2217,13 +2173,9 @@ mod tests {
     #[test]
     fn exact_jet_rejects_a_changed_floor() {
         let err = check_target_jet(
-            &witness_state(0),
-            &build_t1_bases(),
-            &witness_delta(),
-            &surd_cyc24(3_192, -633, -326, 87, 50_600),
-            &Cyc24::zero(),
-        )
-        .unwrap_err();
+            &witness_state(0), &build_t1_bases(), &witness_delta(),
+            &surd_cyc24(3_192, -633, -326, 87, 50_600), &Cyc24::zero(),
+        ).unwrap_err();
         assert!(err.contains("first derivative"));
     }
 
@@ -2317,51 +2269,21 @@ mod tests {
         // Perturb W above ||W||_2 <= 2 (3 * q on diagonal -> row bound = 9 q^2 > 4 q^2).
         let bad_w = vec![3 * COND_Q, 0, 0, COND_Q];
         assert!(verify_conditioning_matrices(
-            &bad_w,
-            &z2,
-            &id2,
-            &z2,
-            &id2,
-            &z2,
-            2,
-            2,
-            2,
-            "bad_w".to_string(),
-            false
+            &bad_w, &z2, &id2, &z2, &id2, &z2, 2, 2, 2, "bad_w".to_string(), false
         )
         .is_err());
 
         // Perturb R above ||R||_2 <= 4 (5 * q on diagonal -> row bound = 25 q^2 > 16 q^2).
         let bad_r = vec![5 * COND_Q, 0, 0, COND_Q];
         assert!(verify_conditioning_matrices(
-            &id2,
-            &z2,
-            &id2,
-            &z2,
-            &bad_r,
-            &z2,
-            2,
-            2,
-            2,
-            "bad_r".to_string(),
-            false
+            &id2, &z2, &id2, &z2, &bad_r, &z2, 2, 2, 2, "bad_r".to_string(), false
         )
         .is_err());
 
         // Perturb A_low so ||W A_low R - I|| = 1/2 (not strictly < 1/2).
         let half_a = vec![COND_Q / 2, 0, 0, COND_Q];
         assert!(verify_conditioning_matrices(
-            &id2,
-            &z2,
-            &half_a,
-            &z2,
-            &id2,
-            &z2,
-            2,
-            2,
-            2,
-            "half_err".to_string(),
-            false
+            &id2, &z2, &half_a, &z2, &id2, &z2, 2, 2, 2, "half_err".to_string(), false
         )
         .is_err());
 

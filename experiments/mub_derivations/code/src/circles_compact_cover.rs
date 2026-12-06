@@ -35,10 +35,10 @@ use crate::archive_io::{
 use super::circles::{cayley_unit_point, EQUAL_SIGN_COMPONENTS};
 use super::pluecker_kernel::{
     build_pluecker_q_raw_s, exact_frob_upper_rat, exact_matmul_residual_upper_rat,
-    exact_measurements_s, exact_pa_op_norm_upper_rat, form_h_single_round_s, mon2_index, mon2_list,
-    mon3_list, pluecker_quadrics_cubic_single_round_s, propose_cubic_l_s,
-    propose_kernel_and_pinv_s, propose_left_inv_s, residual_cube_exact_rat, select_rows_zero_float,
-    trace_covector_single_round_s, CMatrixS, S_SCALE,
+    exact_measurements_s, exact_pa_op_norm_upper_rat, form_h_single_round_s, mon2_index,
+    mon2_list, mon3_list, pluecker_quadrics_cubic_single_round_s, propose_cubic_l_s,
+    propose_kernel_and_pinv_s, propose_left_inv_s, residual_cube_exact_rat,
+    select_rows_zero_float, trace_covector_single_round_s, CMatrixS, S_SCALE,
 };
 use super::{ceil_rational_at, format_ratio, Box24, AUTHORITY_EFFECT_NONE};
 
@@ -358,12 +358,7 @@ fn build_v_eq_iu_bra_box24(l: u8, sign: i8, u_box: &CBox24) -> Result<[[CBox24; 
     let v_box = cb_mul(&ii, u_box);
     let r01 = build_ray(0, u_box);
     let r23 = build_ray(1, &v_box);
-    Ok([
-        r01[0].clone(),
-        r01[1].clone(),
-        r23[0].clone(),
-        r23[1].clone(),
-    ])
+    Ok([r01[0].clone(), r01[1].clone(), r23[0].clone(), r23[1].clone()])
 }
 
 /// Round a `4x12` `Box24` bra enclosure to scale `S = 10^14` and return `(A_0, delta_round_frob)`.
@@ -386,7 +381,9 @@ fn round_bra_box24_with_exact_err(
                 let e2 = (&b_bi * &d_bi - &iv.hi * &s_bi).abs();
                 let emax = e1.max(e2);
                 sum_sq_sd += &emax * &emax;
-                vals[comp] = b_bi.to_i128().ok_or("i128 overflow in round_bra_box24")?;
+                vals[comp] = b_bi
+                    .to_i128()
+                    .ok_or("i128 overflow in round_bra_box24")?;
             }
             mat.set(r, c, vals[0], vals[1]);
         }
@@ -536,10 +533,11 @@ fn pluecker_quadrics_cubic_single_round_fast(v: &CMatrixS) -> Result<CMatrixS, S
         ));
     }
     const ENTRY_CAP: i128 = 1_000_000_000_000_000; // 10^15 => max sum <= 4.8e31 << i128::MAX
-    let all_bounded =
-        v.re.iter()
-            .chain(v.im.iter())
-            .all(|&x| x >= -ENTRY_CAP && x <= ENTRY_CAP);
+    let all_bounded = v
+        .re
+        .iter()
+        .chain(v.im.iter())
+        .all(|&x| x >= -ENTRY_CAP && x <= ENTRY_CAP);
     if !all_bounded {
         return pluecker_quadrics_cubic_single_round_s(v);
     }
@@ -717,16 +715,9 @@ fn evaluate_stages_1_2(
     let chord_bound = exact_chord_bound_rat(t_lo, t_hi, &t_mid)?;
     let delta_a_op = ceil_s(&(&two * &chord_bound + &delta_a_round));
 
-    let g_w = ceil_s(&exact_matmul_residual_upper_fast(
-        &w_mat.adj()?,
-        w_mat,
-        true,
-    )?);
+    let g_w = ceil_s(&exact_matmul_residual_upper_fast(&w_mat.adj()?, w_mat, true)?);
     if g_w >= one_hundredth {
-        return Err(format!(
-            "Stage 1 Gram defect g_W={} >= 1/100",
-            format_ratio(&g_w)
-        ));
+        return Err(format!("Stage 1 Gram defect g_W={} >= 1/100", format_ratio(&g_w)));
     }
     let w_norm = &one + &g_w;
     let p_a_bound = ceil_s(&exact_pa_op_norm_upper_rat(pa_mat)?);
@@ -734,17 +725,11 @@ fn evaluate_stages_1_2(
     let rho_aw = ceil_s(&exact_matmul_residual_upper_fast(&a0_mat, w_mat, false)?);
     let eta_a = ceil_s(&(&rho_ap + &delta_a_op * &p_a_bound));
     if eta_a >= one {
-        return Err(format!(
-            "Stage 1 invertibility eta_A={} >= 1",
-            format_ratio(&eta_a)
-        ));
+        return Err(format!("Stage 1 invertibility eta_A={} >= 1", format_ratio(&eta_a)));
     }
     let e_w = ceil_s(&((&p_a_bound * (&rho_aw + &delta_a_op * &w_norm)) / (&one - &eta_a)));
     if e_w >= one_tenth {
-        return Err(format!(
-            "Stage 1 kernel error e_W={} >= 1/10",
-            format_ratio(&e_w)
-        ));
+        return Err(format!("Stage 1 kernel error e_W={} >= 1/10", format_ratio(&e_w)));
     }
     let s_w_lo = floor_sqrt_scaled_rat(&(&one - &g_w), &s_bi)? - &e_w;
     if !s_w_lo.is_positive() {
@@ -758,16 +743,9 @@ fn evaluate_stages_1_2(
     let d_h = ceil_s(&(&six * &e_w * (&two * &w_norm + &e_w) + h_round_pad));
 
     let h_sel = h20_mat.select_rows(selected_rows)?;
-    let g_v = ceil_s(&exact_matmul_residual_upper_fast(
-        &v_mat.adj()?,
-        v_mat,
-        true,
-    )?);
+    let g_v = ceil_s(&exact_matmul_residual_upper_fast(&v_mat.adj()?, v_mat, true)?);
     if g_v >= one_hundredth {
-        return Err(format!(
-            "Stage 2 Gram defect g_V={} >= 1/100",
-            format_ratio(&g_v)
-        ));
+        return Err(format!("Stage 2 Gram defect g_V={} >= 1/100", format_ratio(&g_v)));
     }
     let v_norm = &one + &g_v;
     let p_h_op = exact_ph_op_norm_upper_rat(ph_mat)?;
@@ -777,17 +755,11 @@ fn evaluate_stages_1_2(
     let rho_hv = ceil_s(&exact_matmul_residual_upper_fast(&h_sel, v_mat, false)?);
     let eta_h = ceil_s(&(&rho_hp + &d_h * &p_h_bound));
     if eta_h >= one {
-        return Err(format!(
-            "Stage 2 invertibility eta_H={} >= 1",
-            format_ratio(&eta_h)
-        ));
+        return Err(format!("Stage 2 invertibility eta_H={} >= 1", format_ratio(&eta_h)));
     }
     let e_v = ceil_s(&((&p_h_bound * (&rho_hv + &d_h * &v_norm)) / (&one - &eta_h)));
     if e_v >= one_tenth {
-        return Err(format!(
-            "Stage 2 kernel error e_V={} >= 1/10",
-            format_ratio(&e_v)
-        ));
+        return Err(format!("Stage 2 kernel error e_V={} >= 1/10", format_ratio(&e_v)));
     }
     let s_v_lo = floor_sqrt_scaled_rat(&(&one - &g_v), &s_bi)? - &e_v;
     if !s_v_lo.is_positive() {
@@ -799,7 +771,8 @@ fn evaluate_stages_1_2(
     // Trace covector error bound: 2 * k_dim real components rounded within 1/(2S) => <= sqrt(2*k_dim)/(2S) (<= 4/S for k_dim <= 28).
     let d_t_round = dt_round_bound_rat(k_dim)?;
     let d_t = ceil_s(
-        &(&three * (&e_w * (&two * &w_norm + &e_w) * (&v_norm + &e_v) + &w_norm * &w_norm * &e_v)
+        &(&three
+            * (&e_w * (&two * &w_norm + &e_w) * (&v_norm + &e_v) + &w_norm * &w_norm * &e_v)
             + d_t_round),
     );
     if &d_t * &z_max >= one {
@@ -853,11 +826,7 @@ fn propose_cubic_l_s_fast(
     fn rshift_bf(x: i128) -> i128 {
         let mag = x.unsigned_abs();
         let q = ((mag + (BF_HALF as u128)) >> BF_SHIFT) as i128;
-        if x >= 0 {
-            q
-        } else {
-            -q
-        }
+        if x >= 0 { q } else { -q }
     }
 
     #[inline(always)]
@@ -865,11 +834,7 @@ fn propose_cubic_l_s_fast(
         let mag = num.unsigned_abs();
         let den_u = den as u128;
         let q = (mag + (den_u >> 1)) / den_u;
-        if num >= 0 {
-            q as i128
-        } else {
-            -(q as i128)
-        }
+        if num >= 0 { q as i128 } else { -(q as i128) }
     }
 
     let q_rows = q_cub.rows;
@@ -950,15 +915,9 @@ fn propose_cubic_l_s_fast(
         let (arr, len) = if i == j && j == l {
             ([(i, mon2_index(k, j, l)), (0, 0), (0, 0)], 1)
         } else if i == j {
-            (
-                [(i, mon2_index(k, j, l)), (l, mon2_index(k, i, j)), (0, 0)],
-                2,
-            )
+            ([(i, mon2_index(k, j, l)), (l, mon2_index(k, i, j)), (0, 0)], 2)
         } else if j == l {
-            (
-                [(i, mon2_index(k, j, l)), (j, mon2_index(k, i, l)), (0, 0)],
-                2,
-            )
+            ([(i, mon2_index(k, j, l)), (j, mon2_index(k, i, l)), (0, 0)], 2)
         } else {
             (
                 [
@@ -1175,7 +1134,12 @@ fn propose_cubic_l_s_fast(
             let Some(vi_scaled) = vi.checked_mul(S_SCALE) else {
                 return propose_cubic_l_s(t_cov, q_cub, k);
             };
-            l_s.set(h, r, rshift_bf(vr_scaled), rshift_bf(vi_scaled));
+            l_s.set(
+                h,
+                r,
+                rshift_bf(vr_scaled),
+                rshift_bf(vi_scaled),
+            );
         }
     }
     Ok(l_s)
@@ -1318,8 +1282,7 @@ pub(crate) fn verify_leaf_independently(
             }
             let q_raw = build_pluecker_q_raw_s(&witness.v_mat)?;
             let round_pad = BigRational::from_integer(BigInt::from(2 * 70usize.max(m2))) / &s_rat;
-            let dq_quad =
-                ceil_s(&(&three * &s12.e_v * (&two * &s12.v_norm + &s12.e_v) + round_pad));
+            let dq_quad = ceil_s(&(&three * &s12.e_v * (&two * &s12.v_norm + &s12.e_v) + round_pad));
             let res_lq = exact_matmul_residual_upper_fast(l_mat, &q_raw, true)?;
             let norm_l = exact_frob_upper_rat(l_mat)?;
             let lhs = ceil_s(&(&res_lq + &norm_l * &dq_quad));
@@ -1634,8 +1597,8 @@ pub fn cover_chart_arc(
 
     let (max_depth_reached, worst_cube, min_margin) =
         arc_extrema(&subintervals, &exceptional_brackets)?;
-    let glued =
-        exceptional_brackets.is_empty() && validate_arc_gluing(&subintervals, t_min, t_max).is_ok();
+    let glued = exceptional_brackets.is_empty()
+        && validate_arc_gluing(&subintervals, t_min, t_max).is_ok();
     let fully_certified = exceptional_brackets.is_empty() && glued && !subintervals.is_empty();
 
     Ok(ChartArcCover {
@@ -1793,10 +1756,7 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
     }
 
     if report.arcs.len() != 8 {
-        return Err(format!(
-            "expected 8 component-chart arcs, got {}",
-            report.arcs.len()
-        ));
+        return Err(format!("expected 8 component-chart arcs, got {}", report.arcs.len()));
     }
 
     let mut total_subs_counted = 0usize;
@@ -1870,9 +1830,7 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                 return Err(format!("subinterval {idx} Stage 2 bound invalid"));
             }
             if d_h < zero || d_t < zero || d_q < zero || norm_l < zero || rem_e < zero {
-                return Err(format!(
-                    "subinterval {idx} negative perturbation or residual bound"
-                ));
+                return Err(format!("subinterval {idx} negative perturbation or residual bound"));
             }
             if z_max <= zero || &s_w_lo * &s_w_lo * &s_v_lo * &z_max < one {
                 return Err(format!("subinterval {idx} z_max under-bound"));
@@ -1903,8 +1861,10 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                             format_ratio(&cu)
                         ));
                     }
-                    let q_round =
-                        BigRational::new(ceil_sqrt_bigint(&BigInt::from(35 * m2))?, s_bi.clone());
+                    let q_round = BigRational::new(
+                        ceil_sqrt_bigint(&BigInt::from(35 * m2))?,
+                        s_bi.clone(),
+                    );
                     let d_q_min = &seven_halves * &e_v * (&two * (&one + &g_v) + &e_v) + &q_round;
                     if d_q < d_q_min {
                         return Err(format!("subinterval {idx} cubic d_Q below bound"));
@@ -1912,7 +1872,8 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                     let denom = &one - &d_t * &z_max;
                     let denom_cube = denom.pow(3);
                     let z_max_cube = z_max.pow(3);
-                    let rhs = (&z_max_cube * (&rem_e + &norm_l * &d_q)) / (&eight * &denom_cube);
+                    let rhs =
+                        (&z_max_cube * (&rem_e + &norm_l * &d_q)) / (&eight * &denom_cube);
                     if cu < zero || cu < rhs {
                         return Err(format!(
                             "subinterval {idx} cube_upper_norm={} < algebraic bound {}",
@@ -1957,7 +1918,9 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                     }
                     let rhs = &rem_e + &norm_l * &d_q;
                     if lhs < zero || lhs < rhs {
-                        return Err(format!("subinterval {idx} quad_lhs < rem_e + norm_l * d_Q"));
+                        return Err(format!(
+                            "subinterval {idx} quad_lhs < rem_e + norm_l * d_Q"
+                        ));
                     }
                     if margin != &one - &lhs || margin <= zero {
                         return Err(format!("subinterval {idx} quad margin mismatch"));
@@ -1978,9 +1941,7 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
         {
             return Err(format!(
                 "arc ({}, {}, {}) summary disagrees with its intervals",
-                arc.l,
-                arc.sign,
-                arc.chart.tag()
+                arc.l, arc.sign, arc.chart.tag()
             ));
         }
     }
@@ -2236,11 +2197,7 @@ fn replay_interval_summary(sub: &CertifiedSubinterval, meas: &CMatrixS) -> Resul
     if replayed != *sub {
         return Err(format!(
             "leaf bounds differ for ({}, {}, {}) on [{}, {}]",
-            sub.l,
-            sub.sign,
-            sub.chart.tag(),
-            sub.t_lo,
-            sub.t_hi
+            sub.l, sub.sign, sub.chart.tag(), sub.t_lo, sub.t_hi
         ));
     }
     Ok(())
@@ -2523,13 +2480,22 @@ mod tests {
             for &chart in &CayleyChart::primary_pair() {
                 for &(l, sign) in &EQUAL_SIGN_COMPONENTS {
                     let t_p0 = std::time::Instant::now();
-                    let w =
-                        propose_leaf_witness(chart, l, sign, &a, &b, &meas).expect("probe witness");
+                    let w = propose_leaf_witness(chart, l, sign, &a, &b, &meas)
+                        .expect("probe witness");
                     let d_prop = t_p0.elapsed();
                     let t_v0 = std::time::Instant::now();
-                    let cert =
-                        verify_leaf_independently(chart, l, sign, &a, &b, 0, &w, &meas, None)
-                            .expect("probe verification");
+                    let cert = verify_leaf_independently(
+                        chart,
+                        l,
+                        sign,
+                        &a,
+                        &b,
+                        0,
+                        &w,
+                        &meas,
+                        None,
+                    )
+                    .expect("probe verification");
                     let d_ver = t_v0.elapsed();
                     let _ph_op = exact_ph_op_norm_upper_rat(&w.ph_mat).unwrap();
                     let _ph_frob = exact_frob_upper_rat(&w.ph_mat).unwrap();
@@ -2576,20 +2542,14 @@ mod tests {
         let mut c0 = c_left.clone();
         c0.t_lo = format_ratio(&neg_one);
         c0.t_hi = format_ratio(&mk(-1, 10_000));
-        c0.t_mid = format_ratio(
-            &((&neg_one + mk(-1, 10_000)) / BigRational::from_integer(BigInt::from(2))),
-        );
+        c0.t_mid = format_ratio(&((&neg_one + mk(-1, 10_000)) / BigRational::from_integer(BigInt::from(2))));
         let mut c2 = c_right.clone();
         c2.t_lo = format_ratio(&mk(0, 1));
         c2.t_hi = format_ratio(&pos_one);
-        c2.t_mid =
-            format_ratio(&((mk(0, 1) + &pos_one) / BigRational::from_integer(BigInt::from(2))));
+        c2.t_mid = format_ratio(&((mk(0, 1) + &pos_one) / BigRational::from_integer(BigInt::from(2))));
         let _ = c_mid;
         let err = validate_arc_gluing(&[c0, c2], &neg_one, &pos_one).unwrap_err();
-        assert!(
-            err.contains("cover gap/overlap"),
-            "unexpected gap err: {err}"
-        );
+        assert!(err.contains("cover gap/overlap"), "unexpected gap err: {err}");
 
         // 2. Raising one leaf's cube_upper_norm to 1/8 fails strict < 1/8 threshold.
         let mut base_report = CompactCoverReport {
@@ -2648,37 +2608,47 @@ mod tests {
         let mut bad_chart = base_report.clone();
         bad_chart.arcs[0].subintervals[0].chart = CayleyChart::West;
         let err = validate_compact_cover_report(&bad_chart).unwrap_err();
-        assert!(
-            err.contains("metadata mismatch"),
-            "unexpected chart err: {err}"
-        );
+        assert!(err.contains("metadata mismatch"), "unexpected chart err: {err}");
 
         // 4. Corrupting proposer matrices W, V, L must be rejected by independent verifier.
         let lo = mk(-1, 10_000);
         let hi = mk(1, 10_000);
-        let witness = propose_leaf_witness(CayleyChart::East, 0, 1, &lo, &hi, &meas).unwrap();
+        let witness =
+            propose_leaf_witness(CayleyChart::East, 0, 1, &lo, &hi, &meas).unwrap();
 
         let mut bad_w = witness.clone();
         let (re, im) = bad_w.w_mat.get(0, 0);
         bad_w.w_mat.set(0, 0, re + S_SCALE / 10, im);
-        let err =
-            verify_leaf_independently(CayleyChart::East, 0, 1, &lo, &hi, 0, &bad_w, &meas, None)
-                .unwrap_err();
-        assert!(
-            err.contains("Gram defect g_W"),
-            "unexpected bad W err: {err}"
-        );
+        let err = verify_leaf_independently(
+            CayleyChart::East,
+            0,
+            1,
+            &lo,
+            &hi,
+            0,
+            &bad_w,
+            &meas,
+            None,
+        )
+        .unwrap_err();
+        assert!(err.contains("Gram defect g_W"), "unexpected bad W err: {err}");
 
         let mut bad_v = witness.clone();
         let (re, im) = bad_v.v_mat.get(0, 0);
         bad_v.v_mat.set(0, 0, re + S_SCALE / 10, im);
-        let err =
-            verify_leaf_independently(CayleyChart::East, 0, 1, &lo, &hi, 0, &bad_v, &meas, None)
-                .unwrap_err();
-        assert!(
-            err.contains("Gram defect g_V"),
-            "unexpected bad V err: {err}"
-        );
+        let err = verify_leaf_independently(
+            CayleyChart::East,
+            0,
+            1,
+            &lo,
+            &hi,
+            0,
+            &bad_v,
+            &meas,
+            None,
+        )
+        .unwrap_err();
+        assert!(err.contains("Gram defect g_V"), "unexpected bad V err: {err}");
 
         let mut bad_l = witness;
         match &mut bad_l.obstruction {
@@ -2687,9 +2657,18 @@ mod tests {
                 l_mat.set(0, 0, re + S_SCALE, im);
             }
         }
-        let err =
-            verify_leaf_independently(CayleyChart::East, 0, 1, &lo, &hi, 0, &bad_l, &meas, None)
-                .unwrap_err();
+        let err = verify_leaf_independently(
+            CayleyChart::East,
+            0,
+            1,
+            &lo,
+            &hi,
+            0,
+            &bad_l,
+            &meas,
+            None,
+        )
+        .unwrap_err();
         assert!(
             err.contains("Cubic bound failed") || err.contains("Quadratic obstruction failed"),
             "unexpected bad L err: {err}"
@@ -2717,10 +2696,7 @@ mod tests {
         let mut bad_z = base_report.clone();
         bad_z.arcs[0].subintervals[0].z_max = "1/2".to_string();
         let err = validate_compact_cover_report(&bad_z).unwrap_err();
-        assert!(
-            err.contains("z_max under-bound"),
-            "unexpected bad z_max err: {err}"
-        );
+        assert!(err.contains("z_max under-bound"), "unexpected bad z_max err: {err}");
 
         // 8. Synthetic ObstructionKind::Quadratic positive + negative validation controls.
         let mut quad_report = base_report.clone();
@@ -2737,7 +2713,8 @@ mod tests {
             let three = BigRational::from_integer(BigInt::from(3));
             let two = BigRational::from_integer(BigInt::from(2));
             let one = BigRational::one();
-            let round_pad = BigRational::from_integer(BigInt::from(2 * 70usize.max(m2))) / &s_rat;
+            let round_pad =
+                BigRational::from_integer(BigInt::from(2 * 70usize.max(m2))) / &s_rat;
             let dq_min = &three * &e_v * (&two * (&one + &g_v) + &e_v) + &round_pad;
             let dq_ceil = ceil_rational_at(&dq_min, &s_bi);
             let rem_e = mk(1, 4);
@@ -2761,10 +2738,7 @@ mod tests {
         let mut bad_quad_thresh = quad_report.clone();
         bad_quad_thresh.arcs[0].subintervals[0].quad_lhs = Some("1/1".to_string());
         let err = validate_compact_cover_report(&bad_quad_thresh).unwrap_err();
-        assert!(
-            err.contains("quad_lhs >= 1"),
-            "unexpected bad quad thresh err: {err}"
-        );
+        assert!(err.contains("quad_lhs >= 1"), "unexpected bad quad thresh err: {err}");
 
         let mut bad_quad_rhs = quad_report.clone();
         bad_quad_rhs.arcs[0].subintervals[0].quad_lhs = Some("1/4".to_string());
@@ -2784,10 +2758,7 @@ mod tests {
         for k_dim in 1..=28 {
             let bound = dt_round_bound_rat(k_dim).unwrap();
             let scaled = &bound * &two_s_rat;
-            assert!(
-                scaled.is_integer(),
-                "expected integer numerator over 2S for k={k_dim}"
-            );
+            assert!(scaled.is_integer(), "expected integer numerator over 2S for k={k_dim}");
             let num = scaled.numer().clone();
             assert!(&num * &num >= BigInt::from(2 * k_dim));
             let prev = &num - BigInt::one();

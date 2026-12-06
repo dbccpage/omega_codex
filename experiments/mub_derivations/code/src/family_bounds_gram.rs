@@ -15,7 +15,9 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, ToPrimitive, Zero};
 
-use crate::archive_io::{div_floor_bigint, gunzip_bytes, parse_decimal_rational, sha256_hex};
+use crate::archive_io::{
+    div_floor_bigint, gunzip_bytes, parse_decimal_rational, sha256_hex,
+};
 use crate::family_bounds::fixed_int::{
     format_scale_decimal, scale_bigint, ScaleR, ScaleZ, I256, U256,
 };
@@ -171,9 +173,7 @@ pub(crate) fn target_coefficients_from_clock_rays(
     target: ScaleR,
 ) -> Result<HashMap<(MonoKey, MonoKey), ScaleZ>, String> {
     if !(2..=4).contains(&order) {
-        return Err(format!(
-            "invalid Gram order {order} (supported range 2..=4)"
-        ));
+        return Err(format!("invalid Gram order {order} (supported range 2..=4)"));
     }
     let pairs_t = mons_tuples(2);
     let pairs_k: Vec<MonoKey> = pairs_t
@@ -334,7 +334,10 @@ impl<'a> FastJsonReader<'a> {
             return Err(format!("expected JSON integer at offset {start}"));
         }
         if self.bytes[self.pos] == b'0'
-            && self.bytes.get(self.pos + 1).is_some_and(u8::is_ascii_digit)
+            && self
+                .bytes
+                .get(self.pos + 1)
+                .is_some_and(u8::is_ascii_digit)
         {
             return Err(format!(
                 "invalid leading zero in JSON integer at offset {start}"
@@ -429,20 +432,12 @@ impl<'a> FastJsonReader<'a> {
                     self.pos += 1;
                     return Ok((key, len));
                 }
-                _ => {
-                    return Err(format!(
-                        "expected ',' or ']' in monomial at offset {}",
-                        self.pos
-                    ))
-                }
+                _ => return Err(format!("expected ',' or ']' in monomial at offset {}", self.pos)),
             }
         }
     }
 
-    fn parse_monomial_list(
-        &mut self,
-        expected_order: Option<usize>,
-    ) -> Result<Vec<(MonoKey, MonoKey)>, String> {
+    fn parse_monomial_list(&mut self, expected_order: Option<usize>) -> Result<Vec<(MonoKey, MonoKey)>, String> {
         self.expect_byte(b'[')?;
         self.skip_ws();
         let mut out = Vec::new();
@@ -469,12 +464,7 @@ impl<'a> FastJsonReader<'a> {
                     self.pos += 1;
                     return Ok(out);
                 }
-                _ => {
-                    return Err(format!(
-                        "expected ',' or ']' in monomials at offset {}",
-                        self.pos
-                    ))
-                }
+                _ => return Err(format!("expected ',' or ']' in monomials at offset {}", self.pos)),
             }
         }
     }
@@ -560,17 +550,14 @@ impl<'a> FastJsonReader<'a> {
                 let _ = self.parse_number_or_string()?;
                 Ok(())
             }
-            _ => Err(format!(
-                "unexpected token while skipping JSON at {}",
-                self.pos
-            )),
+            _ => Err(format!("unexpected token while skipping JSON at {}", self.pos)),
         }
     }
 }
 
 fn unescape_json_string(slice: &[u8]) -> Result<String, String> {
-    let text =
-        std::str::from_utf8(slice).map_err(|e| format!("invalid UTF-8 in JSON string: {e}"))?;
+    let text = std::str::from_utf8(slice)
+        .map_err(|e| format!("invalid UTF-8 in JSON string: {e}"))?;
     let mut out = String::with_capacity(text.len());
     let mut chars = text.chars();
     while let Some(ch) = chars.next() {
@@ -620,8 +607,7 @@ pub(crate) fn parse_gram_json_direct(bytes: &[u8]) -> Result<ParsedGramCard, Str
             match key.as_str() {
                 "degree_per_side" => {
                     let v = r.parse_i128()?;
-                    degree_per_side =
-                        Some(usize::try_from(v).map_err(|_| "negative degree_per_side")?);
+                    degree_per_side = Some(usize::try_from(v).map_err(|_| "negative degree_per_side")?);
                 }
                 "scale" => {
                     scale = Some(r.parse_i128()?);
@@ -674,12 +660,7 @@ pub(crate) fn parse_gram_json_direct(bytes: &[u8]) -> Result<ParsedGramCard, Str
                                                             r.pos += 1;
                                                             break;
                                                         }
-                                                        _ => {
-                                                            return Err(
-                                                                "malformed gram upper array"
-                                                                    .to_string(),
-                                                            )
-                                                        }
+                                                        _ => return Err("malformed gram upper array".to_string()),
                                                     }
                                                 }
                                             } else {
@@ -738,10 +719,7 @@ pub(crate) fn parse_gram_json_direct(bytes: &[u8]) -> Result<ParsedGramCard, Str
     }
     r.skip_ws();
     if r.pos != r.bytes.len() {
-        return Err(format!(
-            "trailing bytes in gram card JSON at offset {}",
-            r.pos
-        ));
+        return Err(format!("trailing bytes in gram card JSON at offset {}", r.pos));
     }
 
     Ok(ParsedGramCard {
@@ -821,12 +799,7 @@ pub(crate) fn parse_factor_json_direct(bytes: &[u8]) -> Result<ParsedFactorCard,
                                                                     r.pos += 1;
                                                                     break;
                                                                 }
-                                                                _ => {
-                                                                    return Err(
-                                                                        "malformed factor row"
-                                                                            .to_string(),
-                                                                    )
-                                                                }
+                                                                _ => return Err("malformed factor row".to_string()),
                                                             }
                                                         }
                                                     } else {
@@ -846,11 +819,7 @@ pub(crate) fn parse_factor_json_direct(bytes: &[u8]) -> Result<ParsedFactorCard,
                                                             r.pos += 1;
                                                             break;
                                                         }
-                                                        _ => {
-                                                            return Err(
-                                                                "malformed factor rows".to_string()
-                                                            )
-                                                        }
+                                                        _ => return Err("malformed factor rows".to_string()),
                                                     }
                                                 }
                                             } else {
@@ -918,10 +887,7 @@ pub(crate) fn parse_factor_json_direct(bytes: &[u8]) -> Result<ParsedFactorCard,
     }
     r.skip_ws();
     if r.pos != r.bytes.len() {
-        return Err(format!(
-            "trailing bytes in factor card JSON at offset {}",
-            r.pos
-        ));
+        return Err(format!("trailing bytes in factor card JSON at offset {}", r.pos));
     }
 
     Ok(ParsedFactorCard {
@@ -1010,9 +976,7 @@ where
                 let (re_i, im_i) = block.upper[idx];
                 idx += 1;
                 if j == t && im_i != 0 {
-                    return Err(format!(
-                        "gram block {bi} diagonal ({j},{j}) has nonzero imag {im_i}"
-                    ));
+                    return Err(format!("gram block {bi} diagonal ({j},{j}) has nonzero imag {im_i}"));
                 }
                 let v = ScaleZ::new(
                     ScaleR::from_ratio_i128(re_i, scale)?,
@@ -1159,29 +1123,18 @@ where
         mag: [u64; 6],
     }
     impl I384 {
-        const ZERO: Self = Self {
-            neg: false,
-            mag: [0; 6],
-        };
+        const ZERO: Self = Self { neg: false, mag: [0; 6] };
         #[inline]
         fn from_signed_u512(neg: bool, limbs: [u64; 8]) -> Self {
             assert!(limbs[6] == 0 && limbs[7] == 0, "I384 product overflow");
             let mag = [limbs[0], limbs[1], limbs[2], limbs[3], limbs[4], limbs[5]];
             let is_z = (mag[0] | mag[1] | mag[2] | mag[3] | mag[4] | mag[5]) == 0;
-            Self {
-                neg: !is_z && neg,
-                mag,
-            }
+            Self { neg: !is_z && neg, mag }
         }
         #[inline]
         fn neg_val(self) -> Self {
-            let is_z =
-                (self.mag[0] | self.mag[1] | self.mag[2] | self.mag[3] | self.mag[4] | self.mag[5])
-                    == 0;
-            Self {
-                neg: !is_z && !self.neg,
-                mag: self.mag,
-            }
+            let is_z = (self.mag[0] | self.mag[1] | self.mag[2] | self.mag[3] | self.mag[4] | self.mag[5]) == 0;
+            Self { neg: !is_z && !self.neg, mag: self.mag }
         }
         #[inline]
         fn add_val(self, rhs: Self) -> Self {
@@ -1195,10 +1148,7 @@ where
                 }
                 assert!(carry == 0, "I384 add overflow");
                 let is_z = (out[0] | out[1] | out[2] | out[3] | out[4] | out[5]) == 0;
-                Self {
-                    neg: !is_z && self.neg,
-                    mag: out,
-                }
+                Self { neg: !is_z && self.neg, mag: out }
             } else {
                 let mut ord = std::cmp::Ordering::Equal;
                 for i in (0..6).rev() {
@@ -1234,11 +1184,7 @@ where
                 bytes[i * 8..(i + 1) * 8].copy_from_slice(&self.mag[i].to_le_bytes());
             }
             let mag = BigInt::from_bytes_le(num_bigint::Sign::Plus, &bytes);
-            if self.neg {
-                -mag
-            } else {
-                mag
-            }
+            if self.neg { -mag } else { mag }
         }
     }
 
@@ -1523,10 +1469,7 @@ mod tests {
 
     #[test]
     fn mono_nibble_overflow_and_order_bounds_rejected() {
-        assert_eq!(
-            mono_from_indices(&[0; 15]).expect("15 fits in 4-bit nibble"),
-            15
-        );
+        assert_eq!(mono_from_indices(&[0; 15]).expect("15 fits in 4-bit nibble"), 15);
         assert!(
             mono_from_indices(&[0; 16]).is_err(),
             "16 identical indices must fail closed before 4-bit nibble overflow"
@@ -1577,7 +1520,10 @@ mod tests {
         assert!(FastJsonReader::new(shallow_arr).skip_value(0).is_ok());
 
         let utf8_raw = "α\\nβ";
-        assert_eq!(unescape_json_string(utf8_raw.as_bytes()).unwrap(), "α\nβ");
+        assert_eq!(
+            unescape_json_string(utf8_raw.as_bytes()).unwrap(),
+            "α\nβ"
+        );
         let utf8_quoted = format!("\"{utf8_raw}\"");
         assert_eq!(
             FastJsonReader::new(utf8_quoted.as_bytes())

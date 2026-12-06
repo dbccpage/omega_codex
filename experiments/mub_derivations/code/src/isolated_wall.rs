@@ -327,10 +327,7 @@ pub(crate) fn canonical_triple_t0() -> [[Cyc24; 6]; 18] {
     let neg_inv_s2 = inv_s2.neg();
 
     let z2 = [[Cyc24::one(), Cyc24::zero()], [Cyc24::zero(), Cyc24::one()]];
-    let x2 = [
-        [inv_s2.clone(), inv_s2.clone()],
-        [inv_s2.clone(), neg_inv_s2],
-    ];
+    let x2 = [[inv_s2.clone(), inv_s2.clone()], [inv_s2.clone(), neg_inv_s2]];
     let y2 = [
         [inv_s2.clone(), inv_s2.clone()],
         [imag.mul(&inv_s2), neg_imag.mul(&inv_s2)],
@@ -620,11 +617,7 @@ pub fn certify_t0_wall_attainment(
     for k in 0..3 {
         for l in 0..3 {
             let ip = inner_cyc24(&eig[k], &eig[l]);
-            let expected = if k == l {
-                norms[k].clone()
-            } else {
-                Cyc24::zero()
-            };
+            let expected = if k == l { norms[k].clone() } else { Cyc24::zero() };
             if ip != expected {
                 eigenbasis_gram_ok = false;
             }
@@ -880,7 +873,8 @@ pub fn certify_mixed_state_countermodel(
     }
 
     let inv_24 = Cyc24::rat(rq(1, 24));
-    let mut rho: [[Cyc24; 6]; 6] = std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
+    let mut rho: [[Cyc24; 6]; 6] =
+        std::array::from_fn(|_| std::array::from_fn(|_| Cyc24::zero()));
     for p in 0..6 {
         for q in 0..6 {
             let outer = u0[p].mul(&u0[q].conj()).add(&u1[p].mul(&u1[q].conj()));
@@ -1117,7 +1111,9 @@ pub(crate) fn parse_psd_witness_bytes(bytes: &[u8]) -> Result<ParsedPsdWitness, 
         w_mat.push(out_row);
     }
 
-    let kern_obj = doc.get("kernel").map_err(WallCertError::MalformedFormat)?;
+    let kern_obj = doc
+        .get("kernel")
+        .map_err(WallCertError::MalformedFormat)?;
     let k_basis = kern_obj
         .get("basis")
         .and_then(JsonValue::as_array)
@@ -1291,10 +1287,7 @@ fn build_triple_cf4() -> [[Cf4Rat; 6]; 18] {
     };
 
     let z2 = [[cf4_one(), cf4_zero()], [cf4_zero(), cf4_one()]];
-    let x2 = [
-        [inv_s2.clone(), inv_s2.clone()],
-        [inv_s2.clone(), neg_inv_s2],
-    ];
+    let x2 = [[inv_s2.clone(), inv_s2.clone()], [inv_s2.clone(), neg_inv_s2]];
     let y2 = [
         [inv_s2.clone(), inv_s2.clone()],
         [cf4_mul(&imag, &inv_s2), cf4_mul(&neg_imag, &inv_s2)],
@@ -1302,8 +1295,9 @@ fn build_triple_cf4() -> [[Cf4Rat; 6]; 18] {
     let z3: [[Cf4Rat; 3]; 3] = std::array::from_fn(|j| {
         std::array::from_fn(|m| if j == m { cf4_one() } else { cf4_zero() })
     });
-    let q0: [[Cf4Rat; 3]; 3] =
-        std::array::from_fn(|j| std::array::from_fn(|m| cf4_mul(&omega_pow(j * m), &inv_s3)));
+    let q0: [[Cf4Rat; 3]; 3] = std::array::from_fn(|j| {
+        std::array::from_fn(|m| cf4_mul(&omega_pow(j * m), &inv_s3))
+    });
     let q1: [[Cf4Rat; 3]; 3] = std::array::from_fn(|j| {
         std::array::from_fn(|m| cf4_mul(&omega_pow(j * j + m * j), &inv_s3))
     });
@@ -1770,14 +1764,10 @@ pub fn verify_psd_congruence_blocks(
         )));
     }
     if w_mat.len() != n_lift || w_mat.iter().any(|r| r.len() != n_comp) {
-        return Err(WallCertError::MalformedFormat(
-            "invalid W dimensions".to_string(),
-        ));
+        return Err(WallCertError::MalformedFormat("invalid W dimensions".to_string()));
     }
     if k_mat.len() != n_lift || k_mat.iter().any(|r| r.len() != n_kern) || k_dens.len() != n_kern {
-        return Err(WallCertError::MalformedFormat(
-            "invalid K dimensions".to_string(),
-        ));
+        return Err(WallCertError::MalformedFormat("invalid K dimensions".to_string()));
     }
     if k_dens.iter().any(|d| !d.is_positive()) {
         return Err(WallCertError::MalformedFormat(
@@ -1804,8 +1794,7 @@ pub fn verify_psd_congruence_blocks(
         let mut acc: Vec<[BigInt; 8]> = vec![std::array::from_fn(|_| BigInt::zero()); n_lift];
         for half in 0..2 {
             for cj in 0..4 {
-                let kvec: Vec<&BigInt> =
-                    (0..n_lift).map(|b| &k_mat[b][col][4 * half + cj]).collect();
+                let kvec: Vec<&BigInt> = (0..n_lift).map(|b| &k_mat[b][col][4 * half + cj]).collect();
                 if kvec.iter().all(|v| v.is_zero()) {
                     continue;
                 }
@@ -2006,8 +1995,8 @@ mod tests {
 
     #[test]
     fn t0_wall_attainment_and_cyc120_cross_check_pass() {
-        let report =
-            certify_t0_wall_attainment(IsolatedWallOptions::default()).expect("t0 wall attainment");
+        let report = certify_t0_wall_attainment(IsolatedWallOptions::default())
+            .expect("t0 wall attainment");
         assert_eq!(report.authority_effect, "None");
         assert!(report.triple_is_mub);
         assert!(report.eigenbasis_gram_ok);
@@ -2168,7 +2157,8 @@ mod tests {
 
     #[test]
     fn missing_external_q_certificate_fails_closed() {
-        let ev_dir = repo_root().join("kits/isolated-wall/evidence");
+        let ev_dir = repo_root()
+            .join("kits/isolated-wall/evidence");
         let result = verify_t0_psd_certificate_dir(&ev_dir, true);
         assert!(matches!(
             result,
@@ -2181,7 +2171,9 @@ mod tests {
 
     #[test]
     fn deposited_attainment_script_matches_recorded_sha256() {
-        let script = repo_root().join("kits/isolated-wall/python/mub6_d6_wall_attainment_exact.py");
+        let script = repo_root().join(
+            "kits/isolated-wall/python/mub6_d6_wall_attainment_exact.py",
+        );
         let raw = std::fs::read(&script).expect("read deposited attainment script");
         // The frozen repository deposit preserves CRLF line endings (25,090 B);
         // normalizing CRLF -> LF (24,534 B) reproduces SHA256SUMS:57 and isolated-equality receipt witness_sha256.
