@@ -41,7 +41,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/PreGenesisToMssn/Observation.lean::collapsed_quotient_barrier`](../../../lean4/Imported/PreGenesisToMssn/Observation.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/001_pregenesis_mssn/code/rust/src/main.rs::factor`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/code/rust/src/main.rs)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/code/rust/src/main.rs::factor`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/code/rust/src/main.rs)
 
 ---
 

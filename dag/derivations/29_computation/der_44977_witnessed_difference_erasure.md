@@ -73,7 +73,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-155`, `DER-192`, `DER-16200`, and `DER-16210` feed this derivation. It motivates a bridge to `OWE-51` without settling it, and feeds `DER-44978`, `DER-44979`, `DER-44980`, `DER-44982`, and `DER-44983`.
 - **Counterexamples / Excluded Scope** countermodel: The seven-triple Fano hypergraph `fanoComplete` admits zero two-pole readouts (`seven_impossible`, `fanoComplete_unsat`); on an empty context (`countModels 3 [] = 8`), unfiltered ambient counting overcounts legal boundary readings (`countModels 7 fanoPatch = 10 = 5 × 2`, not `5 × 8`), so the exact `×5` law requires the boundary-equality filter `ρ a = ρ b ∧ ρ b = ρ c` (or a quotiented boundary coordinate); the machine compiler `signedToMonotone` emits 3-occurrence reports that inherit repeated ports such as `(flag, bot, bot)` from `SATGraphGadgets.cnf_to_nae`, so strict 3-uniform linearity is established here only for the individual `negGadget` (`negGadget_uniform_and_linear`). obstructs: No lower bound on general polynomial-time algorithms is established, and `OWE-51` remains open.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/WitnessedDifferenceErasure.lean) · [Lean receipt](evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json) · [Working paper](../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/WitnessedDifferenceErasure.lean) · [Lean receipt](evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json) · [Working paper](../../../atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Mathematical Statement and Seed Custody
 
@@ -87,5 +87,5 @@ This derivation preserves verbatim the author's seed theorems (`forget_marks`, `
 ## §2. Verification and Open Scope
 
 - **Lean 4.33.0 build:** `lake build Computation.WitnessedDifferenceErasure` PASS; receipt `dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json` (27 theorems, `[propext, Quot.sound]`).
-- **Exact integer census:** `atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/erasure_census.py` -> `evidence/erasure_census.json`.
+- **Exact integer census:** `atlas/papers/007_computation_and_information/000_from_u0_to_computation/code/erasure_census.py` -> `evidence/erasure_census.json`.
 - **Open:** `OWE-51` (`COMP-P-VERSUS-NP-OPEN`) stays `OPEN_PROOF_OBLIGATION`.

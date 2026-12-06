@@ -72,7 +72,7 @@
     {
       "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
       "kind": "local_disk",
-      "path": "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
+      "path": "atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     }
   ],

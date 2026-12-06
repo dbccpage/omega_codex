@@ -40,7 +40,7 @@ DAG owner `DER-16355`. Queue inputs `DER-189`. Original-host Lean build, audited
 
 For n ≥ 2, cover the schedule complex and the allowed task-permutohedron faces by the subcomplexes indexed by admissible partial orders. Their intersections exist precisely for acyclic unions and the source contracts each such intersection. The finite nerve theorem therefore identifies their homotopy types. At capacity n − 1 only the one-block ordered partition is forbidden. The allowed faces form the boundary of an (n − 1)-dimensional convex polytope, hence K(n,n − 1) ≃ S^(n − 2). The Rust control checks all block-size compositions for n = 2 through 12. The all-n proof uses the cited cover lemmas.
 
-DAG owner `DER-16356`. Queue inputs `TFQ-0641`. Written topology proof and finite Rust controls. [guarded_schedule_topology.md](../../../../atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md) · [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`maximal_capacity_faces`).
+DAG owner `DER-16356`. Queue inputs `TFQ-0641`. Written topology proof and finite Rust controls. [guarded_schedule_topology.md](../../../../atlas/papers/001_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md) · [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`maximal_capacity_faces`).
 
 ## OWE-3075 · Two inequivalent Ising associators
 
@@ -56,7 +56,7 @@ The passage table assigns arrow 12 “DEFINITION, separately typed” and arrow 
 
 For k ≥ 2 the smoothed Gram family gives a complete finite-dimensional quantum table with k² settings per party. Its signed extension minimizes negative mass and has strictly positive minimum. Dividing the comparison bound by that minimum gives CF/N_min ≥ 3k − 4 + 3/(k+1). Choosing k > max(C,0) + 4 gives CF/N_min > C. The archived build records both the bound and the existential theorem with their original dependencies.
 
-DAG owner `DER-16358`. Queue inputs `DER-201`. Original-host Lean build, audited by source hash and theorem name. [CompleteQuantumUnbounded.lean](../../../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean) · [axiom_census.json](../../../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json).
+DAG owner `DER-16358`. Queue inputs `DER-201`. Original-host Lean build, audited by source hash and theorem name. [CompleteQuantumUnbounded.lean](../../../../atlas/papers/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean) · [axiom_census.json](../../../../atlas/papers/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json).
 
 ## OWE-3078 · Two local updates and their tapes
 

@@ -43,7 +43,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../lean4/Imported/GenesisDerivation/Derivation/Rounds.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/closure.rs::closure_round_bound`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/closure.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs::closure_round_bound`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs)
 
 ---
 
@@ -58,6 +58,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:524-537`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:563-569`
-  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:571-572`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:524-537`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:563-569`
+  - `atlas/papers/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:571-572`

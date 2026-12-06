@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim WDP-P000-010](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p000-010).
+[Eschaton claim WDP-P000-010](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#wdp-p000-010).
 
 For a supplied irreflexive relation R, R(a,b) implies a ≠ b, since a = b would turn the witness into R(a,a); so the support of an asserted pair has exactly two elements, |{a,b}| = 2. This counts endpoints, not witnesses: single_oriented_witness_consistent builds a model with one forward witness and no reverse witness, so endpoints are 2 while witnesses can be 1. For the pointed two-element directed graph D₂ = ({0,1}, 0→1), each asserted pair (a,b) receives exactly one point-preserving map with f(0) = a and f(1) = b, and that map preserves the edge (D2_initial_pointed).
 
@@ -37,10 +37,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::D2_initial_pointed`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::single_oriented_witness_consistent`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::D2_initial_pointed`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::single_oriented_witness_consistent`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the endpoint lemma in the S(n) strand`

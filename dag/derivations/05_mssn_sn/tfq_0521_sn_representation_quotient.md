@@ -35,9 +35,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_kernel_iff`](../../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
-- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_section`](../../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
-- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::twice_project_square`](../../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
+- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_kernel_iff`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
+- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_section`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
+- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::twice_project_square`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:ace457be747aa8d94ac925494121e8544607ba080acf104a152feaf524c8a294::balance_map_with_limits` (private upstream source, not in this repository)
