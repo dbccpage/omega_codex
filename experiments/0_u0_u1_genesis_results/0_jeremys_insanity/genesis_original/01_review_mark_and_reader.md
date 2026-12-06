@@ -28,4 +28,4 @@ A decoder of the byte report would need two answers on one report. Fugu records 
 - Kept, and matched in the chain: diagonal-zero sameness on `{0,1}` forces inequality of the apart pair (`Sameness`, `NoSameness`, `ne_of_noSameness`).
 - Kept, and matched as the obstruction: without diagonal zero, no-sameness does not force inequality (`diag_zero_failure_countermodel`).
 - Rejected: the two bytes, a ground parse, or an MSS-N `raw_glyphs` accept identify an actor, an occasion, or a reciprocal performance.
-- Resolved on the supplied terms: a named occasion and both directed performances, in `owe05_occurrence.md`. The byte-only reading stays blocked. The free-orbit verdicts are computed and are not a reading of the mark.
+- The supplied-record case in `owe05_occurrence.md` checks both directed performances on a named occasion. The byte-only reading stays blocked. The free-orbit verdicts are computed and are not a reading of the mark.

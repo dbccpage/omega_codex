@@ -7,6 +7,8 @@ This module does not read or write files.
 
 from __future__ import annotations
 
+from collections.abc import Mapping
+
 
 def received_mark():
     return "<>".encode("ascii")
@@ -53,64 +55,55 @@ def free_orbit_verdicts():
     }
 
 
-def _party_records(performances):
-    """Each party records the act directed toward that party."""
-    parties = set()
-    for item in performances:
-        parties.add(item["actor"])
-        parties.add(item["toward"])
-    records = {}
-    for party in parties:
-        records[party] = tuple(
-            item
-            for item in performances
-            if item["toward"] == party and item["actor"] != party
-        )
-    return records
+def _named(value):
+    """Identifiers must be present and usable as record keys; zero is a valid key."""
+    if value is None or (isinstance(value, (str, bytes)) and not value.strip()):
+        return False
+    try:
+        hash(value)
+    except TypeError:
+        return False
+    return True
 
 
 def supplied_terms(occasion, performances):
-    """Resolve only from an explicit occasion and the performances handed in."""
+    """Check reciprocal input rows and project the incoming row for each recipient."""
     items = tuple(performances)
-    occasion_records = 1 if occasion else 0
-    additional = occasion_records + len(items)
+    named_occasion = _named(occasion)
+    additional = int(named_occasion) + len(items)
     task = "supply the occurrence on which two parties can each record the other's act"
     comparison = (
         "readers given only the two bytes, against readers also given "
         "both directed performances on a named occasion"
     )
     cost = "additional supplied records beyond the byte report"
-    records = _party_records(items)
-    directions = {}
-    shared_occasion = bool(occasion)
+    records = {}
+    directed = []
     for item in items:
-        directions[(item["actor"], item["toward"])] = item["act"]
-        if item.get("occasion") != occasion:
-            shared_occasion = False
-    mutual = False
-    if len(items) == 2 and shared_occasion:
-        left, right = items
-        mutual = (
-            left["actor"] != left["toward"]
-            and (left["toward"], left["actor"]) in directions
-            and left["act"] is not None
-            and right["act"] is not None
-            and len(directions) == 2
-        )
-    present = bool(records) and all(len(row) == 1 for row in records.values())
-    agree = bool(mutual and present and shared_occasion)
-    pair = (
-        frozenset((item["actor"], item["toward"], item["act"]) for item in items)
-        if agree
-        else frozenset()
-    )
+        if not isinstance(item, Mapping):
+            continue
+        actor, toward, act = (item.get(field) for field in ("actor", "toward", "act"))
+        if not all(_named(v) for v in (actor, toward, act)) or actor == toward:
+            continue
+        if not named_occasion or item.get("occasion") != occasion:
+            continue
+        row = {"actor": actor, "toward": toward, "act": act, "occasion": occasion}
+        records.setdefault(actor, [])
+        records.setdefault(toward, []).append(row)
+        directed.append((actor, toward, act))
+
+    agree = False
+    if len(items) == len(directed) == 2:
+        left, right = directed
+        agree = left[0] == right[1] and left[1] == right[0]
+    pair = frozenset(directed) if agree else frozenset()
     return {
         "task": task,
         "comparison_class": comparison,
         "cost_measure": cost,
         "additional_records": additional,
         "occasion": occasion,
-        "party_records": records,
+        "party_records": {party: tuple(rows) for party, rows in records.items()},
         "reciprocal_pair": pair,
         "records_agree": agree,
         "resolved": agree,

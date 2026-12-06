@@ -103,6 +103,36 @@ class Owe05Tests(unittest.TestCase):
         self.assertEqual(supplied["status"], "blocked")
         self.assertGreater(supplied["additional_records"], 0)
 
+    def test_incomplete_or_mismatched_records_stay_blocked(self):
+        occasion = "occasion"
+        left, right = _both_directions(occasion, "a", "b", "ask", "answer")
+        inputs = [
+            (None, (left, right)), (" ", (left, right)), (occasion, (left,)),
+            (occasion, (left, right, left)), (occasion, (left, None)),
+            (occasion, (left, {**right, "occasion": "another"})),
+            (occasion, (left, {**right, "toward": "c"})),
+            (occasion, _both_directions(occasion, "a", "a", "x", "y")),
+        ]
+        for missing in (None, "", " ", []):
+            inputs.append((occasion, _both_directions(occasion, missing, "b", "x", "y")))
+            inputs.append((occasion, (left, {**right, "act": missing})))
+        for field in right:
+            inputs.append((occasion, (left, {k: v for k, v in right.items() if k != field})))
+        for name, rows in inputs:
+            with self.subTest(occasion=name, rows=rows):
+                result = open_owe05.supplied_terms(name, rows)
+                self.assertEqual(result["status"], "blocked")
+                self.assertFalse(result["records_agree"])
+                self.assertFalse(result["reciprocal_pair"])
+
+    def test_order_and_caller_edits_do_not_change_the_witness(self):
+        left, right = _both_directions(0, "a", "b", "ask", "answer")
+        forward = open_owe05.supplied_terms(0, (left, right))
+        self.assertTrue(forward["resolved"])
+        self.assertEqual(forward, open_owe05.supplied_terms(0, (right, left)))
+        left["act"] = "changed later"
+        self.assertEqual(forward["party_records"]["b"][0]["act"], "ask")
+
     def test_shared_bytes_leave_the_acts_unseparated(self):
         performances = _both_directions("owe05-occasion", "liv", "tom", "witness", "answer")
         result = open_owe05.occurrence_reading("owe05-occasion", performances)
@@ -123,7 +153,8 @@ class Owe05Tests(unittest.TestCase):
 
     def test_free_orbit_is_not_the_mark(self):
         orbit = open_owe05.free_orbit_verdicts()
-        self.assertGreater(len(orbit["pairs"]), 0)
+        self.assertEqual(orbit["pairs"], ((0, 0), (0, 1), (1, 0), (1, 1)))
+        self.assertEqual(orbit["verdicts"], (0, 1, 1, 0))
         self.assertEqual(len(orbit["verdicts"]), len(orbit["pairs"]))
         self.assertEqual(orbit["mark"], tuple(open_owe05.received_mark()))
         self.assertNotEqual(orbit["verdicts"], orbit["mark"])
