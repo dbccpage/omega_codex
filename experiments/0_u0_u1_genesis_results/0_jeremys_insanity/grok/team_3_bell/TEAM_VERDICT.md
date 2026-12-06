@@ -19,4 +19,4 @@ Each `example.py` was run with the system Python after the files were in place. 
 | G29 | KEEP_AS_KILL | No statement of `2 * sqrt 2`; the float line is labeled a decimal comparison; Lean proves `140 < 145` only |
 | G30 | KEEP_AS_KILL | Two report shapes differ; `9 + 16 = 25`; the data do not select the Born rule |
 
-No filed packet identifies two different `14/5` objects, claims Tsirelson attainment, claims Born uniqueness, or uses `sorry` or `Classical.choice`. G29 and G30 are the brief's refusal packets. They are not rewritten here as positive theorems. No `example.py` contains a Reply section.
+The three rational declarations `g24`, `g25` and `g25_tuples_differ` depend on `Classical.choice` through the pinned `Rat` implementation. The later [dependency census](../REVIEW.md) records that exception to the charter. The source contains no explicit choice calls or unfinished proofs. G29 and G30 are the brief's refusal packets. They are not rewritten here as positive theorems. No `example.py` contains a Reply section.

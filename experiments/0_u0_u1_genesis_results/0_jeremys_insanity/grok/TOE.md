@@ -4,6 +4,8 @@ AuthorityEffect: None. Assembled 2026-12-06 as the ordered join of the eighteen 
 
 ---
 
+The [PR #1042 verification record](REVIEW.md) supplies the later replay and dependency census. It records the G24/G25 rational dependency exception and the two source modules whose imports are incomplete.
+
 ## Status
 
 AuthorityEffect: None.

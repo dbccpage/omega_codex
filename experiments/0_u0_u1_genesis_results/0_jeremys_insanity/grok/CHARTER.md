@@ -2,6 +2,8 @@
 
 AuthorityEffect: None. This folder is a from-scratch side draft, the same kind of artifact as `gemini/` and `glm/`. It does not supersede a DAG claim, a register row, or a frozen archive.
 
+Review update for PR #1042. The [verification record](REVIEW.md) reports the pinned-toolchain replay. Three rational declarations in G24 and G25 depend on `Classical.choice` through Lean 4.33.0's `Rat` implementation. Those declarations fall outside the original dependency target below.
+
 Write only under this `grok/` directory. Do not edit `gemini/`, `glm/`, `atlas/archive/**`, pin `e38945d`, checksum manifests, `dag/derivation_dag.json`, or the review deposits in `documentation/grok_passes/`. Do not add `prompt.md` or a `receipts/` directory anywhere under `0_jeremys_insanity/`.
 
 ## What a finished proposal is

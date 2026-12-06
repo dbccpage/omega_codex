@@ -2,6 +2,8 @@
 
 Review copy for a later pass. The three files below are byte copies of the unprefixed sources. The anomalon tree was not edited. Nothing here was elaborated with `lake`. This folder is not one of the Grok cosmos packets G01–G40, and it does not discharge a DAG claim.
 
+PR #1042 review update. Direct Lean 4.33.0 checking with warnings treated as errors succeeded for `primitive_difference.lean`. A census of all 71 named theorems reported dependencies contained in `{propext, Quot.sound}`. The three deposited source hashes match the table below. The other two modules still require the recorded external imports. See the [review commands](../REVIEW.md).
+
 Source root, read 2026-12-06:
 
 `C:\Users\a343o\source\repos\anomalon_v0.1-main\anomalon_v0.1-main`
