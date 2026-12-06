@@ -56,6 +56,16 @@ class DerivationLayoutTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "reviewed Git edition"):
             catalogue(BASE, BASE, {**REGISTRY, "legacy_revision": "HEAD"})
 
+    def test_python_package_files_have_only_the_two_standard_exceptions(self):
+        paths = BASE | {"01_pregenesis/coordinator/__init__.py",
+                        "01_pregenesis/coordinator/__main__.py"}
+        self.assertEqual(catalogue(paths, BASE, REGISTRY)["totals"]["files"], len(paths))
+        for name in ("__other__.py", "__init__.exe", "__INIT__.py"):
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                catalogue(BASE | {"01_pregenesis/coordinator/" + name}, BASE, REGISTRY)
+        with self.assertRaises(ValueError):
+            catalogue(BASE | {"__init__.py"}, BASE, REGISTRY)
+
     def test_case_collision_in_a_retained_edition_fails(self):
         colliding = BASE | {"01_pregenesis/readme.md"}
         with self.assertRaisesRegex(ValueError, "path collision"):

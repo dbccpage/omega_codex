@@ -12,8 +12,8 @@
     "qm_problem_and_proof_atlas.md"
   ],
   "totals": {
-    "folders": 1919,
-    "files": 11378,
+    "folders": 1920,
+    "files": 11401,
     "file_extensions": {
       "(no extension)": 26,
       ".bin": 2,
@@ -27,13 +27,13 @@
       ".jsonl": 10,
       ".lock": 3,
       ".log": 8,
-      ".md": 5005,
+      ".md": 5011,
       ".mjs": 1,
       ".out": 18,
       ".patch": 4,
       ".pdf": 6,
       ".png": 12,
-      ".py": 350,
+      ".py": 367,
       ".rs": 18,
       ".sha256": 2,
       ".svg": 19,
@@ -49,7 +49,7 @@
       "control": 13,
       "document": 6,
       "figure": 19,
-      "prose": 5005,
+      "prose": 5011,
       "receipt": 10,
       "record": 4776,
       "retained:(no extension)": 13,
@@ -66,11 +66,11 @@
       "retained:.png": 12,
       "retained:.tex": 2,
       "retained:.uf2": 4,
-      "source": 368,
+      "source": 385,
       "table": 73,
       "text": 990
     },
-    "paths_sha256": "6c838eafb0538742175bbf8ef1c85cda4e9add059be904bf1855668ae8c8f4ed"
+    "paths_sha256": "70c1e57ab141210caf1aefde1bd51b19c382c18f1ce59750d7b8f3e52958bf96"
   },
   "folders": {
     "01_pregenesis": {
@@ -637,18 +637,18 @@
     "integration": {
       "role": "support",
       "title": "Integration and verification",
-      "folders": 277,
-      "files": 2113,
+      "folders": 278,
+      "files": 2131,
       "file_extensions": {
         "(no extension)": 9,
         ".cnf": 1,
         ".drat": 1,
         ".json": 1550,
         ".lock": 1,
-        ".md": 380,
+        ".md": 381,
         ".patch": 4,
         ".png": 1,
-        ".py": 37,
+        ".py": 54,
         ".rs": 7,
         ".sha256": 1,
         ".svg": 1,
@@ -662,7 +662,7 @@
         "config": 39,
         "control": 1,
         "figure": 1,
-        "prose": 380,
+        "prose": 381,
         "receipt": 1,
         "record": 1560,
         "retained:(no extension)": 8,
@@ -672,11 +672,11 @@
         "retained:.patch": 4,
         "retained:.png": 1,
         "retained:.uf2": 4,
-        "source": 44,
+        "source": 61,
         "table": 28,
         "text": 39
       },
-      "paths_sha256": "13b838bb950844286134fad372c2469bce11836752d954d82afbfac712bacde1"
+      "paths_sha256": "60583a7a932aca83e6c0439320f3e18da2af26c69a19c901c6595d59798216be"
     },
     "lggr": {
       "role": "support",
@@ -705,48 +705,22 @@
       "role": "obligation",
       "title": "OWE-05 · Occurrence license",
       "folders": 1,
-      "files": 14,
+      "files": 15,
       "file_extensions": {
         ".json": 2,
-        ".md": 11,
+        ".md": 12,
         ".toml": 1
       },
       "file_types": {
         "config": 1,
-        "prose": 11,
+        "prose": 12,
         "record": 2
       },
-      "paths_sha256": "aa6bafbc542681d36876566cbdcc13635d0f2d52741a784edaf0b6e69012d32e"
+      "paths_sha256": "bb95db1ca70c444d4f9cc33cbab5b689958e9bf9348616c4a252c5f3551d8013"
     },
     "owe_10601_scalar_walk_terms": {
       "role": "obligation",
       "title": "OWE-10601 · Scalar walk terms",
-      "folders": 0,
-      "files": 5,
-      "file_extensions": {
-        ".md": 5
-      },
-      "file_types": {
-        "prose": 5
-      },
-      "paths_sha256": "0616b11e147bba99a2058a6d4d48d4a6d83edbbe353a66b451fdf6d602819103"
-    },
-    "owe_10702_spin_ladder_and_area": {
-      "role": "obligation",
-      "title": "OWE-10702 · Spin ladder and area",
-      "folders": 0,
-      "files": 5,
-      "file_extensions": {
-        ".md": 5
-      },
-      "file_types": {
-        "prose": 5
-      },
-      "paths_sha256": "a53230f8ee9fc674f6454deaa9ff7feaadf55c4a5f70be910630a795d05f5067"
-    },
-    "owe_10_carriers_and_completion": {
-      "role": "obligation",
-      "title": "OWE-10 · Carriers and completion",
       "folders": 0,
       "files": 6,
       "file_extensions": {
@@ -755,20 +729,46 @@
       "file_types": {
         "prose": 6
       },
-      "paths_sha256": "656d1e178a1be1086430980895c287708942547938ac0f04712c3401119a3d19"
+      "paths_sha256": "c71d528d28c08fec4731df9a561dd2f674d5a630510811dd78fd30e9466624c4"
+    },
+    "owe_10702_spin_ladder_and_area": {
+      "role": "obligation",
+      "title": "OWE-10702 · Spin ladder and area",
+      "folders": 0,
+      "files": 6,
+      "file_extensions": {
+        ".md": 6
+      },
+      "file_types": {
+        "prose": 6
+      },
+      "paths_sha256": "cd2fff78a3f4b5b58e8d515c39851b06660934ec854fe3d1c4e660318f6cf84c"
+    },
+    "owe_10_carriers_and_completion": {
+      "role": "obligation",
+      "title": "OWE-10 · Carriers and completion",
+      "folders": 0,
+      "files": 7,
+      "file_extensions": {
+        ".md": 7
+      },
+      "file_types": {
+        "prose": 7
+      },
+      "paths_sha256": "755705351d92863414f5d3a896766ba913f6a407b6c052fe6514418ffc80bc49"
     },
     "owe_350_r7_presentation_paths": {
       "role": "obligation",
       "title": "OWE-350 · Presentation paths",
       "folders": 0,
-      "files": 5,
+      "files": 6,
       "file_extensions": {
-        ".md": 5
+        ".md": 6
       },
       "file_types": {
-        "prose": 5
+        "prose": 6
       },
-      "paths_sha256": "b5d0de5be996968013710c11eee0f8512efd1497965d453ecf8e1939a0ec8d9f"
+      "paths_sha256": "bfea63c00462b77335ca6fb1f8f1d4489d02f38706118e54c9539f81117660a8"
     },
     "test_civ": {
       "role": "support",

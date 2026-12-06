@@ -32,6 +32,12 @@ theorem thickened_affine_dyadic_covering_bound (N : Nat) (cellWidth eps L : Int)
 
 The task is to derive a necessary length inequality for a supplied cover. The comparison class consists of the cell counts and integer parameters satisfying those displayed hypotheses. The cost measure is the supplied cell count `N`. The implication follows by multiplication by a nonnegative count and transitivity. Constructing a geometric cover and bounding a sufficient number of cells require further evidence. G14 independently replays this implication and its negative-factor control.
 
+## Layout gate repair
+
+The required derivation-layout check also found a stale active inventory. The reviewed tree has 11,401 tracked files and 1,920 folders under `dag/derivations`. The manifest now records that inventory. The filename check accepts the two standard Python package filenames `__init__.py` and `__main__.py` in nested folders. Six layout tests passed, including rejection of other double-underscore names and a package file at the derivation root.
+
+Run `python -B -m unittest operations.dag.test_derivation_layout` from the repository root. For a sparse checkout, run `python -B -m operations.dag.derivation_layout check --revision HEAD` after committing to validate the sealed inventory.
+
 ## Reproduce the finite checks
 
 From this directory, with the pinned Lean binary on `PATH`, run these commands.

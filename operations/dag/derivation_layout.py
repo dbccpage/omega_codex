@@ -23,6 +23,7 @@ FILE_STEM = re.compile(SNAKE)
 CLAIM_FILE = re.compile(rf"(?:der|owe|img|tfq)_[0-9]+_{SNAKE}")
 RESERVED = re.compile(r"(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\..*)?", re.IGNORECASE)
 SPECIAL_FILES = frozenset({"README.md", "CLAIM_LEDGER.md", ".gitattributes", ".gitkeep"})
+PYTHON_PACKAGE_FILES = frozenset({"__init__.py", "__main__.py"})
 TYPES = {
     ".csv": "table", ".ebnf": "grammar", ".json": "record", ".jsonl": "record", ".lean": "source",
     ".log": "receipt", ".md": "prose", ".pdf": "document", ".py": "source",
@@ -116,7 +117,7 @@ def _problems(paths: set[str], baseline: set[str], registry: dict[str, Any]) -> 
             errors.append(f"{entry}: place new material inside its declared folder")
         elif file.suffix == ".lean":
             errors.append(f"{entry}: Lean modules belong in their maintained formal source home")
-        elif file.name not in SPECIAL_FILES and (file.suffix not in TYPES or not FILE_STEM.fullmatch(file.stem)):
+        elif file.name not in SPECIAL_FILES | PYTHON_PACKAGE_FILES and (file.suffix not in TYPES or not FILE_STEM.fullmatch(file.stem)):
             errors.append(f"{entry}: new files use ASCII lower snake_case and a declared extension")
         elif file.suffix == ".md" and file.stem.startswith(("der_", "owe_", "img_", "tfq_")) and not CLAIM_FILE.fullmatch(file.stem):
             errors.append(f"{entry}: claim filenames use a claim prefix, decimal ID and subject")
