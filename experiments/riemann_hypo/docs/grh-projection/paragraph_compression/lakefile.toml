@@ -12,4 +12,10 @@ name = "SeesawEndgameCompression"
 name = "CongruenceProgressionCompression"
 
 [[lean_lib]]
+name = "AggregateLiftBudget"
+
+[[lean_lib]]
+name = "ErrorPaidOnce"
+
+[[lean_lib]]
 name = "ParagraphCompressionAll"

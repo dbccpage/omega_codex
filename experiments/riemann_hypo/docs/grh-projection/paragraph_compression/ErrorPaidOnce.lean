@@ -33,7 +33,8 @@ theorem no_decoder_of_collision {Inp Desc Ans : Type} (F : Inp → Ans) (q : Inp
 
 `16 = 2^4`, so `16^(3/4) = 8`. The primitive-cycle zeta is the rational function
 `(1 - 8/q) / (1 - 16/q)` at `q = 8`. The full shift on the same alphabet is
-`1 / (1 - 16/q)`. Both records have exact recovery and cost-preserving reversal.
+`1 / (1 - 16/q)`. The description records the same two Boolean flags for both examples.
+The zero tests below use the values of these rational functions.
 -/
 
 def cycleZ (q : Rat) : Rat := (1 - 8 / q) / (1 - 16 / q)
@@ -101,15 +102,18 @@ def recordDesc : Record → RecoveryDesc
   | Record.cycle => sharedRecovery
   | Record.fullShift => sharedRecovery
 
-def recordVanishes : Record → Bool
-  | Record.cycle => true
-  | Record.fullShift => false
+def recordZ : Record → Rat → Rat
+  | Record.cycle => cycleZ
+  | Record.fullShift => fullZ
+
+def recordVanishes (record : Record) : Bool := decide (recordZ record 8 = 0)
 
 theorem cycle_and_shift_share_a_description :
     recordDesc Record.cycle = recordDesc Record.fullShift := rfl
 
 theorem cycle_and_shift_differ :
-    recordVanishes Record.cycle ≠ recordVanishes Record.fullShift := by decide
+    recordVanishes Record.cycle ≠ recordVanishes Record.fullShift := by
+  simp [recordVanishes, recordZ, cycleZ_at_three_quarters, fullZ_ne_zero]
 
 theorem recovery_does_not_decode_vanishing :
     ¬ ∃ decode : RecoveryDesc → Bool, ∀ z, decode (recordDesc z) = recordVanishes z :=

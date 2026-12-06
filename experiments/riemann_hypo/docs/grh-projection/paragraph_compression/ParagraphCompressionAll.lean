@@ -1,6 +1,8 @@
 import DualAccountAmplification
 import SeesawEndgameCompression
 import CongruenceProgressionCompression
+import AggregateLiftBudget
+import ErrorPaidOnce
 
 set_option autoImplicit false
 
@@ -9,10 +11,9 @@ namespace GRH.ParagraphCompressionAll
 /-!
 # Unified Barrel Module for the GRH Paragraph Compression Study
 
-Imports all three hermetic Core Lean 4.33.0 modules (`DualAccountAmplification`,
-`SeesawEndgameCompression`, `CongruenceProgressionCompression`) with zero namespace collisions
-across `GRHCompression`, `GRH.SeesawEndgame`, and `GRH.CongruenceProgression`, and exports
-unified synthesis theorems tying together:
+This package includes the lift-budget identities and cycle example. The synthesis
+theorems below combine results from the three earlier studies.
+
 1. Target 1 Route 1A (`0 ≤ D.dirCost`, `0 ≤ D.mainHeight`, direct `star_inequality` elimination
    without `abs_mainHeight_add_remainder_le` or `have crude`),
 2. Target 1 Route 1B obstructions (`IsSpread` hyperplane rank saturation `d - 1 < d`, `IndexLe`
