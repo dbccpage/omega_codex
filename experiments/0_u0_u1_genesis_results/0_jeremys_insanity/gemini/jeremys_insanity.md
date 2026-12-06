@@ -1,7 +1,7 @@
 # Jeremy's Insanity: Designing a Containerless Universe From Scratch
 
-> **Version:** `v0.4` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
-> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3` and Prompts 2–10 across `DeepSeek`, `Batch 2`, and `Batch 3`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
+> **Version:** `v0.5` (2026-12-05) · **Status:** From-scratch design notebook (`AuthorityEffect: None`).
+> Written **before** inspecting existing repository `.lean` files, hardened via multi-model adversarial review (Prompt 1 `ANS 1–3`, Prompts 2–10 across `DeepSeek`, `Batch 2`, and `Batch 3`, and Self-Prompts 1–4 audited against `DeepSeek`), and backed by standalone kernel-checked core Lean 4 code in [jeremys_insanity.lean](jeremys_insanity.lean). See [CHANGELOG.md](CHANGELOG.md) for every revision and rejected proposal.
 
 ---
 
@@ -161,15 +161,31 @@ For an unstructured finite map $q : X \to P$ and target $f : X \to Y$, $K = \max
 - **Naive fiber counting misses global obstructions:** In a CHSH/Bell correlation table $(E_{00}, E_{01}, E_{10}, E_{11}) = (1, 1, 1, -1)$ (violating the classical bound $2$ up to Tsirelson's $2\sqrt{2}$ or algebraic $4$), or an odd-cycle cochain with $H^1(C_3) \neq 0$, every local context is consistent ($K=1$ per context), yet no global nonnegative joint distribution or global cochain exists.
 - **`experiments/riemann_hypo` note:** The Rule 1 / Rule 2 question pattern travels cleanly as an organizational lens without deriving analytic theorems on its own; any literal connection to `riemann_hypo` remains deferred until source inspection.
 
+### Section 4b — What Can Be Known, When, and By Whom (`§6–§9` Mechanized Pillars)
+
+`v0.5` turns the three-axis epistemic limit program into standalone kernel-checked core Lean 4 witnesses:
+
+1. **By Whom — Multi-Observer Bundles & 3-Patch Cocycle Monodromy (`§6`):**
+   - `ObserverFamily` / `JointAdequate` (`joint_adequate_while_each_observer_obstructed`): on `Fin 3`, two `Bool`-valued observers each suffer a static `Obstruction`, while their joint product `(rep 0, rep 1)` separates all demands.
+   - `TripleCoherent` via `Option.bind` (`pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_forces_collapse`): three pairwise `Coherent` partial translations over `Fin 3` with `+1 mod 3` cyclic shift fail 3-way round-trip coherence and collapse any naive quotient carrier onto a constant map.
+2. **When — Adaptive Interaction Horizons & Irreversible Disturbance (`§7`):**
+   - `SameReportTree` & `AdaptiveStrategy` (`sameReportTree_blinds_strategy`, `strict_horizon_separation`): for every `T : Nat`, `(false, 0)` and `(true, 0)` agree on `horizonSys T` across all depth-`≤ T` adaptive strategies, yet separate cleanly at horizon `T + 1`.
+   - Discrete Complementarity (`compSys`, `no_adaptive_strategy_recovers_both_complementary_bits`, `compSys_resolves_single_bit_at_horizon_one`): every action measuring one bit erases the complementary bit, ruling out any depth-`t` adaptive strategy recovering both `(z, x)` from a single prepared state `(z, x, none)` while resolving one bit cleanly at horizon `1`.
+3. **Global No-Go Beyond Local Fibers — Integer CHSH & `H¹(C₃)` (`§8`):**
+   - Exact integer CHSH (`finite_chsh_bound`, `sumWeighted_chshTerm_decomp`, `pr_box_no_global_distribution`, `pr_box_locally_consistent`): every nonnegative integer distribution over `Bool⁴` stays inside `[-2·W, +2·W]`, barring the locally consistent `(1, 1, 1, -1)` PR-box table (`4·M ≤ 2·M`) without rational/floating assumptions.
+   - 3-Cycle Cohomology (`cycle3Delta`, `cycle3_coboundary_even`, `cycle3_all_true_not_coboundary`): pairs `path_cochain_determined_by_diff_and_offset` (`H¹(path) = 0`) with an even-parity witness blocking `δ f = (true, true, true)`.
+4. **Unified Receipt & Concrete Toys (`§9`):**
+   - `EpistemicOutcome` with proved mutual exclusivity (`epistemic_obstructed_rules_out_resolved`), instantiated on a **physics complementarity toy** (`physicsOneCopyObstructed`, `physicsSingleObservableResolved`) and **agentic AI memory/horizon toys** (`agenticSmallMemObstructed`, `agenticAdequateMemResolved`, `agenticHorizonObstructed`, `agenticHorizonResolvedOnStart`).
+
 ---
 
-## 5. Kernel-Verified Core Lean 4 Implementation (`v0.4`)
+## 5. Kernel-Verified Core Lean 4 Implementation (`v0.5`)
 
-The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** using only core Lean (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice` across all `35` public theorems: `23` depend on no axioms, `4` depend on `[propext]`, and `8` depend on `[propext, Quot.sound]`):
+The complete Lean 4 file lives at [jeremys_insanity.lean](jeremys_insanity.lean). It elaborates cleanly under both **Lean 4.33.0** and **Lean 4.35.0** with zero warnings and only core Lean (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice` across all `50` public theorems: `25` depend on no axioms, `11` depend on `[propext]`, and `14` depend on `[propext, Quot.sound]`):
 
 ```lean
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.4)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.5)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -179,7 +195,7 @@ set_option autoImplicit false
 
 namespace JeremysInsanity
 
-universe u v w
+universe u v w r
 
 /-! ## 1. Containerless Comparison (`D`, `Z`) and Minimal Countermodels -/
 
@@ -816,6 +832,466 @@ theorem path_cochain_determined_by_diff_and_offset {f g : Fin 3 → Bool}
   | 2 => exact h2
   | k + 3 => omega
 
+/-! ## 6. Multi-Observer Bundles and 3-Patch Cocycle Monodromy (Self-Prompt 1) -/
+
+/-- A finite indexed family of pattern-makers comparing items from `X`. -/
+structure ObserverFamily (X : Type u) (n : Nat) (P : Fin n → Type v) where
+  rep : (i : Fin n) → X → P i
+
+def JointRep {X : Type u} {n : Nat} {P : Fin n → Type v}
+    (F : ObserverFamily X n P) (x : X) : (i : Fin n) → P i :=
+  fun i => F.rep i x
+
+def JointAdequate {X : Type u} {n : Nat} {P : Fin n → Type v} {Y : Type w}
+    (F : ObserverFamily X n P) (need : X → Y) : Prop :=
+  ∀ x y, JointRep F x = JointRep F y → need x = need y
+
+private def obsRep (i : Fin 2) (x : Fin 3) : Bool :=
+  match i.val, x.val with
+  | 0, 2 => true
+  | 0, _ => false
+  | _, 0 => false
+  | _, _ => true
+
+private def obsNeed (x : Fin 3) : Bool :=
+  match x.val with
+  | 1 => true
+  | _ => false
+
+private def jointFam : ObserverFamily (Fin 3) 2 (fun _ => Bool) :=
+  { rep := obsRep }
+
+/-- Coalition adequacy: each observer individually fails via an explicit static
+    `Obstruction`, while the joint product tuple resolves `need` cleanly. -/
+theorem joint_adequate_while_each_observer_obstructed :
+    (∀ i : Fin 2, ∃ _ : Obstruction (ReportTask.mk (jointFam.rep i) obsNeed), True) ∧
+    JointAdequate jointFam obsNeed := by
+  refine ⟨?_, ?_⟩
+  · intro i
+    have h01 : i = 0 ∨ i = 1 := by
+      rcases i with ⟨k, hk⟩
+      match k with
+      | 0 => exact Or.inl rfl
+      | 1 => exact Or.inr rfl
+      | _ + 2 => omega
+    rcases h01 with rfl | rfl
+    · exact ⟨{ x := 0, y := 1, sameRep := rfl, diffNeed := Bool.noConfusion }, trivial⟩
+    · exact ⟨{ x := 1, y := 2, sameRep := rfl, diffNeed := Bool.noConfusion }, trivial⟩
+  · intro x y hEq
+    have h0 := congrFun hEq 0
+    have h1 := congrFun hEq 1
+    rcases x with ⟨kx, hkx⟩
+    rcases y with ⟨ky, hky⟩
+    match kx, ky with
+    | 0, 0 | 1, 1 | 2, 2 => rfl
+    | 0, 1 | 1, 0 => exact absurd h1 Bool.noConfusion
+    | 0, 2 | 2, 0 | 1, 2 | 2, 1 => exact absurd h0 Bool.noConfusion
+    | _ + 3, _ | _, _ + 3 => omega
+
+/-- Three-way cocycle consistency over partial translations using `Option.bind`. -/
+def TripleCoherent {P₁ : Type u} {P₂ : Type v} {P₃ : Type w}
+    (t12 : PartialTranslation P₁ P₂)
+    (t23 : PartialTranslation P₂ P₃)
+    (t31 : PartialTranslation P₃ P₁) : Prop :=
+  ∀ p : P₁, Option.bind (Option.bind (t12.r12 p) t23.r12) t31.r12 = some p
+
+/-- Three pairwise `Coherent` observers can still exhibit a non-trivial +1 mod 3
+    monodromy that violates `TripleCoherent`. -/
+theorem pairwise_coherent_triple_monodromy_fails :
+    let t12 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+    let t23 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+    let t31 : PartialTranslation (Fin 3) (Fin 3) :=
+      { r12 := fun i => some ⟨(i.val + 1) % 3, Nat.mod_lt _ (by decide)⟩
+        r21 := fun j => some ⟨(j.val + 2) % 3, Nat.mod_lt _ (by decide)⟩ }
+    Coherent t12 ∧ Coherent t23 ∧ Coherent t31 ∧ ¬ TripleCoherent t12 t23 t31 := by
+  let t12 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+  let t23 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+  let t31 : PartialTranslation (Fin 3) (Fin 3) :=
+    { r12 := fun i => some ⟨(i.val + 1) % 3, Nat.mod_lt _ (by decide)⟩
+      r21 := fun j => some ⟨(j.val + 2) % 3, Nat.mod_lt _ (by decide)⟩ }
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro p q; constructor <;> intro h <;> injection h with hEq <;> rw [hEq]
+  · intro p q; constructor <;> intro h <;> injection h with hEq <;> rw [hEq]
+  · intro p q
+    rcases p with ⟨kp, hkp⟩
+    rcases q with ⟨kq, hkq⟩
+    match kp, kq with
+    | 0, 0 | 0, 1 | 0, 2
+    | 1, 0 | 1, 1 | 1, 2
+    | 2, 0 | 2, 1 | 2, 2 => simp
+    | _ + 3, _ | _, _ + 3 => omega
+  · intro hTrip
+    have h0 := hTrip 0
+    simp [Option.bind] at h0
+
+/-- Any carrier quotient forced to respect the cyclic +1 mod 3 monodromy
+    collapses all three elements onto one value. -/
+theorem triple_monodromy_forces_collapse {C : Type u} (q : Fin 3 → C)
+    (hStep : ∀ i : Fin 3, q ⟨(i.val + 1) % 3, Nat.mod_lt _ (by decide)⟩ = q i) :
+    q 0 = q 1 ∧ q 1 = q 2 := by
+  have h01 : q 1 = q 0 := hStep 0
+  have h12 : q 2 = q 1 := hStep 1
+  exact ⟨h01.symm, h12.symm⟩
+
+/-! ## 7. Adaptive Interaction Horizons and Irreversible Disturbance (Self-Prompt 2) -/
+
+/-- Recursive finite-depth report indistinguishability (`t = 0` is trivial;
+    `t + 1` matches current report and all post-action trees of depth `t`). -/
+def SameReportTree {X : Type u} {A : Type v} {P : Type w}
+    (sys : DynamicSystem X A P) : Nat → X → X → Prop
+  | 0, _, _ => True
+  | t + 1, x, y => sys.rep x = sys.rep y ∧ ∀ a : A, SameReportTree sys t (sys.step x a) (sys.step y a)
+
+/-- An adaptive strategy of depth `t`: at depth `0` decides an answer from the
+    current report; at depth `t + 1` applies an action and branches on observed report. -/
+inductive AdaptiveStrategy (A : Type v) (P : Type w) (Y : Type r) : Nat → Type (max v w r) where
+  | decide (ans : P → Y) : AdaptiveStrategy A P Y 0
+  | act {t : Nat} (a : A) (next : P → AdaptiveStrategy A P Y t) : AdaptiveStrategy A P Y (t + 1)
+
+def evalStrategy {X : Type u} {A : Type v} {P : Type w} {Y : Type r}
+    (sys : DynamicSystem X A P) : {t : Nat} → AdaptiveStrategy A P Y t → X → Y
+  | 0, .decide ans, x => ans (sys.rep x)
+  | _ + 1, .act a next, x => evalStrategy sys (next (sys.rep x)) (sys.step x a)
+
+/-- Any two states with identical depth-`t + 1` report trees receive identical
+    outputs from every depth-`t` adaptive strategy. -/
+theorem sameReportTree_blinds_strategy {X : Type u} {A : Type v} {P : Type w} {Y : Type r}
+    (sys : DynamicSystem X A P) :
+    ∀ {t : Nat} (s : AdaptiveStrategy A P Y t) {x y : X},
+      SameReportTree sys (t + 1) x y → evalStrategy sys s x = evalStrategy sys s y
+  | _, .decide _, _, _, hTree => by
+    simp only [evalStrategy]
+    rw [hTree.1]
+  | _, .act a next, _, y, hTree => by
+    rcases hTree with ⟨hRep, hNext⟩
+    simp only [evalStrategy]
+    rw [hRep]
+    exact sameReportTree_blinds_strategy sys (next (sys.rep y)) (hNext a)
+
+def horizonSys (T : Nat) : DynamicSystem (Bool × Nat) Unit Bool where
+  rep  := fun s => if T + 1 ≤ s.2 then s.1 else false
+  step := fun s _ => (s.1, s.2 + 1)
+
+private theorem horizonSys_sameReportTree (T : Nat) :
+    ∀ (d k : Nat), d + k ≤ T + 1 →
+      SameReportTree (horizonSys T) d (false, k) (true, k)
+  | 0, _, _ => trivial
+  | d + 1, k, h => by
+    have hNot : ¬ (T + 1 ≤ k) := by omega
+    refine ⟨by simp [horizonSys, hNot], ?_⟩
+    intro _
+    exact horizonSys_sameReportTree T d (k + 1) (by omega)
+
+def runUnitsAndRead : (d : Nat) → AdaptiveStrategy Unit Bool Bool d
+  | 0 => .decide id
+  | d + 1 => .act () (fun _ => runUnitsAndRead d)
+
+private theorem runUnitsAndRead_eval (T : Nat) :
+    ∀ (d : Nat) (b : Bool) (k : Nat),
+      evalStrategy (horizonSys T) (runUnitsAndRead d) (b, k) =
+        if T + 1 ≤ k + d then b else false
+  | 0, b, k => by simp [runUnitsAndRead, evalStrategy, horizonSys]
+  | d + 1, b, k => by
+    have ih := runUnitsAndRead_eval T d b (k + 1)
+    have hStep : (horizonSys T).step (b, k) () = (b, k + 1) := rfl
+    simp only [runUnitsAndRead, evalStrategy]
+    rw [hStep, ih]
+    have hArith : k + 1 + d = k + (d + 1) := by omega
+    rw [hArith]
+
+/-- Strict horizon separation: at horizon `T`, all depth-`≤ T` adaptive strategies
+    are blinded between `(false, 0)` and `(true, 0)`, whereas depth `T + 1` separates them. -/
+theorem strict_horizon_separation (T : Nat) :
+    SameReportTree (horizonSys T) (T + 1) (false, 0) (true, 0) ∧
+    ∃ s : AdaptiveStrategy Unit Bool Bool (T + 1),
+      evalStrategy (horizonSys T) s (false, 0) = false ∧
+      evalStrategy (horizonSys T) s (true, 0) = true := by
+  refine ⟨horizonSys_sameReportTree T (T + 1) 0 (by omega), ⟨runUnitsAndRead (T + 1), ?_, ?_⟩⟩
+  · rw [runUnitsAndRead_eval]; simp
+  · rw [runUnitsAndRead_eval]; simp
+
+/-- Measurement choices for discrete complementarity: `mZ` measures the first bit
+    while collapsing the second; `mX` measures the second bit while collapsing the first. -/
+inductive MeasAct where
+  | mZ
+  | mX
+
+def compSys : DynamicSystem (Bool × Bool × Option Bool) MeasAct (Option Bool) where
+  rep  := fun s => s.2.2
+  step := fun s a => match a with
+    | .mZ => (s.1, false, some s.1)
+    | .mX => (false, s.2.1, some s.2.1)
+
+/-- Irreversible disturbance no-go theorem: no adaptive strategy of any depth `t`
+    recovers both complementary bits `(z, x)` from one prepared state `(z, x, none)`. -/
+theorem no_adaptive_strategy_recovers_both_complementary_bits
+    (t : Nat) (s : AdaptiveStrategy MeasAct (Option Bool) (Bool × Bool) t) :
+    ¬ (∀ z x : Bool, evalStrategy compSys s (z, x, none) = (z, x)) := by
+  intro hAll
+  cases s with
+  | decide ans =>
+    have h00 := hAll false false
+    have h01 := hAll false true
+    simp only [evalStrategy, compSys] at h00 h01
+    rw [h00] at h01
+    exact absurd h01 (by decide)
+  | act a next =>
+    cases a with
+    | mZ =>
+      have h00 := hAll false false
+      have h01 := hAll false true
+      simp only [evalStrategy, compSys] at h00 h01
+      rw [h00] at h01
+      exact absurd h01 (by decide)
+    | mX =>
+      have h00 := hAll false false
+      have h10 := hAll true false
+      simp only [evalStrategy, compSys] at h00 h10
+      rw [h00] at h10
+      exact absurd h10 (by decide)
+
+/-- A single copy of `compSys` resolves either single observable cleanly at horizon `1`. -/
+def measureFirstBit : AdaptiveStrategy MeasAct (Option Bool) Bool 1 :=
+  .act .mZ (fun _ => .decide (fun r => r.getD false))
+
+theorem compSys_resolves_single_bit_at_horizon_one (z x : Bool) :
+    evalStrategy compSys measureFirstBit (z, x, none) = z := by
+  cases z <;> rfl
+
+/-! ## 8. Exact Finite Bell/CHSH Bound and 3-Cycle Cohomology (Self-Prompt 3) -/
+
+abbrev Assign := Bool × Bool × Bool × Bool
+
+def bSign (b : Bool) : Int :=
+  if b then 1 else -1
+
+def allAssigns : List Assign :=
+  (Bool.false :: Bool.true :: []).flatMap fun a0 =>
+  (Bool.false :: Bool.true :: []).flatMap fun a1 =>
+  (Bool.false :: Bool.true :: []).flatMap fun b0 =>
+  (Bool.false :: Bool.true :: []).map fun b1 =>
+    (a0, a1, b0, b1)
+
+def corrE00 (σ : Assign) : Int := bSign σ.1 * bSign σ.2.2.1
+def corrE01 (σ : Assign) : Int := bSign σ.1 * bSign σ.2.2.2
+def corrE10 (σ : Assign) : Int := bSign σ.2.1 * bSign σ.2.2.1
+def corrE11 (σ : Assign) : Int := bSign σ.2.1 * bSign σ.2.2.2
+
+def chshTerm (σ : Assign) : Int :=
+  corrE00 σ + corrE01 σ + corrE10 σ - corrE11 σ
+
+/-- Every deterministic 4-tuple takes CHSH value strictly `+2` or `-2`. -/
+theorem chshTerm_pm_two (σ : Assign) : chshTerm σ = 2 ∨ chshTerm σ = -2 := by
+  rcases σ with ⟨a0, a1, b0, b1⟩
+  cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;> decide
+
+def sumWeights (w : Assign → Nat) : List Assign → Nat
+  | [] => 0
+  | σ :: l => w σ + sumWeights w l
+
+def sumWeighted (w : Assign → Nat) (f : Assign → Int) : List Assign → Int
+  | [] => 0
+  | σ :: l => (w σ : Int) * f σ + sumWeighted w f l
+
+private theorem neg_two_mul_nat_le_two_mul_nat :
+    ∀ n : Nat, (-2 : Int) * (n : Int) ≤ 2 * (n : Int)
+  | 0 => by decide
+  | k + 1 => by
+    have ih := neg_two_mul_nat_le_two_mul_nat k
+    have hL : (-2 : Int) * ((k + 1 : Nat) : Int) = (-2 : Int) * (k : Int) + (-2) := by omega
+    have hR : (2 : Int) * ((k + 1 : Nat) : Int) = (2 : Int) * (k : Int) + 2 := by omega
+    rw [hL, hR]
+    exact Int.add_le_add ih (by decide)
+
+/-- Exact finite integer CHSH inequality: for arbitrary nonnegative integer weights `w`,
+    the weighted CHSH sum stays inside `[-2·W, +2·W]`. -/
+theorem finite_chsh_bound (w : Assign → Nat) :
+    ∀ l : List Assign,
+      -2 * (sumWeights w l : Int) ≤ sumWeighted w chshTerm l ∧
+      sumWeighted w chshTerm l ≤ 2 * (sumWeights w l : Int)
+  | [] => by simp [sumWeights, sumWeighted]
+  | σ :: l => by
+    have ih := finite_chsh_bound w l
+    have hL : (-2 : Int) * (sumWeights w (σ :: l) : Int) =
+        (-2 : Int) * (w σ : Int) + (-2 : Int) * (sumWeights w l : Int) := by
+      simp only [sumWeights]
+      omega
+    have hR : (2 : Int) * (sumWeights w (σ :: l) : Int) =
+        (2 : Int) * (w σ : Int) + (2 : Int) * (sumWeights w l : Int) := by
+      simp only [sumWeights]
+      omega
+    have hBase := neg_two_mul_nat_le_two_mul_nat (w σ)
+    rcases chshTerm_pm_two σ with hPos | hNeg
+    · refine ⟨?_, ?_⟩
+      · simp only [sumWeighted, hPos]
+        rw [hL, Int.mul_comm (w σ : Int) 2]
+        exact Int.add_le_add hBase ih.1
+      · simp only [sumWeighted, hPos]
+        rw [hR, Int.mul_comm (w σ : Int) 2]
+        exact Int.add_le_add (Int.le_refl _) ih.2
+    · refine ⟨?_, ?_⟩
+      · simp only [sumWeighted, hNeg]
+        rw [hL, Int.mul_comm (w σ : Int) (-2)]
+        exact Int.add_le_add (Int.le_refl _) ih.1
+      · simp only [sumWeighted, hNeg]
+        rw [hR, Int.mul_comm (w σ : Int) (-2)]
+        exact Int.add_le_add hBase ih.2
+
+theorem sumWeighted_chshTerm_decomp (w : Assign → Nat) :
+    ∀ l : List Assign,
+      sumWeighted w chshTerm l =
+        sumWeighted w corrE00 l + sumWeighted w corrE01 l +
+        sumWeighted w corrE10 l - sumWeighted w corrE11 l
+  | [] => by simp [sumWeighted]
+  | σ :: l => by
+    have ih := sumWeighted_chshTerm_decomp w l
+    have hTerm : chshTerm σ = corrE00 σ + corrE01 σ + corrE10 σ - corrE11 σ := rfl
+    have hMul : (w σ : Int) * chshTerm σ =
+        (w σ : Int) * corrE00 σ + (w σ : Int) * corrE01 σ +
+        (w σ : Int) * corrE10 σ - (w σ : Int) * corrE11 σ := by
+      rw [hTerm, Int.mul_sub, Int.mul_add, Int.mul_add]
+    simp only [sumWeighted, hMul, ih]
+    omega
+
+/-- Any nonnegative global weight table realizing the PR-box correlators `(M, M, M, -M)`
+    with positive total weight `0 < M` is blocked inside classical linear bounds (`4M ≤ 2M`). -/
+theorem pr_box_no_global_distribution (w : Assign → Nat)
+    (hPos : 0 < sumWeights w allAssigns) :
+    let M : Int := (sumWeights w allAssigns : Int)
+    ¬ (sumWeighted w corrE00 allAssigns = M ∧
+       sumWeighted w corrE01 allAssigns = M ∧
+       sumWeighted w corrE10 allAssigns = M ∧
+       sumWeighted w corrE11 allAssigns = -M) := by
+  intro M ⟨h00, h01, h10, h11⟩
+  have hBound := (finite_chsh_bound w allAssigns).2
+  have hDecomp := sumWeighted_chshTerm_decomp w allAssigns
+  have hEq4 : sumWeighted w chshTerm allAssigns = ((4 * sumWeights w allAssigns : Nat) : Int) := by
+    omega
+  have hEq2 : (2 : Int) * (sumWeights w allAssigns : Int) = ((2 * sumWeights w allAssigns : Nat) : Int) := by
+    omega
+  rw [hEq4, hEq2] at hBound
+  have hNat : 4 * sumWeights w allAssigns ≤ 2 * sumWeights w allAssigns := Int.ofNat_le.mp hBound
+  omega
+
+/-- Each individual PR-box context pair `(1, 1, 1, -1)` is locally realizable (`K = 1` per fiber). -/
+theorem pr_box_locally_consistent :
+    (∃ σ : Assign, corrE00 σ = 1) ∧
+    (∃ σ : Assign, corrE01 σ = 1) ∧
+    (∃ σ : Assign, corrE10 σ = 1) ∧
+    (∃ σ : Assign, corrE11 σ = -1) := by
+  refine ⟨⟨(true, true, true, true), by decide⟩,
+          ⟨(true, true, true, true), by decide⟩,
+          ⟨(true, true, true, true), by decide⟩,
+          ⟨(true, true, true, false), by decide⟩⟩
+
+/-- Edge coboundary map `δ f` around a 3-cycle `Fin 3 → Bool`. -/
+def cycle3Delta (f : Fin 3 → Bool) : Bool × Bool × Bool :=
+  (Bool.xor (f 0) (f 1), Bool.xor (f 1) (f 2), Bool.xor (f 2) (f 0))
+
+theorem cycle3_coboundary_even (f : Fin 3 → Bool) :
+    let d := cycle3Delta f
+    Bool.xor (Bool.xor d.1 d.2.1) d.2.2 = false := by
+  cases hf0 : f 0 <;> cases hf1 : f 1 <;> cases hf2 : f 2 <;>
+  simp [cycle3Delta, hf0, hf1, hf2]
+
+/-- `H¹(C₃; ℤ/2) ≠ 0`: `(true, true, true)` is not a coboundary of any vertex assignment `Fin 3 → Bool`. -/
+theorem cycle3_all_true_not_coboundary :
+    ¬ ∃ f : Fin 3 → Bool, cycle3Delta f = (true, true, true) := by
+  rintro ⟨f, hf⟩
+  have hEven := cycle3_coboundary_even f
+  rw [hf] at hEven
+  exact Bool.noConfusion hEven
+
+/-! ## 9. Unified Epistemic Outcome and Physics / Agentic AI Toy Instances (Self-Prompt 4) -/
+
+/-- Either a constructive depth-`horizon` adaptive strategy resolving `need` on all states `X`,
+    or an explicit no-go certificate ruling out every strategy at that horizon. -/
+inductive EpistemicOutcome {X : Type u} {A : Type v} {P : Type w} {Y : Type r}
+    (sys : DynamicSystem X A P) (horizon : Nat) (need : X → Y) : Type (max u v w r) where
+  | resolved
+      (strat : AdaptiveStrategy A P Y horizon)
+      (sound : ∀ x : X, evalStrategy sys strat x = need x)
+  | obstructed
+      (x y : X)
+      (sameTree : SameReportTree sys (horizon + 1) x y)
+      (diffNeed : need x ≠ need y)
+  | obstructedDirect
+      (noStrat : ¬ ∃ strat : AdaptiveStrategy A P Y horizon, ∀ x : X, evalStrategy sys strat x = need x)
+
+/-- Mutual-exclusivity soundness: an `obstructed` witness inside `EpistemicOutcome`
+    rules out any `resolved` adaptive strategy at that horizon. -/
+theorem epistemic_obstructed_rules_out_resolved
+    {X : Type u} {A : Type v} {P : Type w} {Y : Type r}
+    {sys : DynamicSystem X A P} {horizon : Nat} {need : X → Y}
+    (x y : X) (hTree : SameReportTree sys (horizon + 1) x y) (hNeed : need x ≠ need y) :
+    ¬ ∃ strat : AdaptiveStrategy A P Y horizon, ∀ s : X, evalStrategy sys strat s = need s := by
+  rintro ⟨strat, hSound⟩
+  apply hNeed
+  rw [← hSound x, ← hSound y]
+  exact sameReportTree_blinds_strategy sys strat hTree
+
+/-- Physics Toy (1a): one prepared copy `(z, x)` under `compSys` yields an `obstructedDirect`
+    outcome at every horizon `t` when asked to recover both complementary bits. -/
+def physicsOneCopyObstructed (t : Nat) :
+    EpistemicOutcome compSys t (fun s => (s.1, s.2.1)) :=
+  EpistemicOutcome.obstructedDirect (fun ⟨strat, hSound⟩ =>
+    no_adaptive_strategy_recovers_both_complementary_bits t strat (fun z x => hSound (z, x, none)))
+
+/-- Physics Toy (1b): recovering one observable (`z`) succeeds constructively at horizon `1`. -/
+def physicsSingleObservableResolved :
+    EpistemicOutcome compSys 1 (fun s => s.1) :=
+  EpistemicOutcome.resolved measureFirstBit (fun ⟨z, _, _⟩ => by
+    cases z <;> rfl)
+
+/-- Agentic AI Toy (2a): 3 target labels (`Fin 3`) with 1-bit memory (`Fin 2`) at horizon `0`
+    always yields a witnessed `obstructed` outcome via `fin_pigeonhole`. -/
+def agenticSmallMemObstructed (rep : Fin 3 → Fin 2) :
+    let sys : DynamicSystem (Fin 3) Unit (Fin 2) := { rep := rep, step := fun x _ => x }
+    EpistemicOutcome sys 0 id :=
+  let sys : DynamicSystem (Fin 3) Unit (Fin 2) := { rep := rep, step := fun x _ => x }
+  let pair := fin_pigeonhole rep
+  EpistemicOutcome.obstructedDirect (by
+    rintro ⟨strat, hSound⟩
+    cases strat with
+    | decide ans =>
+      rcases pair with ⟨i, j, hNe, hEq⟩
+      apply hNe
+      have hi := hSound i
+      have hj := hSound j
+      simp only [evalStrategy, id] at hi hj
+      rw [← hi, ← hj, hEq])
+
+/-- Agentic AI Toy (2b): 2-bit memory (`Fin 4`) resolves 3 target labels at horizon `0`. -/
+def agenticAdequateMemResolved :
+    let sys : DynamicSystem (Fin 3) Unit (Fin 4) :=
+      { rep := fun x => ⟨x.val, by omega⟩, step := fun x _ => x }
+    EpistemicOutcome sys 0 id :=
+  let sys : DynamicSystem (Fin 3) Unit (Fin 4) :=
+    { rep := fun x => ⟨x.val, by omega⟩, step := fun x _ => x }
+  EpistemicOutcome.resolved
+    (.decide fun p => ⟨p.val % 3, Nat.mod_lt _ (by decide)⟩)
+    (fun x => by
+      rcases x with ⟨k, hk⟩
+      match k with
+      | 0 | 1 | 2 => rfl
+      | _ + 3 => omega)
+
+/-- Agentic AI Toy (2c): on `horizonSys T`, horizon `T` yields an explicit `obstructed` outcome,
+    while restricted initial states at horizon `T + 1` separate cleanly via `strict_horizon_separation`. -/
+def agenticHorizonObstructed (T : Nat) :
+    EpistemicOutcome (horizonSys T) T (fun s => s.1) :=
+  EpistemicOutcome.obstructed (false, 0) (true, 0)
+    (horizonSys_sameReportTree T (T + 1) 0 (by omega))
+    (by decide)
+
+def agenticHorizonResolvedOnStart (T : Nat) :
+    EpistemicOutcome (DynamicSystem.mk (fun s : Bool × Nat => (horizonSys T).rep s) (fun s a => (horizonSys T).step s a))
+      (T + 1) (fun s => s.1) :=
+  EpistemicOutcome.resolved (runUnitsAndRead (T + 1)) (fun ⟨b, k⟩ => by
+    have hEval := runUnitsAndRead_eval T (T + 1) b k
+    have hGe : T + 1 ≤ k + (T + 1) := by omega
+    simpa [horizonSys, hGe] using hEval)
+
 end JeremysInsanity
 ```
 
@@ -842,7 +1318,7 @@ Before opening the existing Lean modules to compare what already lives in `omega
 
 ## 7. Claim Hygiene Summary
 
-1. **What `v0.4` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and `35` theorems (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice`) covering local diagonal zero, 1-point diagonal-zero failure, 3-point non-transitivity quotient obstruction, Black-Wall dual-target incompatibility, static/dynamic (`DynamicNeedObstruction`)/gluing obstructions, hardened `LawfulLift` (`retract_iff`, `zeroCost_surj`, `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `forget_rep`), `minimalLift_cost_unique` + 3-way `EvolutionStep`, constructive `fin_pigeonhole` + `HasCapacity` / `capacity_lower_bound_of_resolves` + `cantor_no_surjection`, multi-observer `Coherent` + `SharedCore` + `partial_coherent_non_total_example` + `r12_inj_with_r21_collapse_not_coherent`, `{0,1}^3` even-parity linear code reduction, and `path_cochain_determined_by_diff_and_offset`.
-2. **What it does not support:** Comparison against existing repository Lean modules (still deferred until Section 6 design choices settle), domain theorems in `experiments/riemann_hypo`, or an unconditional necessity that every finite universe must grow forever without a declared ladder driver.
-3. **Narrowest defensible claim:** Separating host-language bookkeeping from object-level containers, bounding both `k = 0` (`zeroCost_surj`) and `k ≥ 1` (`HasCapacity`) stages against uncounted capacity smuggling, and enforcing `retract_iff` + `forget_rep` + `stuck` closes the adversarial loopholes surfaced across Prompt 1 (`ANS 1–3`) and Prompts 2–10 (`DeepSeek`, `Batch 2`, `Batch 3`) while preserving non-vacuous Rule-1 elimination and faithful `(X, D, Z)` / `S(n)` / `MSS-N` semantics.
-4. **Next test needed:** Incorporate any remaining external LLM replies and GLM's revised draft when returned, settle the six Section 6 choices, rebuild `.tex`/`.pdf`, and inspect the repository's existing Lean spine (`fm/lean/`, `atlas/archive/000_genesis/`, and `experiments/riemann_hypo`).
+1. **What `v0.5` supports:** Core Lean `4.33.0` and `4.35.0` kernel-checked types and `50` public theorems (`zero sorry`, `zero` custom axioms, `zero` `Classical.choice`) covering containerless `(X, D, Z)` countermodels, static/dynamic/gluing obstructions, `LawfulLift` anti-cheat (`retract_iff`, `zeroCost_surj`, `no_zeroCost_lift_unit_to_bool`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `forget_rep`), `HasCapacity` + constructive `fin_pigeonhole` + `cantor_no_surjection`, multi-observer `SharedCore` / `JointAdequate` / 3-patch cyclic monodromy (`pairwise_coherent_triple_monodromy_fails`), `SameReportTree` / `AdaptiveStrategy` horizon separation and `compSys` irreversible complementarity (`no_adaptive_strategy_recovers_both_complementary_bits`), exact integer CHSH (`finite_chsh_bound`, `pr_box_no_global_distribution`), `H¹(C₃)` (`cycle3_all_true_not_coboundary`), and `EpistemicOutcome` with proved `epistemic_obstructed_rules_out_resolved` instantiated on finite physics and agentic AI toy models.
+2. **What it does not support:** Empirical claims about real frontier LLMs or physical quantum hardware beyond the declared finite toy models, comparison against existing repository Lean modules (still deferred until Section 6 design choices settle), or domain theorems in `experiments/riemann_hypo`.
+3. **Narrowest defensible claim:** Kernel-checking `(What: Cap/Stage, When: AdaptiveStrategy/horizon, By Whom: ObserverFamily/Terms)` inside one Mathlib-free Lean 4 spine separates locally decidable resolutions from constructive obstruction witnesses without `Classical.choice` or external viewer assumptions.
+4. **Next test needed:** Review `v0.5` alongside GLM `v2` (and any GLM Revision 3 reply), settle Section 6 / `D1–D16`, rebuild `.tex`/`.pdf`, and execute the Peek-Day bridge comparison against `fm/lean/`, `atlas/archive/000_genesis/`, `experiments/riemann_hypo`, and `experiments/projection_obstruction/projection_obstruction_primitive_difference_walk`.

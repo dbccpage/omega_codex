@@ -4,6 +4,27 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 
 ---
 
+## `v0.5` — 2026-12-05 (Self-Prompts 1–4 Mechanization: Multi-Observer, Horizons, CHSH/C₃, Unified Receipt)
+
+### Triggers
+- Self-Prompts 1–4 blueprint targeting **what** can be known (`Cap`/`Stage`), **when** (`AdaptiveStrategy`/horizon & disturbance), and **by whom** (`ObserverFamily`/`Terms`), audited adversarially against `DeepSeek` and mechanized in core Lean 4 (`§6–§9`).
+
+### Accepted & Mechanized Changes
+1. **Multi-Observer Bundles & 3-Patch Cocycle Monodromy (`§6`, Self-Prompt 1):** Mechanized `ObserverFamily`, `JointRep`, `JointAdequate` (`joint_adequate_while_each_observer_obstructed`), `TripleCoherent` using `Option.bind`, `pairwise_coherent_triple_monodromy_fails`, and `triple_monodromy_forces_collapse` over `Fin 3`.
+2. **Adaptive Horizons & Irreversible Complementarity (`§7`, Self-Prompt 2):** Mechanized `SameReportTree`, `AdaptiveStrategy`, `evalStrategy`, `sameReportTree_blinds_strategy`, `horizonSys`, `strict_horizon_separation` (all depth `≤ T` blinded while depth `T + 1` separates), and `compSys` (`no_adaptive_strategy_recovers_both_complementary_bits` for every horizon `t` + `compSys_resolves_single_bit_at_horizon_one`).
+3. **Exact Integer CHSH & `H¹(C₃)` Cycle Cohomology (`§8`, Self-Prompt 3):** Mechanized `chshTerm_pm_two`, constructive `finite_chsh_bound` (`[-2·W, +2·W]`), `sumWeighted_chshTerm_decomp`, `pr_box_no_global_distribution`, `pr_box_locally_consistent`, `cycle3Delta`, `cycle3_coboundary_even`, and `cycle3_all_true_not_coboundary` without `Rat`, floats, or `Classical.choice`.
+4. **Unified `EpistemicOutcome` & Finite Toys (`§9`, Self-Prompt 4):** Added `EpistemicOutcome` (`resolved` / `obstructed` / `obstructedDirect`) with proved `epistemic_obstructed_rules_out_resolved`, instantiated across finite physics (`physicsOneCopyObstructed`, `physicsSingleObservableResolved`) and agentic AI (`agenticSmallMemObstructed`, `agenticAdequateMemResolved`, `agenticHorizonObstructed`, `agenticHorizonResolvedOnStart`) witnesses.
+5. **Constructive Purity Verified:** All `50` public theorems pass both Lean `4.33.0` and Lean `4.35.0` with zero warnings, `0 sorry`, `0` custom axioms, and `0` `Classical.choice` (`25` none, `11` `[propext]`, `14` `[propext, Quot.sound]`). `.tex`/`.pdf` remain held at `v0.1`.
+
+### Explicitly Rejected / Corrected Suggestions (DeepSeek Self-Prompts 1–4 Blueprint)
+| Source | Suggested Construction | Reason Rejected / Corrected |
+| --- | --- | --- |
+| **DeepSeek (Self-Prompt 1b)** | Write `r31 <$> (r23 <$> r12 p) = some p` using `<$>`. | **Type error on nested `Option`:** `r23 : P₂ → Option P₃` and `r31 : P₃ → Option P₁` return `Option`, so `<$>` (`Option.map`) yields `Option (Option (Option P₁))`; corrected to `Option.bind`. |
+| **DeepSeek (Self-Prompt 2b)** | Construct table `m_X(z₀) = x₊`, `m_X(z₁) = x₋` as "irreversible disturbance." | **Reversible, not complementary:** Mapping `z₀ ↦ x₊` and `z₁ ↦ x₋` preserves the bit! Running `m_Z` then `m_X` recovers BOTH `Need₁` and `Need₂`; replaced by genuine state-collapsing `compSys` + all-horizon no-go theorem `no_adaptive_strategy_recovers_both_complementary_bits`. |
+| **DeepSeek (Self-Prompt 4)** | Assert `obstruct` excludes `resolve` in prose without a proof, and claim `measure Z, re-prepare, measure X` works *"only for one copy / for one copy obstruct fires"*. | **Missing soundness theorem + inverted 1-copy phrasing:** Proved `epistemic_obstructed_rules_out_resolved` via `sameReportTree_blinds_strategy`, separated `physicsOneCopyObstructed` from single-observable `physicsSingleObservableResolved`, and instantiated `agenticSmallMemObstructed` directly from `fin_pigeonhole`. |
+
+---
+
 ## `v0.4` — 2026-12-05 (External Batch 3 Prompts 3–10 Audit + Capacity/Cochain Mechanization)
 
 ### Triggers
