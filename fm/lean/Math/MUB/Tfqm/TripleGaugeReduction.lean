@@ -19,9 +19,9 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FinCases
-import BasisExtensionObstruction
-import ExtensionCurvatureObstruction
-import TripleExtensionAssembly
+import MUB.Tfqm.BasisExtensionObstruction
+import MUB.Tfqm.ExtensionCurvatureObstruction
+import MUB.Tfqm.TripleExtensionAssembly
 /-!
 # D1: the U(d) gauge action on MU triples and the normalization reduction
 
@@ -140,17 +140,16 @@ This discharges the gauge-invariance claim used (asserted) by the ASSEMBLY. -/
 theorem psiVal_gaugeSmul (V : Matrix.unitaryGroup (Fin d) ℂ) (T : MUTriple d) :
     psiVal (gaugeSmul V T) = psiVal T := by
   rw [psiVal, psiVal, phi_eq_sInf, phi_eq_sInf]
-  congr 1
+  rw [show (Psi_basis (gaugeSmul V T).toFlat).mass = basisDeviation (gaugeSmul V T).toFlat from rfl,
+      show (Psi_basis T.toFlat).mass = basisDeviation T.toFlat from rfl]
+  apply congrArg sInf
   ext r
   constructor
   · rintro ⟨U, -, rfl⟩
     exact ⟨star V * U, Set.mem_univ _, (basisDeviation_gaugeSmul V T U).symm⟩
   · rintro ⟨U, -, rfl⟩
     refine ⟨V * U, Set.mem_univ _, ?_⟩
-    rw [show (Psi_basis (gaugeSmul V T).toFlat).mass = basisDeviation (gaugeSmul V T).toFlat from rfl,
-      basisDeviation_gaugeSmul]
-    congr 1
-    rw [← mul_assoc, Unitary.star_mul_self, one_mul]
+    rw [basisDeviation_gaugeSmul, ← mul_assoc, Unitary.star_mul_self, one_mul]
 
 /-- **D1 (normalization reduction).** Every MU triple is gauge-equivalent to one whose
 first basis is the identity (`V = star T₀`), so it suffices to verify positivity on the

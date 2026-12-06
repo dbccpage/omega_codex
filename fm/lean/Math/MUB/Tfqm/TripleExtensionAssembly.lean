@@ -19,8 +19,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FinCases
-import BasisExtensionObstruction
-import ExtensionCurvatureObstruction
+import MUB.Tfqm.BasisExtensionObstruction
+import MUB.Tfqm.ExtensionCurvatureObstruction
 /-!
 # The MUB-extension assembly: a mechanized reduction of MUB(d) ≤ 3
 
@@ -110,7 +110,7 @@ instance : CompactSpace (MUTriple d) := by
     refine isClosed_iInter fun a => isClosed_iInter fun b => isClosed_iInter fun _ =>
       isClosed_iInter fun i => isClosed_iInter fun j => ?_
     refine isClosed_eq ?_ continuous_const
-    refine (Continuous.norm ?_).pow 2
+    refine (Continuous.norm (E := ℂ) ?_).pow 2
     refine continuous_finsetSum _ (fun k _ => ?_)
     exact (continuous_star.comp (continuous_triple_entry a k i)).mul
       (continuous_triple_entry b k j)
@@ -144,7 +144,7 @@ theorem continuous_uncurry_basisDeviation :
   unfold basisDeviation
   refine continuous_finsetSum _ (fun j _ => continuous_finsetSum _ (fun i _ => ?_))
   refine (Continuous.sub ?_ continuous_const).abs
-  refine (Continuous.norm ?_).pow 2
+  refine (Continuous.norm (E := ℂ) ?_).pow 2
   unfold overlap
   refine continuous_finsetSum _ (fun k _ => ?_)
   refine (continuous_star.comp ((continuous_toFlat_entry i k).comp continuous_fst)).mul ?_

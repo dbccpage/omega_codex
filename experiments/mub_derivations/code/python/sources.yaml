@@ -6,12 +6,12 @@ entrypoint: experiments/mub_derivations/code/python/mub_invariant_systems.py
 archive_member_index: experiments/mub_derivations/docs/verification-kits.md
 groups:
   "Additional named repository sources and comparisons":
-    - "atlas/archive/001_witnessed_difference_programme/code/derivation_controls/bridge_mub6_coverage/__init__.py"
-    - "atlas/archive/001_witnessed_difference_programme/code/derivation_controls/bridge_mub6_coverage/test_witness.py"
-    - "atlas/archive/001_witnessed_difference_programme/code/derivation_controls/bridge_mub6_coverage/witness.py"
-    - "atlas/archive/001_witnessed_difference_programme/code/derivation_controls/wdp_21_16_mub6/__init__.py"
-    - "atlas/archive/001_witnessed_difference_programme/code/derivation_controls/wdp_21_16_mub6/test_witness.py"
-    - "atlas/archive/001_witnessed_difference_programme/code/derivation_controls/wdp_21_16_mub6/witness.py"
+    - "atlas/papers/001_witnessed_difference_programme/code/derivation_controls/bridge_mub6_coverage/__init__.py"
+    - "atlas/papers/001_witnessed_difference_programme/code/derivation_controls/bridge_mub6_coverage/test_witness.py"
+    - "atlas/papers/001_witnessed_difference_programme/code/derivation_controls/bridge_mub6_coverage/witness.py"
+    - "atlas/papers/001_witnessed_difference_programme/code/derivation_controls/wdp_21_16_mub6/__init__.py"
+    - "atlas/papers/001_witnessed_difference_programme/code/derivation_controls/wdp_21_16_mub6/test_witness.py"
+    - "atlas/papers/001_witnessed_difference_programme/code/derivation_controls/wdp_21_16_mub6/witness.py"
     - "dag/derivations/tfqm/derivations/25_mub/checks/mub-prime-power-construction.py"
     - "dag/derivations/tfqm/derivations/25_mub/checks/mub6-finite-corner-reduction.py"
     - "dag/derivations/tfqm/derivations/25_mub/checks/mub6-weyl-heisenberg-d6.py"
@@ -45,7 +45,7 @@ groups:
     - "experiments/product_paper_ripper/mub6_classification/8_checks.py"
     - "experiments/product_paper_ripper/mub6_classification/replay_seed_2312.py"
     - "experiments/product_paper_ripper/one_equator_three_axes/8_checks.py"
-    - "fm/lean/MUB/replay_cover.py"
+    - "fm/lean/Math/MUB/replay_cover.py"
   "Program interface and parity checks":
     - "experiments/mub_derivations/code/python/check_parity.py"
     - "experiments/mub_derivations/code/python/ct_center_sides.py"

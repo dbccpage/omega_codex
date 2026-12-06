@@ -62,7 +62,7 @@ def verify(dag, *, source_files, read):
 
 
 def evidence_link(path):
-    return f"[{Path(path).name}]({os.path.relpath(ROOT / path, EXPERIMENT)})"
+    return f"[{Path(path).name}]({Path(os.path.relpath(ROOT / path, EXPERIMENT)).as_posix()})"
 
 
 def render(dag):

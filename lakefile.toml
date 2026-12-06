@@ -988,7 +988,7 @@ roots = [
 
 [[lean_lib]]
 name = "MUBPairingImplementation"
-srcDir = "fm/lean"
+srcDir = "fm/lean/Math"
 roots = ["MUB.SzollosiLaurentPairing"]
 
 [[lean_lib]]
@@ -998,8 +998,39 @@ roots = ["Tfqm.SzollosiLaurentPairing"]
 
 [[lean_lib]]
 name = "MUB"
-srcDir = "fm/lean"
-roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FramePotential", "MUB.TwoCirculant", "MUB.QuaternionicMUB6", "MUB.IsolatedWall", "MUB.CenterGramBridge", "MUB.IsolatedLocus", "MUB.QuaternionicObstructions", "MUB.ExceptionalCorners", "MUB.OpenAIFiniteBridge", "MUB.DimensionTenStabilizer", "MUB.PrimePowerOddChar", "MUB.WeylHeisenbergD6", "MUB.SmallDimensionMUB", "MUB.TaoLaurentRing", "MUB.TensorComposition", "MUB.FiniteCornerReduction", "MUB.CombinatorialGluing"]
+srcDir = "fm/lean/Math"
+roots = [
+  "MUB.AgreementMargin",
+  "MUB.CenterLocus",
+  "MUB.CubeFibers",
+  "MUB.FramePotential",
+  "MUB.TwoCirculant",
+  "MUB.QuaternionicMUB6",
+  "MUB.IsolatedWall",
+  "MUB.CenterGramBridge",
+  "MUB.IsolatedLocus",
+  "MUB.QuaternionicObstructions",
+  "MUB.ExceptionalCorners",
+  "MUB.OpenAIFiniteBridge",
+  "MUB.DimensionTenStabilizer",
+  "MUB.PrimePowerOddChar",
+  "MUB.WeylHeisenbergD6",
+  "MUB.SmallDimensionMUB",
+  "MUB.TaoLaurentRing",
+  "MUB.TensorComposition",
+  "MUB.FiniteCornerReduction",
+  "MUB.CombinatorialGluing",
+  "MUB.ConditionalGap",
+  "MUB.FourierLandingBypass",
+  "MUB.Tfqm.TotalUnimodularity",
+  "MUB.Tfqm.SparseLanding",
+  "MUB.Tfqm.SparseLandingGeneral",
+  "MUB.Tfqm.L1CellBisectionBridge",
+  "MUB.ForcedRay",
+  "MUB.TwoProducts",
+  "MUB.QuartetLanding",
+  "MUB.ApproxTripleFloor",
+]
 
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
 [[lean_lib]]

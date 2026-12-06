@@ -1,4 +1,3 @@
-import AdditiveCharacter
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 
@@ -26,10 +25,7 @@ theorem finite_field_additive_character_sum_zero_from_nontrivial_value
     {F R : Type*} [Field F] [Fintype F] [Field R]
     (ψ : AddChar F R) {a : F} (ha : ψ a ≠ 1) :
     (∑ x : F, ψ x) = 0 := by
-  refine finite_character_sum_vanishes_from_nontrivial_translation
-    (Equiv.addLeft a) ψ (ψ a) ?_ ha
-  intro x
-  exact AddChar.map_add_eq_mul ψ a x
+  exact finite_additive_character_sum_zero_of_ne_one ψ (fun h => ha (by rw [h]; rfl))
 
 theorem finite_field_nontrivial_additive_character_is_primitive
     {F R : Type*} [Field F] [CommMonoid R]

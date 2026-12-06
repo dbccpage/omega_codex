@@ -14,8 +14,8 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 PIN = "68bf90c0f9fe2a04ff6f778a1254cb29b6b5d90f"
 SOURCES = {
-    "fm/lean/MUB/ReflectedSlices.lean": "e68407230b1514e2751aa7d92bcd7fc9d1ef5b72dca48abeee365e0469d32e76",
-    "fm/lean/MUB/dita_torus_lean_slice.json": "83f64f57ee0efd4088e00d29e1b5637630997937516da3c102cfbeb1459edccf",
+    "fm/lean/Math/MUB/ReflectedSlices.lean": "e68407230b1514e2751aa7d92bcd7fc9d1ef5b72dca48abeee365e0469d32e76",
+    "fm/lean/Math/MUB/dita_torus_lean_slice.json": "83f64f57ee0efd4088e00d29e1b5637630997937516da3c102cfbeb1459edccf",
     "code/rust/math/mub/dita_fourier_tile.json": "4c8d47b37b6ad0d7d7008753889aa461268e52bc783cc721d275f0d9288d8074",
 }
 H = 1 << 20

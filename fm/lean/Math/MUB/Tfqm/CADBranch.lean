@@ -2,7 +2,6 @@ import Mathlib.Data.Real.Basic
 import Mathlib.Data.Rat.Cast.Defs
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
-import CaseCoverage
 
 /-!
 # Real Semialgebraic Branch Positivstellensatz & Sign Obstruction
@@ -35,8 +34,6 @@ AuthorityEffect: None.
 -/
 
 namespace MUB.CADBranch
-
-open MUB.CaseCoverage
 
 /-!
 ## 1. General Stengle Positivstellensatz Soundness in ℝ

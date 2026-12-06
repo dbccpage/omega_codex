@@ -728,7 +728,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         "fm/lean/Math/ProjectionObstruction/**", "fm/lean/Math/ProjectionObstruction.lean",
         "fm/lean/Handoffs/**", "fm/lean/LGGR/**", "fm/lean/Compatibility/**",
         "fm/lean/Archive/Reasoning/**", "fm/lean/U1/Archive/N19L57G1/**",
-        "fm/lean/MUB/SzollosiLaurentPairing.lean",
+        "fm/lean/Math/MUB/SzollosiLaurentPairing.lean",
     ] {
         assert!(lean_paths.iter().any(|watched| watched == path), "unwatched root Lean input: {path}");
     }

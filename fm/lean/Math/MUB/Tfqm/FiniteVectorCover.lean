@@ -19,7 +19,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FinCases
-import ExtensionCurvatureObstruction
+import MUB.Tfqm.ExtensionCurvatureObstruction
 /-!
 # Wiring the exact interval cover into the MUB(6) no-go
 

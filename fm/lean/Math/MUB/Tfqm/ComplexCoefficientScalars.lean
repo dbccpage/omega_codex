@@ -1,4 +1,4 @@
-import HilbertPhaseNormalization
+import MUB.Tfqm.HilbertPhaseNormalization
 /-!
 Complex coefficient scalar package.
 

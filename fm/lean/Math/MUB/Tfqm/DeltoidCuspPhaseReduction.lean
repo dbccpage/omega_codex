@@ -1,4 +1,10 @@
-import DeltoidCuspInputAudit
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.Matrix.Basic
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Linarith
 
 /-!
 # Generic phase and normalization reductions for literal overlap equations

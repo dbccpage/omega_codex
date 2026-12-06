@@ -40,7 +40,7 @@ def rust_copies(groups):
 def inventories():
     rust = {r["path"]: r["selection"] for r in table(f"{EXPERIMENT}/inventory/rust.tsv")}
     lean = {}
-    for row in table("fm/lean/MUB/source_map.tsv"):
+    for row in table("fm/lean/Math/MUB/source_map.tsv"):
         lean.setdefault(row["original_path"], "Original location · " + row["role"])
         lean[row["current_path"]] = row["role"]
     files = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")

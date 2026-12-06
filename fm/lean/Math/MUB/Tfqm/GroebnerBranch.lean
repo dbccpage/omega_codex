@@ -2,8 +2,6 @@ import Mathlib.Data.Real.Basic
 import Mathlib.Data.Rat.Cast.Defs
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
-import CertificatePilot
-import CaseCoverage
 
 /-!
 # Exact Gröbner Nullstellensatz Refutation on Infeasible Sub-Branches
@@ -38,8 +36,6 @@ AuthorityEffect: None.
 -/
 
 namespace MUB.GroebnerBranch
-
-open MUB.CertificatePilot
 
 /-!
 ## 1. Annihilated Entry Branch Nullstellensatz Refutation

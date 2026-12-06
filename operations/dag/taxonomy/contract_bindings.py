@@ -42,7 +42,7 @@ from audit_lib.yaml_fastload import load_strict_json_object_bytes
 
 LEAN_CUSTODY = "fm/lean/SourceTaxonomy.tsv"
 LEAN_RECEIPTS = "dag/derivations/lean_receipt_relocations.json"
-MUB_SOURCES = "fm/lean/MUB/source_map.tsv"
+MUB_SOURCES = "fm/lean/Math/MUB/source_map.tsv"
 RUST_DIRECTORIES = "code/rust/math/directory_moves.tsv"
 
 

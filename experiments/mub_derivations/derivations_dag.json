@@ -44,9 +44,30 @@
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness.md",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness-replay.md",
         "experiments/mub_derivations/docs/approximate_triple_floor_counterexample.md",
-        "experiments/mub_derivations/quantitative-gap/proof.md"
+        "experiments/mub_derivations/quantitative-gap/proof.md",
+        "fm/lean/Math/MUB/GlobalGapWitness.lean",
+        "fm/lean/Math/MUB/QuantGapWitness.lean"
       ],
-      "verification": "Q6-WITNESS supplies δ = 10^(-6379·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms."
+      "verification": "Q6-WITNESS supplies δ = 10^(-6379·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms.",
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/GlobalGapWitness.lean",
+          "names": [
+            "GlobalGapWitness",
+            "no_four_mub_of_globalGapWitness",
+            "globalGapWitness_of_quantitativeLanding",
+            "globalGapWitness_of_polynomialGap"
+          ],
+          "role": "Lean defines GlobalGapWitness, excludes Attainable 4 from any positive gap witness, and reduces both open routes."
+        },
+        {
+          "path": "fm/lean/Math/MUB/QuantGapWitness.lean",
+          "names": [
+            "q6_global_gap_witness"
+          ],
+          "role": "Lean derives GlobalGapWitness q6Eta on Q6WitnessTerms."
+        }
+      ]
     },
     {
       "id": "ROUTE-QUANTITATIVE-LANDING",
@@ -63,7 +84,20 @@
       "evidence_paths": [
         "experiments/mub_derivations/docs/what_remains.md",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean",
-        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean"
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean",
+        "fm/lean/Math/MUB/QuartetLanding.lean",
+        "fm/lean/Math/MUB/ForcedRay.lean",
+        "fm/lean/Math/MUB/GlobalGapWitness.lean"
+      ],
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/GlobalGapWitness.lean",
+          "names": [
+            "QuantitativeLandingTerms",
+            "globalGapWitness_of_quantitativeLanding"
+          ],
+          "role": "Lean types the ambient-unitary quantitative landing obligation and proves it yields GlobalGapWitness δ (route remains OPEN)."
+        }
       ]
     },
     {
@@ -79,7 +113,18 @@
       "boundary": "A certified feasible tuple refutes the tested margin. Smaller rational candidates remain open.",
       "next_check": "Test δ = 1/40,000. Certify infeasibility of all the closed constraints for this or another positive rational δ. This yields a strict discrepancy in an original entry.",
       "evidence_paths": [
-        "experiments/mub_derivations/docs/what_remains.md"
+        "experiments/mub_derivations/docs/what_remains.md",
+        "fm/lean/Math/MUB/GlobalGapWitness.lean"
+      ],
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/GlobalGapWitness.lean",
+          "names": [
+            "PolynomialGapTerms",
+            "globalGapWitness_of_polynomialGap"
+          ],
+          "role": "Lean types the closed polynomial infeasibility obligation and proves it yields GlobalGapWitness δ (route remains OPEN)."
+        }
       ]
     },
     {
@@ -97,12 +142,12 @@
         "The product triple T_0 uses the identity and the orthonormalized tensor-product bases X_2 ⊗ Q_0 and Y_2 ⊗ Q_1"
       ],
       "evidence_paths": [
-        "fm/lean/MUB/OpenAIFiniteBridge.lean",
-        "fm/lean/MUB/TensorComposition.lean",
-        "fm/lean/MUB/TwoCirculant.lean",
+        "fm/lean/Math/MUB/OpenAIFiniteBridge.lean",
+        "fm/lean/Math/MUB/TensorComposition.lean",
+        "fm/lean/Math/MUB/TwoCirculant.lean",
         "code/rust/math/mub/openai_bridge.rs",
         "experiments/mub_derivations/code/python/mub_invariant_systems.py",
-        "fm/lean/MUB/Model.lean",
+        "fm/lean/Math/MUB/Model.lean",
         "experiments/mub_derivations/lean4/MUB/Model.lean",
         "experiments/mub_derivations/lean4/MUB/TensorComposition.lean"
       ],
@@ -110,14 +155,14 @@
       "verification": "The product witness constructs three bases in the concrete complex Lean model. The core cyclotomic sources and native checks verify separate exact realizations.",
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/Model.lean",
+          "path": "fm/lean/Math/MUB/Model.lean",
           "names": [
             "attainable_three"
           ],
           "role": "Lean constructs an attainable family of three actual complex orthonormal bases."
         },
         {
-          "path": "fm/lean/MUB/TensorComposition.lean",
+          "path": "fm/lean/Math/MUB/TensorComposition.lean",
           "names": [
             "d6_kron_overlap_witness"
           ],
@@ -138,7 +183,7 @@
         "Fourth unit vector v unbiased to all 18 basis rays satisfies p_{Bj}(v) = 1/6 and C_T(v) = 1/6"
       ],
       "evidence_paths": [
-        "fm/lean/MUB/AgreementMargin.lean",
+        "fm/lean/Math/MUB/AgreementMargin.lean",
         "code/rust/math/mub/agreement.rs",
         "experiments/mub_derivations/lean4/MUB/AgreementMargin.lean"
       ],
@@ -146,7 +191,7 @@
       "verification": "The finite Parseval expression is 1/6 at flat readings. A supplied pure-state floor greater than 1/6 excludes a fourth unbiased ray for that fixed triple. With m(T) ≥ 6671528671451/39062500000000, one of the 18 true probabilities differs from 1/6 by more than 13/500. A per-entry error of at most 1/1000 gives a reported discrepancy greater than 1/40.",
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/AgreementMargin.lean",
+          "path": "fm/lean/Math/MUB/AgreementMargin.lean",
           "names": [
             "excludes_flat_readings",
             "weakest_floor_margin"
@@ -178,12 +223,41 @@
             "verify_approximate_triple_floor"
           ],
           "role": "Rust checks the Gram matrices, cross probabilities, state normalization and all three collision sums."
+        },
+        {
+          "path": "fm/lean/Math/MUB/ApproxTripleFloor.lean",
+          "names": [
+            "triple_orthonormal",
+            "r_h_discrepancy_le",
+            "r_k_discrepancy_le",
+            "h_k_discrepancy_le",
+            "r_h_k_max_discrepancy_lt_one_fortieth",
+            "v_collision_sums_exact",
+            "v_cost_below_409_2400",
+            "r1_v_discrepancy_gt_one_fortieth"
+          ],
+          "role": "Core Lean (v4.33.0) verifies Gram identities, max internal discrepancy 14/591 < 1/40, collision sums, mean < 409/2400, and R1 discrepancy 31/1230 > 1/40 over Z[i, omega, sqrt(2), sqrt(5)]."
+        },
+        {
+          "path": "fm/lean/Math/MUB/ApproxTripleFloorBridge.lean",
+          "names": [
+            "rMat_unitary",
+            "hMat_unitary",
+            "kMat_unitary",
+            "r_h_k_internal_discrepancy_le_14_591",
+            "vVec_collision_mean_lt_409_2400",
+            "r1_vVec_discrepancy_gt_one_fortieth",
+            "approx_triple_floor_counterexample"
+          ],
+          "role": "Mathlib Lean lifts the exact counterexample into MUBN6Full.CMatrix and MUBN6Full.Coord -> C."
         }
       ],
       "evidence_paths": [
         "experiments/mub_derivations/docs/approximate_triple_floor_counterexample.md",
         "experiments/mub_derivations/code/src/approximate_triple_floor.rs",
-        "experiments/mub_derivations/docs/what_remains.md"
+        "experiments/mub_derivations/docs/what_remains.md",
+        "fm/lean/Math/MUB/ApproxTripleFloor.lean",
+        "fm/lean/Math/MUB/ApproxTripleFloorBridge.lean"
       ]
     },
     {
@@ -204,7 +278,21 @@
       "evidence_paths": [
         "experiments/mub_derivations/docs/what_remains.md",
         "experiments/mub_derivations/quantitative-gap/direct-product-replay.md",
-        "experiments/mub_derivations/paper_claim_ledger.md"
+        "experiments/mub_derivations/paper_claim_ledger.md",
+        "fm/lean/Math/MUB/DirectProductBenchmark.lean"
+      ],
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/DirectProductBenchmark.lean",
+          "names": [
+            "tetra_qutrit_orthonormal",
+            "tetra_qutrit_probability_counts",
+            "tetra_qutrit_discrepancy_eq_one_eighteenth",
+            "direct_product_discrepancy_ge_one_eighteenth",
+            "delta6_le_one_eighteenth"
+          ],
+          "role": "Lean verifies the tetrahedral qubit x qutrit MUB construction (108 at 1/9, 108 at 2/9), Δ₆ ≤ 1/18, and the Bloch Gram sharpness bound ≥ 1/18."
+        }
       ]
     },
     {
@@ -221,8 +309,8 @@
         "The 441×441 Gram certificate, 370 exact row ratios, and the equality-locus rank and symmetry terms."
       ],
       "evidence_paths": [
-        "fm/lean/MUB/IsolatedWall.lean",
-        "fm/lean/MUB/IsolatedLocus.lean",
+        "fm/lean/Math/MUB/IsolatedWall.lean",
+        "fm/lean/Math/MUB/IsolatedLocus.lean",
         "code/rust/math/mub/isolated_wall.rs",
         "code/rust/math/mub/published_ratios.rs",
         "code/rust/math/mub/isolated_locus.rs",
@@ -235,7 +323,7 @@
       ],
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/IsolatedLocus.lean",
+          "path": "fm/lean/Math/MUB/IsolatedLocus.lean",
           "names": [
             "isolated_equality_count_eq_72"
           ],
@@ -250,7 +338,7 @@
           "role": "The two Rust entry points replay the listed orbit and the separately supplied modular ranks."
         },
         {
-          "path": "fm/lean/MUB/IsolatedWall.lean",
+          "path": "fm/lean/Math/MUB/IsolatedWall.lean",
           "names": [
             "t0LengthSq",
             "t0_within_basis_gram",
@@ -282,8 +370,8 @@
         "Hydrated T1-center-proof.zip and family-minimum.zip replayed in zero-float Rust"
       ],
       "evidence_paths": [
-        "fm/lean/MUB/CenterLocus.lean",
-        "fm/lean/MUB/CenterGramBridge.lean",
+        "fm/lean/Math/MUB/CenterLocus.lean",
+        "fm/lean/Math/MUB/CenterGramBridge.lean",
         "code/rust/math/mub/t1_center_gram.rs",
         "code/rust/math/mub/family_bounds.rs",
         "experiments/product_paper_ripper/one_equator_three_axes/evidence/center-integer.json",
@@ -301,7 +389,7 @@
           "role": "Rust checks the family minimum archive after authentication."
         },
         {
-          "path": "fm/lean/MUB/CenterGramBridge.lean",
+          "path": "fm/lean/Math/MUB/CenterGramBridge.lean",
           "names": [
             "positivity_margin_exact",
             "center_gram_bridge_positivity"
@@ -332,14 +420,14 @@
         "The two-circulant cross-ratios use the fixed witnesses (1,1,i) and (1,1,-1) as the circulant first rows"
       ],
       "evidence_paths": [
-        "fm/lean/MUB/ExceptionalCorners.lean",
+        "fm/lean/Math/MUB/ExceptionalCorners.lean",
         "code/rust/math/mub/exceptional_corners.rs",
         "experiments/product_paper_ripper/mub6_classification/8_checks.py"
       ],
       "depends_on": [],
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/ExceptionalCorners.lean",
+          "path": "fm/lean/Math/MUB/ExceptionalCorners.lean",
           "names": [
             "tao_cross_ratio_spectrum",
             "two_circulant_cross_ratio_spectrum",
@@ -363,7 +451,7 @@
         "Odd integer dilation m (with 3 not dividing m on F^T(x,y))"
       ],
       "evidence_paths": [
-        "fm/lean/MUB/TwoCirculant.lean",
+        "fm/lean/Math/MUB/TwoCirculant.lean",
         "fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean",
         "code/rust/math/mub/two_circulant.rs",
         "code/rust/math/mub/jaswal_appendix_a2.rs"
@@ -371,7 +459,7 @@
       "depends_on": [],
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/TwoCirculant.lean",
+          "path": "fm/lean/Math/MUB/TwoCirculant.lean",
           "names": [
             "two_circulant_odd_dilation_cancels",
             "clocked_triplet_odd_dilation_cancels"
@@ -401,11 +489,11 @@
       ],
       "evidence_paths": [
         "fm/lean/Math/Analysis/MutuallyUnbiased/Results/Bounds.lean",
-        "fm/lean/MUB/OpenAIFiniteBridge.lean",
-        "fm/lean/MUB/PrimePowerOddChar.lean",
-        "fm/lean/MUB/SmallDimensionMUB.lean",
-        "fm/lean/MUB/TaoLaurentRing.lean",
-        "fm/lean/MUB/CombinatorialGluing.lean"
+        "fm/lean/Math/MUB/OpenAIFiniteBridge.lean",
+        "fm/lean/Math/MUB/PrimePowerOddChar.lean",
+        "fm/lean/Math/MUB/SmallDimensionMUB.lean",
+        "fm/lean/Math/MUB/TaoLaurentRing.lean",
+        "fm/lean/Math/MUB/CombinatorialGluing.lean"
       ],
       "depends_on": [],
       "boundary": "The imported Lean bound is five. The binary64 bound of three in Entry 266 is a separate computer-assisted result. The local finite bridges keep that upper-bound proposition as an explicit term.",
@@ -588,14 +676,14 @@
       ],
       "evidence_paths": [
         "code/rust/math/mub/n6_cover_lib.rs",
-        "fm/lean/MUB/MUBN6Full.lean",
-        "fm/lean/MUB/ReflectedSlices.lean",
+        "fm/lean/Math/MUB/MUBN6Full.lean",
+        "fm/lean/Math/MUB/ReflectedSlices.lean",
         "experiments/mub_derivations/lean4/MUB/ReflectedSlices.lean"
       ],
       "depends_on": [],
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/ReflectedSlices.lean",
+          "path": "fm/lean/Math/MUB/ReflectedSlices.lean",
           "names": [
             "slice_collar_no_four_mub_of_ray_cover"
           ],
@@ -621,13 +709,14 @@
         "Ordered column-to-label assignments for two completing bases and a strict physical overlap gap on every omitted cross edge, including shared labels."
       ],
       "evidence_paths": [
-        "fm/lean/MUB/MUBN6Full.md",
+        "fm/lean/Math/MUB/MUBN6Full.md",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness.md",
-        "fm/lean/MUB/ReflectedSlices.lean",
+        "fm/lean/Math/MUB/ReflectedSlices.lean",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean",
         "experiments/mub_derivations/code/tests/fixtures/local-witness/reflected.txt",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/paper.tex",
-        "experiments/mub_derivations/docs/what_remains.md"
+        "experiments/mub_derivations/docs/what_remains.md",
+        "fm/lean/Math/MUB/ForcedRay.lean"
       ],
       "depends_on": [
         "FOURIER-INDEX-GAP",
@@ -638,7 +727,7 @@
       "remaining": "Compare a four-dimensional proof covering both fifth-phase branches with five-dimensional replay. The projected verifier used fewer terminal cells and took longer on both published examples. Extend the physical witness to all 725 active tiles and formalize index-preserving Fourier transport.",
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/ReflectedSlices.lean",
+          "path": "fm/lean/Math/MUB/ReflectedSlices.lean",
           "names": [
             "slice_collar_excludes_corner_box",
             "slice_collar_no_four_mub_of_ray_cover"
@@ -646,7 +735,7 @@
           "role": "Physical corner exclusion and conditional reflected-slice exclusion."
         },
         {
-          "path": "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean",
+          "path": "fm/lean/Math/MUB/ForcedRay.lean",
           "names": [
             "crossGapOfCliques"
           ],
@@ -737,7 +826,8 @@
         "experiments/mub_derivations/manuscript/forced-rays/proof-tasks.md",
         "fm/lean/Tfqm/RouteCFourierLandingBypass.lean",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean",
-        "experiments/mub_derivations/docs/what_remains.md"
+        "experiments/mub_derivations/docs/what_remains.md",
+        "fm/lean/Math/MUB/QuartetLanding.lean"
       ],
       "depends_on": [],
       "next_check": "Derive the landing term of noFourOfTransitionLanding using quartet-specific constraints. The six transition identities give no established bound forcing a pair into the Fourier collar. The size of a sufficient supplementary atlas remains open.",
@@ -751,7 +841,7 @@
           "role": "The archived Route C Lean result excludes a complete seven-basis family on its supplied certified triple-landing terms."
         },
         {
-          "path": "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean",
+          "path": "fm/lean/Math/MUB/QuartetLanding.lean",
           "names": [
             "noFourOfTransitionLanding"
           ],
@@ -816,7 +906,7 @@
         "Right quaternionic Hilbert inner product and Erlwein's explicit four bases"
       ],
       "evidence_paths": [
-        "fm/lean/MUB/QuaternionicMUB6.lean",
+        "fm/lean/Math/MUB/QuaternionicMUB6.lean",
         "code/rust/math/mub/quaternionic_quartet.rs"
       ],
       "depends_on": []
@@ -835,10 +925,10 @@
       ],
       "evidence_paths": [
         "code/rust/math/mub/quaternionic_circles_compact_cover.rs",
-        "fm/lean/MUB/QuaternionicObstructions.lean",
-        "fm/lean/MUB/MubBridge.lean",
-        "fm/lean/MUB/CompactCoverData.lean",
-        "fm/lean/MUB/CompactCover.lean",
+        "fm/lean/Math/MUB/QuaternionicObstructions.lean",
+        "fm/lean/Math/MUB/MubBridge.lean",
+        "fm/lean/Math/MUB/CompactCoverData.lean",
+        "fm/lean/Math/MUB/CompactCover.lean",
         "experiments/mub_derivations/lean4/MUB/CompactCoverData.lean",
         "experiments/mub_derivations/lean4/MUB/CompactCover.lean"
       ],
@@ -848,14 +938,14 @@
       "boundary": "The scalar data close every equal-sign phase row. The complete kernel matrix-to-scalar verification remains in H6-MATRIX-REPLAY. Other circle pairs and unclassified rays remain outside these terms.",
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/CompactCoverData.lean",
+          "path": "fm/lean/Math/MUB/CompactCoverData.lean",
           "names": [
             "deposited_totals"
           ],
           "role": "Lean checks the reflected row total and scalar maximum."
         },
         {
-          "path": "fm/lean/MUB/CompactCover.lean",
+          "path": "fm/lean/Math/MUB/CompactCover.lean",
           "names": [
             "unit_phase_has_checked_row",
             "Row.exclude_normalized_ray"
@@ -898,15 +988,15 @@
         "Exact Lean involution and fixed-locus identities for the specified operator"
       ],
       "evidence_paths": [
-        "fm/lean/MUB/DimensionTenStabilizer.lean",
-        "fm/lean/MUB/WeylHeisenbergD6.lean",
+        "fm/lean/Math/MUB/DimensionTenStabilizer.lean",
+        "fm/lean/Math/MUB/WeylHeisenbergD6.lean",
         "code/rust/sciences/physics/quantum_physics/mub/native/d10_wall_status.rs",
         "experiments/mub_derivations/kits/isolated-wall/evidence/lift-law-lemma-2026-06-12.json"
       ],
       "depends_on": [],
       "source_interfaces": [
         {
-          "path": "fm/lean/MUB/DimensionTenStabilizer.lean",
+          "path": "fm/lean/Math/MUB/DimensionTenStabilizer.lean",
           "names": [
             "uMat_antiunitary_involution",
             "d10_real_fixed_locus_dimension_summary"
@@ -921,7 +1011,7 @@
           "role": "The report distinguishes a skipped search, a returned candidate and completion without a candidate."
         },
         {
-          "path": "fm/lean/MUB/WeylHeisenbergD6.lean",
+          "path": "fm/lean/Math/MUB/WeylHeisenbergD6.lean",
           "names": [
             "zx_eq",
             "seven_rooks_defect_at_least_eleven"
@@ -975,7 +1065,7 @@
       "title": "Flat standalone Rust sources, Lean mirrors and verified Python replacements",
       "holds_on": [
         "Zero PolyForm-Noncommercial-1.0.0 crate dependencies in standalone experiments/mub_derivations/code",
-        "Automated parity tests between standalone mub_derivations and omega_codex code/rust/math/mub + fm/lean/MUB"
+        "Automated parity tests between standalone mub_derivations and omega_codex code/rust/math/mub + fm/lean/Math/MUB"
       ],
       "evidence_paths": [
         "experiments/mub_derivations/inventory/check_dual_home_parity.py",
@@ -1067,7 +1157,8 @@
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/edge-results.json",
         "experiments/mub_derivations/code/tests/fixtures/local-witness/receipt.json",
         "experiments/mub_derivations/code/src/disjoint_products.rs",
-        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/TwoProducts.lean"
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/TwoProducts.lean",
+        "fm/lean/Math/MUB/TwoProducts.lean"
       ],
       "depends_on": [],
       "retained_edges": {
@@ -1096,7 +1187,7 @@
       "verification": "The Rust replay finds zero retained edges across each displayed product on both refined masks. The raw older masks retain 4 and 12, and 19 and 10 respectively. The one-bit selector routes every candidate pair.",
       "source_interfaces": [
         {
-          "path": "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/TwoProducts.lean",
+          "path": "fm/lean/Math/MUB/TwoProducts.lean",
           "names": [
             "oneBitProductWitness"
           ],
@@ -1122,7 +1213,8 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness.md",
-        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean"
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean",
+        "fm/lean/Math/MUB/QuartetLanding.lean"
       ],
       "depends_on": [
         "NEXT-RAY-COVER",
@@ -1225,7 +1317,8 @@
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean",
         "code/rust/math/mub/n6_dita_witness.rs",
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness-replay.md",
-        "experiments/mub_derivations/code/src/dita_witness.rs"
+        "experiments/mub_derivations/code/src/dita_witness.rs",
+        "fm/lean/Math/MUB/ForcedRay.lean"
       ],
       "depends_on": [
         "FOURIER-RAY-COVER"
@@ -1244,7 +1337,7 @@
           "role": "Rust checks every omitted edge and selects indices from ordered label assignments."
         },
         {
-          "path": "experiments/mub_derivations/manuscript/forced-rays/local-replacement/ForcedRay.lean",
+          "path": "fm/lean/Math/MUB/ForcedRay.lean",
           "names": [
             "crossGapOfCliques"
           ],
@@ -1300,7 +1393,8 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness.md",
-        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean"
+        "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean",
+        "fm/lean/Math/MUB/QuartetLanding.lean"
       ],
       "depends_on": [
         "DAG-01",
@@ -1313,7 +1407,7 @@
       ],
       "source_interfaces": [
         {
-          "path": "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean",
+          "path": "fm/lean/Math/MUB/QuartetLanding.lean",
           "names": [
             "noFourOfTransitionLanding"
           ],
@@ -1334,10 +1428,28 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
-        "experiments/mub_derivations/quantitative-gap/README.md"
+        "experiments/mub_derivations/quantitative-gap/README.md",
+        "fm/lean/Math/MUB/QuantGapReduction.lean"
       ],
       "depends_on": [],
-      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/01_reduction.md"
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/01_reduction.md",
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/QuantGapReduction.lean",
+          "names": [
+            "tupleAt",
+            "origProb_left_unitary",
+            "q6ResidualPoly",
+            "evalReal_q6ResidualPoly_nonneg",
+            "evalReal_q6ResidualPoly_eq_input",
+            "evalReal_q6ResidualPoly_eq_zero_iff",
+            "q6ResidualPoly_totalDegree_le",
+            "q6ResidualPoly_l1Norm_le",
+            "q6ResidualPoly_l1Norm_lt"
+          ],
+          "role": "Lean proves the 126-overlap left-unitary reduction, zero characterization on Cube156, degree <= 8, and l1Norm <= 376,692,271 < 10^9."
+        }
+      ]
     },
     {
       "id": "Q6-TRIPLES",
@@ -1352,7 +1464,8 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
-        "experiments/mub_derivations/quantitative-gap/README.md"
+        "experiments/mub_derivations/quantitative-gap/README.md",
+        "fm/lean/Math/MUB/QuantGapTriples.lean"
       ],
       "depends_on": [],
       "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/02_triple_agreement.md",
@@ -1362,6 +1475,18 @@
       ],
       "review_prompt_paths": [
         "experiments/mub_derivations/quantitative-gap/prompts/07_clock_bridge_review.md"
+      ],
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/QuantGapTriples.lean",
+          "names": [
+            "ExactTripleClockTerms",
+            "fourier_three_point_inversion",
+            "clock_bridge_no_unbiased_vector",
+            "q6ResidualPoly_pos_on_cube"
+          ],
+          "role": "Lean proves the 3-point Fourier inversion bridge to Sun K_xi and positivity of q6ResidualPoly on Cube156 under ExactTripleClockTerms."
+        }
       ]
     },
     {
@@ -1377,10 +1502,25 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
-        "experiments/mub_derivations/quantitative-gap/README.md"
+        "experiments/mub_derivations/quantitative-gap/README.md",
+        "fm/lean/Math/MUB/QuantGapHeight.lean"
       ],
       "depends_on": [],
-      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/03_effective_cube.md"
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/03_effective_cube.md",
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/QuantGapHeight.lean",
+          "names": [
+            "q6_exists_cube_min",
+            "poly_pos_root_ge_inv_l1Norm",
+            "q6_entry_height_lt",
+            "q6_det_height_le",
+            "Q6AlgebraicHeightTerms",
+            "ten_mu_ge_pow10"
+          ],
+          "role": "Lean proves Cube156 compactness attainment, the positive-root lower bound, and the height arithmetic bounds, deriving 10*mu >= 10^(-12756*q6N) from Q6AlgebraicHeightTerms."
+        }
+      ]
     },
     {
       "id": "Q6-SYMMETRY",
@@ -1396,11 +1536,23 @@
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
         "experiments/mub_derivations/quantitative-gap/README.md",
+        "fm/lean/Math/MUB/QuantGapTriples.lean",
         "experiments/mub_derivations/code/src/mub_gap_identities.rs",
         "experiments/mub_derivations/quantitative-gap/slice_C_stall.md"
       ],
       "depends_on": [],
       "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/04_shorter_geometry.md",
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/QuantGapTriples.lean",
+          "names": [
+            "HasOrderThreeClockSymmetry",
+            "OrderThreeTripleSymmetry",
+            "residualF_pos_of_order_three_symmetry"
+          ],
+          "role": "Lean types the open order-three clock symmetry obligation and proves it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN)."
+        }
+      ],
       "boundary": "The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix. Rows 0 and 3 give three copies each of +1 and −1. This counterexample leaves the common-clock question for exact triples open."
     },
     {
@@ -1416,6 +1568,8 @@
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
         "experiments/mub_derivations/quantitative-gap/README.md",
+        "fm/lean/Math/MUB/QuantGapWitness.lean",
+        "fm/lean/Math/MUB/ConditionalGap.lean",
         "experiments/mub_derivations/lean4/MUB/ConditionalGap.lean",
         "experiments/mub_derivations/quantitative-gap/slice_C_stall.md"
       ],
@@ -1427,7 +1581,15 @@
       "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/06_synthesis.md",
       "source_interfaces": [
         {
-          "path": "experiments/mub_derivations/lean4/MUB/ConditionalGap.lean",
+          "path": "fm/lean/Math/MUB/QuantGapWitness.lean",
+          "names": [
+            "q6_slack_ineq",
+            "exists_gt_two_eta_of_min_bound"
+          ],
+          "role": "Lean proves 181440 * q6Eta^2 < 10^(-12756*q6N) and existence of a > 2*q6Eta entry among the 126 retained probabilities."
+        },
+        {
+          "path": "fm/lean/Math/MUB/ConditionalGap.lean",
           "names": [
             "exists_dev_gt_two_eta",
             "conditional_gap"
@@ -1449,12 +1611,26 @@
       ],
       "evidence_paths": [
         "experiments/mub_derivations/quantitative-gap/proof.md",
-        "experiments/mub_derivations/quantitative-gap/README.md"
+        "experiments/mub_derivations/quantitative-gap/README.md",
+        "fm/lean/Math/MUB/QuantGapWitness.lean"
       ],
       "depends_on": [
         "Q6-BOUND"
       ],
-      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/05_witness_audit.md"
+      "prompt_path": "experiments/mub_derivations/quantitative-gap/prompts/05_witness_audit.md",
+      "source_interfaces": [
+        {
+          "path": "fm/lean/Math/MUB/QuantGapWitness.lean",
+          "names": [
+            "selectWitnessIndex",
+            "selectWitnessIndex_some",
+            "selectWitnessIndex_sound",
+            "Q6WitnessTerms",
+            "q6_global_gap_witness"
+          ],
+          "role": "Lean proves soundness and termination of the original-order 126-entry interval selector and assembles GlobalGapWitness q6Eta on Q6WitnessTerms."
+        }
+      ]
     }
   ],
   "supersedes": "experiments/mub_derivations/mub_derivations_dag.json",

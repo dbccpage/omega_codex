@@ -1,6 +1,6 @@
 //! Exact zero-float Rust verifier for the OpenAI Entry 266 (`N(6) = 3` / `OAI.MUB6`)
 //! and Entry 179 (order-6 real circulant Hadamard exclusion) finite bridges, mirroring
-//! core-only Lean module `fm/lean/MUB/OpenAIFiniteBridge.lean`.
+//! core-only Lean module `fm/lean/Math/MUB/OpenAIFiniteBridge.lean`.
 //!
 //! Covers all six finite verification obligations plus failing negative controls:
 //! 1. All 20 `(perm, sign)` bridges between `CARROLL_PHASE_TABLE` and `OPENAI_TAO_EXPONENT`

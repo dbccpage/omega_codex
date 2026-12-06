@@ -1,4 +1,4 @@
-import QuadraticGaussReduction
+import MUB.Tfqm.QuadraticGaussReduction
 /-!
 Finite-field phase-vector overlap identities.
 

@@ -5,8 +5,6 @@ path_base: repository root
 entrypoint: code/rust/sciences/physics/quantum_physics/mub/bin/mub_invariant_systems.rs
 groups:
   "Additional named repository sources and comparisons":
-    - "code/rust/wdp/tests/derivation_controls/bridge_mub6_coverage.rs"
-    - "code/rust/wdp/tests/derivation_controls/wdp_21_16_mub6.rs"
     - "experiments/pfp/atlas/archive/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_mub_replay/src/main.rs"
     - "experiments/pfp/atlas/archive/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_mub_replay/tests/native_controls.rs"
     - "experiments/pfp/code/rust/core_combinatorics/src/mub_configurations.rs"
@@ -376,6 +374,7 @@ groups:
     - "code/rust/sciences/physics/quantum_physics/representations/finite_wigner.rs"
     - "code/rust/tests/port/wdp/modules.rs"
     - "code/rust/tests/tfqm_tensor_entanglement/product_non_factorization.rs"
+    - "code/rust/wdp/dag_witnesses.rs"
     - "code/rust/wdp/quantum_foundations.rs"
   "Rust survey · dedicated code or tests":
     - "code/rust/sciences/physics/quantum_physics/representations/mub/algebra.rs"
@@ -415,10 +414,11 @@ groups:
     - "code/rust/sciences/physics/quantum_physics/states/composition_tensor_mub.rs"
     - "code/rust/sciences/physics/quantum_physics/verification/campaigns/composite_mub.rs"
     - "code/rust/sciences/physics/quantum_physics/verification/campaigns/mub_reports.rs"
+    - "code/rust/wdp/tests/derivation_controls/bridge_mub6_coverage.rs"
+    - "code/rust/wdp/tests/derivation_controls/wdp_21_16_mub6.rs"
   "Rust survey · shared arithmetic dependency":
     - "code/rust/math/number_theory/cyclotomic.rs"
   "Rust survey · source text":
-    - "code/rust/atpu/atpu_c5/tests/firmware_bundle.rs"
     - "code/rust/checks/checks_g02/lean_checker.rs"
     - "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
     - "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
@@ -462,6 +462,13 @@ groups:
     - "code/rust/tests/suite_report.rs"
     - "code/rust/tests/validator_tests.rs"
     - "code/rust/wdp/chapters/ch05_quantum_carriers.rs"
+    - "code/rust/wdp/ddc/mod.rs"
+    - "code/rust/wdp/prime_algos/domain_adapters.rs"
+    - "code/rust/wdp/prime_algos/prime_algorithm_0.rs"
+    - "code/rust/wdp/prime_algos/rosetta.rs"
+    - "code/rust/wdp/tests/derivation_controls/mod.rs"
+    - "code/rust/wdp/tests/derivation_controls/plan_qp_10.rs"
+    - "code/rust/wdp/tests/derivation_controls/plan_qp_c8.rs"
   "WDP cochain obstruction search and proof obligations (engine_wdp)":
     - "code/rust/wdp/ddc/mub_cochain.rs"
   "kits":
