@@ -1,0 +1,18 @@
+ReportMinimum.lean:508:67: warning: Variable name `huv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _huv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ReportMinimum.faithful_iff_proper' does not depend on any axioms
+'ReportMinimum.proper_coloring_iff' does not depend on any axioms
+'ReportMinimum.color3_proper' depends on axioms: [propext]
+'ReportMinimum.color3_explicit' depends on axioms: [propext]
+'ReportMinimum.c5_no_proper_2coloring' depends on axioms: [propext]
+'ReportMinimum.min_k_eq_chi' depends on axioms: [propext]
+'ReportMinimum.edge_01' depends on axioms: [propext]
+'ReportMinimum.edge_12' depends on axioms: [propext]
+'ReportMinimum.edge_23' depends on axioms: [propext]
+'ReportMinimum.edge_34' depends on axioms: [propext]
+'ReportMinimum.edge_40' depends on axioms: [propext]
+'ReportMinimum.C5Graph' depends on axioms: [propext]

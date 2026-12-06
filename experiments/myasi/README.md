@@ -38,6 +38,7 @@ On 2026-12-06 the Python script printed `myasi checks passed`. `lean` 4.33.0, co
 | `myasi.py` | Exact finite checks and one step |
 | `test_myasi.py` | Falsifiers for those checks |
 | `Myasi.lean` | Init-only statements for the same finite facts |
+| [`reports/README.md`](reports/README.md) | Faithful-report theorem, finite checks, and Lean status. |
 
 ## Authority
 
