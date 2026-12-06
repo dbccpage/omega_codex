@@ -32,11 +32,11 @@ Limit. The criterion does not say the capability is undiagnosable from every obs
 
 U0 is the reason a report can be too coarse. Comparison and coverage can exclude a predicate without identifying which covered case produced the reading (`documentation/grok_passes/grok_passes_0-4_results.md`). `apps/codex_omega_one/README.md` says the local conclusion is strictly weaker than classifying the entire carrier. An agent that has a short report has not thereby seen the carrier.
 
-## 4. One kernel, one witness
+## 4. Repeated reports preserve the kernel
 
 Repeating a report any positive number of times preserves the same kernel, so duplicated witnesses cannot resolve a split fiber (`auditing_routes_and_shared_testimony/README.md`). `code/rust/cognitive_warfare/witness_independence.rs` counts distinct declared observers on the supplied hearing graph and calls that count provenance deduplication, not by itself a certificate that two signals are independent.
 
-For agents, ten nodes that forward one ancestral tool trace are one witness at that origin. A new seat name on the same kernel is not a new origin. Seat names and transcript prose are not finite identities on the auditing-routes page. Two signals count as provenance-separated only when their declared origin sets are nonempty and disjoint, and even that does not replace a typed independence check or see sources outside the graph.
+For agents, ten nodes that forward one ancestral tool trace are one witness at that origin. Forwarding an ancestral trace under a new seat name keeps its declared origin. Equal kernels alone say which distinctions the reports preserve. Origins require their own record. Seat names and transcript prose are not finite identities on the auditing-routes page. Two signals count as provenance-separated only when their declared origin sets are nonempty and disjoint, and even that does not replace a typed independence check or see sources outside the graph.
 
 Limit. The count does not show the kernel is false. It does not see undeclared shared sources. Pass 03 did not find the slogan that graph-origin deduplication "is not witness independence" as those words. The module comment is the kept limit. Pass 18 killed the sentence that deduplication proves independence.
 

@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-import copy
 import sys
 from pathlib import Path
+from shutil import copytree
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -26,25 +26,22 @@ def test_shipped_package_has_no_gaps() -> None:
 
 
 def test_refused_conclusion_is_detected_when_inserted(tmp_path: Path) -> None:
-    for name in (
-        "plan_mathematical_account.md",
-        "paper_safer_agentic_alignment.md",
-        "paper_unmanaged_failure.md",
-        "check_record.py",
-    ):
-        source = ROOT / name
-        target = tmp_path / name
-        target.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
-    process = tmp_path / "process"
-    process.mkdir()
-    for path in (ROOT / "process").glob("*.md"):
-        (process / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
-    plan = tmp_path / "plan_mathematical_account.md"
+    package = tmp_path / "record"
+    copytree(ROOT, package)
+    plan = package / "plan_mathematical_account.md"
     plan.write_text(
         plan.read_text(encoding="utf-8") + "\n" + REFUSED_CONCLUSIONS[0] + "\n",
         encoding="utf-8",
     )
-    gaps = audit(tmp_path)
+    gaps = audit(package)
     assert REFUSED_CONCLUSIONS[0] in gaps["refused_in_applied"]
-    untouched = copy.deepcopy(gaps)
-    assert untouched["refused_in_applied"]
+
+
+def test_pass_under_a_second_filename_is_detected(tmp_path: Path) -> None:
+    package = tmp_path / "record"
+    copytree(ROOT, package)
+    process = package / "process"
+    (process / "pass_21.md").write_bytes((process / "pass_01.md").read_bytes())
+    assert audit(package)["passes"] == [
+        "pass_21.md: expected one pass_id matching the filename"
+    ]

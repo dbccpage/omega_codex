@@ -24,7 +24,7 @@ Limit. The repetition does not show the claim is false, does not show the repeti
 
 Paper 229: even access to every passage receipt can leave a later disabled desk invisible. Two configurations that both stop at desk 1 and differ only at desk 7 agree on every passage receipt. The archive's one line for manuscript 237: capable and erased `M` agree before the final review. On the manuscript page their recorded public transcripts match before that review, and their final books then differ. The equality is for that window. It is not unrestricted blindness (`237_recorded_windows_for_capable_and_erased_desks/recorded_windows_for_capable_and_erased_desks.md`).
 
-For agents, a pipeline can show every stage as passed while a later stage never ran, or while an erased stage still matches the public transcript of a capable stage up to the final review. Downstream nodes that read only the passage line do not know the later desk. They can hand the human a record that looks finished.
+For agents, a pipeline that stops at an earlier desk can give the same passage receipts for two configurations with different later desks. An erased desk can also match the public transcript of a capable desk up to the final review. Downstream nodes that read only those records cannot distinguish the two configurations within the recorded window.
 
 Limit. The seven-desk prices are a cost for locating the first stop in a fixed model with truthful replies. They are not a rate of stalls. The 237 window does not say every erased desk matches every capable desk. An empty inbox is not, by itself, a disabled desk, and reading it that way can prescribe a needless repair (paper 229). Pass 05, pass 17, and pass 19.
 

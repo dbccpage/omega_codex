@@ -65,16 +65,21 @@ def _read(path: Path) -> str:
     return path.read_text(encoding="utf-8")
 
 
-def load_passes(root: Path) -> dict[str, dict[str, str]]:
+def load_passes(root: Path, gaps: list[str]) -> dict[str, dict[str, str]]:
     found: dict[str, dict[str, str]] = {}
     process = root / "process"
     for path in sorted(process.glob("pass_*.md")):
         text = _read(path)
-        ident = re.search(r'pass_id:\s*"(\d+)"', text)
-        role = re.search(r"role:\s*([A-Za-z]+)", text)
-        if ident is None or role is None:
+        ident = path.stem.removeprefix("pass_")
+        ids = re.findall(r'^pass_id:[ \t]*"(\d+)"[ \t]*$', text, re.MULTILINE)
+        roles = re.findall(r"^role:[ \t]*([A-Za-z]+)[ \t]*$", text, re.MULTILINE)
+        if ids != [ident]:
+            gaps.append(f"{path.name}: expected one pass_id matching the filename")
             continue
-        found[ident.group(1)] = {"role": role.group(1), "path": str(path), "text": text}
+        if len(roles) != 1 or roles[0] not in {"research", "develop", "test", "oppose"}:
+            gaps.append(f"{path.name}: expected one valid role")
+            continue
+        found[ident] = {"role": roles[0], "path": str(path), "text": text}
     return found
 
 
@@ -99,7 +104,7 @@ def audit(root: Path | None = None) -> dict[str, list[str]]:
         applied_parts.append(_read(path))
     applied = "\n".join(applied_parts)
 
-    passes = load_passes(package)
+    passes = load_passes(package, gaps["passes"])
     expected = [f"{i:02d}" for i in range(1, 21)]
     for ident in expected:
         if ident not in passes:
@@ -108,6 +113,8 @@ def audit(root: Path | None = None) -> dict[str, list[str]]:
     for role in ("research", "develop", "test", "oppose"):
         if role not in roles:
             gaps["passes"].append(f"missing role {role}")
+    for ident in sorted(passes.keys() - set(expected)):
+        gaps["passes"].append(f"unexpected pass {ident}")
     if len(passes) != 20:
         gaps["passes"].append(f"pass count {len(passes)}")
 
