@@ -71,7 +71,7 @@ def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict[str
     elif rel_path.startswith("experiments/"):
         edition = "active_codex"
         source_category = "research_experiments"
-    elif rel_path.startswith("atlas/archive/"):
+    elif rel_path.startswith(("atlas/papers/", "atlas/archive/")):
         edition = "archive_snapshot"
         source_category = "external_papers_and_sources"
     elif rel_path.startswith("atlas/"):

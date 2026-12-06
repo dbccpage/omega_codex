@@ -106,4 +106,4 @@ Before enabling or updating hosted PostgreSQL / Supabase sync (`supabase_researc
 uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
 ```
 
-For the multi-store Gemini workflow across PostgreSQL, FTS, vector stores, `atlas/archive/`, indexed Lean/Rust sources, and Anomalon's Omega Engine, see [GEMINI_RESEARCH_MEMORY_WORKFLOW.md](../GEMINI_RESEARCH_MEMORY_WORKFLOW.md).
+For the multi-store Gemini workflow across PostgreSQL, FTS, vector stores, `atlas/papers/`, indexed Lean/Rust sources, and Anomalon's Omega Engine, see [GEMINI_RESEARCH_MEMORY_WORKFLOW.md](../GEMINI_RESEARCH_MEMORY_WORKFLOW.md).

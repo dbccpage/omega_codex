@@ -10,7 +10,7 @@ path = "lib.rs"
 
 # Keep the external Git dependency outside the core workspace's offline resolution.
 [workspace]
-members = ["../../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs"]
+members = ["../../../../atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs"]
 resolver = "2"
 
 [workspace.dependencies]

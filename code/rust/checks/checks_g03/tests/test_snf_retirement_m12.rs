@@ -32,7 +32,7 @@ const MUST_ABSENT: [&str; 6] = [
 /// gained local experiments/ run and cache rules on main.
 const KEPT: [&str; 2] = [".gitattributes", "LICENSE"];
 /// Links the root README.md must carry to the moved contract tree and the Python archive.
-const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/src/checks/normal_forms)", "](atlas/archive/080_simplex_normal_forms_source/code/python)"];
+const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/src/checks/normal_forms)", "](atlas/papers/080_simplex_normal_forms_source/code/python)"];
 /// Local experiments/ rules added to the root .gitignore on main.
 const GITIGNORE_EXPERIMENTS: [&str; 2] = ["experiments/**/runs/", "experiments/**/cache/"];
 
@@ -260,7 +260,7 @@ fn test_m12_root_files_add_no_node() {
     }
     assert!(rows.iter().any(|r| r.path == ".gitignore"), ".gitignore has no receipt row");
     let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
-    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
+    assert!(added.is_empty(), "a Python file was added outside atlas/papers/: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");
     let untracked_lean = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.lean"]);

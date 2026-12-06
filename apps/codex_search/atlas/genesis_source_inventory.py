@@ -16,7 +16,7 @@ from apps.codex_search.atlas.domain.rop import Err
 from apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepository
 from operations.dag.derivation_layout import MANIFEST, ROOT, TYPES, verify_revision
 
-ATLAS = "atlas/archive/000_genesis/"
+ATLAS = "atlas/papers/000_genesis/"
 DERIVATION_ROOTS = (
     "dag/derivations/01_pregenesis/",
     "dag/derivations/02_genesis/",

@@ -11,7 +11,7 @@ const LEDGER: &str = "dag/derivations/integration/ready_intake_25/verified_resul
 
 fn read(path: &str) -> Vec<u8> {
     let source = match path.strip_prefix("atlas/sources/cognitive_warfare/") {
-        Some(relative) => repo_root().join("atlas/archive/004_cognitive_warfare_and_limits_of_knowing").join(relative),
+        Some(relative) => repo_root().join("atlas/papers/004_cognitive_warfare_and_limits_of_knowing").join(relative),
         None => repo_root().join(path),
     };
     fs::read(source).unwrap_or_else(|e| panic!("{path}: {e}"))

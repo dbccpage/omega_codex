@@ -76,7 +76,7 @@ def verify_atlas_25_inventory(
     edition_revision: str,
     observed_files: Mapping[str, tuple[int, str]],
 ) -> Result[Atlas25CustodyReport, Refusal]:
-    """Verify exact 25-file custody directly under `atlas/` (excluding `atlas/archive/`)."""
+    """Verify exact 25-file custody directly under `atlas/` (excluding `atlas/papers/`)."""
     expected_map = {name: (fmt, note) for name, fmt, note in ATLAS_25_MANIFEST}
     observed_names = set(observed_files.keys())
     expected_names = set(expected_map.keys())

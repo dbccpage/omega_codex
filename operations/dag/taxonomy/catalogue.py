@@ -694,7 +694,7 @@ ESTATE_ROOTS = {
     "code/rust": "rust",
     "fm/lean": "lean",
     "lean4": "lean",
-    "atlas/archive": "atlas-archive",
+    "atlas/papers": "atlas-archive",
     "experiments": "experiments",
     "normal_forms": "normal-forms",
     "education": "education",

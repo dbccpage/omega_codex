@@ -765,7 +765,7 @@ fn round2_and_audit_boundary_regressions() {
 // --- Receipt identity (stricter than the archived decoded-JSON comparison) ---
 
 fn committed(relative: &str) -> Value {
-    let path = repository_root().unwrap().join("atlas/archive/004_cognitive_warfare_and_limits_of_knowing").join(relative);
+    let path = repository_root().unwrap().join("atlas/papers/004_cognitive_warfare_and_limits_of_knowing").join(relative);
     serde_json::from_str(&fs::read_to_string(&path).unwrap()).unwrap()
 }
 

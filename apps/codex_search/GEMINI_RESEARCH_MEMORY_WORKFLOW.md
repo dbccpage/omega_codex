@@ -8,14 +8,14 @@
 
 ## 1. Why This Workflow Exists
 
-When the full estate—`4,790` canonical DAG nodes (`dag/derivation_dag.json`), `11,223` files under `dag/derivations/`, `8,357` files under `atlas/archive/`, `9,006` external papers in `C:\.ana\library`, `5,038` Lean 4 files (`lean4/`), and `5,714` Rust files (`code/rust/`)—is indexed across **PostgreSQL (`omega_memory.*`)**, **lexical Full-Text Search (FTS)**, and **vector stores (`pgvector` + hosted stores)**, naive LLM usage fails in four predictable ways:
+When the full estate—`4,790` canonical DAG nodes (`dag/derivation_dag.json`), `11,223` files under `dag/derivations/`, `8,357` files under `atlas/papers/`, `9,006` external papers in `C:\.ana\library`, `5,038` Lean 4 files (`lean4/`), and `5,714` Rust files (`code/rust/`)—is indexed across **PostgreSQL (`omega_memory.*`)**, **lexical Full-Text Search (FTS)**, and **vector stores (`pgvector` + hosted stores)**, naive LLM usage fails in four predictable ways:
 
 1. **Multi-turn context bloat (`O(T * C)` token amplification):** Dumping 30 raw files (`~120k` tokens) into turn 1 re-bills those tokens on every subsequent tool turn and crowds out working attention, even inside a 1M-token context window.
-2. **Vocabulary collision across incompatible terms:** Vector similarity ranks an open obligation (`OWE-51`), a conditional result (`DER-9128` holding on `f4_real_gibbs_weight_terms`), a host-only theorem (`DER-9123`), and an unverified historical draft (`atlas/archive/`) side-by-side because they share 95% of their words.
-3. **Archive status bleed:** Files under `atlas/archive/` and `dag/derivations/tfqm/` retain historical source wording (including "proved" or "verified" in earlier drafts). Treating prose chunks as live status corrupts downstream reasoning.
+2. **Vocabulary collision across incompatible terms:** Vector similarity ranks an open obligation (`OWE-51`), a conditional result (`DER-9128` holding on `f4_real_gibbs_weight_terms`), a host-only theorem (`DER-9123`), and an unverified historical draft (`atlas/papers/`) side-by-side because they share 95% of their words.
+3. **Archive status bleed:** Files under `atlas/papers/` and `dag/derivations/tfqm/` retain historical source wording (including "proved" or "verified" in earlier drafts). Treating prose chunks as live status corrupts downstream reasoning.
 4. **Index-vs-worktree code drift:** Copies of `.lean` and `.rs` files in `retrieval_chunks` or vector stores are pinned to `snapshot_revision`; editing from cached index text without checking the live Git blob introduces stale imports and broken theorem signatures.
 
-This guide defines the exact division of labor across storage surfaces and the step-by-step Gemini loops for **(A) closing DAG obligations and proofs**, **(B) digesting `atlas/archive` and external papers once**, and **(C) turning verified DAG subgraphs into shippable Omega Engine code and market products**.
+This guide defines the exact division of labor across storage surfaces and the step-by-step Gemini loops for **(A) closing DAG obligations and proofs**, **(B) digesting `atlas/papers` and external papers once**, and **(C) turning verified DAG subgraphs into shippable Omega Engine code and market products**.
 
 ---
 
@@ -41,7 +41,7 @@ flowchart TD
 | --- | --- | --- | --- | --- |
 | **0. Standing Shelf & Negative Witnesses** | `apps/codex_search/state/source_triage_registry.jsonl`, `omega_memory.research_notes`, `ResultCard.negative_witnesses` | Already-vetted paper verdicts (`PROMOTE_TO_SLICE`, `DEFECT_NOTE`), known subscript slips, and `countermodel:` / `obstructs:` boundaries | Discovering unseen files | `0` LLM tokens (`<10 ms`) |
 | **1. Relational Hypergraph + FTS** | Local PostgreSQL `omega_memory.*`; SQLite is an explicit offline cache | Snapshot-pinned `effective_status`, `holds_on` / `term_versions`, conjunctive `inference_steps` (`step_premises`), `MSC2020`/`PhySH`/`PhilPapers` subjects, `Q1`–`Q4` work queues, exact identifier/theorem/slug lookup | Substituting for a compiler check | `0` LLM tokens (`<50 ms`) |
-| **2. Semantic Vector Stores** | PostgreSQL `pgvector` (`vector(384)` on `claim_versions` + `retrieval_chunks`) & hosted stores (`anomalon_vec_store_001`/`002`, Gemini Context Cache for long PDFs) | Cross-vocabulary discovery across `atlas/archive/`, `C:\.ana\library`, `lean4/`, and `code/rust/` when exact symbols or MSC codes are unknown | Deciding whether a claim is `ESTABLISHED` vs `OPEN`, or filtering without a snapshot/edition guard | `0` generation tokens for search (`embedding_text_sha256` cache reuses unchanged chunks) |
+| **2. Semantic Vector Stores** | PostgreSQL `pgvector` (`vector(384)` on `claim_versions` + `retrieval_chunks`) & hosted stores (`anomalon_vec_store_001`/`002`, Gemini Context Cache for long PDFs) | Cross-vocabulary discovery across `atlas/papers/`, `C:\.ana\library`, `lean4/`, and `code/rust/` when exact symbols or MSC codes are unknown | Deciding whether a claim is `ESTABLISHED` vs `OPEN`, or filtering without a snapshot/edition guard | `0` generation tokens for search (`embedding_text_sha256` cache reuses unchanged chunks) |
 | **3. Pinned Git Blobs & Host Verifiers** | `fetch-source` / Git worktree + `lake build`, `check_primitive_difference`, `cargo test --offline`, `gated_execution`, `omega_symbol_game` | Exact source lines for editing, Lean 4 type/axiom checking (`propext`, `Quot.sound`), and exact-rational Rust execution receipts | Broad exploratory search across 30,000 files | Host CPU only |
 
 ---
@@ -56,7 +56,7 @@ flowchart TD
 
 ### Rule 2: Delegate Long Archive/Paper Reads to Isolated Subagents or Cached Contexts
 
-- When a task requires reading a 30–80 page monograph in `atlas/archive/` or multiple external papers from `C:\.ana\library`, **do not** load raw full-text documents into the primary coding conversation.
+- When a task requires reading a 30–80 page monograph in `atlas/papers/` or multiple external papers from `C:\.ana\library`, **do not** load raw full-text documents into the primary coding conversation.
 - In Antigravity / multi-agent Gemini setups, dispatch a read-only `research` subagent (or a single cached-context Gemini call when running via API) with a strict extraction schema:
   - Exact equation/lemma text and source `line_span` / section,
   - Explicit assumptions (`Terms`) required by the source,
@@ -178,7 +178,7 @@ LIMIT 10;
 
 ---
 
-## 5. Playbook B: Mining `atlas/archive/` and External Literature Without Re-Reading
+## 5. Playbook B: Mining `atlas/papers/` and External Literature Without Re-Reading
 
 1. **Check the Standing Shelf first (`0` tokens):**
 
@@ -188,7 +188,7 @@ LIMIT 10;
 
    Also check `omega_memory.research_notes` for the target `claim_id` or `source_path`. If a paper or archive chapter already carries `PROMOTE_TO_SLICE`, `CONTEXT_ONLY`, or `DEFECT_NOTE`, reuse that note directly.
 2. **Scoped Historical Search (Explicit Opt-In Only):**
-   When reconstructing an unported archive result from `atlas/archive/` or `tfqm`, pass `--include-historical` (or query `edition IN ('archive_snapshot', 'tfqm_pinned')` explicitly in PostgreSQL) so historical claims are explicitly labeled as source provenance rather than active DAG theorems:
+   When reconstructing an unported archive result from `atlas/papers/` or `tfqm`, pass `--include-historical` (or query `edition IN ('archive_snapshot', 'tfqm_pinned')` explicitly in PostgreSQL) so historical claims are explicitly labeled as source provenance rather than active DAG theorems:
 
    ```powershell
    python apps/codex_search/atlas/omega_memory.py search "meron cluster fermion sign" --include-historical --limit 6
@@ -196,7 +196,7 @@ LIMIT 10;
    ```
 
 3. **Subagent Isolation + Primary Fixture Check:**
-   Have an isolated `research` subagent read the candidate `file_id` (`vector_store_workflow.py read --file-id ...`) or `atlas/archive/...` file, verify matrix signs/subscripts against primary JSON/PDF fixtures, and return a compact candidate specification.
+   Have an isolated `research` subagent read the candidate `file_id` (`vector_store_workflow.py read --file-id ...`) or `atlas/papers/...` file, verify matrix signs/subscripts against primary JSON/PDF fixtures, and return a compact candidate specification.
 4. **Bank the Outcome Immediately:**
    Whether the source yields a valid construction or fails a finite Rust probe, record the verdict via `vector_store_workflow.py triage add ...` (and `omega_memory.research_notes` when synced) so no human or agent ever pays tokens to re-discover the same paper defect next month.
 
@@ -230,7 +230,7 @@ When designing or hardening an Omega Engine subsystem (for example, a cochain ob
 
 4. **Respect Repository-Specific Licensing & Clean Packaging Boundaries:**
    Cite and check each repository's governing license files separately before moving code or prose into downstream packages:
-   - **`omega_codex`:** Root [LICENSE](../../LICENSE) is **Apache License 2.0**, while imported Anomalon subtrees inside this checkout carry their own source licenses (for example, [apps/codex_papers/LICENSE](../codex_papers/LICENSE) and [.agents/LICENSE](../../.agents/LICENSE) under `PolyForm-Noncommercial-1.0.0`, plus source-specific provenance and per-package `LICENSE` files recorded under `atlas/PROVENANCE.json` and `atlas/archive/`).
+   - **`omega_codex`:** Root [LICENSE](../../LICENSE) is **Apache License 2.0**, while imported Anomalon subtrees inside this checkout carry their own source licenses (for example, [apps/codex_papers/LICENSE](../codex_papers/LICENSE) and [.agents/LICENSE](../../.agents/LICENSE) under `PolyForm-Noncommercial-1.0.0`, plus source-specific provenance and per-package `LICENSE` files recorded under `atlas/PROVENANCE.json` and `atlas/papers/`).
    - **`anomalon` (Omega Engine):** Root `LICENSE` and `LICENSING.md` govern repository code under **`PolyForm-Noncommercial-1.0.0`** and paper prose/figures under **`CC BY 4.0`** (with per-package exceptions documented in `anomalon/LICENSING.md`).
    Keep Apache-2.0 components, `PolyForm-Noncommercial-1.0.0` subtrees, and separately author-licensed commercial deliverables distinct during product packaging.
 
@@ -263,7 +263,7 @@ Before enabling or updating hosted Supabase / PostgreSQL synchronization from a 
 
 ## 8. Scope and Claim Discipline Summary
 
-1. **What this workflow supports:** Token-bounded retrieval (`2,500–4,000` estimated-token packets), snapshot-pinned separation of `active_codex` claims from `atlas/archive/` historical text, pre-`LIMIT` controlled-subject filtering in both SQLite FTS5 and PostgreSQL `pgvector` RRF (`hybrid_search_claims_filtered`), incremental embedding reuse via `embedding_text_sha256`, and deterministic mapping from verified DAG subgraphs (`holds_on`, `lean_theorems`, `rust_checks`, `negative_witnesses`) to Omega Engine contracts, kernels, and negative-control tests.
+1. **What this workflow supports:** Token-bounded retrieval (`2,500–4,000` estimated-token packets), snapshot-pinned separation of `active_codex` claims from `atlas/papers/` historical text, pre-`LIMIT` controlled-subject filtering in both SQLite FTS5 and PostgreSQL `pgvector` RRF (`hybrid_search_claims_filtered`), incremental embedding reuse via `embedding_text_sha256`, and deterministic mapping from verified DAG subgraphs (`holds_on`, `lean_theorems`, `rust_checks`, `negative_witnesses`) to Omega Engine contracts, kernels, and negative-control tests.
 2. **What this workflow does not support:** Treating PostgreSQL rows, FTS matches, vector search hits, or Gemini syntheses as proof certificates (`AuthorityEffect: None`), bypassing `lake build` / `cargo test --offline` / `omega_symbol_game` host verification, or overriding repository-specific and source-specific license terms (`omega_codex/LICENSE` Apache-2.0 vs `PolyForm-Noncommercial-1.0.0` imported/Anomalon packages).
 3. **Narrowest defensible claim:** Combining snapshot-pinned relational/FTS filtering (`omega_memory`) with `embedding_text_sha256`-deduplicated vector search, isolated subagent archive reading, and mandatory pre-formalization Rust/Lean host probes bounds per-slice prompt context while preserving exact `Terms`, countermodels, and receipt provenance across `omega_codex` and `anomalon`.
 4. **Next test needed:** Measure end-to-end token consumption and wall-clock time on one live Gemini derivation slice (`Q3`/`Q4`) and one Omega Engine crate extraction using `build-packet` + `hybrid_search_claims_filtered` against a populated PostgreSQL 16 + `pgvector` instance synced from `16be51860`.

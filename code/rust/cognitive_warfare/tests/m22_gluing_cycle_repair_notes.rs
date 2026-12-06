@@ -174,7 +174,7 @@ fn without_digest<'a>(r: &Row, raw: &'a [u8]) -> Result<[&'a str; 3], Fault> {
             }
             let file = dest.split(['#', '?']).next().unwrap_or(dest);
             if !in_family
-                && !dest.starts_with("../../../atlas/archive/")
+                && !dest.starts_with("../../../atlas/papers/")
                 && (file.ends_with(".rs") || file.ends_with(".lean"))
             {
                 return Err(Fault::Links);

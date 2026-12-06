@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-EDITIONS = ROOT / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing"
+EDITIONS = ROOT / "atlas/papers/004_cognitive_warfare_and_limits_of_knowing"
 RECORDED_ROOT = Path("atlas/archive/100_cognitive_warfare")
 
 
