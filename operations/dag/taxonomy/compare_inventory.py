@@ -15,7 +15,7 @@ except ImportError:
 
 
 INVENTORY_ROOTS = frozenset({
-    "dag/derivations", "code/rust/src", "lean4", "atlas/archive", "experiments", "education",
+    "dag/derivations", "code/rust/src", "lean4", "atlas/papers", "experiments", "education",
 })
 
 

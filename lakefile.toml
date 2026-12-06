@@ -1676,7 +1676,7 @@ roots = ["OmegaCodexEschaton.TransportObstruction"]
 
 [[lean_lib]]
 name = "ArchiveEmbeddedLimits"
-srcDir = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4"
+srcDir = "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4"
 roots = ["EmbeddedLimits"]
 
 [[lean_lib]]

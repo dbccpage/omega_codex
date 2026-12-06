@@ -305,7 +305,7 @@ class TestCatalogue(unittest.TestCase):
 
     def test_asset_roles_stay_independent_of_directory_and_topic(self):
         paths = {
-            "atlas/archive/a/OldProof.lean",
+            "atlas/papers/a/OldProof.lean",
             "experiments/a/trial.json",
             "education/c/lesson.md",
             "code/rust/src/stdlib/Cargo.toml",
@@ -319,7 +319,7 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(set(by_path), paths)
         self.assertEqual(rows(index)[0]["artifact_role"], "document_reference")
         self.assertEqual(by_path["education/c/lesson.md"]["linked_reviewed_subjects"], "trace")
-        self.assertEqual(by_path["atlas/archive/a/OldProof.lean"]["name_style"], "")
+        self.assertEqual(by_path["atlas/papers/a/OldProof.lean"]["name_style"], "")
         self.assertEqual(by_path["lean4/Math/Family.lean"]["name_style"], "pascal-case")
         education = next(row for row in rows(folders) if row["path"] == "education")
         self.assertEqual(education["linked_reviewed_subjects"], "trace")

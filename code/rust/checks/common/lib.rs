@@ -175,6 +175,12 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
     if direct.exists() {
         return direct;
     }
+    if let Some(rest) = key.strip_prefix("atlas/archive/") {
+        let papers = root.join("atlas/papers").join(rest);
+        if papers.exists() {
+            return papers;
+        }
+    }
     static MOVES: OnceLock<HashMap<&str, &str>> = OnceLock::new();
     let moves = MOVES.get_or_init(|| {
         include_str!("../../../../dag/derivation_layout.tsv").lines().skip(1)

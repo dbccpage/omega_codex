@@ -389,7 +389,7 @@ fn test_m8_source_corpus_adds_no_owned_id() {
         assert_eq!(fr_row.node, "none");
     }
     let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
-    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
+    assert!(added.is_empty(), "a Python file was added outside atlas/papers/: {added:?}");
     let untracked = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file was added under the worktree: {untracked:?}");
     let mut new_ids: Vec<&str> = dag.g("nodes").items().iter().filter_map(|n| n.g("id").as_str()).filter(|id| in_m8_block(id)).collect();

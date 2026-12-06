@@ -215,7 +215,7 @@ fn test_m11_source_tests_allocate_no_id() {
         }
     }
     let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
-    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
+    assert!(added.is_empty(), "a Python file was added outside atlas/papers/: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");
     let tracked_tests = git_lines(&["ls-files", "--", "tests/*.py"]);

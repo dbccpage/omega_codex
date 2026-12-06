@@ -34,7 +34,8 @@ def resolve(path: str, moves: dict[str, str]) -> str:
     if not (ROOT / candidate).is_file() and path.startswith("code/rust/checks/"):
         alias = path.replace("code/rust/checks/", "code/rust/src/checks/", 1)
         candidate = current_path(alias, moves)
-    candidate = candidate.replace("atlas/archive/040_lggr/", "atlas/archive/005_local_green_global_red_lggr/", 1)
+    candidate = candidate.replace("atlas/archive/040_lggr/", "atlas/papers/005_local_green_global_red_lggr/", 1)
+    candidate = candidate.replace("atlas/archive/005_local_green_global_red_lggr/", "atlas/papers/005_local_green_global_red_lggr/", 1)
     if not (ROOT / candidate).is_file():
         with (ROOT / "dag/derivation_layout.tsv").open(encoding="utf-8", newline="") as stream:
             layout = {row["previous_path"]: row["current_path"] for row in csv.DictReader(stream, delimiter="\t")}

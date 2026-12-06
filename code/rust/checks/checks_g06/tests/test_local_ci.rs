@@ -682,7 +682,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     assert_eq!(list_of(adapter, "run").join(" "),
         "cargo test --offline --locked --manifest-path code/rust/solvers/zed/Cargo.toml -p omega_zed_solver");
     assert_eq!(list_of(replay, "run").join(" "),
-        "cargo run --offline --locked --manifest-path atlas/archive/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml");
+        "cargo run --offline --locked --manifest-path atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml");
     for gate in [adapter, replay] {
         let paths = list_of(gate, "paths");
         for input in ["code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs",
@@ -690,8 +690,8 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
             assert!(paths.iter().any(|path| path == input), "unwatched Zed input: {input}");
         }
     }
-    assert!(list_of(adapter, "paths").contains(&"atlas/archive/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml".to_string()));
-    assert!(list_of(replay, "paths").contains(&"atlas/archive/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/**".to_string()));
+    assert!(list_of(adapter, "paths").contains(&"atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml".to_string()));
+    assert!(list_of(replay, "paths").contains(&"atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/**".to_string()));
     let fisher = by_id("rust_fisher_check_tests_build");
     assert_eq!(
         list_of(fisher, "run").join(" "),
@@ -714,7 +714,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     for path in [
         "fm/lean/U0/**",
         "fm/lean/LGGR/LggrVIII.lean",
-        "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean",
+        "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean",
     ] {
         assert!(u0_paths.iter().any(|watched| watched == path), "unwatched U0 dependency: {path}");
     }

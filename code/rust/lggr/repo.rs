@@ -61,8 +61,8 @@ const PEA_PAPERS: &[(&str, &str)] = &[
     ("030_authority_firewall_and_verification_limits", "190_authority_firewall_and_verification_limits"),
 ];
 
-pub const LGGR_ARCHIVE: &str = "atlas/archive/005_local_green_global_red_lggr";
-pub const PEA_ARCHIVE: &str = "atlas/archive/002_finite_obstruction_calculus";
+pub const LGGR_ARCHIVE: &str = "atlas/papers/005_local_green_global_red_lggr";
+pub const PEA_ARCHIVE: &str = "atlas/papers/002_finite_obstruction_calculus";
 
 const PAPER_COLLECTIONS: [(&str, &[(&str, &str)]); 2] = [
     (LGGR_ARCHIVE, LGGR_PAPERS),

@@ -15,7 +15,7 @@ SOURCE_ROLES = {
     "rust_diagnostic_counterexample": ("local_disk", "path", "rust", "content_sha256"),
     "tfq_primary_rust_module": ("local_disk", "path", "rust", "content_sha256"),
 }
-ESTATES = ("fm/lean", "code/rust", "lean4", "atlas/archive", "atlas", "experiments")
+ESTATES = ("fm/lean", "code/rust", "lean4", "atlas/papers", "atlas", "experiments")
 
 
 def source_path(artifact):
