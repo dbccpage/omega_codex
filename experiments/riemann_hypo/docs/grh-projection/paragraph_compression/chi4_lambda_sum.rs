@@ -97,6 +97,54 @@ pub fn odd_prime_power_count(x: u32) -> u32 {
     total
 }
 
+/// Coefficient of `log p` in `S(x) = Σ χ₄(n) Λ(n)` for `n ≤ x`.
+/// `Λ(p^k) = log p`, so this is `Σ_{k≥1, p^k≤x} χ₄(p^k)`.
+pub fn chi4_coeff_of(x: u32, p: u32) -> i64 {
+    if p <= 1 || x < p || !is_prime(p) {
+        return 0;
+    }
+    let mut total = 0i64;
+    let mut power = p;
+    loop {
+        if is_prime_power(power) {
+            total += chi4(power);
+        }
+        if power > x / p {
+            break;
+        }
+        power *= p;
+    }
+    total
+}
+
+/// Sum of the log-coefficients. Equals the sign sum over prime powers.
+pub fn chi4_coeff_sum(x: u32) -> i64 {
+    let mut total = 0i64;
+    for p in 2..=x {
+        if is_prime(p) {
+            total += chi4_coeff_of(x, p);
+        }
+    }
+    total
+}
+
+pub fn coeff_snapshot(x: u32) -> String {
+    format!(
+        "x={} signed={} count={} c3={} c5={} c7={} c11={} c13={} coeffSum={} primeSum={} gap={}",
+        x,
+        chi4_on_prime_powers(x),
+        odd_prime_power_count(x),
+        chi4_coeff_of(x, 3),
+        chi4_coeff_of(x, 5),
+        chi4_coeff_of(x, 7),
+        chi4_coeff_of(x, 11),
+        chi4_coeff_of(x, 13),
+        chi4_coeff_sum(x),
+        chi4_prime_sum_to(x),
+        chi4_on_prime_powers(x) - chi4_prime_sum_to(x)
+    )
+}
+
 pub fn lambda_report() -> String {
     format!(
         "signed={} count={} primeTo20={} powerTo20={}",
@@ -115,6 +163,77 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    fn expect_snapshot(
+        x: u32,
+        signed: i64,
+        count: u32,
+        c3: i64,
+        c5: i64,
+        c7: i64,
+        c11: i64,
+        c13: i64,
+        prime_sum: i64,
+        gap: i64,
+    ) {
+        assert_eq!(chi4_on_prime_powers(x), signed);
+        assert_eq!(odd_prime_power_count(x), count);
+        assert_eq!(chi4_coeff_of(x, 3), c3);
+        assert_eq!(chi4_coeff_of(x, 5), c5);
+        assert_eq!(chi4_coeff_of(x, 7), c7);
+        assert_eq!(chi4_coeff_of(x, 11), c11);
+        assert_eq!(chi4_coeff_of(x, 13), c13);
+        assert_eq!(chi4_coeff_sum(x), chi4_on_prime_powers(x));
+        assert_eq!(chi4_prime_sum_to(x), prime_sum);
+        assert_eq!(chi4_on_prime_powers(x) - chi4_prime_sum_to(x), gap);
+        assert!(u64::from(count) * u64::from(count) > u64::from(x));
+        let line = coeff_snapshot(x);
+        assert!(line.contains(&format!("signed={signed}")));
+        assert!(line.contains(&format!("c3={c3}")));
+        assert!(line.contains(&format!("gap={gap}")));
+    }
+
+    #[test]
+    fn coeff_vector_at_two_hundred() {
+        expect_snapshot(200, 3, 53, 0, 3, 0, 0, 2, -3, 6);
+        assert_ne!(chi4_coeff_of(30, 3), chi4_coeff_of(100, 3));
+    }
+
+    #[test]
+    fn coeff_vector_at_four_hundred() {
+        expect_snapshot(400, 3, 89, -1, 3, -1, 0, 2, -3, 6);
+        assert_ne!(chi4_coeff_of(200, 3), chi4_coeff_of(400, 3));
+    }
+
+    #[test]
+    fn coeff_vector_at_eight_hundred() {
+        expect_snapshot(800, 5, 153, 0, 4, -1, 0, 2, -4, 9);
+        assert_ne!(chi4_coeff_of(400, 5), chi4_coeff_of(800, 5));
+    }
+
+    #[test]
+    fn coeff_vector_at_sixteen_hundred() {
+        expect_snapshot(1600, -1, 269, 0, 4, -1, -1, 2, -12, 11);
+        assert_ne!(chi4_coeff_of(800, 11), chi4_coeff_of(1600, 11));
+    }
+
+    #[test]
+    fn coeff_vector_at_thirty_two_hundred() {
+        expect_snapshot(3200, 10, 478, -1, 5, 0, -1, 3, -7, 17);
+        assert_ne!(chi4_coeff_of(1600, 3), chi4_coeff_of(3200, 3));
+        assert_ne!(chi4_coeff_of(1600, 13), chi4_coeff_of(3200, 13));
+        assert_ne!(chi4_on_prime_powers(1600), chi4_on_prime_powers(3200));
+    }
+
+    #[test]
+    fn balance_at_one_hundred() {
+        let count = odd_prime_power_count(100);
+        let signed = chi4_on_prime_powers(100);
+        assert_eq!(signed, 1);
+        assert_eq!(count, 29);
+        assert!(signed.unsigned_abs() < u64::from(count));
+        assert!(u64::from(count) * u64::from(count) > 100);
+    }
 
     #[test]
     fn triangle_holds_and_majorant_exceeds_square_root() {

@@ -37,6 +37,10 @@ For this character, the analytic task is to prove that for every $\varepsilon>0$
 
 The factor $\log p$ is positive. Cancellation must come from the signs of the character terms. The full Dirichlet strip implication also ranges over other characters.
 
+## Ten refused rounds
+
+The weighted estimate above is still open. Ten rounds in `attack_rounds/` compute exact integer coefficients of $\sum_p c_p\log p$ and refuse the estimate at the end of each round. The new identity past height $100$ is the coefficient vector at $200$: signed count $3$, odd count $53$, $c_3=0$, $c_5=3$, $c_7=0$, $c_{11}=0$, $c_{13}=2$, primes-only sum $-3$, gap $6$, with $53^2>200$. Later rounds move one finite coefficient or one higher-power gap at the height named by the previous authorizer. The point $\sigma=3/4$ still has squared displacement $1/16$. `CLAIM-RH` stays open.
+
 ## Replay
 
 Run in this directory with the pinned Lean 4.33.0 toolchain and Rust. The commands check the proofs, run the Rust tests and compare the two reports.
