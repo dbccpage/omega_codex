@@ -1,7 +1,7 @@
 //! Exact mutually unbiased basis computations.
 
-pub mod arithmetic;
 pub(crate) mod archive_io;
+pub mod arithmetic;
 
 pub mod agreement;
 pub mod balanced_words;
@@ -15,10 +15,11 @@ pub mod frame_potential;
 pub mod isolated_locus;
 pub mod isolated_wall;
 pub mod jaswal_appendix_a2;
+pub mod mub_gap_identities;
 pub mod openai_bridge;
 pub mod product_ceilings;
-pub mod quadrant;
 pub mod published_ratios;
+pub mod quadrant;
 pub mod quaternionic_obstructions;
 pub mod quaternionic_quartet;
 pub mod t1_center_gram;
