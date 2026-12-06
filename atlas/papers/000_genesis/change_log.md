@@ -5,6 +5,14 @@
 
 ---
 
+## Chunk 6 — 2026-12-06 (Worked Examples Appendix, Cutover Runbook & Final Full `--check-callers` Audit)
+
+- **Branch:** `genesis-cosmos-atlas-chunk-6` stacked on Chunk 5 (`44092a54f9`).
+- **Changeset (`2` new Chunk 6 files added, `3` Chunk 0–5 files updated, `0` baseline legacy files modified or deleted):**
+  1. [docs/worked_examples_appendix.md](docs/worked_examples_appendix.md) — Worked finite-model and exact numerical control table across Chapters 1–8 linking `code/controls/` and `lean4/GenesisAtlas/Ch01..Ch08`.
+  2. [docs/cutover_runbook.md](docs/cutover_runbook.md) — Ordered post-PR steady-state cutover checklist covering `354` `editable_active` external paths, non-mutation fences for `34` `frozen_or_hash_locked` paths and `2` excluded `education/9_*` paths, removal sequencing for the `2,537` legacy files once approved, and disposition of legacy `test_witness_tower.py`.
+  3. [paper.md](paper.md) (updated status banner, `Appendices & Cutover Custody` links, and closing summary) & [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) (`EXPECTED_ADDITIVE_FILES` updated to `32` Chunk 0–6 files).
+
 ## Chunk 5 — 2026-12-06 (Cross-Artifact Binding Verifier, Mutation Controls & Permanent Lean CI Runner)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-5` stacked on Chunk 4 (`fd47c4d4c9`).
@@ -85,7 +93,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), Chunk 3 (`4`), Chunk 4 (`5`), and Chunk 5 (`3`) additive files (`30` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files), automated `48`-claim / `251`-theorem / `16`-test cross-binding checks, and a temp-directory Lean dual-toolchain runner.
-2. **What it does not support:** Worked appendices, active-caller cutover runbook, legacy deletion (`Chunk 6`+ explicit review), or discharge of any `OPEN` obligation.
-3. **Narrowest defensible claim:** Chunk 5 adds fail-closed cross-artifact binding verification and self-contained Lean CI execution stacked on Chunk 4 (`fd47c4d4c9`) while keeping all `2,537` baseline legacy files byte-identical.
-4. **Next test needed:** Run `verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, all `test_*.py` suites, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit on `genesis-cosmos-atlas-chunk-5`, and execute Chunk 6.
+1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), Chunk 3 (`4`), Chunk 4 (`5`), Chunk 5 (`3`), and Chunk 6 (`2`) additive files (`32` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files), automated `48`-claim / `251`-theorem / `16`-test cross-binding checks, dual-toolchain Lean CI runner, worked examples appendix, and steady-state cutover runbook.
+2. **What it does not support:** Executing legacy deletions or external caller edits prior to explicit human cutover approval, or discharging any `13` open obligations.
+3. **Narrowest defensible claim:** Chunks 0–6 complete the self-contained additive Genesis Cosmos Atlas package (`251` Lean theorems with `0 Classical.choice` on pinned `v4.33.0`, `18` new Atlas Python unit tests, `32` additive custody files) with all `2,537` baseline legacy files untouched.
+4. **Next test needed:** Run the complete post-edit verification suite (`verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, `verify_chunk0_custody.py --check-callers`, `check_slices.py`, `test_verify.py`, `test_chain.py`) and present stacked PR push commands for user review.

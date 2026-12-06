@@ -56,9 +56,11 @@ EXPECTED_ADDITIVE_FILES = {
     "atlas/papers/000_genesis/docs/architecture_blueprint.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.tsv",
+    "atlas/papers/000_genesis/docs/cutover_runbook.md",
     "atlas/papers/000_genesis/docs/provenance_crosswalk.md",
     "atlas/papers/000_genesis/docs/provenance_crosswalk.tsv",
     "atlas/papers/000_genesis/docs/refuted_and_open_register.md",
+    "atlas/papers/000_genesis/docs/worked_examples_appendix.md",
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Audit_AllAxioms.lean",
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean",
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean",
@@ -225,7 +227,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
     additive = current_files - set(baseline_tree)
     if additive != EXPECTED_ADDITIVE_FILES:
         raise AssertionError(f"Unexpected additive file set: got={sorted(additive)} expected={sorted(EXPECTED_ADDITIVE_FILES)}")
-    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-5 files added")
+    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-6 files added")
 
     # 3. Mandatory Grok-Pass rejection records are present in workspace
     for rec in MANDATORY_REJECTION_RECORDS:
@@ -262,7 +264,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
             if not resolved.exists():
                 raise AssertionError(f"Broken relative link '{target}' in {rel_md} -> {resolved}")
 
-    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-5 markdown files passed hygiene/links/4-point checks")
+    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-6 markdown files passed hygiene/links/4-point checks")
 
 
 def main() -> int:
