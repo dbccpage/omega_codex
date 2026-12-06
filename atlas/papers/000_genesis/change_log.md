@@ -5,6 +5,18 @@
 
 ---
 
+## Chunk 1 — 2026-12-06 (Chapters 1–2 Lean, Rungs 0–1 Controls & `paper.md` Ch. 1–2)
+
+- **Branch:** `genesis-cosmos-atlas-chunk-1` off merged Chunk 0/0.1 `origin/main` (`4936560c97`).
+- **Pre-Check:** Ran `python -B atlas/papers/000_genesis/code/verify_chunk0_custody.py --check-callers` on `4936560c97` (`exit 0`, all `2,537` crosswalk rows and `419` caller rows verified).
+- **Changeset (`5` new Chunk 1 files added, `3` Chunk 0/custody files updated, `0` baseline legacy files modified or deleted):**
+  1. [lean4/GenesisAtlas/Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32` public theorems: `19` `[none]`, `13` `[propext]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under both `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
+  2. [lean4/GenesisAtlas/Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`34` public theorems: `17` `[none]`, `9` `[propext]`, `1` `[Quot.sound]`, `7` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under both `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
+  3. [code/controls/chunk1_rungs01_controls.py](code/controls/chunk1_rungs01_controls.py) & [code/tests/test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`7` mutation-sensitive unit tests covering `<>` 4-state split, `G3`/`nearCm` `0/27` quotient block, Q12/L6 `6/27` bijective maps on `g=(0,2,1)`, real U0 decision-memory JSON census `16`/`13`/`4`/`36`, constructive `Fin n` factorization vs. `first_lost`, `R2L` cost-1 insufficiency & `(2,1)`/`(2,2)`/`(3,2)` & `newRuleAll 0` erasure, and `BypassContact` 4-defeat controls).
+  4. [paper.md](paper.md) (Abstract, 8-chapter Executive Map with Chapters 3–8 `[PLANNED]`, Chapters 1–2 `GCA-C1-01..06` and `GCA-C2-01..06` with 5-field headers and explicit `(task, comparison class, cost measure)` triples), [claim_ledger.md](claim_ledger.md) (populated `GCA-C1..C2` rows), and [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) (`EXPECTED_ADDITIVE_FILES` updated to `14` Chunk 0–1 files).
+
+- **Review replay.** On Lean 4.33.0 both chapters compiled with warnings treated as errors. The dependency census covered all 66 public theorems. The Python controls now evaluate each plugged context against the full instance set, use the diagonal binary fixture, and implement the seven-field contact predicate. All seven tests passed. A separate comparison with Lean agreed on 384 contact-predicate results and 40 finite regimes.
+
 ## Chunk 0.1 — 2026-12-06 (Review Corrections, Per-File Caller TSV, Custody Verifier & Recoverable Rejection Records)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-0-corrections` off merged Chunk 0 `origin/main` (`786d6cfd1f`).
@@ -35,7 +47,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Accurate, complete accounting of Chunk 0's `7` additive documentation/manifest files and `0` deletions or modifications on branch `genesis-cosmos-atlas-chunk-0`.
-2. **What it does not support:** Completion of any Chunk 1–5 deliverable, Lean compilation of planned modules, or resolution of any open obligation.
-3. **Narrowest defensible claim:** Chunk 0 delivers a self-contained planning, custody, open-obligation, and caller-impact baseline ready for PR #1 review.
-4. **Next test needed:** Run `verify_chunk0.py` alongside `check_slices.py` and `test_verify.py` before committing and opening PR #1.
+1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), and Chunk 1 (`5`) additive files (`14` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus Lean `v4.33.0` / `v4.35.0` verification of all `66` Chapters 1–2 theorems.
+2. **What it does not support:** Completion of Chunks 2–5 (`Ch03`–`Ch08`, caller retargeting, or legacy cleanup) or discharge of any `OPEN` obligation.
+3. **Narrowest defensible claim:** Chunk 1 delivers verified Lean, Python control, claim ledger, and prose drafts for Chapters 1–2 ready for PR #2 review while keeping the baseline subtree byte-identical.
+4. **Next test needed:** Run Lean audit (`v4.33.0` & `v4.35.0`), `test_chunk1_rungs01.py`, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py` before committing Chunk 1 locally.
