@@ -1,8 +1,8 @@
 # Omega Codex Cosmos Atlas — Canonical Claim Ledger
 
 **AuthorityEffect:** None.
-**Status:** Chunk 1 Active (`GCA-C1-01..06` and `GCA-C2-01..06` populated; `GCA-C3..C8` remain `PLANNED_CHUNK_2..4`).
-**Baseline Revision:** `origin/main` at `10f3346a48` (`10f3346a481c132021f9f1745357cba772fbfb43`); Chunk 0/0.1 merged at `4936560c97`.
+**Status:** Chunk 2 Active (`GCA-C1-01..06`, `GCA-C2-01..06`, `GCA-C3-01..06`, and `GCA-C4-01..06` populated; `GCA-C5..C8` remain `PLANNED_CHUNK_3..4`).
+**Baseline Revision:** `origin/main` at `10f3346a48` (`10f3346a481c132021f9f1745357cba772fbfb43`); Chunk 1 merged at `2908430856`.
 
 ---
 
@@ -26,8 +26,8 @@ Formal distinction, structural obstruction, operational specification, and perfo
 | --- | --- | --- | --- |
 | `GCA-C1-*` (Ground, `<>` Grammar, `(X, D, Z)`, `G3`, `S2`/`D2`) | `Chunk 1` | `CHUNK_1_POPULATED` | `GCA-C1-01..06` populated in §3; `U0` quiet `"I am"` prose-only and `OWE-05` open per [refuted_and_open_register.md](docs/refuted_and_open_register.md). |
 | `GCA-C2-*` (Pre-Genesis Fibers, Homology, `U1` `(2,1)` Min, `BypassContact`) | `Chunk 1` | `CHUNK_1_POPULATED` | `GCA-C2-01..06` populated in §4 (`0` `Classical.choice`); `(3,2)` exchange kept separate and `S(2)->S(3)` glyph bridge open. |
-| `GCA-C3-*` (`S(n)` Sense a/b/Tower, `MSS-N`, `capSum`, `LawfulLift`) | `Chunk 2` | `PLANNED_CHUNK_2` | Must enforce `MSS-2 ≠ S(2)`, Postnikov refutation (`TFQ-0520`), and inert import fences. |
-| `GCA-C4-*` (Dynamic Lookahead, Disturbance, Endogenous Self-Improvement, Mirror) | `Chunk 2` | `PLANNED_CHUNK_2` | Must separate internal build/calibration limits from structural limits surviving all internal moves. |
+| `GCA-C3-*` (`S(n)` Sense a/b/Tower, `MSS-N`, `capSum`, `LawfulLift`) | `Chunk 2` | `CHUNK_2_POPULATED` | `GCA-C3-01..06` populated in §5 (`0` `Classical.choice`); `MSS-2 ≠ S(2)`, Postnikov refutation (`TFQ-0520`), inert import fences, and `S(2)->S(3)` open kept explicit. |
+| `GCA-C4-*` (Dynamic Lookahead, Disturbance, Endogenous Self-Improvement, Mirror) | `Chunk 2` | `CHUNK_2_POPULATED` | `GCA-C4-01..06` populated in §6 (`0` `Classical.choice`); internal calibration separated from invariant structural limits. |
 | `GCA-C5-*` (FOC Cochain Exactness, `BundleTerms`, Cyclic Monodromy, Chromaticity) | `Chunk 3` | `PLANNED_CHUNK_3` | Must keep local vs. global gluing, `cover_refinement_preserves_drift`, and disjoint FOC pillars honest. |
 | `GCA-C6-*` (Signed Bell, PR Negative Mass `W ≤ 2·N`, Five `14/5` Separation) | `Chunk 3` | `PLANNED_CHUNK_3` | Must distinguish the five `14/5` CHSH objects; no Hilbert/Tsirelson overclaim. |
 | `GCA-C7-*` (Auth Incompleteness, `Know / Accomplish / Certify`, `OpenInterface`) | `Chunk 4` | `PLANNED_CHUNK_4` | Must preserve `OWE-4264` and `TFQ-0330` open boundaries alongside finite `agent_exact_boundary` / `OpenInterface`. |
@@ -65,16 +65,46 @@ All Chapter 2 Lean claims reside in [lean4/GenesisAtlas/Ch02_FibersAndU1.lean](l
 
 ---
 
-## 5. Baseline Registry (Preserved Unmodified)
+## 5. Chapter 3 Populated Claims (`GCA-C3-01..06`)
 
-- **Legacy Claims Tracked Without Modification:** Existing [paper/paper_claim_ledger.md](paper/paper_claim_ledger.md) (`E-01..E-08`, `WDP-P000-*`, `WDP-P001-*`, `PGM-*`, `SN-*`), [dag/derivations/01_pregenesis/CLAIM_LEDGER.md](../../../dag/derivations/01_pregenesis/CLAIM_LEDGER.md) (`522` primary claims), [dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md](../../../dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md) (`91` primary claims), and [dag/derivations/06_wdp/README.md](../../../dag/derivations/06_wdp/README.md) (`151` primary claims) remain untouched in Chunk 1.
+All Chapter 3 Lean claims reside in [lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49` public theorems: `20` `[none]`, `9` `[propext]`, `20` `[propext, Quot.sound]`, `0` `[Classical.choice]`, `0` `[sorryAx]`) and Python finite controls in [code/controls/chunk2_sn_endogenous_controls.py](code/controls/chunk2_sn_endogenous_controls.py).
+
+| `Claim ID` & `Status` | `Holds On (Terms)` (inc. task / class / cost for bounds) | `Lean / Code Receipt` | `Obstructed Inference / Countermodel` | `Provenance & Boundary Link` |
+| --- | --- | --- | --- | --- |
+| `GCA-C3-01` (`DERIVED_CONSTRUCTIVE`) | Subset `Nodup` lists `W, D, B`; section `u, r` fixing old image; `SnPresentation` vs. tagged repair | `Ch03`: `removeAll_nil`, `removeAll_cons`, `supplied_tag_separates`, `old_image_injective`, `repair_not_implied`, `carrier_card_table_disagrees_with_higher` (`none`), `nodup_subset_length`, `removeAll_nodup`, `removeAll_length`, `observation_not_implied`, `refusal_token_round_trip_changes_input`, `refusal_token_not_recovered`, `answer_transport_free_bits` (`[propext]`), `demand_accounting`, `off_image_not_implied` (`[propext, Quot.sound]`); [test_chunk2_sn_endogenous.py](code/tests/test_chunk2_sn_endogenous.py) `test_sense_three_way_separation_and_table_b_refutations` | Off-image targets/obstructions stay unconstrained; `unconstrainedSectionLift` corrupts `.nonDescent` to `.ground`; `UnrepairedCarrier.higher 0 0` inhabits stage `0`; `4` free extensions on `(1 -> 3)` over `Bool` | [paper.md](paper.md) §3.1, `WDP-P001-019`, `Paper001.lean`, `SnCarrierDischarge.lean` |
+| `GCA-C3-02` (`DERIVED_CONSTRUCTIVE`) | Finite alphabets `Fin n`, `MonoidIso`, `Indecomposable`, `swapFin2` | `Ch03`: `iso_preserves_indecomp` (`none`), `not_indecomposable_long` (`[propext]`), `indecomposable_singleton`, `indecomposable_iff`, `iso_letters`, `fin_pigeonhole`, `unequal_fin_monoids_not_iso`, `swapFin2_involutive`, `fin26_not_inj_into_fin2` (`[propext, Quot.sound]`) | Choice-free `unequal_fin_monoids_not_iso` replaces historical `Classical.choice` (`Table D`); `Fin 26 -> Fin 2` admits no injection | [paper.md](paper.md) §3.2, `Table D`, `Paper001.lean` |
+| `GCA-C3-03` (`REFUTED` / `STRUCTURAL_OBSTRUCTION`) | `carrierCard`, `baseCard g = 1 + g + 3*g^2`, `snPi0`, `.openStatus` `ImportBox` depth `0` | `Ch03`: `postnikov_preserves_pi0_refutes_sn_tower`, `sn_import_does_not_derive_apart` (`none`), `table_ne_base_stage_zero`, `mss2_ne_s2_base`, `no_alphabet_matches_stages_one_two` (`[propext, Quot.sound]`); `test_sense_three_way_separation_and_table_b_refutations` | `snPi0 0 ≠ snPi0 1` refutes Postnikov tower (`TFQ-0520`); `MSS-2 ≠ S(2)`; `.openStatus` import consistent with empty apartness; `S(2)->S(3)` & 15 seeds stay `OPEN` | [paper.md](paper.md) §3.3, `TFQ-0520`, `TFQ-0510`, `TFQ-0528`, [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) Table B & C |
+| `GCA-C3-04` (`DERIVED_CONSTRUCTIVE`) | `Stage X`, `LawfulLift S S'` (`retract_iff`, `zeroCost_surj`, `forget_rep`), external `Resolves` | `Ch03`: `not_eliminable_of_obstruction`, `LawfulLift.sectionLaw`, `LawfulLift.embed_inj`, `LawfulLift.retract_off_image_none`, `LawfulLift.preservesPrior`, `no_zeroCost_lift_unit_to_bool`, `oracle_sum_cheat_blocked_by_zeroCost_surj`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `resolves_blocks_constant_report_on_bool` (all `none`) | `zeroCost_surj` blocks `Unit -> Bool` & `E -> E ⊕ (E × Y)` zero-cost smuggling while `rule1` stays inhabited; `repCompat` blocks resolution | [paper.md](paper.md) §3.4, `gemini/jeremys_insanity.lean` §3 |
+| `GCA-C3-05` (`DERIVED_CONSTRUCTIVE`) | **Task:** resolve `need`. **Class:** `C.Admissible S' l` (`Resolves need S'`). **Cost:** `l.addedGlyphs` | `Ch03`: `stuck_not_resolvable` (`none`), `eliminate_not_minimalLift`, `minimalLift_rules_out_zero_cost`, `minimalLift_cost_unique` (`[propext, Quot.sound]`) | The three `EvolutionStep` branches are disjoint and minimal admissible cost is unique per `(S, need, C)` | [paper.md](paper.md) §3.5, `gemini/jeremys_insanity.lean` §3 |
+| `GCA-C3-06` (`DERIVED_CONSTRUCTIVE`) | **Task:** injectively separate `Fin m`. **Class:** `HasCapacity cap S'`. **Cost:** `cap S'.glyphCount` | `Ch03`: `cantor_no_surjection` (`[propext]`), `bounded_capacity_forces_obstruction`, `capacity_lower_bound_of_resolves`, `pow2_ge_succ`, `backlog_never_zero`, `frugal_delta` (`[propext, Quot.sound]`); `test_capacity_pigeonhole_and_frugal_backlog` | No map `Fin (n+1) -> Fin n` avoids collision; `cap < m` blocks `Fin m` resolution; `pow2 s - s ≥ 1` (`2^n - 1` delta) | [paper.md](paper.md) §3.6, `gemini` §3b, `glm` §§0–3 |
+
+---
+
+## 6. Chapter 4 Populated Claims (`GCA-C4-01..06`)
+
+All Chapter 4 Lean claims reside in [lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17` public theorems: `7` `[none]`, `8` `[propext]`, `1` `[Quot.sound]`, `1` `[propext, Quot.sound]`, `0` `[Classical.choice]`, `0` `[sorryAx]`) and Python finite controls in [code/controls/chunk2_sn_endogenous_controls.py](code/controls/chunk2_sn_endogenous_controls.py).
+
+| `Claim ID` & `Status` | `Holds On (Terms)` (inc. task / class / cost for bounds) | `Lean / Code Receipt` | `Obstructed Inference / Countermodel` | `Provenance & Boundary Link` |
+| --- | --- | --- | --- | --- |
+| `GCA-C4-01` (`DERIVED_CONSTRUCTIVE`) | Deterministic `DynamicSystem X A P`, `SameReportTree`, open-loop `obsTrajectory` | `Ch04`: `no_static_next_predictor` (`none`), `no_static_next_need_decoder` (`[Quot.sound]`), `sameReportTree_blinds_strategy`, `sameReportTree_iff_obsTrajectory` (`[propext]`) | Equal depth-`(t+1)` report trees blind all depth-`t` strategies and coincide iff action-words of length `≤ t` agree | [paper.md](paper.md) §4.1, `gemini` §§2 & 7 |
+| `GCA-C4-02` (`DERIVED_CONSTRUCTIVE`) | **Task:** separate `(false,0)` vs `(true,0)` on `horizonSys T`. **Class:** `AdaptiveStrategy Unit Bool Bool d`. **Cost:** depth `d` | `Ch04`: `strict_horizon_separation` (`[propext, Quot.sound]`); `test_horizon_separation_and_one_copy_disturbance_sensitivity` (`T = 0..4`) | Every depth `≤ T` policy collides on `horizonSys T` (`SameReportTree` depth `T+1`), while depth `T+1` resolves `s.1` | [paper.md](paper.md) §4.2, `gemini` §7 |
+| `GCA-C4-03` (`DERIVED_CONSTRUCTIVE`) | Single prepared copy `(z, x, none)` under `compSys` (`mZ` / `mX` erase partner) | `Ch04`: `no_adaptive_strategy_recovers_both_complementary_bits`, `compSys_resolves_single_bit_at_horizon_one` (`[propext]`) | No finite depth recovers `(z, x)` jointly from one copy, though horizon `1` recovers either single bit | [paper.md](paper.md) §4.3, `gemini` §7 |
+| `GCA-C4-04` (`DERIVED_CONSTRUCTIVE`) | One-copy `disturbSys` on `BitPair` (`bitAt` + complementary bit reset) | `Ch04`: `disturb_erases`, `disturb_pairwise_detectable` (`none`), `disturb_strategy_collision`, `disturb_no_xor_recovery` (`[propext]`); `test_horizon_separation_and_one_copy_disturbance_sensitivity` (`0/128` at depth 2 with erasure) | All `6` pairs are separated in 1 action yet every `ReplyTree` meets a colliding XOR pair (`zeroPair`, `lostInput s`) | [paper.md](paper.md) §4.4, `gemini` §11 |
+| `GCA-C4-05` (`DERIVED_CONSTRUCTIVE`) | `ambientSys` over `{probe, buildInstrument, inspectA}` on `AmbientState` | `Ch04`: `endogenous_self_improvement_unlocks_A` (`none`), `present_arrangement_blind_to_A`, `structural_limit_B_survives_all_self_improvement` (`[propext]`); `test_endogenous_self_improvement_and_mirror_transversality` | `NoBuildAction` blinds `targetA` while `calibrateAndInspectA` unlocks `s.1`; `targetB` stays collapsed under all `ambientSys` acts | [paper.md](paper.md) §4.5, `gemini` §14 |
+| `GCA-C4-06` (`DERIVED_CONSTRUCTIVE`) | `MirrorState = Bool × Bool`, `mirrorInv`, invariant `echoRep`, transverse `asymRep` | `Ch04`: `echoRep_inv`, `mirror_pooling_cannot_recover_handedness`, `mirror_transverse_channel_resolves` (`none`); `test_endogenous_self_improvement_and_mirror_transversality` | Pooling `k` copies of `echoRep` collapses handedness `s.2` while `(echoRep, asymRep)` resolves `MirrorState` | [paper.md](paper.md) §4.6, `gemini` §14 |
+
+---
+
+## 7. Baseline Registry (Preserved Unmodified)
+
+- **Legacy Claims Tracked Without Modification:** Existing [paper/paper_claim_ledger.md](paper/paper_claim_ledger.md) (`E-01..E-08`, `WDP-P000-*`, `WDP-P001-*`, `PGM-*`, `SN-*`), [dag/derivations/01_pregenesis/CLAIM_LEDGER.md](../../../dag/derivations/01_pregenesis/CLAIM_LEDGER.md) (`522` primary claims), [dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md](../../../dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md) (`91` primary claims), and [dag/derivations/06_wdp/README.md](../../../dag/derivations/06_wdp/README.md) (`151` primary claims) remain untouched in Chunk 2.
 - **Open Obligations Pinned Before Recomposing:** All withdrawn/killed items, refutations, and `OPEN` obligations stay catalogued in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
 
 ---
 
-## 6. Claim Hygiene Summary
+## 8. Claim Hygiene Summary
 
-1. **What it supports:** Populates all `12` claim records (`GCA-C1-01..06`, `GCA-C2-01..06`) for Chapters 1–2 with grouped receipts covering the `66` compiled, `Classical.choice`-free public theorems in [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) and [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`v4.33.0` and `v4.35.0`) plus the `7` tests in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
-2. **What it does not support:** Claims in Chapters 3–8 (`GCA-C3..C8` remain `PLANNED_CHUNK_2..4`), or discharge of any `OPEN` row (`OWE-05`, `U0` quiet `"I am"`, `S(2)->S(3)` glyph bridge, or `BypassContact` routing).
-3. **Narrowest defensible claim:** Every Chapter 1–2 claim holds strictly on its stated `Terms` and verified theorem/test witness, with zero hidden `Classical.choice`, zero `sorry`, and zero withdrawn proposals reactivated.
-4. **Next test needed:** Populate `GCA-C3-*` and `GCA-C4-*` in Chunk 2 after the Chunk 1 review and merge.
+1. **What it supports:** Populates `24` claim records (`GCA-C1-01..06`, `GCA-C2-01..06`, `GCA-C3-01..06`, `GCA-C4-01..06`) for Chapters 1–4 bound 1-to-1 to all `132` compiled, `Classical.choice`-free public theorems in [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32`), [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`34`), [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49`), and [Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17`) (`v4.33.0` and `v4.35.0`), plus `11` Python unit tests (`7` in Chunk 1 + `4` in Chunk 2).
+2. **What it does not support:** Claims in Chapters 5–8 (`GCA-C5..C8` remain `PLANNED_CHUNK_3..4`), or discharge of any `OPEN` row (`OWE-05`, `U0` quiet `"I am"`, `S(2)->S(3)` glyph bridge, `004_genesis_ongoing` 15 partial seeds, or `BypassContact` routing).
+3. **Narrowest defensible claim:** Every Chapter 1–4 claim holds strictly on its stated `Terms` and verified theorem/test witness, with zero `Classical.choice`, zero `sorry`, zero custom `axiom`s, and all refutations preserved.
+4. **Next test needed:** Populate `GCA-C5-*` and `GCA-C6-*` in Chunk 3 alongside `Ch05_ObstructionAndGluing.lean`, `Ch06_SignedBell.lean`, and finite FOC/Bell controls.

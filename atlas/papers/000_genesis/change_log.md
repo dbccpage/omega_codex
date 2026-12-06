@@ -5,6 +5,16 @@
 
 ---
 
+## Chunk 2 — 2026-12-06 (Chapters 3–4 Lean, `S(n)`/Capacity/Endogenous Controls & `paper.md` Ch. 3–4)
+
+- **Branch:** `genesis-cosmos-atlas-chunk-2` off merged Chunk 1 `origin/main` (`2908430856`, PR `#1031`).
+- **Pre-Check:** Ran `python -B atlas/papers/000_genesis/code/verify_chunk0_custody.py --check-callers` on `2908430856` (`exit 0`, all `2,537` crosswalk rows and `419` caller rows verified).
+- **Changeset (`4` new Chunk 2 files added, `4` Chunk 0–1 files updated, `0` baseline legacy files modified or deleted):**
+  1. [lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49` public theorems: `20` `[none]`, `9` `[propext]`, `20` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`; replaced `List.erase` with pure monomorphic `eraseNat` and `Classical.choice` in `unequal_finite_alphabets_not_iso` with constructive `fin_pigeonhole`).
+  2. [lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17` public theorems: `7` `[none]`, `8` `[propext]`, `1` `[Quot.sound]`, `1` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
+  3. [code/controls/chunk2_sn_endogenous_controls.py](code/controls/chunk2_sn_endogenous_controls.py) & [code/tests/test_chunk2_sn_endogenous.py](code/tests/test_chunk2_sn_endogenous.py) (`4` mutation-sensitive unit tests covering Sense a/b/tower separation, `0/200` `carrierCard` vs. `1 + g + 3*g^2` matches at stages `0` and `2`, finite pigeonhole & `2^n - n` debt table, strict horizon separation `T = 0..4`, `0/128` depth-2 `disturbSys` XOR solvers under erasure, and `ambientSys` / `MirrorState` controls).
+  4. [paper.md](paper.md) (Chapters 3–4 `GCA-C3-01..06` and `GCA-C4-01..06`), [claim_ledger.md](claim_ledger.md) (populated `GCA-C3..C4` rows), and [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) (`EXPECTED_ADDITIVE_FILES` updated to `18` Chunk 0–2 files).
+
 ## Chunk 1 — 2026-12-06 (Chapters 1–2 Lean, Rungs 0–1 Controls & `paper.md` Ch. 1–2)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-1` off merged Chunk 0/0.1 `origin/main` (`4936560c97`).
@@ -47,7 +57,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), and Chunk 1 (`5`) additive files (`14` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus Lean `v4.33.0` / `v4.35.0` verification of all `66` Chapters 1–2 theorems.
-2. **What it does not support:** Completion of Chunks 2–5 (`Ch03`–`Ch08`, caller retargeting, or legacy cleanup) or discharge of any `OPEN` obligation.
-3. **Narrowest defensible claim:** Chunk 1 delivers verified Lean, Python control, claim ledger, and prose drafts for Chapters 1–2 ready for PR #2 review while keeping the baseline subtree byte-identical.
-4. **Next test needed:** Run Lean audit (`v4.33.0` & `v4.35.0`), `test_chunk1_rungs01.py`, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py` before committing Chunk 1 locally.
+1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), and Chunk 2 (`4`) additive files (`18` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus Lean `v4.33.0` / `v4.35.0` verification of all `132` public theorems across `Ch01`–`Ch04`.
+2. **What it does not support:** Completion of Chunks 3–5 (`Ch05`–`Ch08`, caller retargeting, or legacy cleanup) or discharge of any `OPEN` obligation.
+3. **Narrowest defensible claim:** Chunk 2 delivers verified Lean, Python control, claim ledger, and prose sections for Chapters 3–4 stacked cleanly on Chunk 1 (`2908430856`) while keeping all `2,537` baseline legacy files byte-identical.
+4. **Next test needed:** Run Lean audit (`Ch01`–`Ch04` on `v4.33.0` & `v4.35.0`), `test_chunk*.py`, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit locally on `genesis-cosmos-atlas-chunk-2`, and begin Chunk 3.
