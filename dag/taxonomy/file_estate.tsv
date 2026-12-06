@@ -10075,7 +10075,6 @@ atlas/papers/080_simplex_normal_forms_source/lean4/lake-manifest.json	atlas-arch
 atlas/papers/080_simplex_normal_forms_source/lean4/lakefile.toml	atlas-archive		no-direct-reference		
 atlas/papers/080_simplex_normal_forms_source/normal_forms/README.md	atlas-archive		no-direct-reference		
 atlas/papers/080_simplex_normal_forms_source/scripts/browser_smoke.cjs	atlas-archive		no-direct-reference		
-atlas/papers/GENESIS.md	atlas-archive		no-direct-reference		
 code/rust/.gitkeep	rust		no-direct-reference		
 code/rust/ARCHITECTURE.md	rust		no-direct-reference		
 code/rust/Cargo.lock	rust		no-direct-reference		
@@ -30468,6 +30467,7 @@ experiments/002_projection_obstruction/022_finite_presentation_calculus_for_comp
 experiments/002_projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md	experiments		no-direct-reference		
 experiments/002_projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient_claim_ledger.md	experiments		no-direct-reference		
 experiments/002_projection_obstruction/README.md	experiments		no-direct-reference		
+experiments/0_u0_u1_genesis_results/GENESIS.md	experiments		no-direct-reference		
 experiments/README.md	experiments		direct-reference	OWE-206	mechanized-proof,type-theory
 experiments/authorization_incompleteness/README.md	experiments		no-direct-reference		
 experiments/authorization_incompleteness/RECOVERY_NOTES.md	experiments		no-direct-reference		
