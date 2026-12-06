@@ -41,6 +41,8 @@ CALLER_PATTERNS = (
 EXPECTED_ADDITIVE_FILES = {
     "atlas/papers/000_genesis/change_log.md",
     "atlas/papers/000_genesis/claim_ledger.md",
+    "atlas/papers/000_genesis/code/controls/chunk1_rungs01_controls.py",
+    "atlas/papers/000_genesis/code/tests/test_chunk1_rungs01.py",
     "atlas/papers/000_genesis/code/verify_chunk0_custody.py",
     "atlas/papers/000_genesis/docs/architecture_blueprint.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.md",
@@ -48,6 +50,9 @@ EXPECTED_ADDITIVE_FILES = {
     "atlas/papers/000_genesis/docs/provenance_crosswalk.md",
     "atlas/papers/000_genesis/docs/provenance_crosswalk.tsv",
     "atlas/papers/000_genesis/docs/refuted_and_open_register.md",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean",
+    "atlas/papers/000_genesis/paper.md",
 }
 
 MANDATORY_REJECTION_RECORDS = (
@@ -204,7 +209,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
     additive = current_files - set(baseline_tree)
     if additive != EXPECTED_ADDITIVE_FILES:
         raise AssertionError(f"Unexpected additive file set: got={sorted(additive)} expected={sorted(EXPECTED_ADDITIVE_FILES)}")
-    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0/0.1 files added")
+    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-1 files added")
 
     # 3. Mandatory Grok-Pass rejection records are present in workspace
     for rec in MANDATORY_REJECTION_RECORDS:
@@ -241,7 +246,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
             if not resolved.exists():
                 raise AssertionError(f"Broken relative link '{target}' in {rel_md} -> {resolved}")
 
-    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0 markdown files passed hygiene/links/4-point checks")
+    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-1 markdown files passed hygiene/links/4-point checks")
 
 
 def main() -> int:
