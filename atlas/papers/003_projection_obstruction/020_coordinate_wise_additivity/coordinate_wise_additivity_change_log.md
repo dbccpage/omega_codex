@@ -1,3 +1,5 @@
+<!-- Experiment-source controls, 2026-12-06. Not a release. The PDF, TeX, claim-ledger YAML, and deposit hashes were not regenerated. -->
+
 ---
 title: GS-000 Coordinate-Wise Additivity Change Log
 file_name: 009_coordinate_wise_additivity_change_log.md

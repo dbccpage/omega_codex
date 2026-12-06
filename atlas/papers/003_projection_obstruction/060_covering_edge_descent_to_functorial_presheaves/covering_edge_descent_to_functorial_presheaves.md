@@ -501,6 +501,11 @@ $$
 $$
 with equality for every $0\le t\le1$. A distance-to-image certificate therefore supplies neither a unique repair nor gauge rectification. The curved algebra also leaves Theorem 3.7 intact: an ordinary $H^2$ quotient requires $\operatorname{im}\delta_1\subseteq\ker\delta_2$ in the actual chosen complex. Other gauge actions, noninvertible coarse-grainings, and physical rectification mechanisms require their own definitions and are not classified here.
 
+Gauge change, degree change, carrier change, coefficient change, and norm change are different terms and need separate comparison maps. For the one-by-one matrix $[2]$, the equation $2x=1$ has no integer solution and has a rational solution. The integer cokernel retains a class of order two. The rational cokernel is zero. A report that an obstruction vanished must retain that coefficient change. AuthorityEffect: None.
+
+**Weighted-maximum repair on one triangle.** Task: minimize the largest weighted absolute edge residual. Comparison class: real residuals of the form $\omega-d_0 s$ on the oriented 3-cycle, with defect $(1,0,0)$ and weights $(1,2,2)$. Cost measure: that maximum $M$. Attainable residuals sum to $1$, and if the largest weighted absolute residual is $M$ then the residual sum is at most $2M$, so $M\ge 1/2$. The residual $(1/2,1/4,1/4)$ attains $1/2$. Choosing the repair by weighted least squares and then scoring it by $M$ is not a solver for this task. The supplied routine is recorded as returning about $(2/3,1/6,1/6)$, with score $2/3$. That replay was not repeated here. This one cycle does not set the minimum for a growing family. This row is not Theorem 4.3 and not DER-215. AuthorityEffect: None.
+
+
 *Evidence scope.* `code/tests/test_gauge_rectification.py` independently checks the declared action, flat extension, path obstruction, mixed terms, malformed inverses, and nonunique norm minimizers. `omega_homology::restriction_dga` checks inverse identities and returns disagreeing paths rather than admitting incomplete cover data. The supplementary Lean kernel shows only that invertible endpoint factors preserve zero; it does not mechanize arbitrary-poset saturated-path enumeration or physical gauge availability.
 
 ### 4.5 Prime Triad Descent Soundness and Bounded-Curvature Routing (Theorem 4.5)
@@ -627,6 +632,9 @@ The reusable owner is `omega_functional::protected_linear_quotient`;
 Python uses a different row basis and obtains the same equivalence classes.
 The split-descent Lean kernels assume a checked section and kernel premise;
 RREF construction and minimality are written proofs and executed exact algebra.
+
+**Set-level report test.** On terms consisting of a record set, a report, a target answer, and a comparison class of answers, an answer of the attained reports exists exactly when equal reports force equal answers. One report with two answers is a witness that this report fails this task. This does not extend the rank bound above and is not a cost. The product-of-marginals dashboard is a nonlinear report, so the matrix criterion in this subsection does not already cover it. AuthorityEffect: None.
+
 
 ### 4.7d The actual composed-path error bound
 
@@ -855,6 +863,9 @@ We implement exact discrete non-abelian gauge group representations over the cyc
 ## 6. Scope and Open Obligations
 
 The claims concern finite posets, specified linear maps, and the stated finite matrix and LP models. They do not establish physical dynamics, infinite-poset limits, observer-independent norms, or higher cohomology. A dual LP certificate does not repair the missing inclusion $\operatorname{im}\delta_1\subseteq\ker\delta_2$ and cannot promote a non-flat system to a generic $H^2$ class.
+
+The poset, the fibers, and the restriction maps used above are supplied terms. No poset is forced by a primitive difference. The zero relation used here is supplied, and a positive apartness witness does not by itself yield that relation or a canonical quotient. The quotient seminorm of the projection-obstruction anchor is not the class map of a primitive difference. Orientation, free paths, and a free abelian completion of chains are not derived here from a raw mark. Curvature notes in the primitive-difference walk include Lean files marked unrooted. They were not replayed as a close of this manuscript. Payload descent remains the conditional statement already given for equal payload and unequal curvature. AuthorityEffect: None.
+
 
 The five connected derivations now supply faithful heterogeneous-fiber Lean transport, a specified observed 2-category and normal lax functor, a metric hinge-holonomy correspondence for the exact rational rotation class, a minimal protected linear report with unique lawful transport, and sharp weighted path-error bounds. Their current scopes and executions are recorded in [the five-derivation supplement](docs/five_connected_derivations_2026_10_14.md). Graded Jacobi remains written and native rather than formally replayed; the typed 2-category is not wholly Lean-formalized. General geometric connections and algebraic/Lorentzian extensions remain open. The full native Genesis/DDC correspondence is blocked on preservation/reflection, continuations, prices and availability. Section 4.4 classifies only the declared vertexwise invertible basis-change action. Operator flatness, loss of information and Bell positive gluing remain distinct; none forces a quantum carrier or identifies physical substance.
 

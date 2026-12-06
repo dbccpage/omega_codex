@@ -724,6 +724,8 @@ And the counterexamples show:
 * **Remove edge-uniformity** $\to$ orbit-weighted $\ell^1$ is the sharp result
 * **Weaken the seminorm premise and remove homogeneity** $\to$ nonlinear separable gauges are a candidate (`OPEN / NOT_VERIFIED`, CE5)
 
+The primitive-difference walk asks for a model of each retained axiom set that fails only the dropped axiom. A model that also breaks an undeclared load-bearing axiom is not that countermodel. Those notes stay open. They do not promote CE5, and they do not revive an unrestricted five-way independence claim. The diagnostic $J_E$ is declared data. The graph and a primitive difference do not select it. AuthorityEffect: None.
+
 #### **[INTERPRETIVE / OPEN] Connection to Projection-Congruence Core ($ENC-0209$)**
 
 A failure of H1 or H3 invalidates this classification. It does not, by itself,

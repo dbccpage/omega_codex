@@ -1,3 +1,5 @@
+<!-- Experiment-source controls, 2026-12-06. Not a release. The PDF, TeX, claim-ledger YAML, and deposit hashes were not regenerated. -->
+
 # Change log: PO-033
 
 ## 2026-10-11: numerical-range review, version 1.0.1
