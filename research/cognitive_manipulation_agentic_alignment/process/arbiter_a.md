@@ -38,4 +38,4 @@ Refused: R-rename. Admission identifiers in the frozen ledger stay. Terms are a 
 
 Refused: R-cech. No Čech theorem is claimed from `cognitive_obstruction_modeling.md`.
 
-These kept sentences are the only mathematical claims applied in `plan_mathematical_account.md`.
+These kept sentences are this seat's role and archive comparisons. They are not the only mathematical claims applied in `plan_mathematical_account.md`. That plan also applies the programme definition and the three-bit limit kept in pass 13, and Arbiter B's self-score rows (K-harm-score) checked in pass 06 and pass 19.
