@@ -373,7 +373,13 @@ def lean_map(revision):
         if path not in signed and current in active_mub_paths:
             continue
         if path not in signed and current in mub_extras_paths and original.is_file():
-            digest = hashlib.sha256(original.read_bytes()).hexdigest()
+            actual_digest = hashlib.sha256(original.read_bytes()).hexdigest()
+            role = "active Mathlib MUB library"
+            if actual_digest != digest:
+                status = f"active Mathlib MUBMathExtras module; ported from legacy intake (survey sha256 {digest[:12]})"
+                digest = actual_digest
+            else:
+                status = "active Mathlib MUBMathExtras module; byte-identical to legacy intake"
         if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
             raise ValueError(f"MUB source missing or changed: {current}")
         rows.append((path, current, digest, role, status))
@@ -393,6 +399,7 @@ def lean_map(revision):
         "ApproxTripleFloor.lean": "exact rank-16 Z[i, omega, sqrt(2), sqrt(5)] verification of the 1/40 rotated-triple (R, H, K) counterexample and witness state v below 409/2400",
         "CenterGramBridge.lean": "center Gram margin from supplied conditioning and preimage bounds",
         "CombinatorialGluing.lean": "polymorphic finite-family gluing combinatorics, two-element rigidity and supplied label-partition bounds",
+        "ConditionalGap.lean": "core-only Lean 4.33.0 conditional gap witness (exists_dev_gt_two_eta, conditional_gap) for 126 rational readings with zero Gram defect and supplied ResidualLower (PR #1018, Q6-BOUND)",
         "DimensionTenStabilizer.lean": "dimension-10 antiunitary Clifford stabilizer identities over Z[i, omega_5] and rational fixed-locus half-dimension",
         "ExceptionalCorners.lean": "exceptional 800-corner R-invariant F6 vs Tao separation over Z[omega_6] and 225 oriented cross-ratios modulo 24 in the given order",
         "FiniteCornerReduction.lean": "generalized 3x3 invertible-block forced-corner reduction over Z with concrete witness and control",
@@ -431,6 +438,22 @@ def lean_map(revision):
     current = oracle.relative_to(ROOT).as_posix()
     rows.append(("fm/lean/mub/tests/CubeFibersOracle.lean", current, hashlib.sha256(oracle.read_bytes()).hexdigest(),
                  "MUB conformance test", "standalone Lean replay of both moments over six-entry histograms"))
+    forced_rays_archived = [
+        (
+            "experiments/mub_derivations/manuscript/forced-rays/local-replacement/CheckColors.lean",
+            form / "reference/MUB/ForcedRays/CheckColors.lean",
+            "archived executable forced-rays numerical IO checker (color-class cosine check)",
+        ),
+        (
+            "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/CheckDirections.lean",
+            form / "reference/MUB/ForcedRays/CheckDirections.lean",
+            "archived executable forced-rays numerical IO checker (512-tick direction interval check)",
+        ),
+    ]
+    for orig_rel, dest_path, note in forced_rays_archived:
+        rows.append((orig_rel, dest_path.relative_to(ROOT).as_posix(),
+                     hashlib.sha256(dest_path.read_bytes()).hexdigest(),
+                     "historical or evidence", note))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 

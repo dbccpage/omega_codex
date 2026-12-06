@@ -2292,12 +2292,12 @@
   {
     "name": "CheckColors.lean",
     "location": "fm/lean/Math/MUB/reference/MUB/ForcedRays/CheckColors.lean",
-    "summary": "Archived standalone executable audit (`ARCHIVE_REFERENCE`, copied from `forced-rays/local-replacement`) importing `Std` in `namespace CheckColors`. Defines `Ball`, `TestBall`, `loCos`, `roots`, `sqrtUp`, `phases`, `bound`, `safePair`, `check`, and `main` (12 defs, 2 structures, 0 theorems) to replay raw 5-color ball exclusion checks. Superseded as a verification artifact by active core `MUB.ForcedRay`; contains zero `sorry`, custom `axiom`, `opaque`, or `native_decide`."
+    "summary": "Archived executable forced-rays numerical IO checker (`main` reading raw byte tables for 5-color-class cosine overlap checks). Retained under `reference/MUB/ForcedRays/` outside the core proof libraries (complements the abstract combinatorial theorems in active core `MUB.ForcedRay`)."
   },
   {
     "name": "CheckDirections.lean",
     "location": "fm/lean/Math/MUB/reference/MUB/ForcedRays/CheckDirections.lean",
-    "summary": "Archived standalone executable audit (`ARCHIVE_REFERENCE`, copied from `forced-rays/local-replacement/region-pairs`) importing `Std` in `namespace CheckDirections`. Defines `Interval`, `Label`, `ArcNode`, `atanPartial`, `cosPartial`, `projections`, `triangleBounds`, `inProduct`, `cliqueTypes`, `check`, and `main` (20 defs, 2 abbrevs, 1 structure, 0 theorems) for integer interval replay on the 512-tick circle. Superseded as a proof module by active core `MUB.ForcedRay` and `MUB.TwoProducts`; contains zero `sorry`, custom `axiom`, `opaque`, or `native_decide`."
+    "summary": "Archived executable forced-rays numerical IO checker (`main` running 512-tick direction-interval checks on refined 64-direction graphs). Retained under `reference/MUB/ForcedRays/` outside the core proof libraries (complements the abstract unordered two-product theorems in active core `MUB.TwoProducts`)."
   },
   {
     "name": "HilbertMubFamily.lean",
@@ -3007,7 +3007,7 @@
   {
     "name": "ZeroRelInvariance.lean",
     "location": "fm/lean/Math/MUB/reference/MUB/Tfqm/ZeroRelInvariance.lean",
-    "summary": "Archived TFQM module (`ARCHIVE_REFERENCE`, relocated from `fm/lean/Math/MUB/Tfqm/`) importing legacy `Gluing` and `UnitaryInvariance` in `namespace MUB6.Gluing` / `ConcretePhaseModel`. Defines `PhaseShift`, `AffinePhaseEquivalence`, `VectorPhaseAction`, `ConcreteBasis`, `BasisPhaseMap`, `ConcreteTriple`, `AffinePhaseConfig`, `ZeroRel`, and 2 `opaque` primitives (`HVec`, `transition_prob_one_sixth`) (10 defs, 7 structures, 2 opaques, 16 theorems). Establishes `has_fourth_basis_iff_zerorel`, `has_fourth_basis_global_phase_invariant`, and `has_fourth_basis_affine_phase_invariant`. Contains 2 `opaque` declarations and pre-consolidation flat imports; zero `sorry`, custom `axiom`, `opaque`, or `native_decide`."
+    "summary": "Archived legacy TFQM module (`MUB6.Gluing.ZeroRelInvariance`) retained under `reference/MUB/Tfqm/`. Contains 2 `opaque` declarations and pre-consolidation flat imports (`import Gluing`, `import UnitaryInvariance`); zero `sorry`, custom `axiom`, or `native_decide`."
   },
   {
     "name": "ZeroRelVariety.lean",

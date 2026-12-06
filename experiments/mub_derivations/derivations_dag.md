@@ -38,7 +38,7 @@ The transition identities hold for arbitrary unitaries. The existing exact-quart
 
 Bound the landing error and local exclusion margins over every region reached at the same rational δ. Use the reflected tile as a local test of ray coverage and index recovery.
 
-Lean types the ambient-unitary quantitative landing obligation and proves it yields GlobalGapWitness δ (route remains OPEN). `QuantitativeLandingTerms`, `globalGapWitness_of_quantitativeLanding`. [GlobalGapWitness.lean](../../fm/lean/Math/MUB/GlobalGapWitness.lean)
+Lean types the ambient-unitary quantitative landing obligation and shows on declared Terms that it yields GlobalGapWitness δ (route remains OPEN). `QuantitativeLandingTerms`, `globalGapWitness_of_quantitativeLanding`. [GlobalGapWitness.lean](../../fm/lean/Math/MUB/GlobalGapWitness.lean)
 
 **Evidence** [what_remains.md](docs/what_remains.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [QuartetLanding.lean](../../fm/lean/Math/MUB/QuartetLanding.lean) · [ForcedRay.lean](../../fm/lean/Math/MUB/ForcedRay.lean) · [GlobalGapWitness.lean](../../fm/lean/Math/MUB/GlobalGapWitness.lean)
 
@@ -54,7 +54,7 @@ A certified feasible tuple refutes the tested margin. Smaller rational candidate
 
 Test δ = 1/40,000. Certify infeasibility of all the closed constraints for this or another positive rational δ. This yields a strict discrepancy in an original entry.
 
-Lean types the closed polynomial infeasibility obligation and proves it yields GlobalGapWitness δ (route remains OPEN). `PolynomialGapTerms`, `globalGapWitness_of_polynomialGap`. [GlobalGapWitness.lean](../../fm/lean/Math/MUB/GlobalGapWitness.lean)
+Lean types the closed polynomial infeasibility obligation and shows on declared Terms that it yields GlobalGapWitness δ (route remains OPEN). `PolynomialGapTerms`, `globalGapWitness_of_polynomialGap`. [GlobalGapWitness.lean](../../fm/lean/Math/MUB/GlobalGapWitness.lean)
 
 **Evidence** [what_remains.md](docs/what_remains.md) · [GlobalGapWitness.lean](../../fm/lean/Math/MUB/GlobalGapWitness.lean)
 
@@ -780,7 +780,7 @@ Seek a math-only proof of the order-three symmetry for every exact MUB triple
 
 The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix. Rows 0 and 3 give three copies each of +1 and −1. This counterexample leaves the common-clock question for exact triples open.
 
-Lean types the open order-three clock symmetry obligation and proves it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN). `HasOrderThreeClockSymmetry`, `OrderThreeTripleSymmetry`, `residualF_pos_of_order_three_symmetry`. [QuantGapTriples.lean](../../fm/lean/Math/MUB/QuantGapTriples.lean)
+Lean types the open order-three clock symmetry obligation and shows on declared Terms that it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN). `HasOrderThreeClockSymmetry`, `OrderThreeTripleSymmetry`, `residualF_pos_of_order_three_symmetry`. [QuantGapTriples.lean](../../fm/lean/Math/MUB/QuantGapTriples.lean)
 
 **Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapTriples.lean](../../fm/lean/Math/MUB/QuantGapTriples.lean) · [mub_gap_identities.rs](code/src/mub_gap_identities.rs) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md)
 

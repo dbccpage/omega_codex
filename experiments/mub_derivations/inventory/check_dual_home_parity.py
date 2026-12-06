@@ -171,10 +171,6 @@ def expected_files():
             for row in csv.DictReader(stream, delimiter="\t")
             if row["current_path"].startswith(ref_prefix)
         }
-    registered_refs |= {
-        Path("ForcedRays/CheckColors.lean"),
-        Path("ForcedRays/CheckDirections.lean"),
-    }
     seen_refs = set()
     for dirpath, dirnames, filenames in os.walk(ref_bridge):
         dirnames[:] = sorted(d for d in dirnames if d not in (".lake", "build"))

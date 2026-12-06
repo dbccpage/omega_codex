@@ -1071,8 +1071,8 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
                     raise ValueError(f"Shared Dita source registration differs for {original}: {current}")
             elif shared:
                 raise ValueError(f"Unexpected shared Dita source registration: {original} -> {current}")
-            if current.casefold().startswith("fm/lean/mub/") and not current.startswith("fm/lean/MUB/"):
-                raise ValueError(f"Unexpected case for current MUB source: {current}")
+            if current.casefold().startswith("fm/lean/mub/"):
+                raise ValueError(f"Retired MUB source path in source_map.tsv: {current}")
             if current.casefold().startswith("fm/lean/math/mub/") and not current.startswith("fm/lean/Math/MUB/"):
                 raise ValueError(f"Unexpected case for current MUB source: {current}")
             if current.casefold().startswith("fm/lean/math/") and not current.startswith("fm/lean/Math/"):
@@ -1256,8 +1256,6 @@ def check_nested_sources(package: Path) -> None:
     for directory, subdirs, filenames in os.walk(package, onerror=raise_walk_error):
         path = Path(directory)
         subdirs[:] = [name for name in subdirs if name != ".lake"]
-        if path == mub / "reference" / "MUB":
-            subdirs[:] = [name for name in subdirs if name != "ForcedRays"]
         if path == package:
             if separate_math and "Math" in subdirs:
                 subdirs.remove("Math")
@@ -1267,8 +1265,6 @@ def check_nested_sources(package: Path) -> None:
         for directory, subdirs, filenames in os.walk(mub, onerror=raise_walk_error):
             path = Path(directory)
             subdirs[:] = [name for name in subdirs if name != ".lake"]
-            if path == mub / "reference" / "MUB":
-                subdirs[:] = [name for name in subdirs if name != "ForcedRays"]
             nested.update((path / name).relative_to(package) for name in filenames if name.endswith(".lean"))
     placed = set()
     ledger = package.parents[1] / "dag" / "lean4_fm_placement.tsv"

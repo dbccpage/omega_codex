@@ -4,4 +4,4 @@ These files mirror the archived reference MUB Lean sources from `fm/lean/Math/MU
 Per-file notices and upstream attributions follow the canonical sources.
 [Attribution register](../../attribution_and_licenses.md) · [Canonical source map](../../../../fm/lean/Math/MUB/source_map.tsv)
 
-The parity check compares reference files byte for byte with their canonical paths. The active standalone home covers **82** active/test/compatibility MUB Lean sources and this directory covers the **187** archived reference sources (**269** mirrored Lean sources total). [Standalone packages](../README.md)
+The parity check compares reference files byte for byte with their canonical paths. The active standalone home covers **83** active/test/compatibility MUB Lean sources and this directory covers the **187** archived reference sources (**270** mirrored Lean sources total). [Standalone packages](../README.md)

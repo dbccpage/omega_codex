@@ -96,7 +96,7 @@
             "QuantitativeLandingTerms",
             "globalGapWitness_of_quantitativeLanding"
           ],
-          "role": "Lean types the ambient-unitary quantitative landing obligation and proves it yields GlobalGapWitness δ (route remains OPEN)."
+          "role": "Lean types the ambient-unitary quantitative landing obligation and shows on declared Terms that it yields GlobalGapWitness δ (route remains OPEN)."
         }
       ]
     },
@@ -123,7 +123,7 @@
             "PolynomialGapTerms",
             "globalGapWitness_of_polynomialGap"
           ],
-          "role": "Lean types the closed polynomial infeasibility obligation and proves it yields GlobalGapWitness δ (route remains OPEN)."
+          "role": "Lean types the closed polynomial infeasibility obligation and shows on declared Terms that it yields GlobalGapWitness δ (route remains OPEN)."
         }
       ]
     },
@@ -1550,7 +1550,7 @@
             "OrderThreeTripleSymmetry",
             "residualF_pos_of_order_three_symmetry"
           ],
-          "role": "Lean types the open order-three clock symmetry obligation and proves it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN)."
+          "role": "Lean types the open order-three clock symmetry obligation and shows on declared Terms that it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN)."
         }
       ],
       "boundary": "The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix. Rows 0 and 3 give three copies each of +1 and −1. This counterexample leaves the common-clock question for exact triples open."
