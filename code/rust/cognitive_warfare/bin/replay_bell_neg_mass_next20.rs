@@ -7,7 +7,7 @@
 //!
 //! The receipt's `source` and `command` fields record the archived identity of
 //! the replay: the source path inside the archived Cognitive Warfare repository
-//! (now under `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/`) and the archived replay
+//! (now under `atlas/papers/004_cognitive_warfare_and_limits_of_knowing/`) and the archived replay
 //! command. They are compared as recorded.
 
 use inquiry_boundary::archived_lean::{execute, repository_root, split_lines, Scratch, PROCESS_TIMEOUT};
