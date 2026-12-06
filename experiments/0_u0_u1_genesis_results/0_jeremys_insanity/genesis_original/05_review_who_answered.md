@@ -22,11 +22,11 @@ The inference “pressure at the grip, with a quiet bypass, identifies the partn
 
 The inference “Liv’s orbit is the whole carrier” is blocked by the disjoint pair. The report along `p^n(Liv)` is the alternating bit. The first coordinate stays `false`, so the second pair is invisible. Coverage, `∀ x. ∃ n. p^n(a) = x`, is the missing term. Without it the four-person carrier and the two-person carrier agree on every first-grip observation.
 
-On the singleton, the packet’s own obstruction remains: no relation on `Unit` is both irreflexive and inhabited. The chain’s `diag_zero_failure` is the related computed witness for a zero predicate that never holds. It does not discharge OWE-05.
+On the singleton, the packet’s own obstruction remains: no relation on `Unit` is both irreflexive and inhabited. The chain’s `diag_zero_failure` is the related computed witness for a zero predicate that never holds. It does not discharge the occurrence target. That target is resolved on a supplied occasion and both directed performances, and the byte-only reading stays blocked.
 
 ## Arbitration
 
 - Kept, and matched: a shared report with different demands has no report-only decoder (`Obstruction`, `not_eliminable_of_obstruction`), and a shared report with different next reports has no static next predictor (`no_static_next_predictor`).
 - Rejected: grip pressure plus a quiet bypass identifies the responding party.
 - Rejected: an observed partner orbit identifies the whole carrier.
-- Still open: the terms that would bind a person to a port, identify this choice rather than the previous one, and supply coverage of the carrier. OWE-05 stays open.
+- Still open: the terms that would bind a person to a port, identify this choice rather than the previous one, and supply coverage of the carrier. The occurrence target is resolved on a supplied occasion and both directed performances, and its byte-only reading stays blocked.

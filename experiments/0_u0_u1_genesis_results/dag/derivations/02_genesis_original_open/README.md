@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-Status of every target in this folder: **open**. None is derived. The chain in `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/genesis_original` does not discharge them. Pre-existing files elsewhere under `experiments/0_u0_u1_genesis_results/dag` are unchanged.
+`owe05_occurrence.md` is resolved on a supplied occasion and both directed performances, and blocked on the byte report. It is not derived from the mark. Every other target in this folder stays **open** and is not derived. The chain in `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/genesis_original` does not discharge those open targets. Pre-existing files elsewhere under `experiments/0_u0_u1_genesis_results/dag` are unchanged.
 
 | Target | Review |
 | --- | --- |
