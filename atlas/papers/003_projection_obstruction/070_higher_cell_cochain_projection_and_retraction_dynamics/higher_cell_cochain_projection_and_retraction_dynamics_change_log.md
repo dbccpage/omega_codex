@@ -1,3 +1,5 @@
+<!-- Experiment-source controls, 2026-12-06. Not a release. The PDF, TeX, claim-ledger YAML, and deposit hashes were not regenerated. -->
+
 # PO-034 change log
 
 ## 2026-10-11: release-receipt consolidation

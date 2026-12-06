@@ -1,3 +1,5 @@
+<!-- Experiment-source controls, 2026-12-06. Not a release. The PDF, TeX, claim-ledger YAML, and deposit hashes were not regenerated. -->
+
 Change Log — GS-003: Vector and Quantum Observer Geometries
 ===========================================================
 

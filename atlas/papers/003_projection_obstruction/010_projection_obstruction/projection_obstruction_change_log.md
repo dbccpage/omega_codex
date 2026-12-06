@@ -1,3 +1,5 @@
+<!-- Experiment-source controls, 2026-12-06. Not a release. The PDF, TeX, claim-ledger YAML, and deposit hashes were not regenerated. -->
+
 # Change Log — PO-000: Projection Obstruction Anchor
 
 **Paper:** `PO-000`
