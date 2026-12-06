@@ -1,5 +1,9 @@
 # Debate record
 
+**AuthorityEffect:** None.
+
+The four target propositions remain open for this Genesis approach. The frozen compact source has theorem declarations for them, and its own README reports how they were checked. [Frozen theorem declarations](https://github.com/dbccpage/omega_codex/blob/e26692eb1f2cf2e2d9f5996686f19f965c7f944d/experiments/riemann_hypo/lean4/grh-compact/src/Main.lean) and [verification record](https://github.com/dbccpage/omega_codex/blob/e26692eb1f2cf2e2d9f5996686f19f965c7f944d/experiments/riemann_hypo/lean4/grh-compact/README.md).
+
 Each advanced proposal had a counterproposal. The round count is the number of messages in that exchange, and it is 3, 4, or 5. A return is a new proposal, not another round.
 
 ## p1
@@ -38,9 +42,9 @@ Returned proposal. Rounds: 4. Arbiter: accept.
 
 Proposed claim: `Φ(s)=(2π)^{-s}Γ(s)ζ(s)ζ(s-3)` satisfies `Φ(s)=Φ(4-s)` once factored as `R(s)Λ_0(s)Λ_0(s-3)` with `R(s)=(s-1)(s-3)/(8π^2)`, and `B(s)=240·2^{-s}ζ(s)ζ(s-3)` does not satisfy `B(s)=B(4-s)`.
 
-Counterproposal: at the removable point `s=6` both sides equal `ζ(3)/504`, and one scalar does not prove the identity for every `s`.
+Counterproposal: agreement of `Φ(6)` with the removable value `Φ(-2)` gives the value `ζ(3)/504` and supplies only a single instance.
 
-`R(s)=R(4-s)` and that factorization are PROVED in the exchange. Status of `Φ(s)=Φ(4-s)`: CONDITIONAL on `Λ_0(s)=Λ_0(1-s)`. Status of `B(s)=B(4-s)`: REFUTED, with witness `B(6)-B(-2)=π^6 ζ(3)/252 ≠ 0`. The exchange marks two scalars CHECKED FINITE. This tree does not evaluate zeta. `star_inequality`, the four propositions, the `2/3` bound, and the official score stay OPEN. Mathematical compression: NOT ACHIEVED.
+The exchange derives `R(s)=R(4-s)` and the factorization. Its use of `Λ₀(s)=Λ₀(1-s)` invokes the classical completed-zeta functional equation. That gives the meromorphic identity `Φ(s)=Φ(4-s)`. The bare symmetry is REFUTED by `B(6)-B(-2)=π⁶ζ(3)/252 ≠ 0`. See the [analytic calculation](compression_result.md#strongest-result). The shipped checks use exact finite arithmetic. Improvement to `star_inequality`, a Genesis derivation of the four targets, and the `2/3` bound stay OPEN. No new score or mathematical compression was achieved.
 
 ## Frontier
 
@@ -73,4 +77,4 @@ Not advanced. One draft about an integer sum on pairs was written. No counterpro
 p1 states the forcing claim, the countermodel `H`, and the repair that lowers the compression words.
 q3 states the three checks, the countermodel at `3/4`, and the repair that keeps the four sentences OPEN.
 
-The `2/3` coefficient bound stays OPEN. `HeightLe` transport stays OPEN. The official score stays OPEN. Status of the Text C identification: REFUTED.
+The `2/3` coefficient bound stays OPEN. `HeightLe` transport stays OPEN. The exchange produced no new score. Status of the Text C identification: REFUTED.
