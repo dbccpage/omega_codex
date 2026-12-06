@@ -30,5 +30,5 @@ See [the computation route](../../../atlas/papers/007_computation_and_informatio
 and the existing `COMP-C1` through `COMP-C8` records.
 
 Supporting sources: [the existing pregenesis-to-WDP route](../tfqm/derivations/pregenesis_to_wdp_route.md),
-[authorization package](../../../experiments/authorization_incompleteness/README.md),
+[authorization package](../../../experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md),
 and [the source crosswalk](../tfqm/derivations/maintenance/source_consolidation/source_crosswalk.md).

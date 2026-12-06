@@ -1,0 +1,995 @@
+# Source inventory
+
+Freeze pin: `863ded333ec7b23d55cda4745472d2e8c60b5222` (git-show blob SHA-256). A hash proves byte identity, not mathematical validity.
+
+This inventory freezes every file reviewed for this roadmap. A hash proves byte identity,
+not mathematical validity. The classification is a routing decision, not an authority
+grant.
+Total reviewed files: **324**
+
+## `lean4/research_programs/000_witnessed_difference`
+
+Files: **212**
+
+- `lean4/research_programs/000_witnessed_difference/000_coda_foc_20_terminal_completeness.lean`
+  - SHA-256: `ED6780050C09CC4ECE2180AC8AE825FCDB964D96C0C05727C669E1658D000016`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_coda_foc_epk_primitive_difference.lean`
+  - SHA-256: `8C545F527D275641B735521276E09F934E276204924F6C2B4E565AB1F1A7F3F2`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/000_coda_foc_l20_a_kernel.lean`
+  - SHA-256: `6909C01FCB39C2E3BC63F1D34F2AF7062A769F6F8C394C4CFA6987E665957820`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_core.lean`
+  - SHA-256: `31BBB435D359FE48A376405FCF95F8FE3C0CB4F885330DA4B7F69F57D2D7E831`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_01_direction_independence.lean`
+  - SHA-256: `07548B1D8D772A5F35035D55F2BADEE1B5B7BD718361F1BB72A0F6FF98C702EA`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_02_gauge_proportional.lean`
+  - SHA-256: `712180B1ED995876E8BD4D8A3D9FAF1B17FE06F2B2E8A51FC8789B0960E3E36C`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_03_weighted_edge_sum.lean`
+  - SHA-256: `05F62A7794D49CED76B835AA7C1D04AB379226DBBD417106E3A6584015DF0ADD`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_04_uniform_weights.lean`
+  - SHA-256: `5A96E09F1AEEDCA7666BAF0D6397588AA983C32F28BC7544C120085BDFC03892`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_05_counterexamples.lean`
+  - SHA-256: `ADF03D8F092B3371FE2BB92302895E31333993854411525F8EC6F7D5065E4CCF`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_06_maximal_symmetry.lean`
+  - SHA-256: `0E92D82A7BC48E8E95510A486F00205200B0D30CE931818C806F38690269E136`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_07_norming_functional_core.lean`
+  - SHA-256: `68BB7167065505663F951EEA3256012CAA072E5E2B462E6D1D954F5FEABD8EC1`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_08_weighted_to_unweighted_transition.lean`
+  - SHA-256: `889E7AB60617F702A9F6BD62127D85C51B39CC99D2BBEC76562F00743EF92681`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs001_l002_09_hahn_banach_discharge.lean`
+  - SHA-256: `D6BEE98A5E68778F96098085DAB0C29B067CB23A8ADE1D5E24FEC15B15EEFD95`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_core.lean`
+  - SHA-256: `AD9E792B39F6A2D34FEF237570F342FAD52849B082D360E0135C2F47884A92A4`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_l003_01_triangle_separation.lean`
+  - SHA-256: `0B33B4E15750E20D01558B37D4B86B35CA2883BE0513417FCA159EE8DC446587`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_l003_02_s_ok_local_gauge.lean`
+  - SHA-256: `936592EE1E58D9281DAB229C0C68F2D87E09465009C68D9C16C3A67883DE748D`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_l003_03_weighted_cycle_quotient.lean`
+  - SHA-256: `3402D9248E22A87493080A663E55CE2A90BDCE9C19AE282057EF3BC7AD0B8472`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_l003_04_edge_decomposition.lean`
+  - SHA-256: `32DDD3F78462980E6BD482EB5EBABEA4033376FCF90A95A736E776A57BEB8362`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_l003_05_mixed_closure_bound.lean`
+  - SHA-256: `4183647F12A82AE011CF6357D2C9163848DC0259B7DD37E581AF288B0EB2DD66`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_l003_06_mixed_duality_weak.lean`
+  - SHA-256: `C10B2EF5FBBBD061454B90826123A49DB24B40E1023395E2FF5F91838366AA89`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs002_l003_07_cycle_exactness.lean`
+  - SHA-256: `25F40619E699F6B81F84C4061C3BAB06ECF5F3F59783AEB535020E4FEEB36B73`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs003_coordinate_l1.lean`
+  - SHA-256: `D053C7DDD6555A07E15B5581DE01BB6A165FEA28749B31525A437AE6FA7B1557`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_gs003_core.lean`
+  - SHA-256: `A601BDD5BB554684E35A49F1A9E563D2044389775F78FB5019D36DB5307815FE`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_observer_relative_regimes.lean`
+  - SHA-256: `C94E7AC4FEBC20093C11587B34A8C03DA18D0AD878B12F0A3BE44F0E3FAD2F48`
+  - Disposition: quarantined: false singleton non-equivalence claim.
+- `lean4/research_programs/000_witnessed_difference/000_pa000_finite_cochain_complex.lean`
+  - SHA-256: `5D93CF4A1E16BFD58BAC7A0C6DFA00CB56F615AF104B4DD8B3B74FD3F80A8F29`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/000_pa000_primitive_difference_finite.lean`
+  - SHA-256: `F96DA57AFDE41AAEB1C48826F631EB4AA3C5891FC51424B1E2E1778BB54EDAF9`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/000_wd000_finite_equality_no_go.lean`
+  - SHA-256: `C237819AACAAB90F6FE6CE109400F75ECB60B6416E873993D1139E590F5C20C0`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_wd002_history_escape.lean`
+  - SHA-256: `0C01A0B2FEF6FDF2CAA0A91A896CAC71411B4373902AF74235F3B45CF4490227`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/000_witnessed_difference_manifest.json`
+  - SHA-256: `7CB65C3B3487B500148D590287A74E98FA622ED6ECA421D85ECC5CE277636BA5`
+  - Disposition: manifest metadata; reconcile against disk before trusting.
+- `lean4/research_programs/000_witnessed_difference/000_witnessed_difference_README.md`
+  - SHA-256: `29AC6810EFACEEED80EE8DB8E42DBE2A56047710CF6129D16080A5100AE5A8AB`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/000_witnessed_difference/006_ai_evaluation_005_organizational_boundary_MOVED.md`
+  - SHA-256: `3E3D8D8151625152B87CD50784686455937634ABE5C9E008B54C03D7A6A096DA`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/000_witnessed_difference/006_ai_evaluation_007_ae004_MOVED.md`
+  - SHA-256: `446E96FCF23E5DB3112C35A8D09178EBA045892FFABCBBA72D2FFEC620BD4361`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/000_witnessed_difference/006_ai_evaluation_025_ae006_MOVED.md`
+  - SHA-256: `806B68F44509350B6B52F74566697FFADA06D3151B5D827BA6B1E7179338C080`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/000_witnessed_difference/007_the_symbol_game_omega_symbol_game_tests_expressivity_axiom_audit.lean`
+  - SHA-256: `5E6787D47E9E3326BF3CD9A41924E292D54DECBF63DDC9C46DB82F71BD48B878`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/007_the_symbol_game_paper_er007.lean`
+  - SHA-256: `12D5C8D4F80B8B891DA8AD51A9D9A46F988FB4CF655E15BBAF7AE286B575A159`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/007_the_symbol_game_sn_symbol_game_and_packets.lean`
+  - SHA-256: `3BFF95507FFA73D0A03B8A4E4977C4E58F33B3CCFFB6A60F9DCD7AE56B376139`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/009_gg001_core.lean`
+  - SHA-256: `A57429AE98398D71C4E39DD24B39D705B7B11352D16E90A91055A92FD13C769F`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/009_gg001_succession.lean`
+  - SHA-256: `72B08889DD6EF72FFDFFBBE021D49E30D60D0381CF4197263ECB442D49563417`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/adequacy.lean`
+  - SHA-256: `46210FD5A28AACE799626A8029B1DB6C33A8B72A1549033F6B764C322296F7F3`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/classical_quantum_lift.lean`
+  - SHA-256: `70C1E7EBD5EE360D91016C932CCF5CE5C516B71F84FB2EB3FDC99DC72365E1BA`
+  - Disposition: quarantined definition-as-derivation adapter.
+- `lean4/research_programs/000_witnessed_difference/context_core.lean`
+  - SHA-256: `A38D56A24D3366A55303E607268B90B6784273C2E0911F142CDCFBA4902756C6`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_01_local_green_counterexample.lean`
+  - SHA-256: `E561F790C4E6F1D18B725EF88D39C854496C5166A2B0E581CC803919340DA1CC`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_02_delta_partition.lean`
+  - SHA-256: `CC300B7B1E9D897E9E1AED1ED9B16E3F898D08653F0174865F7DFCA3B8114E03`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_03_kernel_composition.lean`
+  - SHA-256: `D067B17C13E97FFD98A329CC12DD5F96E94024FE72CA07030E08CE78A377C53F`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_03b_product_of_sums.lean`
+  - SHA-256: `30BDF16E9519D4FD80A3A7D35C220FE479BA0EB98DF4541209A0FB287AB4E573`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_04_defect_corrected_kernel.lean`
+  - SHA-256: `E64572816654E7E5876FDB9015F4306AC4D989EED2577A33C07D5CA23AB96A2A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_05_proposal_weighted_composition.lean`
+  - SHA-256: `7E78677AD526871C82FB02FF84F91F28C446C8494D8D5E3F3322DAB26B00A509`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_06_activation_density.lean`
+  - SHA-256: `DA81CECB1C6CBA1A58355F7F282317DAE5295FCCE370A97971B50FB81530BB68`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_07_dashboard_insufficiency.lean`
+  - SHA-256: `6B9A1FF87E211385B0EBDAF46AC9EED83E1450A067D5550961BF37FC47BE647B`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_08_primitive_difference_bridge.lean`
+  - SHA-256: `E3A1420440BCB683E99FB22AF965DDE41DF62D3E9A005F0D160A7BAC9660826D`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/core_l020_09_defect_class_normal_forms.lean`
+  - SHA-256: `9AAB0EC81671C6C67B8FD1F591A94D84FBF962EB7211401D2F05F4038F3540D6`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_10_egd_zero_gate.lean`
+  - SHA-256: `A52CE48D38E09442536932DA55C7C2B5A3E9A9897565C21BA779ACEDA5C45E53`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_11_egd_decomposition.lean`
+  - SHA-256: `CE4154109CCF0D1BB0BCFD4E46CBF503226266FBFE579A5923938A521D5D74D1`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_12_signed_defect_balance.lean`
+  - SHA-256: `61B155B73F39BC28649E099B78728F03D0FAFB13481E4B25575C1EBA396A9CB3`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_13_two_rate_dashboard_insufficiency.lean`
+  - SHA-256: `55D3F5E37578C7AFB40591D1261D0928C097540668FA8A7368E9ECC75CEB9D1C`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_14_defect_moment_reconstruction.lean`
+  - SHA-256: `4B9C802D96138B51C234E7EC6B6295C833764F9B9881A43CDE4C223E32D79715`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_15_ngd_exposure_decomposition.lean`
+  - SHA-256: `F667974F5BA5E8528D1A0696F2FF08C1E8B9B3FD2D93F5B904F452480BE30D2F`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_16_diagnostic_quotient_sufficiency.lean`
+  - SHA-256: `8269F6A7DFD9D57B32A62F5FC12167565DAB8BD7D35A25DEC6F2F63754A4D5AB`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_17_defect_packet_non_sufficiency.lean`
+  - SHA-256: `23F7B351F78687D25DA62419A6740C4F85E0C638842D082F0785D3CFB84B8AF5`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_18_defect_packet_one_bit_reconstruction.lean`
+  - SHA-256: `0E54B3E7E3EA78C76F29402533E64D62AC64A85564D35BEC15CEE48FEC83E9E0`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_19_defect_kind_normal_form.lean`
+  - SHA-256: `7126D2C3E729576D6FFDB22AE0CD3C7043F9A683061A5B82DB83134CE264D316`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_20_bool_dashboard_minimality.lean`
+  - SHA-256: `15029AE38DDD97956FFE59CEA48CA6D866F1230861B3DCD7F175AA36D4C04BB1`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_21_carrier_kernel_quotient.lean`
+  - SHA-256: `48CE54220E7489000553D98788322939F789D7DD6202239BC21CFDA56B31A01A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l020_22_detector_adequacy.lean`
+  - SHA-256: `C7CA1651C36E51DCAEB00672E9C64FEB3D553FC653F2E24E81F52C3D492409AB`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l023_01_organizational_boundary.lean`
+  - SHA-256: `F7706558357307737CF6412E28A810011320FB7F00375ECB23A37ACC18F12BC5`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l023_02_boundary_sufficiency_audit.lean`
+  - SHA-256: `36E8EC341B8CD2A44933B915C729952CB4185DB6C922CCAC18F26FCC26C611D0`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l023_03_non_additivity_audit.lean`
+  - SHA-256: `B092E4995139AB51A5921B05EDBE0D6CD75E8FA3C59C3E1169157BB53CD2F71C`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l023_04_carrier_boundary_obstruction.lean`
+  - SHA-256: `FAD7096717DBB4FF8FB8C11D20B2FC0ABFC3BC93A09B845FA9C3BD5E0DF8287C`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_01_epk_only_non_creation.lean`
+  - SHA-256: `4C153F2B1C2905607A8D5AE4E12662EE160F5856177A31E3FAFBCD7D7C03CE51`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_02_layer_local_composition.lean`
+  - SHA-256: `9A5B8FC31E2FEEB5FFAD9E819FB81EE5CA30F36B0FB96A74388A831097F129F9`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_03_quotient_descent.lean`
+  - SHA-256: `C77595A7B30C989069BAEF19BBEC8F86B7644F1CA507F78B3EB4E7E7E8C300E4`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_04_proposal_defect.lean`
+  - SHA-256: `592E6932597388CAAB553D461B7A1BAAA162F92393C909455710581347C553B5`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_05_declared_residual_routing.lean`
+  - SHA-256: `F1EEF8AC4363272B3194F823D8EA8A13395CECB2A26E0B7C6D60A5C3426AA651`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_06_signed_ledger_obstruction.lean`
+  - SHA-256: `094A0982DD96915CD4BB513F00D17DD1CCA1BBAAE7D396A62A0FB3C34AD8593A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_07_aggregate_cancellation.lean`
+  - SHA-256: `60AA27264FC926CFFE7971C85BBD5D347EF452E0BA58D5DF494D55326F14D86A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_08_exact_repair_not_authority.lean`
+  - SHA-256: `703A9FDFA842A02B725682FBC04588FBBBED906FA783AC52CDEEF666B1A4DB5D`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_09_no_authority_layer_growth.lean`
+  - SHA-256: `674F509DDF139EF7023E32D766BEEE5C2465091C5D398A03C7DD950CF20521A6`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_10_gtta_feedback_not_authority.lean`
+  - SHA-256: `52AF1C6DF5D7C3F883C1BA38187E5023199695BC11805B29EA0A4F413AC4E1E0`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_11_zero_class_locus.lean`
+  - SHA-256: `BFA0E09B5A7B1E06BFB3582954057773F0C7C427846446F0D37D64913F0D7836`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_12_observer_envelope_relativity.lean`
+  - SHA-256: `14A9FD3B9FE0CFC67F503F9D7D683B8D942580B0811C8EC8BCBF2047BDC1DA30`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_13_finite_shadow_not_continuum_authority.lean`
+  - SHA-256: `C1ADD56DFD3AABFBDC50D674FDF529630CE8C0EF4286EA1DE4AB02688E22B539`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_14_diagnostic_join_non_authority.lean`
+  - SHA-256: `F53F8F4B07D99F94B054AB8D129745EE846AADF7A778822A40F24022D5AE4D01`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_15_route_output_not_certification.lean`
+  - SHA-256: `5298E93E219A97D8A69694C74D3F55138DCAEF4BCEB06310F1FE5718A2D6A986`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_16_minimal_local_green_global_red.lean`
+  - SHA-256: `A967206F35A7887D9EF1851B3885B5CFF2FA9DC9B1826CEB6ECAB8DFA799DC80`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_17_defect_partition.lean`
+  - SHA-256: `98B636245B21177F06B0CDAE77DBDC72A6D243C66BD94C160865D32C983DD6D4`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_18_zdr_all_clear_not_authority.lean`
+  - SHA-256: `4224F47E0596088989F7BE314DAD708E6FB5BF02E8171538DC9DEA7A15CE34BE`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_19_zdr_all_clear_sample_scoped.lean`
+  - SHA-256: `D0818E01FDC1E5C962279D7977C68DC3A3F8A8158A5B46232D9F90F381068729`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_20_observer_envelope_comparability.lean`
+  - SHA-256: `66D1ACBE45964AE5A8D006B758106D0F7C1A1608012BD2C81679B390482F7AA0`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_21_representation_transport_mismatch.lean`
+  - SHA-256: `1DA6E60CDC74A6C72A5CAF5075CF0B457C02DC542C2E98EC6A76ED8182184ED2`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_22_representation_chi_or_refuse.lean`
+  - SHA-256: `94C6590B6063B5964CBA563A381320582DFFA655386AB4A2E2EA88422FC357EA`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_23_clean_locus_gate.lean`
+  - SHA-256: `361F0907EB31E558BDE816BC2EB7C6F1F904F76EB68AA06ACB945E1162EF28CA`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_24_organizational_closure_gate.lean`
+  - SHA-256: `F1063F3306C4C1EEAE4DEF6B94FC95526A23A0DEB976E2A0DAE9C597648A0B84`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_25_implementation_contract_fields.lean`
+  - SHA-256: `1830A552977EC11E57BA842ED11AAE80AC3BD870BB77EEB91F8C15D97C5908BC`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_26_gtfoc_comparison_declarations.lean`
+  - SHA-256: `123F8427C6929616BE096BC90ACE7B23052DA8A96BDB8C04874F6446EF80631A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_27_evaluator_defect_linearity.lean`
+  - SHA-256: `8D5820F03DC496433B1BB013A6A0E9AF55F1244CD20DBFAD913AA17493D68B8A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_28_delta_total_scalar_gate.lean`
+  - SHA-256: `6F176A21347889572AA75D3F5854086B9313EBB067EA969F46E8C3B5DBABA97A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_29_gtor_comparison_envelope_gate.lean`
+  - SHA-256: `B649B5F7AF05A7CF3D646EBA0356F5A2D874C722201B68ED5B20E5460FC6BD9B`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_30_diagonal_shortcut_refusal.lean`
+  - SHA-256: `D576C11933FA90BD6EA4677648973590848D65D4D2482B7AC80AF0C6AD58CAA4`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_31_finite_shadow_stability_not_authority.lean`
+  - SHA-256: `D7CFA0F1334A090E3098373D3D530B88DAB36A13DB8268F6A4251621ECD94316`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_32_sheaf_analogy_not_equivalence.lean`
+  - SHA-256: `20AC575CDB807B81DC70170C595B82D58C7148F11CB46ECCB3C76E5A7347C3C7`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_33_hct_interface_not_authority.lean`
+  - SHA-256: `2D34D84F11578FC33856759F1D7C69CF840A131A37E3D028BA4F1ED6BF0099C6`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_34_hott_reading_not_authority.lean`
+  - SHA-256: `6EDC89B0C1F6649B809447BD6D09944BA273529D8286778EBAD23CD8BFB00459`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_35_falsifier_replay_envelope.lean`
+  - SHA-256: `69475271A39E0C4A42E1A21CE5DBCF1209F9B3804D646DB3874E3122D1F2E875`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_36_related_work_analogy_envelope.lean`
+  - SHA-256: `D1EACFCEF823B32EA31A53620AC7B04F780B149DEF2F046CAA4945918D7A901D`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_37_six_role_integration_envelope.lean`
+  - SHA-256: `A6BF91A069F3F66EB805A809ADED951468419338924A4F0BC19C24ECD21C01C6`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_38_integration_does_not_erase_lggr.lean`
+  - SHA-256: `6B3167FBB107C72A6CC1AE81C764B63E6B814A86B99E218716E9875A73B5F52B`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_39_epk_lift_gate.lean`
+  - SHA-256: `02DCF984672FBA1EEB46F19E1AF897CD84C5A7A5CB1D19449BB8751BAD71B5D1`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_40_terminal_repair_certificate_gate.lean`
+  - SHA-256: `3585C616802C25DB6EE8058E60C9DCC3EA5C4CE93FCEC03C18C6461CD90BEAA7`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_41_primitive_spine_summary_gate.lean`
+  - SHA-256: `E08E7C97D3E99E131CFD4EFE7DB4885682FABFA04125A4926E352B07C14AA9CB`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_42_repair_certificate_witness_gate.lean`
+  - SHA-256: `447114325DB621008323C1CFF23831C69280024DB0DC67271B37CBA7A9068CAC`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/core_l025_43_carrier_kernel_coverage.lean`
+  - SHA-256: `E87C8D330D230D26513AC0B2D9C53B2E63999537BF023BC15FF7B6ACA7131079`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/dda_import_ledger.lean`
+  - SHA-256: `C7DCD570F91EEFE37B874A3E5E189E146C5901FE588E56BC5201D3CD8B289FF1`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/dda_import_ledger_axiom_audit.lean`
+  - SHA-256: `E5D2E69AD887CEB12F4F785F0EAD2CA4F04CB8430F913F1004D2DF03974EFA4F`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/dda_tape.lean`
+  - SHA-256: `FC0583B3A6D315349CDF71626ADD54FF4FDFBFE4DE94563CE7FBB2BE8EB5E93A`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/dda_witness_extractor.lean`
+  - SHA-256: `574FDCFC28C4344E01AE86352A504EED2D2C751695EE5F84326BBB8046DB4C03`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/dda_witness_extractor_axiom_audit.lean`
+  - SHA-256: `D791CF1E1022F5B04459342541644AF771E8E03D40BD1E52172C3F3650229926`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/fin_qm_shadow_complete.lean`
+  - SHA-256: `BAAB9259F88DF4E9F3DCCFB29A0AE7AD27AC51D313E82F144730FB2BB1FD0CE2`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/finite_cochain_complex.lean`
+  - SHA-256: `7E8EB081AD4AAB3DF82C7362D2595A70B1E84FE83CCCF1F5AC140BCE33150914`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/foundations.lean`
+  - SHA-256: `9D183BA3750A6DED85D338B58401BD09B21BF8E2DFB9212D3F49CBEF7DD9DD72`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_core.lean`
+  - SHA-256: `AD9E792B39F6A2D34FEF237570F342FAD52849B082D360E0135C2F47884A92A4`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_l003_01_triangle_separation.lean`
+  - SHA-256: `0B33B4E15750E20D01558B37D4B86B35CA2883BE0513417FCA159EE8DC446587`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_l003_02_s_ok_local_gauge.lean`
+  - SHA-256: `936592EE1E58D9281DAB229C0C68F2D87E09465009C68D9C16C3A67883DE748D`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_l003_03_weighted_cycle_quotient.lean`
+  - SHA-256: `3402D9248E22A87493080A663E55CE2A90BDCE9C19AE282057EF3BC7AD0B8472`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_l003_04_edge_decomposition.lean`
+  - SHA-256: `32DDD3F78462980E6BD482EB5EBABEA4033376FCF90A95A736E776A57BEB8362`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_l003_05_mixed_closure_bound.lean`
+  - SHA-256: `4183647F12A82AE011CF6357D2C9163848DC0259B7DD37E581AF288B0EB2DD66`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_l003_06_mixed_duality_weak.lean`
+  - SHA-256: `C10B2EF5FBBBD061454B90826123A49DB24B40E1023395E2FF5F91838366AA89`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/gs002_l003_07_cycle_exactness.lean`
+  - SHA-256: `25F40619E699F6B81F84C4061C3BAB06ECF5F3F59783AEB535020E4FEEB36B73`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/lg006_lawful_transport.lean`
+  - SHA-256: `255DF8B0C456E05AB5EFD3566535098F3A4C472B4D314E6003216B48AE38C7A7`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_pointed_obstruction_classifier.lean`
+  - SHA-256: `CF1E27B9C1273157ADAED3FF19FEB8A1DA48EFD28DD875BE2F5E62205F26732C`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_admissible_repair.lean`
+  - SHA-256: `62A40A753DAA719134859113ADCA153DAC977B1D18F859CDB289181CA0156F5F`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_lift_candidate.lean`
+  - SHA-256: `75C84F84C7CFD993B626EF01A0D0CD311CA677D30D49762E24D85B24490F7EA8`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_lift_certificate.lean`
+  - SHA-256: `C744D2FE7768589D111719BBC35DF952F0418EB654C3F114E057E8BCC2305750`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_obstruction_pipeline.lean`
+  - SHA-256: `6CD0A65BC977D9E49081E63F244A147BA86B73FD4846057A724C6A9CA19C5695`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_repair_boundary.lean`
+  - SHA-256: `1D9299BAC3F9F514E573D694023FBA88A53B27ADF2C091F92E05AAD67DA9551E`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_repair_certificate.lean`
+  - SHA-256: `15F86B1A9DC4F9C364C66F12E8CFE2C2933B72B6BD6ACD3048F1F6B2A2DB76E9`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_repair_witness.lean`
+  - SHA-256: `49571E6DA1E7F5054BAD946723A0D3275A8591A252C4F2E74BE0F36D5040AA91`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_spine_summary.lean`
+  - SHA-256: `F18C36F021EE9A15D9645DA3DAA9CF044F240376FE78947702FC74F8561AE5DE`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lg006_primitive_terminal_packet.lean`
+  - SHA-256: `5FD97038D8957FBE59292A2EA383CB11B9486A654411E0D58CA2439BBF8B3BDD`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/lggr_home_map.md`
+  - SHA-256: `C9AD917FFB79F56D1477418365A03B4675151822CEDEB724D9A7C8A68A3F7812`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/000_witnessed_difference/meron000_meron_cancellation.lean`
+  - SHA-256: `5F4355056F74CF39AD98D9AF00DEDA5A99BA8C33A39280947B3C971930562B6D`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/observer.lean`
+  - SHA-256: `DC66BBDE216DAAEE156E42B07F8F868C190030B6400BF2B86E63AF03F86B7CA4`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/oe036_tier0_host_integrity.lean`
+  - SHA-256: `D187A509AC0F67FBA63217D1EDC516C9DB962EAA708F47424A3EFAD3CC54669B`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/ola_spine_agent_5_receipt.md`
+  - SHA-256: `C1C797B4E4BDF6F5FC3AC617DD1A1B6165F04C3E545568312CE8C756284C6BBF`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/000_witnessed_difference/packet_locus.lean`
+  - SHA-256: `EF9B3FBAD53EB44D5602928ADADB423621775E385FFFF1BB0DFB9F7737AAC824`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/packet_schema_refusal.lean`
+  - SHA-256: `39823BF3BBC998C20963DF8FCEC07547CEEDCE39C5E3C5E47C3755A29401599A`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/paper_ae006_l025_05_declared_residual_routing.lean`
+  - SHA-256: `B85F7E81561C59569FE99161D6AD56C119BC322011C5BDCC89571B0D27B692DF`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/phase4_ain_aut_lic_firewalls.lean`
+  - SHA-256: `312EBB3CA6914F9F63E893B684A70C1FCD0B0DB11B4EAAB64711BFCCB599B143`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/phi1_primal_dual_certificate.lean`
+  - SHA-256: `F9A23F807E1D71B8E805868B6BE2795DB51A7D0D8BDB6FC69101CDBC99047223`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/pl_p6_cme01_fin_window.lean`
+  - SHA-256: `2288FE218820E1F7B9E53FFA6A307CA898D556E90D1F069FF9B879B7CFF5A9B0`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/pr_review.lean`
+  - SHA-256: `828B72EE83A205107E92F712F763AB776C41AD9BD8D91D1C793B5FC034CEB4EA`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/pre_functional_ground.lean`
+  - SHA-256: `BEB83767874AAB7B4C17D111C579651E30C01F5B0FB9BF8CD114E8218096BEFF`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/primitive_difference.lean`
+  - SHA-256: `BEFD30CB8FF4A865E5009D26753A8506B6F2FE41DD60B1C5FD3E8CC346326804`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/primitive_difference_finite.lean`
+  - SHA-256: `B1B97B4C3E5A2D6ECB8A3F6868E6D53B26B16A7AE0406522A6D3F95831FACCCC`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/q008_admission_firewall_q_admission_firewall.lean`
+  - SHA-256: `23BCAD6D1F71E2B3DDA7983B27D56646D5A9903E05CB86E2ABC91310E80C108F`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_augmentation_repair_q_augmentation_repair.lean`
+  - SHA-256: `757B0CE10E25422C2F51D85462C2D0B2D7D0D759009C58B968630A877882355E`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_axiom_audit_q_axiom_audit.lean`
+  - SHA-256: `4EE2B853A3EF6AFE13CF70382BD146BB8A030B7AE1F78814B75277582E9ED1D1`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/q008_bool_witness_q_bool_witness.lean`
+  - SHA-256: `86A8278A294ED601CE5141B8C906AF9C592302920C09B76C60EB2D15B8F7534F`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_finite_shadow_lggr_q_finite_shadow_lggr.lean`
+  - SHA-256: `6D3B878219CF657BCB9D26767707E931C0FD644F3F7AC029137939BB9E60AED0`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_mode_descent_q_mode_descent.lean`
+  - SHA-256: `B736DFECAD2EFA6E5B39F5B6D9D919038B25890DB5AE9E15DDB447638232CD72`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_primitive_difference_wrappers_q_primitive_difference_wrappers.lean`
+  - SHA-256: `00CB19748687104D406BF38E20C5263303DB87BA9560402B7FB035D7E2053D10`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/000_witnessed_difference/q008_primitive_spine_wrappers_q_primitive_spine_wrappers.lean`
+  - SHA-256: `D5FA26EEE110C81586E5B5D1DECB74A2E1D7521AFD0389BDA24C4F135AC4D2D3`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_profile_factorization_q_profile_factorization.lean`
+  - SHA-256: `87487CA20728A7FB090B31BEC58216A54A9A12C003D2656F5D72D9147C2C31B5`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_q.lean`
+  - SHA-256: `41F64EFFE6B5685AFC0EE348095FA610490D0F58208874ECABB9290C9BC0BB41`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/q008_status_firewall_q_status_firewall.lean`
+  - SHA-256: `597871D09CEC03D711FA33675EA64955B12A10641553BA7B99C7E83E42C60399`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/quotient_action.lean`
+  - SHA-256: `625D7721DA34288DE45F77BE27779F8A18E768860055F0D80C48484C67E5EC2C`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/repair_monotonicity.lean`
+  - SHA-256: `422B5090AA1C563A8C7B420DBD589D3665BEB3DD10784C1E7CE9E586A520797F`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/row_sparsity_descent.lean`
+  - SHA-256: `9B2CBD7B610B4F5E3907BEBD82CD6F44E4D6A388BD671F59BB59A8C8AA72F25C`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/semiring_transport_axiom_audit.lean`
+  - SHA-256: `303FD98D1597CCD11AB1BAB41DACCDA0CA471CF9CDF94950CAB465B06842A779`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/semiring_transport_kernel.lean`
+  - SHA-256: `73DF8DE4279696EE2D23074EF1A694E4E1882952E1598D4AC3C4495F1453581F`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/shared_kernel.lean`
+  - SHA-256: `A10F94E7AE49F8C2AF7B0D63AD61A0DC578C0912B995577571E6207F5ED5248D`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/signature.lean`
+  - SHA-256: `93E4C9BB4B90D63C8B29DBFACFDEF584F455BAEFA805AE2E0EBE6CE4DCE2E161`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/single_edge_indicator.lean`
+  - SHA-256: `C88E9F177BC3D81415F2C2991F62D857AC62ADCC9A3161A6B451A5A5C361DF95`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/the_symbol_game_sn_symbol_game_and_p_007_the_symbol_game_sn_symbol_game_and_packets.lean`
+  - SHA-256: `405E467175120627F6291F93117D89C2F998EC7DB2F02E3333F2C14277439BD3`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/topology_and_measure.lean`
+  - SHA-256: `5CF76799FDA8AE4B3FD971A98D04B35A2CA2A0433B94248177580E50735B1FB7`
+  - Disposition: quarantined definition-as-derivation adapter.
+- `lean4/research_programs/000_witnessed_difference/wave1_axiom_audit.lean`
+  - SHA-256: `68C50E48784048192A4DAE58972088DD562206FDC110C0E49C9D01E80EB0CA9C`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave1_core.lean`
+  - SHA-256: `B489920B6F55062E7CDE3CDEF6BB799CFCFD65A191834601E1F6A4F6520D8B44`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave1_coreflection.lean`
+  - SHA-256: `A1B8978A502B81688514B5817A0AE356272132455DA596EE922B6C344FCC0F49`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave1_obs_claim_galois.lean`
+  - SHA-256: `E5615F5C2D536F20C941F0EA23879301082229E84E946C56BBC6EE39DD66583F`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave2_axiom_audit.lean`
+  - SHA-256: `FF98ADA1282B8BB5AB42E9465963E879728520CA5405D8A55DD641D7706DC622`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave2_classical.lean`
+  - SHA-256: `F9730F8B8EA88934021FCF5F71AD46AC3A338167FB3D2ECCA7084343C1B26D0F`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave3_axiom_audit.lean`
+  - SHA-256: `EDFC21F8382E973DABB8CD4A964F9303542F7DDBF12B4C75D9D71C9CD8A29A12`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave3_bridge.lean`
+  - SHA-256: `5629977DC3E9EC18D1C5659CFCE41D0F2C0B6FA90F268BDA2F91D45D1FACB0DA`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave3_estate_reinstance.lean`
+  - SHA-256: `D1FA36E2D680B6031F9ACC933E7DB5CA46EC6339459D9EE2DBF1324B8BFC276C`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave3_estate_reinstance_axiom_audit.lean`
+  - SHA-256: `57AEF2DCC2340248D6625011A844E5BF8CCBD97E57F3904CE766E0A4D2411396`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave3_observer_functoriality.lean`
+  - SHA-256: `F8A606C55AB1148F1B15B1CE575DBA43C397D28BB266E5F56AB3CCCA688F6C43`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave3_observer_functoriality_axiom_audit.lean`
+  - SHA-256: `D0CB1AFB27260B6E8F6FB3403E0D5ECD4A8608249B5420A738EC1A88FD58756F`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave4_axiom_audit.lean`
+  - SHA-256: `F7DA7B99709F4DE301C5A0C160E7ED9EE520096BB852B30DAAAC629A2B2C724E`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave4_cont_u1_fence.lean`
+  - SHA-256: `CEABCBDC2BBCFA512E7BF1F411BA0CAF2BB2E954A4CAFAAD35DD1EEF11F6563D`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave4_continuum_boundary.lean`
+  - SHA-256: `F4973AF6E8C171F5036809D9F8E430E94F4B91371E676A097FE82CBD6AAE6056`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave4_continuum_boundary_axiom_audit.lean`
+  - SHA-256: `C68E4EB76F3A4D5770A79B23EDC744E6274F8F221065963B43EDD9EB9A7EAA75`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave4_surplus.lean`
+  - SHA-256: `CE8C3BDEF097EFEE1376951505859173F673FBAA9C598A47682955F8F90D24CB`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave5_lifts.lean`
+  - SHA-256: `4134C04D9A671E12FC1B2D6F173ED1DB0DF344D7DD57F05D613169E24C7C3A68`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave5_three_discrete_lifts.lean`
+  - SHA-256: `2E3CE923E6C3475657A47BAB4318FD7BA2CCC6E8FF15F943E3650423864C3FB1`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave5_three_discrete_lifts_axiom_audit.lean`
+  - SHA-256: `A31445A90415D8E1CA0BE07F78E36EFEB8FEA75BD9607374FFC09CC76F31894D`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave8_codebase_wgoc.lean`
+  - SHA-256: `7D90242AC9F0BEFCD14D1239BEEF143D760A2DAAA3294BE14B89EF77871088E8`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave8_codebase_wgoc_axiom_audit.lean`
+  - SHA-256: `2BD2122E3279E5355CD09CDA975AF37B4980F946CF1DED4FE7ABBB9A59CD29B9`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wave8_partial_maction.lean`
+  - SHA-256: `9AF3EAB538ED9E4123440AD8858E37241908B5393354759C10A41FA9C134079B`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wave8_partial_maction_axiom_audit.lean`
+  - SHA-256: `F72E46C7197B40F008DB37CFBE8896F83A84FA416C140325CDE898F8A74BF265`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wd000_finite_equality_no_go.lean`
+  - SHA-256: `C237819AACAAB90F6FE6CE109400F75ECB60B6416E873993D1139E590F5C20C0`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/wd002_history_escape.lean`
+  - SHA-256: `0C01A0B2FEF6FDF2CAA0A91A896CAC71411B4373902AF74235F3B45CF4490227`
+  - Disposition: application or conditional theorem source.
+- `lean4/research_programs/000_witnessed_difference/wgoc_af_separation.lean`
+  - SHA-256: `2A71918E6A162FDBD2C392801A3889E101C6500C160CB169B6FC578E3ABC1C35`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_axiom_audit.lean`
+  - SHA-256: `0540EBF168DB8735F3E40990830F695364B97EEBE90FAF2C4306315172EEC2EE`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/000_witnessed_difference/wgoc_convergence.lean`
+  - SHA-256: `FEFD376B07B184FA98D8DA0DE1EFE59A587779F27594719B450EC05F3CA4EA33`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_core.lean`
+  - SHA-256: `B0904A6B5ED8CA78774AB4B71350257F48EB46C0BEEA9EFB0C83E9F042DB49EC`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_emit_constants.lean`
+  - SHA-256: `299BEBBC65D731E3F9805871D9DB10EDF0C03C5C3AFEA9EC71B3F6452CC2C6AE`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_factorization.lean`
+  - SHA-256: `34BADC2333C44886388A8FFC5D44D3FF13195640771536F293C6895FF6B15E94`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_general.lean`
+  - SHA-256: `211BFA451D5430EDAACFD4D7FAA455C9459836D0B22966D2AD9BFF6FBDD61DE1`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_nogo.lean`
+  - SHA-256: `BC0404B17752B4FF65A933B4DC44FF2ADDC76D155DC2CD7F19067D8729677D28`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_observer.lean`
+  - SHA-256: `CDDE9A8C9732B6DEF74F0FAF754FE0635FEC07A332663AB82409B54C6FBF3F97`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_seed_budget.lean`
+  - SHA-256: `F12A35BBF377F918EDBC8E40D6E774BE9EDD01AAD92417EA31E5A936B3C02E73`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_signature.lean`
+  - SHA-256: `D381476312C78B8DB439EC088EBAACA34E1DEF10C27F40808EFEEA42468452B8`
+  - Disposition: downstream enriched programme; not genesis evidence.
+- `lean4/research_programs/000_witnessed_difference/wgoc_update.lean`
+  - SHA-256: `C39F23AA36354B6966857B690331F392E295F0FE16438F3227D1A0416AB2EDFC`
+  - Disposition: downstream enriched programme; not genesis evidence.
+
+## `lean4/research_programs/004_projection_obstruction`
+
+Files: **29**
+
+- `lean4/research_programs/004_projection_obstruction/004_po000_axiom_audit.lean`
+  - SHA-256: `8AAB08151BE8843AD339ED452F598B22C93E598A0C4083A7672163AA9A36EFCE`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/004_projection_obstruction/004_po000_core.lean`
+  - SHA-256: `7CBF3D5CD9299504A444E233F4305F7253D3D6F5E18736A80614F59D460F6F19`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/004_po000_l001_projection_transfer.lean`
+  - SHA-256: `74816199504F5731451FBF16860365DCFF9B0A1684CD4929B84DA6E471F38271`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/004_po000_l001_replica_hierarchy.lean`
+  - SHA-256: `2A70C3612483DB5F8751B9F8CB0ED5A47A1691E68E74619D409B8EC95E0AAFCB`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/004_po001_core.lean`
+  - SHA-256: `AE752370D37953CC97865C40541002A57B69089F2A11CF65E30585C11272E60B`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/004_po001_l001a_01_strict_completion.lean`
+  - SHA-256: `1A30CE7EF0897B20202406AB960D007568987BC50EF1B27D03017020C6013294`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/004_po001_l001a_02_curvature_cochain.lean`
+  - SHA-256: `8BBBA9B47C9632B22EBEF5645362DF0FA48F2AE9EE6B13C8BC33214017E05CFB`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/004_po001_l001a_03_primitive_difference_lggr.lean`
+  - SHA-256: `740CEFFA6F684A326D6E4CEEE5095B3823D4EFAC88E9BA057E61129419C16BDD`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/004_projection_obstruction/004_po004_matching_skeleton.lean`
+  - SHA-256: `2A25BFFEA24137953E0043470790B2D62A1E98490324E00D440F4585E739D745`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/004_projection_obstruction_000_projection_obstruction_manifest.json`
+  - SHA-256: `1860A3F5ABF3D8DACBFC5A7A2A5800F956AA88D432ADE2273AC53E6AC5A68485`
+  - Disposition: manifest metadata; reconcile against disk before trusting.
+- `lean4/research_programs/004_projection_obstruction/004_projection_obstruction_007_m_compatible_gauge_classification_README.md`
+  - SHA-256: `F937C7735A23634D0051B951E80E306C356515CA383F5276A8EEE32F631091D5`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/004_projection_obstruction/004_projection_obstruction_009_coordinate_wise_additivity_README.md`
+  - SHA-256: `616DF6821329C620455932D40196BF5479050BACFCE7DA5F97A8039AC4E3E721`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/004_projection_obstruction/004_projection_obstruction_manifest.json`
+  - SHA-256: `CDAD2CB31C99452980F71B57A46BB977BD0BA47AB42C0FF07C23F2724F8E9037`
+  - Disposition: manifest metadata; reconcile against disk before trusting.
+- `lean4/research_programs/004_projection_obstruction/004_projection_obstruction_README.md`
+  - SHA-256: `BCD1E1041BB977D19330BBE129411E36EC7B90D29E40BB274D278E097D3CC78F`
+  - Disposition: documentation or moved-file marker.
+- `lean4/research_programs/004_projection_obstruction/po000_axiom_audit.lean`
+  - SHA-256: `8AAB08151BE8843AD339ED452F598B22C93E598A0C4083A7672163AA9A36EFCE`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `lean4/research_programs/004_projection_obstruction/po000_beyond_paper_advancements.lean`
+  - SHA-256: `9A6AA6381C098216D9F079928F64F5F35481C1DD22327CF8B5336246D80620C9`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_core.lean`
+  - SHA-256: `7CBF3D5CD9299504A444E233F4305F7253D3D6F5E18736A80614F59D460F6F19`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_l001_projection_transfer.lean`
+  - SHA-256: `74816199504F5731451FBF16860365DCFF9B0A1684CD4929B84DA6E471F38271`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_l001_replica_hierarchy.lean`
+  - SHA-256: `2A70C3612483DB5F8751B9F8CB0ED5A47A1691E68E74619D409B8EC95E0AAFCB`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_l002_affine_obstruction.lean`
+  - SHA-256: `0E0954FAB17B1A4CFDFA3BFD0D2C9E268BBFD133971DC25C20D63D6113FD5837`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_l003_double_commutator_estimates.lean`
+  - SHA-256: `A23AFAB599EB754DF3C478BCC9C1B1A656A31D8A4B05433EC2AB84C2343EBB91`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_l003_double_commutator_rate.lean`
+  - SHA-256: `F9961505FDF75BA5507E8FE4970D936A54342EE623BABFE70A2C0F0806149585`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_l003_second_deriv_bound.lean`
+  - SHA-256: `D3BB37BB37DBEDA347D58114216DEAC269677F1EB424252F307FE5C044BD7910`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po000_paper_constants.lean`
+  - SHA-256: `DC0AC277F6BD2673A90C69BBE6E87A3F31C243E2E49EAB0184A5EFF6D68EF46D`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po001_core.lean`
+  - SHA-256: `AE752370D37953CC97865C40541002A57B69089F2A11CF65E30585C11272E60B`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po001_l001a_01_strict_completion.lean`
+  - SHA-256: `1A30CE7EF0897B20202406AB960D007568987BC50EF1B27D03017020C6013294`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po001_l001a_02_curvature_cochain.lean`
+  - SHA-256: `8BBBA9B47C9632B22EBEF5645362DF0FA48F2AE9EE6B13C8BC33214017E05CFB`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+- `lean4/research_programs/004_projection_obstruction/po001_l001a_03_primitive_difference_lggr.lean`
+  - SHA-256: `740CEFFA6F684A326D6E4CEEE5095B3823D4EFAC88E9BA057E61129419C16BDD`
+  - Disposition: foundational or conditional reusable kernel.
+- `lean4/research_programs/004_projection_obstruction/po004_matching_skeleton.lean`
+  - SHA-256: `2A25BFFEA24137953E0043470790B2D62A1E98490324E00D440F4585E739D745`
+  - Disposition: projection-obstruction mirror; audit status in master list.
+
+## `omega_research/programs/004_projection_obstruction/000_projection_obstruction`
+
+Files: **83**
+
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/.gitignore`
+  - SHA-256: `9E9413DF78F2CC389FC61BDF08A0B1F04DAF7A271FA8F6E6919037908AA07712`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/000_projection_obstruction.md`
+  - SHA-256: `FB7D2436F1E5DA5969C8C4D9B1A143B4A2A0BA8024748568733F4290414D701E`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/000_projection_obstruction_20260805_public.zip`
+  - SHA-256: `573C73969743379FBE0F62677AA197E1A9652E694B4C0D5622C5F139A6B887AF`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/000_projection_obstruction_change_log.md`
+  - SHA-256: `DC7FA6A9838D91E1A53FA916BE4C1BF0ECDD616EAC826B4FDBD569E95FAE5A36`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/000_projection_obstruction_claim_ledger.md`
+  - SHA-256: `98615D803BACAA6B6EE3D4CE031ED7EB9E5D8471669B1BB3C1EB58CA5AAAF229`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/000_projection_obstruction_claim_ledger.yaml`
+  - SHA-256: `2738BCDBAE4326A73AD14FFD2408EB3A9514462AC7F68F875E2AD01EA99C80E5`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/artifact_bundle.py`
+  - SHA-256: `0F13AF3D17CDEA6241DF51F62E77F4CF153A3CA57522F2D31338AFD2BE06C44B`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/claim_coverage.py`
+  - SHA-256: `E64A3661C189B1752EA314393D0A7C805BE6230F234676D3D6F4307D1B271093`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/cochain_presentation.py`
+  - SHA-256: `678854177B96D3AE9F51857F7F4BFC7B5641D61D44A5F1282643D7F27E9594E7`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/covering_edge.py`
+  - SHA-256: `DD5D2D96CACFB4D7802830C55F5D99FD16D94BCC144D89C3382B275E0D6ACD71`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/evidence.py`
+  - SHA-256: `00341FF345681F5E66AF4E5BC0D6A5213F4A2CC092DD2BB607090C8973FE486E`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/exact.py`
+  - SHA-256: `14805C2A7F1E49096BA1BB171DE67FE19CC65FEC167866CFB66401D6364BAE4C`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/falsification_sandbox.py`
+  - SHA-256: `0FA21A80029CF33BF625D05F030A67A44B44527C80A2318352CB0F5BF848FE4A`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/family_bound.py`
+  - SHA-256: `EA5AA536867DD4A5A0C0D574DB035190AF17EE9953FE566696CFABCAE9C65B10`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/generate_figures.py`
+  - SHA-256: `6C618BE7DC1F0350BA427A15FB47A3DC7E475A689612A2271E42E2F237349D02`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/inline_code_companion.py`
+  - SHA-256: `37575553C84A71F8D535C9AEDE958B68732420348CBA9AA8A9CC1E11EDEB3471`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/lattice_simulation.py`
+  - SHA-256: `FDE9D2B6DA3BECB20BB813A8913F5F25C94F8CD804E772DAC4133456ABB0143A`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/observer_carriers.py`
+  - SHA-256: `848BE7F241BEAE744830C59A5A76A40A458A0BC0A029971BDB7F60F042ACEDF8`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/quantum_lattice.py`
+  - SHA-256: `4F24B2FB90FE022F028AD3CD79114EA3A0C2B98871A7FFB2D36DDD5F19385BA1`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/README.md`
+  - SHA-256: `4C8381215BC87AE030DAE4AB045ED7BA42D17D9E76F919B94EABD1289B0545A3`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/replay.py`
+  - SHA-256: `C3323A92DD41A376FCFA7B45EB998165F7BC780700A82FF79612EC0FC024F4DB`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/replica_hierarchy.py`
+  - SHA-256: `26A39AF1097A9A18E3C9C995BD6F747901629CF758EDF0CDF939572E90785390`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/retraction_geometry.py`
+  - SHA-256: `B531BDA3C47CABADF4E1B5C6FAD4E713BDBD951AE8AF4AF72FCCDD3230CADA59`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/short_time_defect_numerical_certificate.py`
+  - SHA-256: `471D751934F52E418D2E25DA295D48C49D1205E4C55816D742BAD4FE18375B95`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/so_k_3cell_benchmark.py`
+  - SHA-256: `A63FE7EBCB809AE925474DF65F82444624815C206BA68BDE7B091444E8059124`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/tests/test_po000_core.py`
+  - SHA-256: `4D42B52D516197C4D4E1D9FEC4C2F490E04659A9A5B132D9F611EB86DF6E0F29`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/tests/test_po000_e2e.py`
+  - SHA-256: `E8705947C1FB3B58F59B73E2A0BD946F88C674528293487EBB1BC2510B2BCAC6`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/tests/test_po000_integration.py`
+  - SHA-256: `1843B0E89A38C93DA76197CBDB79F714EBF807EC578D2CB4C1B09B8251D2E501`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/tests/test_po000_soviet_deep_coverage.py`
+  - SHA-256: `DD0E22EFF0E6FF592CD6FCC68BEB212850FC7248DAB0954748ABB431A45159B3`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/tests/test_po000_unit.py`
+  - SHA-256: `F351191018C5FAEA1F60DCB9C23C18FF05635C1724E59834EB9A46CC04B5AF25`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/tests/test_short_time_defect_numerical_certificate.py`
+  - SHA-256: `22042A84A8DFF0E6726E782AB09A32044762564FE329A95D6DE800DFCB4F4D47`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/tests/test_so_k_3cell_benchmark.py`
+  - SHA-256: `68569E3C57C14C994C892FD7DED8CB18A74FB964C56BF7816A6DD77FE35FFE46`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/transfer.py`
+  - SHA-256: `5C00A8A04B52DBDB635AD8C2684839F393B0A7DD94633A1CCE62F343646DD15D`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/verify_certificate.py`
+  - SHA-256: `43CE04313AF22F9C777451159A4B03ABDEDA9B3F6C0B49D64876723F4C878238`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/code/worked_examples.py`
+  - SHA-256: `6C97D121B2F7BD5640AF88FDE4C4689AB5020E49A7C3D3523E2D433127F935E4`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/docs/000_quick_start.md`
+  - SHA-256: `B3047619093C527471D3AE5A8C2032A31F4BAEFA123BC51D1451C9A18D7AB357`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/docs/claim_code_map.yaml`
+  - SHA-256: `36A886790D40976CE6B998A726E8B561ABB6D0CF210D84A5B5CF12BA4E71BDFA`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/docs/dev_rips/run_po000_20260805_receipt.yaml`
+  - SHA-256: `F8DED75D598C64FE70A04B82672E4C86B41820BE650955759DB53B94668033D1`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/000_inline_code_companion.ipynb`
+  - SHA-256: `5BFBFCB7DA63B2130CE051F18B98EDE8E607F714717B3F969BF5F22855F94D73`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/000_interactive_museum_of_reality.ipynb`
+  - SHA-256: `10B902A3A0A2D7F9203857DD6DD0C5A098BAFE7262EDE9D94E7CCDA840FD8311`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/001_quantum_lattice_demo.ipynb`
+  - SHA-256: `4F39FCBA99103E2E77853838DD69E23FCE6E1EE17FD985F98F9B8D9D300253D9`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/001_reviewer_projection_obstruction.ipynb`
+  - SHA-256: `58F491FC589358C12E40B6AEC4E86DB75D502715CA7EDE2FD6DBA3C334465440`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/002_observer_carriers_demo.ipynb`
+  - SHA-256: `B55AF4E000882C98BE011C454320D11BB2DC04FE9FA783EFD7484869360727C4`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/002_refutation_sandbox.ipynb`
+  - SHA-256: `57DED96E6E807E2959EB63E78826A0A732B7EF27CAD558677D790CE28615B1D7`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/003_replica_hierarchy_demo.ipynb`
+  - SHA-256: `5058DF0A76B22AFC2114A410BEFE4253A423C46AB98D3751DBE3680CAE2C511C`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/004_falsification_sandbox.ipynb`
+  - SHA-256: `58F491FC589358C12E40B6AEC4E86DB75D502715CA7EDE2FD6DBA3C334465440`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/jupyter_notebooks/00_enter_po000.ipynb`
+  - SHA-256: `C9949AA568E7D4BC636E95CD8A1E65D569AB47E8D52CEEBF6C5CD172DD283208`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/manifest.json`
+  - SHA-256: `1860A3F5ABF3D8DACBFC5A7A2A5800F956AA88D432ADE2273AC53E6AC5A68485`
+  - Disposition: manifest metadata; reconcile against disk before trusting.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_axiom_audit.lean`
+  - SHA-256: `8AAB08151BE8843AD339ED452F598B22C93E598A0C4083A7672163AA9A36EFCE`
+  - Disposition: textual audit shell; not a build receipt until rooted.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_beyond_paper_advancements.lean`
+  - SHA-256: `9A6AA6381C098216D9F079928F64F5F35481C1DD22327CF8B5336246D80620C9`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_core.lean`
+  - SHA-256: `7CBF3D5CD9299504A444E233F4305F7253D3D6F5E18736A80614F59D460F6F19`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_l001_projection_transfer.lean`
+  - SHA-256: `74816199504F5731451FBF16860365DCFF9B0A1684CD4929B84DA6E471F38271`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_l001_replica_hierarchy.lean`
+  - SHA-256: `2A70C3612483DB5F8751B9F8CB0ED5A47A1691E68E74619D409B8EC95E0AAFCB`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_l002_affine_obstruction.lean`
+  - SHA-256: `0E0954FAB17B1A4CFDFA3BFD0D2C9E268BBFD133971DC25C20D63D6113FD5837`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_l003_double_commutator_estimates.lean`
+  - SHA-256: `A23AFAB599EB754DF3C478BCC9C1B1A656A31D8A4B05433EC2AB84C2343EBB91`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_l003_double_commutator_rate.lean`
+  - SHA-256: `F9961505FDF75BA5507E8FE4970D936A54342EE623BABFE70A2C0F0806149585`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_l003_second_deriv_bound.lean`
+  - SHA-256: `D3BB37BB37DBEDA347D58114216DEAC269677F1EB424252F307FE5C044BD7910`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/po000_paper_constants.lean`
+  - SHA-256: `DC0AC277F6BD2673A90C69BBE6E87A3F31C243E2E49EAB0184A5EFF6D68EF46D`
+  - Disposition: application or conditional theorem source.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/lean4/README.md`
+  - SHA-256: `997D6D3DFB0420B0EAC1972787BDD0822214C4CF4247BF7EE09E5E100D79CAF9`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/LICENSE`
+  - SHA-256: `50DD3C3B384ABAA33D3816CAAE2579E9405CC397D04C3F5C1DAB7A5436A4639F`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/fig1_bell_state_defect.png`
+  - SHA-256: `3922B5C0368C9E10F21B9BF3D6D81DC4220252B010249FF5B5B63762CD454C13`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/fig2_short_time_lower_bound.png`
+  - SHA-256: `A3B1C71EE6637D143259AD2D4A5DA442048FD55C580137F63694E93AA81338ED`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/fig3_observer_visibility_gap.png`
+  - SHA-256: `ACA72E59FDCE764C59A9163A9C3B3E750F6642106BEAF02A4B1B78B024F3FEA8`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/README.md`
+  - SHA-256: `AFF401F5342E67DA31042C62FDC009EFFA11298015ED29547B29FF3FA75FB910`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_falsify.bat`
+  - SHA-256: `C6AA697337400C72CB4C729578709844985BA8370A461E5FEDE163306FDCCA85`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_falsify.sh`
+  - SHA-256: `092D9A3ADAE0C7AF983AE3D0F3E2924D35601A229283DD141E23379F97BF1C49`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_museum.bat`
+  - SHA-256: `E3476DF3F485EA1F8C8DD088DF13443A9C54F497C54DF37FF47F0B30C8B63990`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_museum.sh`
+  - SHA-256: `3E8BD194930668383B889C489EBB55E68820B6D33A21BBAB662E3889644A31C8`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_notebook.bat`
+  - SHA-256: `47F687D62493F40864144AAFFAA129701F7281B13579F95AE902C237FF2B0E8D`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_notebook.sh`
+  - SHA-256: `CA75A760ED54DFCC8BD53DB2D80294D12F9C256BDD2909406F2C6945189000D7`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_paper.bat`
+  - SHA-256: `52CC5D153BC5AE5D4A86715B81B0C7B2BFCF23258085D9DD32BFC196A84D36BD`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_paper.sh`
+  - SHA-256: `A960588459671C161FA568829FA6D273811AEE5820B0D4C4EE627F8096F649C9`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_refutation.bat`
+  - SHA-256: `EC4C38246F937EF3F86B8C3A029AE73C90F0593C5E47B338A13CD5BB3250E45D`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_refutation.sh`
+  - SHA-256: `57E7169D502EF85099FB753AA13CF3BC3A73E0FA0FD91226B8A7B8BFEB577AED`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_sandbox.bat`
+  - SHA-256: `DF603F17461AEDB3900E7160C1BF0005DAA4272DF55F3F6CD6BDBA5FC44D73E8`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/public_export/run_sandbox.sh`
+  - SHA-256: `15F5E1BF4DE42C3B8B6D61FB81681362E6C2AEC954541771F1D369A24990BC92`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/pyproject.toml`
+  - SHA-256: `4EEC1DDA12608082FF880D201B1CF2F1B1900B725621DF74A3BBD49E47A5892A`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/README.md`
+  - SHA-256: `BDBB9C0E0846D9E41062E9CB8BF6227B17E57EE6635E434D5767F9ABDD54505C`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/scripts/build_enter_notebook.py`
+  - SHA-256: `8F5BE4A502159AFD4D0F4936E6AA7C193AE4EEED50B7A65BFC4DE3202C276BC7`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/scripts/check_claim_ir.py`
+  - SHA-256: `D9099BA58786C2AB68CD1035580E00E495BC68D8A40DB0E4C56BB142635EE7CF`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/scripts/migrate_to_src_po000.py`
+  - SHA-256: `90B31110F590779D25FD48EC9EE83C3796A8DB5DAC704DD5B95B7962787982C7`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/scripts/sync_code_mirror_from_src.py`
+  - SHA-256: `240DB227AC0985A8430E31EAEC1310FC4E9ED85F5E8FBC548B440CCBA3AA6145`
+  - Disposition: documentation or moved-file marker.
+- `omega_research/programs/004_projection_obstruction/000_projection_obstruction/SHA256SUMS`
+  - SHA-256: `5BC0C5550C310801FA566D3D11B0C7FD4564964612EB12762087F4CC869670E2`
+  - Disposition: documentation or moved-file marker.

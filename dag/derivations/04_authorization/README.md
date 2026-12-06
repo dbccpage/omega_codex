@@ -2,7 +2,7 @@
 
 <!-- markdownlint-configure-file { "MD013": false } -->
 
-The [authorization paper](../../../experiments/authorization_incompleteness/paper.md) relates these chapter records to the finite report and replay models, the terminalization theorem, and the computability results.
+The [authorization paper](../../../experiments/0_u0_u1_genesis_results/authorization_incompleteness/paper.md) relates these chapter records to the finite report and replay models, the terminalization theorem, and the computability results.
 
 - **Folder Path**: `dag/derivations/04_authorization/`
 - **Place in the Derivation**: Rung 3–4 (Authority firewall, four-stage authorization pipeline, and TFQM Stage 04 records)
