@@ -14,7 +14,7 @@ and `E = 4` meets the bound, and the first charge is not `E / 2`.
 
 At `k * sum B = E` with `E = f * a * ℓ ^ 3`, the sum of the lift bounds
 `d * k * (ℓ * B_j - A)` is `d * (f * a * ℓ ^ 4 - (length B) * k * A)`.
-The scalar `b` is added after that sum. It is not a summand of `charge`.
+The scalar contribution `d * b` is added after that sum.
 
 Transporting this Rat identity onto `HeightLe` of `chainDeterminant` in
 `LongForms.lean` (`heightLe_chainDeterminant_one_div`) is not proved here.
@@ -36,7 +36,7 @@ def liftBound (d k ℓ A b : Rat) : Rat := d * perCharge k ℓ A b
 def liftBoundSum (d k ℓ A : Rat) (B : List Rat) : Rat :=
   (B.map (liftBound d k ℓ A)).sum
 
-/-- The scalar `b` is added to the lift-bound sum. It is not a lift charge. -/
+/-- The scalar contribution to the lift-bound sum is `d * b`. -/
 def totalWithScalar (b d k ℓ A : Rat) (B : List Rat) : Rat :=
   d * b + liftBoundSum d k ℓ A B
 

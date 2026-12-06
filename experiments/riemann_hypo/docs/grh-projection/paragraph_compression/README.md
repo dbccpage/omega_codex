@@ -73,7 +73,7 @@ AuthorityEffect: None.
 
 ## 4. Kernel `#print axioms` Census (`GRHParagraphCompression`, Lean `v4.33.0`)
 
-All four modules in [`lakefile.toml`](lakefile.toml) (`lean-toolchain`: `leanprover/lean4:v4.33.0`, `import Init` only, zero `sorryAx`, zero custom declarations) elaborate cleanly via `lake build`:
+The first four rows are the default [Lake targets](lakefile.toml). The last four are standalone Lean 4.33.0 modules.
 
 | Module | Namespace | Exported Highlights | `#print axioms` Foundational Set |
 |---|---|---|---|
@@ -81,9 +81,18 @@ All four modules in [`lakefile.toml`](lakefile.toml) (`lean-toolchain`: `leanpro
 | [`SeesawEndgameCompression.lean`](SeesawEndgameCompression.lean) | `GRH.SeesawEndgame` | `Terms`, `AdmissibleEndgameData` (`exampleAdmissibleEndgameData`), `primeSum_term_eq_zero_of_gt`, `primeSum_eq_zero_of_not_thick`, `dyadic_harmonic_le`, `scale_domination_polylog`, `jetSize_sub_primeSum_margin`, `dirCost_nonneg`, `mainHeight_nonneg`, `star_inequality_without_crude`, `isSpread_hyperplane_countermodel`, `full_rank_translate_index_blowup` | `{propext, Classical.choice, Quot.sound}` (`Classical.choice` from upstream `Init.Data.Rat.Lemmas`) |
 | [`CongruenceProgressionCompression.lean`](CongruenceProgressionCompression.lean) | `GRH.CongruenceProgression` | `Terms`, `DyadicMeanSpec` (`exampleDyadicMeanSpec`), `odd_power_parity_filter`, `dyadic_kernel_support_ge_one`, `isPolar_dyadicMean_residue_order`, `offline_zero_violates_dyadicMeanBound`, `conductor_dvd_modulus_kills_localAsk`, `shimura_taniyama_ordinary_of_split`, `fixed_cm_prime_congruence_obstruction` (`[propext, Quot.sound]`), `dyadic_sign_reversal_counterexample`, `threshold_cardinality_shortfall`, `finite_twist_average_negative_pole` | `⊆ {propext, Classical.choice, Quot.sound}` |
 | [`ParagraphCompressionAll.lean`](ParagraphCompressionAll.lean) | `GRH.ParagraphCompressionAll` | `grh_paragraph_compression_master_synthesis`, `paragraph_compression_concrete_witnesses` | `{propext, Classical.choice, Quot.sound}` |
+| [`ForcedPrimeGenerator.lean`](ForcedPrimeGenerator.lean) | `GRH.ForcedPrime` | Generate every positive natural by finite products. Among generating predicates ordered by inclusion, the primes form the least one (`primes_suffice`, `primes_are_forced`). Trial division returns factors for composites. Inputs 0 and 1 also return `none`. | `primes_are_forced`: `[propext, Quot.sound]`. `primes_suffice`: `[propext, Classical.choice, Quot.sound]`. |
 | [`ProjectionObstructionLink.lean`](ProjectionObstructionLink.lean) | `GRH.ProjectionObstructionLink` | Standalone `import Init` file, not a `lakefile.toml` target (`isPrimitive_iff_no_induction`, `chi4_nonprincipal_primitive`, `chi4_principal_imprimitive`, `chi3_nonprincipal_primitive`, `J_fixed_iff`, `oddMoment_of_invariant`, `quadMoment_eq_zero_iff`, `offline_pair_counterexample`; `criticalLineMoment` is a hypothesis) | `isPrimitive_iff_no_induction`: `[propext, Quot.sound]`. `quadMoment_eq_zero_iff`, `offline_pair_counterexample`: `[propext, Classical.choice, Quot.sound]` |
 | [`UnequalLiftProduct.lean`](UnequalLiftProduct.lean) | `GRH.UnequalLiftProduct` | Standalone `import Init` file, not a `lakefile.toml` target (`charge_total`, `aggregate_lift_budget`, `boundary_sum_eq_fourth`, `unequal_shares_pay_once`, `excess_split_fails`, `scalar_added_at_boundary`). Not a `HeightLe` transport of `heightLe_chainDeterminant_one_div`. | `boundary_sum_eq_fourth`, `unequal_shares_pay_once`, `excess_split_fails`: `[propext, Classical.choice, Quot.sound]` |
-| [`PrimeMomentDisplacement.lean`](PrimeMomentDisplacement.lean) | `GRH.PrimeMomentDisplacement` | Standalone `import Init` file, not a `lakefile.toml` target (`c_scaled`, `c_two_sided`, `reflection_does_not_force_Z`, `real_disk_iff`, `fiveFourths_outside_unit`, `unit_circle_edge`; `coefficientRootLeTwoThirds` is not a theorem) | `c_two_sided`, `reflection_does_not_force_Z`, `control_not_two_thirds`, `real_disk_iff`: `[propext, Classical.choice, Quot.sound]` |
+| [`PrimeMomentDisplacement.lean`](PrimeMomentDisplacement.lean) | `GRH.PrimeMomentDisplacement` | Standalone `import Init` file, not a `lakefile.toml` target (`c_scaled`, `c_two_sided`, `reflection_does_not_force_Z`, `real_disk_iff`, `fiveFourths_outside_unit`, `unit_circle_edge`; the magnitude estimate `coefficientRootLeTwoThirds` on an arithmetic coefficient sequence remains open) | `c_two_sided`, `reflection_does_not_force_Z`, `control_not_two_thirds`, `real_disk_iff`: `[propext, Classical.choice, Quot.sound]` |
+
+Run the four standalone modules from this directory with the pinned toolchain.
+
+```sh
+for module in ForcedPrimeGenerator ProjectionObstructionLink UnequalLiftProduct PrimeMomentDisplacement; do
+  lean -DwarningAsError=true "$module.lean" || exit 1
+done
+```
 
 ---
 

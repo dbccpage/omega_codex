@@ -76,11 +76,14 @@ def Dchar (χ ψ : RealChar) : Nat :=
 abbrev Zchar (t : Nat) : Prop := t = 0
 
 def IsPrimitive (χ : RealChar) : Prop :=
-  1 ≤ χ.modulus ∧
+  isRealChar χ = true ∧
     ¬ ∃ d ψ,
         0 < d ∧ d < χ.modulus ∧ χ.modulus % d = 0 ∧
           ψ.modulus = d ∧ isRealChar ψ = true ∧
             Zchar (Dchar χ (induce ψ χ.modulus))
+
+/-- A positive modulus with a missing value table cannot be a primitive character. -/
+example : ¬ IsPrimitive ⟨1, []⟩ := fun h => Bool.noConfusion h.1
 
 def chi1 : RealChar := ⟨1, [1]⟩
 
@@ -116,7 +119,7 @@ theorem Dchar_eq_zero_iff (χ ψ : RealChar) : Zchar (Dchar χ ψ) ↔ χ = ψ :
 
 theorem isPrimitive_iff_no_induction (χ : RealChar) :
     IsPrimitive χ ↔
-      1 ≤ χ.modulus ∧
+      isRealChar χ = true ∧
         ¬ ∃ d ψ,
             0 < d ∧ d < χ.modulus ∧ χ.modulus % d = 0 ∧
               ψ.modulus = d ∧ isRealChar ψ = true ∧

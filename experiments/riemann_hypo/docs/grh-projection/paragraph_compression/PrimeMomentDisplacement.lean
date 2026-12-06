@@ -25,7 +25,7 @@ the real line is `1 / 2 < σ < 7 / 2` (`real_disk_iff`). `σ = 4` is the counter
 
 `fourFifths_gt_twoThirds` proves `4 / 5 > 2 / 3` and is a separate comparison.
 The first missing inequality is `coefficientRootLeTwoThirds`: the prime-moment
-bound `a n ≤ 2 * (2 / 3) ^ (n + 1)`. A root strictly between `2 / 3` and
+magnitude bound `(a n).abs ≤ 2 * (2 / 3) ^ (n + 1)`. A root strictly between `2 / 3` and
 `4 / 5` is a weaker gap. Radius about `2` is `1 / ρ`. For such a root it lies
 strictly between `5 / 4` and `3 / 2`, so it misses points of `(1 / 2, 1)`.
 `coefficientRootLeTwoThirds` is not a theorem.
@@ -57,7 +57,12 @@ def sqDist (re im re' im' : Rat) : Rat :=
 A root merely less than `4 / 5` is a different, weaker gap.
 The prime-moment sequence is not supplied here. -/
 def coefficientRootLeTwoThirds (a : Nat → Rat) : Prop :=
-  ∀ n, a n ≤ 2 * ((2 : Rat) / 3) ^ (n + 1)
+  ∀ n, (a n).abs ≤ 2 * ((2 : Rat) / 3) ^ (n + 1)
+
+/-- Negative coefficients must satisfy the same magnitude bound. -/
+example : ¬ coefficientRootLeTwoThirds (fun _ => -2) := by
+  intro h
+  exact (by with_unfolding_all decide : ¬ ((-2 : Rat).abs ≤ 2 * ((2 : Rat) / 3) ^ (0 + 1))) (h 0)
 
 theorem on_line_displacement : Z (D ((1 : Rat) / 2)) := by
   unfold Z D
@@ -267,6 +272,7 @@ theorem imag_shift_sub (t τ : Rat) : (t + τ) - t = τ := by
 theorem control_not_two_thirds : ¬ coefficientRootLeTwoThirds c := by
   intro h
   have h0 := h 0
+  rw [show (c 0).abs = c 0 by with_unfolding_all decide] at h0
   unfold c at h0
   rw [Rat.pow_one, Rat.pow_one, Rat.pow_one] at h0
   have hfail : ¬ ((4 : Rat) / 7 + (4 : Rat) / 5 ≤ 2 * ((2 : Rat) / 3)) := by

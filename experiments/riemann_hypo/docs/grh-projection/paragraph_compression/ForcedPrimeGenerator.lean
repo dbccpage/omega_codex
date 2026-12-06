@@ -3,7 +3,8 @@ import Init
 set_option autoImplicit false
 
 /-!
-A prime is a multiplicative generator forced by `D` and `Z`.
+Under ordinary multiplication of positive naturals, the primes generate and
+belong to every generating set. The comparison `Z (D x y)` detects equality.
 
 `D` is the absolute difference. Truncated `Nat` subtraction is different:
 `(49 : Nat) - 7 * 8 = 0`, while `D 49 (7 * 8) = 7`.
@@ -318,7 +319,7 @@ theorem primes_suffice : Generates IsPrime := by
           exact ⟨fs ++ gs, by rw [prod_append, hfs, hgs, hspec.2.2.2.2.2],
             (all_append (xs := fs) (ys := gs)).2 ⟨hallfs, hallgs⟩⟩
 
-/-- The primes are contained in every generating set, and they generate. -/
+/-- Every generating predicate contains the primes. Generation itself is `primes_suffice`. -/
 theorem primes_are_the_minimum (S : Nat → Prop) (hS : Generates S) {q : Nat}
     (hq : IsPrime q) : S q :=
   primes_are_forced S hS hq
