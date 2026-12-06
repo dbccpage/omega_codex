@@ -5,6 +5,16 @@
 
 ---
 
+## Chunk 4 — 2026-12-06 (Chapters 7–8 Lean, `Audit_AllAxioms`, Auth/OpenTerms/WDP Controls, `paper.md` Ch. 7–8)
+
+- **Branch:** `genesis-cosmos-atlas-chunk-4` stacked on Chunk 3 (`e528ed253b`).
+- **Changeset (`5` new Chunk 4 files added, `4` Chunk 0–3 files updated, `0` baseline legacy files modified or deleted):**
+  1. [lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) (`46` public theorems under pinned `v4.33.0`: `18` `[none]`, `17` `[propext]`, `11` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
+  2. [lean4/GenesisAtlas/Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) (`22` public theorems under pinned `v4.33.0`: `14` `[none]`, `2` `[propext]`, `6` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`; exports all `13` `FrontierId` obligations typed `.openObligation`).
+  3. [lean4/GenesisAtlas/Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) (imports `Ch01`–`Ch08` and emits `#print axioms` across all `251` public theorems: `0` `Classical.choice`, `0` `sorryAx`, `0` custom `axiom`s on pinned `v4.33.0`; `11/251` theorems pick up `Classical.choice` transitively through `v4.35.0` `Init` internals while compilation `-DwarningAsError=true` succeeds on both).
+  4. [code/controls/chunk4_auth_wdp_controls.py](code/controls/chunk4_auth_wdp_controls.py) & [code/tests/test_chunk4_auth_wdp.py](code/tests/test_chunk4_auth_wdp.py) (`3` mutation-sensitive unit tests covering the `16`-cell agent capability grid `(3, True, 2, 1)` & `0` replay wins, `inspectBounded(3)` vs `4`, `coupled_solution_count=0`, `gen_wdp_73_count=29771`, `TFQ-0581` branches, `TFQ-0555` antisymmetry/broken loop, and `13` open frontier items).
+  5. [paper.md](paper.md) (Chapters 7–8 `GCA-C7-01..06` and `GCA-C8-01..06`), [claim_ledger.md](claim_ledger.md) (`48/48` canonical claims populated), and [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) (`EXPECTED_ADDITIVE_FILES` updated to `27` Chunk 0–4 files).
+
 ## Chunk 3 — 2026-12-06 (Chapters 5–6 Lean, FOC Gluing/Monodromy & Signed Bell Controls, `paper.md` Ch. 5–6)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-3` stacked on Chunk 2 (`0677155560`).
@@ -66,7 +76,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), and Chunk 3 (`4`) additive files (`22` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus Lean `v4.33.0` / `v4.35.0` verification of all `183` public theorems across `Ch01`–`Ch06`.
-2. **What it does not support:** Completion of Chunks 4–5 (`Ch07`–`Ch08`, `Audit_AllAxioms`, caller retargeting, or legacy cleanup) or discharge of any `OPEN` obligation.
-3. **Narrowest defensible claim:** Chunk 3 delivers verified Lean, exact-rational Python controls, claim ledger, and prose sections for Chapters 5–6 stacked cleanly on Chunk 2 (`0677155560`) while keeping all `2,537` baseline legacy files byte-identical.
-4. **Next test needed:** Run Lean audit (`Ch01`–`Ch06` on `v4.33.0` & `v4.35.0`), `test_chunk*.py`, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit locally on `genesis-cosmos-atlas-chunk-3`, and hand back for Chunk 4.
+1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), Chunk 3 (`4`), and Chunk 4 (`5`) additive files (`27` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus full `251`-theorem `#print axioms` verification across `Ch01`–`Ch08` in [lean4/GenesisAtlas/Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean).
+2. **What it does not support:** Machine-checked `1-to-1` claim-binding verifier (`Chunk 5`), legacy cleanup or caller retargeting (`Chunk 6`+ explicit review), or discharge of any `OPEN` obligation.
+3. **Narrowest defensible claim:** Chunk 4 delivers verified Lean (`Ch07`–`Ch08`, `Audit_AllAxioms`), Python controls, `48/48` claim ledger entries, and Chapters 7–8 of `paper.md` stacked cleanly on Chunk 3 (`e528ed253b`) while keeping all `2,537` baseline legacy files byte-identical.
+4. **Next test needed:** Run `verify_chunk0_custody.py`, `test_chunk*.py` (`16` tests), `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit locally on `genesis-cosmos-atlas-chunk-4`, then proceed to Chunks 5–6.

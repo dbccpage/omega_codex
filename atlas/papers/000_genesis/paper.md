@@ -1,15 +1,15 @@
 # Omega Codex Cosmos Atlas: From `U0` Ground and Primitive Difference to the Witnessed Difference Programme
 
 **AuthorityEffect:** None.
-**Status:** Chunk 3 Active Draft (Chapters 1–6 implemented and machine-checked; Chapters 7–8 `[PLANNED: Chunk 4]`).
-**Baseline Revision:** `origin/main` at `10f3346a48`; Chunk 1 merged at `2908430856`; Chunk 2 at local commit `0677155560`.
+**Status:** Chunk 4 Active Draft (Chapters 1–8 and `Audit_AllAxioms` implemented and machine-checked; Chunks 5–6 cover bindings, permanent Lean CI runner, and cutover runbook).
+**Baseline Revision:** `origin/main` at `10f3346a48`; Chunk 1 merged at `2908430856`; Chunk 2 committed at `0677155560`; Chunk 3 committed at `e528ed253b`.
 **Pinned Lean Toolchain:** `leanprover/lean4:v4.33.0` (`Init`-only; checked identically under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
 
 ---
 
 ## Abstract
 
-This document recomposes the Omega Codex Genesis arc — from pre-differential ground `U0` and Primitive Difference `(X, D, Z)` through Pre-Genesis report fibers, `U1` regime separation, `S(n)` / `MSS-N` witness towers, Finite Obstruction Calculus, Signed Bell bounds, and Authorization Incompleteness into the typed handoff boundary of the Witnessed Difference Programme (`06_wdp`). Every result carries force only on its explicitly declared `Terms` (`holds_on` / `supplies_terms`), separates formal distinction, structural obstruction, operational specification, and performed witnessing, and states **(task, comparison class, cost measure)** on every minimum or lower bound. In Chunk 1, only Chapters 1–2 (`GCA-C1-01..06`, `GCA-C2-01..06`) are active; Chapters 3–8 stay `[PLANNED]` until Chunks 2–4, and all inherited open obligations stay explicitly `OPEN` in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) and [claim_ledger.md](claim_ledger.md).
+This document recomposes the Omega Codex Genesis arc — from pre-differential ground `U0` and Primitive Difference `(X, D, Z)` through Pre-Genesis report fibers, `U1` regime separation, `S(n)` / `MSS-N` witness towers, Finite Obstruction Calculus, Signed Bell bounds, and Authorization Incompleteness into the typed handoff boundary of the Witnessed Difference Programme (`06_wdp`). Every result carries force only on its explicitly declared `Terms` (`holds_on` / `supplies_terms`), separates formal distinction, structural obstruction, operational specification, and performed witnessing, and states **(task, comparison class, cost measure)** on every minimum or lower bound. All eight chapters (`GCA-C1-01..06` through `GCA-C8-01..06`) are implemented and machine-checked across `251` Lean 4 public theorems and finite Python controls, while all inherited open obligations stay explicitly `OPEN` in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) and [claim_ledger.md](claim_ledger.md).
 
 ---
 
@@ -23,8 +23,8 @@ This document recomposes the Omega Codex Genesis arc — from pre-differential g
 | **Chapter 4** | Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement (`GCA-C4-01..06`) | `Chunk 2` | `IMPLEMENTED` ([Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean)) |
 | **Chapter 5** | Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy (`GCA-C5-01..06`) | `Chunk 3` | `IMPLEMENTED` ([Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean)) |
 | **Chapter 6** | Signed Bell Reconstructions & Negative-Mass Bounds (`GCA-C6-01..06`) | `Chunk 3` | `IMPLEMENTED` ([Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean)) |
-| **Chapter 7** | Authorization Incompleteness, Capability Triad & Open-Terms Depth (`GCA-C7-*`) | `Chunk 4` | `[PLANNED: Chunk 4]` |
-| **Chapter 8** | Direct Typed Handoff into Witnessed Difference Programme (`06_wdp`) (`GCA-C8-*`) | `Chunk 4` | `[PLANNED: Chunk 4]` |
+| **Chapter 7** | Authorization Incompleteness, Capability Triad & Open-Terms Depth (`GCA-C7-01..06`) | `Chunk 4` | `IMPLEMENTED` ([Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean)) |
+| **Chapter 8** | Direct Typed Handoff into Witnessed Difference Programme (`06_wdp`) (`GCA-C8-01..06`) | `Chunk 4` | `IMPLEMENTED` ([Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean)) |
 
 ---
 
@@ -390,9 +390,126 @@ Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, recor
 
 ---
 
+## Chapter 7 — Authorization Incompleteness, Capability Triad & Open-Terms Depth
+
+Chapter 7 formalizes report-only authorization inadequacy, class-relative terminalization (`AIT-G5c`), the exact four-resource finite-memory agent capability boundary (`2 < n ∧ gate = true ∧ 2 ≤ b.slots ∧ 1 ≤ t`), open-terms unbounded history protocols (`HistoryInterface`), and the three-way separation of `Know`, `Accomplish`, and `Justifiably Certify`. Formal claims compile in [lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) (`46` public theorems: `18` `[]`, `17` `[propext]`, `11` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), paired with finite Python controls in [code/controls/chunk4_auth_wdp_controls.py](code/controls/chunk4_auth_wdp_controls.py).
+
+### 7.1 Report-Only Authorization Incompleteness & Class-Relative Terminalization (`GCA-C7-01`)
+
+- **`Claim ID` & `Status`:** `GCA-C7-01` — `DERIVED_CONSTRUCTIVE` (`AIT-G5c`); `OWE-4264` & `TFQ-0330` stay `OPEN`.
+- **`Holds On (Terms)`:** Arbitrary `report : Proposal → Report`, `valid : Proposal → Bool` (`FactorsThrough`, `Adequate`) for report factoring; `NoTotalDecider allowed valid`, `allowed (acceptanceBit terminalize)`, `AcceptanceSound`, `RejectionSound`, and `TerminalClosed` for `AuthorizationTerminal` (`authorized | rejected | unresolved`).
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) — `total_authorization_requires_adequacy`, `split_fiber_blocks_total_authorization`, `self_receipt_splits_validity`, `self_receipt_blocks_authorization`, `complete_receipt_decides_toy_contract`, `closed_two_sided_terminalization_is_acceptance_complete` (`[]`), `acceptance_bit_true_iff`, `acceptance_bit_decides_of_sound_complete`, `no_total_decider_blocks_sound_complete_authorization`, `no_total_decider_blocks_closed_two_sided_terminalization`, `finite_closed_terminalizer_remains_possible` (`[propext]`); Python witness in [test_chunk4_auth_wdp.py](code/tests/test_chunk4_auth_wdp.py) (`test_auth_incompleteness_exact_agent_grid_and_replay_defeat`).
+- **`Obstructed Inference / Countermodel`:** `selfReceipt` collapses `Packet` onto `Unit`, blocking total authorization, while `completeReceipt` separates the toy contract (`finite_closed_terminalizer_remains_possible`); whenever `NoTotalDecider` holds on `allowed`, closed two-sided terminalization is blocked (`no_total_decider_blocks_closed_two_sided_terminalization`).
+- **`Provenance & Boundary Link`:** Reconstructs `experiments/0_u0_u1_genesis_results/authorization_incompleteness/` and preserves `OWE-4264` / `TFQ-0330` `OPEN` in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+
+### 7.2 Exact Four-Resource Agent Capability Boundary & Replay Defeat (`GCA-C7-02`)
+
+- **`Claim ID` & `Status`:** `GCA-C7-02` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:**
+  - **Task:** Compute `exactNeed authNeed` (`pubCheck x.1 && x.2`) across all `AgentWorld = BitPair × Bool` states on `agentArena n gate` or `replayArena v n`.
+  - **Comparison Class:** Finite-memory scheduled `Candidate (agentArena n gate) b t Bool` programs (equivalently unrolled to `ReplyTree`).
+  - **Cost Measure / Resource Tuple:** `(n, gate, b.slots, t)` where `2 < n`, `gate = true`, `2 ≤ b.slots`, and `1 ≤ t`.
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) — `padTree_runs`, `drive_bisim`, `same_under_bisim`, `decodeBool_encode`, `idleSched_mem`, `agent_replay_no_grant` (`[]`), `unroll_runs`, `no_call_collision`, `disturb_schedule_no_xor`, `agent_requires_call`, `agent_access_wins` (`[propext]`), `agent_sealed_bisim`, `agent_no_grant`, `agent_requires_memory`, `agent_exact_boundary` (`[propext, Quot.sound]`); Python `16`-cell grid & negative controls in `test_auth_incompleteness_exact_agent_grid_and_replay_defeat`.
+- **`Obstructed Inference / Countermodel`:** Dropping any one of `2 < n`, `gate = true`, `2 ≤ b.slots`, or `1 ≤ t` defeats every candidate (`(3, True, 2, 1)` only), and constant-value oracle replay (`replayArena v n`) defeats all candidates (`0` winners across the `16`-cell grid for both `v = false` and `v = true`).
+- **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`agent_exact_boundary`, `agent_replay_no_grant`) & `gemini/jeremys_insanity.lean` §11 (`disturb_schedule_no_xor`).
+
+### 7.3 Open-Terms History Interfaces & Persistent Step-Invariant Inability (`GCA-C7-03`)
+
+- **`Claim ID` & `Status`:** `GCA-C7-03` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Unbounded `HistoryInterface`, `WorldSource I`, `OpenPolicy I Y`, `AgreeDepth E F d h`, and `StepInvariant E F R`.
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) — `runOpen_zero`, `runOpen_succ`, `agree_all_depths` (`[]`), `same_decision_of_agree`, `answer_unique`, `persistent_inability` (`[propext]`).
+- **`Obstructed Inference / Countermodel`:** Whenever `f x ≠ f y` and `StepInvariant (E x) (E y) R` holds at `h`, no unbounded `OpenPolicy` can terminate differently on `E x` and `E y` at any finite depth (`¬ RecoversAtAnyDepth E h f`).
+- **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`persistent_inability`).
+
+### 7.4 Open-Future Non-Certifiability & Exact Address-Exhaustion Threshold (`GCA-C7-04`)
+
+- **`Claim ID` & `Status`:** `GCA-C7-04` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:**
+  - **Task:** Soundly certify `witnessExhausted m` on `witnessSource none b` by step `D` (`runOpen (witnessSource none b) p D [] = some true`).
+  - **Comparison Class:** `OpenPolicy witnessProtocol Bool` policies satisfying `WitnessSound A p`.
+  - **Cost Measure / Horizon Bound:** Query depth `D` (`h.length + d ≤ n` on open addresses `n : Nat`).
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) — `no_finite_certificate_of_open_alternatives` (`[propext]`), `witness_sealed_blind`, `witness_same_prefix`, `witness_retrieve`, `witness_eventually_reads`, `witness_cannot_certify_exhaustion`, `inspect_silent`, `inspect_live`, `witness_exhaustion_by_D_iff` (`[propext, Quot.sound]`); Python `test_open_terms_exhaustion_threshold_and_capability_triad` (`D = 3`, hidden `3` mimics silent until `D` rises to `4`).
+- **`Obstructed Inference / Countermodel`:** Without a bounded cutoff `∀ n, A n → n < D`, any sound certificate on `witnessSource none b` fails at every depth `d` because address `some d` matches the silent prefix up to depth `d` while revealing `b` at depth `d + 1`.
+- **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`witness_exhaustion_by_D_iff`).
+
+### 7.5 Separating `Know` vs. `Accomplish` vs. `Justifiably Certify` (`GCA-C7-05`)
+
+- **`Claim ID` & `Status`:** `GCA-C7-05` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** `triadSys` (`readLeft | readRight | setTarget u v`), `steerTo u v`, `VerifierSound verify`, and `VerifierComplete verify send` inspecting `w.1` without independent `w.2` grounding.
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) — `know_without_certify_gap` (`[]`), `accomplish_target_without_knowing_prestate`, `certify_succeeds_with_anchored_witness` (`[propext]`); Python check in `test_open_terms_exhaustion_threshold_and_capability_triad`.
+- **`Obstructed Inference / Countermodel`:** `steerTo u v` sets every initial `BitPair` to `(u, v)` in one step while `ReplyTree` still fails `pairXor`; conversely, no `verify : Bool → Msg → Bool` reading only `w.1` is both sound and complete for `w.2 = true`, whereas anchored `anchoredCheck w (Prod.snd w)` closes both.
+- **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` §4 (`CapabilityTriad`).
+
+### 7.6 Action-Coupled vs. Inert Self-Certification & Chunk 4 `#print axioms` Discipline (`GCA-C7-06`)
+
+- **`Claim ID` & `Status`:** `GCA-C7-06` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Binary self-prediction loop `c = true ↔ post x c = true` under `postCoupledBit _ c = !c` vs. `postInertBit x _ = x`, plus `#print axioms` audit in [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean).
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) — `action_coupled_self_certification_blocked`, `inert_self_certification_succeeds` (both `[]`); Python `coupled_solution_count = 0` vs. `inert_solutions = {False: [False], True: [True]}`.
+- **`Obstructed Inference / Countermodel`:** Action-coupled predictions have zero Boolean fixed points (`¬ ∃ c, c = true ↔ !c = true`), blocking unguarded self-certification even where passive `postInertBit` succeeds.
+- **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`action_coupled_self_certification_blocked`) and enforces clean `#print axioms` hygiene across Ch. 1–7.
+
+---
+
+## Chapter 8 — Direct Typed Interface into the Witnessed Difference Programme (`06_wdp`)
+
+Chapter 8 specifies the machine-checked typed boundary handed from the reconstructed Genesis arc directly to `dag/derivations/06_wdp`: `WD2` Moore-machine horizon equivalence, `WDP-CH14`/`CH15` five-field institutional packets, the exact `GEN-WDP-73` bounded arena census (`29,771`), `TFQ-0581` affine abstention and linear covering bound (no fabricated ceiling), `TFQ-0570` / `TFQ-0566` / `TFQ-0555` antisymmetry controls, and explicit `openObligation` frontier preservation. Formal claims compile in [lean4/GenesisAtlas/Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) (`22` public theorems: `14` `[]`, `2` `[propext]`, `6` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), and all `251` theorems across `Ch01`–`Ch08` pass [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) under `v4.33.0` and `v4.35.0` (`-DwarningAsError=true`).
+
+### 8.1 `WD2` Finite Moore-Machine Horizon Relations & Factored Reports (`GCA-C8-01`)
+
+- **`Claim ID` & `Status`:** `GCA-C8-01` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Deterministic `MooreMachine S A O` with observation `obs`, step `step`, and length-bounded word relation `Related M n x y` for words `w.length ≤ n`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) — `related_refl`, `related_symm`, `related_trans`, `related_mono`, `word_kernel_agreement`, `factored_report_preserves_related`, `unfactored_report_splits_r0` (all `[]`).
+- **`Obstructed Inference / Countermodel`:** `Related M n` forms an equivalence relation nested monotonically in horizon `n`, and any readout factoring through `M.obs` respects `Related M n`, whereas an identity state probe on `unfactored_report_splits_r0` separates `false` and `true` despite `Related M 0 false true`.
+- **`Provenance & Boundary Link`:** Reconstructs `dag/derivations/06_wdp` `WD2` finite operational relation interface.
+
+### 8.2 `WDP-CH14`/`CH15` Institutional Authority Five-Tuple & Refusal Chain (`GCA-C8-02`)
+
+- **`Claim ID` & `Status`:** `GCA-C8-02` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Five-field institutional `AuthorityPacket` `(receipt, jurisdiction, perm, proc, appeal)` (distinct from Chapter 2's `(D, F, I, U, Q)` regime tuple) and presentation map `q : X → P`, `out : P → Y`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) — `same_presentation_same_output`, `four_step_authority_refusal_chain` (both `[]`).
+- **`Obstructed Inference / Countermodel`:** Single presentation equality `q x = q y` collapses any observer output `out (q x) = out (q y)`, and four explicit packets step distinctly across `receipt -> proc -> perm -> appeal` so witness-only status does not authorize standing.
+- **`Provenance & Boundary Link`:** Reconstructs `dag/derivations/06_wdp/tfq_0588_wdp_ch11_intersubjective_presentation_descent.md` and `WDP-CH14`/`WDP-CH15`.
+
+### 8.3 `GEN-WDP-73` Bounded Combinatorial Arena Census (`29,771`) (`GCA-C8-03`)
+
+- **`Claim ID` & `Status`:** `GCA-C8-03` — `DERIVED_CONSTRUCTIVE` / `FINITE_CONTROL`.
+- **`Holds On (Terms)`:** Recursive Pascal identity `chooseNat` summing `1 + 15 + 495 + 4 * chooseNat 22 4`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) — `gen_wdp_73_arena_count` (`[]`); Python `math.comb` check in [test_chunk4_auth_wdp.py](code/tests/test_chunk4_auth_wdp.py) (`test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`, `gen_wdp_73_count = 29771`).
+- **`Obstructed Inference / Countermodel`:** Fixes the exact finite combinatorics of the `GEN-WDP-73` arena scan without extrapolating beyond its bounded family.
+- **`Provenance & Boundary Link`:** Reconstructs `GEN-WDP-73` combinatorial census anchored in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+
+### 8.4 `TFQ-0581` Thickened Affine Abstention & Linear Covering Inequality (`GCA-C8-04`)
+
+- **`Claim ID` & `Status`:** `GCA-C8-04` — `DERIVED_CONSTRUCTIVE` (linear `L ≤ N · (2·eps)` only); quadratic/ceiling `N^2` claims remain `REFUTED`.
+- **`Holds On (Terms)`:**
+  - **Task:** Classify integer probe `y : Int` or cover span `L : Int` using `N : Nat` thickened affine cells of width `cellWidth ≤ 2 * eps`.
+  - **Comparison Class:** `classifyThickenedAffine c0 c1 eps y` (`Int` decision windows `y ≤ c0 + eps ∧ y < c1 - eps` vs. `c1 - eps ≤ y ∧ c0 + eps < y`, else `.abstainNoRule`).
+  - **Cost Measure / Covering Bound:** Total covered span `L ≤ (N : Int) * (2 * eps)`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) — `thickened_affine_far_exterior_decided` (`[]`), `thickened_affine_dyadic_covering_bound` (`[propext]`), `thickened_affine_decide0_sound`, `thickened_affine_decide1_sound`, `thickened_affine_boundary_abstains` (all `[propext, Quot.sound]`); Python `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555` (`far_left="decide0"`, `sep_gap="abstainNoRule"`, `far_right="decide1"`, `overlap_mid="abstainNoRule"`).
+- **`Obstructed Inference / Countermodel`:** Far-exterior separation holds on `y ≤ c0 + eps` when `c0 + 2*eps < c1`, boundary/overlap points abstain to `.abstainNoRule`, and union-bound covering scales linearly (`L ≤ N·(2·eps)`) without claiming `N^2` ceiling capacity (`slice_1_tfq_0581_covering_bound.md`).
+- **`Provenance & Boundary Link`:** Reconstructs [slice_1_tfq_0581_covering_bound.md](../../../documentation/grok_passes/slice_1_tfq_0581_covering_bound.md) and Table B of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+
+### 8.5 `TFQ-0570` Jurisdiction Split, `TFQ-0566` Irreflexive Cut & `TFQ-0555` Antisymmetry (`GCA-C8-05`)
+
+- **`Claim ID` & `Status`:** `GCA-C8-05` — `DERIVED_CONSTRUCTIVE` (with `TFQ-0570` constant-true firewall preserved).
+- **`Holds On (Terms)`:** `ReceiptStandingModel` (`modelWithStanding` vs. `modelWithoutStanding`), `[DecidableEq X]` observer test `(· == x)`, and `antisymExcess e x y = e x y - e y x` on `Fin 3 → Fin 3 → Int`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) — `receipt_verification_independent_of_jurisdiction`, `irrefl_cut_iff_observer_separates` (`[]`), `antisym_excess_loop_zero`, `antisym_excess_skew`, `antisym_excess_raising_is_coboundary` (`[propext, Quot.sound]`), `carrier_identification_breaks_same23_loop` (`[propext]`); Python exact edge-raising & broken-loop (`1`) controls in `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`.
+- **`Obstructed Inference / Countermodel`:** Constant-true receipt validators (`modelWithStanding` vs. `modelWithoutStanding`) remain indistinguishable on digests despite opposite jurisdiction/appeal fields (`TFQ-0570`); raising scalar node potentials changes `antisymExcess` only by the exact coboundary `2*(g x - g y)` (`0` around `C3`), whereas identifying two nodes directly (`eIdent 0 1 = 1`) yields non-zero cycle excess (`TFQ-0555`).
+- **`Provenance & Boundary Link`:** Reconstructs `TFQ-0570`, `TFQ-0566`, and `TFQ-0555` fences in Table A & B of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+
+### 8.6 Explicit Open-Frontier Handoff Register (`GEN-WDP-O01..O05`, `OWE-*`) (`GCA-C8-06`)
+
+- **`Claim ID` & `Status`:** `GCA-C8-06` — `OPEN` (typed boundary preservation).
+- **`Holds On (Terms)`:** Closed inductive `FrontierId` enumeration of the `13` un-discharged obligations mapped by `frontierStatusOf : FrontierId → FrontierStatus` to `.openObligation`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) & [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) — `all_frontier_items_remain_open` (`[]`); Python count `frontier_count = 13` in `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`.
+- **`Obstructed Inference / Countermodel`:** None of `owe05`, `glyphSpellingBridge` (`S(2)->S(3)`), `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, or `r7Img10` is discharged inside Chapters 1–8; each stays typed `.openObligation` at the WDP handoff interface.
+- **`Provenance & Boundary Link`:** Ties Chapters 1–8 directly to Table C of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) (`GEN-WDP-O01..O05`, `OWE-05`, `OWE-06`, `OWE-350`, `OWE-4264`, `TFQ-0330`, `R7`/`IMG-10`).
+
+---
+
 ## Claim Hygiene Summary
 
-1. **What it supports:** Constructive, `Classical.choice`-free Lean 4 (`v4.33.0` and `v4.35.0`, `-DwarningAsError=true`) verification of all `183` public theorems across [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32`), [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`34`), [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49`), [Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17`), [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) (`36`), and [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) (`15`), together with `13` Python unit tests (`7` in Chunk 1 + `4` in Chunk 2 + `2` in Chunk 3).
-2. **What it does not support:** Chapters 7–8 (Authorization Incompleteness, `Know / Accomplish / Certify`, `OpenInterface`, `06_wdp` handoff), Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean attribution of `(0, 6, 4)`, or discharge of any `OPEN` row (`OWE-05`, `U0` quiet `"I am"`, `S(2)->S(3)` glyph bridge, `004_genesis_ongoing` 15 partial seeds, `GEN-WDP-O01..O05`).
-3. **Narrowest defensible claim:** On their stated `Terms`, Chapters 1–6 establish `GCA-C1-01..06` through `GCA-C6-01..06` with zero `Classical.choice`, zero `sorry`, zero custom `axiom`s, and all refutations preserved.
-4. **Next test needed:** Execute Chunk 4 (`Ch07_AuthTriadOpenTerms.lean`, `Ch08_WdpInterface.lean`, `Audit_AllAxioms.lean`, Auth/OpenTerms/WDP controls, and Chapters 7–8 of `paper.md`).
+1. **What it supports:** Constructive Lean 4 compilation (`leanprover/lean4:v4.33.0` and `leanprover/lean4:v4.35.0`, `-DwarningAsError=true`) of all `251` public theorems across [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32`), [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`34`), [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49`), [Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17`), [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) (`36`), [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) (`15`), [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) (`46`), and [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) (`22`); complete `#print axioms` census in [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) showing `0 Classical.choice`, `0 sorryAx`, and `0` custom `axiom`s under pinned `v4.33.0` (`117` `[]`, `69` `[propext]`, `2` `[Quot.sound]`, `63` `[propext, Quot.sound]`) while reporting transparently that `11/251` theorems pull `Classical.choice` transitively through `v4.35.0` `Init` internals; plus `16` passing Python unit tests (`7` + `4` + `2` + `3`).
+2. **What it does not support:** Machine-checked `1-to-1` claim-to-theorem-to-test cross-binding script (`Chunk 5`), cutover/deletion of the `2,537` legacy files (`Chunk 6`+ explicit review), Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, `TFQ-0581` ceiling capacity, or discharge of any `13` typed `.openObligation` frontier items (`owe05`, `glyphSpellingBridge`, `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, `r7Img10`).
+3. **Narrowest defensible claim:** On their stated `Terms`, Chapters 1–8 reconstruct `GCA-C1-01..06` through `GCA-C8-01..06` across `251` Lean theorems (`0 Classical.choice` on pinned `v4.33.0`) and `16` finite Python tests with all `13` open obligations and prior refutations intact.
+4. **Next test needed:** Commit Chunk 4 after custody & unittest checks, then run Chunk 5 (`verify_atlas_bindings.py` + permanent dual-toolchain Lean CI runner) and Chunk 6 (`docs/` worked appendices + `354`-caller cutover runbook + final `--check-callers` sweep).
