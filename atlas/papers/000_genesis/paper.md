@@ -1,8 +1,8 @@
 # Omega Codex Cosmos Atlas: From `U0` Ground and Primitive Difference to the Witnessed Difference Programme
 
 **AuthorityEffect:** None.
-**Status:** Chunk 2 Active Draft (Chapters 1–4 implemented and machine-checked; Chapters 5–8 `[PLANNED: Chunks 3–4]`).
-**Baseline Revision:** `origin/main` at `10f3346a48`; Chunk 1 merged at `2908430856`.
+**Status:** Chunk 3 Active Draft (Chapters 1–6 implemented and machine-checked; Chapters 7–8 `[PLANNED: Chunk 4]`).
+**Baseline Revision:** `origin/main` at `10f3346a48`; Chunk 1 merged at `2908430856`; Chunk 2 at local commit `0677155560`.
 **Pinned Lean Toolchain:** `leanprover/lean4:v4.33.0` (`Init`-only; checked identically under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
 
 ---
@@ -21,8 +21,8 @@ This document recomposes the Omega Codex Genesis arc — from pre-differential g
 | **Chapter 2** | Pre-Genesis Report Fibers, Homology & `U1` First Separation (`GCA-C2-01..06`) | `Chunk 1` | `IMPLEMENTED` ([Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean)) |
 | **Chapter 3** | `S(n)` Witness Tower, `MSS-N` Grammar & Sharp Capacity (`GCA-C3-01..06`) | `Chunk 2` | `IMPLEMENTED` ([Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean)) |
 | **Chapter 4** | Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement (`GCA-C4-01..06`) | `Chunk 2` | `IMPLEMENTED` ([Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean)) |
-| **Chapter 5** | Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy (`GCA-C5-*`) | `Chunk 3` | `[PLANNED: Chunk 3]` |
-| **Chapter 6** | Signed Bell Reconstructions & Negative-Mass Bounds (`GCA-C6-*`) | `Chunk 3` | `[PLANNED: Chunk 3]` |
+| **Chapter 5** | Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy (`GCA-C5-01..06`) | `Chunk 3` | `IMPLEMENTED` ([Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean)) |
+| **Chapter 6** | Signed Bell Reconstructions & Negative-Mass Bounds (`GCA-C6-01..06`) | `Chunk 3` | `IMPLEMENTED` ([Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean)) |
 | **Chapter 7** | Authorization Incompleteness, Capability Triad & Open-Terms Depth (`GCA-C7-*`) | `Chunk 4` | `[PLANNED: Chunk 4]` |
 | **Chapter 8** | Direct Typed Handoff into Witnessed Difference Programme (`06_wdp`) (`GCA-C8-*`) | `Chunk 4` | `[PLANNED: Chunk 4]` |
 
@@ -279,9 +279,120 @@ Chapter 4 separates one-step lookahead failure from open-loop and adaptive finit
 
 ---
 
+## Chapter 5 — Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy
+
+Chapter 5 formalizes the gap between local consistency and global section gluing: local edge validity vs. global triangle coloring failure, mutual coherence of partial translations, linear-code parity shrinkage vs. sender-view conflict chromaticity (`K = 2` needing `3` tags), multi-observer family adequacy vs. cyclic `+1 mod 3` monodromy, constructive quotient `faithful_iff_noDrift` with cover-refinement invariance (`cover_refinement_preserves_drift`), and discrete `ℤ/2` / `ℤ` cycle cochain obstructions (`(2, 2, 2)`). All `36` public theorems compile in [lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with finite controls in [code/controls/chunk3_foc_bell_controls.py](code/controls/chunk3_foc_bell_controls.py).
+
+### 5.1 Local Edge Validity, Partial Translations & Mutual Coherence (`GCA-C5-01`)
+
+- **`Claim ID` & `Status`:** `GCA-C5-01` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Local 2-coloring predicate `localEdgeValid` on `Fin 3`, and partial maps `PartialTranslation P₁ P₂` with mutual inverse coherence `Coherent t` and symmetric identification `TransIdent t`.
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) — `triangle_local_edges_valid_but_no_global_2coloring` (`[propext]`), `coherent_r12_inj`, `coherent_r21_inj`, `one_way_round_trip_not_coherent`, `sharedCore_fst_inj`, `sharedCore_snd_inj`, `r12_inj_with_r21_collapse_not_coherent`, `common_carrier_requires_partial_matching`, `coherent_implies_partial_matching`, `asymmetric_collapse_fails_partial_matching` (`[]`), `partial_coherent_non_total_example` (`[propext]`).
+- **`Obstructed Inference / Countermodel`:** Local edge validity does not extend to a global 2-coloring on `C₃`; one-sided round trips break injectivity of `SharedCore` and `PartialMatching` (`one_way_round_trip_not_coherent`, `asymmetric_collapse_fails_partial_matching`), whereas mutual `Coherent` forces `PartialMatching (TransIdent t)`.
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §4 (`Prompt 8`).
+
+### 5.2 Linear-Code Fiber Shrinkage & Sender-View Chromaticity (`GCA-C5-02`)
+
+- **`Claim ID` & `Status`:** `GCA-C5-02` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Even-parity subspace of `Bool³`, 3-vertex path differences `pathDiff`, and finite maps `(q : X → P, h : X → H, f : X → Y)` with conflict graph `ViewConflict q h f`.
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) — `even_parity_code_injective_on_first_two` (`[propext]`), `path_cochain_determined_by_diff_and_offset` (`[propext, Quot.sound]`), `validViewTag_iff_proper_coloring` (`[]`), `view_conflict_self_loop_blocks_all_tags` (`[]`), `sender_view_k2_needs_three_tags` (`[propext]`); Python check `test_monodromy_chromaticity_and_cochain_exactness` in [test_chunk3_foc_bell.py](code/tests/test_chunk3_foc_bell.py) (`0/8` 2-tag maps pass).
+- **`Obstructed Inference / Countermodel`:** Even though every `senderQ`-fiber has size bound `K ≤ 2`, the induced `ViewConflict` triangle `{u, v, w}` blocks every 2-tag view encoder while `3` tags resolve `senderF` (`sender_view_k2_needs_three_tags`); a self-loop in `ViewConflict` blocks all finite tag budgets (`view_conflict_self_loop_blocks_all_tags`).
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §§5–5b (`Prompt 10`).
+
+### 5.3 Multi-Observer Family Adequacy vs. Cyclic `+1 mod 3` Monodromy (`GCA-C5-03`)
+
+- **`Claim ID` & `Status`:** `GCA-C5-03` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Indexed `ObserverFamily X n P` (`JointRep`, `JointAdequate`) vs. three pairwise `Coherent` partial translations `(t12, t23, t31)` on `Fin 3` with `+1 mod 3` twist on `t31` and inhabited witness `c : C` where stated.
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) — `joint_adequate_while_each_observer_obstructed`, `pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_no_inhabited_carrier` (`[propext, Quot.sound]`), `triple_monodromy_forces_collapse` (`[propext]`), `empty_carrier_vacuously_commutes` (`[]`).
+- **`Obstructed Inference / Countermodel`:** Each single observer can fail (`StaticObs`) while `JointRep` succeeds; conversely, pairwise coherent translations can fail `TripleCoherent` and force any inhabited carrier `C` to collapse (`triple_monodromy_no_inhabited_carrier`), whereas `Empty` vacuously satisfies the equations (`empty_carrier_vacuously_commutes`).
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §6 (`Self-Prompt 1`).
+
+### 5.4 `BundleTerms` Quotient `faithful_iff_noDrift` & Cover-Refinement Invariance (`GCA-C5-04`)
+
+- **`Claim ID` & `Status`:** `GCA-C5-04` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Observer bundle `BundleTerms X n`, equivalence closure `TokenPath`, `NoDrift T`, structure-preserving embeddings `SubBundle T T'`, `twistedBundle`, and `flatBundle`.
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) — `tokenPath_names`, `subBundle_lifts_path`, `flatBundle_has_faithful_carrier` (`[]`), `tracking_closes` (`[propext]`), `faithful_iff_noDrift`, `cover_refinement_preserves_drift`, `twisted_no_faithful_carrier`, `twisted_refinement_no_faithful_carrier` (`[propext, Quot.sound]`); Python check `test_monodromy_chromaticity_and_cochain_exactness` (`0` twisted global sections vs. `2` flat).
+- **`Obstructed Inference / Countermodel`:** A faithful common carrier exists iff all closed token paths satisfy `NoDrift` (`faithful_iff_noDrift`); refining a drifted bundle (`twistedBundle`) with additional observers respecting `SubBundle` cannot restore a faithful carrier (`twisted_refinement_no_faithful_carrier`).
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §10 (`Codex Round 2`).
+
+### 5.5 Discrete `H¹(C₃; ℤ/2)` & Path Cochain Exactness (`GCA-C5-05`)
+
+- **`Claim ID` & `Status`:** `GCA-C5-05` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** `Bool`-valued (`ℤ/2ℤ`) 0-cochains `Fin 3 → Bool` and coboundary operator `cycle3Delta`.
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) — `cycle3_coboundary_even`, `cycle3_all_true_not_coboundary`, `path_every_1cochain_is_coboundary`, `cycle3_coboundary_iff_even`, `cycle3_single_defect_not_coboundary` (all `[propext]`); Python check `z2_coboundary_count = 4`.
+- **`Obstructed Inference / Countermodel`:** Every 1-cochain on the open 3-path integrates (`path_every_1cochain_is_coboundary`), whereas on `C₃` a triple `(d₀, d₁, d₂)` is a coboundary iff its XOR sum vanishes (`cycle3_coboundary_iff_even`), blocking `(true, true, true)` and `(true, false, false)`.
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`C₃` cohomology).
+
+### 5.6 Integer Cycle `(2, 2, 2)` Non-Exactness & CH11 Boundary (`GCA-C5-06`)
+
+- **`Claim ID` & `Status`:** `GCA-C5-06` — `DERIVED_CONSTRUCTIVE` (Lean non-exactness) + `FINITE_CONTROL` (rational open-path & `ℓ¹` checks; written `(0, 6, 4)` table stays non-Lean per `Table A`).
+- **`Holds On (Terms)`:** Integer 0-cochains `g : Fin 3 → Int`, coboundaries `(g 0 - g 1, g 1 - g 2, g 2 - g 0)`, and rational 3-edge weights `w = (2, 2, 2)`.
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) — `int_cycle3_coboundary_sum_zero` (`[propext, Quot.sound]`), `int_cycle3_222_not_coboundary` (`[propext, Quot.sound]`); Python `Fraction` control `test_monodromy_chromaticity_and_cochain_exactness` (`path_tree_residual = 0`, `min_l1_222_over_Z = 6`).
+- **`Obstructed Inference / Countermodel`:** Every integer 3-cycle coboundary sums to zero (`int_cycle3_coboundary_sum_zero`), blocking `(2, 2, 2)` (`int_cycle3_222_not_coboundary`) and keeping `ℓ¹ = 6` nonzero even when an open spanning path attains `0`. The archived CH11 `(0, 6, 4)` cost minimum is not credited to `tfq_0588` Lean.
+- **`Provenance & Boundary Link`:** Reconstructs `grok_passes_5_plus_results.md` §1 (`Chapter 11 descent` / `WDP-CH11-P02`) & Table A of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+
+---
+
+## Chapter 6 — Signed Bell Reconstructions & Negative-Mass Bounds
+
+Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, records PR-box local consistency alongside global non-existence over nonnegative weights, derives the tight signed negative-mass lower bound `W ≤ 2·N` (`N / W ≥ 1/2`) attained by `codexSignedPR` at `(W = 16, N = 8)`, and enforces the five-way separation among distinct `14/5` CHSH objects while keeping Hilbert / Tsirelson attainment explicitly `OPEN`. All `15` public theorems compile in [lean4/GenesisAtlas/Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with exact `Fraction` controls in [code/controls/chunk3_foc_bell_controls.py](code/controls/chunk3_foc_bell_controls.py).
+
+### 6.1 Finite Integer CHSH Inequality `|S| ≤ 2·W` (`GCA-C6-01`)
+
+- **`Claim ID` & `Status`:** `GCA-C6-01` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Arbitrary nonnegative weight map `w : Assign → Nat` over `Assign = Bool⁴` and correlation terms `corrE00..E11`, `chshTerm`.
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) — `chshTerm_pm_two` (`[]`), `finite_chsh_bound` (`[propext, Quot.sound]`), `sumWeighted_chshTerm_decomp` (`[propext, Quot.sound]`).
+- **`Obstructed Inference / Countermodel`:** Every deterministic 4-tuple takes `±2`, bounding any nonnegative linear combination linearly in `[-2·W, +2·W]`.
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`Self-Prompt 3`) & `EmpiricalModel.lean`.
+
+### 6.2 PR-Box Local Consistency vs. Global Nonnegative Refusal (`GCA-C6-02`)
+
+- **`Claim ID` & `Status`:** `GCA-C6-02` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Positive total nonnegative weight `0 < sumWeights w allAssigns` realizing `(M, M, M, -M)`.
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) — `pr_box_locally_consistent` (`[]`), `pr_box_no_global_distribution` (`[propext, Quot.sound]`).
+- **`Obstructed Inference / Countermodel`:** Each single pair context (`E00..E11`) is individually realizable, yet no nonnegative global table hits `(M, M, M, -M)` because `finite_chsh_bound` forces `4·M ≤ 2·M`.
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 & `grok_passes_5_plus_results.md` §2.
+
+### 6.3 Signed Positive/Negative Part Decomposition (`GCA-C6-03`)
+
+- **`Claim ID` & `Status`:** `GCA-C6-03` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Arbitrary signed weight map `v : Assign → Int` split via `intPosPart` and `intNegPart`.
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) — `int_pos_sub_neg`, `sumInt_eq_pos_sub_neg`, `sumSignedWeighted_eq_pos_sub_neg`, `sumSignedWeighted_chshTerm_decomp` (all `[propext, Quot.sound]`).
+- **`Obstructed Inference / Countermodel`:** Signed combinations factor algebraically into two nonnegative CHSH tables (`W_+` and `W_-`) subtracting linearly.
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8.
+
+### 6.4 Sharp Signed PR Negative-Mass Lower Bound `W ≤ 2·N` (`GCA-C6-04`)
+
+- **`Claim ID` & `Status`:** `GCA-C6-04` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:**
+  - **Task:** Realize the PR-box correlators `(W, W, W, -W)` with total signed mass `sumInt v allAssigns = W` (`W : Nat`).
+  - **Comparison Class:** All signed weight functions `v : Assign → Int`.
+  - **Cost Measure:** Negative mass `N = sumWeights (fun σ => intNegPart (v σ)) allAssigns`.
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) — `pr_box_signed_negative_mass_lower_bound` (`[propext, Quot.sound]`).
+- **`Obstructed Inference / Countermodel`:** Combining `W = W_+ - N` with `4·W ≤ 2·(W_+ + N)` forces `W ≤ 2·N` (`N / W ≥ 1/2`); dropping positivity or signed consistency changes the PR-box task.
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`Codex Prompt 10`).
+
+### 6.5 Tightness Witness `codexSignedPR` (`W = 16`, `N = 8`) (`GCA-C6-05`)
+
+- **`Claim ID` & `Status`:** `GCA-C6-05` — `DERIVED_CONSTRUCTIVE`.
+- **`Holds On (Terms)`:** Explicit signed table `codexSignedPR σ = 1 + chshTerm σ` on `Assign`.
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) — `pr_box_signed_negative_mass_tight` (`[]`); Python verification `test_signed_bell_negative_mass_and_five_14_5_separation` in [test_chunk3_foc_bell.py](code/tests/test_chunk3_foc_bell.py).
+- **`Obstructed Inference / Countermodel`:** `codexSignedPR` takes `+3` on 8 rows and `-1` on 8 rows, achieving `W = 16`, `N = 8`, `2·N = W`, and PR-box correlators `(16, 16, 16, -16)`, showing the lower bound `W ≤ 2·N` is sharp.
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`pr_box_signed_negative_mass_tight`).
+
+### 6.6 Five-Way Separation of `14/5` CHSH Objects & Open Tsirelson Boundary (`GCA-C6-06`)
+
+- **`Claim ID` & `Status`:** `GCA-C6-06` — `DERIVED_CONSTRUCTIVE` (distinctness & integer checks); Hilbert/Tsirelson attainment stays `OPEN`.
+- **`Holds On (Terms)`:** Scaled denominator-`10` tuples `q2Tuple10 = (6, 6, 8, -8)`, `isoTuple10 = (7, 7, 7, -7)`, `sec1911Tuple10 = (8, 8, 8, -4)`, `wignerTuple10 = (6, 8, 8, -6)`, plus cleared integer comparisons `14 > 2*5` and `14*14 < 8*25`.
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) — `chsh_14_5_gt_classical`, `chsh_14_5_lt_tsirelson_sq`, `five_14_5_tuples_share_score`, `five_14_5_tuples_pairwise_distinct` (all `[]`); Python `Fraction` control `test_signed_bell_negative_mass_and_five_14_5_separation` (`16` positive Q2 cells `p = (1 + x*y*E)/4`).
+- **`Obstructed Inference / Countermodel`:** Sharing score `14/5` (`28/10`) does not identify the five objects (`five_14_5_tuples_pairwise_distinct`), and scoring below `2√2` does not construct Hilbert operators or discharge Tsirelson attainment (`GEN-WDP-O04` and Chapter 19 remain `OPEN`).
+- **`Provenance & Boundary Link`:** Reconstructs `grok_passes_5_plus_results.md` §1 (`Bell and the rational witness`) & Table B of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+
+---
+
 ## Claim Hygiene Summary
 
-1. **What it supports:** Constructive, `Classical.choice`-free Lean 4 (`v4.33.0` and `v4.35.0`, `-DwarningAsError=true`) verification of all `132` public theorems across [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32`), [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`34`), [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49`), and [Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17`), together with finite Python controls (`test_chunk1_rungs01.py`: `7` tests; `test_chunk2_sn_endogenous.py`: `4` tests).
-2. **What it does not support:** Chapters 5–8 (FOC gluing/monodromy, Signed Bell `W ≤ 2·N`, Authorization Incompleteness, `06_wdp` handoff), discharge of `OWE-05`, `U0` quiet `"I am"`, `S(2)->S(3)` glyph-spelling bridges, `004_genesis_ongoing` 15 partial seeds (`pin e38945d`), or any modification/deletion of baseline legacy files.
-3. **Narrowest defensible claim:** On their stated `Terms`, Chapters 1–4 establish `GCA-C1-01..06`, `GCA-C2-01..06`, `GCA-C3-01..06`, and `GCA-C4-01..06` with zero `Classical.choice`, zero `sorry`, and zero custom `axiom`s while keeping every documented refutation and open obligation explicit.
-4. **Next test needed:** Execute Chunk 3 (`Ch05_ObstructionAndGluing.lean`, `Ch06_SignedBell.lean`, FOC/Bell controls, and Chapters 5–6 of `paper.md`).
+1. **What it supports:** Constructive, `Classical.choice`-free Lean 4 (`v4.33.0` and `v4.35.0`, `-DwarningAsError=true`) verification of all `183` public theorems across [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32`), [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`34`), [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49`), [Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17`), [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) (`36`), and [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) (`15`), together with `13` Python unit tests (`7` in Chunk 1 + `4` in Chunk 2 + `2` in Chunk 3).
+2. **What it does not support:** Chapters 7–8 (Authorization Incompleteness, `Know / Accomplish / Certify`, `OpenInterface`, `06_wdp` handoff), Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean attribution of `(0, 6, 4)`, or discharge of any `OPEN` row (`OWE-05`, `U0` quiet `"I am"`, `S(2)->S(3)` glyph bridge, `004_genesis_ongoing` 15 partial seeds, `GEN-WDP-O01..O05`).
+3. **Narrowest defensible claim:** On their stated `Terms`, Chapters 1–6 establish `GCA-C1-01..06` through `GCA-C6-01..06` with zero `Classical.choice`, zero `sorry`, zero custom `axiom`s, and all refutations preserved.
+4. **Next test needed:** Execute Chunk 4 (`Ch07_AuthTriadOpenTerms.lean`, `Ch08_WdpInterface.lean`, `Audit_AllAxioms.lean`, Auth/OpenTerms/WDP controls, and Chapters 7–8 of `paper.md`).

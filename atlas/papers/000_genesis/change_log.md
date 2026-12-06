@@ -5,6 +5,15 @@
 
 ---
 
+## Chunk 3 — 2026-12-06 (Chapters 5–6 Lean, FOC Gluing/Monodromy & Signed Bell Controls, `paper.md` Ch. 5–6)
+
+- **Branch:** `genesis-cosmos-atlas-chunk-3` stacked on Chunk 2 (`0677155560`).
+- **Changeset (`4` new Chunk 3 files added, `4` Chunk 0–2 files updated, `0` baseline legacy files modified or deleted):**
+  1. [lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) (`36` public theorems: `15` `[none]`, `11` `[propext]`, `10` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
+  2. [lean4/GenesisAtlas/Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) (`15` public theorems: `7` `[none]`, `8` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorry`, `0` custom `axiom` declarations; compiled cleanly under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`; separates five `14/5` CHSH objects with Tsirelson attainment kept `OPEN`).
+  3. [code/controls/chunk3_foc_bell_controls.py](code/controls/chunk3_foc_bell_controls.py) & [code/tests/test_chunk3_foc_bell.py](code/tests/test_chunk3_foc_bell.py) (`2` mutation-sensitive unit tests covering `0` twisted vs. `2` flat sections, `0/8` 2-tag sender-view colorings, open-path `0` vs. `C₃` `ℓ¹ = 6` on `(2, 2, 2)`, `codexSignedPR` `W=16, N=8`, and `4` distinct exact `Fraction(14, 5)` correlator tuples with `16` positive Q2 cells).
+  4. [paper.md](paper.md) (Chapters 5–6 `GCA-C5-01..06` and `GCA-C6-01..06`), [claim_ledger.md](claim_ledger.md) (`GCA-C5..C6` populated), and [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) (`EXPECTED_ADDITIVE_FILES` updated to `22` Chunk 0–3 files).
+
 ## Chunk 2 — 2026-12-06 (Chapters 3–4 Lean, `S(n)`/Capacity/Endogenous Controls & `paper.md` Ch. 3–4)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-2` off merged Chunk 1 `origin/main` (`2908430856`, PR `#1031`).
@@ -57,7 +66,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), and Chunk 2 (`4`) additive files (`18` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus Lean `v4.33.0` / `v4.35.0` verification of all `132` public theorems across `Ch01`–`Ch04`.
-2. **What it does not support:** Completion of Chunks 3–5 (`Ch05`–`Ch08`, caller retargeting, or legacy cleanup) or discharge of any `OPEN` obligation.
-3. **Narrowest defensible claim:** Chunk 2 delivers verified Lean, Python control, claim ledger, and prose sections for Chapters 3–4 stacked cleanly on Chunk 1 (`2908430856`) while keeping all `2,537` baseline legacy files byte-identical.
-4. **Next test needed:** Run Lean audit (`Ch01`–`Ch04` on `v4.33.0` & `v4.35.0`), `test_chunk*.py`, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit locally on `genesis-cosmos-atlas-chunk-2`, and begin Chunk 3.
+1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), and Chunk 3 (`4`) additive files (`22` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus Lean `v4.33.0` / `v4.35.0` verification of all `183` public theorems across `Ch01`–`Ch06`.
+2. **What it does not support:** Completion of Chunks 4–5 (`Ch07`–`Ch08`, `Audit_AllAxioms`, caller retargeting, or legacy cleanup) or discharge of any `OPEN` obligation.
+3. **Narrowest defensible claim:** Chunk 3 delivers verified Lean, exact-rational Python controls, claim ledger, and prose sections for Chapters 5–6 stacked cleanly on Chunk 2 (`0677155560`) while keeping all `2,537` baseline legacy files byte-identical.
+4. **Next test needed:** Run Lean audit (`Ch01`–`Ch06` on `v4.33.0` & `v4.35.0`), `test_chunk*.py`, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit locally on `genesis-cosmos-atlas-chunk-3`, and hand back for Chunk 4.

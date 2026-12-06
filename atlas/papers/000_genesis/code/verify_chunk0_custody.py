@@ -43,8 +43,10 @@ EXPECTED_ADDITIVE_FILES = {
     "atlas/papers/000_genesis/claim_ledger.md",
     "atlas/papers/000_genesis/code/controls/chunk1_rungs01_controls.py",
     "atlas/papers/000_genesis/code/controls/chunk2_sn_endogenous_controls.py",
+    "atlas/papers/000_genesis/code/controls/chunk3_foc_bell_controls.py",
     "atlas/papers/000_genesis/code/tests/test_chunk1_rungs01.py",
     "atlas/papers/000_genesis/code/tests/test_chunk2_sn_endogenous.py",
+    "atlas/papers/000_genesis/code/tests/test_chunk3_foc_bell.py",
     "atlas/papers/000_genesis/code/verify_chunk0_custody.py",
     "atlas/papers/000_genesis/docs/architecture_blueprint.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.md",
@@ -56,6 +58,8 @@ EXPECTED_ADDITIVE_FILES = {
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean",
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean",
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch06_SignedBell.lean",
     "atlas/papers/000_genesis/paper.md",
 }
 
@@ -213,7 +217,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
     additive = current_files - set(baseline_tree)
     if additive != EXPECTED_ADDITIVE_FILES:
         raise AssertionError(f"Unexpected additive file set: got={sorted(additive)} expected={sorted(EXPECTED_ADDITIVE_FILES)}")
-    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-2 files added")
+    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-3 files added")
 
     # 3. Mandatory Grok-Pass rejection records are present in workspace
     for rec in MANDATORY_REJECTION_RECORDS:
@@ -250,7 +254,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
             if not resolved.exists():
                 raise AssertionError(f"Broken relative link '{target}' in {rel_md} -> {resolved}")
 
-    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-2 markdown files passed hygiene/links/4-point checks")
+    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-3 markdown files passed hygiene/links/4-point checks")
 
 
 def main() -> int:
