@@ -5,6 +5,15 @@
 
 ---
 
+## Chunk 5 — 2026-12-06 (Cross-Artifact Binding Verifier, Mutation Controls & Permanent Lean CI Runner)
+
+- **Branch:** `genesis-cosmos-atlas-chunk-5` stacked on Chunk 4 (`fd47c4d4c9`).
+- **Changeset (`3` new Chunk 5 files added, `2` Chunk 0–4 files updated, `0` baseline legacy files modified or deleted):**
+  1. [code/verify_atlas_bindings.py](code/verify_atlas_bindings.py) — Deterministic cross-artifact binding verifier checking `48/48` claim ID bijection across [paper.md](paper.md) and [claim_ledger.md](claim_ledger.md), `251/251` public Lean theorems (`Ch01`–`Ch08`) paired 1-to-1 with `#print axioms` directives in [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) and zero `sorry` / `axiom` / `opaque` declarations, bidirectional theorem citations, `16/16` cited `test_chunk*.py` unit tests, and preservation of all `13` mandatory boundary tokens in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+  2. [code/tests/test_atlas_bindings.py](code/tests/test_atlas_bindings.py) — `2` unittest methods covering the live `48`/`251`/`16`/`13` repository binding summary plus `6` fail-closed mutation scenarios (tampered claim ID, dropped `#print axioms` line, phantom theorem citation, injected `sorry`, missing test reference, altered `PGM-031`).
+  3. [code/verify_lean4_atlas.py](code/verify_lean4_atlas.py) — Self-contained Lean 4 compiler & `#print axioms` gate building `Ch01`–`Ch08` + `Audit_AllAxioms.lean` into a temporary `.olean` directory (leaving zero artifacts inside `atlas/papers/000_genesis/`) with `-DwarningAsError=true` on pinned `leanprover/lean4:v4.33.0` (`0 Classical.choice`, `0 sorryAx`) and optional `--also-v435` transparent check.
+  4. [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) (`EXPECTED_ADDITIVE_FILES` updated to `30` Chunk 0–5 files).
+
 ## Chunk 4 — 2026-12-06 (Chapters 7–8 Lean, `Audit_AllAxioms`, Auth/OpenTerms/WDP Controls, `paper.md` Ch. 7–8)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-4` stacked on Chunk 3 (`e528ed253b`).
@@ -76,7 +85,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), Chunk 3 (`4`), and Chunk 4 (`5`) additive files (`27` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files) plus full `251`-theorem `#print axioms` verification across `Ch01`–`Ch08` in [lean4/GenesisAtlas/Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean).
-2. **What it does not support:** Machine-checked `1-to-1` claim-binding verifier (`Chunk 5`), legacy cleanup or caller retargeting (`Chunk 6`+ explicit review), or discharge of any `OPEN` obligation.
-3. **Narrowest defensible claim:** Chunk 4 delivers verified Lean (`Ch07`–`Ch08`, `Audit_AllAxioms`), Python controls, `48/48` claim ledger entries, and Chapters 7–8 of `paper.md` stacked cleanly on Chunk 3 (`e528ed253b`) while keeping all `2,537` baseline legacy files byte-identical.
-4. **Next test needed:** Run `verify_chunk0_custody.py`, `test_chunk*.py` (`16` tests), `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit locally on `genesis-cosmos-atlas-chunk-4`, then proceed to Chunks 5–6.
+1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), Chunk 3 (`4`), Chunk 4 (`5`), and Chunk 5 (`3`) additive files (`30` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files), automated `48`-claim / `251`-theorem / `16`-test cross-binding checks, and a temp-directory Lean dual-toolchain runner.
+2. **What it does not support:** Worked appendices, active-caller cutover runbook, legacy deletion (`Chunk 6`+ explicit review), or discharge of any `OPEN` obligation.
+3. **Narrowest defensible claim:** Chunk 5 adds fail-closed cross-artifact binding verification and self-contained Lean CI execution stacked on Chunk 4 (`fd47c4d4c9`) while keeping all `2,537` baseline legacy files byte-identical.
+4. **Next test needed:** Run `verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, all `test_*.py` suites, `verify_chunk0_custody.py`, `check_slices.py`, `test_verify.py`, and `test_chain.py`, commit on `genesis-cosmos-atlas-chunk-5`, and execute Chunk 6.

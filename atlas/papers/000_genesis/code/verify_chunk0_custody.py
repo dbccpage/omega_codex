@@ -45,11 +45,14 @@ EXPECTED_ADDITIVE_FILES = {
     "atlas/papers/000_genesis/code/controls/chunk2_sn_endogenous_controls.py",
     "atlas/papers/000_genesis/code/controls/chunk3_foc_bell_controls.py",
     "atlas/papers/000_genesis/code/controls/chunk4_auth_wdp_controls.py",
+    "atlas/papers/000_genesis/code/tests/test_atlas_bindings.py",
     "atlas/papers/000_genesis/code/tests/test_chunk1_rungs01.py",
     "atlas/papers/000_genesis/code/tests/test_chunk2_sn_endogenous.py",
     "atlas/papers/000_genesis/code/tests/test_chunk3_foc_bell.py",
     "atlas/papers/000_genesis/code/tests/test_chunk4_auth_wdp.py",
+    "atlas/papers/000_genesis/code/verify_atlas_bindings.py",
     "atlas/papers/000_genesis/code/verify_chunk0_custody.py",
+    "atlas/papers/000_genesis/code/verify_lean4_atlas.py",
     "atlas/papers/000_genesis/docs/architecture_blueprint.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.tsv",
@@ -222,7 +225,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
     additive = current_files - set(baseline_tree)
     if additive != EXPECTED_ADDITIVE_FILES:
         raise AssertionError(f"Unexpected additive file set: got={sorted(additive)} expected={sorted(EXPECTED_ADDITIVE_FILES)}")
-    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-4 files added")
+    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-5 files added")
 
     # 3. Mandatory Grok-Pass rejection records are present in workspace
     for rec in MANDATORY_REJECTION_RECORDS:
@@ -259,7 +262,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
             if not resolved.exists():
                 raise AssertionError(f"Broken relative link '{target}' in {rel_md} -> {resolved}")
 
-    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-4 markdown files passed hygiene/links/4-point checks")
+    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-5 markdown files passed hygiene/links/4-point checks")
 
 
 def main() -> int:
