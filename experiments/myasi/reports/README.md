@@ -90,3 +90,7 @@ and fused image 2.
 | `counterexamples.md` | Small failures of twelve slogans; F5 there is superseded |
 | `F5_CORRECTION.md` | Repaired retention counterexample |
 | [`intervention_indistinguishability/README.md`](intervention_indistinguishability/README.md) | Candidates stay indistinguishable under every permitted intervention. Not a DAG landing. |
+| [`intervention_indistinguishability/CORRECTION_AND_SCOPE.md`](intervention_indistinguishability/CORRECTION_AND_SCOPE.md) | Scope and proof-status correction for PR #1052 plus the finite lamp-and-button counterexample. Not a DAG landing. |
+| [`new_evidence/NEW_EVIDENCE_REPORT.md`](new_evidence/NEW_EVIDENCE_REPORT.md) | Lean 4 proofs (`NewEvidence.lean`) and independent finite checker (`bisim_checker.py`) for experimental separation, adaptive invariant preservation, nonseparating new evidence, and apartness. Not a DAG landing. |
+| [`sn_arithmetic/SOLUTION_A_NAT.md`](sn_arithmetic/SOLUTION_A_NAT.md) | S(n) natural-number construction (`SnNat.lean`), self-counting bridge, minimum-demand analysis, countermodels, and budget bounds. Not a DAG landing. |
+| [`sn_arithmetic/SOLUTION_B_INT.md`](sn_arithmetic/SOLUTION_B_INT.md) | S(n) integer balance completion (`SnInt.lean`), derived commutativity, minimum-demand analysis, countermodels, and lift-policy budgets. Not a DAG landing. |

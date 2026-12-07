@@ -1,0 +1,34 @@
+'SnNat.tally_sep' does not depend on any axioms
+'SnNat.tally_inj' does not depend on any axioms
+'SnNat.tally_ind' does not depend on any axioms
+'SnNat.tally_initial' does not depend on any axioms
+'SnNat.tally_ne_isApart' does not depend on any axioms
+'SnNat.tAdd_assoc' does not depend on any axioms
+'SnNat.tAdd_comm' does not depend on any axioms
+'SnNat.tAdd_cancel_left' does not depend on any axioms
+'SnNat.tAdd_cancel_right' does not depend on any axioms
+'SnNat.repCount_swap' does not depend on any axioms
+'SnNat.repCount_ext' depends on axioms: [propext]
+'SnNat.cm_repertoire_013_contains_own_count' does not depend on any axioms
+'SnNat.tower_mem_iff' depends on axioms: [propext]
+'SnNat.repCount_tower' depends on axioms: [propext]
+'SnNat.not_mem_tower' depends on axioms: [propext]
+'SnNat.zero_distinct_from_occurrence_of_zero' depends on axioms: [propext]
+'SnNat.admit_answers_preceding' depends on axioms: [propext]
+'SnNat.renewed_demand' depends on axioms: [propext]
+'SnNat.bNat_sufficient' does not depend on any axioms
+'SnNat.cm_drop_sep_cycle' does not depend on any axioms
+'SnNat.cm_drop_inj_fixedpoint' does not depend on any axioms
+'SnNat.cm_drop_gen_extra_copy' does not depend on any axioms
+'SnNat.cm_missing_extension' depends on axioms: [propext]
+'SnNat.cm_rebinding_meaning' does not depend on any axioms
+'SnNat.cm_erasing_distinctions' depends on axioms: [propext]
+'SnNat.cm_frozen_snapshot' depends on axioms: [propext]
+'SnNat.cm_idempotent_addition' does not depend on any axioms
+'SnNat.pigeonhole_fin' depends on axioms: [propext, Quot.sound]
+'SnNat.sep_and_inj_force_no_fin' depends on axioms: [propext, Quot.sound]
+'SnNat.g1_exact_threshold' depends on axioms: [propext, Quot.sound]
+'SnNat.encodeUnary_inj' does not depend on any axioms
+'SnNat.encodeUnary_prefix_free' does not depend on any axioms
+'SnNat.g3_binary_width_lower_bound' depends on axioms: [propext, Quot.sound]
+'SnNat.tally_iso_nat' does not depend on any axioms

@@ -1,0 +1,31 @@
+'SnInt.tally_no_neg_one' does not depend on any axioms
+'SnInt.tally_balance_obstructed' does not depend on any axioms
+'SnInt.balEquiv_trans' does not depend on any axioms
+'SnInt.cm_noncancellative_trans_fails' does not depend on any axioms
+'SnInt.balEquiv_shift' does not depend on any axioms
+'SnInt.balRecord_distinct_same_balance' depends on axioms: [Quot.sound]
+'SnInt.bAdd_assoc' depends on axioms: [Quot.sound]
+'SnInt.bAdd_comm' depends on axioms: [Quot.sound]
+'SnInt.bAdd_neg_right' depends on axioms: [Quot.sound]
+'SnInt.bAdd_neg_left' depends on axioms: [Quot.sound]
+'SnInt.embedTally_add' depends on axioms: [Quot.sound]
+'SnInt.embedTally_inj' depends on axioms: [propext]
+'SnInt.balInt_is_difference' depends on axioms: [Quot.sound]
+'SnInt.balInt_solves_all_balances' depends on axioms: [Quot.sound]
+'SnInt.balInt_universal_property' depends on axioms: [Quot.sound]
+'SnInt.balIntToSigned_signedToBalInt' does not depend on any axioms
+'SnInt.signedToBalInt_balIntToSigned' depends on axioms: [Quot.sound]
+'SnInt.balInt_ne_isApart' depends on axioms: [Quot.sound]
+'SnInt.group_generated_by_tally_is_comm' does not depend on any axioms
+'SnInt.bInt_sufficient' depends on axioms: [Quot.sound]
+'SnInt.cm_int_drop_inj_z2' does not depend on any axioms
+'SnInt.cm_int_drop_inj_z3' depends on axioms: [propext, Quot.sound]
+'SnInt.cm_int_drop_inv_tally' does not depend on any axioms
+'SnInt.cm_int_drop_gen_extra' depends on axioms: [propext, Quot.sound]
+'SnInt.cm_int_drop_hom_shifted' depends on axioms: [propext, Quot.sound]
+'SnInt.cm_int_drop_assoc_loop' depends on axioms: [propext, Quot.sound]
+'SnInt.encodeSignedUnary_inj' depends on axioms: [Quot.sound]
+'SnInt.int_g2_zero_fresh_glyph_fails' does not depend on any axioms
+'SnInt.encodePairUnary_inj' depends on axioms: [propext, Quot.sound]
+'SnInt.symmetricRange_inj' depends on axioms: [propext, Quot.sound]
+'SnInt.balInt_iso_int' depends on axioms: [propext, Quot.sound]
