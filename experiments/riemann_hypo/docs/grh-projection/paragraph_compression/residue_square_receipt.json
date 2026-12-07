@@ -1,0 +1,380 @@
+{
+  "exit_code": 0,
+  "gate_command": "dda_gate verify --work-packet residue_square_work.json --proposal residue_square_proposal.json",
+  "historical_tape_findings": [
+    "opening_basis_and_witness_sequence",
+    "2:state_changed_on_M",
+    "4:state_changed_on_I",
+    "5:state_changed_on_M",
+    "6:missing_restart",
+    "6:missing_descent_ledger"
+  ],
+  "kernel_command": "lean -DwarningAsError=true <source plus public axiom queries>",
+  "lean": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "observations": {
+    "delayed": {
+      "at2": "false",
+      "at3": "true",
+      "closure": "0",
+      "demand": "1"
+    },
+    "flat": {
+      "at2": "false",
+      "at3": "false",
+      "closure": "0",
+      "demand": "0"
+    },
+    "linear": {
+      "at2": "true",
+      "at3": "true",
+      "closure": "0",
+      "demand": "1"
+    }
+  },
+  "public_theorem_axioms": {
+    "GRH.AggregateLiftBudget.aggregate_lift_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.AggregateLiftBudget.charge_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.AggregateLiftBudget.denominator_term_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.AggregateLiftBudget.rat_le_div_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.AggregateLiftBudget.rat_mul_le_iff_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.AggregateLiftBudget.same_demand_different_presentation": [],
+    "GRH.AggregateLiftBudget.unequal_shares_pay_once": [],
+    "GRH.DiagonalBudget.choose_gt": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.choose_le_pow": [],
+    "GRH.DiagonalBudget.choose_self": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.choose_zero": [],
+    "GRH.DiagonalBudget.diagonal_fits": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.div2_lt": [
+      "propext"
+    ],
+    "GRH.DiagonalBudget.four_eq_sq": [
+      "propext"
+    ],
+    "GRH.DiagonalBudget.log2Aux_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.log2_bounds": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.log_pow_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.mul_le_cancel": [],
+    "GRH.DiagonalBudget.n_lt_two_pow": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.partial_pascal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.powSum_full": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.powSum_shift": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.pow_add": [
+      "propext"
+    ],
+    "GRH.DiagonalBudget.pow_le_four": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.step_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.sum_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.sum_full": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.sum_full_succ": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.sum_last": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.DiagonalBudget.term_le": [
+      "propext"
+    ],
+    "GRH.HigherPower.higherCount_pow_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.higher_power_majorant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.hitSum_cons": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.hitSum_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.hitSum_nil": [
+      "propext"
+    ],
+    "GRH.HigherPower.hits_le_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.hits_zero_of_not_mem": [
+      "propext"
+    ],
+    "GRH.HigherPower.le_nsmul_succ": [],
+    "GRH.HigherPower.le_sqrt_of_sq_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.length_eq_hitSum": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.log_nonneg": [],
+    "GRH.HigherPower.log_pow": [],
+    "GRH.HigherPower.map_pred_nodup": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.maxExp_ge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.maxExp_pow_le": [
+      "propext"
+    ],
+    "GRH.HigherPower.nodup_bounded_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.nsmul_mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.per_prime_at_most_log": [],
+    "GRH.HigherPower.pos_pow": [],
+    "GRH.HigherPower.pow_pred_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.prime_slots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.HigherPower.sum_le_nsmul": [],
+    "GRH.ResidueCocycle.binary_closed_iff_diagonal": [],
+    "GRH.ResidueCocycle.d2_d1_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.difference_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.linear_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.linear_exceeds_square_root": [
+      "propext"
+    ],
+    "GRH.ResidueCocycle.linear_is_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.linear_normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.linear_pair_against_prime_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.linear_step_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.no_closure_decoder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.no_face_faithful_repair": [],
+    "GRH.ResidueCocycle.pow_ge_self": [
+      "propext"
+    ],
+    "GRH.ResidueCocycle.q1_basis_does_not_change_demand": [],
+    "GRH.ResidueCocycle.sample_three_decodes_extended": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.sample_two_collision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.sample_two_decodes_original": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.six_not_prime": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.six_not_prime_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.three_dvd_six": [],
+    "GRH.ResidueCocycle.two_class_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRH.ResidueCocycle.two_dvd_six": [],
+    "GRH.ResidueCocycle.unique_normalized_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "replay": "python3 replay_residue_dag.py",
+  "report_trials": {
+    "extended": {
+      "added": [
+        "at3"
+      ],
+      "unresolved": []
+    },
+    "original": {
+      "added": [
+        "at2"
+      ],
+      "unresolved": []
+    },
+    "retained": {
+      "added": [],
+      "unresolved": [
+        [
+          "flat",
+          "delayed"
+        ]
+      ]
+    }
+  },
+  "runs_per_module": 2,
+  "rust": {
+    "author": "grokgrh5",
+    "authority_effect": "None",
+    "gate_verdict": "Pass",
+    "gtoc_classification": "OpenObstruction",
+    "item_id": "dda:residue-square-cross-term",
+    "oracle_reason": null,
+    "packet_refs": [
+      "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/DiagonalBudget.lean",
+      "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/HigherPowerMajorant.lean",
+      "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/RESIDUE_SQUARE.md",
+      "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/ResidueCocycle.lean"
+    ],
+    "per_defect": [
+      {
+        "classification": "Open",
+        "defect_id": "cross-term",
+        "final_residual": [
+          true,
+          false
+        ],
+        "gamma": 1,
+        "letters": "R",
+        "operation_laws_verified": true,
+        "phi": 1,
+        "terminal": "Open",
+        "violations": []
+      }
+    ],
+    "promotion_allowed": false,
+    "proposal_sha256": "980b01b11bfeadfeaaa2646f1213ab5b0fcec354a9a981f17bd01aa8dbb7ac22",
+    "render_allowed": false,
+    "requested_terminal_advisory": "OpenObstruction",
+    "schema_version": "omega.dda_gate_receipt.v1",
+    "work_packet_sha256": "35a8cd9b60047df5061096f767d77ef81c48ae6f732bbd9d3b8bb4500f370e3e"
+  },
+  "source_sha256": {
+    "experiments/0_u0_u1_genesis_results/0_jeremys_insanity/0_woland_retinue_solver.md": "b40eb554b6ea008d0c5095782d6ebe5c57c760d653145faa1e0859db0d7127ab",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/AggregateLiftBudget.lean": "bb48d3e98f820194f0f075094983fd37ccf302acba068e67da60474d2ccf0ca5",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/DiagonalBudget.lean": "6c70b8d3047d74b56f3bbf5f4da45842af385a27946cd08dad18ac6a7dfbcc8c",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/HigherPowerMajorant.lean": "cd1a666275fde25bc9d534c6383698a3f2383a06577b41e86c59f8917b92bfa6",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/RESIDUE_SQUARE.md": "32aced0f692e332ce43b944d98de9eeaed3366dabcfbcdc6cb8584e6d35260e2",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/ResidueCocycle.lean": "fab4e6497484b30e0d0929606da38dc1e7811f3907ece7ea84ae3f28c6b7c38a",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/check_residue_separation.py": "4f3fb53ef732d7ba285c75860e4bc0071fbd1dd8e5819eab4cd5d14798ef6cb9",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/lemma_sig.txt": "e1ad2be197cc403122699ff1819a771efd75670a8d5af6b0ba78ce1a4e80ebd7",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/next_op.txt": "ffc78a6e51c797740435c6e08da556716fd557eb7284c27c515ad5338a51b888",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/replay_residue_dag.py": "be9d5ae36fc64f0018746c5b7c01904f9cd8b41848906483b290f3beef27d8e6",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/residue_square_ddc_trace.jsonl": "6514fbfae93aaab6c03d6af5506dfa0289f9ea2ab83219dcded0ca7809933852",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/residue_square_obstruction_dag.json": "f4b4ab2dd73afdd233356ac2cd1424b9ff2123816b08b03a20a50c29fc796be3",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/residue_square_proposal.json": "980b01b11bfeadfeaaa2646f1213ab5b0fcec354a9a981f17bd01aa8dbb7ac22",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/residue_square_work.json": "35a8cd9b60047df5061096f767d77ef81c48ae6f732bbd9d3b8bb4500f370e3e",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/test_residue_dag.py": "b2b414fa7827bfcf3d023fac42d0661b69d0453b39b42608d59614d6e0cb362f",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/unproved_line.txt": "e6ebf4335a07626a74c25b07d3ee5c3ba00362baf964137c1ece34f54bbb867a"
+  },
+  "source_snapshot": {
+    "submission": "b734c3672686bee0c335ee65289638b6996f41fa",
+    "v1_comparison": "c7d54b0c7553cbe9abec5a592b8a6fd793e3dea4"
+  }
+}

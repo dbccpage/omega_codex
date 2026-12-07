@@ -86,4 +86,14 @@ theorem denominator_term_square (C0 f m k b ℓ x : Rat)
   rw [hleft, hright]
   exact rat_mul_le_iff_right hscale
 
+/-- The same total charge is one share `[4]` or the split `[3, 1]`.
+The lengths differ, so `S(n)` here compares presentation cost of one demand.
+It does not locate a zero. -/
+theorem same_demand_different_presentation :
+    charge 1 1 0 [4] = charge 1 1 0 [3, 1] ∧ charge 1 1 0 [4] = 4 ∧
+      [4].length ≠ [3, 1].length := by
+  decide
+
 end GRH.AggregateLiftBudget
+
+#print axioms GRH.AggregateLiftBudget.same_demand_different_presentation

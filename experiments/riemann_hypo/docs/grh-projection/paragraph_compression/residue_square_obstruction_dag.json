@@ -1,0 +1,568 @@
+{
+  "schema_version": "woland.residue_square_dag.v1",
+  "source_snapshot": {
+    "submission": "b734c3672686bee0c335ee65289638b6996f41fa",
+    "v1_comparison": "c7d54b0c7553cbe9abec5a592b8a6fd793e3dea4"
+  },
+  "authority_effect": "None",
+  "reading_guide": "Each use_before edge orders reuse or investigation. Independent branches can be replayed in parallel. A new roster reopens only the claims whose terms changed. An open dependency grants no proof or lift.",
+  "comparison_rules": {
+    "document": "v1",
+    "original_git_blob_sha": "9e572ac46f2c465a991fd09af885e984548a6178",
+    "lines": [
+      1,
+      214
+    ],
+    "span_sha256": "028fba57b4959a000e555b537eb8f3c64efd5eb0be13e1fba7d1a76ebbc46b44"
+  },
+  "terms": {
+    "abstract-log-law": "Nat cutoff and list supplied by the caller; Law, hchar and floor_le_sqrt supplied.",
+    "analytic": "Actual Dirichlet characters, natural logarithm, all real cutoffs x ≥ 2.",
+    "distinct-prime": "Fixed modulus, every positive epsilon, one constant per modulus and epsilon for all cutoffs.",
+    "closure": "Normalized rational profiles; report d2(d1 F)(0,5,6); demand F(6)-F(5).",
+    "original-roster": "Exactly flat and linear.",
+    "expanded-roster": "Exactly flat, linear and delayed.",
+    "available-bits": "Read positivity at cutoffs 2 or 3 in that order; cost counts added Boolean observations.",
+    "retained-bit": "The previously observed bit at cutoff 2 must be preserved.",
+    "ddc-v1": "Pinned Woland V1 phase and transition rules; append-only historical evidence; authority None.",
+    "binary": "F2, unit Hamming cost, d0(u)=(u,u), d1(a,b)=a+b, residual (1,0), proposal licenses only R.",
+    "face-faithful": "Target is a complex; transport commutes and preserves the distinction of the two old face values.",
+    "integer-cost": "Natural k,x ≥ 1, dyadic log; presentation comparison on shares [4] and [3,1]."
+  },
+  "documents": [
+    {
+      "id": "v1",
+      "path": "experiments/0_u0_u1_genesis_results/0_jeremys_insanity/0_woland_retinue_solver.md",
+      "git_blob_sha": "2f4d6e79e18149e787d2eb24e73c32c6815d03bc"
+    },
+    {
+      "id": "trace",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/residue_square_ddc_trace.jsonl",
+      "git_blob_sha": "f0e34ad54e993782a97aba01b7710c2559580ab9"
+    },
+    {
+      "id": "work",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/residue_square_work.json",
+      "git_blob_sha": "014b1bc5223109c93f16071dd8a37de5fefbe049"
+    },
+    {
+      "id": "proposal",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/residue_square_proposal.json",
+      "git_blob_sha": "6ebfd82c9e1ee2ce218d2f4db3284ef5eded3db5"
+    },
+    {
+      "id": "cocycle",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/ResidueCocycle.lean",
+      "git_blob_sha": "3c5d9f1b063ec22caa0243fc3832e465c58f9086"
+    },
+    {
+      "id": "higher",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/HigherPowerMajorant.lean",
+      "git_blob_sha": "c7a2ce7ed758218dc3463908dee0e1508fd4b95c"
+    },
+    {
+      "id": "diagonal",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/DiagonalBudget.lean",
+      "git_blob_sha": "9e1542779046465ca41b6b979bde85ef2db00ebe"
+    },
+    {
+      "id": "charge",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/AggregateLiftBudget.lean",
+      "git_blob_sha": "2b6409bc189fc3bf2835b6b710fc92ff9b0e1f1f"
+    },
+    {
+      "id": "review",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/RESIDUE_SQUARE.md",
+      "git_blob_sha": "3c3eb180c9293a5c2a6258529a87b2daa0920b07"
+    },
+    {
+      "id": "signature",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/lemma_sig.txt",
+      "git_blob_sha": "3f0ed4f1b6bd6013448000ebd7e87206f3f965e1"
+    },
+    {
+      "id": "unproved",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/unproved_line.txt",
+      "git_blob_sha": "916470316cd8e143f99d830c99ea6a2044966d73"
+    },
+    {
+      "id": "next",
+      "path": "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/next_op.txt",
+      "git_blob_sha": "56e45c0da8e8dc4a862a80e55808bee5be5f1a59"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "abstract-log",
+      "title": "Conditional logarithm bounds",
+      "status": "scope_gap",
+      "demand": "Bound a real character sum for all real cutoffs.",
+      "obstruction": "The caller supplies a list, the character bound and the square-root comparison.",
+      "witness": "higher_power_majorant ends in L.sqrtLog x on natural inputs.",
+      "sources": [
+        {
+          "document": "higher",
+          "lines": [
+            325,
+            362
+          ]
+        },
+        {
+          "document": "signature",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "first_attempt": "Reuse per_prime_at_most_log and prime_slots for the finite counting part.",
+      "preserve": "The abstract theorem and its explicit terms.",
+      "reopen_when": "A concrete model, exhaustive prime-power list and real cutoff map are available.",
+      "holds_on": [
+        "abstract-log-law"
+      ]
+    },
+    {
+      "id": "real-lean",
+      "title": "Instantiate the real character and cutoff",
+      "status": "open_obligation",
+      "demand": "Kernel-check the higher-power estimate for actual complex characters.",
+      "obstruction": "No matching declaration in the four submitted modules.",
+      "witness": "The ordinary triangle argument bounds each prime by log x and the count by floor(sqrt x).",
+      "sources": [
+        {
+          "document": "review",
+          "lines": [
+            52,
+            52
+          ]
+        },
+        {
+          "document": "unproved",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "document": "next",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "first_attempt": "Formalize the per-prime norm sum, then bind the enumerated list and the real square root.",
+      "preserve": "The paper proof and the historical formalization frontier have different evidence.",
+      "reopen_when": "An actual Lean statement quantifies over characters and real x.",
+      "holds_on": [
+        "abstract-log-law",
+        "analytic"
+      ]
+    },
+    {
+      "id": "closure-only",
+      "title": "Closure loses the demanded increment",
+      "status": "documented_obstruction",
+      "demand": "Decode the step into 6 from the closure value.",
+      "obstruction": "Flat and linear have equal closure and different increments.",
+      "witness": "no_closure_decoder rules out every function of that report.",
+      "sources": [
+        {
+          "document": "cocycle",
+          "lines": [
+            182,
+            187
+          ]
+        }
+      ],
+      "first_attempt": "Exhaust closure-only decoders by the colliding pair.",
+      "preserve": "Retain both inputs and their demands.",
+      "reopen_when": "A newly available observable separates this pair.",
+      "holds_on": [
+        "closure",
+        "original-roster"
+      ]
+    },
+    {
+      "id": "sample-two",
+      "title": "First finite observer completion",
+      "status": "historical_repair",
+      "demand": "Recover the increment on flat and linear.",
+      "obstruction": "The closure value alone collides.",
+      "witness": "sample_two_decodes_original checks the cutoff-2 bit and the explicit decoder.",
+      "sources": [
+        {
+          "document": "cocycle",
+          "lines": [
+            189,
+            191
+          ]
+        }
+      ],
+      "first_attempt": "Append the first available separating bit and check both rows.",
+      "preserve": "Keep closure and the original two controls.",
+      "reopen_when": "The roster, demand or available observations change.",
+      "holds_on": [
+        "closure",
+        "original-roster",
+        "available-bits"
+      ]
+    },
+    {
+      "id": "delayed",
+      "title": "Roster expansion invalidates the first decoder",
+      "status": "review_counterexample",
+      "demand": "Reuse the first decoder on an enlarged roster.",
+      "obstruction": "Flat and delayed share closure and the cutoff-2 bit. Their increments differ.",
+      "witness": "sample_two_collision supplies both inputs.",
+      "sources": [
+        {
+          "document": "cocycle",
+          "lines": [
+            193,
+            198
+          ]
+        }
+      ],
+      "first_attempt": "Replay the existing report on the wider roster before extending it.",
+      "preserve": "The first decoder still succeeds on its original terms.",
+      "reopen_when": "An independently readable bit splits flat and delayed.",
+      "holds_on": [
+        "closure",
+        "expanded-roster",
+        "retained-bit"
+      ]
+    },
+    {
+      "id": "sample-three",
+      "title": "Second finite observer completion",
+      "status": "historical_repair",
+      "demand": "Recover the increment on all three controls while retaining the old reports.",
+      "obstruction": "A new pair survives the retained bit.",
+      "witness": "sample_three_decodes_extended checks every constructor. The old pair recurs when the new bit is disabled.",
+      "sources": [
+        {
+          "document": "cocycle",
+          "lines": [
+            198,
+            202
+          ]
+        }
+      ],
+      "first_attempt": "Read the cutoff-3 bit and verify all three decoded increments.",
+      "preserve": "Keep the original closure, the first bit and both failed rosters as regression controls.",
+      "reopen_when": "More profiles or altered observables enter the task.",
+      "holds_on": [
+        "closure",
+        "expanded-roster",
+        "retained-bit",
+        "available-bits"
+      ]
+    },
+    {
+      "id": "tape",
+      "title": "A hashed narrative cannot certify a lift",
+      "status": "review_counterexample",
+      "demand": "Decide what part of CMCIMDR can be reused as performed evidence.",
+      "obstruction": "Inert rows change state. The D row lacks a ledger and follows M without a restart.",
+      "witness": "The source tape and the one-operation Rust proposal record different things.",
+      "sources": [
+        {
+          "document": "trace",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "document": "v1",
+          "lines": [
+            195,
+            213
+          ]
+        },
+        {
+          "document": "proposal",
+          "lines": [
+            19,
+            34
+          ]
+        }
+      ],
+      "first_attempt": "Check continuity, authority and V1 laws separately from row hashes.",
+      "preserve": "The submitted bytes are append-only.",
+      "reopen_when": "A separately replayable transition with the required witnesses is supplied.",
+      "holds_on": [
+        "ddc-v1"
+      ]
+    },
+    {
+      "id": "binary",
+      "title": "Binary curvature survives every old gauge",
+      "status": "documented_obstruction",
+      "demand": "Repair residual (1,0) with d0 on the deposited F2 packet.",
+      "obstruction": "Both candidate gauges leave one mismatch and d1(1,0)=1.",
+      "witness": "Rust verifies only R, with phi=gamma=1; binary_closed_iff_diagonal checks exactness of closed inputs.",
+      "sources": [
+        {
+          "document": "work",
+          "lines": [
+            14,
+            44
+          ]
+        },
+        {
+          "document": "cocycle",
+          "lines": [
+            202,
+            204
+          ]
+        }
+      ],
+      "first_attempt": "Enumerate the two possible gauges and compare with the Rust receipt.",
+      "preserve": "Keep raw residual (1,0) and authority None.",
+      "reopen_when": "A change of terms identifies a different residual or carrier.",
+      "holds_on": [
+        "binary",
+        "ddc-v1"
+      ]
+    },
+    {
+      "id": "faithful-transport",
+      "title": "Faithful commuting transport preserves the obstruction",
+      "status": "documented_obstruction",
+      "demand": "Make the transported old residual a coboundary.",
+      "obstruction": "Its differential is the image of the nonzero old face and differs from the image of zero.",
+      "witness": "no_face_faithful_repair proves impossibility for every target complex and transport on its stated terms.",
+      "sources": [
+        {
+          "document": "cocycle",
+          "lines": [
+            208,
+            216
+          ]
+        }
+      ],
+      "first_attempt": "Rule out this entire transport class once.",
+      "preserve": "Retain the old face distinction and the commutation requirement.",
+      "reopen_when": "A different residual is justified or an explicit loss is accepted on changed terms.",
+      "holds_on": [
+        "binary",
+        "face-faithful"
+      ]
+    },
+    {
+      "id": "structural-lift",
+      "title": "Unlicensed change of cochain carrier",
+      "status": "open_obligation",
+      "demand": "Earn a Mode 3B lift and descend to the original demand.",
+      "obstruction": "The submitted packet admits only R. No transport, nine witnesses or detector replay is supplied.",
+      "witness": "The finite report completions preserve the roster-specific demand; they do not promote the binary packet.",
+      "sources": [
+        {
+          "document": "v1",
+          "lines": [
+            164,
+            190
+          ]
+        },
+        {
+          "document": "work",
+          "lines": [
+            41,
+            46
+          ]
+        }
+      ],
+      "first_attempt": "Supply the candidate map, identify the old obstruction it can reduce, and check all nine V1 requirements.",
+      "preserve": "Retain the fixed-carrier gate result and the faithful-transport no-go.",
+      "reopen_when": "The branch has a new obligation, a transport and a replayable reduction on declared terms.",
+      "holds_on": [
+        "binary",
+        "ddc-v1",
+        "face-faithful"
+      ]
+    },
+    {
+      "id": "integer-diagonal",
+      "title": "Integer diagonal and presentation cost",
+      "status": "scope_gap",
+      "demand": "Relate the diagonal of the real prime sum to its budget.",
+      "obstruction": "A dyadic integer inequality and equal totals of two share lists have narrower domains.",
+      "witness": "diagonal_fits and same_demand_different_presentation give their exact algebraic statements.",
+      "sources": [
+        {
+          "document": "diagonal",
+          "lines": [
+            528,
+            546
+          ]
+        },
+        {
+          "document": "charge",
+          "lines": [
+            92,
+            97
+          ]
+        }
+      ],
+      "first_attempt": "Use the direct diagonal estimate sum(log p)^2 ≤ x(log x)^2; formalize the comparison on its own terms.",
+      "preserve": "Keep the comparison class and the number of shares separate from analytic error.",
+      "reopen_when": "A proof explicitly binds the real prime sum and natural-log weights.",
+      "holds_on": [
+        "integer-cost"
+      ]
+    },
+    {
+      "id": "distinct-primes",
+      "title": "Uniform cancellation across distinct primes",
+      "status": "open_obligation",
+      "demand": "Bound the centered square over reduced residue classes for each modulus and every cutoff.",
+      "obstruction": "After removing the higher powers and diagonal, the ordered distinct-prime cross terms still require uniform cancellation.",
+      "witness": "At q=1 reindexing the single residue leaves the original prime error.",
+      "sources": [
+        {
+          "document": "review",
+          "lines": [
+            54,
+            54
+          ]
+        },
+        {
+          "document": "cocycle",
+          "lines": [
+            42,
+            44
+          ]
+        }
+      ],
+      "first_attempt": "Prove a bound on the centered distinct-prime contribution with a constant independent of cutoff.",
+      "preserve": "The elementary estimates and local controls remain available.",
+      "reopen_when": "New arithmetic bounds control the distinct-prime sum across all cutoffs.",
+      "holds_on": [
+        "analytic",
+        "distinct-prime"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "abstract-log",
+      "to": "real-lean",
+      "relation": "use_before"
+    },
+    {
+      "from": "real-lean",
+      "to": "distinct-primes",
+      "relation": "use_before"
+    },
+    {
+      "from": "integer-diagonal",
+      "to": "distinct-primes",
+      "relation": "use_before"
+    },
+    {
+      "from": "closure-only",
+      "to": "sample-two",
+      "relation": "use_before"
+    },
+    {
+      "from": "sample-two",
+      "to": "delayed",
+      "relation": "use_before"
+    },
+    {
+      "from": "delayed",
+      "to": "sample-three",
+      "relation": "use_before"
+    },
+    {
+      "from": "tape",
+      "to": "binary",
+      "relation": "use_before"
+    },
+    {
+      "from": "binary",
+      "to": "faithful-transport",
+      "relation": "use_before"
+    },
+    {
+      "from": "faithful-transport",
+      "to": "structural-lift",
+      "relation": "use_before"
+    }
+  ],
+  "report_trials": [
+    {
+      "id": "original",
+      "roster": [
+        "flat",
+        "linear"
+      ],
+      "retained": [],
+      "available": [
+        "at2",
+        "at3"
+      ],
+      "expected": {
+        "added": [
+          "at2"
+        ],
+        "unresolved": []
+      }
+    },
+    {
+      "id": "retained",
+      "roster": [
+        "flat",
+        "linear",
+        "delayed"
+      ],
+      "retained": [
+        "at2"
+      ],
+      "available": [
+        "at2"
+      ],
+      "expected": {
+        "added": [],
+        "unresolved": [
+          [
+            "flat",
+            "delayed"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "extended",
+      "roster": [
+        "flat",
+        "linear",
+        "delayed"
+      ],
+      "retained": [
+        "at2"
+      ],
+      "available": [
+        "at2",
+        "at3"
+      ],
+      "expected": {
+        "added": [
+          "at3"
+        ],
+        "unresolved": []
+      }
+    }
+  ],
+  "historical_tape_findings": [
+    "opening_basis_and_witness_sequence",
+    "2:state_changed_on_M",
+    "4:state_changed_on_I",
+    "5:state_changed_on_M",
+    "6:missing_restart",
+    "6:missing_descent_ledger"
+  ]
+}

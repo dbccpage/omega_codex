@@ -1,0 +1,12 @@
+GRH.HigherPower.per_prime_at_most_log {α : Type} (L : GRH.HigherPower.Law α) (p m x : Nat) (hp : 0 < p) (hm : p ^ m ≤ x)
+  (hx : 1 ≤ x) : L.le (GRH.HigherPower.nsmul L.add L.zero m (L.log p)) (L.log x)
+GRH.HigherPower.prime_slots (x : Nat) (ps : List Nat) (hN : ps.Nodup) (h1 : ∀ (p : Nat), p ∈ ps → 1 ≤ p)
+  (hB : ∀ (p : Nat), p ∈ ps → p * p ≤ x) : ps.length ≤ x.sqrt
+GRH.HigherPower.higher_power_majorant {α : Type} (L : GRH.HigherPower.Law α) (x : Nat) (hx : 2 ≤ x)
+  (ps : List (Nat × Nat)) (contrib : Nat × Nat → α)
+  (hterms : ∀ (t : Nat × Nat), t ∈ ps → 2 ≤ t.fst ∧ t.snd = GRH.HigherPower.higherCount t.fst x ∧ t.fst * t.fst ≤ x)
+  (hchar : ∀ (t : Nat × Nat), t ∈ ps → L.le (contrib t) (GRH.HigherPower.nsmul L.add L.zero t.snd (L.log t.fst)))
+  (hdistinct : (List.map Prod.fst ps).Nodup) :
+  L.le (GRH.HigherPower.sumOf L.add L.zero (List.map contrib ps)) (L.sqrtLog x)
+GRH.HigherPower.Law.floor_le_sqrt {α : Type} (self : GRH.HigherPower.Law α) (x : Nat) :
+  self.le (GRH.HigherPower.nsmul self.add self.zero x.sqrt (self.log x)) (self.sqrtLog x)
