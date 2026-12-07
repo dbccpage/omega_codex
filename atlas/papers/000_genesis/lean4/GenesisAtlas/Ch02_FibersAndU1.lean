@@ -218,7 +218,23 @@ theorem attachment_kills_cycle_keeping_names :
   rintro ⟨b, _⟩
   cases b
 
-/-! ## 2.3 U1 5-Field Regime `(D, F, I, U, Q)` & Cost-2 Unary Mark Minimum `(2, 1)` -/
+/-- Boundary witness: `ChainComplex1` carries types and functions without additive
+    chain-group structure, and `openLoopComplex.C2 = Empty`, so even `0 : Int` satisfies
+    `NonZeroHomology1`. Do not import this predicate into ANA-000 as an ordinary
+    nonzero-homology claim; the function-diagram results stand only under their definitions. -/
+theorem zero_is_nonzero_homology_on_open_loop :
+    NonZeroHomology1 openLoopComplex (0 : Int) := by
+  refine ⟨rfl, ?_⟩
+  rintro ⟨b, _⟩
+  cases b
+
+/-! ## 2.3 Endpoint-Marking 5-Field Regime `(D, F, I, U, Q)` & Cost-2 Unary Mark Minimum `(2, 1)`
+
+The starting regime `R2L` already contains two data (`0` and `1`) and a requirement to separate
+them. Its two unary-mark outcomes `markedAlpha` and `markedOmega` (formerly named `U0` and `U1`)
+mark one endpoint or the other and are related by datum swap; they are NOT the foundational
+passage from `U₀` to `U₁`. The `(2, 1)` minimum counts two construction items (`newForm`,
+`newInst`) with unary arity and does not count generation of the original endpoints. -/
 
 abbrev Inst := Nat × List Nat
 
@@ -300,13 +316,13 @@ def validResponse (r : Regime) (i j : Nat) (δ : List Item) : Prop :=
   ∃ s, applyDelta r δ = some s ∧ separable s i j ∧ ∀ q ∈ r.reqs, separable s q.1 q.2
 
 def R2L : Regime := ⟨2, [], [], [], [(0, 1)]⟩
-def U0 : Regime := ⟨2, [1], [(0, [0])], [], [(0, 1)]⟩
-def U1 : Regime := ⟨2, [1], [(0, [1])], [], [(0, 1)]⟩
+def markedAlpha : Regime := ⟨2, [1], [(0, [0])], [], [(0, 1)]⟩
+def markedOmega : Regime := ⟨2, [1], [(0, [1])], [], [(0, 1)]⟩
 def BL : Regime := ⟨2, [2], [(0, [0, 1])], [], [(0, 1)]⟩
 def BD : Regime := ⟨2, [2], [(0, [0, 0])], [], [(0, 1)]⟩
 
-def deltaU0 : List Item := [.newForm 1, .newInst 0 [0]]
-def deltaU1 : List Item := [.newForm 1, .newInst 0 [1]]
+def deltaMarkedAlpha : List Item := [.newForm 1, .newInst 0 [0]]
+def deltaMarkedOmega : List Item := [.newForm 1, .newInst 0 [1]]
 def deltaBL : List Item := [.newForm 2, .newInst 0 [0, 1]]
 def deltaBD : List Item := [.newForm 2, .newInst 0 [0, 0]]
 
@@ -386,11 +402,11 @@ theorem validResponse_R2L (δ : List Item) (s : Regime)
   | head => exact hsep
   | tail _ h => cases h
 
-theorem deltaU0_valid : validResponse R2L 0 1 deltaU0 :=
-  validResponse_R2L deltaU0 U0 (by decide) ⟨⟨0, [none]⟩, by decide, by decide⟩
+theorem deltaMarkedAlpha_valid : validResponse R2L 0 1 deltaMarkedAlpha :=
+  validResponse_R2L deltaMarkedAlpha markedAlpha (by decide) ⟨⟨0, [none]⟩, by decide, by decide⟩
 
-theorem deltaU1_valid : validResponse R2L 0 1 deltaU1 :=
-  validResponse_R2L deltaU1 U1 (by decide) ⟨⟨0, [none]⟩, by decide, by decide⟩
+theorem deltaMarkedOmega_valid : validResponse R2L 0 1 deltaMarkedOmega :=
+  validResponse_R2L deltaMarkedOmega markedOmega (by decide) ⟨⟨0, [none]⟩, by decide, by decide⟩
 
 theorem deltaBL_valid : validResponse R2L 0 1 deltaBL :=
   validResponse_R2L deltaBL BL (by decide) ⟨⟨0, [none, some 1]⟩, by decide, by decide⟩
@@ -399,10 +415,10 @@ theorem deltaBD_valid : validResponse R2L 0 1 deltaBD :=
   validResponse_R2L deltaBD BD (by decide) ⟨⟨0, [none, some 0]⟩, by decide, by decide⟩
 
 /-- Every valid 2-item delta on `R2L` with new-form arity sum at most 1 is
-    exactly `deltaU0` or `deltaU1` (avoiding `Classical.choice` via direct pattern elimination). -/
+    exactly `deltaMarkedAlpha` or `deltaMarkedOmega` (avoiding `Classical.choice` via direct pattern elimination). -/
 theorem mu2_unary_unique_R2L (a b : Item) (hval : validResponse R2L 0 1 [a, b])
     (har : aritySum [a, b] ≤ 1) :
-    ([a, b] = deltaU0 ∨ [a, b] = deltaU1) := by
+    ([a, b] = deltaMarkedAlpha ∨ [a, b] = deltaMarkedOmega) := by
   obtain ⟨s, happ, hsep, _⟩ := hval
   rw [applyDelta_pair] at happ
   cases ha : applyItem R2L a with
@@ -506,7 +522,7 @@ structure RegimeIso (r s : Regime) where
 def swap01 (d : Nat) : Nat :=
   if d = 0 then 1 else if d = 1 then 0 else d
 
-theorem U0_U1_datum_swap_iso : Nonempty (RegimeIso U1 U0) := by
+theorem markedAlpha_markedOmega_datum_swap_iso : Nonempty (RegimeIso markedOmega markedAlpha) := by
   refine ⟨⟨swap01, swap01, id, id, ?_, ?_, ?_, ?_⟩⟩
   · intro d hd
     cases d with
@@ -537,15 +553,15 @@ theorem reversed_order_fails :
 
 /-- `TFQ-0385` witness: a uniform rule (`newRuleAll 0`) added after unary separation
     makes both `(0, [0])` and `(0, [1])` derivable under context `[none]`, erasing separation
-    while `U0`'s instances remain non-empty. -/
+    while `markedAlpha`'s instances remain non-empty. -/
 theorem uniform_rule_erases_separation :
-    ∃ s, applyDelta U0 [.newRuleAll 0] = some s ∧
-      s.insts = U0.insts ∧ ¬ separable s 0 1 := by
-  refine ⟨{ U0 with rules := [0] }, by decide, rfl, ?_⟩
+    ∃ s, applyDelta markedAlpha [.newRuleAll 0] = some s ∧
+      s.insts = markedAlpha.insts ∧ ¬ separable s 0 1 := by
+  refine ⟨{ markedAlpha with rules := [0] }, by decide, rfl, ?_⟩
   rintro ⟨c, hc, hne⟩
   apply hne
   have hc0 : c.form = 0 := Nat.lt_one_iff.mp hc.1
-  have hmem0 : (0 : Nat) ∈ ({ U0 with rules := [0] } : Regime).rules := by simp
+  have hmem0 : (0 : Nat) ∈ ({ markedAlpha with rules := [0] } : Regime).rules := by simp
   constructor <;> intro _
   · exact Or.inr (hc0 ▸ hmem0)
   · exact Or.inr (hc0 ▸ hmem0)

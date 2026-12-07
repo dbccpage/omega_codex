@@ -15,11 +15,12 @@ Imports all eight chapter modules constructively and audits every public theorem
 with -DwarningAsError=true. Zero Classical.choice, zero sorryAx, zero custom axioms.
 -/
 
--- GenesisAtlas.Ch01 (32 public theorems)
+-- GenesisAtlas.Ch01 (33 public theorems)
 #print axioms GenesisAtlas.Ch01.missing_ne_emptyWord
 #print axioms GenesisAtlas.Ch01.literalMark_ne_emptyWord
 #print axioms GenesisAtlas.Ch01.bare_literal_no_carrier_element
 #print axioms GenesisAtlas.Ch01.noSameness_ne_local
+#print axioms GenesisAtlas.Ch01.unadmitted_input_comparable
 #print axioms GenesisAtlas.Ch01.singleton_nonzero_self
 #print axioms GenesisAtlas.Ch01.sameness_does_not_entail_eq
 #print axioms GenesisAtlas.Ch01.distinct_results_can_count_as_nothing
@@ -49,7 +50,7 @@ with -DwarningAsError=true. Zero Classical.choice, zero sorryAx, zero custom axi
 #print axioms GenesisAtlas.Ch01.D2_unique_morphism
 #print axioms GenesisAtlas.Ch01.local_refusal_without_global_irrefl
 
--- GenesisAtlas.Ch02 (34 public theorems)
+-- GenesisAtlas.Ch02 (35 public theorems)
 #print axioms GenesisAtlas.Ch02.factors_implies_fiber_constant
 #print axioms GenesisAtlas.Ch02.no_decoder_of_collision
 #print axioms GenesisAtlas.Ch02.history_factor_unique
@@ -62,17 +63,18 @@ with -DwarningAsError=true. Zero Classical.choice, zero sorryAx, zero custom axi
 #print axioms GenesisAtlas.Ch02.retraction_injective_on_cycles
 #print axioms GenesisAtlas.Ch02.retraction_preserves_nonzero_homology
 #print axioms GenesisAtlas.Ch02.attachment_kills_cycle_keeping_names
+#print axioms GenesisAtlas.Ch02.zero_is_nonzero_homology_on_open_loop
 #print axioms GenesisAtlas.Ch02.no_insts_no_separation
 #print axioms GenesisAtlas.Ch02.applyDelta_single
 #print axioms GenesisAtlas.Ch02.applyDelta_pair
 #print axioms GenesisAtlas.Ch02.cost1_insufficient_R2L
 #print axioms GenesisAtlas.Ch02.validResponse_R2L
-#print axioms GenesisAtlas.Ch02.deltaU0_valid
-#print axioms GenesisAtlas.Ch02.deltaU1_valid
+#print axioms GenesisAtlas.Ch02.deltaMarkedAlpha_valid
+#print axioms GenesisAtlas.Ch02.deltaMarkedOmega_valid
 #print axioms GenesisAtlas.Ch02.deltaBL_valid
 #print axioms GenesisAtlas.Ch02.deltaBD_valid
 #print axioms GenesisAtlas.Ch02.mu2_unary_unique_R2L
-#print axioms GenesisAtlas.Ch02.U0_U1_datum_swap_iso
+#print axioms GenesisAtlas.Ch02.markedAlpha_markedOmega_datum_swap_iso
 #print axioms GenesisAtlas.Ch02.reversed_order_fails
 #print axioms GenesisAtlas.Ch02.uniform_rule_erases_separation
 #print axioms GenesisAtlas.Ch02.exchange_delta_cost_3_2
@@ -85,7 +87,7 @@ with -DwarningAsError=true. Zero Classical.choice, zero sorryAx, zero custom axi
 #print axioms GenesisAtlas.Ch02.defeat_disjoint_pair
 #print axioms GenesisAtlas.Ch02.orbit_coverage_does_not_entail_answered
 
--- GenesisAtlas.Ch03 (49 public theorems)
+-- GenesisAtlas.Ch03 (51 public theorems)
 #print axioms GenesisAtlas.Ch03.removeAll_nil
 #print axioms GenesisAtlas.Ch03.removeAll_cons
 #print axioms GenesisAtlas.Ch03.nodup_subset_length
@@ -125,10 +127,12 @@ with -DwarningAsError=true. Zero Classical.choice, zero sorryAx, zero custom axi
 #print axioms GenesisAtlas.Ch03.rule1_elimination_nonvacuous
 #print axioms GenesisAtlas.Ch03.repCompat_blocks_obstruction_resolution
 #print axioms GenesisAtlas.Ch03.resolves_blocks_constant_report_on_bool
+#print axioms GenesisAtlas.Ch03.zero_glyph_stage_resolves_bool_identity
 #print axioms GenesisAtlas.Ch03.eliminate_not_minimalLift
 #print axioms GenesisAtlas.Ch03.stuck_not_resolvable
 #print axioms GenesisAtlas.Ch03.minimalLift_rules_out_zero_cost
 #print axioms GenesisAtlas.Ch03.minimalLift_cost_unique
+#print axioms GenesisAtlas.Ch03.blind_tower_never_resolves
 #print axioms GenesisAtlas.Ch03.bounded_capacity_forces_obstruction
 #print axioms GenesisAtlas.Ch03.capacity_lower_bound_of_resolves
 #print axioms GenesisAtlas.Ch03.cantor_no_surjection
