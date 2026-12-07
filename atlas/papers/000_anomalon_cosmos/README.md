@@ -8,6 +8,8 @@ This folder is the single target home for compressing the Anomalon Cosmos core l
 
 All claims and transitions in this rebuild hold strictly **on terms** (`Terms`, `holds_on`, `supplies_terms`, checked by `Receipt`). Nothing in this outline assigns final scope off the declared terms.
 
+The ANA-001 arithmetic appendix studies what a signed prime sum can detect about the zeros of zeta and where the independent cancellation argument stops. [Signed prime sums at modulus one](ANA-001-SN/docs/signed_sum_audit.md)
+
 ---
 
 ## 1. Target Single-Folder Layout & Anti-Bloat Rules

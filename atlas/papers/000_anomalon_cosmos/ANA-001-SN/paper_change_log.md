@@ -32,3 +32,6 @@
 - **Updated active navigation links:** [`../README.md`](../README.md), [`paper.md`](paper.md), and [`../../../../education/README.md`](../../../../education/README.md), leaving historical provenance manifests, `dag/`, `000_genesis/`, and experimental logs untouched.
 - **Local verification after move:** Checked `education/code/check_sn.py`, `education/code/check_mirror_witnesses.py`, and `education/code/tests/` (`pytest -q`).
 
+## 2026-12-07 — Review of the signed prime-sum derivation
+
+Integrated the submitted sharp dyadic argument with the modulus-one Gaussian derivation in the existing ANA-001 paper. The review records multiplicities in both residue formulas, proves the Gaussian endpoint exponent, and gives counterexamples to the shortened Vaughan identity and prime-only positivity. All three arguments are in prose. [Reviewed appendix and original submission](docs/signed_sum_audit.md)

@@ -46,3 +46,13 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 5. **`Q-05` Constructive inverse extraction:** Align `bInt_sufficient` assumptions with `I_inv` or extract inverse operations constructively.
 6. **`Q-06` Realized-report quotient decoding:** Supply explicit representative/output assumptions on actual realized reports without bundling input witnesses.
 7. **`Q-07` Separated analytic completion (future level):** Formalize seed, norm/order, and convergence bounds separately from the `Q(i)` algebraic identity.
+
+## 4. Analytic appendix at modulus one
+
+| Result | Terms and status |
+| --- | --- |
+| Sharp dyadic sum | Exact signed Möbius tail and Mellin zero-detection implication. A fixed-power arithmetic saving remains open. |
+| Gaussian-centered sum | Prose derivation of the exact growth exponent $\sup_\rho\Re\rho-1/2$ using the zeta functional equation, partial fractions and zero counting. The Gaussian gives a classical unconditional saving below the trivial envelope. Boundedness of this sum is equivalent to RH. |
+| Positivity | A smooth compactly supported test refutes the prime-only inequality. Positivity of the completed Weil form for every test remains open. |
+
+The [signed-sum appendix](docs/signed_sum_audit.md) gives the proofs, the corrected Vaughan identity and the scope of the finite and quotient-height receipts. The Lean counts in §1 belong to the archived suite.
