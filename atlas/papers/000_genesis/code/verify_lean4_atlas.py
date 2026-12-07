@@ -5,7 +5,7 @@ so zero build artifacts are written into `atlas/papers/000_genesis/`.
 
 Always checks the pinned toolchain `leanprover/lean4:v4.33.0` with `-DwarningAsError=true`
 and asserts `0 Classical.choice`, `0 sorryAx`, and `0` custom `axiom` declarations across
-all `251` public theorems. With `--also-v435`, also compiles all `9` modules on
+all `255` public theorems. With `--also-v435`, also compiles all `9` modules on
 `leanprover/lean4:v4.35.0` with `-DwarningAsError=true` and reports the exact axiom
 breakdown without hiding `Init`-transitive `Classical.choice` differences.
 """
@@ -90,8 +90,8 @@ def run_toolchain(lean_dir: pathlib.Path, toolchain: str, require_zero_choice: b
 
         counts, choice_hits, bad_hits = parse_axiom_lines(audit_stdout)
         total = sum(counts.values())
-        if total != 251:
-            raise AssertionError(f"Expected 251 `#print axioms` lines under {toolchain}, got {total}")
+        if total != 255:
+            raise AssertionError(f"Expected 255 `#print axioms` lines under {toolchain}, got {total}")
         if bad_hits:
             raise AssertionError(f"Disallowed axioms/output under {toolchain}: {bad_hits}")
         if require_zero_choice and choice_hits:
